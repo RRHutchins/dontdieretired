@@ -82,7 +82,7 @@
      than its minimum training) is still offered, with soon: true (notes.suggest_fixed_soon; the plan's steps are then
      squeezed), so Up Helly Aa or a New Year's Day dip planned in late November means this winter, not the next
      (28 Nov 2026: before this, the plan box offered January 2028). */
-  const SOON_MIN = 7;
+  const SOON_MIN = 7, SOON_LEAD = 28;
   function suggest(a, opts) {
     const today = todayUTC(opts && opts.today), lead = a.lead_weeks * 7;
     if (a.dates && a.dates.next) {
@@ -92,10 +92,32 @@
     }
     const months = (a.dates && a.dates.months) || a.when || [];
     if (!months.length) return { date: iso(addDays(today, Math.max(lead, 7))), why: 'any' };
-    for (let i = 0; i < 36; i++) {
-      const d = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth() + i, 1));
-      if (months.includes(d.getUTCMonth() + 1) && diffDays(today, d) >= lead) return { month: iso(d).slice(0, 7), why: 'season' };
+    const first = i => new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth() + i, 1));
+    const inSeason = i => months.includes(first(i).getUTCMonth() + 1);
+    let full = -1;
+    for (let i = 0; i < 36; i++) if (inSeason(i) && diffDays(today, first(i)) >= lead) { full = i; break; }
+    /* This season, not next (28 Nov 2026, second run): in late November, Christmas markets, wreaths, carol services and
+       gingerbread houses were offered for next Christmas, as 1 December was closer than their run-up. For a short-lead
+       activity (a run-up of SOON_LEAD days or less: things that can be arranged at short notice), when the answer above
+       would skip a run of its own months that is still ahead, offer the first month of that run that has not begun and
+       either starts at least SOON_MIN days away or ends at least the full run-up away, as a month with soon: true
+       (notes.suggest_season_soon), the steps squeezed into the days before it as for any near date. Months only, never a
+       day we picked: season lines are often narrower than a month ("late November to Christmas Day"). Not for longer
+       run-ups or engine events: festivals, races and treks with a 6 to 12 week run-up often sell out or close entries
+       months ahead (a squeezed Glastonbury, Inca Trail or Channel relay would mislead), so those keep the next season
+       with the full run-up. A run that leads straight into that month is not skipped. */
+    const run = [];
+    for (let i = 0; i < (full < 0 ? 24 : full); i++) {
+      if (!inSeason(i)) { if (run.length) break; continue; }
+      if (diffDays(today, first(i)) >= 0) run.push(i);
     }
+    let skipped = run.length > 0 && full < 0;
+    if (run.length) for (let k = run[run.length - 1] + 1; k < full; k++) if (!inSeason(k)) { skipped = true; break; }
+    if (skipped && lead <= SOON_LEAD && !a.event) for (const i of run) {
+      const d = diffDays(today, first(i)), end = diffDays(today, first(i + 1)) - 1;
+      if (d >= SOON_MIN || end >= Math.max(lead, SOON_MIN)) return { month: iso(first(i)).slice(0, 7), why: 'season', soon: true };
+    }
+    if (full >= 0) return { month: iso(first(full)).slice(0, 7), why: 'season' };
     return { date: iso(addDays(today, lead)), why: 'any' };
   }
 
@@ -147,7 +169,7 @@
     const salt = iso(t0).slice(0, 7), mix = id => { let h = 0; const s = id + salt; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h; };
     let out = ids.map(id => {
       const a = byId[id], f = fit(a, o.busy, o), m = (f.month || f.date).slice(0, 7);
-      return { id, title: a.title, category: a.category, when: f.date ? { date: f.date } : { month: f.month }, why: f.why, free: f.free, with: from[id] ? from[id].id : '', kind,
+      return { id, title: a.title, category: a.category, when: f.date ? { date: f.date } : { month: f.month }, why: f.why, free: f.free, soon: !!f.soon, with: from[id] ? from[id].id : '', kind,
         rank: (score[id] || 0) + (f.free ? 2 : 0) + (f.why !== 'any' ? 1 : 0), m };
     });
     if (kind === 'season') out = out.filter(x => x.m < horizon && x.why !== 'any').sort((x, y) => (x.m < y.m ? -1 : x.m > y.m ? 1 : mix(x.id) - mix(y.id)));

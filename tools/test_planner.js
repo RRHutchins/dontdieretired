@@ -156,6 +156,33 @@ t('a published date closer than the run-up is still offered (soon), squeezed; no
   if (e.event.min_weeks * 7 < e.lead_weeks * 7) { assert.strictEqual(e2.soon, true); assert.strictEqual(P.build(e, data, Object.assign({ today: plus('2027-09-12', -7 * e.event.min_weeks) }, e2)).status, 'ok'); }
 });
 
+t('this season, not next: a short-lead seasonal activity late in its season gets this season\'s month, squeezed; longer run-ups keep the next season', () => {
+  const today = '2026-11-28';
+  for (const id of ['visit-a-christmas-market', 'go-to-a-carol-service', 'make-a-gingerbread-house'].filter(x => byId[x])) {
+    const a = byId[id], s = P.suggest(a, { today });
+    assert.deepStrictEqual(s, { month: '2026-12', why: 'season', soon: true }, id);
+    const p = P.build(a, data, { today, month: s.month });
+    assert.strictEqual(p.status, 'ok', id);
+    assert.ok(p.steps.every(x => !x.date || x.date >= today), id + ': no step before today');
+    assert.ok(!p.notes.some(x => x.includes('outside the best months')), id);
+  }
+  // a short-lead activity with no month left this season that has not begun: next season, full run-up, as before
+  const m = { id: 'x', lead_weeks: 2, when: [11, 12], dates: null };
+  assert.deepStrictEqual(P.suggest(m, { today: '2026-12-05' }), { month: '2027-11', why: 'season' });
+  // a month starting under a week away still counts when the whole run-up fits before it ends
+  assert.deepStrictEqual(P.suggest(m, { today: '2026-11-28' }), { month: '2026-12', why: 'season', soon: true });
+  // a long run-up (festivals, races: entries close early) is never squeezed into this season
+  const f = { id: 'y', lead_weeks: 12, when: [7], dates: null };
+  assert.deepStrictEqual(P.suggest(f, { today: '2027-06-01' }), { month: '2028-07', why: 'season' });
+  for (const a of acts) { if (a.lead_weeks * 7 > 28 || a.event) assert.ok(!P.suggest(a, { today }).soon || (a.dates && a.dates.next), a.id); }
+  // a season that runs straight on into its first full-run-up month is not skipped: no squeeze
+  const g = { id: 'z', lead_weeks: 4, when: [3, 4, 5, 6, 7, 8, 9, 10], dates: null };
+  assert.deepStrictEqual(P.suggest(g, { today: '2027-02-15' }), { month: '2027-04', why: 'season' });
+  // fit keeps the flag on this season's month, and moves to next season (full run-up) when that month is taken
+  assert.strictEqual(P.fit(m, new Set(), { today }).soon, true);
+  assert.deepStrictEqual(P.fit(m, new Set(['2026-12']), { today }), { month: '2027-11', why: 'season', free: true });
+});
+
 t('affiliate links are marked so the page can show the disclosure', () => {
   const a = acts.find(x => x.book.some(b => b.aff) && x.kit.length);
   const p = P.build(a, data, P.suggest(a, { today: TODAY }));

@@ -308,7 +308,8 @@
     const at = f.date ? P.longDate(f.date) : P.monthYear(f.month);
     const base = f.why === 'fixed' ? 'Next date we found: ' + at + '. Check it with the organiser before you book.'
       : f.why === 'season' ? 'Best ' + P.monthsText((a.dates && a.dates.months) || a.when) + '.' : 'Any time of year.';
-    return base + (f.free && f.why !== 'fixed' ? ' ' + P.monthYear((f.month || f.date).slice(0, 7)) + ' has nothing planned yet.' : '');
+    return base + (f.free && f.why !== 'fixed' ? ' ' + P.monthYear((f.month || f.date).slice(0, 7)) + ' has nothing planned yet.' : '')
+      + (f.soon && f.why === 'season' ? ' That is sooner than our usual run-up, so start soon.' : '');
   }
   function ideaHtml(a, f, why, canSave) {
     const url = '/list/' + encodeURIComponent(a.id) + '/', at = f.date ? P.longDate(f.date) : P.monthYear(f.month);
@@ -339,7 +340,7 @@
     $('[data-my-ideas-help]').textContent = id.length && id[0].kind === 'goes' ? 'Picked because they go well with things on your list, at times that fit around your plans.' : 'In season in the next few months. Save one for later or add it to your year.';
     $('[data-my-idea-items]').innerHTML = id.map(x => {
       const a = byId[x.id], w = x.with && byId[x.with];
-      return ideaHtml(a, { date: x.when.date, month: x.when.month, why: x.why, free: x.free }, w ? 'Goes well with ' + w.title + '.' : '', true);
+      return ideaHtml(a, { date: x.when.date, month: x.when.month, why: x.why, free: x.free, soon: x.soon }, w ? 'Goes well with ' + w.title + '.' : '', true);
     }).join('');
   }
 
