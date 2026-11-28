@@ -275,6 +275,13 @@ guidance:
     text: On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness.
     for: [nhs-heat, cdc-heat-illness]
     note: The CDC sheet (cdc-heat-illness) backs the heat-stroke signs, calling 911 and cooling down; its threshold for getting help with heat exhaustion is symptoms lasting more than 1 hour, so the 30 minutes here is the NHS figure, and the cold drinks and 11am to 3pm advice rest on the NHS alone.
+  - id: rhabdo-warning-signs
+    topic: warning signs
+    applies: [all]
+    use: safety
+    text: Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort.
+    for: [afmed-rhabdo]
+    note: Air Force Medicine (11 Aug 2026) on exercise-induced rhabdomyolysis, opened 28 Nov 2026; it also advises talking to a healthcare provider about medicines that may raise the risk and avoiding alcohol. Added with the Murph and Bataan guides. One official source only; look for an NHS or CDC page to add.
   - id: trail-water-services
     events: [camino-100km, coast-to-coast]
     topic: fuel and drink

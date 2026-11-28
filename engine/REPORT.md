@@ -1,6 +1,6 @@
 # Guidance engine report (2026-11-28)
 
-149 sources, 100 statements, 13 event profiles. Core 86, supported 14, thin 0, contested 0.
+150 sources, 101 statements, 13 event profiles. Core 87, supported 14, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -28,6 +28,7 @@
 - European Journal of Sport Science 13(1) and Medicine & Science in Sports & Exercise 45(1) (Meeusen, Duclos, Foster, Fry, Gleeson, Nieman, Raglin, Rietjens, Steinacker and Urhausen; Loughborough University repository copy), *Prevention, diagnosis and treatment of the overtraining syndrome: Joint consensus statement of the European College of Sport Science (ECSS) and the American College of Sports Medicine (ACSM)* (2013). Opened 2026-11-16.
 - NHS, *Walking for health (last reviewed 15 December 2022)* (2022). Opened 2026-11-18.
 - Centers for Disease Control and Prevention, *Heat-Related Illnesses (fact sheet, undated; code CS280226)* (2026). Opened 2026-11-26.
+- Air Force Medicine (Air Force Materiel Command Office of the Command Surgeon General; Greg Chadwick, quoting Dr. Michael Richards), *Exercise-induced rhabdomyolysis: A potentially life-threating condition (11 August 2026)* (2026). Opened 2026-11-28.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -251,6 +252,7 @@
 | core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
 | core | 5 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019 |
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
+| core | 5 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort. | afmed-rhabdo |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 5 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks |
