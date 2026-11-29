@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
+STEP_KEYS = ("first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -210,6 +210,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         else:
             local = c["time"] == "afternoon" and not c.get("places") and cid not in dates
             lead = ev["weeks"] if ev else k.get("lead_weeks_local", k["lead_weeks"]) if local else k["lead_weeks"]
+        assert "kit_early" not in c or (c["kit_early"] is True and c.get("kit")), f"challenge {cid}: kit_early is true, and only with a kit list"
         if "start_at" in c:
             assert isinstance(c["start_at"], list) and len(c["start_at"]) == len(c["start"]) and all(x in START_AT for x in c["start_at"]), f"challenge {cid}: start_at needs one of {START_AT} per start step"
         where = None
@@ -250,7 +251,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),
             "where": where, "country": country, "area": c.get("place_label", ""),
-            "start": c["start"], "start_at": c.get("start_at"), "safety": c.get("safety", ""),
+            "start": c["start"], "start_at": c.get("start_at"), "kit_early": bool(c.get("kit_early")), "safety": c.get("safety", ""),
             "links": [{"label": l["label"], "url": l["url"], "region": l.get("region", "any")} for l in c["links"] if l["url"].lower().rstrip("/") not in fnd],
             "finders": finders,
             "book": [{"label": b["label"], "why": b["why"], "url": b["url"], "aff": b.get("aff")} for b in c.get("book") or []],

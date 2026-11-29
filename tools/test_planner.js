@@ -963,4 +963,24 @@ t('upcoming: today, the week ahead, steps gone by and the next day, for the app\
   const um = P.upcoming(m, { today: '2027-06-25' }); assert.ok(um.next && um.next.bare && um.next.by_month); assert.strictEqual(um.now.length + um.soon.length, 0);
   assert.deepStrictEqual(P.upcoming({}, { today: TODAY }), { now: [], soon: [], late: 0, next: null });
 });
+t('kit_early puts the kit with the first steps; no "outside its months" note on the organiser\'s own date', () => {
+  const base = acts.find(a => a.kit && a.kit.length && a.kind === 'event' && !a.event);
+  const a = JSON.parse(JSON.stringify(base));
+  const late = P.build(a, data, { date: '2027-03-01', today: TODAY }).steps.find(s => s.id === 'kit');
+  a.kit_early = true;
+  const early = P.build(a, data, { date: '2027-03-01', today: TODAY }), k = early.steps.find(s => s.id === 'kit');
+  assert.ok(k.date < late.date, 'kit_early moves the kit earlier');
+  assert.strictEqual(k.date, early.steps.find(s => s.id === 'start-0').date);
+  assert.strictEqual(k.why, data.steps.kit_early.why);
+  checkSourced(a, early);
+  // a published date outside the months we read from the season: no note on that date, the note on any other
+  a.season = ''; a.dates = { months: [1], note: '', next: '2027-02-01', source: { label: 'x', url: 'https://example.org/' }, book: null };
+  const outside = p => p.notes.some(x => x.startsWith('8 February 2027 is outside') || x.startsWith('1 February 2027 is outside'));
+  // with no season words, the note ends cleanly (no stray comma: fixed 29 Nov 2026)
+  assert.ok(P.build(a, data, { date: '2027-02-08', today: TODAY }).notes.includes('8 February 2027 is outside the best months for this (January).'));
+  assert.ok(!outside(P.build(a, data, { date: '2027-02-01', today: TODAY })));
+  assert.ok(outside(P.build(a, data, { date: '2027-02-08', today: TODAY })));
+  const real = byId['enter-marmalade-awards'];
+  assert.ok(real.kit_early && real.kit.length);
+});
 console.log(n + ' tests passed');

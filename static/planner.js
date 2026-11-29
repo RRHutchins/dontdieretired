@@ -361,8 +361,10 @@
     }
     if (squeeze < 1 && !a.event) plan.notes.push(fill(N.squeezed, { weeks: a.lead_weeks }));
     const when = (a.dates && a.dates.months) || a.when || [];
-    if (when.length && !when.includes(anchor.getUTCMonth() + 1)) {
-      plan.notes.push(fill(N.outside, { date: label, months: monthsText(when), season: a.season || (a.dates && a.dates.note) || '' }).replace(/ by our reading of its season: ""\./, '.'));
+    // never on the organiser's own published date: that is the date, whatever our reading of the season (29 Nov 2026)
+    const onNext = !byMonth && a.dates && a.dates.next && a.dates.next === plan.date;
+    if (when.length && !onNext && !when.includes(anchor.getUTCMonth() + 1)) {
+      plan.notes.push(fill(N.outside, { date: label, months: monthsText(when), season: a.season || (a.dates && a.dates.note) || '' }).replace(/,? by our reading of its season: ""\./, '.'));
     }
 
     const vars = { title: a.title, date: label };
@@ -460,7 +462,9 @@
     if (strands.has('travel') && a.place_tied && !travelOwn) add('travel', 'travel', S.travel.at, true, { text: S.travel.text, detail: settings.trip ? settings.trip.step_detail : '', why: S.travel.why, links: [] });
     // 6. Kit the activity lists: after the first session for a course, two weeks before anything else
     if (a.kit && a.kit.length) {
-      const k = a.kind === 'skill' ? S.kit_after : S.kit_before;
+      // `kit_early` (29 Nov 2026): the kit is needed for the start steps themselves (making a jar of marmalade to enter),
+      // so it comes with the first steps, not two weeks before the day
+      const k = a.kit_early && S.kit_early ? S.kit_early : a.kind === 'skill' ? S.kit_after : S.kit_before;
       add('kit', 'kit', k.at, true, Object.assign({ text: k.text, why: k.why, links: [], items: a.kit.map(x => ({ name: x.name, why: x.why, url: x.url, aff: /amazon\./.test(x.url) ? 'amazon' : null })) },
         a.picks && a.picks.options && a.picks.options.length ? { picks: a.picks } : {}));   // row 17: the reviewers' picks travel with the kit list
     }
