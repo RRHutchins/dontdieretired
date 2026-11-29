@@ -5,6 +5,8 @@ date: 2026-11-28
 photo_file: "File:Bentley Snowflake 890.jpg"
 photo_caption: "Snow crystal number 890, one of Wilson Bentley's photomicrographs, published in the Monthly Weather Review's annual summary for 1902."
 photo_alt: "A six-sided white snow crystal on a black background: six broad, ridged plates around a patterned center, with the number 890 printed below."
+photo_checked: 2026-11-29
+photo_social: false  # photo passes §6l (public domain, no person or logo), but the 28 Nov pack has already gone out and is not rewritten (§6d)
 category: curious
 tags: [snowflakes, snow, photography, microscopes, weather, vermont, science, history]
 segments: [learner, changer]
