@@ -4,7 +4,9 @@ slug: indianapolis-library-ai-class-pam-parks-mike-biro
 date: 2026-11-27
 photo_file: "File:Central Library, Indianapolis Public Library, The Learning Curve.jpg"
 photo_caption: "The Learning Curve, a seating area among the books at the Indianapolis Public Library's Central Library, photographed in 2024. The class in this story was held at the library's Nora Branch."
-photo_alt: "A quiet library space with a round green table and four black chairs on a wooden floor, curved shelves of books behind and strings of small lights overhead."
+photo_alt: "A quiet library space with a round green table and four black chairs on a polished wooden floor, curved shelves of books behind, a globe on top of one shelf and strings of small lights overhead."
+photo_checked: 2026-11-29
+photo_social: false  # photo passes §6l, but the 27 Nov pack has already gone out and is not rewritten (§6d)
 category: ai
 tags: [ai, ai-literacy, libraries, learning, careers, indianapolis, women, men]
 segments: [learner, changer]

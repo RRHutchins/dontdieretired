@@ -2,6 +2,9 @@
 title: "Wilson Bentley photographed more than 5,000 snowflakes on a Vermont farm"
 slug: wilson-bentley-snowflake-photographs
 date: 2026-11-28
+photo_file: "File:Bentley Snowflake 890.jpg"
+photo_caption: "Snow crystal number 890, one of Wilson Bentley's photomicrographs, published in the Monthly Weather Review's annual summary for 1902."
+photo_alt: "A six-sided white snow crystal on a black background: six broad, ridged plates around a patterned center, with the number 890 printed below."
 category: curious
 tags: [snowflakes, snow, photography, microscopes, weather, vermont, science, history]
 segments: [learner, changer]
