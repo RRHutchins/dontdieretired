@@ -964,8 +964,9 @@ t('upcoming: today, the week ahead, steps gone by and the next day, for the app\
   assert.deepStrictEqual(P.upcoming({}, { today: TODAY }), { now: [], soon: [], late: 0, next: null });
 });
 t('kit_early puts the kit with the first steps; no "outside its months" note on the organiser\'s own date', () => {
-  const base = acts.find(a => a.kit && a.kit.length && a.kind === 'event' && !a.event);
+  const base = acts.find(a => a.kit && a.kit.length && a.kind === 'event' && !a.event && !a.kit_early);
   const a = JSON.parse(JSON.stringify(base));
+  a.kit_early = false;
   const late = P.build(a, data, { date: '2027-03-01', today: TODAY }).steps.find(s => s.id === 'kit');
   a.kit_early = true;
   const early = P.build(a, data, { date: '2027-03-01', today: TODAY }), k = early.steps.find(s => s.id === 'kit');
@@ -982,5 +983,22 @@ t('kit_early puts the kit with the first steps; no "outside its months" note on 
   assert.ok(outside(P.build(a, data, { date: '2027-02-08', today: TODAY })));
   const real = byId['enter-marmalade-awards'];
   assert.ok(real.kit_early && real.kit.length);
+});
+t('kit_early activities (29 Nov 2026 sweep): the kit comes before the training or the first start step, on any date', () => {
+  const early = acts.filter(a => a.kit_early);
+  assert.ok(early.length > 10);
+  ['run-a-10k', 'toastmasters-first-speech', 'ride-london-to-brighton', 'do-the-national-three-peaks'].forEach(id => assert.ok(byId[id].kit_early, id));
+  for (const a of early) {
+    for (const date of ['2027-03-06', '2027-06-12', '2027-10-09']) {
+      const p = P.build(a, data, { date, today: TODAY });
+      // with engine training, the kit comes before the training starts; without, no later than the first start step
+      const k = p.steps.find(s => s.id === 'kit'), tr = p.steps.find(s => s.strand === 'train');
+      const s0 = tr || p.steps.find(s => /^start-/.test(s.id));
+      assert.ok(k, a.id + ': kit step');
+      if (s0) assert.ok(k.date <= s0.date, `${a.id} ${date}: kit ${k.date} after ${s0.text} ${s0.date}`);
+      assert.ok(k.date < p.date, `${a.id} ${date}: kit before the day`);
+      checkSourced(a, p);
+    }
+  }
 });
 console.log(n + ' tests passed');
