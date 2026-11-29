@@ -2345,6 +2345,78 @@ events:
   time_limit: [{km: 42.2, hours: 7}]
   time_limit_text: 7 hours after the start
   link: {label: 'Big Five Marathon: the race', url: 'https://big-five-marathon.com/race', checked: '2026-11-28'}
+- id: zurich-marathon
+  name: Zürich Marathon
+  series: independent
+  place: Zurich, starting at the Quaibrücke and finishing at Sechseläutenplatz, along Lake Zurich with a turn at Meilen
+  country: Switzerland
+  continent: europe
+  km: [42.2]
+  distances: Marathon, half marathon and 10K
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: The organizer's page says the 2027 marathon is currently sold out (as is the half marathon) and that 350 more places go online on 3 December 2026 at 10am (German page).
+  note: The 2027 race (the OCHSNER SPORT Zürich Marathon) is on Sunday 11 April 2027, starting at 8am.
+  time_limit: [{km: 42.2, hours: 5.5}]
+  time_limit_text: 5 hours 30 minutes net; the finish closes at 1.45pm
+  entry_dates:
+  - {date: '2026-12-03', what: '350 more marathon places go online at 10am', url: 'https://www.zuerichmarathon.ch/marathon-2/marathon', checked: '2026-11-29'}
+  link: {label: 'Zürich Marathon: marathon (German)', url: 'https://www.zuerichmarathon.ch/marathon-2/marathon', checked: '2026-11-29'}
+- id: bratislava-marathon
+  name: ČSOB Bratislava Marathon
+  series: independent
+  place: Bratislava, a city loop through Staré Mesto, Ružinov and Petržalka (marathoners run it twice)
+  country: Slovakia
+  continent: europe
+  km: [42.2]
+  distances: Marathon, half marathon, relays, 10K and shorter races
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Registration for 2027 is open. The regulations say online registration closes at midnight on 2 April 2027, the marathon is limited to 2,000 runners, and entrants must be 18 or over.
+  note: The 22nd race is on Sunday 11 April 2027, starting at 9am, on a paved course the regulations describe as without significant elevation changes. The 10K and shorter races are the day before.
+  time_limit: [{km: 42.2, hours: 5.63}]
+  time_limit_text: 5 hours 37 minutes 36 seconds (an average of 8 minutes per km, about 12:52 a mile)
+  entry_dates:
+  - {date: '2027-04-02', what: 'Online registration closes at midnight', url: 'https://bratislavamarathon.sk/en/event/bratislava-marathon/regulations', checked: '2026-11-29'}
+  link: {label: 'ČSOB Bratislava Marathon: race regulations', url: 'https://bratislavamarathon.sk/en/event/bratislava-marathon/regulations', checked: '2026-11-29'}
+  more:
+  - {label: 'ČSOB Bratislava Marathon 2027: registration is open', url: 'https://bratislavamarathon.sk/en/news/csob-bratislava-marathon-2027-registracia-je-otvorena', checked: '2026-11-29'}
+- id: chester-marathon
+  name: MBNA Chester Marathon
+  series: independent
+  place: Chester, starting inside Chester Racecourse and finishing on Castle Drive; the route crosses the border into Wales
+  country: UK
+  continent: europe
+  km: [42.2]
+  distances: Marathon, metric marathon (26.2 km) and mini marathon
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register, charity]
+  entry_note: Entries for 2027 are open with the organizer, RunThrough, which says the event sells out every year. You can also run for partner charities such as Alder Hey Children's Charity. The page gives no minimum age or cap.
+  note: The 16th race is on Sunday 10 October 2027, starting at 9am, on closed roads. RunThrough says the course is renowned for being fast and predominantly flat.
+  link: {label: 'RunThrough: MBNA Chester Marathon, October 2027', url: 'https://www.runthrough.co.uk/event/chester-marathon-october-2027', checked: '2026-11-29'}
+- id: gyeongju-international-marathon
+  name: Gyeongju International Marathon
+  series: independent
+  place: Gyeongju (runners assemble at Gyeongju Civic Stadium; the course passes through downtown, with a detailed map to come)
+  country: South Korea
+  continent: asia
+  km: [42.2]
+  distances: Marathon, half marathon and 10K
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: The English site says the marathon and half are open only to people aged 18 or older. It does not yet show 2027 entry dates.
+  note: The English site shows the 2026 race only (Saturday 17 October 2026, 8am). It says time limits are strictly enforced because the race passes through downtown Gyeongju.
+  time_limit: [{km: 42.2, hours: 5}]
+  time_limit_text: 5 hours (2026 race)
+  link: {label: 'Gyeongju International Marathon: info', url: 'https://en.gyeongjumarathon.com/53', checked: '2026-11-29'}
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
