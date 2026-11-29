@@ -1,6 +1,6 @@
 # Guidance engine report (2026-11-29)
 
-152 sources, 101 statements, 13 event profiles. Core 88, supported 13, thin 0, contested 0.
+155 sources, 102 statements, 13 event profiles. Core 89, supported 13, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -30,6 +30,9 @@
 - Centers for Disease Control and Prevention (National Center for Environmental Health), *Heat and Athletes (Heat Health; dated 25 June 2024)* (2024). Opened 2026-11-29.
 - Centers for Disease Control and Prevention, *Heat-Related Illnesses (fact sheet, undated; code CS280226)* (2026). Opened 2026-11-26.
 - Air Force Medicine (Air Force Materiel Command Office of the Command Surgeon General; Greg Chadwick, quoting Dr. Michael Richards), *Exercise-induced rhabdomyolysis: A potentially life-threating condition (11 August 2026)* (2026). Opened 2026-11-28.
+- Centers for Disease Control and Prevention (National Institute for Occupational Safety and Health), *Signs and Symptoms of Rhabdomyolysis (updated 28 October 2026)* (2026). Opened 2026-11-29.
+- Defense Centers for Public Health (U.S. Military Health System, ph.health.mil), *Injury Prevention for Active Duty Personnel: Foot Marching and Load-Carriage Injuries (last updated 10 September 2025)* (2025). Opened 2026-11-29.
+- HPRC (Human Performance Resources by CHAMP), *Load carriage strategies to improve military fitness (8 September 2021)* (2021). Opened 2026-11-29.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -202,6 +205,7 @@
 | core | 10 | key session | Build one long session a week at an easy effort, growing towards the length and duration of the challenge itself. | higdon-novice1, bmc-hill-fit, emf-half-beginner, bhf-l2b-training |
 | core | 10 | feet | Deal with a hot spot as soon as you feel it. Cover a blister with a soft or padded plaster and do not burst it; get advice if it shows signs of infection. | nhs-blisters, bmc-long-distance, apoc-what-to-expect |
 | core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness, cdc-heat-athletes |
+| core | 10 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. | afmed-rhabdo, cdc-niosh-rhabdo-signs |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
@@ -227,6 +231,7 @@
 | core | 8 | on the day | Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches. | greatrun-how-to-half, nhs-warm-up |
 | core | 7 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges, with core work for balance on rough ground. | bmc-hill-fit, nhs-strength-exercises |
 | core | 7 | recovery | If you miss a session, do not worry about it; carry on with the plan, or repeat a week if you need to. | ea-pavey-marathon, nhs-c25k |
+| core | 7 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage |
 | core | 7 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon |
 | core | 7 | why | The long session prepares you for the length of the day itself. Its pace does not matter; covering the time or distance does, so keep it at a conversational effort. | higdon-novice1, bmc-hill-fit, ydnpa-three-peaks |
 | core | 7 | why | Easy sessions add fitness without leaving you too tired for the long session. Top endurance athletes do about four in five of their sessions at this low effort. | ea-training-pace, ijspp-2010-intensity |
@@ -255,7 +260,6 @@
 | core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
 | core | 5 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019 |
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
-| core | 5 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort. | afmed-rhabdo |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 5 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks |
@@ -278,10 +282,10 @@
 - cycling: 6 usable statements of its own
 - endurance: 16 usable statements of its own
 - hill: 15 usable statements of its own
-- multiday: 13 usable statements of its own
+- multiday: 14 usable statements of its own
 - running: 13 usable statements of its own
 - swimming: 20 usable statements of its own
-- walking: 11 usable statements of its own
+- walking: 12 usable statements of its own
 
 ## Disagreements and how they were resolved
 

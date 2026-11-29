@@ -147,8 +147,8 @@ Rest on Mondays and Fridays. Strength and balance (about 30 minutes, routine bel
 
 - If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. [31]
 - Drink when you are thirsty rather than to a schedule. Drinking far more than you need can dilute the body's sodium, which can be dangerous; it affects walkers and recreational exercisers as well as racers. [49, 50, 51]
-- Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort. [52]
-- Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. [53]
+- Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. [52, 53]
+- Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. [54]
 - Stop if something does not feel right, and get it checked rather than training through it. [6, 34]
 
 ## Where this comes from
@@ -207,4 +207,5 @@ Ranked by the engine: tier 5 official health guidance or international consensus
 50. American Family Physician 103(4) (Jonas and Arnold), summarizing the Wilderness Medical Society guideline (Wilderness Environ Med 2020;31(1):50-62), *Exercise-Associated Hyponatremia: Updated Guidelines from the Wilderness Medical Society* (2021). Tier 4. https://www.aafp.org/pubs/afp/issues/2021/0215/p252.html (opened 2026-11-23)
 51. Great Run (organiser of the Great North Run), *Hydration tips for runners* (2025). Tier 3. https://www.greatrun.org/training/respect-the-challenge/hydration (opened 2026-11-23)
 52. Air Force Medicine (Air Force Materiel Command Office of the Command Surgeon General; Greg Chadwick, quoting Dr. Michael Richards), *Exercise-induced rhabdomyolysis: A potentially life-threating condition (11 August 2026)* (2026). Tier 5. https://www.airforcemedicine.af.mil/News/Display/Article/4568346/exercise-induced-rhabdomyolysis-a-potentially-life-threating-condition/ (opened 2026-11-28)
-53. NHS, *Symptoms of a heart attack (last reviewed 31 March 2026)* (2026). Tier 5. https://www.nhs.uk/conditions/heart-attack/symptoms/ (opened 2026-10-27)
+53. Centers for Disease Control and Prevention (National Institute for Occupational Safety and Health), *Signs and Symptoms of Rhabdomyolysis (updated 28 October 2026)* (2026). Tier 5. https://cdc.gov/niosh/rhabdo/signs-symptoms (opened 2026-11-29)
+54. NHS, *Symptoms of a heart attack (last reviewed 31 March 2026)* (2026). Tier 5. https://www.nhs.uk/conditions/heart-attack/symptoms/ (opened 2026-10-27)

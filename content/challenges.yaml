@@ -8114,18 +8114,180 @@
   company: solo
   regions:
   - anywhere
-  why: Travelling alone means every decision is yours, from when to get up to which street to wander down. People talk to you more readily, and you notice far more.
+  why: Traveling alone means every decision is yours, from when to get up to which street to wander down. You can go fully independent, or join a group where everyone else has booked alone too.
   start:
-  - Pick a destination you are curious about and decide how many nights.
-  - Read the official travel advice for it and book your first two nights.
-  - Go, and eat at least one dinner out by yourself.
+  - Pick a destination you are curious about, decide how many nights, and choose between going independently and joining a small group.
+  - Read the official travel advice for it (GOV.UK or the US State Department), sort your insurance and book your first night.
+  - Leave your plans with someone at home, then go, and eat at least one dinner out by yourself.
   links:
   - label: 'GOV.UK: foreign travel advice'
     url: https://www.gov.uk/foreign-travel-advice
     region: uk
-    checked: '2026-10-06'
-  safety: Leave your itinerary with someone at home, keep copies of your documents and check official travel advice before you go.
+    checked: '2026-11-29'
+  - label: 'GOV.UK: solo and independent travel'
+    url: https://gov.uk/guidance/solo-and-independent-travel
+    region: uk
+    checked: '2026-11-29'
+  - label: 'GOV.UK: foreign travel checklist'
+    url: https://www.gov.uk/guidance/foreign-travel-checklist
+    region: uk
+    checked: '2026-11-29'
+  - label: 'MoneyHelper: what is travel insurance?'
+    url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/what-is-travel-insurance
+    region: uk
+    checked: '2026-11-29'
+  - label: 'US State Department: Smart Traveler Enrollment Program (STEP)'
+    url: https://travel.state.gov/content/travel/en/international-travel/before-you-go/step.html
+    region: us
+    checked: '2026-11-29'
+  - label: 'Medicare: travel outside the U.S.'
+    url: https://www.medicare.gov/coverage/travel-outside-the-u.s.
+    region: us
+    checked: '2026-11-29'
+  - label: 'Road Scholar: solo travelers'
+    url: https://www.roadscholar.org/practical-information/solo-travelers/
+    region: us
+    checked: '2026-11-29'
+  - label: 'Overseas Adventure Travel: solo travel'
+    url: https://oattravel.com/ways-to-save/leader-in-solo-travel
+    region: us
+    checked: '2026-11-29'
+  - label: 'HF Holidays: solo walking holidays'
+    url: https://www.hfholidays.co.uk/solo-travellers
+    region: uk
+    checked: '2026-11-29'
+  safety: Leave your itinerary with someone at home, keep copies of your documents, check official travel advice before you go, and in an emergency call the local emergency number (911 in the US, 999 in the UK).
   guide: solo-travel-after-50
+  inspire:
+  - kind: read
+    person: Nooraini Mydin, UK
+    line: Set off alone from London in August 2016 planning to take the train all the way to Kuala Lumpur, and spent seven weeks reaching Malaysia by way of Moscow, the Trans-Siberian railway, Lake Baikal, Mongolia, China
+      and Southeast Asia.
+    title: 'A new start after 60: ''I was such a chicken – until I spent seven weeks travelling alone'''
+    outlet: The Guardian (republished on Yahoo Life UK)
+    url: https://uk.style.yahoo.com/start-60-chicken-until-spent-070036140.html
+    checked: '2026-11-29'
+  seo_title: 'Solo travel for beginners: planning your first solo trip'
+  description: How to plan a first solo trip, from official UK and US travel advice and insurance to small-group tours, learning trips and the single supplement.
+  detail:
+  - h: What a first solo trip is really like
+    p:
+    - On your own, every choice is yours, from where to eat to how long to stay in a museum. So is every problem, from a transfer that does not turn up to a table for one on a busy night. The official advice is built around
+      that, and it is short.
+    - The UK Foreign, Commonwealth & Development Office (FCDO) suggests booking ahead, especially your first night, since "you are at your most vulnerable when you first arrive in a foreign country", and leaving an itinerary
+      with someone at home, agreeing how often you will be in touch. After that, the rest of the trip can be as loose as you like.
+  - h: The real choices for a first trip
+    table:
+      head:
+      - Way to go
+      - Who runs it
+      - How solo rooms work
+      - Cost (as last listed)
+      rows:
+      - - Independent trip
+        - You
+        - You book your own single room, or a bed in a hostel
+        - Up to you
+      - - Learning trip
+        - Road Scholar (US-based, trips worldwide)
+        - Most trips offer roommate matching with someone of your gender; if no match is found, you get the room alone at no extra cost. Nearly all trips also offer a single room.
+        - Not listed on the solo page; each trip's Dates & Prices page shows single-room availability
+      - - Small-group tour
+        - Overseas Adventure Travel (US)
+        - The company says 92% of its 25,000 single spaces are free of a single supplement; land groups are no more than 16 travelers
+        - Not listed on the solo page
+      - - Guided walking holiday
+        - HF Holidays (UK)
+        - Solo Walking Holidays where every guest has booked alone and has an ensuite room with no supplement in classic rooms; on other holidays, members pay no supplement for Classic rooms at its 16 UK country houses and
+          non-members pay £10 (about $13) a night
+        - From £809 (about $1,060) per person for 6 nights in the Brecon Beacons, non-members (Dec 2026 and Apr to Sep 2027 listing)
+    after: The companies give their own figures for how many people come alone. Road Scholar says nearly 1 in 4 of its participants go solo, Overseas Adventure Travel says 50% of its travelers come on their own, and HF Holidays
+      says over 40% of guests on most holidays are solo (its FAQ says around 30%).
+  - h: The single supplement, explained
+    p:
+    - Hotels and ships price rooms for two people, so one person in a room meant for two often pays extra. Road Scholar says the extra cost for its single rooms "is simply to cover the full cost of the room", because hotels
+      and ships price on double occupancy.
+    - The operators above offer three ways around it. You can share with a matched roommate (Road Scholar), book a departure with free single space (Overseas Adventure Travel), or join a holiday where every room is a single
+      at no extra charge (HF Holidays' solo departures). Policies vary by trip, room type and season, so check the booking page for the exact date you want.
+  - h: Before you go, side by side
+    table:
+      head:
+      - Step
+      - UK (GOV.UK and MoneyHelper)
+      - US (State Department and Medicare)
+      rows:
+      - - Check the destination
+        - Foreign travel advice covers 226 countries and territories, each with its own page
+        - The State Department's travel advisories run in four levels, from "exercise normal precautions" to "do not travel" (as National Geographic explains them)
+      - - Get alerts
+        - Email alerts for any country on GOV.UK
+        - STEP, a free service that emails you updates from the local US embassy or consulate and helps it contact you in an emergency
+      - - Insurance
+        - Buy it as soon as you book and tell the insurer about any medical condition. MoneyHelper suggests medical cover of at least £1 million in Europe and £2 million elsewhere, and says over-65s might need specialist insurance.
+          A GHIC is "not a substitute for travel insurance".
+        - Medicare "usually doesn't cover health care while you're traveling outside the U.S." Medigap policies may cover emergency care abroad, and Medicare suggests travel medical insurance for more cover.
+      - - Someone at home
+        - Leave an itinerary and agree how often you will be in contact; keep a backup of key details and share it
+        - Family or friends in the US can use your STEP details to try to reach you with urgent news
+    after: The FCDO in London answers calls 24 hours a day on 020 7008 5000. The State Department's other planning pages would not open when we checked on 29 November 2026, so they are not summarized here.
+  - h: Staying safe on your own
+    list:
+    - Book your first night in advance and arrange your airport transfer before you arrive.
+    - Use only official, licensed taxis. On trains, sit in busy carriages, and avoid poorly lit areas when walking alone at night.
+    - Do not leave your room key where your room number shows. Lock the door and use the spy hole or chain before opening it.
+    - Carry little cash and wear little jewelry, and make sure you can still get money if your main card fails.
+    - Do not leave drinks unattended or accept them from strangers, an FCDO point aimed at women travelers that applies to everyone.
+    - The FCDO's own line is that "being safe is more important than being polite". Contact the local police if you fear for your safety.
+  faq:
+  - q: Is it safe to travel alone for the first time?
+    a: The UK FCDO's advice for solo travelers is to check the country's travel advice, book your first night, arrange your airport transfer, use licensed taxis and leave your itinerary with someone at home. Read the advice
+      for your destination before you book.
+  - q: What is a single supplement?
+    a: It is the extra charge for one person in a room priced for two. Road Scholar says its single-room cost covers the full cost of the room, because hotels and ships price on double occupancy.
+  - q: How do I avoid the single supplement?
+    a: Road Scholar offers roommate matching and gives you the room alone at no extra cost if no match is found. Overseas Adventure Travel says most of its single spaces are free, and HF Holidays runs solo walking holidays
+      with no supplement in classic rooms.
+  - q: Do I need travel insurance for a solo trip?
+    a: GOV.UK says to buy it as soon as you book and to tell your insurer about any medical conditions. For Americans, Medicare says it usually does not cover health care outside the US and suggests travel medical insurance.
+  - q: What is STEP and should I sign up?
+    a: The Smart Traveler Enrollment Program is a free State Department service that emails you updates from the local US embassy or consulate. It also helps the embassy contact you in an emergency.
+  sources:
+  - label: 'GOV.UK: solo and independent travel'
+    url: https://gov.uk/guidance/solo-and-independent-travel
+    checked: '2026-11-29'
+  - label: 'GOV.UK: foreign travel checklist'
+    url: https://www.gov.uk/guidance/foreign-travel-checklist
+    checked: '2026-11-29'
+  - label: 'GOV.UK: foreign travel advice'
+    url: https://www.gov.uk/foreign-travel-advice
+    checked: '2026-11-29'
+  - label: 'GOV.UK: advice for women travelling abroad'
+    url: https://gov.uk/guidance/advice-for-women-travelling-abroad
+    checked: '2026-11-29'
+  - label: 'US State Department: Smart Traveler Enrollment Program'
+    url: https://travel.state.gov/content/travel/en/international-travel/before-you-go/step.html
+    checked: '2026-11-29'
+  - label: 'Medicare: travel outside the U.S.'
+    url: https://www.medicare.gov/coverage/travel-outside-the-u.s.
+    checked: '2026-11-29'
+  - label: 'MoneyHelper: what is travel insurance?'
+    url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/what-is-travel-insurance
+    checked: '2026-11-29'
+  - label: 'National Geographic: the U.S. travel advisory system, explained'
+    url: https://www.nationalgeographic.com/travel/article/travel-advisories-state-department-safety
+    checked: '2026-11-29'
+  - label: 'Road Scholar: solo travelers'
+    url: https://www.roadscholar.org/practical-information/solo-travelers/
+    checked: '2026-11-29'
+  - label: 'Overseas Adventure Travel: leader in solo travel'
+    url: https://oattravel.com/ways-to-save/leader-in-solo-travel
+    checked: '2026-11-29'
+  - label: 'HF Holidays: solo walking holidays'
+    url: https://www.hfholidays.co.uk/solo-travellers
+    checked: '2026-11-29'
+  - label: 'HF Holidays: breaks for solo travellers (single supplement policy)'
+    url: https://www.hfholidays.co.uk/holidays/solo-travellers
+    checked: '2026-11-29'
   kit:
   - name: Travel adaptor
     why: one plug for most countries
@@ -8134,8 +8296,13 @@
     why: keeps your phone charged for maps and tickets
     url: https://www.amazon.co.uk/s?k=portable+power+bank
   - name: Book on solo travel
-    why: ideas and practical tips for travelling on your own
+    why: ideas and practical tips for traveling on your own
     url: https://www.amazon.co.uk/s?k=solo+travel+book
+  related:
+  - stay-in-a-hostel
+  - go-on-a-road-scholar-trip
+  - interrail-pass-trip
+  - walk-the-camino-to-santiago
 - id: walk-a-national-trail
   hub: long-distance-walks
   picks: walking-boots
@@ -31224,19 +31391,171 @@
   regions:
   - us
   collection: military
-  why: Rucking means covering ground on foot with a weighted rucksack, and GORUCK, a private company, sells places on team events built around it, from city rucks to its GORUCK Challenge. The company says
-    the Challenge is led by its Cadre, whom it describes as decorated combat veterans of Special Operations, and that every finisher earns a patch.
+  why: Rucking means covering ground on foot with a weighted rucksack, and GORUCK, a private company, sells places on team events built around it, from city rucks to its GORUCK Challenge. The company says its roots are in
+    the Special Forces, that each Challenge is led by its Cadre, and that finishers are handed a patch that will never be for sale.
   start:
-  - Browse the events listing on the GORUCK site and pick a short ruck near you as a first event.
-  - Check the event page for the distance and the weight you are expected to carry.
-  - Walk regularly with a loaded rucksack, starting light and adding weight over several weeks.
+  - Browse the GORUCK challenge and city ruck listings and pick a short ruck or a Light near you as a first event.
+  - Check the event page for the distance, the time, the packing list and the weight you are expected to carry.
+  - Walk regularly with a loaded rucksack, starting light and adding weight or distance, not both, over several weeks.
   links:
-  - label: GORUCK events listing (official company site)
-    url: https://www.goruck.com/collections/events
+  - label: GORUCK challenge events listing (official company site)
+    url: https://www.goruck.com/collections/challenge-events
     region: us
-    checked: '2026-10-08'
-  safety: Carrying weight for hours strains the back, shoulders and feet, so build the load slowly in training and say so early if you are in trouble.
+    checked: '2026-11-29'
+  - label: GORUCK City Ruck events listing (official company site)
+    url: https://goruck.com/collections/city-ruck-events
+    region: us
+    checked: '2026-11-29'
+  - label: GORUCK FAQ, if you cannot attend your event
+    url: https://faq.goruck.com/hc/en-us/articles/360047088492-Can-t-attend-your-event
+    region: any
+    checked: '2026-11-29'
+  safety: Carrying weight for hours strains the back, shoulders and feet, so build the load slowly in training, as the US military's own foot-marching advice says, and tell the Cadre early if you are in trouble; in an emergency
+    call 911 (999 in the UK).
   kit_early: true
+  inspire:
+  - kind: read
+    person: Christine Van Dusen, Atlanta
+    line: Finished a GORUCK Light in Atlanta and then an overnight Tough from Kennesaw to Marietta, which included climbing one flight of stairs 38 times, and wrote about both for Atlanta Magazine.
+    title: No finish line. No sleep. Everything you wanted to know about the GORUCK Challenge
+    outlet: Atlanta Magazine
+    url: https://www.atlantamagazine.com/health/what-is-goruck-a-helpful-faq-for-the-over-the-top-fitness-challenge/
+    checked: '2026-11-29'
+  seo_title: 'GORUCK Light, Tough and Heavy: what each event involves'
+  description: What a GORUCK event really involves, with Light, Basic, Tough and Heavy compared by hours, miles and finish rate, plus how to train and what to pack.
+  detail:
+  - h: What a GORUCK event is like
+    p:
+    - GORUCK began as a backpack maker, and it says its events started in 2010 as "the proving grounds" for its gear before the focus moved to the people carrying it. The company's line for every Challenge is "Always a Team
+      Event, Never a Race." There is no finish line to sprint for; a class stays together from start to finish under its Cadre, the event leader, and GORUCK says you will "really get to know the other participants as you become
+      a team."
+    - Atlanta Magazine's Christine Van Dusen, who finished a Light and then a Tough, described what that means in practice. Participants did not know the start point until shortly before it began. She wrote that a Tough often
+      opens with a two-hour "Welcome Party" of bear crawls, lunges, planks and push-ups, though her team skipped it and started walking. Then came hours of walking under weight, with the team also carrying shared loads such
+      as team weights, flags on poles, water jerry cans and sandbags. There was no dinner and no sleep, putting a pack down earned punishment burpees, and when one man wanted to quit 20 minutes in, the team did not let him.
+    - GORUCK puts it more simply on its challenge listing. You "will stay with your class from start to finish," and "if the weight gets too heavy, your team is there to help." At the end the Cadre hands you "a cold beer and
+      a patch that will never be for sale."
+  - h: The GORUCK event levels compared
+    table:
+      head:
+      - Event
+      - Duration
+      - Distance
+      - Ruck weight
+      - Share who finish
+      - Cost (as last listed)
+      rows:
+      - - Light
+        - 2 to 3 hours
+        - 3+ miles (5+ km)
+        - Not stated on the current page
+        - 100%
+        - Not listed as a level price
+      - - Basic
+        - 5+ hours
+        - 7 to 10 miles (11 to 16 km)
+        - Not given as a figure on the current page
+        - 100%
+        - $55 (about £42) for one December 2026 Basic
+      - - Tough
+        - 10 to 12 hours
+        - 15 to 20 miles (24 to 32 km)
+        - Not given as a figure on the current page
+        - 94%
+        - $125 (about £95) for one 2027 Double Tough
+      - - Heavy
+        - 24+ hours
+        - 40+ miles (64+ km)
+        - 20/30 lb (9/14 kg) requirement
+        - 50%
+        - $150 (about £115) for one 2027 24-hour event
+      - - Star Course 12 Miler
+        - 5-hour cut-off
+        - At least 12 miles (19 km)
+        - 10 lb (4.5 kg) under 150 lb body weight, 20 lb (9 kg) over
+        - Not stated
+        - $59 (about £45) (2023 listing)
+      - - City ruck
+        - Varies by event
+        - 5K to 12 miles (19 km) in current listings
+        - Not stated on the listings
+        - Not stated
+        - Free to $55 (about £42)
+    after: Durations, distances, finish rates and the Heavy weight are from GORUCK's challenge listing in November 2026. GORUCK does not give one price per level, so the cost column shows real events on that listing. The Star
+      Course is self-navigated in teams of two to five with no Cadre leading, and was last listed in 2023. Older listings used the names differently (a 2020 Light ran 4 to 5 hours and 7 to 10 miles, close to today's Basic),
+      so always read the event page itself.
+  - h: The honest hard parts
+    list:
+    - The weight rarely comes off. GORUCK lists a 20/30 lb (9/14 kg) requirement for the Heavy, before water and food, and Atlanta Magazine's account says Cadre often did not let people take their packs off.
+    - The hours are the real test. GORUCK lists the Tough at 10 to 12 hours, Atlanta Magazine describes it as an overnight event, and GORUCK's own figures say one in two people finishes a Heavy.
+    - You will carry more than your own pack. Team weights, flags, sandbags and water jerry cans move around the class.
+    - Money is not easy to get back. GORUCK's FAQ says refunds need at least 30 days' notice, registrations cannot be transferred to another person or event, and some events are non-refundable.
+    - GORUCK's pages that we opened do not say what happens if you stop partway, so read your event page and ask before you book.
+  - h: What you need
+    p:
+    - Each event has its own packing list, so treat these as examples. A GORUCK Light listing from 2020 asked for a rucksack, a ruck plate matched to your body weight, a 3-liter hydration bladder, a 1-liter bottle, reflective
+      ruck bands, a first aid kit, work gloves, photo ID and $20 (about £15) in cash. A 2023 Star Course listing added a smartphone and at least one external battery per team. Atlanta Magazine's account adds a headlamp for
+      the overnight events and gels and other easy-to-digest snacks, because there may be no proper meal.
+  - h: How to build up
+    p:
+    - The US military's public health page on foot marching gives a plain rule for loaded walking. Increase distance and load on separate days, by about 10% each time, keep the pace at or under 4 mph (6.4 km/h), space loaded
+      marches at least a week apart, and allow two to six months to build to your longest distance and heaviest load. It warns that more than four marches a month may be too many.
+    - The same page advises adjusting the sternum, shoulder and hip straps, since a well-set hip belt can carry about 30% of the load, wearing synthetic socks with liners rather than cotton, and covering or taping hot spots
+      before they become blisters. A city ruck or a Light is a sensible first step before you commit to an overnight Tough.
+  - h: Outside the US
+    p:
+    - GORUCK runs UK and EU websites, but neither its UK nor its EU events pages listed any Challenge or city ruck outside the US when we checked in November 2026. The company has run events abroad before, including an 80
+      km (about 50-mile) ruck in Normandy, France, on 1 June 2024. If you are in the UK, keep an eye on the listings or look at our military-themed walks such as the Paras 10.
+  faq:
+  - q: What is a GORUCK event?
+    a: A team endurance event in which a group walks long distances with weighted rucksacks under a GORUCK Cadre, often with extra team loads and exercises. GORUCK calls every Challenge "Always a Team Event, Never a Race,"
+      and finishers earn a patch.
+  - q: How long is a GORUCK Tough?
+    a: GORUCK lists the Tough at 10 to 12 hours and 15 to 20 miles (24 to 32 km), and says 94% of people finish.
+  - q: How much weight do you carry in a GORUCK Light?
+    a: GORUCK's current page does not give a weight for the Light. A 2020 Light listing asked for a 10 lb (4.5 kg) plate if you weigh under 150 lb (68 kg) and 20 lb (9 kg) if you weigh more; check your own event page.
+  - q: What is the difference between GORUCK Tough and Heavy?
+    a: The Tough runs 10 to 12 hours over 15 to 20 miles, and the Heavy runs 24+ hours over 40+ miles (64+ km). GORUCK says 94% finish a Tough and 50% finish a Heavy.
+  - q: Are there GORUCK events in the UK?
+    a: None were listed on GORUCK's UK or EU events pages when we checked in November 2026. GORUCK has held events in Europe before, including an 80 km (about 50-mile) ruck in Normandy in 2024.
+  - q: Can I get a refund on a GORUCK event?
+    a: GORUCK's FAQ says you need to give at least 30 days' notice, and events marked non-refundable cannot be refunded. Registrations cannot be transferred, though store credit is offered.
+  sources:
+  - label: GORUCK, challenge events listing (levels, hours, miles, finish rates, prices)
+    url: https://www.goruck.com/collections/challenge-events
+    checked: '2026-11-29'
+  - label: GORUCK, The GORUCK Challenge (history)
+    url: https://www.goruck.com/pages/the-goruck-challenge
+    checked: '2026-11-29'
+  - label: GORUCK, City Ruck events listing
+    url: https://goruck.com/collections/city-ruck-events
+    checked: '2026-11-29'
+  - label: GORUCK registration, Light Challenge Cincinnati (2020 listing, packing list)
+    url: https://registration.goruck.com/event/light-challenge-cincinnati-oh-11142020-1400-15882
+    checked: '2026-11-29'
+  - label: GORUCK registration, Star Course 12 Miler Denver (2023 listing)
+    url: https://registration.goruck.com/event/star-course--12-miler-denver-co-08262023-0600-18051
+    checked: '2026-11-29'
+  - label: GORUCK FAQ, Can't attend your event
+    url: https://faq.goruck.com/hc/en-us/articles/360047088492-Can-t-attend-your-event
+    checked: '2026-11-29'
+  - label: GORUCK EU, City Rucks
+    url: https://www.goruck.eu/pages/city-rucks
+    checked: '2026-11-29'
+  - label: GORUCK UK store, city rucks listing
+    url: https://www.goruck.com/en-gb/collections/challenge-events/city-rucks
+    checked: '2026-11-29'
+  - label: GORUCK blog, 50 Miler (80K) Ruck Normandy, what to bring and what to wear
+    url: https://www.goruck.com/blogs/news-stories/50-miler-80k-ruck-normandy-what-to-bring-and-what-to-wear
+    checked: '2026-11-29'
+  - label: GORUCK registration, 80KM Ruck Normandy (1 June 2024)
+    url: https://registration.goruck.com/event/80km-ruck-normandy
+    checked: '2026-11-29'
+  - label: US military public health, Foot Marching and Load-Carriage Injuries
+    url: https://ph.health.mil/topics/discond/ptsaip/Pages/Foot-Marching.aspx
+    checked: '2026-11-29'
+  - label: Atlanta Magazine, No finish line. No sleep. Everything you wanted to know about the GORUCK Challenge
+    url: https://www.atlantamagazine.com/health/what-is-goruck-a-helpful-faq-for-the-over-the-top-fitness-challenge/
+    checked: '2026-11-29'
   kit:
   - name: Rucking weight plate
     why: for training with a steady load
@@ -31247,6 +31566,11 @@
   - name: Walking socks
     why: cushioned socks for long rucks
     url: https://www.amazon.co.uk/s?k=cushioned+walking+socks
+  related:
+  - paras-10
+  - bataan-memorial-death-march
+  - murph-challenge
+  - army-ten-miler
 - id: murph-challenge
   title: Complete the Murph Challenge
   category: move
@@ -32030,22 +32354,230 @@
   effort: moderate
   cost: low
   time: afternoon
-  setting: indoors
+  setting: either
   company: others
   regions:
   - uk
-  why: A velodrome's banked wooden track looks like a wall from the bottom, and riding round it on a fixed wheel bike is unlike any cycling you can do on the road. Lee Valley VeloPark in London's Queen
-    Elizabeth Olympic Park runs coached taster sessions on its 250m track, with a bike, helmet and gloves included.
+  - us
+  why: A velodrome's banked wooden track looks like a wall from the bottom, and riding round it on a fixed wheel bike is unlike any cycling you can do on the road. Lee Valley VeloPark in London's Queen Elizabeth Olympic Park
+    runs coached taster sessions on its 250m track, with a bike, helmet and gloves included, and tracks from Manchester to Glasgow and from Los Angeles to Indianapolis run their own beginner sessions.
   start:
-  - Read the Velodrome Taster details on the Lee Valley VeloPark page, including the height and weight requirements.
-  - Book a taster session and arrive at reception in good time, as latecomers cannot ride.
-  - Wear a top that covers your shoulders, and bring cycling shoes if you have them or trainers if not.
+  - Pick a track from the table below and read its taster page, including the minimum age and height and what it supplies.
+  - Book a taster session and arrive in good time, as some venues will not let latecomers ride.
+  - Wear a close-fitting top that covers your shoulders, and bring cycling shoes if you have them or trainers if not.
   links:
-  - label: Lee Valley VeloPark cycling experiences, including the Velodrome Taster (operated by Better)
-    url: https://www.better.org.uk/leisure-centre/lee-valley/velopark/cycling-experiences
+  - label: Lee Valley VeloPark Velodrome Taster (operated by Better)
+    url: https://www.better.org.uk/leisure-centre/lee-valley/velopark/taster
     region: uk
-    checked: '2026-10-08'
-  safety: A fixed wheel bike cannot freewheel, so listen closely to the coach and keep pedalling on the banking.
+    checked: '2026-11-29'
+  - label: National Cycling Centre Manchester, Velodrome Experience
+    url: https://www.nationalcyclingcentre.com/experiences
+    region: uk
+    checked: '2026-11-29'
+  - label: Derby Arena, new riders and accreditation pathway
+    url: https://www.derbyarena.co.uk/cycling/accreditation/
+    region: uk
+    checked: '2026-11-29'
+  - label: Newport Live, beginners track cycling at the Geraint Thomas National Velodrome of Wales
+    url: https://www.newportlive.co.uk/en/sports-wellbeing/cycling/track-cycling/beginners-track-cycling/
+    region: uk
+    checked: '2026-11-29'
+  - label: Glasgow Life, Sir Chris Hoy Velodrome accreditation
+    url: https://www.glasgowlife.org.uk/sport/venues/glasgow-international-arena/glasgow-international-arena-facilities/sir-chris-hoy-velodrome/velodrome-accreditation
+    region: uk
+    checked: '2026-11-29'
+  - label: VELO Sports Center, Carson, getting started
+    url: https://www.dignityhealthsportspark.com/getting-startedregistration
+    region: us
+    checked: '2026-11-29'
+  - label: Valley Preferred Cycling Center, Try the Track
+    url: https://thevelodrome.com/pages/try-the-track
+    region: us
+    checked: '2026-11-29'
+  - label: Major Taylor Velodrome, Indianapolis, Track 101
+    url: https://indycycloplex.com/shop/track-101-1-wzlyw-t64ke-xk4mx-3b9hl-8hnp7
+    region: us
+    checked: '2026-11-29'
+  - label: Marymoor Velodrome, Redmond, adult track classes
+    url: https://velodrome.org/product-category/adult-class/
+    region: us
+    checked: '2026-11-29'
+  safety: A fixed wheel bike cannot freewheel and has no brakes, so listen closely to the coach, keep pedaling on the banking and do exactly what you are told; in an emergency call 911 (999 in the UK).
+  inspire:
+  - kind: read
+    person: Graham Truelove, UK
+    line: Represented the Royal Navy and trained with Britain's Olympic canoeing squad, then took up track cycling, rides at Derby Arena two or three times a week and covered 163 laps (40.8 km) there in one hour, the longest
+      distance in his age group.
+    title: Veteran track cyclist Graham champions Derby Arena
+    outlet: Derby City Council
+    url: https://www.derby.gov.uk/news/2023/april/veteran-track-cyclist-graham-champions-derby-arena
+    checked: '2026-11-29'
+  - kind: read
+    person: Carole Scott, Scotland
+    line: Returned to cycling in 2002 because she "fancied a shot of track racing," and in 2019 won the Masters World points and scratch titles in Manchester.
+    title: 'Meet Masters Champion Carole Scott: Ain''t No Stopping Her Now'
+    outlet: British Cycling
+    url: https://www.britishcycling.org.uk/search/article/20191108-Meet-Masters-Champion-Carole-Scott--Ain-t-No-Stopping-Her-Now-0
+    checked: '2026-11-29'
+  seo_title: 'Velodrome taster sessions: track cycling for beginners'
+  description: Velodrome taster sessions in the UK and US compared by length, age rules, kit and cost, plus what a track bike is like and how to go from taster to racing.
+  detail:
+  - h: What a first track session is like
+    p:
+    - A track bike has one fixed gear, no brakes and no freewheel, so the pedals turn whenever the wheels do. Glasgow Life calls them "fixies" and says a first taster covers clipping in, getting on and off safely, stopping
+      by holding the railing, and controlling the bike around the track. Derby Arena's first stage adds starting and stopping safely and controlling your pace; Manchester's 90-minute Velodrome Experience starts with a briefing
+      and ends with a timed flying lap.
+    - Newport Live describes its track as steeply banked and wooden, and every taster is coached. National Cycling Centre coach Peter Deary, asked by British Cycling whether riding with no brakes is safe, said, "Yes, as long
+      as you listen to the coach and do exactly as they tell you." Manchester asks that you can ride a bike unaided and have enough fitness to ride for an hour.
+    - Some US tracks are outdoors. Major Taylor Velodrome's Track 101 includes an outdoor riding session and its page warns that bad weather may change the schedule or postpone the class, and Trexlertown and Marymoor list
+      classes only between April and September.
+  - h: Beginner track sessions compared
+    table:
+      head:
+      - Where
+      - Format
+      - Age and height rules
+      - What is supplied
+      - Cost (as last listed)
+      rows:
+      - - Lee Valley VeloPark, London
+        - 60-minute coached Velodrome Taster
+        - 12+, at least 4 ft 9 in (145 cm); bike hire not for riders over 109 kg (17 st 2 lb)
+        - Bike, helmet, gloves, Look Keo cleats
+        - £46 (about $60)
+      - - National Cycling Centre, Manchester
+        - 90-minute coached Velodrome Experience with a timed flying lap
+        - 12+, at least 4 ft 9 in (145 cm)
+        - Bike, helmet, cleated shoes
+        - £50 (about $66)
+      - - Derby Arena
+        - 1-hour Stage 1 taster, the first of four accreditation stages
+        - Not stated on the page
+        - Bike and helmet
+        - £21 (about $28)
+      - - Geraint Thomas National Velodrome of Wales, Newport
+        - 1-hour Adult Track Intro Stage 1 with a British Cycling qualified coach
+        - 14+, must be able to ride a bike
+        - Not stated on the page
+        - Not listed (book through Newport Live)
+      - - Sir Chris Hoy Velodrome, Glasgow
+        - 1-hour Accreditation 1 taster
+        - Adults 16+ (juniors 8 to 15), track bikes need at least 4 ft 9 in (1.45 m)
+        - Shoes, bike hire, helmet with bike hire
+        - Not listed
+      - - VELO Sports Center, Carson, California
+        - Two-day Introductory Series, 2.5 hours each day, which certifies you to ride sessions
+        - 16+ to ride the track
+        - LOOK track bike if needed; helmet required
+        - $270 (about £206); a $25 (about £19) weekday Sample Session does not certify you
+      - - Valley Preferred Cycling Center, Trexlertown, Pennsylvania
+        - Try the Track, Part One 2.5 hours, optional Part Two 2 hours (2026 dates April to September)
+        - Kids and adults of all ages; no minimum stated
+        - Track bike from a 150+ fleet; bring your own helmet
+        - Not listed on the Try the Track page; 2026 adult classes list a $20 (about £15) entry fee
+      - - Major Taylor Velodrome, Indianapolis
+        - 3-hour Track 101 clinic on Saturdays, classroom and track
+        - Not stated on the page
+        - Bike rental ($10, about £8, a session)
+        - $50 (about £38)
+      - - Marymoor Velodrome, Redmond, Washington
+        - 4-hour Adult Track Class, April to August weekends (2025 listing); a free 1-hour Adult Try the Track is also listed
+        - Beginners and first-timers only
+        - Bike rental, one free beginner night race entry
+        - $40 (about £31)
+    after: Each row is from the venue's own page in November 2026; where a page left something out we say so rather than guess. Prices can change, so check before you book.
+  - h: From taster to accreditation and racing
+    p:
+    - Each UK track above has its own accreditation pathway, which you work through before most open sessions. British Cycling's guide recommends at least three or four tasters for novices before accreditation, and describes
+      Manchester's as a skills trail followed by an induction that is "like a driving test," with the focus on safety, not speed. Once accredited, riders aged 15 and over can join two-hour public SQT (structured quality training)
+      sessions.
+    - The stages are much alike from track to track. Lee Valley's four stages run from Developing Your Track Riding (120 minutes) to Initial Accreditation (90 minutes, assessed), Advanced Track Skills and a final assessed
+      Accreditation, at £26 (about $34) a session plus hire. Passing Stage 2 opens drop-in sessions, and passing Stage 4 opens the full program and the venue's track leagues, which are races. Derby charges £21 (about $28)
+      for Stages 1 and 2 and £41.60 (about $54) for Stages 3 and 4, or £150 (about $197) for a five-hour Fast Track day for riders with some experience. Glasgow asks you to pass the final two-hour session twice.
+    - US tracks call it certification. Major Taylor Velodrome says Track 101 is required before any racing, followed by at least three more hours on its Monday intermediate sessions. VELO Sports Center says that once certified
+      you may join any of its sessions. Marymoor's class fee includes a free beginner night race entry, and Trexlertown's page lists an optional USA Cycling membership and race license at a discount, from $20 (about £15) with
+      its code.
+    - Lee Valley says riders accredited at another UK indoor velodrome must still pass its Stages 3 and 4, so expect to repeat some steps if you move tracks.
+  - h: What to wear
+    list:
+    - A close-fitting cycling jersey or top with your shoulders covered. Glasgow Life suggests two thin layers, and Lee Valley requires covered shoulders.
+    - Cycling shorts or close-fitting sports shorts or leggings. Glasgow Life says loose clothing can get caught in the wheels or chain.
+    - Track mitts or cycling gloves. Lee Valley requires them, and British Cycling's guide recommends them.
+    - Cycling shoes if you have them. Lee Valley and Glasgow hire bikes use Look Keo cleats, and Lee Valley also allows trainers; Derby's first stage teaches toe clips and straps.
+    - Nothing in your pockets on the track, as Glasgow Life asks.
+    - A helmet. UK tracks lend one; Trexlertown asks you to bring your own, and Glasgow allows your own only if it meets safety standards and has no peak.
+  faq:
+  - q: How much is a velodrome taster session?
+    a: On the venue pages in November 2026, Derby Arena's first stage was £21 (about $28), Lee Valley's Velodrome Taster £46 (about $60) and Manchester's Velodrome Experience £50 (about $66). In the US, Major Taylor Velodrome's
+      Track 101 was $50 (about £38) and VELO Sports Center's two-day Introductory Series $270 (about £206).
+  - q: Do track bikes have brakes?
+    a: No. A track bike has one fixed gear, no brakes and no freewheel, and Glasgow Life says its first taster teaches you to stop safely using the railing.
+  - q: What is the minimum age for a velodrome taster?
+    a: Lee Valley and Manchester take riders from 12, Newport's adult intro is for 14 and over, Glasgow's adult sessions are for 16 and over, and VELO Sports Center in Carson asks riders on the track to be 16 or older. Several
+      UK tracks also need you to be at least 4 ft 9 in (145 cm) tall to hire a bike.
+  - q: What do I wear for track cycling for the first time?
+    a: A close-fitting top that covers your shoulders, cycling or close-fitting sports shorts, and gloves or track mitts. Bring cycling shoes if you have them; some tracks lend shoes and Lee Valley also allows trainers.
+  - q: How do I get accredited to ride a velodrome?
+    a: Book the track's stage 1 taster, then work through its stages, usually four in the UK, until you pass the final assessed session. In the US, tracks such as Major Taylor Velodrome and VELO Sports Center run a beginner
+      certification class instead.
+  - q: Is track cycling hard for beginners?
+    a: Manchester asks that you can ride a bike unaided and have enough fitness to ride for an hour. Glasgow Life's first taster starts with clipping in, getting on and off and stopping safely before you work on controlling
+      the bike around the track.
+  sources:
+  - label: Lee Valley VeloPark (Better), Velodrome Taster
+    url: https://www.better.org.uk/leisure-centre/lee-valley/velopark/taster
+    checked: '2026-11-29'
+  - label: Lee Valley VeloPark (Better), track cycling accreditation
+    url: https://www.better.org.uk/leisure-centre/lee-valley/velopark/track-cycling/accreditation
+    checked: '2026-11-29'
+  - label: National Cycling Centre, Experiences
+    url: https://www.nationalcyclingcentre.com/experiences
+    checked: '2026-11-29'
+  - label: Derby Arena, New riders and accreditation pathway
+    url: https://www.derbyarena.co.uk/cycling/accreditation/
+    checked: '2026-11-29'
+  - label: Newport Live, Beginners track cycling
+    url: https://www.newportlive.co.uk/en/sports-wellbeing/cycling/track-cycling/beginners-track-cycling/
+    checked: '2026-11-29'
+  - label: Newport Live, Track cycling
+    url: https://www.newportlive.co.uk/en/sports-wellbeing/cycling/track-cycling/
+    checked: '2026-11-29'
+  - label: Glasgow Life, Velodrome Accreditation
+    url: https://www.glasgowlife.org.uk/sport/venues/glasgow-international-arena/glasgow-international-arena-facilities/sir-chris-hoy-velodrome/velodrome-accreditation
+    checked: '2026-11-29'
+  - label: Glasgow Life, Velodrome FAQs
+    url: https://www.glasgowlife.org.uk/sport/venues/emirates-arena/emirates-arena-facilities/sir-chris-hoy-velodrome/velodrome-faqs/
+    checked: '2026-11-29'
+  - label: Glasgow Life, Velodrome Sessions
+    url: https://www.glasgowlife.org.uk/sport/venues/emirates-arena/emirates-arena-facilities/sir-chris-hoy-velodrome/velodrome-sessions
+    checked: '2026-11-29'
+  - label: British Cycling, Getting started with track cycling
+    url: https://www.britishcycling.org.uk/knowledge/article/izn20150827-Track-Get-into--Track-Cycling-0
+    checked: '2026-11-29'
+  - label: VELO Sports Center, Getting started and registration
+    url: https://www.dignityhealthsportspark.com/getting-startedregistration
+    checked: '2026-11-29'
+  - label: Valley Preferred Cycling Center, Try the Track
+    url: https://thevelodrome.com/pages/try-the-track
+    checked: '2026-11-29'
+  - label: Valley Preferred Cycling Center, 2026 Adult Velodrome Classes
+    url: https://thevelodrome.com/pages/adult-programs
+    checked: '2026-11-29'
+  - label: Indy Cycloplex, Major Taylor Velodrome track programs
+    url: https://indycycloplex.com/track
+    checked: '2026-11-29'
+  - label: Indy Cycloplex, Track 101
+    url: https://indycycloplex.com/shop/track-101-1-wzlyw-t64ke-xk4mx-3b9hl-8hnp7
+    checked: '2026-11-29'
+  - label: Marymoor Velodrome Association, Adult Classes
+    url: https://velodrome.org/product-category/adult-class/
+    checked: '2026-11-29'
+  - label: Derby City Council, Veteran track cyclist Graham champions Derby Arena
+    url: https://www.derby.gov.uk/news/2023/april/veteran-track-cyclist-graham-champions-derby-arena
+    checked: '2026-11-29'
+  - label: 'British Cycling, Meet Masters Champion Carole Scott: Ain''t No Stopping Her Now'
+    url: https://www.britishcycling.org.uk/search/article/20191108-Meet-Masters-Champion-Carole-Scott--Ain-t-No-Stopping-Her-Now-0
+    checked: '2026-11-29'
   kit:
   - name: Cycling gloves
     why: for grip on the bars
@@ -32056,6 +32588,11 @@
   - name: Book on track cycling
     why: the history and tactics of track racing
     url: https://www.amazon.co.uk/s?k=track+cycling+book
+  related:
+  - try-indoor-cycling
+  - join-a-cycling-club
+  - ride-a-sportive
+  - ride-a-century
 - id: play-walking-rugby
   title: Play walking rugby
   category: move
@@ -35009,18 +35546,190 @@
   season: July to October
   regions:
   - us
-  places: [OR]
-  why: This trail of about 40 miles circles Mount Hood through west-side Cascade forest and alpine meadows, past waterfalls and wide views. Most of it was built by the Civilian Conservation Corps in the 1930s.
+  places:
+  - OR
+  why: This trail of about 40 miles circles Mount Hood through west-side Cascade forest and alpine meadows, past waterfalls and wide views. Most of it was built by the Civilian Conservation Corps in the 1930s. Its river fords,
+    deep canyons and late snow make it a serious multi-day walk.
   start:
-  - Read the Forest Service's Timberline Trail page and check its alerts for fires and closures.
-  - Walk one stretch as a day hike first, then plan the full loop over several days.
-  - Pick up a free, self-issued wilderness permit at the trailhead, and check whether your trailhead charges a day-use fee.
+  - Read the Forest Service's Timberline Trail page and check its alerts for fires, closures and washouts.
+  - Walk one stretch as a day hike first, such as Timberline Lodge to Zigzag Canyon, then plan the full loop over several days.
+  - Fill in the free, self-issued wilderness permit at a trailhead that has a permit portal, and carry a Northwest Forest Pass or day pass where the trailhead charges a fee.
   links:
-  - label: Mt. Hood National Forest, Timberline Trail #600
+  - label: Mt. Hood National Forest, Timberline Trail
     url: https://www.fs.usda.gov/r06/mthood/recreation/trails/timberline-trail-600
     region: us
-    checked: '2026-10-30'
-  safety: The trail is not fully maintained and its river fords (the Forest Service names the Newton, Coe, Muddy Fork, Sandy and White Rivers) can be dangerous, so check conditions and cross early in the day.
+    checked: '2026-11-29'
+  - label: Forest Service, Pacific Northwest recreation passes
+    url: https://www.fs.usda.gov/r06/passes
+    region: us
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Cloud Cap Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/cloud-cap-trailhead
+    region: us
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Ramona Falls Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/ramona-falls-trailhead
+    region: us
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Top Spur Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/top-spur-trailhead
+    region: us
+    checked: '2026-11-29'
+  - label: 'Washington Trails Association: Timberline Lodge to Ramona Falls'
+    url: https://www.wta.org/go-outside/hikes/timberline-trail-timberline-lodge-to-ramona-falls/
+    region: us
+    checked: '2026-11-29'
+  - label: 'Washington Trails Association: Ramona Falls to Elk Cove'
+    url: https://www.wta.org/go-hiking/hikes/timberline-trail-ramona-falls-to-elk-cove
+    region: us
+    checked: '2026-11-29'
+  safety: The river fords are the main danger, so cross early in the day when flows are lower and turn back if a crossing does not feel safe; carry a map and the skill to use it on poorly marked stretches and snowfields, and
+    call 911 (the US equivalent of 999) in an emergency.
+  inspire:
+  - kind: read
+    person: Joe Riedl, US
+    line: Walked the full loop with his sister and his girlfriend the summer it reopened, and wrote about losing the trail near mile 18, a night of heavy rain without a tent, and slippery snowfields in fog.
+    title: We Hiked the Reopened Timberline Trail That Circumnavigates Mount Hood. It's a Beast.
+    outlet: Willamette Week
+    url: https://www.wweek.com/outdoors/2017/09/19/we-hiked-the-reopened-timberline-trail-that-circumnavigates-mount-hood-its-a-beast/
+    checked: '2026-11-29'
+  seo_title: 'Timberline Trail hike: permits, stages and river fords'
+  description: How to hike the Timberline Trail around Mount Hood, with the loop in stages, trailheads, permits and passes, river fords, snow and how many days to allow.
+  detail:
+  - h: What it's like
+    p:
+    - The Forest Service describes the Timberline Trail as a loop of about 40 miles running "at or near tree line" around Mount Hood, built mainly by the Civilian Conservation Corps in the 1930s. Its trail guide gives 41.5
+      miles (66.8 km) for the full round-the-mountain route including the Pacific Crest Trail, between 3,480 and 7,320 feet (1,061 to 2,231 m).
+    - The climbing comes from the canyons. Wikipedia's summary puts the elevation change at about 9,000 feet (2,700 m), mostly at canyon crossings, with the high point at Lamberson Spur, about 7,300 feet (2,225 m), and 11
+      miles (18 km) shared with the Pacific Crest Trail. Wikipedia says most people take three to five days; Willamette Week's writer put it at four or five.
+  - h: The loop in stages
+    table:
+      head:
+      - Stage (clockwise from Timberline Lodge)
+      - Distance
+      - On the way
+      - Source
+      rows:
+      - - Timberline Lodge to the Ramona Falls junction
+        - 9.8 miles (15.8 km), 2,024 feet (617 m) of climbing
+        - Zigzag Canyon, Paradise Park, the Sandy River ford
+        - Washington Trails Association
+      - - Ramona Falls to Elk Cove
+        - 10.1 miles (16.3 km), 3,736 feet (1,139 m) of climbing
+        - Muddy Fork ford, Top Spur junction, McNeil Point, Elk Cove
+        - Washington Trails Association
+      - - Top Spur junction to Cloud Cap
+        - 11.3 miles (18.2 km)
+        - Lad, Coe and Eliot crossings; camps at McNeil Point, Cairn Basin and Elk Cove
+        - Forest Service
+      - - Cloud Cap to Newton Creek
+        - About 5.9 miles (9.5 km)
+        - Newton Creek ford; snowfields early in the season
+        - Forest Service
+      - - Newton Creek to the Pacific Crest Trail
+        - 5.6 miles (9 km)
+        - Clark Creek and White River, neither bridged; ski lifts
+        - Forest Service
+      - - Pacific Crest Trail junction to Timberline Lodge
+        - About 1 mile (1.6 km)
+        - The trail ends at a PCT junction one mile east of the lodge
+        - Forest Service
+    after: The two sources measure differently, and the second and third rows overlap between Top Spur and Elk Cove, so the rows do not add up to an exact total. Oregon Hikers' field guide would not open for us, so it is not
+      used here.
+  - h: Trailheads, permits and fees
+    table:
+      head:
+      - Trailhead
+      - Getting there
+      - Pass or fee (as last listed)
+      - Worth knowing
+      rows:
+      - - Timberline Lodge
+        - The lodge on the south side of the mountain
+        - Parking free, first come, first served (lodge page); Sno-Park permit needed November 1 to April 30
+        - The lot by the main lodge is for hotel guests, and the lodge page does not cover overnight parking, so ask before leaving a car for several nights
+      - - Cloud Cap
+        - From Hood River on OR 35, Cooper Spur Road, then about 9.5 miles on Forest Road 3512; narrow and unpaved, high-clearance or four-wheel drive strongly recommended
+        - Annual Northwest Forest Pass accepted
+        - Road usually snowed out until late June or July; potable water; small lot fills on weekends
+      - - Ramona Falls
+        - US 26 to Zigzag, Lolo Pass Road (FR 18), then FR 1825; rough road, high clearance recommended
+        - $5 (about £3.80) a day or $30 (about £23) a year, May 1 to October 31
+        - Room for more than 50 cars; no potable water; no footbridge over the Sandy River
+      - - Top Spur
+        - Lolo Pass Road, then FR 1825, 1828 and 1828-118
+        - $5 (about £3.80) a day or $30 (about £23) a year, May 1 to October 31
+        - Room for about 10 cars; toilet in season; no potable water
+    after: Wilderness permits are free and self-issued at trailheads with a permit portal (not every trailhead has one), and the trail page says they are required May 15 to October 15 (the Ramona Falls page says May 1 to October
+      31). Groups are limited to 12, counting stock. The Forest Service passes page lists the Annual Northwest Forest Pass at $30 and a National Forest Day Pass at $5, sold on Recreation.gov, at Forest Service offices and
+      at local stores. All checked 29 November 2026.
+  - h: The honest hard parts
+    p:
+    - The Forest Service's trail guide says "Most hikers find the fast moving river fords to be the most challenging part of the trail." It names the Newton, Eliot, Coe, Muddy Fork, Sandy and White Rivers, typically no more
+      than knee deep but fast. Clark Creek and White River have no bridges, mornings are generally safer, and the Muddy Fork changes with rain, temperature and snowpack. The Washington Trails Association calls the Sandy "one
+      of the most difficult fords".
+    - The trail is "not fully maintained", in the Forest Service's words. Its page notes a washout about 2 miles north of Ramona Falls and heavy blowdown between Muddy Fork and Yocum Ridge, and suggests bypassing that stretch
+      on the Pacific Crest Trail from Ramona Falls to Top Spur. Its older trail guide also carries a notice that wind damage closed the trail in 2021, so read the current alerts before you go.
+    - The Eliot crossing has its own history. The Forest Service says a 2006 debris flow washed out that section and blocked the loop, and in 2016 it approved rebuilding about 1.5 miles of trail across Eliot Branch, about
+      a mile north of the old crossing. Willamette Week reported that the loop reopened in the summer of 2017, and that the trail "still lacks sufficient markers".
+  - h: When to go and how to build up
+    p:
+    - The Forest Service gives the season as July through October, and the road to Cloud Cap is usually snowed out until late June or July. Snowfields can linger early in the season, especially between Cloud Cap and Newton
+      Creek.
+    - A good way in is a day on one stage, such as Timberline Lodge to Zigzag Canyon or the Ramona Falls loop, then the full circuit over three to five nights. Plan camps around the rules. Camping is banned in meadows, inside
+      the tree islands of Elk Cove and Elk Meadows, and within 500 feet of Ramona Falls. Campfires are also banned within 500 feet of Ramona Falls and McNeil Point, and in Paradise Park. Treat all water before drinking.
+  faq:
+  - q: Do you need a permit for the Timberline Trail?
+    a: Yes, but it is free. The Forest Service requires a self-issued wilderness permit from May 15 to October 15, filled in at trailheads that have a permit portal, and some trailheads charge a $5 day fee or take a $30 annual
+      Northwest Forest Pass.
+  - q: How long is the Timberline Trail?
+    a: The Forest Service calls it a loop of about 40 miles, and its trail guide gives 41.5 miles including the Pacific Crest Trail sections. Wikipedia gives 40.7 miles (65.5 km).
+  - q: How many days does the Timberline Trail take?
+    a: Wikipedia says three to five days, and Willamette Week's writer said most hikers spend four or five. A few fast hikers do it in one or two days.
+  - q: When is the Timberline Trail snow free?
+    a: The Forest Service gives the season as July through October. Snowfields can remain early in the season, and the Cloud Cap road is usually snowed out until late June or July.
+  - q: Is the Eliot Branch crossing open?
+    a: The Forest Service approved a rebuilt crossing about a mile north of the 2006 washout and lists the project as completed, and Willamette Week reported the loop reopened in 2017. Check the trail page's alerts for current
+      conditions before you go.
+  - q: What is the hardest part of the Timberline Trail?
+    a: The Forest Service says most hikers find the fast river fords hardest, with the Sandy, Muddy Fork and White River among them. Cross early in the day, when flows are lower.
+  sources:
+  - label: Mt. Hood National Forest, Timberline Trail
+    url: https://www.fs.usda.gov/r06/mthood/recreation/trails/timberline-trail-600
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Timberline Trail
+    url: https://www.fs.usda.gov/media/234596
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Timberline Trail Eliot Branch Reconstruction
+    url: https://www.fs.usda.gov/r06/mthood/projects/47696
+    checked: '2026-11-29'
+  - label: Forest Service, Pacific Northwest Region recreation passes
+    url: https://www.fs.usda.gov/r06/passes
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Cloud Cap Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/cloud-cap-trailhead
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Ramona Falls Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/ramona-falls-trailhead
+    checked: '2026-11-29'
+  - label: Mt. Hood National Forest, Top Spur Trailhead
+    url: https://www.fs.usda.gov/r06/mthood/recreation/top-spur-trailhead
+    checked: '2026-11-29'
+  - label: Timberline Lodge, parking
+    url: https://timberlinelodge.com/plan-your-trip/parking-ev-charging/
+    checked: '2026-11-29'
+  - label: 'Washington Trails Association: Timberline Lodge to Ramona Falls'
+    url: https://www.wta.org/go-outside/hikes/timberline-trail-timberline-lodge-to-ramona-falls/
+    checked: '2026-11-29'
+  - label: 'Washington Trails Association: Ramona Falls to Elk Cove'
+    url: https://www.wta.org/go-hiking/hikes/timberline-trail-ramona-falls-to-elk-cove
+    checked: '2026-11-29'
+  - label: Wikipedia, Timberline Trail
+    url: https://en.wikipedia.org/wiki/Timberline_Trail
+    checked: '2026-11-29'
+  - label: Willamette Week, We Hiked the Reopened Timberline Trail That Circumnavigates Mount Hood
+    url: https://www.wweek.com/outdoors/2017/09/19/we-hiked-the-reopened-timberline-trail-that-circumnavigates-mount-hood-its-a-beast/
+    checked: '2026-11-29'
   kit:
   - name: Trekking poles
     why: they take some of the load off your knees on long descents
@@ -35034,6 +35743,11 @@
   - name: Small camping stove
     why: for hot food and drinks; check what fuel it takes and where you may use it
     url: https://www.amazon.co.uk/s?k=camping+stove+lightweight
+  related:
+  - climb-mount-st-helens
+  - walk-oregon-coast-trail
+  - hike-pacific-crest-trail-section
+  - appalachian-trail-section
 - id: walk-hadrians-wall-path
   hub: long-distance-walks
   picks: walking-boots
@@ -165652,3 +166366,1313 @@
   - take-singing-lessons
   - learn-the-cajon
   - learn-to-dj
+- id: learn-henna-art
+  title: Learn henna art
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Henna, or mehndi, is drawn onto skin from a small cone of plant paste, and the craft has three parts you can learn separately, mixing the paste, rolling the cone and controlling the line. Real henna leaves a brown,
+    orange-brown or reddish-brown stain, the US Food and Drug Administration says, so a jet-black "henna" is a warning sign, not a style.
+  start:
+  - Take a short beginners' class that teaches paste-making and cone-rolling as well as drawing, such as a WEA course in the UK or a studio class in the US.
+  - Practice lines, dots, vines and paisleys on paper before you move on to skin.
+  - Use only plain henna you know the contents of, and never "black henna".
+  links:
+  - label: 'WEA: Practical mehndi application (Leicester)'
+    url: https://wea.org.uk/courses/arts-crafts/arts/17-january-art-practical-practical-mehndi-application
+    region: uk
+    checked: '2026-11-29'
+  - label: 'NHS: Hair dye reactions (includes black henna tattoos)'
+    url: https://www.nhs.uk/conditions/hair-dye-reactions/
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Kenzi Henna: henna classes in Brooklyn and on Zoom'
+    url: https://lisa-butterworth.squarespace.com/classes
+    region: us
+    checked: '2026-11-29'
+  - label: 'US FDA: Temporary tattoos, henna/mehndi and "black henna" fact sheet'
+    url: https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'Henna art classes for beginners: mehndi in the UK and US'
+  description: How to learn henna (mehndi) body art, from mixing paste and rolling cones to first designs, with UK and US classes and the black henna warning.
+  safety: The NHS says black henna paste contains high levels of PPD, which can raise the risk of an allergic reaction the next time you use anything containing PPD, including hair dye, so use only plain henna and never "black
+    henna"; for a severe reaction call 999 or 911.
+  detail:
+  - h: What a beginner learns
+    p:
+    - 'Classes usually split the craft into its parts. The Smithsonian Associates'' four-hour workshop in Washington, DC, covered the history of henna, making paste from scratch, rolling a cone, the science of getting a well-defined
+      stain, and designs built from traditional motifs. Kenzi Henna in Brooklyn sells the same steps as separate half-hour classes: paste-making, cones, basic drawing, then Indian, Moroccan or mandala designs.'
+    - The WEA's 11-session course in Leicester covers preparing paste, application, traditional and modern designs, and mehndi's cultural meaning and its use at special occasions. It is described as suitable for beginners
+      and enthusiasts.
+    - The FDA notes that henna is approved in the US only as a hair dye, not for direct application to the skin as in mehndi, and that it has received reports of skin injuries from products sold as henna. Other colors, such
+      as "black" or "blue" henna, need added ingredients; the one used to blacken it is often a coal-tar hair dye containing p-phenylenediamine (PPD), which by US law is not allowed in cosmetics meant for the skin.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - WEA, Wesley Hall Community Centre, Leicester
+        - Practical mehndi application, 11 sessions, beginners and enthusiasts
+        - Not listed; the WEA says most of its courses are government funded
+      - - Charlton House, London
+        - Two-hour Ottoman henna workshop with Maryam Saleemi; designs on paper, then a henna design painted by the tutor (past listing)
+        - £25 (about $33), including entry, a hot drink and cake
+      - - Kenzi Henna, Brooklyn, New York, or on Zoom
+        - Half-hour classes in paste-making, cones, drawing and styles; 90-minute private class
+        - $50 a class with materials (about £38); $250 private (about £191)
+      - - Smithsonian Associates, Washington, DC
+        - The ancient art of henna tattoos, one four-hour studio workshop, all levels (2023 listing)
+        - $65 members, $75 non-members (about £50 and £57)
+    after: Public libraries also run henna sessions; the San Francisco Public Library one we checked offered the history of henna and a design for each guest by the artist, with no hands-on lesson mentioned, so read a listing
+      before you book.
+  faq:
+  - q: What color should real henna be?
+    a: The FDA says henna typically gives a brown, orange-brown or reddish-brown tint. Black or blue colors need added ingredients.
+  - q: Is black henna safe?
+    a: The NHS says black henna paste contains high levels of PPD, which can raise the risk of an allergic reaction to hair dye and other products containing PPD later. The FDA says PPD is not allowed by law in US cosmetics
+      applied to the skin.
+  - q: Do I need to be good at drawing to learn henna?
+    a: Classes start with basics. Kenzi Henna's drawing class teaches how to hold the cone and basic technique before any style class, and the Smithsonian workshop was open to all levels.
+  - q: Can I learn henna online?
+    a: Yes. Kenzi Henna teaches its half-hour and private classes on Zoom as well as in its Brooklyn studio.
+  sources:
+  - label: US FDA, Temporary tattoos, henna/mehndi, and "black henna" fact sheet
+    url: https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet
+    checked: '2026-11-29'
+  - label: NHS, Hair dye reactions
+    url: https://www.nhs.uk/conditions/hair-dye-reactions/
+    checked: '2026-11-29'
+  - label: WEA, Art practical, practical mehndi application
+    url: https://wea.org.uk/courses/arts-crafts/arts/17-january-art-practical-practical-mehndi-application
+    checked: '2026-11-29'
+  - label: Visit Greenwich, Ottoman henna workshop with Maryam Saleemi
+    url: https://www.visitgreenwich.org.uk/whats-on/ottoman-henna-workshop-with-maryam-saleemi-p1965531
+    checked: '2026-11-29'
+  - label: Kenzi Henna, Henna classes in Brooklyn
+    url: https://lisa-butterworth.squarespace.com/classes
+    checked: '2026-11-29'
+  - label: Smithsonian Associates, The ancient art of henna tattoos (in person)
+    url: https://smithsonianassociates.org/ticketing/programs/henna-tattoos
+    checked: '2026-11-29'
+  - label: San Francisco Public Library, Workshop, henna with Renda Dabit
+    url: https://sfpl.org/events/2026/04/22/workshop-henna-renda-dabit
+    checked: '2026-11-29'
+  kit:
+  - name: Empty henna cones or cellophane sheets
+    why: for rolling and filling your own applicator cones
+    url: https://www.amazon.co.uk/s?k=empty+henna+cones+cellophane
+  - name: Henna design practice book
+    why: patterns to copy on paper before you work on skin
+    url: https://www.amazon.co.uk/s?k=henna+mehndi+design+book
+  related:
+  - learn-calligraphy
+  - learn-beaded-jewellery
+  - go-to-a-life-drawing-class
+  - learn-japanese-calligraphy
+- id: learn-pine-needle-basketry
+  title: Make a pine needle basket
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A pine needle basket is built as a spiral, bundling needles into a coil and stitching each round to the last, so the pattern of the stitches winds round the basket inside and out. Classes start you on a small basket,
+    in some cases from a birch bark or agate base, and some teach a threadless version stitched with the needles alone.
+  start:
+  - Book a one-day beginners' class; most supply the needles and binding, so you only bring small scissors and, at some classes, a thimble.
+  - Decide whether you want to try raffia-stitched or threadless coiling, since some classes teach one and not the other.
+  - Afterwards, gather and dry your own needles; some classes cover gathering, storing and dyeing them.
+  links:
+  - label: 'Basketmakers'' Association: Pine needle baskets with Ruby Taylor, Oxford (November 2024 listing)'
+    url: https://basketmakersassociation.org.uk/whats-on/pine-needle-baskets-with-ruby-taylor
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Driftless Folk School: Pine Needle and Sweetgrass Basketry (Wisconsin)'
+    url: https://www.driftlessfolkschool.org/classes/pine-needle-and-sweetgrass-basketry-november-2026
+    region: us
+    checked: '2026-11-29'
+  - label: 'Morton Arboretum: Threadless Pine Needle Basket Weaving (Illinois)'
+    url: https://mortonarb.org/explore/activities/adult-programs/threadless-pine-needle-basket-weaving/
+    region: us
+    checked: '2026-11-29'
+  - label: 'Chicago Botanic Garden: Threaded Pine Needle Basketry Workshop'
+    url: https://www.chicagobotanic.org/learning/adult-classes/botanical-arts/threaded-pine-needle-basketry-workshop
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'Pine needle basket classes: how coiling works'
+  description: How a coiled pine needle basket is made, threaded and threadless methods, what to bring and where to find one-day classes in the UK and US.
+  detail:
+  - h: How a pine needle basket comes together
+    p:
+    - North House Folk School in Minnesota describes starting a coiled basket on a birch bark or agate base and using a variation of the spiral stitch, which makes a spiral pattern inside and out. Its classes use red pine
+      needles, which it notes are much shorter than the long-needled pines common in the southern US, and the course, last held in October 2022, also covered gathering, storing and dyeing the needles and working in found natural
+      objects.
+    - There are two main ways to hold the coil together. The Chicago Botanic Garden's threaded workshop uses raffia as the binding thread, while the Morton Arboretum's threadless class shapes the basket "using only pine needles",
+      from starting the base to building the walls and closing the basket. The Driftless Folk School class in Wisconsin mixes pine needles with sweetgrass and lets you add black walnut hull, pine cone and beads.
+    - This is a slow, close-up craft; the Morton Arboretum calls its class "a hands-on, meditative class", and Driftless asks you to bring reading glasses if you need them.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Oxfordshire Basketmakers with Ruby Taylor, Old Marston, Oxford
+        - One day, small coiled pine needle baskets, any level
+        - £86 (about $113) plus £10 (about $13) materials (November 2024 listing)
+      - - Clitterhouse Farm, London (via the Basketmakers' Association)
+        - Two-hour session weaving a pine needle coaster
+        - Not listed (February 2025 listing)
+      - - Driftless Folk School, Gays Mills, Wisconsin
+        - One day, 27 November 2026; pine needle and sweetgrass coiled basket; beginners and intermediate, 12 and up; lunch included
+        - $90 to $140 sliding scale (about £69 to £107), plus $25 (about £19) materials
+      - - Morton Arboretum, Illinois
+        - One day, threadless method; all supplies provided; 16 and up, or 10 and up with an adult
+        - $150, members $130 (about £115 or £99) (May 2026 listing)
+      - - Chicago Botanic Garden, Illinois
+        - One day, raffia-stitched or threadless; all supplies provided; all levels
+        - $164 or $205 (about £125 or £156); the page does not say which is the member price (May and July 2026 listings)
+    after: UK pine needle classes are occasional; the Basketmakers' Association's What's on listings are the place to watch for the next one.
+  faq:
+  - q: What do I need for a pine needle basket class?
+    a: Usually just small scissors. Driftless Folk School also asks for a thimble, and North House lists needle-nosed pliers as optional.
+  - q: What is a threadless pine needle basket?
+    a: One shaped using only pine needles, with no raffia or thread binding, as the Morton Arboretum describes its class.
+  - q: Which pine needles are used for baskets?
+    a: Classes use whatever grows locally. North House in Minnesota uses red pine needles, which it says are much shorter than the long-needled pines of the South.
+  - q: Do I need basket weaving experience?
+    a: No. North House says no previous basket weaving experience is necessary, and the Chicago Botanic Garden and Morton Arboretum welcome all levels.
+  sources:
+  - label: North House Folk School, Pine Needle Basketry
+    url: https://www.northhouse.org/courses/pine-needle-basketry1
+    checked: '2026-11-29'
+  - label: Chicago Botanic Garden, Threaded Pine Needle Basketry Workshop
+    url: https://www.chicagobotanic.org/learning/adult-classes/botanical-arts/threaded-pine-needle-basketry-workshop
+    checked: '2026-11-29'
+  - label: Chicago Botanic Garden, Threadless Pine Needle Basketry Workshop
+    url: https://www.chicagobotanic.org/learning/adult-classes/botanical-arts/threadless-pine-needle-basketry-workshop
+    checked: '2026-11-29'
+  - label: Morton Arboretum, Threadless Pine Needle Basket Weaving
+    url: https://mortonarb.org/explore/activities/adult-programs/threadless-pine-needle-basket-weaving/
+    checked: '2026-11-29'
+  - label: Driftless Folk School, Pine Needle and Sweetgrass Basketry, November 2026
+    url: https://www.driftlessfolkschool.org/classes/pine-needle-and-sweetgrass-basketry-november-2026
+    checked: '2026-11-29'
+  - label: Basketmakers' Association, Pine needle baskets with Ruby Taylor
+    url: https://basketmakersassociation.org.uk/whats-on/pine-needle-baskets-with-ruby-taylor
+    checked: '2026-11-29'
+  - label: Basketmakers' Association, Weaving with pine needles, make a coaster
+    url: https://basketmakersassociation.org.uk/whats-on/weaving-with-pine-needles-make-a-coaster
+    checked: '2026-11-29'
+  kit:
+  - name: Raffia
+    why: the binding thread for stitching each coil to the last
+    url: https://www.amazon.co.uk/s?k=natural+raffia
+  - name: Small embroidery scissors
+    why: for trimming raffia and needle ends
+    url: https://www.amazon.co.uk/s?k=small+embroidery+scissors
+  - name: Thimble
+    why: for pushing the needle through tight coils
+    url: https://www.amazon.co.uk/s?k=leather+thimble
+  related:
+  - join-a-basketmaking-group
+  - weave-a-willow-basket
+  - learn-a-heritage-craft
+- id: learn-repousse-and-chasing
+  title: Learn repoussé and chasing
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Repoussé and chasing turn a flat sheet of metal into raised and recessed relief, tapped out with hammers and small steel punches while the sheet sits in a bed of pitch. West Dean College describes it as metal "formed
+    and embossed using small steel tools, whilst held in pine pitch", and the beginners' courses we found start you in copper, on a plaque, brooch, pendant or small bowl.
+  start:
+  - Book a short beginners' course in copper; City Lit, West Dean College and US art centers such as Main Line Art Center run them.
+  - Bring a few simple designs to transfer onto the metal; West Dean asks for simple line drawings and City Lit for two or three design ideas.
+  - Wear an apron and closed-toe shoes, and tie back long hair, as West Dean asks.
+  links:
+  - label: 'City Lit: Repoussé for jewellers (London)'
+    url: https://www.citylit.ac.uk/courses/repousse-for-jewellers
+    region: uk
+    checked: '2026-11-29'
+  - label: 'West Dean College: Chasing and repoussé in copper, introduction with Bryony Knox (West Sussex)'
+    url: https://westdean.ac.uk/short-courses/slw35725-introduction-to-chasing-and-repousse-in-copper
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Main Line Art Center: Metalworking, an introduction to chasing and repoussé (Pennsylvania)'
+    url: https://mainlineart.org/?p=22374
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'Repoussé and chasing classes for beginners: UK and US'
+  description: What repoussé and chasing involve, what a beginners' course in copper teaches and costs, and where to take one in the UK and the US.
+  safety: You are working with hammers, sharp steel punches and warm pitch, so wear closed-toe shoes and an apron and follow the tutor's guidance on heating and removing pitch.
+  detail:
+  - h: What you actually do
+    p:
+    - Main Line Art Center describes chasing and repoussé as an ancient way of forming metal, making raised and recessed designs in sheet metal with hammers and steel punches. West Dean adds doming punches for building up
+      volume.
+    - West Dean's introduction covers lining, repoussé, matting and planishing. Students make a chased plaque or brooch about 4 inches (10 cm) square and a small chased copper bowl, and grind, file, polish and harden one to
+      three of their own chasing tools. The course also shows how pitch works, how to get it off the metal and how to set up a pitch bowl to carry on at home.
+    - City Lit's three-day course covers preparing pitch and setting the metal in it, using punches, chasing tools and hammers, adapting tools, surface texture and finishing. It says it suits complete beginners as well as
+      jewelry students, and that most tools and copper sheet are supplied; anyone working in silver brings their own sheet, about 1 mm thick.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Repoussé for jewellers, three days, 5 to 7 April 2027, 10:30 to 16:30; suitable for complete beginners
+        - £259 full, £207 senior, £168 concession (about $339, $271, $220)
+      - - West Dean College, West Sussex
+        - Introduction to chasing and repoussé in copper with Bryony Knox, residential or non-residential; copper, a spun bowl, tool steel and lunch included
+        - Not listed on the course page
+      - - West Dean College, West Sussex
+        - Two-hour taster in copper embossing and repoussé on thin foil with hand styluses
+        - £45 (about $59)
+      - - Main Line Art Center, Pennsylvania
+        - Eight Monday afternoon sessions, 26 October to 14 December 2026, all levels; ornament or pendant, then a pin or hair clip
+        - $358.75 members, $410 non-members, plus $30 supplies (about £274, £313 and £23)
+      - - Touchstone Center for Crafts, Farmington, Pennsylvania
+        - Three-day beginner-intermediate workshop with Maria Camera-Smith (4 to 6 September 2026 listing)
+        - $100 to $150 materials and studio fee listed; tuition not shown on the page we opened
+    after: The West Dean taster uses thin foil and styluses rather than pitch and punches, so it is a first look rather than the full technique. In Edinburgh, Bryony Knox also lists a beginners' weekend at her Leith studio;
+      the price is not shown on the booking page.
+  faq:
+  - q: Is repoussé the same as metal embossing?
+    a: They are related. West Dean's two-hour taster embosses thin copper foil with hand styluses, while its full introduction and City Lit's course use pitch, steel punches and hammers on copper sheet.
+  - q: Do I need jewelry experience to learn repoussé?
+    a: No. City Lit says its course suits complete beginners, and Main Line Art Center's class is open to all levels.
+  - q: What metal do beginners use for repoussé?
+    a: Copper sheet, which City Lit and West Dean supply. Both allow silver; City Lit asks you to bring your own sheet, and West Dean lets you bring it or buy it from the college shop.
+  - q: Can I do repoussé at home after a course?
+    a: West Dean's introduction shows you how to set up a pitch bowl to carry on at home, and you keep the chasing tools you make.
+  sources:
+  - label: West Dean College, Chasing and repoussé in copper, introduction with Bryony Knox
+    url: https://westdean.ac.uk/short-courses/slw35725-introduction-to-chasing-and-repousse-in-copper
+    checked: '2026-11-29'
+  - label: West Dean College, Introduction to copper embossing and repoussé, taster session with Ruth Wheeler
+    url: https://www.westdean.ac.uk/short-courses/stm41567-introduction-to-copper-embossing-and-repousse-taster-session
+    checked: '2026-11-29'
+  - label: City Lit, Repoussé for jewellers
+    url: https://www.citylit.ac.uk/courses/repousse-for-jewellers
+    checked: '2026-11-29'
+  - label: Main Line Art Center, Metalworking, an introduction to chasing and repoussé
+    url: https://mainlineart.org/?p=22374
+    checked: '2026-11-29'
+  - label: Touchstone Center for Crafts on Active.com, Chasing and repoussé, finding relief with Maria Camera-Smith (2026)
+    url: https://www.active.com/farmington-pa/arts-and-crafts/camp/chasing-and-repouss-finding-relief-w-maria-camera-smith-2026
+    checked: '2026-11-29'
+  - label: Bryony Knox on Cademy, Chasing and repoussé weekend
+    url: https://cademy.co.uk/bryony-knox/chasing-repousse-weekend
+    checked: '2026-11-29'
+  kit:
+  - name: Chasing and repoussé punch set
+    why: steel punches for lining, doming and texturing the metal
+    url: https://www.amazon.co.uk/s?k=chasing+repousse+punch+set
+  - name: Chasing hammer
+    why: the light, broad-faced hammer used to strike the punches
+    url: https://www.amazon.co.uk/s?k=chasing+hammer
+  - name: Copper sheet 0.9mm
+    why: practice metal of the thickness West Dean supplies
+    url: https://www.amazon.co.uk/s?k=copper+sheet+0.9mm
+  related:
+  - make-silver-jewellery
+  - learn-enamelling
+  - try-blacksmithing
+  - learn-jewellery-wax-carving
+- id: learn-the-alphorn
+  title: Learn the alphorn
+  category: think
+  kind: skill
+  effort: moderate
+  cost: high
+  time: months
+  setting: outdoors
+  company: either
+  regions:
+  - us
+  - world
+  collection: arts
+  why: The alphorn is a wooden horn about 12 feet (3.6 m) long with no valves or keys, so every note comes from your lips and breath, and you learn to find them by ear. The Leavenworth Alphorn Association in Washington State
+    calls it a really good beginner instrument because the core skill is simply buzzing into the mouthpiece, and players gather from across North America and Switzerland to play it outdoors together.
+  start:
+  - Try one before you buy; the Leavenworth Alphorn Association has run free Beginner's Circles, and Alphorn-Center in Germany rents horns by the month.
+  - Learn to buzz your lips into the mouthpiece and find three or four natural notes, which Alphorn-Center says is enough to start.
+  - Join a gathering such as the Northwest Alphorn Workshop in Leavenworth, Washington, or a beginners' holiday course in Switzerland, and play with others.
+  links:
+  - label: 'Leavenworth Chamber of Commerce: International Alphorn Festival and NW Alphorn Workshop (Washington)'
+    url: https://leavenworth.org/event/leavenworth-international-alphorn-festival-2026/2026-05-23/
+    region: us
+    checked: '2026-11-29'
+  - label: 'Alphorn-Center: learning the alphorn, method books and monthly rental (Germany)'
+    url: https://www.alphorn-center.de/en/learn-alphorn.html
+    region: any
+    checked: '2026-11-29'
+  - label: 'Graubünden: alphorn holiday course for beginners at Walserhuus Sertig (Davos)'
+    url: https://www.graubuenden.ch/en/events/alphorn-holiday-course-for-beginners
+    region: any
+    checked: '2026-11-29'
+  - label: 'Thomann UK: Matterhörnli alphorn in F (to buy)'
+    url: https://www.thomann.co.uk/thomann_matterhoernli_nut_wood_in_f.htm
+    region: uk
+    checked: '2026-11-29'
+  seo_title: 'How to learn the alphorn: courses, clubs and rental'
+  description: How the alphorn works, where to learn it in North America and Switzerland, how to rent or buy one, and what courses and horns cost as last listed.
+  detail:
+  - h: What you are actually playing
+    p:
+    - Thomann UK lists its Matterhörnli alphorn in F at 363 cm (about 12 feet) long, in three pieces, weighing 2.2 kg (about 5 lb), with a wooden mouthpiece.
+    - With no valves, the notes come from changing airflow and lip tension, the Leavenworth Echo explained, so players must recognize them by ear. Alphorn-Center says the horn has about 10 to 12 natural tones, enough for melodies
+      built mainly on the major triad, and that playing trains the lips and breathing muscles; it adds that note reading is not needed at first.
+    - Brass players have a head start. The Leavenworth association told the Echo that no musical experience is needed but a brass background helps, and one 2024 workshop participant, Brandi Jones, came to it as a French horn
+      player.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Leavenworth Alphorn Association, Washington (US)
+        - Beginner's Circle for all ages, with basics, alpine lore and a demonstration by experienced players (2024 listing)
+        - Free; reservation required
+      - - NW Alphorn Workshop, Leavenworth, Washington (US)
+        - Four days around Memorial Day with all levels, a Beginners' Circle, professional instructors, limited rental horns and an alphorn market
+        - Not listed; private lessons cost extra
+      - - Walserhuus Sertig, Davos (Switzerland)
+        - Three-day holiday course for beginners, taught in German (18 to 20 May 2026 listing)
+        - Not listed
+      - - Alphorn-Center (Germany, by post)
+        - Monthly horn rental, with the rent deducted if you buy; beginner package of exercise book, easy pieces and two CDs
+        - €95 (about £81 or $106) a month to rent; €45 (about £38 or $50) for the package
+      - - Thomann UK (to buy)
+        - Three-piece Matterhörnli alphorn in F with mouthpiece
+        - £1,525 (about $1,998)
+    after: We found no alphorn club or course in the UK to list; from Britain the honest options are buying or renting a horn by post and traveling to a course or gathering.
+  faq:
+  - q: Is the alphorn hard to learn?
+    a: The Leavenworth Alphorn Association calls it a really good beginner instrument because the core skill is basic buzzing. Alphorn-Center says three or four notes are enough to start, though playing builds up the lips
+      and breathing muscles over time.
+  - q: Do you need to read music to play the alphorn?
+    a: Not at first, according to Alphorn-Center. Because there are no valves, players find the notes by ear and by lip tension.
+  - q: How much does an alphorn cost?
+    a: Thomann UK lists a three-piece alphorn in F at £1,525 (about $1,998). Alphorn-Center rents horns for €95 (about £81 or $106) a month and deducts the rent if you buy.
+  - q: What key is an alphorn in?
+    a: The horns on the pages we checked are in F; Thomann lists its alphorn in F, and Alphorn-Center sells a tuner set to F as the basic tuning.
+  sources:
+  - label: Leavenworth Chamber of Commerce, Leavenworth International Alphorn Festival
+    url: https://leavenworth.org/event/leavenworth-international-alphorn-festival-2026/2026-05-23/
+    checked: '2026-11-29'
+  - label: The Leavenworth Echo, Alphorn Beginner's Circle is a lesson in listening (2024)
+    url: https://leavenworthecho.com/stories/alphorn-beginners-circle-is-a-lesson-in-listening,75433
+    checked: '2026-11-29'
+  - label: The Leavenworth Echo, Alphorn enthusiasts unite for four days of music and camaraderie (2024)
+    url: https://leavenworthecho.com/stories/alphorn-enthusiasts-unite-for-four-days-of-music-and-camaraderie,83243
+    checked: '2026-11-29'
+  - label: Alphorn-Center, Learn alphorn
+    url: https://www.alphorn-center.de/en/learn-alphorn.html
+    checked: '2026-11-29'
+  - label: Graubünden, Alphorn holiday course for beginners
+    url: https://www.graubuenden.ch/en/events/alphorn-holiday-course-for-beginners
+    checked: '2026-11-29'
+  - label: Thomann UK, Matterhörnli Nut Wood in F
+    url: https://www.thomann.co.uk/thomann_matterhoernli_nut_wood_in_f.htm
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Brandi Jones, from the Lake Tahoe area, California
+    line: Went from discovering alphorns at a Utah festival to running a local alphorn group near Lake Tahoe and building horns from naturally shaped wood, the Leavenworth Echo reported.
+    title: Alphorn enthusiasts unite for four days of music and camaraderie
+    outlet: The Leavenworth Echo
+    url: https://leavenworthecho.com/stories/alphorn-enthusiasts-unite-for-four-days-of-music-and-camaraderie,83243
+    checked: '2026-11-29'
+  kit:
+  - name: Alphorn mouthpiece
+    why: the cup you buzz into; a spare or a different cup size
+    url: https://www.amazon.co.uk/s?k=alphorn+mouthpiece
+  - name: Clip-on chromatic tuner
+    why: for checking your natural notes against the horn's key
+    url: https://www.amazon.co.uk/s?k=chromatic+tuner
+  - name: Alphorn gig bag
+    why: for carrying the sections of the horn
+    url: https://www.amazon.co.uk/s?k=alphorn+bag
+  related:
+  - learn-the-french-horn
+  - join-a-brass-band
+  - learn-yodelling
+  - learn-the-trumpet
+- id: learn-the-bandoneon
+  title: Learn the bandoneon
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: The bandoneon is the square button box at the heart of a tango orchestra, a type of concertina invented by the German maker Heinrich Band that became a mainstay of tango bands in Argentina. British bandoneonist Julian
+    Rowlands told Songlines that its button layout is "completely illogical" and that the instrument "demands a certain commitment"; he says he ended up practising very heavily.
+  start:
+  - Learn what you are taking on; the scale patterns change between push and pull and from octave to octave, and the left hand's layout is completely different from the right's.
+  - Find a teacher; in-person bandoneon teachers are hard to find in the UK and US, so online video lessons are a practical way in.
+  - Once you can read a simple tune, look for a tango workshop or orchestra for musicians, such as the Tango Orchestra course at the Music Summer School in Devon or Tango for Musicians at Reed College in Portland, Oregon.
+  links:
+  - label: 'Lessonface: online bandoneon teachers'
+    url: https://www.lessonface.com/music-lessons/bandoneon
+    region: any
+    checked: '2026-11-29'
+  - label: 'Music Summer School and Festival: Tango Orchestra course (Devon)'
+    url: https://www.mssf.org.uk/events-courses/tango-orchestra/
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Tango for Musicians at Reed College: Community Orchestra (Portland, Oregon)'
+    url: https://www.reed.edu/tango/programs/community-orchestra.html
+    region: us
+    checked: '2026-11-29'
+  - label: 'Tango for Musicians at Reed College: tuition and expenses 2026'
+    url: https://www.reed.edu/tango/registration/tuition-and-expenses.html
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'How to learn the bandoneon: lessons and tango courses'
+  description: How the tango bandoneon works, why its buttons are hard to learn, and where to find online lessons and tango orchestra courses in the UK and US.
+  detail:
+  - h: Why the bandoneon is different
+    p:
+    - The Smithsonian's National Museum of American History describes the bandoneon as a type of concertina invented by Heinrich Band, which became a mainstay in tango bands after German and Italian immigrants arrived in Argentina,
+      and is now seen as a quasi-national instrument there. Its own example, made in 1870, measures 10 by 11.5 by 19 inches (25 by 29 by 48 cm).
+    - Julian Rowlands of the band Tango Siempre explained to Songlines that the bandoneon started out as a diatonic design similar to the Anglo concertina, and buttons were added in no clear order as its range grew. The scale
+      patterns shift from octave to octave and between push and pull, and the left hand is completely different from the right. Bouncing the instrument overblows the reeds to make the "chan-chan" of the tango marcato rhythm.
+    - If you play the accordion or concertina already, some of the bellows work will feel familiar, but the note layout will not. Rowlands came to the bandoneon after studying music at Southampton University and playing violin,
+      viola and piano.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Lessonface (online)
+        - One-to-one video lessons with bandoneon teachers who set their own rates; for beginners to advanced
+        - The page shows an average of about $20 to $30 (about £15 to £23) a lesson
+      - - Music Summer School and Festival, Devon
+        - Tango Orchestra course for piano, concertina, accordion, bandoneon, guitar, strings, woodwind and double bass; intermediate, good sight-reading needed
+        - Not listed (2026 listing, week two, August)
+      - - Ashburton Arts Centre, Devon
+        - Three-hour tango workshop for melody instruments with Argentine bandoneonist Orlando Dibelo
+        - £30 (about $39), or £25 or £20 pay what you can (2024 listing)
+      - - Tango for Musicians, Reed College, Portland, Oregon
+        - Week-long program, with campus housing 21 to 28 June 2026; the Community Orchestra is open to any level, no audition, all instruments welcome
+        - $800 early bird or $1,000 (about £611 or £763); campus room $350 (about £267)
+    after: One Italy-based bandoneon teacher's site says it does not offer regular online lessons to beginners and points them to free tutorials and in-person study, so ask any online teacher whether they take complete beginners.
+  faq:
+  - q: Is the bandoneon hard to learn?
+    a: It is known for it. Julian Rowlands told Songlines the button layout is "completely illogical", the patterns do not repeat in an easy way, and the instrument "demands a certain commitment".
+  - q: What is the difference between a bandoneon and an accordion?
+    a: The Smithsonian calls the bandoneon a type of concertina. Rowlands compares an Italian accordion to a precision machine and the bandoneon to "a cuckoo clock", and says the bandoneon's scale patterns change between push
+      and pull.
+  - q: Can I learn the bandoneon online?
+    a: Yes. Lessonface lists bandoneon teachers for beginners to advanced, but some teachers only offer online sessions to experienced players, so check before you book.
+  - q: Where can I play bandoneon in a tango orchestra?
+    a: Reed College's Tango for Musicians in Oregon runs a Community Orchestra open to any level, and the Music Summer School in Devon has run a Tango Orchestra course that lists the bandoneon among its instruments.
+  sources:
+  - label: Songlines, My instrument, Julian Rowlands and his Bandoneón
+    url: https://www.songlines.co.uk/features/my-instrument-julian-rowlands-and-his-bandoneon
+    checked: '2026-11-29'
+  - label: Smithsonian Music, Object of the day, Bandoneon
+    url: https://music.si.edu/object-day/bandoneon
+    checked: '2026-11-29'
+  - label: Tango for Musicians at Reed College, Tuition and expenses 2026
+    url: https://www.reed.edu/tango/registration/tuition-and-expenses.html
+    checked: '2026-11-29'
+  - label: Tango for Musicians at Reed College, Community Orchestra
+    url: https://www.reed.edu/tango/programs/community-orchestra.html
+    checked: '2026-11-29'
+  - label: Music Summer School and Festival, Tango Orchestra course
+    url: https://www.mssf.org.uk/events-courses/tango-orchestra/
+    checked: '2026-11-29'
+  - label: Ashburton Arts Centre, Tango Workshop for Musicians with Orlando Dibelo and Ruth Rozelaar
+    url: https://ashburtonarts.org.uk/events/tango-workshop-for-musicians-orlando-dibelo-ruth-rozelaar/
+    checked: '2026-11-29'
+  - label: Lessonface, Bandoneon lessons
+    url: https://www.lessonface.com/music-lessons/bandoneon
+    checked: '2026-11-29'
+  - label: Bandoneon Lessons Online (Italy-based teacher)
+    url: https://www.omarcaccia.com/bandoneon-lessons-online/
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Julian Rowlands, UK
+    line: Studied music at Southampton University and had played violin, viola and piano before taking up the bandoneon, and became a founder member of the band Tango Siempre.
+    title: 'My instrument: Julian Rowlands and his Bandoneón'
+    outlet: Songlines
+    url: https://www.songlines.co.uk/features/my-instrument-julian-rowlands-and-his-bandoneon
+    checked: '2026-11-29'
+  kit:
+  - name: Bandoneon or concertina method book
+    why: for button charts and first exercises between lessons
+    url: https://www.amazon.co.uk/s?k=bandoneon+method+book
+  - name: Clip-on metronome
+    why: for keeping a steady tango beat while you practice
+    url: https://www.amazon.co.uk/s?k=clip+on+metronome
+  - name: Music stand
+    why: to hold your music at eye level while both hands are on the instrument
+    url: https://www.amazon.co.uk/s?k=folding+music+stand
+  related:
+  - learn-the-concertina
+  - learn-the-accordion
+  - learn-argentine-tango
+  - learn-the-charango
+- id: learn-the-cuatro
+  title: Learn the cuatro
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - us
+  collection: arts
+  why: Two quite different instruments share the name. The Puerto Rican cuatro has 10 metal strings in five pairs and plays the lead lines in salsa, plena and country music, while the Venezuelan cuatro has four strings, tuned
+    A, D, F# and B, and is strummed in rhythms such as joropo. Puerto Rican cultural groups in Chicago and Philadelphia have run group classes, and free online courses cover the Venezuelan one.
+  start:
+  - Choose your cuatro; the Puerto Rican one is a 10-string lead instrument and the Venezuelan one a four-string strummed one, and the music, tuning and teachers are separate.
+  - For the Puerto Rican cuatro, look for a semester class at a Puerto Rican cultural organization; AMLA in Philadelphia lends a limited number of instruments to registered students.
+  - For the Venezuelan cuatro, work through TuCuatro's free beginners' course, learning to tune, play clean chords and one strumming pattern before your first song.
+  links:
+  - label: 'ACTIVE: Adult Cuatro Beginner listing under the Puerto Rican Arts Alliance, Chicago (January to March 2027)'
+    url: https://www.active.com/chicago-il/creative-art/classes/adult-cuatro-beginner-2027
+    region: us
+    checked: '2026-11-29'
+  - label: 'AMLA: Cuatro Project, Philadelphia'
+    url: https://www.amla.org/?p=789
+    region: us
+    checked: '2026-11-29'
+  - label: 'TuCuatro: where to begin learning the Venezuelan cuatro (free courses)'
+    url: https://tucuatro.com/where-to-begin-with-learning-how-to-play/
+    region: any
+    checked: '2026-11-29'
+  - label: 'TuCuatro: private online Venezuelan cuatro lessons'
+    url: https://tucuatro.com/plus/private-cuatro-lessons/
+    region: any
+    checked: '2026-11-29'
+  seo_title: 'How to learn the cuatro: Puerto Rican and Venezuelan'
+  description: The difference between the Puerto Rican and Venezuelan cuatro, with adult group classes in Chicago and Philadelphia and free online lessons to start.
+  detail:
+  - h: Puerto Rican or Venezuelan?
+    p:
+    - The Smithsonian's National Museum of American History describes the Puerto Rican cuatro as a plucked 10-string instrument in five double-strung courses, with metal strings. It calls it "the king of Puerto Rican country
+      music" and says it appears in nearly all Puerto Rican ensembles, including salsa orchestras and plena groups, where players use it like a lead guitar for melodies and to accompany singing. The museum's example, built
+      by Rafael Avilés Vázquez in 1999 to 2000, is about 34 inches (85.5 cm) long.
+    - The Venezuelan cuatro is a four-string instrument usually tuned A, D, F# and B, according to TuCuatro. Its free beginners' course covers the parts of the instrument, tuning, chord shapes and three pieces, with a second
+      course on rhythms such as joropo, waltz and bolero. Its advice for the first weeks is "Slow and clean beats fast and messy."
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Puerto Rican Arts Alliance, Chicago
+        - An ACTIVE listing shows an Adult Cuatro Beginner class on Saturdays, 9 January to 18 March 2027, for ages 18 and up, but the alliance's own programs page says its music programs are for children and youth only; confirm
+          with the alliance before planning on it
+        - Not confirmed; the listing shows two prices without saying which applies
+      - - Chicago Cuatro Orchestra, Humboldt Park Fieldhouse
+        - Free classes on cuatro, guitar, tiple and Latin percussion, for students from age 6 to people in their 60s, according to a Medill News Service report
+        - Free
+      - - AMLA at Esperanza, Philadelphia
+        - Puerto Rican cuatro, Tuesday nights, beginning to advanced levels; AMLA has run separate adult and middle-school group classes; limited instrument loans
+        - $200 (about £153) for the fall semester, 29 September to 15 December 2026
+      - - TuCuatro (online)
+        - Free Venezuelan cuatro courses in English and Spanish; paid private video-call lessons with Luis Natera
+        - Free courses; private lessons not listed
+    after: We found no cuatro class of either kind in the UK. Online courses are the honest way in from Britain.
+  faq:
+  - q: What is the difference between the Puerto Rican and Venezuelan cuatro?
+    a: The Puerto Rican cuatro has 10 metal strings in five pairs and plays melodies, as the Smithsonian describes. The Venezuelan cuatro has four strings, tuned A, D, F# and B, and is mostly strummed.
+  - q: Can adults take cuatro classes?
+    a: Yes. AMLA in Philadelphia has run an adult group class, and a Medill News Service report says the Chicago Cuatro Orchestra's free classes take students up to their 60s.
+  - q: Do I need my own cuatro to start?
+    a: Not always. AMLA in Philadelphia has a limited number of cuatros to lend to registered students who do not own one, first come, first served.
+  - q: Can I learn the Venezuelan cuatro online for free?
+    a: Yes. TuCuatro's beginners' and rhythm courses are free, and it sells live private lessons separately.
+  sources:
+  - label: Smithsonian Music, Object of the day, Vázquez Puerto Rican cuatro
+    url: https://music.si.edu/object-day/v%C3%A1zquez-puerto-rican-cuatro
+    checked: '2026-11-29'
+  - label: Puerto Rican Arts Alliance, Adult Cuatro Beginner 2027 (ACTIVE listing)
+    url: https://www.active.com/chicago-il/creative-art/classes/adult-cuatro-beginner-2027
+    checked: '2026-11-29'
+  - label: Puerto Rican Arts Alliance, Programs
+    url: https://www.praachicago.org/programs
+    checked: '2026-11-29'
+  - label: AMLA, Cuatro Project fall semester
+    url: https://www.amla.org/?p=789
+    checked: '2026-11-29'
+  - label: AMLA, Cuatro Project enrollment
+    url: https://www.amla.org/?p=613
+    checked: '2026-11-29'
+  - label: Medill News Service, An orchestra reborn
+    url: https://news.medill.northwestern.edu/chicago/?p=106486
+    checked: '2026-11-29'
+  - label: TuCuatro, Where to begin learning the Venezuelan cuatro
+    url: https://tucuatro.com/where-to-begin-with-learning-how-to-play/
+    checked: '2026-11-29'
+  - label: TuCuatro, Private Venezuelan cuatro lessons
+    url: https://tucuatro.com/plus/private-cuatro-lessons/
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Orlando Rivera, from Chicago
+    line: Took up the cuatro after a 1995 car crash broke his hand, then co-founded the Chicago Cuatro Orchestra with his brother David, which offers free classes in Humboldt Park.
+    title: 'An orchestra reborn: How Chicago, the cuatro and a car crash reinvigorated Orlando Rivera’s career'
+    outlet: Medill News Service
+    url: https://news.medill.northwestern.edu/chicago/?p=106486
+    checked: '2026-11-29'
+  kit:
+  - name: Clip-on chromatic tuner
+    why: for tuning each string or pair of strings
+    url: https://www.amazon.co.uk/s?k=clip+on+chromatic+tuner
+  - name: Cuatro strings
+    why: spare strings for when one breaks
+    url: https://www.amazon.co.uk/s?k=cuatro+strings
+  - name: Folding music stand
+    why: to hold chord charts and music while you practice
+    url: https://www.amazon.co.uk/s?k=folding+music+stand
+  related:
+  - learn-the-charango
+  - learn-the-guitar
+  - learn-the-ukulele
+  - learn-the-mandolin
+- id: learn-the-hardanger-fiddle
+  title: Learn the Hardanger fiddle
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - us
+  - world
+  collection: arts
+  why: The Hardanger fiddle, or hardingfele, is Norway's ornate folk fiddle, with four or five sympathetic strings under the fingerboard that ring on their own as you play, and a flat bridge that means you usually sound two
+    notes at once. It came from weddings and dances in western Norway, and the Hardanger Fiddle Association of America lists teachers from Seattle to Brooklyn and lends fiddles to students.
+  start:
+  - Find a teacher on the Hardanger Fiddle Association of America's list; several teach by video call, so you do not need to live near one.
+  - Borrow before you buy, through the association's one-year adult loan program or a fiddle loaned for its summer workshop.
+  - Join a local spelemannslag (fiddle group) or the annual summer workshop at Folklore Village, Wisconsin, which welcomes people who have never tried the instrument.
+  links:
+  - label: 'Hardanger Fiddle Association of America: teachers and performers'
+    url: https://www.hfaa.org/about-the-hardanger-fiddle/instruction
+    region: us
+    checked: '2026-11-29'
+  - label: 'Hardanger Fiddle Association of America: adult hardingfele loan program'
+    url: https://www.hfaa.org/Home/adult-student-hardingfele-loan-program
+    region: us
+    checked: '2026-11-29'
+  - label: 'Hardanger Fiddle Association of America: summer workshop at Folklore Village'
+    url: https://www.hfaa.org/about-our-workshops
+    region: us
+    checked: '2026-11-29'
+  - label: 'The Folk Music Academy: Hardanger Fiddle for Beginners with Johanne Løkensgard Mjøs (online)'
+    url: https://thefolkmusicacademy.com/courses/28
+    region: any
+    checked: '2026-11-29'
+  seo_title: 'How to learn the Hardanger fiddle: teachers and loans'
+  description: How the Norwegian Hardanger fiddle differs from a violin, where to find teachers and loan fiddles in the US, online lessons, and what it costs as listed.
+  detail:
+  - h: How it differs from a violin
+    p:
+    - Arts Midwest describes the hardingfele as looking like an ornate violin but lighter, with four slimmer playing strings, sympathetic strings vibrating beneath them, and a scroll often carved as a dragon or wild animal.
+      Its flat bridge means players generally sound two notes at once. The earliest known example was made in 1651 by Ole Jonsen Jaastad.
+    - The Nordic-American Folk Music Project adds that the four or five sympathetic strings give a droning sound, and that the fiddles are often decorated with mother-of-pearl inlay or rosing, a pen-and-ink decoration.
+    - Violin playing helps. The association's teacher list notes that its Seattle-area ensemble TinnFelen finds prior violin or fiddle experience helpful, and its adult loan program asks for previous experience on a bowed
+      string instrument, along with regular lessons with a hardingfele teacher. The Folk Music Academy's beginner course has a lesson just on how to tune the instrument.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Hardanger Fiddle Association of America teachers (US and Canada)
+        - Private teachers in more than a dozen states and British Columbia; eight on the list explicitly teach by video call
+        - Not listed; ask each teacher
+      - - HFAA summer workshop, Folklore Village, near Madison, Wisconsin (US)
+        - Four days of music and dance immersion; beginners who have never tried the instrument welcome; loan fiddles on advance request
+        - Not listed
+      - - HFAA adult hardingfele loan program (US residents)
+        - One-year loan of one of 12 fiddles, November to October, for students with bowed-string experience who take regular lessons; apply by October 1
+        - Not listed on the page; see the rules form
+      - - The Folk Music Academy (online)
+        - Hardanger Fiddle for Beginners with Johanne Løkensgard Mjøs, part of a subscription to all courses
+        - €20 (about £17 or $22) a month billed yearly, or €30 (about £25 or $33) a month billed quarterly
+    after: We found no Hardanger fiddle teacher or course in the UK, and the Norwegian folk-music courses we found at the University of South-Eastern Norway are for enrolled music students, so online lessons are the honest
+      way in from Britain.
+  faq:
+  - q: Is the Hardanger fiddle hard to learn?
+    a: The association's loan program and its Seattle ensemble both point to violin or other bowed-string experience as the useful starting point. The flat bridge also means you usually play two strings at once, according
+      to Arts Midwest.
+  - q: How many strings does a Hardanger fiddle have?
+    a: Four playing strings plus four or five sympathetic strings underneath, according to Arts Midwest and the Nordic-American Folk Music Project.
+  - q: Can I borrow a Hardanger fiddle?
+    a: In the US, yes. The Hardanger Fiddle Association of America runs a one-year adult loan program and lends fiddles to students at its summer workshop, where a 2009 account says the borrower pays for any string that breaks.
+  - q: Can I learn the Hardanger fiddle online?
+    a: Yes. Eight teachers on the association's list say they teach by video call, and The Folk Music Academy has a recorded beginner course.
+  sources:
+  - label: Hardanger Fiddle Association of America, Teachers and Performers
+    url: https://www.hfaa.org/about-the-hardanger-fiddle/instruction
+    checked: '2026-11-29'
+  - label: Hardanger Fiddle Association of America, Hardingfele Loans (Adult)
+    url: https://www.hfaa.org/Home/adult-student-hardingfele-loan-program
+    checked: '2026-11-29'
+  - label: Hardanger Fiddle Association of America, Our Workshops
+    url: https://www.hfaa.org/about-our-workshops
+    checked: '2026-11-29'
+  - label: Hardanger Fiddle Association of America, Workshop Hardingfele Loans
+    url: https://www.hfaa.org/about-our-workshops/workshop-hardingfele-loan-program
+    checked: '2026-11-29'
+  - label: Nordic-American Folk Music Project, Hardanger Fiddle Association of America
+    url: https://nafmp.csumc.wisc.edu/hardanger-fiddle-association-of-america/
+    checked: '2026-11-29'
+  - label: Arts Midwest, Across the Upper Midwest, Communities Converge Around Norway's Hardanger Fiddle (2024)
+    url: https://artsmidwest.org/stories/across-the-upper-midwest-communities-converge-around-norways-hardanger-fiddle/
+    checked: '2026-11-29'
+  - label: The Folk Music Academy, Hardanger Fiddle for Beginners
+    url: https://thefolkmusicacademy.com/courses/28
+    checked: '2026-11-29'
+  - label: The Folk Music Academy, Sign up (prices)
+    url: https://www.thefolkmusicacademy.com/signup
+    checked: '2026-11-29'
+  - label: University of South-Eastern Norway, Norwegian folk music and dance traditions
+    url: https://www.usn.no/english/academics/find-programmes/norwegian-folk-music-and-dance-traditions/
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Robert "Bud" Larsen, from Brainerd, Minnesota
+    line: Has built at least 40 Hardanger fiddles and restored more than twice as many, and teaches fiddle-making across the region, Arts Midwest reported.
+    title: Across the Upper Midwest, Communities Converge Around Norway's Hardanger Fiddle
+    outlet: Arts Midwest
+    url: https://artsmidwest.org/stories/across-the-upper-midwest-communities-converge-around-norways-hardanger-fiddle/
+    checked: '2026-11-29'
+  kit:
+  - name: Violin shoulder rest
+    why: for holding the fiddle on your shoulder while you play
+    url: https://www.amazon.co.uk/s?k=violin+shoulder+rest
+  - name: Clip-on chromatic tuner
+    why: for tuning the playing and sympathetic strings
+    url: https://www.amazon.co.uk/s?k=clip+on+violin+tuner
+  - name: Violin rosin
+    why: for the bow hair to grip the strings
+    url: https://www.amazon.co.uk/s?k=violin+rosin
+  related:
+  - learn-the-nyckelharpa
+  - learn-the-violin
+  - go-to-a-folk-dance
+  - learn-the-kantele
+- id: learn-the-kantele
+  title: Learn the kantele
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - us
+  - world
+  collection: arts
+  why: The kantele is Finland's national instrument, a small plucked lap harp of the zither family whose simplest form has just five strings tuned to the first five notes of a scale. You pluck a melody, or mute the strings
+    that do not belong to a chord and strum the rest, which is why Finnish schools often give it to young children first. Bigger kanteles run up to 36 strings, so there is room to grow.
+  start:
+  - Start on a 5-string kantele; the Finnish American Folk School has lent one for the length of its beginner class.
+  - Learn to tune it and pluck a first 5-string tune, such as "Melkutus" or "Halosen Valssi" from The Folk Music Academy's online introduction.
+  - Practice chords by muting the strings outside the chord, then move to a 10-string or larger kantele if you want more notes.
+  links:
+  - label: 'Finnish American Folk School: beginning kantele class (Hancock, Michigan)'
+    url: https://shop.finlandiafoundation.org/products/beginning-kantele-class-march-april-2024
+    region: us
+    checked: '2026-11-29'
+  - label: 'The Folk Music Academy: Finnish Kantele, an introduction with Maija Kauhanen (online)'
+    url: https://thefolkmusicacademy.com/courses/22
+    region: any
+    checked: '2026-11-29'
+  - label: 'Visit Finland: one-hour kantele lesson at Villa Ruusula, Rääkkylä'
+    url: https://visitfinland.com/en/product/a4f41d02-a9d8-4172-b403-1ac53653231c/the-master-of-kantele-learn-to-play-finnish-national-instrument-in-one-hour
+    region: any
+    checked: '2026-11-29'
+  - label: 'Center for World Music: The Finnish kantele, by Merja Soria'
+    url: https://centerforworldmusic.org/2017/10/kantele
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'How to learn the kantele: classes, online lessons, types'
+  description: How to start the Finnish kantele, from 5-string to concert models, with online lessons, a US folk school class and a lesson in Finland, costs as listed.
+  detail:
+  - h: Which kantele to start on
+    p:
+    - Finnish folk musician Merja Soria, writing for the Center for World Music, describes the kantele as a traditional Finnish lap harp with a resonating body and a variable number of strings, from 5 and 10 strings up to
+      a 36-string concert kantele. The smallest rest on your lap.
+    - The 5-string is tuned to the first five pitches of a major or minor scale. Soria says players pluck melodies and form chords by muting the strings outside the chord, and that it is often the first instrument taught to
+      young children in Finnish schools because it is easy to improvise on.
+    - The Folk Music Academy's introduction, taught by Maija Kauhanen, covers the 5-string, the pienkantele of 10 to 18 strings and the Saarijärvi kantele, with lessons on tuning, changing strings, chords and polka and polska
+      accompaniment. Kauhanen's teacher profile says she specializes in the old, rare technique of plucking with a tiny wooden stick.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Finnish American Folk School, Finnish American Heritage Center, Hancock, Michigan (US)
+        - Six evening classes on a 5-string kantele with Kay Seppala, no experience needed, instrument lent for the class (March to April 2024 listing; no kantele class listed for 2026)
+        - $60 (about £46), plus a refundable $135 (about £103) instrument deposit
+      - - The Folk Music Academy (online)
+        - Video lesson course with Maija Kauhanen, part of a subscription to all courses
+        - €20 (about £17 or $22) a month billed yearly, or €30 (about £25 or $33) a month billed quarterly
+      - - Villa Ruusula, Rääkkylä (Finland)
+        - 75-minute beginner lesson with musician Sari Kaasinen in Finnish and English, kantele provided, up to 20 people
+        - From €65 (about £55 or $72)
+    after: We found no kantele teacher or class in the UK to list; from Britain, online lessons are the honest way in.
+  faq:
+  - q: Is the kantele easy to learn?
+    a: Merja Soria writes that the 5-string kantele is often the first instrument children learn in Finnish schools because it is easy to improvise on. Visit Finland's listing for Villa Ruusula offers a first lesson that needs
+      no musical experience.
+  - q: How many strings does a kantele have?
+    a: Anything from 5 or 10 strings up to 36 on a concert kantele, according to the Center for World Music. The Folk Music Academy's course covers 5-string and 10 to 18-string models.
+  - q: Can I learn the kantele online?
+    a: Yes. The Folk Music Academy has a video introduction with Maija Kauhanen as part of its subscription.
+  - q: Where can I learn the kantele in the US?
+    a: The Finnish American Folk School in Hancock, Michigan, has run a six-session beginner class with instruments lent; its folk school page asks you to contact the director with questions and welcomes workshop requests.
+  sources:
+  - label: Center for World Music, The Finnish Kantele, A Soulful and Humble Instrument (2017)
+    url: https://centerforworldmusic.org/2017/10/kantele
+    checked: '2026-11-29'
+  - label: The Folk Music Academy, Finnish Kantele, An Introduction
+    url: https://thefolkmusicacademy.com/courses/22
+    checked: '2026-11-29'
+  - label: The Folk Music Academy, Sign up (prices)
+    url: https://www.thefolkmusicacademy.com/signup
+    checked: '2026-11-29'
+  - label: Finlandia Foundation, Beginning Kantele Class (March to April 2024)
+    url: https://shop.finlandiafoundation.org/products/beginning-kantele-class-march-april-2024
+    checked: '2026-11-29'
+  - label: Finnish American Heritage Center, Finnish American Folk School
+    url: https://fahc.finlandiafoundation.org/finnish-american-folk-school
+    checked: '2026-11-29'
+  - label: Visit Finland, The Master of Kantele
+    url: https://visitfinland.com/en/product/a4f41d02-a9d8-4172-b403-1ac53653231c/the-master-of-kantele-learn-to-play-finnish-national-instrument-in-one-hour
+    checked: '2026-11-29'
+  kit:
+  - name: Kantele tuning key
+    why: for turning the tuning pins
+    url: https://www.amazon.co.uk/s?k=kantele+tuning+key
+  - name: Clip-on chromatic tuner
+    why: for checking each string's pitch as you tune
+    url: https://www.amazon.co.uk/s?k=clip+on+chromatic+tuner
+  - name: Kantele tune book
+    why: for written tunes and exercises to work through
+    url: https://www.amazon.co.uk/s?k=kantele+book
+  related:
+  - learn-the-zither
+  - learn-the-nyckelharpa
+  - learn-the-autoharp
+  - learn-the-harp
+- id: learn-yodelling
+  title: Learn to yodel
+  category: think
+  kind: skill
+  effort: moderate
+  cost: low
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  - world
+  collection: arts
+  why: A yodel is the voice flipping fast between chest voice and falsetto, and the trick is learning to control that break instead of hiding it. It is not only Alpine; Paula Erlene, a six-time yodeling champion who lives
+    in Arizona, points to Hank Williams Sr. making his voice break, and a 2026 UK weekend taught Swiss folk singing and a Georgian yodel alongside Baka polyphony.
+  start:
+  - Find your break by sliding slowly from a low chest note up into falsetto and noticing where the voice flips.
+  - Practice flipping back and forth on purpose, a little each day; Paula Erlene told KJZZ the skill comes from practicing until it sounds right.
+  - Book a workshop or lesson with a teacher, such as a world-singing weekend in the UK, a museum workshop in the US or a course in Switzerland or Austria.
+  links:
+  - label: 'Pitchblend: Pitchfolk weekend of world songs, including Swiss yodelling (Street, Somerset)'
+    url: https://www.tickettailor.com/events/pitchblend/2055113
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Musical Instrument Museum, Phoenix: World Choir Workshop on Alpine yodeling (event listing)'
+    url: https://www.arizonafoothillsmagazine.com/events/details/24499-world-choir-workshop-alpine-yodeling.html
+    region: us
+    checked: '2026-11-29'
+  - label: 'Ateliers d''Ethnomusicologie de Genève: yodel classes with Héloïse Fracheboud (Geneva)'
+    url: https://adem.ch/en/classes/tyrolean-yodelling
+    region: any
+    checked: '2026-11-29'
+  - label: 'Alpbachtal Tourism: Tyrolean yodeling course at the Museum Tiroler Bauernhöfe (Kramsach, Austria)'
+    url: https://www.alpbachtal.at/en/info-and-service/events/Tyrolean-Yodelling-at-the-Tyrolean-Farmhouses-Museum_ed_16439491
+    region: any
+    checked: '2026-11-29'
+  seo_title: 'How to learn to yodel: workshops, teachers, technique'
+  description: How yodelling works, where to find yodel workshops and teachers in the UK, the US, Switzerland and Austria, and what courses cost as last listed.
+  detail:
+  - h: How the voice flip works
+    p:
+    - The Pitchfolk weekend in Somerset described yodelling as rapid switching between chest voice and falsetto, or head voice, and said learning it helps you understand how those two registers work. Geneva yodel teacher Héloïse
+      Fracheboud describes the same move from chest voice to head voice, made with a stroke of the glottis.
+    - The Swiss styles have names of their own. SWI swissinfo.ch heard teacher Ursula Gernet demonstrate the "Tröhl", "Kehlkopfschlag" and "Sing" yodels at a five-evening beginners' class in Emmenbrücke, run through the Swiss
+      Yodelling Association's workshops. That association had about 21,000 active members across yodelling, alphorn and flag throwing in 2018, and in autumn 2018 Lucerne University of Applied Sciences and Arts added yodelling
+      as a major to its folk music bachelor's degree.
+    - Country yodeling is a separate branch. Paula Erlene, a six-time yodeling champion who lives in Arizona, told KJZZ she learned from her mother's country records, and that people who hit the notes in The Sound of Music
+      are not necessarily yodeling.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Pitchfolk, Quaker Meeting House, Street, Somerset (UK)
+        - Weekend of polyphonic singing with Swiss folk singing taught by Helen Curtis and Georgian polyphony, including the krimanchuli yodel, by Sandro Shar; non-yodellers can sing other parts (July 2026 listing)
+        - £12.50 to £20 (about $16 to $26) a workshop; £105 to £175 (about $138 to $229) full weekend, on a three-tier scale
+      - - Musical Instrument Museum, Phoenix, Arizona (US)
+        - Two-hour World Choir Workshop on the Alpine yodeling tradition and the song "Kufsteiner Lied" (April 2026 listing)
+        - Included with $20 (about £15) museum admission
+      - - Ateliers d'Ethnomusicologie de Genève, Geneva (Switzerland)
+        - Private and semi-private classes of 60 to 90 minutes with Héloïse Fracheboud, taught by ear; no music reading needed
+        - 130 CHF (about £118 or $155) a course, plus ADEM membership
+      - - Museum Tiroler Bauernhöfe, Kramsach, Tyrol (Austria)
+        - Sunday Tyrolean yodel course with Margie Sackl, from traditional calls (Almschroa, Juchizn, Lockn) to multi-part yodeling (September and October 2026 dates listed)
+        - Not listed; a course fee applies
+    after: These are one-off listings rather than a standing UK or US yodel school, so check each organizer's next dates before planning around them.
+  faq:
+  - q: Can anyone learn to yodel?
+    a: The Geneva teacher says her classes are open to anyone with a good voice and need no music reading. Paula Erlene told KJZZ she finds it hard to teach and compares it to swimming, which you learn by practicing.
+  - q: What is the difference between yodeling and singing?
+    a: A yodel deliberately flips between chest voice and falsetto, the break that ordinary singing tries to smooth over. The Pitchfolk organizers describe yodelling as rapid switching between the two.
+  - q: Where can I learn to yodel in Switzerland?
+    a: SWI swissinfo.ch reported beginners' classes run through the Swiss Yodelling Association's workshops, and that Lucerne University of Applied Sciences and Arts added yodelling as a bachelor's degree major in 2018. In
+      Geneva, the Ateliers d'Ethnomusicologie lists yodel classes in French-speaking Switzerland.
+  - q: Is there yodeling in American country music?
+    a: Yes. Paula Erlene told KJZZ you can hear yodeling techniques in some country music, for example when Hank Williams Sr. makes his voice break.
+  sources:
+  - label: Pitchblend, Pitchfolk 2026 (Tickettailor)
+    url: https://www.tickettailor.com/events/pitchblend/2055113
+    checked: '2026-11-29'
+  - label: Ateliers d'Ethnomusicologie de Genève, Tyrolean yodelling
+    url: https://adem.ch/en/classes/tyrolean-yodelling
+    checked: '2026-11-29'
+  - label: SWI swissinfo.ch, How to get a bachelor's degree in yodelling (2018)
+    url: https://www.swissinfo.ch/eng/culture/something-to-sing-about-_the-academic-ins-and-outs-of-yodelling-/44574850
+    checked: '2026-11-29'
+  - label: Alpbachtal, Tyrolean yodelling at the Tyrolean Farmhouses Museum
+    url: https://www.alpbachtal.at/en/info-and-service/events/Tyrolean-Yodelling-at-the-Tyrolean-Farmhouses-Museum_ed_16439491
+    checked: '2026-11-29'
+  - label: Arizona Foothills Magazine, World Choir Workshop, Alpine Yodeling
+    url: https://www.arizonafoothillsmagazine.com/events/details/24499-world-choir-workshop-alpine-yodeling.html
+    checked: '2026-11-29'
+  - label: KJZZ, Yodel-Lady-Who? Six-Time Yodel Champ Paula Erlene (2015)
+    url: https://kjzz.org/content/234526/yodel-lady-who-six-time-yodel-champ-paula-erlene
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Paula Erlene, who lives in Arizona
+    line: Learned to yodel from her mother's country records in rural Arkansas and went on to win six yodeling championships, as KJZZ reported.
+    title: Yodel-Lady-Who? Six-Time Yodel Champ Paula Erlene
+    outlet: KJZZ
+    url: https://kjzz.org/content/234526/yodel-lady-who-six-time-yodel-champ-paula-erlene
+    checked: '2026-11-29'
+  kit:
+  - name: Portable voice recorder
+    why: for recording your practice so you can hear where the voice breaks
+    url: https://www.amazon.co.uk/s?k=portable+voice+recorder
+  - name: Clip-on chromatic tuner
+    why: for checking the pitch of the notes on each side of the flip
+    url: https://www.amazon.co.uk/s?k=chromatic+tuner
+  related:
+  - take-singing-lessons
+  - join-a-folk-club
+  - learn-the-alphorn
+  - learn-the-zither
+- id: try-cyclocross
+  title: Try cyclocross
+  category: move
+  kind: event
+  effort: demanding
+  cost: low
+  time: afternoon
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Cyclocross is short, lapped off-road racing over grass, mud, gravel and sand, with hurdles and sand pits where you get off and carry or run with the bike. It is an autumn and winter sport, and British Cycling says you
+    can turn up at a local event on a mountain bike, with hurdles that can simply be stepped over.
+  start:
+  - Find a regional league round on British Cycling's events calendar, or a local series in the US such as Oregon's Cyclocross Crusade.
+  - Buy a day licence with your entry; British Cycling sells them to non-members, and USA Cycling's beginner one-day license is $15.
+  - Practice getting off, carrying the bike a few steps and getting back on before race day, and check your brakes, tires and mud clearance.
+  links:
+  - label: 'British Cycling: how to get into cyclo-cross'
+    url: https://britishcycling.org.uk/getintocyclo-cross
+    region: uk
+    checked: '2026-11-29'
+  - label: 'British Cycling: try cyclo-cross for fun, friends and fitness'
+    url: https://britishcycling.org.uk/news/article/Try-cyclo-cross-for-fun-friends-fitness
+    region: uk
+    checked: '2026-11-29'
+  - label: 'USA Cycling: one-day licenses'
+    url: https://usacycling.org/one-day-licenses
+    region: us
+    checked: '2026-11-29'
+  - label: 'Cyclocross Crusade, Oregon: series info and rules'
+    url: https://crosscrusade.com/series-info-rules/
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'Cyclocross for beginners: your first race, bike and costs'
+  description: What a beginner cyclocross race is like, which bike you can use, how long races last, licences and entry costs, and where to race in the UK and US.
+  safety: A helmet is compulsory in UK races, British Cycling says; in a crowded first lap keep a predictable line and leave room for other riders.
+  detail:
+  - h: What a race is like
+    p:
+    - British Cycling describes cyclo-cross as "Skinny tyres, mud, short, sharp off-road races, with hurdles, obstacles and intense action", run on short loops in parks and open spaces. Races are organized by age group, with
+      children's races first on a shorter, fully rideable course, and adult races are mass starts that spread out so riders often race those around them rather than the leaders.
+    - Races run on time. At a 2024 London and South East CX League round, the Vet 50/60+ and senior women's races were 40 minutes, the youth race 30 minutes and the senior open an hour. British Cycling says riders can get
+      off and run or walk sections, do not need advanced jumping skills, and should dress for the weather without overdressing, because you soon overheat in a cross race.
+    - 'Bikes: British Cycling says adults can ride a mountain bike or a cyclo-cross bike at local events. ProCyclingUK adds that a gravel or mountain bike needs reliable brakes, suitable tires and mud clearance, with loose
+      accessories removed. Oregon''s Cyclocross Crusade lists mountain, cross and gravel bikes as legal, but not bullhorn bars or bar ends.'
+    - Unlike gravel riding or a club run, this is a race, though a sociable one; Travel Oregon's beginner's guide describes mixed beginner fields, free early-season clinics where pros teach dismounts and remounts, and crowds
+      with cowbells on the hills.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - British Cycling regional leagues (for example the London and South East CX League)
+        - League rounds September to January by age group; adult races about 40 minutes to an hour
+        - Adult entry not shown on the 2024 round page; youth £6.50 plus £1 fee (about $10); day licence sold to non-members, price not shown
+      - - Lloyds Cyclo-cross National Trophy
+        - National series with rounds in Derby, Pontypool, Gravesend, Shrewsbury and North Ayrshire for 2026-27
+        - Race entry and spectator tickets not listed; check with each organiser
+      - - Cyclocross Crusade, Oregon
+        - 2026 series under OBRA and USA Cycling rules; Open Beginners and Women Beginners categories
+        - Open Beginners $20 a race, $10 each additional race (about £15 and £8); Women Beginners free; one-race OBRA membership $5 (about £4)
+      - - USA Cycling sanctioned races, anywhere in the US
+        - Beginner one-day license covering Category 5 cyclocross, bought on BikeReg or at the event
+        - $15 (about £11) plus race entry
+    after: Watching a National Trophy round or a local league race first shows you the course, the dismounts and the pits before you pay to enter.
+  faq:
+  - q: Can I race cyclocross on a mountain bike?
+    a: Yes, at local events. British Cycling says adults can turn up on a mountain bike or a cyclo-cross bike, and Oregon's Cyclocross Crusade lists mountain and gravel bikes as legal.
+  - q: How long is a beginner cyclocross race?
+    a: Races are timed. At a 2024 London and South East league round, the veterans' and women's races were 40 minutes and the senior open an hour.
+  - q: Do I need a licence to race cyclocross?
+    a: You need a race licence, but British Cycling says non-members can buy a day licence. In the US, USA Cycling's beginner one-day license is $15 (about £11), and Oregon's Crusade races need a $5 one-race OBRA membership.
+  - q: When is cyclocross season?
+    a: Autumn and winter. British Cycling's pages put the start in September and the end in the winter months (one says January), so check your local league's calendar.
+  sources:
+  - label: British Cycling, How to get into cyclo-cross
+    url: https://britishcycling.org.uk/getintocyclo-cross
+    checked: '2026-11-29'
+  - label: British Cycling, Try cyclo-cross for fun, friends and fitness
+    url: https://britishcycling.org.uk/news/article/Try-cyclo-cross-for-fun-friends-fitness
+    checked: '2026-11-29'
+  - label: British Cycling, Cycle racing licence requirements
+    url: https://britishcycling.org.uk/membership/licence
+    checked: '2026-11-29'
+  - label: British Cycling events, Challenge Tires London and South East CX League, Round 06 (2024)
+    url: https://britishcycling.org.uk/events/details/308020/Challenge-Tires-London-and-South-East-CX-League---Round-06
+    checked: '2026-11-29'
+  - label: ProCyclingUK, Cyclocross in Britain, where to watch and race across the UK
+    url: https://procyclinguk.com/cyclocross-in-britain-where-to-watch-and-race/
+    checked: '2026-11-29'
+  - label: USA Cycling, One-day licenses
+    url: https://usacycling.org/one-day-licenses
+    checked: '2026-11-29'
+  - label: Cyclocross Crusade, Series info and rules
+    url: https://crosscrusade.com/series-info-rules/
+    checked: '2026-11-29'
+  - label: Travel Oregon, Beginner's guide to Oregon cyclocross
+    url: https://traveloregon.com/trip-ideas/oregon-stories/beginners-guide-to-oregon-cyclocross
+    checked: '2026-11-29'
+  inspire:
+  - kind: read
+    person: Jen Anderson, from Oregon
+    line: Entered her first cyclocross races in Oregon, went over the handlebars in one and into a course marker in the next, and laughed about both.
+    title: Beginner's Guide to Oregon Cyclocross
+    outlet: Travel Oregon
+    url: https://traveloregon.com/trip-ideas/oregon-stories/beginners-guide-to-oregon-cyclocross
+    checked: '2026-11-29'
+  kit:
+  - name: Cyclocross tyres
+    why: knobbly tires with grip for grass and mud
+    url: https://www.amazon.co.uk/s?k=cyclocross+tyres
+  - name: Long-sleeve cycling base layer
+    why: a warm first layer for cold race days that you can strip down from
+    url: https://www.amazon.co.uk/s?k=cycling+base+layer+long+sleeve
+  - name: Cycling helmet
+    why: compulsory for racing in the UK
+    url: https://www.amazon.co.uk/s?k=cycling+helmet
+  related:
+  - try-gravel-riding
+  - learn-to-mountain-bike
+  - join-a-cycling-club
+  - cycle-a-velodrome
+- id: try-land-yachting
+  title: Try land yachting
+  category: move
+  kind: experience
+  effort: moderate
+  cost: low
+  time: afternoon
+  setting: outdoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: A land yacht is a three- or four-wheeled cart with a mast and sail that you steer across a beach, airfield or dry lake bed, low to the ground and pushed along by the wind. The Scouts say it can reach up to 40 mph (64
+    km/h), but a taster starts with getting going, steering and stopping, so the speed builds as your confidence does.
+  start:
+  - Book a two-hour taster, such as the sessions on Greatstone beach and Lydd airport in Kent, or contact a North American Land Sailing Association (NALSA) club in the US.
+  - Check the forecast and the booking terms the day before; sessions depend on wind, weather and, on beaches, the tide.
+  - Wear warm, windproof layers and flat-soled shoes, and use the helmet you are given.
+  links:
+  - label: 'Romney Marsh history: land yachting at Greatstone (Fishy''s Land Yachts and Kent Landyacht Club)'
+    url: https://romneymarshhistory.co.uk/landyachting
+    region: uk
+    checked: '2026-11-29'
+  - label: 'Scouts: land yachting activity guide'
+    url: https://scouts.org.uk/activities/land-yachting
+    region: uk
+    checked: '2026-11-29'
+  - label: 'NALSA: member clubs'
+    url: https://nalsa.org/clubs
+    region: us
+    checked: '2026-11-29'
+  - label: 'NALSA: frequently asked questions'
+    url: https://nalsa.org/FAQManagement
+    region: us
+    checked: '2026-11-29'
+  seo_title: 'Land yachting for beginners: tasters in the UK and US'
+  description: What a land yachting or land sailing taster is like, the wind and beach conditions it needs, what to wear, and where to try it in the UK and US.
+  safety: Wear the helmet and eye protection you are given, and on a public beach follow any speed limit; a blokart rental owner in Ocean Shores, Washington, quoted in a 2018 report, advised riders who lose control to "let
+    go, let go and let go."
+  detail:
+  - h: What a first session is like
+    p:
+    - Experience Days' listing for Romney Marsh describes a two-hour session on a real airport runway at Lydd in which beginners learn to get going, steer and stop, then practice short runs and figure-of-eight turns; stronger
+      riders may learn a gybe. Helmets are provided, and the listing asks for warm, comfortable clothing and flat-soled shoes. Its details give a minimum age of 16, as Red Letter Days also lists for Lydd, and a maximum weight
+      of 16 stone (100 kg); an FAQ on the Experience Days page says 8, so check with the provider before booking for anyone under 16.
+    - The Scouts say the first ride can be a bit scary, and advise wrapping up warm in windproof layers at the breezy seaside, with something waterproof against spray and wet sand. NALSA lists a helmet, goggles or sunglasses,
+      closed-toe shoes and weather-appropriate clothing as the essentials for a first event.
+    - Wind and tide set the day. A 2018 Daily World report from Ocean Shores, Washington, said blokarts there needed at least 10 mph (16 km/h) of wind and could run for about two and a half hours either side of low tide, under
+      a 25 mph (40 km/h) beach speed limit. The Lydd listing says its yachts carry changeable sails for light or strong winds.
+    - The Romney Marsh history site calls Greatstone beach one of the finest land yachting sites in the UK for its long, wide, flat sand, and says the Kent Landyacht Club trains newcomers there from a first try-out up to a
+      pilot's licence.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Fishy's Land Yachts, Greatstone beach, Kent
+        - Sessions of 2, 3 or 4 hours with instructor Andy Paine; twin yacht for those who would rather not sail solo; family sessions
+        - From £10 for 30 minutes (about $13), on an undated page
+      - - Lydd airport runway, Romney Marsh, Kent (sold by Experience Days)
+        - Two-hour introduction, helmets provided; minimum age given as 16, though the page's FAQ says 8
+        - From £52 a person (about $68), plus £10 at weekends
+      - - Kent Landyacht Club, Greatstone beach
+        - Club training from a first try-out session up to a pilot's licence
+        - Not listed
+      - - NALSA clubs, such as Wind Wizards at El Mirage Dry Lake, California, and clubs in Nevada and Montana
+        - Club sailing days; NALSA says most clubs have boats for newcomers to try
+        - Not listed; contact the club
+      - - Sand & Sails H2O, Ocean Shores, Washington
+        - Blokart rental with a 10-minute video and the owner on the beach throughout (as reported in 2018; check it still runs)
+        - $35 a half hour, $50 an hour (about £27 and £38) in 2018
+    after: NALSA puts an entry-level Mini Yacht at about $3,000 to $5,000 (about £2,290 to £3,817), so try a club boat or a taster before buying. We could not open the British Federation of Sand and Land Yacht Clubs' own site
+      to list its clubs.
+  faq:
+  - q: How fast does a land yacht go?
+    a: The Scouts say up to 40 mph (64 km/h). NALSA says Mini Yachts typically reach 20 to 30 mph and that beginners usually start much slower.
+  - q: What should I wear for land yachting?
+    a: Warm, windproof layers and flat-soled or closed-toe shoes, plus something waterproof on a beach. NALSA lists a helmet and eye protection as essentials, and the Lydd sessions provide helmets.
+  - q: Can I go land yachting if there is no wind?
+    a: Not much. A 2018 report said the Ocean Shores blokarts needed at least 10 mph (16 km/h) of wind, and Kent sessions are booked subject to weather and tides, though the Lydd yachts carry sails for light and strong winds.
+  - q: Do I need a licence to land yacht?
+    a: Not for a taster. The Kent Landyacht Club trains members up to a pilot's licence if you want to carry on on your own.
+  sources:
+  - label: Romney Marsh history, Land yachting
+    url: https://romneymarshhistory.co.uk/landyachting
+    checked: '2026-11-29'
+  - label: Experience Days, 2 hour land yachting experience, Kent
+    url: https://experiencedays.co.uk/2-hour-land-yachting-experience-kent
+    checked: '2026-11-29'
+  - label: Red Letter Days, Land yachting experience in Kent for one
+    url: https://redletterdays.co.uk/p/land-yachting-experience-in-kent-for-one/10124483
+    checked: '2026-11-29'
+  - label: Scouts, Land yachting
+    url: https://scouts.org.uk/activities/land-yachting
+    checked: '2026-11-29'
+  - label: North American Land Sailing Association, FAQ
+    url: https://nalsa.org/FAQManagement
+    checked: '2026-11-29'
+  - label: North American Land Sailing Association, NALSA clubs
+    url: https://nalsa.org/clubs
+    checked: '2026-11-29'
+  - label: The Daily World, Sailing on the sand (2018)
+    url: https://thedailyworld.com/?p=21966
+    checked: '2026-11-29'
+  kit:
+  - name: Windproof jacket
+    why: keeps the wind chill off on an open beach or airfield
+    url: https://www.amazon.co.uk/s?k=windproof+jacket
+  - name: Wraparound sports sunglasses
+    why: eye protection against sand and spray
+    url: https://www.amazon.co.uk/s?k=wraparound+sports+sunglasses
+  - name: Sailing gloves
+    why: grip on the sail rope in cold wind
+    url: https://www.amazon.co.uk/s?k=sailing+gloves
+  related:
+  - kitesurfing-lesson
+  - learn-to-sail
+  - fly-a-kite-at-a-kite-festival
+  - try-bodyboarding

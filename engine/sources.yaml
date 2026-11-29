@@ -1224,3 +1224,27 @@ sources:
     year: 2026
     url: https://www.airforcemedicine.af.mil/News/Display/Article/4568346/exercise-induced-rhabdomyolysis-a-potentially-life-threating-condition/
     opened: '2026-11-28'
+  - id: cdc-niosh-rhabdo-signs
+    tier: 5
+    group: cdc
+    publisher: Centers for Disease Control and Prevention (National Institute for Occupational Safety and Health)
+    title: Signs and Symptoms of Rhabdomyolysis (updated 28 October 2026)
+    year: 2026
+    url: https://cdc.gov/niosh/rhabdo/signs-symptoms
+    opened: '2026-11-29'
+  - id: dcph-foot-marching
+    tier: 5
+    group: dod-public-health
+    publisher: Defense Centers for Public Health (U.S. Military Health System, ph.health.mil)  # the page names no organisation; publisher taken from the site
+    title: "Injury Prevention for Active Duty Personnel: Foot Marching and Load-Carriage Injuries (last updated 10 September 2025)"
+    year: 2025
+    url: https://ph.health.mil/topics/discond/ptsaip/Pages/Foot-Marching.aspx
+    opened: '2026-11-29'
+  - id: hprc-load-carriage
+    tier: 5
+    group: dod-public-health  # quotes the Army Public Health Center's guidance, so not an independent voice from dcph-foot-marching
+    publisher: HPRC (Human Performance Resources by CHAMP)
+    title: Load carriage strategies to improve military fitness (8 September 2021)
+    year: 2021
+    url: https://www.hprc-online.org/physical-fitness/training-performance/load-carriage-strategies
+    opened: '2026-11-29'

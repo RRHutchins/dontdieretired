@@ -156,14 +156,14 @@ Rest on Mondays and Fridays. Strength and balance (about 30 minutes, routine bel
 
 - If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. [29]
 - Drink when you are thirsty rather than to a schedule. Drinking far more than you need can dilute the body's sodium, which can be dangerous; it affects walkers and recreational exercisers as well as racers. [55, 56, 57]
-- Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort. [58]
-- Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. [59]
+- Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. [58, 59]
+- Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. [60]
 - Stop if something does not feel right, and get it checked rather than training through it. [6, 32]
-- Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. [12, 46, 47, 50, 60, 61, 62, 63]
-- In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. [46, 47, 50, 60, 64, 65, 66]
-- Get out if your stroke slows, weakens or loses its rhythm, or if you are shivering or slurring your words; these are signs that you are getting too cold. [12, 47, 67]
+- Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. [12, 46, 47, 50, 61, 62, 63, 64]
+- In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. [46, 47, 50, 61, 65, 66, 67]
+- Get out if your stroke slows, weakens or loses its rhythm, or if you are shivering or slurring your words; these are signs that you are getting too cold. [12, 47, 68]
 - If you or someone else is in trouble in the water, call 999 or 112 and ask for the Coastguard (911 in the US). Do not go in after them; tell them to float and throw them something that floats. [46, 47, 50]
-- In transition, put your helmet on and fasten it before you touch your bike, get on only after the mount line, and take it off only once the bike is back on the rack. [68, 69, 70]
+- In transition, put your helmet on and fasten it before you touch your bike, get on only after the mount line, and take it off only once the bike is back on the rack. [69, 70, 71]
 
 ## Where this comes from
 
@@ -227,15 +227,16 @@ Ranked by the engine: tier 5 official health guidance or international consensus
 56. American Family Physician 103(4) (Jonas and Arnold), summarizing the Wilderness Medical Society guideline (Wilderness Environ Med 2020;31(1):50-62), *Exercise-Associated Hyponatremia: Updated Guidelines from the Wilderness Medical Society* (2021). Tier 4. https://www.aafp.org/pubs/afp/issues/2021/0215/p252.html (opened 2026-11-23)
 57. Great Run (organiser of the Great North Run), *Hydration tips for runners* (2025). Tier 3. https://www.greatrun.org/training/respect-the-challenge/hydration (opened 2026-11-23)
 58. Air Force Medicine (Air Force Materiel Command Office of the Command Surgeon General; Greg Chadwick, quoting Dr. Michael Richards), *Exercise-induced rhabdomyolysis: A potentially life-threating condition (11 August 2026)* (2026). Tier 5. https://www.airforcemedicine.af.mil/News/Display/Article/4568346/exercise-induced-rhabdomyolysis-a-potentially-life-threating-condition/ (opened 2026-11-28)
-59. NHS, *Symptoms of a heart attack (last reviewed 31 March 2026)* (2026). Tier 5. https://www.nhs.uk/conditions/heart-attack/symptoms/ (opened 2026-10-27)
-60. Swim England (Open Water Swimming Hub), *Swim England issues safety advice for open water swimming in hot weather (19 July 2022)* (2022). Tier 3. https://www.swimming.org/openwater/open-water-safety/ (opened 2026-11-08)
-61. Scottish Wildlife Trust (Living Seas snorkel trail), *Snorkel safety (last modified 16 July 2026)* (2026). Tier 3. https://snorkel.scottishwildlifetrust.org.uk/safety/ (opened 2026-11-13)
-62. U.S. National Park Service, Buck Island Reef National Monument, *Safety (last updated 10 August 2017)* (2017). Tier 3. https://www.nps.gov/buis/planyourvisit/safety.htm (opened 2026-11-13)
-63. Swim England (Open Water Swimming Hub), *Tips for practising in open water* (2026). Tier 3. https://www.swimming.org/openwater/tips-practising-open-water/ (opened 2026-11-13)
-64. RNLI (Royal National Lifeboat Institution), *Float to Live (undated page; year is the year opened)* (2026). Tier 3. https://rnli.org/float (opened 2026-11-08)
-65. Outdoor Swimming Society (Kate Rew, author of The Outdoor Swimmers' Handbook), *Risks of Cold Water (published 3 February 2017, updated 30 May 2026)* (2026). Tier 2. https://www.outdoorswimmingsociety.com/risks-cold-water/ (opened 2026-11-08)
-66. National Weather Service (NOAA), *Cold Water Hazards and Safety (undated page; year is the year opened)* (2026). Tier 3. https://weather.gov/safety/coldwater (opened 2026-11-27)
-67. NHS, *Hypothermia (last reviewed 9 June 2023)* (2023). Tier 5. https://www.nhs.uk/conditions/hypothermia/ (opened 2026-11-09)
-68. British Triathlon (Wales), *Beginners guide to triathlon* (2026). Tier 3. https://www.britishtriathlon.org/wales/news/beginners-guide-to-triathlon---how_12969 (opened 2026-11-03)
-69. Triathlon Ireland, *Rules of Triathlon* (2026). Tier 3. https://www.triathlonireland.com/events/rules/ (opened 2026-11-22)
-70. USA Triathlon, *Multisport Rules* (2026). Tier 3. https://usatriathlon.org/multisport/rules (opened 2026-11-22)
+59. Centers for Disease Control and Prevention (National Institute for Occupational Safety and Health), *Signs and Symptoms of Rhabdomyolysis (updated 28 October 2026)* (2026). Tier 5. https://cdc.gov/niosh/rhabdo/signs-symptoms (opened 2026-11-29)
+60. NHS, *Symptoms of a heart attack (last reviewed 31 March 2026)* (2026). Tier 5. https://www.nhs.uk/conditions/heart-attack/symptoms/ (opened 2026-10-27)
+61. Swim England (Open Water Swimming Hub), *Swim England issues safety advice for open water swimming in hot weather (19 July 2022)* (2022). Tier 3. https://www.swimming.org/openwater/open-water-safety/ (opened 2026-11-08)
+62. Scottish Wildlife Trust (Living Seas snorkel trail), *Snorkel safety (last modified 16 July 2026)* (2026). Tier 3. https://snorkel.scottishwildlifetrust.org.uk/safety/ (opened 2026-11-13)
+63. U.S. National Park Service, Buck Island Reef National Monument, *Safety (last updated 10 August 2017)* (2017). Tier 3. https://www.nps.gov/buis/planyourvisit/safety.htm (opened 2026-11-13)
+64. Swim England (Open Water Swimming Hub), *Tips for practising in open water* (2026). Tier 3. https://www.swimming.org/openwater/tips-practising-open-water/ (opened 2026-11-13)
+65. RNLI (Royal National Lifeboat Institution), *Float to Live (undated page; year is the year opened)* (2026). Tier 3. https://rnli.org/float (opened 2026-11-08)
+66. Outdoor Swimming Society (Kate Rew, author of The Outdoor Swimmers' Handbook), *Risks of Cold Water (published 3 February 2017, updated 30 May 2026)* (2026). Tier 2. https://www.outdoorswimmingsociety.com/risks-cold-water/ (opened 2026-11-08)
+67. National Weather Service (NOAA), *Cold Water Hazards and Safety (undated page; year is the year opened)* (2026). Tier 3. https://weather.gov/safety/coldwater (opened 2026-11-27)
+68. NHS, *Hypothermia (last reviewed 9 June 2023)* (2023). Tier 5. https://www.nhs.uk/conditions/hypothermia/ (opened 2026-11-09)
+69. British Triathlon (Wales), *Beginners guide to triathlon* (2026). Tier 3. https://www.britishtriathlon.org/wales/news/beginners-guide-to-triathlon---how_12969 (opened 2026-11-03)
+70. Triathlon Ireland, *Rules of Triathlon* (2026). Tier 3. https://www.triathlonireland.com/events/rules/ (opened 2026-11-22)
+71. USA Triathlon, *Multisport Rules* (2026). Tier 3. https://usatriathlon.org/multisport/rules (opened 2026-11-22)

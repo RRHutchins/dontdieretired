@@ -279,9 +279,9 @@ guidance:
     topic: warning signs
     applies: [all]
     use: safety
-    text: Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned, stay hydrated before and during, and take extra care in hot, humid weather. Stop and rest if you feel especially sore or tired. Get emergency care (999, 911 in the US) for muscle swelling with intense muscle pain, or dark urine that is brown, red or tea-colored, which can appear one to three days after the effort.
-    for: [afmed-rhabdo]
-    note: Air Force Medicine (11 Aug 2026) on exercise-induced rhabdomyolysis, opened 28 Nov 2026; it also advises talking to a healthcare provider about medicines that may raise the risk and avoiding alcohol. Added with the Murph and Bataan guides. One official source only; look for an NHS or CDC page to add.
+    text: Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear.
+    for: [afmed-rhabdo, cdc-niosh-rhabdo-signs]
+    note: Air Force Medicine (11 Aug 2026) on exercise-induced rhabdomyolysis, opened 28 Nov 2026 and re-opened 29 Nov 2026, lists severe muscle discomfort, weak muscles, muscle swelling and dark urine that is brown, red or tea-colored, says symptoms usually develop one to three days after the muscle injury, and says to go to the emergency room for muscle swelling with intense muscle pain; it also advises talking to a healthcare provider about medicines that may raise the risk and avoiding alcohol. The build-up, hydration and stop-and-rest advice rests on it alone (it is not in the CDC page). CDC/NIOSH's Signs and Symptoms of Rhabdomyolysis (updated 28 Oct 2026, opened 29 Nov 2026) lists muscle cramps, aches or pains more severe than expected, dark (tea- or cola-colored) urine, and feeling weak or tired or unable to finish a workout you could do before; says pain and fatigue are often worse than expected for the effort, that symptoms may not begin until hours or days after the injury, and to seek medical treatment right away for any of them. The text now says "hours or a few days" to fit both, and "medical help straight away" for the signs both list, keeping emergency care for swelling with intense pain as Air Force Medicine says.
   - id: trail-water-services
     events: [camino-100km, coast-to-coast]
     topic: fuel and drink
@@ -296,6 +296,13 @@ guidance:
     use: rule
     text: Build your training walks from a few miles up to a full day's distance, carrying the pack you will use.
     for: [wanderlust-trek-prep, bmc-hill-fit, csj-camino-training, apoc-prepare-camino]
+  - id: pack-build-gradually
+    topic: key session
+    applies: [walking, multiday]
+    use: rule
+    text: Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance.
+    for: [cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage]
+    note: Cicerone (re-opened 29 Nov 2026) says the pack should not be too heavy at first, then build up the weight steadily as you build up the miles, over a build-up of at least three months. The Defense Centers for Public Health foot-marching page (last updated 10 Sep 2025, opened 29 Nov 2026) says to increase load weight and distance slowly, by 10% each time on separate days, and to allow 2 to 6 months from first training to maximum distances and loads; it also says to space foot marches at least a week apart and that more than four a month may be excessive, and HPRC (8 Sep 2021) quotes the Army Public Health Center's one ruck march every 10 to 14 days and warns that rucking too often or increasing the load too quickly can lead to overuse injury. Those spacing figures are for heavy military loads and conflict with Cicerone's daily walks with your trek pack, so they are left out. HPRC quotes the Army's guidance, so it shares the dod-public-health group. Added with the GORUCK and Timberline Trail guides.
 
   # ---------- altitude ----------
   - id: altitude-ascent-rate
