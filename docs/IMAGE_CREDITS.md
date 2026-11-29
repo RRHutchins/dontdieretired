@@ -248,3 +248,4 @@ Each photo is resized for the web and not otherwise changed.
 | todd-fisher-asteroid-leilani | File:USGS Lava on Makamae Street.jpg | USGS | Public domain | https://commons.wikimedia.org/wiki/File:USGS_Lava_on_Makamae_Street.jpg | 2026-11-06 |
 | trevor-barry-saturn-decagon | File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg | NASA / JPL-Caltech / SSI / Cornell | Public domain | https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg | 2026-10-14 |
 | virginia-ordaz-delta-college-degree | File:Delta College Campus.jpg | BronzeAnubis | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Delta_College_Campus.jpg | 2026-10-24 |
+| wilson-bentley-snowflake-photographs | File:Bentley Snowflake 890.jpg | Wilson Bentley | Public domain | https://commons.wikimedia.org/wiki/File:Bentley_Snowflake_890.jpg | 2026-11-29 |
