@@ -20,7 +20,7 @@ safety: Ultras in the mountains, the desert or winter can leave you far from hel
 tags: [ultra, ultras, ultramarathon, ultramarathons, race, races, trail, mile, miler, '100']
 # what the finder shows (labels only; the values live on each event)
 facets:
-  continent: {europe: Europe, north-america: North America, africa: Africa, asia: Asia, oceania: Oceania, south-america: South America}
+  continent: {europe: Europe, north-america: North America, africa: Africa, asia: Asia, oceania: Oceania, south-america: South America, antarctica: Antarctica}
   terrain: {mountain: Mountain, trail: Trail and path, road: Road, desert: Desert, winter: Winter, island: Island}
   entry: {open: Open entry, register: Register with the organiser (see its rules), ballot: Ballot or lottery, qualifier: Qualifying race needed, application: Application or invitation}
   series: {utmb: UTMB World Series, centurion: Centurion Running, mds: Marathon des Sables, spine: Spine Races, aravaipa: Aravaipa Running, destination-trail: Destination Trail, racingtheplanet: RacingThePlanet 4 Deserts, threshold: Threshold Trail Series, wtm: World Trail Majors, independent: Independent}
@@ -2997,12 +2997,313 @@ events:
   link: {label: 'Oh Meu Deus by UTMB: overview', url: 'https://ohmeudeus.utmb.world/en/overview', checked: '2026-11-28'}
   more:
   - {label: 'Oh Meu Deus by UTMB: 100M', url: 'https://ohmeudeus.utmb.world/races/omd100m', checked: '2026-11-28'}
+- id: coastal-challenge-costa-rica
+  name: The Coastal Challenge
+  series: independent
+  place: Quepos to Drake Bay
+  country: Costa Rica
+  continent: north-america
+  km: [249, 135]
+  distances: "Expedition: 249 km in six stages; Adventure: 135 km on the same route in shorter daily doses"
+  terrain: [trail]
+  format: stage
+  month: [2]
+  entry: [open]
+  entry_note: "Register online and pay a deposit to secure a slot; the organizer says slots are limited and sell out every year, and valid medical insurance plus travel/event insurance are mandatory. An 'Am I Ready?' check helps you choose between the Expedition and the Adventure."
+  note: Six days along Costa Rica's Pacific side from Quepos to Drake Bay at the edge of Corcovado National Park, with a shorter Adventure category on the same route.
+  link: {label: 'The Coastal Challenge: The Coastal Challenge 2027', url: 'https://thecoastalchallengecostarica.com/en', checked: '2026-11-29'}
+  more:
+  - {label: 'The Coastal Challenge: Save your slot', url: 'https://thecoastalchallengecostarica.com/index.php/registration', checked: '2026-11-29'}
+- id: jungle-ultra-peru
+  name: Jungle Ultra
+  series: independent
+  place: Manu National Park (finish in Pilcopata)
+  country: Peru
+  continent: south-america
+  km: [230]
+  distances: 230 km in 5 stages over 5 days (8-day event)
+  terrain: [trail]
+  format: stage
+  month: [5]
+  entry: [register, qualifier]
+  entry_note: "Enter through the organizer's 2027 entry form; you must have finished a marathon-length event within 12 months of your chosen race. You carry all mandatory kit, with water supplied at checkpoints about every 10 km and at camps."
+  note: A self-carried five-stage run from cloud forest down to the Amazon basin in Peru's Manu National Park.
+  link: {label: 'Beyond the Ultimate: Jungle Ultra', url: 'https://www.beyondtheultimate.co.uk/race/jungle-ultra/', checked: '2026-11-29'}
+  more:
+  - {label: 'Beyond the Ultimate: Enter the Jungle Ultra 2027', url: 'https://www.beyondtheultimate.co.uk/enter-a-race/jungle-ultra-2027/', checked: '2026-11-29'}
+- id: desert-ultra-namibia
+  name: Desert Ultra
+  series: independent
+  place: Spitzkoppe (base camp) to Save the Rhino Outpost, Namib Desert
+  country: Namibia
+  continent: africa
+  km: [250]
+  distances: 250 km (about 155 miles) in 5 stages over 5 days (7-day event)
+  terrain: [desert]
+  format: stage
+  month: [11]
+  entry: [register, qualifier]
+  entry_note: "Enter through the organizer's site; you must have finished a marathon-length event within 12 months of your chosen race. The field is 60 places, and you carry your own kit, food and sleeping gear."
+  note: A self-sufficient 250 km crossing of sand dunes and scrubland in the Namib, where the organizer gives daytime temperatures of 95 to 131°F (35 to 55°C).
+  link: {label: 'Beyond the Ultimate: Desert Ultra Marathon', url: 'https://www.beyondtheultimate.co.uk/race/desert-ultra/', checked: '2026-11-29'}
+- id: cape-leopard-wildrun
+  name: Cape Leopard Wildrun
+  series: independent
+  place: Cederberg Mountain Wilderness Area, Western Cape
+  country: South Africa
+  continent: africa
+  km: [85]
+  distances: "85 km in three stages (Stage 1: 24 km, Stage 2: 30 km, Stage 3: 31 km)"
+  terrain: [mountain, trail]
+  format: stage
+  month: [10]
+  entry: [register]
+  entry_note: Book through the organizer's 2027 event page; the page does not list entry requirements or say how places are allocated.
+  note: A multi-day journey from Cape Town into the Cederberg mountain wilderness on wilderness mountain tracks and trails, with no single stage longer than 31 km.
+  link: {label: 'Wildrun: Cape Leopard Wildrun 2027', url: 'https://www.wildrun.com/adventure/cape-leopard-wildrun-2027', checked: '2026-11-29'}
+- id: zion-ultras
+  name: Zion Ultras
+  series: aravaipa
+  place: Apple Valley, Utah
+  country: USA
+  continent: north-america
+  km: [156, 100, 60]
+  distances: "100 Mile (96.9 mi), 100K (60.3 mi), 60K (listed as 39.7 mi); also 30K and Half Marathon"
+  climb: "100 Mile: +10,481 ft; 100K: +5,646 ft"
+  terrain: [desert, trail]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Register through UltraSignup (a charity bib option runs through RunSignup); the page lists no qualifiers and does not say how places are allocated.
+  note: Desert singletrack, slickrock and exposed rim sections from Apple Valley toward Virgin, with views of Zion's sandstone walls.
+  time_limit: [{km: 161, hours: 36}, {km: 100, hours: 22}, {km: 60, hours: 14}]
+  link: {label: 'Aravaipa Running: Zion Ultras', url: 'https://www.aravaiparunning.com/zion/', checked: '2026-11-29'}
+- id: bryce-canyon-ultras
+  name: Bryce Canyon Ultras
+  series: aravaipa
+  place: Hatch, Utah
+  country: USA
+  continent: north-america
+  km: [161, 80, 60, 50]
+  distances: "100 Mile, 50 Mile (50.2 mi), 60K (37.4 mi), 50K (33.2 mi); also 30K and Half Marathon"
+  climb: "100 Mile: +14,002 ft; 50 Mile: +6,512 ft"
+  terrain: [mountain, trail]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register through Racegoat; the page lists no qualifiers and does not say how places are allocated.
+  note: High-altitude running past hoodoos, forest and plateau, with most miles between 7,000 and 9,000 feet according to the organizer.
+  time_limit: [{km: 161, hours: 36}, {km: 80, hours: 18}, {km: 60, hours: 15.5}, {km: 50, hours: 13}]
+  link: {label: 'Aravaipa Running: Bryce Canyon Ultras', url: 'https://www.aravaiparunning.com/bryce/', checked: '2026-11-29'}
+- id: grand-to-grand-ultra
+  name: Grand to Grand Ultra
+  series: independent
+  place: Kanab, Utah (race starts on the rim of the Grand Canyon)
+  country: USA
+  continent: north-america
+  km: [275]
+  distances: "171 miles / 275 km in 6 stages over 7 days; stages from about 8 miles (12 km) to about 53 miles (85 km)"
+  terrain: [desert, trail]
+  format: stage
+  month: [9]
+  entry: [open]
+  entry_note: "The field is limited to 170 with a quota per nationality, and registration closes on June 30, 2027, or earlier if quotas fill, after which applicants join a waiting list in the order received. Entrants choose a self-supported or supported category."
+  note: Runs from the Grand Canyon across northern Arizona and southern Utah, with about half the course on sand or sandy track, between about 5,000 and 8,700 feet.
+  time_limit: [{km: 85, hours: 34}]
+  link: {label: 'Grand to Grand Ultra: G2G 2027 Entry Details', url: 'https://g2gultra.com/g2g-registration/entry-details-g2g-2027', checked: '2026-11-29'}
+  more:
+  - {label: 'Grand to Grand Ultra: Homepage', url: 'https://g2gultra.com/', checked: '2026-11-29'}
+  - {label: 'Grand to Grand Ultra: FAQ', url: 'https://g2gultra.com/g2g-ultra-race/faq', checked: '2026-11-29'}
+- id: mogollon-monster-100
+  name: Mogollon Monster 100
+  series: aravaipa
+  place: Pine, Arizona
+  country: USA
+  continent: north-america
+  km: [162]
+  distances: 100 Mile (100.9 mi); also a 42K (26.7 mi)
+  climb: "100 Mile: 15,900 ft (the page also gives about 16,000 and 18,000 ft elsewhere)"
+  terrain: [mountain, trail]
+  format: single
+  month: [9]
+  entry: [qualifier]
+  entry_note: "Register through RaceGoat; 100 Mile entrants must have finished a race of at least 50 miles before race day and owe 8 hours of volunteer service (or a donation to a trail organization instead)."
+  note: A rugged, technical point-to-point course from east to west along the Mogollon Rim with grades of 30-45% in places, through desert and ponderosa pine between 5,300 and 8,000 feet.
+  time_limit: [{km: 162, hours: 38}]
+  link: {label: 'Aravaipa Running: Mogollon Monster 100', url: 'https://www.aravaiparunning.com/mogollon-monster/', checked: '2026-11-29'}
+- id: the-last-desert-antarctica
+  name: The Last Desert (Antarctica)
+  series: racingtheplanet
+  place: Antarctic Peninsula (ship sails from Ushuaia, Argentina)
+  country: Antarctica
+  continent: antarctica
+  km: [250]
+  distances: up to 250 km / 155 miles in up to six stages
+  terrain: [winter, island]
+  format: stage
+  entry: [qualifier]
+  entry_note: "You must first have finished at least two RacingThePlanet / 4 Deserts Ultramarathons; the registration page lists a 2028 edition, and places are by invitation from RacingThePlanet."
+  note: A multi-stage race on snow at island landing sites such as Half Moon, Danco and Deception Islands, reached by expedition ship from Ushuaia. These facts come from the 2026 edition's pages; the 2028 dates are not posted yet.
+  link: {label: 'RacingThePlanet: The Last Desert', url: 'https://www.racingtheplanet.com/antarctica', checked: '2026-11-29'}
+  more:
+  - {label: 'RacingThePlanet: Quick Facts - The Last Desert', url: 'https://www.racingtheplanet.com/antarctica/the-last-desert/quick-facts', checked: '2026-11-29'}
+  - {label: 'RacingThePlanet: Registration', url: 'https://www.racingtheplanet.com/registration', checked: '2026-11-29'}
+- id: kackar-by-utmb
+  name: Kaçkar by UTMB
+  series: utmb
+  place: Ayder Plateau, Kaçkar Mountains
+  country: Turkey
+  continent: asia
+  km: [82, 44]
+  distances: Kaçkar 100K (82 km), Kaçkar 50K (44 km), Kaçkar 20K, Ayder 4K
+  climb: 5,600 m on the 100K (82 km); 3,000 m on the 50K
+  terrain: [mountain, trail]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register through the UTMB registration site; the race pages link to separate registration conditions and a medical certificate page.
+  note: A UTMB World Series event running from the village of Ayder Plateau across the challenging peaks of the Kaçkar Mountains, with the 100K starting at 4 a.m.
+  time_limit: [{km: 82, hours: 24}]
+  link: {label: 'Kaçkar by UTMB: Kaçkar 100K', url: 'https://kackar.utmb.world/races/100k', checked: '2026-11-29'}
+  more:
+  - {label: 'Kaçkar by UTMB: home', url: 'https://kackar.utmb.world/', checked: '2026-11-29'}
+  - {label: 'Kaçkar by UTMB: about the event', url: 'https://kackar.utmb.world/discover/kackarbyutmb', checked: '2026-11-29'}
+- id: swisspeaks-trail
+  name: SwissPeaks Trail
+  series: independent
+  place: Valais, finishing at Le Bouveret
+  country: Switzerland
+  continent: europe
+  km: [643, 397, 168, 101, 73, 46]
+  distances: Odyssey 643 km, Legend 397 km, 100 Miles 168 km, Ultra 101 km, Challenge 72.6 km, Marathon 45.9 km, plus Half Marathon 21 km and Discovery 10 km
+  climb: 43,800 m on the Odyssey; 27,530 m on the Legend; 10,990 m on the 100 Miles; 6,000 m on the Ultra
+  terrain: [mountain, trail]
+  format: single
+  month: [8, 9]
+  entry: [register, application]
+  entry_note: Register online; the Legend and 100 Miles pages say no ITRA qualification or points are needed, the 100 Miles caps the field at 300, and the Odyssey is limited to 100 "strictly selected athletes."
+  note: The 11th edition runs from August 24 to September 5, 2027, "from the largest glacier in the Alps to the Bouveret" in the organizer's words, and the organizer rates the 397 km Legend from Brigerbad as "Expert" level.
+  link: {label: 'SwissPeaks Trail: The races', url: 'https://swisspeaks.ch/en/lescourses/', checked: '2026-11-29'}
+  more:
+  - {label: 'SwissPeaks Trail: home', url: 'https://swisspeaks.ch/en/', checked: '2026-11-29'}
+  - {label: 'SwissPeaks Trail: Legend', url: 'https://swisspeaks.ch/en/lescourses/legend/', checked: '2026-11-29'}
+  - {label: 'SwissPeaks Trail: 100 Miles', url: 'https://swisspeaks.ch/en/lescourses/100-miles/', checked: '2026-11-29'}
+- id: transylvania-100
+  name: Transylvania 100
+  series: independent
+  place: Bran Castle, Bran
+  country: Romania
+  continent: europe
+  km: [100, 80, 50]
+  distances: 100k, 80k and 50k ultras, plus a 30k and a 20k
+  terrain: [mountain, trail]
+  format: single
+  month: [5]
+  entry: [register, qualifier]
+  entry_note: Enter online (entries opened September 1, 2026, and close May 1, 2027); entries are checked against past trail experience, such as a trail run of at least 60 km with 2,000 m of climb for the 100k, or 40 km with 1,000 m for the 80k (Garmin or Strava training links are accepted).
+  note: The 12th edition starts all its races except the 20k beneath Bran Castle ("Dracula's Castle" on the organizer's page), with a long mandatory kit list that includes a compass and, for the longer races, a GPS with the track loaded.
+  link: {label: 'Transylvania 100: Info', url: 'https://www.transylvania100k.com/info', checked: '2026-11-29'}
+  more:
+  - {label: 'Transylvania 100: Races', url: 'https://www.transylvania100k.com/races', checked: '2026-11-29'}
+- id: margaret-river-ultra-marathon
+  name: Margaret River Ultra Marathon
+  series: independent
+  place: Hamelin Bay to Howard Park Winery
+  country: Australia
+  continent: oceania
+  km: [80]
+  distances: 80km ultra marathon (solo or relay teams of 2 to 5), 42km trail marathon
+  climb: about 1,700 m on the 80km
+  terrain: [trail]
+  format: single
+  month: [5]
+  entry: [ballot]
+  entry_note: 2027 places were allocated by a ballot that ran November 5 to 8, 2026, with the draw on November 10; unsuccessful applicants are offered the chance to join a waitlist, which does not guarantee entry.
+  note: The 10th edition (May 8-9, 2027) starts at Hamelin Bay in the south and finishes at Howard Park Winery, and the 80km course closes at the finish at 10:15 p.m.
+  link: {label: 'Rapid Ascent: Margaret River Ultra Marathon overview', url: 'https://margaretriver.rapidascent.com.au/?p=1424', checked: '2026-11-29'}
+  more:
+  - {label: 'Rapid Ascent: Enter Online', url: 'https://margaretriver.rapidascent.com.au/event-entry/enter-online/', checked: '2026-11-29'}
+  - {label: 'Rapid Ascent: Rules and Cutoffs', url: 'https://margaretriver.rapidascent.com.au/event-details/the-race/rules-and-cutoffs/', checked: '2026-11-29'}
+- id: ultra-wales-50
+  name: Ultra Wales 50
+  series: independent
+  place: Coed-y-Brenin Visitor Centre, Dolgellau
+  country: Wales
+  continent: europe
+  km: [82]
+  distances: 51 miles (about 82 km)
+  climb: 2,898 m (marked "tbc" by the organizer)
+  terrain: [mountain, trail]
+  format: single
+  month: [6]
+  entry: [register, qualifier]
+  entry_note: Entrants must be at least 20 and must have finished an organized event of at least marathon distance; the field is 500.
+  note: The 8th edition (June 19, 2027) climbs Cadair Idris and crosses the Barmouth estuary, with no pacers or drop bags and a GPS tracker as mandatory kit.
+  time_limit: [{km: 82, hours: 20}]
+  link: {label: 'GBultras: Ultra Wales', url: 'https://www.gbultras.com/ultra-wales/', checked: '2026-11-29'}
+- id: pennine-barrier-ultra-50
+  name: Pennine Barrier Ultra 50
+  series: independent
+  place: Malham, Yorkshire Dales National Park
+  country: England
+  continent: europe
+  km: [80]
+  distances: 50 miles (about 80 km)
+  climb: 2,593 m
+  terrain: [trail]
+  format: single
+  month: [5]
+  entry: [register, qualifier]
+  entry_note: Entrants must be at least 20 and must have finished an organized event of at least marathon distance (solo and training runs do not count); the 750 places for 2027 are sold out with no waitlist (a few places remain through the Grand Slam and charity partners).
+  note: The 10th edition (May 1, 2027) loops from Malham over the Yorkshire Three Peaks (Pen-y-Ghent, Whernside and Ingleborough) past Malham Cove and Ribblehead Viaduct.
+  time_limit: [{km: 80, hours: 18}]
+  link: {label: 'GBultras: Pennine Barrier Ultra 50', url: 'https://www.gbultras.com/pennine-barrier-50/', checked: '2026-11-29'}
+- id: ultra-trail-mogan
+  name: Ultra-Trail Mogan by UTMB
+  series: utmb
+  place: Jun'anli, Moganshan
+  country: China
+  continent: asia
+  km: [96, 67, 52]
+  distances: DMG 96 km, CMG 67 km, MMG 52 km, plus NMG 36 km, EMG 23 km and a 10K
+  climb: 5,000 m on the DMG (96 km)
+  terrain: [mountain, trail]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Registration for all 2027 races is open on the UTMB site with a MyUTMB account; the pages opened give no age or medical rules, so check the registration conditions before entering.
+  note: A UTMB World Series event on Moganshan, which the organizer calls the "First Mountain South of the Yangtze River," through bamboo forest and terraced tea plantations, with the DMG starting at 8 p.m.
+  time_limit: [{km: 96, hours: 28}]
+  link: {label: 'Ultra-Trail Mogan by UTMB: 100K', url: 'https://mogan.utmb.world/races/DMG', checked: '2026-11-29'}
+  more:
+  - {label: 'Ultra-Trail Mogan by UTMB: home', url: 'https://mogan.utmb.world/', checked: '2026-11-29'}
+  - {label: 'Ultra-Trail Mogan by UTMB: List of races', url: 'https://mogan.utmb.world/races', checked: '2026-11-29'}
+- id: bucovina-ultra-rocks
+  name: Bucovina Ultra Rocks by UTMB
+  series: utmb
+  place: Câmpulung Moldovenesc
+  country: Romania
+  continent: europe
+  km: [114, 72, 48]
+  distances: Ultra Rocks 114K, Four Summits 72K, Lady's Rocks 48K, plus Rocky 33K, Radical 20K, Rumble Rock 15K and a 5K
+  climb: 7,000 m on the Ultra Rocks (114 km)
+  terrain: [mountain, trail]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Register through the UTMB site; the race pages link to separate registration conditions and a mandatory equipment list.
+  note: The Ultra Rocks starts at 11 p.m. and crosses the Rarău, Giumalău and Pietrosu Bistriței massifs and the ancient Slătioara Forest in Romania's Bucovina region.
+  time_limit: [{km: 114, hours: 32.5}]
+  link: {label: 'Bucovina Ultra Rocks by UTMB: Ultra Rocks', url: 'https://bucovina.utmb.world/races/UR100M', checked: '2026-11-29'}
+  more:
+  - {label: 'Bucovina Ultra Rocks by UTMB: List of races', url: 'https://bucovina.utmb.world/races', checked: '2026-11-29'}
+  - {label: 'Bucovina Ultra Rocks by UTMB: About the event', url: 'https://bucovina.utmb.world/discover/the-event/concept', checked: '2026-11-29'}
 guides:
 - slug: kit-by-environment
-  title: Ultra running kit for mountains, desert, winter and lowland trails
+  title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
   short: What to carry, by environment
   seo_title: 'Ultramarathon kit list: mountain, desert, winter, trail'
-  description: What race organisers make ultra runners carry in the Alps, the Sahara, a British winter and on lowland trails, and why each item is on the list.
+  description: What race organizers make ultra runners carry in the Alps, the Sahara, the Arctic, the jungle and on lowland trails, and why each item is on the list.
   standfirst: The fastest way to learn what an ultra needs is to read the organisers' mandatory kit lists. They are written by the people who send out the rescue teams.
   detail:
   - h: Start with the race's own kit list
@@ -3017,6 +3318,8 @@ guides:
       - [Alpine mountain, 'Heat above 30°C (86°F), cold down to about -10°C (14°F) above 2,000 m, rain, hail or snow, one or two nights outside', 'Enough to wait safely for a rescue team in bad weather, carried for the whole race', 'UTMB, Lavaredo, Eiger Ultra Trail']
       - [High altitude, 'Several climate zones in one race, ice-cold streams, snowfields', Layers for the cold at height as well as the heat lower down, 'Hardrock 100, Leadville Trail 100']
       - [British winter, 'Long nights, wind and wet on open moorland, days without a bed', 'A sleeping bag, an insulated jacket, gloves to a set standard, navigation by GPS set to the British National Grid', Montane Winter Spine]
+      - [Snow and Arctic, 'Air temperatures far below zero, water that freezes, nights out alone on the trail', 'A sleeping bag rated to -20°F (Arrowhead) or -40°C (-40°F, Yukon), a bivy sack or tent, a stove, fuel and a pot to melt snow, insulated bottles, at least a day of food', 'Arrowhead 135, Yukon Arctic Ultra']
+      - [Jungle and tropical, 'Heat, humidity, mud and downpours', 'Water you carry between checkpoints, a phone that can reach the organizers, a headlamp, dry bags; in a self-carried race, a hammock and sleeping kit', 'Jungle Ultra (Peru), The Coastal Challenge (Costa Rica)']
       - [Desert stage race, 'Carrying a week of food in the heat', 'Every meal for the stages (MDS suggests 10 to 12 meals, at least 2,000 kcal a day), with water handed out only at checkpoints and camp', 'Marathon des Sables, MDS 120']
   - h: Lowland trails and riverside 100s
     p:
@@ -3035,6 +3338,17 @@ guides:
     p:
     - In a Marathon des Sables race you carry all your food from the start. For the three-stage MDS 120 races, the organisers suggest planning for 10 to 12 meals with at least 2,000 kcal a day. Water is the one thing handed out, at checkpoints every 8 to 12 km and 5 litres at camp after each stage, for drinking, cooking and washing.
     - Every gram is carried for the whole week, so it is worth weighing your food and kit before you pack.
+  - h: Snow and Arctic ultras
+    p:
+    - In races run in deep cold the list is built around one question: can you survive a night alone on the trail? The Arrowhead 135 in northern Minnesota, held at the coldest time of year, makes you carry from start to finish a sleeping bag rated to -20°F (about -29°C) or colder (you must prove the rating at gear check, so leave the tags on), an insulated sleeping pad, a bivy sack or tent (a space blanket or tarp does not count), a stove, a pot of at least 1 pint, fire starters and fuel, and at least a day of readily edible food (3,000 calories). Its 2026 rules note that in 2019 the air reached -40°F with a wind chill of -55°F.
+    - Water is the hard part. Arrowhead asks for an insulated water container of 2 quarts (just under 2 liters), because water freezes in cold years and the only reliable sources are the checkpoints or snow you melt. Cold also drains batteries, so a headlamp needs spares, and you must be able to explain your plan for preventing frostbite at the gear check.
+    - The Yukon Arctic Ultra in Canada goes further. Its rules ask for a sleeping bag with a comfort limit of -40°C (-40°F) or lower under the EN 13537 standard, a winter sleeping mat with an R-value of at least 6 plus a closed-cell foam pad, an expedition down jacket, an expedition multi-fuel stove, two head torches, and vacuum-insulated bottles holding at least 3 liters in all, with which you must leave each checkpoint; the rules add that water at remote checkpoints may not always be boiling hot. Its gear page explains that gas stoves are not allowed because they are unreliable below about -20°C (-4°F).
+    - Both races stress managing sweat. The Yukon rules warn that "Not eating and not hydrating enough seriously increases the risk of hypothermia and frostbite!" and can hold a runner who reaches the first checkpoint sweating more than they should; Arrowhead says moisture management should be part of your race strategy and that wet clothes will not be dried at its MelGeorges or Gateway checkpoints.
+  - h: Jungle and tropical stage races
+    p:
+    - In the jungle the problem is wet, not cold. Beyond the Ultimate's Jungle Ultra runs 230 km (about 143 miles) in five stages through Peru's Manu National Park, and its race page says everything you need (clothes, medical supplies, food and sleeping kit) goes on your back, with drinking water at checkpoints about every 10 km (6 miles) and at camp. It gives daytime temperatures of 20°C to 30°C (68°F to 86°F) and evenings of 5°C to 20°C (41°F to 68°F), so a light sleeping bag still earns its place. The full mandatory list is in the race pack, not on the website.
+    - The organizers' own tips (2024) are a useful start for any humid race. Learn to set up and sleep in your hammock before you go, because it will be your only sanctuary from the elements; put important kit in dry bags; choose lightweight, quick-drying clothes; keep your buff and hat wet and keep up your electrolytes; and learn how to look after your feet.
+    - Some tropical races ask for much less. The Coastal Challenge's 2027 rules for its six stages on Costa Rica's Pacific coast ask for a hydration system of at least 1 liter carried at all times, your own cup or flask for aid stations, a whistle, a headlamp of at least 50 lumens, a mobile phone with a local SIM to reach the organizers in an emergency, and the course GPX files that you can consult during the race.
   - h: What we have not done
     p:
     - We have not tested any of this kit, and nothing on this page is a recommendation of a brand. The kit links below are searches on Amazon so you can compare items against your race's list. Check every item against the official list, which is the only one a kit check will accept.
@@ -3045,6 +3359,10 @@ guides:
     a: Centurion asks for a jacket rated to at least 10,000 mm with sealed seams (and a hood for the Thames Path 100). Other races set their own standard, so check the wording for yours.
   - q: How much water do I need to carry?
     a: Centurion's lowland 100s ask for at least 1 litre. Mountain, hot and desert races may ask for more, or space the water stations further apart, so check your race.
+  - q: What sleeping bag do winter ultras ask for?
+    a: It depends on the race. The Arrowhead 135 asks for a bag rated to -20°F or colder, and the Yukon Arctic Ultra for a comfort limit of -40°C (-40°F) or lower under EN 13537. Both check your sleeping bag at the kit check (Arrowhead asks you to prove the rating, and Yukon looks closely at its loft).
+  - q: Do jungle stage races need a tent?
+    a: The Jungle Ultra in Peru has you sleep in a hammock, which its organizers describe as your only sanctuary from the elements. Check your own race's list, which may be in the race pack rather than on the website.
   kit:
   - {name: Running vest or race pack, why: 'big enough for your race''s full list with water; try it packed, not empty', url: 'https://www.amazon.co.uk/s?k=trail+running+vest+12l'}
   - {name: Waterproof running jacket with taped seams, why: 'check the hydrostatic head (10,000 mm or more) and that the seams are sealed, as kit checks ask for both', url: 'https://www.amazon.co.uk/s?k=waterproof+running+jacket+taped+seams'}
@@ -3053,6 +3371,8 @@ guides:
   - {name: Soft flasks, why: 'carry at least the volume your race asks for; soft flasks pack down as you drink', url: 'https://www.amazon.co.uk/s?k=soft+flask+500ml+running'}
   - {name: Trekking poles, why: 'useful on long mountain climbs; check your race allows them and practise with them first', url: 'https://www.amazon.co.uk/s?k=folding+trail+running+poles'}
   - {name: Desert gaiters, why: keep sand out of your shoes on desert stage races, url: 'https://www.amazon.co.uk/s?k=desert+running+gaiters+sand'}
+  - {name: Insulated water bottle or flask, why: 'check the volume your winter race asks for (Arrowhead 2 quarts; Yukon at least 3 liters, vacuum-insulated)', url: 'https://www.amazon.co.uk/s?k=vacuum+insulated+flask+1l'}
+  - {name: Dry bags, why: 'for jungle and wet races; check the sizes fit inside your pack', url: 'https://www.amazon.co.uk/s?k=lightweight+dry+bag+set'}
   sources:
   - {label: 'Centurion Running, Thames Path 100 2025 (mandatory kit)', url: 'https://centurionrunning.com/races/thames-path-100-2025', checked: '2026-11-17'}
   - {label: 'Centurion Running, Autumn 100 2024 (recommended map and compass)', url: 'https://www.centurionrunning.com/races/autumn-100-2024', checked: '2026-11-17'}
@@ -3064,6 +3384,12 @@ guides:
   - {label: 'The Spine Race, FAQs (GPS set-up)', url: 'https://www.thespinerace.com/spine-hq/faqs/', checked: '2026-11-17'}
   - {label: 'The Spine Race, Sprint North', url: 'https://www.thespinerace.com/race/montane-winter-spine/sprint-north/', checked: '2026-11-17'}
   - {label: 'Marathon des Sables, MDS 120 Morocco 2027', url: 'https://marathondessables.com/en/event/mds-120-morocco-2027', checked: '2026-11-17'}
+  - {label: 'Arrowhead 135, Race Rules (2026)', url: 'https://arrowheadultra.com/race-rules/', checked: '2026-11-29'}
+  - {label: 'Yukon Arctic Ultra, The Rules (updated 30 March 2025)', url: 'https://arcticultra.de/the-rules/', checked: '2026-11-29'}
+  - {label: 'Yukon Arctic Ultra, Gear', url: 'https://arcticultra.de/gear/', checked: '2026-11-29'}
+  - {label: 'Beyond the Ultimate, Jungle Ultra', url: 'https://www.beyondtheultimate.co.uk/race/jungle-ultra/', checked: '2026-11-29'}
+  - {label: 'Beyond the Ultimate, Our Top Ten Tips for Conquering the Jungle Ultra (2 April 2024)', url: 'https://www.beyondtheultimate.co.uk/our-top-ten-tips-for-conquering-the-jungle-ultra-by-beyond-the-ultimate/', checked: '2026-11-29'}
+  - {label: 'The Coastal Challenge, The rules of the race (2027)', url: 'https://thecoastalchallengecostarica.com/en/rules', checked: '2026-11-29'}
 - slug: how-to-get-a-place
   title: How to get a place in the big ultras
   short: Lotteries, qualifiers and Running Stones
