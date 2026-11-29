@@ -1,6 +1,6 @@
-# Guidance engine report (2026-11-28)
+# Guidance engine report (2026-11-29)
 
-150 sources, 101 statements, 13 event profiles. Core 87, supported 14, thin 0, contested 0.
+152 sources, 101 statements, 13 event profiles. Core 88, supported 13, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -27,6 +27,7 @@
 - Centers for Disease Control and Prevention (CDC), National Center for Injury Prevention and Control, *Preventing Falls and Hip Fractures (27 January 2026)* (2026). Opened 2026-11-12.
 - European Journal of Sport Science 13(1) and Medicine & Science in Sports & Exercise 45(1) (Meeusen, Duclos, Foster, Fry, Gleeson, Nieman, Raglin, Rietjens, Steinacker and Urhausen; Loughborough University repository copy), *Prevention, diagnosis and treatment of the overtraining syndrome: Joint consensus statement of the European College of Sport Science (ECSS) and the American College of Sports Medicine (ACSM)* (2013). Opened 2026-11-16.
 - NHS, *Walking for health (last reviewed 15 December 2022)* (2022). Opened 2026-11-18.
+- Centers for Disease Control and Prevention (National Center for Environmental Health), *Heat and Athletes (Heat Health; dated 25 June 2024)* (2024). Opened 2026-11-29.
 - Centers for Disease Control and Prevention, *Heat-Related Illnesses (fact sheet, undated; code CS280226)* (2026). Opened 2026-11-26.
 - Air Force Medicine (Air Force Materiel Command Office of the Command Surgeon General; Greg Chadwick, quoting Dr. Michael Richards), *Exercise-induced rhabdomyolysis: A potentially life-threating condition (11 August 2026)* (2026). Opened 2026-11-28.
 
@@ -134,6 +135,7 @@
 - USA Triathlon (Beatrice Black), *Feel good about open water swimming* (2023). Opened 2026-11-22.
 - Royal Parks Half Marathon (plan powered by Coopah), *Royal Parks Half Marathon Training Plan: Beginner* (2026). Opened 2026-11-23.
 - Great Run (organiser of the Great North Run), *Hydration tips for runners* (2025). Opened 2026-11-23.
+- Lakeland 50 and 100 (race organizers), *Enter Lakeland 50 & 100* (2026). Opened 2026-11-29.
 - American Pilgrims on the Camino, *What to Expect on the Camino (last updated 14 May 2026)* (2026). Opened 2026-11-26.
 - American Pilgrims on the Camino, *Where to Sleep on the Camino: Albergues and More (last updated 8 May 2026)* (2026). Opened 2026-11-26.
 - Xunta de Galicia (Way of Saint James in Galicia, official web), *Public network of Pilgrims' hostels in The Way of Saint James* (2026). Opened 2026-11-26.
@@ -199,7 +201,7 @@
 | core | 10 | before you start | If you have a health condition or are worried about your health, speak to your GP (family doctor) before you start training. | nhs-c25k, nathnac-altitude |
 | core | 10 | key session | Build one long session a week at an easy effort, growing towards the length and duration of the challenge itself. | higdon-novice1, bmc-hill-fit, emf-half-beginner, bhf-l2b-training |
 | core | 10 | feet | Deal with a hot spot as soon as you feel it. Cover a blister with a soft or padded plaster and do not burst it; get advice if it shows signs of infection. | nhs-blisters, bmc-long-distance, apoc-what-to-expect |
-| core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness |
+| core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness, cdc-heat-athletes |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
@@ -229,6 +231,7 @@
 | core | 7 | why | The long session prepares you for the length of the day itself. Its pace does not matter; covering the time or distance does, so keep it at a conversational effort. | higdon-novice1, bmc-hill-fit, ydnpa-three-peaks |
 | core | 7 | why | Easy sessions add fitness without leaving you too tired for the long session. Top endurance athletes do about four in five of their sessions at this low effort. | ea-training-pace, ijspp-2010-intensity |
 | core | 7 | why | Rest days are when your body recovers from the work and adapts to it. The NHS's beginner running plan puts a rest day between every run. | nhs-c25k, rc-down-weeks |
+| core | 7 | before you start | If you have trained for a marathon, you are well on the way to a first 50 km ultra on similar ground. One 50K plan follows marathon training for its first 18 weeks, then builds the long run to about five hours. | irunfar-first-ultra, higdon-ultra-50k, lakeland-enter |
 | core | 6 | body maintenance | Stretch after a long day if it feels good, but do not rely on stretching to prevent injury; trials found it made no difference, unlike strength and balance work. | lauersen-2014, bmc-hill-fit |
 | core | 6 | on the day | Thunderstorms and lightning are a serious hazard on a high mountain. If storms are forecast, plan to be off the summit by noon, and at the first sign of lightning leave the summit and any exposed ridge. Be ready for high wind, freezing temperatures, rain or snow in any month. | inyo-whitney-leaflet, nps-yose-lightning |
 | core | 6 | on the day | If you hear thunder, lightning is close enough to be a danger. Get off peaks, ridges and other high, exposed ground at once and head lower; the only safe shelter is a substantial building or a hard-topped vehicle, so make for one if it is near, and stay there until 30 minutes after the last thunder. | nps-yose-lightning, usfs-lightning |
@@ -260,7 +263,6 @@
 | supported | 5 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit |
 | supported | 5 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills |
 | supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
-| supported | 4 | before you start | If you have trained for a marathon, you are well on the way to a first 50 km ultra on similar ground. One 50K plan follows marathon training for its first 18 weeks, then builds the long run to about five hours. | irunfar-first-ultra, higdon-ultra-50k |
 | supported | 4 | key session | Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to. | higdon-ultra-50k, irunfar-first-ultra |
 | supported | 4 | key session | Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills; you do not need to train on the course itself. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |

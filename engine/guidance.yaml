@@ -273,8 +273,8 @@ guidance:
     applies: [multiday]
     use: safety
     text: On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness.
-    for: [nhs-heat, cdc-heat-illness]
-    note: The CDC sheet (cdc-heat-illness) backs the heat-stroke signs, calling 911 and cooling down; its threshold for getting help with heat exhaustion is symptoms lasting more than 1 hour, so the 30 minutes here is the NHS figure, and the cold drinks and 11am to 3pm advice rest on the NHS alone.
+    for: [nhs-heat, cdc-heat-illness, cdc-heat-athletes]
+    note: CDC's Heat and Athletes page (opened 29 Nov 2026, added with the ultramarathon and Army Ten-Miler guides) adds, for athletes, drinking more water than usual without waiting for thirst, training at cooler times and starting slowly, and stopping all activity to get somewhere cool if you feel faint or weak; it is the same CDC group, so the statement's weight is unchanged. The CDC sheet (cdc-heat-illness) backs the heat-stroke signs, calling 911 and cooling down; its threshold for getting help with heat exhaustion is symptoms lasting more than 1 hour, so the 30 minutes here is the NHS figure, and the cold drinks and 11am to 3pm advice rest on the NHS alone.
   - id: rhabdo-warning-signs
     topic: warning signs
     applies: [all]
@@ -705,7 +705,8 @@ guidance:
     events: [first-ultra]
     use: advice
     text: If you have trained for a marathon, you are well on the way to a first 50 km ultra on similar ground. One 50K plan follows marathon training for its first 18 weeks, then builds the long run to about five hours.
-    for: [irunfar-first-ultra, higdon-ultra-50k]
+    for: [irunfar-first-ultra, higdon-ultra-50k, lakeland-enter]
+    note: The Lakeland 50 and 100 organizers (entry page, opened 29 Nov 2026) advise having run at least a marathon on mountain terrain before their 50-mile race, which has no formal entry criteria.
   - id: ultra-walking
     topic: key session
     applies: [running]
