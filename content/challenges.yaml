@@ -26017,16 +26017,163 @@
   company: either
   regions:
   - us
-  why: A Meals on Wheels volunteer collects meals from a central location and delivers them along a set route to people at home, with a greeting and a brief chat at each door. Shifts are built to fit inside a lunch break, and local providers set weekly, monthly or occasional schedules.
+  - uk
+  why: A Meals on Wheels volunteer collects meals from a kitchen and takes them along a set route to people at home, with a greeting and a quick check that each person is well. Routes usually take one and
+    a half to two hours, and several providers in both the US and the UK repay your mileage.
   start:
-  - Fill in the volunteer form on the Meals on Wheels America site with your ZIP code to be matched with a local provider.
-  - Ring the provider it sends you and ask about routes, schedules and any background check.
-  - Ride along on one delivery route before you commit to a regular slot.
+  - In the US, fill in the Meals on Wheels America volunteer form with your ZIP code to be given a local provider; in the UK, ask your council or local Age UK whether it runs a meals service.
+  - Call the provider and ask about route days, checks (background or DBS), insurance and mileage.
+  - Shadow an experienced driver on one round before you take a regular slot.
   links:
-  - label: Meals on Wheels America volunteer page
+  - label: Meals on Wheels America volunteer page (matches you with a local provider)
     url: https://www.mealsonwheelsamerica.org/volunteer/
     region: us
-    checked: '2026-10-08'
+    checked: '2026-11-30'
+  - label: Meals on Wheels People (Portland area), volunteer opportunities
+    url: https://www.mowp.org/volunteer/volunteer-opportunities/
+    region: us
+    checked: '2026-11-30'
+  - label: Age UK, volunteer with your local Age UK
+    url: https://www.ageuk.org.uk/get-involved/volunteer/local-services-volunteer
+    region: uk
+    checked: '2026-11-30'
+  - label: Age UK Cornwall, Meals on Wheels volunteers
+    url: https://ageuk.org.uk/cornwall/get-involved/volunteer/meals-on-wheels-volunteers
+    region: uk
+    checked: '2026-11-30'
+  safety: You will be driving and carrying meals to doorsteps, and some providers ask that you can lift 25 lb (11 kg) repeatedly. If someone does not answer or seems unwell, follow your provider's procedure
+    and report it rather than handling it alone.
+  seo_title: 'Meals on Wheels volunteer: routes, checks and mileage'
+  description: What a Meals on Wheels volunteer route is like, the checks and car rules real providers ask for, mileage paid as listed, and how to start in the US or UK.
+  detail:
+  - h: What a route is really like
+    p:
+    - Meals on Wheels America describes the shift simply. You check in at your local provider, collect your route and insulated bags of meals, ask staff or experienced volunteers any questions, then head
+      out on the route. At each stop someone is expecting you; you greet them by name, hand over the meal and check in, sometimes briefly and sometimes for a longer chat. For many people you will be the
+      only visitor that day.
+    - Meals on Wheels America says volunteer opportunities generally fit within a lunch break of up to an hour and a half, though that varies by provider. Meals on Wheels People in Portland, Oregon, has
+      drivers pick up between 10am and noon for a route of about an hour and a half; Elmbridge's service starts pick-up at 11:30am for a round of about two hours. In most US areas you use your own car,
+      though some city routes are done on foot or by public transit.
+    - You can usually set a weekly, monthly or as-needed schedule. Elmbridge drivers keep the same day each week or fortnight on a rota, and drivers in Oneida County, Wisconsin, often choose one route a
+      week.
+  - h: What real providers ask for, side by side
+    table:
+      head:
+      - Provider
+      - Route and time
+      - Checks and car
+      - Mileage (as last listed)
+      rows:
+      - - Meals on Wheels People, Portland, Oregon (US)
+        - About 1.5 hours, Monday to Thursday
+        - 18+, driver's license, insurance, own car, criminal background check, lift 25 lb (11 kg)
+        - Reimbursement available
+      - - LSS Meals on Wheels, various locations (US)
+        - No minimum hours
+        - 18+ or supervised, driver's license, own car, motor vehicle record check
+        - Reimbursement available
+      - - Agency on Aging Area 4, Yuba and Sutter counties, California (US)
+        - Morning routes Wed to Fri; 2 to 3 hours a week for at least 3 months
+        - Orientation, proof of auto insurance, background check
+        - Set rate paid for gas, by claim form
+      - - Oneida County ADRC, Wisconsin (US)
+        - Often one route a week
+        - Ask the ADRC
+        - $0.70 a mile (about 54p)
+      - - Elmbridge Community Support Services (UK)
+        - About 2 hours, weekdays from 11:30am
+        - Driving licence, own car with MOT, insurance covering deliveries, enhanced DBS, two references
+        - Paid by bank transfer
+      - - Age UK Cornwall (UK)
+        - Any hours Mon to Fri at Newquay and Falmouth, Tue to Thu at St Austell
+        - Enhanced DBS and references; own car or a charity electric vehicle
+        - Not stated
+      - - Age UK Plymouth (UK)
+        - 12 to 2pm, about 2 hours a day
+        - Driving licence, own car, business insurance
+        - Mileage paid; ask the rate (the role outline's figure is unclear)
+    after: The checks matter most for planning. Several UK providers ask for an enhanced DBS check (the UK criminal record check) and insurance that covers volunteer deliveries, so ring your insurer before
+      your first round. In the US the screening ranges from a driving-record check to a full criminal background check.
+  - h: Meals on Wheels in the UK
+    p:
+    - There is no single national Meals on Wheels volunteer scheme in the UK. Services are run locally, by councils such as Elmbridge and by charities such as local Age UKs in Cornwall and Plymouth, so
+      start by asking your council or local Age UK.
+    - The UK roles are a little more hands-on with food. Age UK Plymouth's drivers record the temperature of hot and cold meals at the end of each route and bring back empty containers, and Age UK Cornwall's
+      volunteers also help pack meals. Age UK Cornwall trains its volunteers in safeguarding, lone working, data protection, Dementia Friends support and digital skills, and Elmbridge's induction is a shadowed
+      round with a current driver.
+  - h: Other ways in if you do not want to drive
+    list:
+    - 'Kitchen and dining center help: Meals on Wheels People takes volunteers for meal prep, packing, serving and dishwashing in 2- to 4-hour shifts.'
+    - 'Phone calls: its Friendly Chats volunteers make weekly calls to participants remotely, on their own time (18+, smartphone, criminal background check).'
+    - 'Cooking lunch at an activity center, or driving people to activities: both are among the local Age UK roles listed on Age UK''s volunteering page.'
+    - 'Volunteer driving in Britain: Royal Voluntary Service drivers take people to appointments, social groups and the shops, with training given and travel expenses repaid; its page does not mention meal
+      delivery.'
+  faq:
+  - q: How long does a Meals on Wheels delivery route take?
+    a: Meals on Wheels America says most shifts fit within a lunch break of up to an hour and a half. Meals on Wheels People in Portland quotes about 1.5 hours, and Elmbridge about 2 hours.
+  - q: Do Meals on Wheels volunteers get paid mileage?
+    a: Many providers repay mileage. Oneida County, Wisconsin, lists $0.70 a mile, Meals on Wheels People and LSS say reimbursement is available, and Elmbridge pays by bank transfer; ask your provider for
+      its current rate.
+  - q: Do you need a background check to deliver Meals on Wheels?
+    a: Often, depending on the provider. US programs range from a driving-record check to a criminal background check, and UK providers such as Elmbridge and Age UK Cornwall ask for an enhanced DBS check.
+  - q: Can I volunteer for Meals on Wheels without a car?
+    a: Meals on Wheels America says some urban routes are done on foot or by public transit, and it also lists roles in meal preparation, client check-ins and administrative support.
+  - q: How do I volunteer for Meals on Wheels in the UK?
+    a: Services are local, so ask your council or local Age UK whether it runs a meals service. Expect a driving licence, insurance that covers deliveries and, with many providers, an enhanced DBS check.
+  sources:
+  - label: Meals on Wheels America, Volunteer
+    url: https://www.mealsonwheelsamerica.org/volunteer/
+    checked: '2026-11-30'
+  - label: 'Meals on Wheels America, Journey of a Volunteer: What It''s Really Like to Volunteer with Meals on Wheels'
+    url: https://www.mealsonwheelsamerica.org/stories/journey-of-a-volunteer-what-its-really-like-to-volunteer-with-meals-on-wheels/
+    checked: '2026-11-30'
+  - label: Meals on Wheels People, Volunteer opportunities
+    url: https://www.mowp.org/volunteer/volunteer-opportunities/
+    checked: '2026-11-30'
+  - label: LSS Meals on Wheels volunteer
+    url: https://lssmn.org/volunteer/lss-meals-wheels-volunteer
+    checked: '2026-11-30'
+  - label: Agency on Aging Area 4, Make Meals on Wheels deliveries in Yuba/Sutter counties
+    url: https://agencyonaging.specialdistrict.org/make-meals-on-wheels-deliveries-in-yuba-sutter-counties
+    checked: '2026-11-30'
+  - label: Oneida County ADRC, Volunteer opportunities
+    url: https://adrc.oneidacountywi.gov/services/volunteer-opportunities/
+    checked: '2026-11-30'
+  - label: Elmbridge, Volunteer profile, Meals on Wheels driver (weekday)
+    url: https://www.elmbridge.gov.uk/sites/default/files/2024-03/Volunteer%20Profile%20-%20Meals%20on%20Wheels%20Volunteer%20-%20Weekday.pdf
+    checked: '2026-11-30'
+  - label: Age UK Cornwall, Meals on Wheels volunteers
+    url: https://ageuk.org.uk/cornwall/get-involved/volunteer/meals-on-wheels-volunteers
+    checked: '2026-11-30'
+  - label: Age UK Plymouth, Home hot meals delivery driver role
+    url: https://www.ageuk.org.uk/bp-assets/globalassets/plymouth/original-blocks/get-involved/volunteer/home-hot-meals-delivery-driver.pdf
+    checked: '2026-11-30'
+  - label: Age UK, Volunteer with older people
+    url: https://www.ageuk.org.uk/get-involved/volunteer/local-services-volunteer
+    checked: '2026-11-30'
+  - label: Royal Voluntary Service, Volunteer drivers
+    url: https://www.royalvoluntaryservice.org.uk/volunteering/volunteering-within-the-community/volunteer-drivers
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Patty Farrell, Meals on Wheels People, Portland
+    line: Packs meals and delivers them with her husband, Bob, as a six-year volunteer at the Martin Luther King Jr. Center; her mother introduced her to the charity, then Loaves & Fishes, 55 years ago.
+    title: Meet the Volunteers Changing Lives Every Day
+    outlet: Meals on Wheels People
+    url: https://www.mowp.org/2025/04/meet-the-volunteers-changing-lives-every-day/
+    checked: '2026-11-30'
+  related:
+  - volunteer-as-a-community-driver
+  - volunteer-as-a-befriender
+  - volunteer-at-a-food-bank
+  - cook-a-community-meal
+  kit:
+  - name: Car phone holder
+    why: keeps route directions in view on unfamiliar streets
+    url: https://www.amazon.co.uk/s?k=car+phone+holder
+  - name: Hand sanitizer
+    why: for clean hands between doorsteps
+    url: https://www.amazon.co.uk/s?k=hand+sanitiser+pocket
 - id: go-to-a-folk-dance
   title: Go to a ceilidh or contra dance
   category: move
@@ -29587,18 +29734,183 @@
   company: others
   regions:
   - us
-  why: Habitat for Humanity builds homes with volunteer labour, so a day on site means working on a house that a family will live in. The charity runs local builds as well as Women Build and Veterans Build
-    programmes, and its Global Village trips take volunteers to build abroad.
+  - uk
+  why: Habitat for Humanity builds and repairs homes with volunteer labor, so a day on site means working on a house a family will live in, with no building experience needed. In the US you can join a local
+    build day, a ReStore shift or a Women Build or Veterans Build event, and Habitat teams also travel to build abroad.
   start:
-  - Open the Habitat for Humanity volunteer page and enter your ZIP code in the location search.
-  - Contact your local Habitat and ask which build days are open to individual volunteers.
-  - Ask what clothing, footwear and safety kit you need to bring to the site.
+  - Search for your local Habitat by ZIP code on the Habitat for Humanity site (in Britain, read Habitat for Humanity Great Britain's volunteering pages).
+  - Read your local Habitat's volunteer FAQ for its minimum age, waiver and what to bring, then sign up for an individual build day.
+  - Wear sturdy closed-toe shoes, pack lunch and water, and arrive on time for the safety briefing.
   links:
-  - label: Habitat for Humanity volunteer page (official, with local Habitat search)
+  - label: Habitat for Humanity volunteer page (official)
     url: https://www.habitat.org/volunteer
     region: us
-    checked: '2026-10-08'
-  safety: A build site has tools, ladders and heavy materials, so follow the site supervisor's instructions.
+    checked: '2026-11-30'
+  - label: Find your local Habitat or ReStore (ZIP search)
+    url: https://www.habitat.org/volunteer/near-you/find-your-local-habitat
+    region: us
+    checked: '2026-11-30'
+  - label: Women Build (Habitat for Humanity)
+    url: https://habitat.org/volunteer/near-you/women-build
+    region: us
+    checked: '2026-11-30'
+  - label: Veterans Build (Habitat for Humanity)
+    url: https://www.habitat.org/volunteer/near-you/veterans-build
+    region: us
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, international build projects
+    url: https://www.habitatforhumanity.org.uk/get-involved/global-volunteering
+    region: uk
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, corporate volunteering in the UK
+    url: https://www.habitatforhumanity.org.uk/get-involved/corporate-volunteering
+    region: uk
+    checked: '2026-11-30'
+  safety: Habitat says safety is its top priority and a site supervisor or construction leader is on site; wear sturdy closed-toe shoes, skip jewelry and loose clothing, and do only the tasks you have been
+    shown. Some affiliates bar volunteers under 18 from power tools and work above 12 feet (3.7 m).
+  seo_title: 'Habitat for Humanity volunteer: build days, trips, UK'
+  description: How to volunteer with Habitat for Humanity, from a local build day or ReStore shift to Women Build and overseas trips, with ages, costs and UK options.
+  detail:
+  - h: What a build day is really like
+    p:
+    - You do not need any construction experience. Habitat's own advice is that new volunteers bring nothing but a willingness to be flexible, that tools and supplies are provided, and that you will be
+      shown how to do each task before you are asked to do it. Expect to work hard and get a little dirty.
+    - Local Habitats run their own days, so details vary. Twin Cities Habitat for Humanity in Minnesota says its construction and home repair days typically last 7.5 hours, within roughly 8:30am to 4pm,
+      with site supervisors giving tasks to volunteers of all skill levels. Habitat for Humanity in New Orleans assigns tasks each morning, gives a short orientation and safety talk, provides water (bring
+      your own bottle) and asks you to bring your own lunch; it says a work day is very rarely canceled for weather.
+    - Wear sturdy shoes that are closed at the toe and heel, dress for the weather (hat and sunscreen in summer, rain gear otherwise), and leave jewelry and loose clothing at home. Gloves are often available
+      on site, and Twin Cities Habitat says you may bring your own tools if you label them.
+  - h: Ages, waivers and signing up
+    list:
+    - 'Minimum age on a construction site: 16 at both Twin Cities and New Orleans Habitat, with 16- and 17-year-olds accompanied by an adult aged 21 or over. New Orleans also keeps under-18s away from power
+      tools, excavation, demolition and work above 12 feet (3.7 m).'
+    - 'Waivers: New Orleans Habitat asks every volunteer to sign a waiver and bring it to the site, with a parent or guardian signing for anyone under 18. Ask your local Habitat about its own form.'
+    - 'As an individual: Twin Cities Habitat lists open days on VolunteerHub, where you create an account and sign up; one-day volunteers do not need to attend its orientation, though regular crew members
+      do (it typically lasts about an hour).'
+    - 'As a group: Twin Cities Habitat sends groups of 10 or more to its group page and asks groups for a donation to help cover land, building materials and site supervision; it says sponsorship is required
+      in summer and flexible in winter (amounts are on its group registration form, not the web page). New Orleans puts no more than 20 volunteers on a single house.'
+  - h: Ways to volunteer compared
+    table:
+      head:
+      - Way in
+      - Where
+      - Commitment
+      - Cost (as last listed)
+      rows:
+      - - Local build day
+        - Your local Habitat (US ZIP search)
+        - One day; about 7.5 hours at Twin Cities Habitat
+        - No fee listed for individuals; Twin Cities groups asked for a sponsorship donation
+      - - ReStore shift
+        - Habitat's home-improvement resale stores
+        - 2 to 3 hours at Twin Cities Habitat
+        - None listed
+      - - Women Build or Veterans Build
+        - Events run by local Habitats across the US
+        - Event days; ask your local Habitat
+        - None listed
+      - - Global Village trip
+        - Habitat programs in about 40 countries; teams of 8 to 60
+        - Varies by trip; Habitat's estimate is for one week; age 18 and over
+        - About $1,500 to $2,000 (about £1,150 to £1,540) per person for a week, flights extra
+      - - Habitat GB overseas build
+        - Malawi, Kenya, Romania, Zambia, North Macedonia
+        - A week of building; teams of 15 or more only
+        - From £3,000 (about $3,900) per person, raised by fundraising
+      - - Habitat GB in Britain
+        - Romford ReStore and homes in Havering
+        - Corporate only; upcycling workshops of 3 or 6 hours
+        - Not listed; enquire
+    after: At New Orleans Habitat, ReStore volunteers help with donation pickups and processing, pricing, stocking shelves, the sales floor and furniture and appliance repair. Twin Cities takes ReStore
+      volunteers from 16 on their own, or from 14 with a chaperone.
+  - h: Women Build and Veterans Build
+    p:
+    - Habitat says Women Build volunteers have come together since 1991, and the program invites any woman, or anyone who wants to learn to build or repair a home, to work alongside construction professionals,
+      other volunteers and future homeowners. No experience is necessary, and Habitat says it does not exclude volunteers of any gender. Ask your local Habitat whether an event is planned near you.
+    - Veterans Build offers volunteering, homeownership and jobs to US veterans, service members and their families, and Habitat says its volunteer experiences bring veterans, military families and neighbors
+      together. It lists more than 350 local Habitats take part; your local office lists the projects.
+  - h: Building abroad, and what Habitat offers in Britain
+    p:
+    - Habitat's Global Village program sends teams to build in about 40 countries. Volunteers must be at least 18, and Habitat says a disability or medical condition should not automatically rule you out,
+      and strongly recommends discussing any health or medical condition with your trip organizer before the trip. Its costs page gives about US$1,500 to $2,000 per person for a one-week stay, covering
+      meals and lodging, in-country transport, insurance and 24/7 support, local cultural activities, team coordination, orientation materials and a donation to Habitat, part of which goes to the project
+      you visit. Airfare, visa and exit fees, and any leisure time before or after the build that Habitat does not arrange are extra.
+    - In Britain, Habitat for Humanity Great Britain says that at present it offers only corporate volunteering at home, such as upcycling furniture at its Romford ReStore, decorating homes for households
+      in housing need in Havering, and a Christmas pop-up shop in December. Its overseas builds, in Malawi, Kenya, Romania, Zambia and North Macedonia, are for committed teams of 15 or more, with fundraising
+      from £3,000 per person covering in-country costs, building materials and donations; it says it cannot currently take individuals or open teams, and all funds must be in at least 45 days before departure.
+      If you are in the UK, the realistic routes are through an employer, a club or a group of friends large enough to make a team.
+  faq:
+  - q: Do you need experience to volunteer with Habitat for Humanity?
+    a: No. Habitat says no construction experience is needed; tools are provided and you are shown how to do each task before you start.
+  - q: How old do you have to be to volunteer at a Habitat build site?
+    a: Local Habitats set their own rules. Twin Cities and New Orleans Habitat both set 16 as the minimum on construction sites, with an adult aged 21 or over for 16- and 17-year-olds; Global Village trips
+      are for those 18 and over.
+  - q: How much does a Habitat for Humanity Global Village trip cost?
+    a: Habitat's costs page gives about US$1,500 to $2,000 per person for a one-week stay, covering meals, lodging, local transport and insurance. Flights, visa and exit fees, and leisure time before or
+      after the build are extra.
+  - q: Can I volunteer with Habitat for Humanity in the UK?
+    a: Habitat for Humanity Great Britain says it currently offers only corporate volunteering in Britain, and its overseas builds are for teams of 15 or more raising from £3,000 each. It cannot take individuals
+      at present.
+  - q: What should I wear to a Habitat build day?
+    a: Sturdy closed-toe shoes, clothes you can get dirty and that suit the weather, and no jewelry or loose clothing. Bring lunch and a water bottle unless your local Habitat says otherwise.
+  - q: Can men join Women Build?
+    a: Yes. Habitat says Women Build does not exclude volunteers of any gender or gender identity, and men are welcome.
+  sources:
+  - label: Habitat for Humanity, Volunteer
+    url: https://www.habitat.org/volunteer
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Volunteering tips to be ready for a Habitat build site
+    url: https://www.habitat.org/stories/volunteering-tips-be-ready-habitat-build-site
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Find your local Habitat
+    url: https://www.habitat.org/volunteer/near-you/find-your-local-habitat
+    checked: '2026-11-30'
+  - label: Twin Cities Habitat for Humanity, volunteering FAQs
+    url: https://www.tchabitat.org/faqs-about-volunteering-with-twin-cities-habitat-for-humanity
+    checked: '2026-11-30'
+  - label: Habitat for Humanity New Orleans, volunteer FAQs
+    url: https://habitat-nola.org/get-involved/volunteer/volunteer-faqs/
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Women Build
+    url: https://habitat.org/volunteer/near-you/women-build
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Veterans Build
+    url: https://www.habitat.org/volunteer/near-you/veterans-build
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Global Village program cost
+    url: https://www.habitat.org/node/14333
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Costs of Global Village trips
+    url: https://www.habitat.org/emea/volunteer/abroad/costs
+    checked: '2026-11-30'
+  - label: Habitat for Humanity, Frequently asked questions about volunteering (Global Village)
+    url: https://www.habitat.org/node/20176
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, International build projects
+    url: https://www.habitatforhumanity.org.uk/get-involved/global-volunteering
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, How are the builds priced?
+    url: https://www.habitatforhumanity.org.uk/faq/how-are-the-builds-priced/
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, Volunteering in Great Britain
+    url: https://www.habitatforhumanity.org.uk/?p=631
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, Corporate volunteering
+    url: https://www.habitatforhumanity.org.uk/get-involved/corporate-volunteering
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Gerard Van de Werken, Austin Habitat for Humanity volunteer
+    line: A former architect who has spent spring and fall weekends leading volunteer crews for Austin Habitat for more than 25 years and helped build 50 homes.
+    title: A man's decades-long history with Habitat for Humanity
+    outlet: NPR
+    url: https://www.npr.org/2025/06/05/nx-s1-5373725/here-to-help-a-mans-decades-long-history-with-habitat-for-humanity
+    checked: '2026-11-30'
+  related:
+  - learn-woodworking
+  - mend-at-a-repair-cafe
+  - volunteer-overseas
+  - volunteer-at-a-food-bank
   kit:
   - name: Work gloves
     why: for handling timber and materials
@@ -30891,16 +31203,150 @@
   company: solo
   regions:
   - uk
-  why: The Rent a Room Scheme is a UK tax arrangement for people who let a room in the home they live in, whether or not they own it. GOV.UK explains that the exemption is automatic below a set threshold and what happens on a tax return above it; this is general information only.
+  - us
+  why: The Rent a Room Scheme lets people in the UK earn up to £7,500 a year tax-free from furnished accommodation in the home they live in, whether they own it or rent it. Knowing how the threshold, the
+    opt-in and the deadlines work before a lodger arrives makes the decision much simpler. This is general information only.
   start:
-  - Read the GOV.UK guide "Rent a room in your home", starting with the Rent a Room Scheme section.
-  - Note who can use the scheme and what the guide says about opting in or out on a tax return.
-  - Follow the guide's link to the HMRC helpsheet for the detail.
+  - Read the GOV.UK guide "Rent a room in your home", then HMRC's helpsheet HS223 for the detail on the two ways of being taxed.
+  - Check your own position against the conditions below, and ask your mortgage lender or landlord, and your home insurer, whether a lodger is allowed.
+  - If you expect to receive more than the threshold, note the 5 October deadline for registering for Self Assessment.
   links:
-  - label: GOV.UK guide "Rent a room in your home" (Rent a Room Scheme section)
-    url: https://www.gov.uk/rent-room-in-your-home/the-rent-a-room-scheme
+  - label: GOV.UK, Rent a room in your home (the Rent a Room Scheme)
+    url: https://gov.uk/rent-room-in-your-home/the-rent-a-room-scheme
     region: uk
-    checked: '2026-10-08'
+    checked: '2026-11-30'
+  - label: HMRC helpsheet HS223, Rent a Room Scheme (2026)
+    url: https://www.gov.uk/government/publications/rent-a-room-for-traders-hs223-self-assessment-helpsheet/hs223-rent-a-room-scheme-2026
+    region: uk
+    checked: '2026-11-30'
+  - label: MoneyHelper, Rent a Room scheme, how it works and tax rules
+    url: https://moneyhelper.org.uk/en/homes/renting/rent-a-room-scheme-how-it-works-and-tax-rules
+    region: uk
+    checked: '2026-11-30'
+  - label: IRS, Topic no. 415, Renting residential and vacation property
+    url: https://www.irs.gov/taxtopics/tc415.html
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Rent a Room Scheme: tax-free limit and how it works'
+  description: How the UK Rent a Room Scheme works, with the £7,500 tax-free limit, who qualifies, opting in or out, deadlines, and the US rules for renting a room.
+  detail:
+  - h: What the scheme covers, and what it doesn't
+    p:
+    - GOV.UK says you can earn up to £7,500 (about $9,750) a year tax-free from letting furnished accommodation in your home. The limit halves to £3,750 (about $4,875) if someone else, such as a joint owner,
+      also receives income from letting in the same property. HMRC's helpsheet sets the figure for the tax year 2025 to 2026, and says the limit stays the same even if you let for less than 12 months.
+    - The limit is measured on gross receipts, not profit. HMRC counts the rent before expenses plus anything you are paid for meals, goods and services such as cleaning or laundry. If your receipts are
+      under the limit, the income is exempt automatically and you do not need to do anything.
+    list:
+    - 'It can apply: to owner occupiers and to tenants, letting furnished accommodation in their only or main home, including a lodger''s room, a bed and breakfast or a guest house. You can let as much
+      of your home as you want.'
+    - 'It does not apply: to a home converted into separate flats (GOV.UK); to accommodation that is not furnished, not part of your main home, or used as an office or for any business; or to a UK home
+      let while you live abroad (HMRC).'
+    - A lodger who works from home in the evenings or at weekends, or a student you give study space to, does not by itself rule you out, according to HMRC.
+  - h: Rent a Room Scheme or the normal method, side by side
+    table:
+      head:
+      - ''
+      - Rent a Room Scheme (HMRC "Method B")
+      - Normal method (HMRC "Method A")
+      rows:
+      - - What is taxed
+        - Gross receipts minus £7,500 (or £3,750)
+        - Profit after expenses and capital allowances
+      - - Expenses
+        - None can be deducted
+        - Allowable letting costs can be deducted; GOV.UK lists insurance, maintenance, repairs (not improvements) and utility bills
+      - - Losses
+        - You cannot create a loss
+        - You can create a loss and set it against future rental profits
+      - - Below the limit
+        - Exempt automatically, nothing to do
+        - Only if you tell HMRC you want it, for example to claim a loss
+      - - Above the limit
+        - Claim it on your tax return
+        - Applies unless you opt into the scheme; record income and expenses on the property pages
+      - - HMRC's worked example (£10,600 receipts, £9,000 expenses)
+        - £3,100 taxable
+        - £1,600 taxable
+    after: The example shows why the choice matters. When your costs are low, the scheme usually leaves less to tax; when they are high, the normal method can. HMRC says you can change methods from year
+      to year, telling it each time.
+  - h: Telling HMRC and the deadlines
+    list:
+    - If your receipts go over the limit, you must complete a Self Assessment tax return, even if you do not normally send one (GOV.UK and MoneyHelper).
+    - If you have not sent a return before, GOV.UK says you must tell HMRC by 5 October after the end of the tax year (tax years run from 6 April to 5 April).
+    - To start or stop using the scheme above the limit, or to opt out below it, HMRC says to notify it "within one year of 31 January following the end of the tax year". Extensions are possible only in
+      limited cases, such as serious illness.
+    - Once chosen, the scheme method carries on until you tell HMRC to change back, and it stops automatically in a year when your receipts fall below the limit.
+    - HMRC says that if you rent out a spare room for short-term lets through online platforms, you may need to tell it about that income, and platform operators may report details about you to HMRC.
+  - h: The rules around having someone in your home
+    p:
+    - The tax scheme is only one part of letting a room. MoneyHelper says to check with your mortgage lender that you are allowed to rent out a room, to check with your home insurer, and, if you rent, to
+      make sure your lease allows a lodger. If you get the 25% single person council tax discount, you will lose it once you rent out a room, so check with your council. MoneyHelper also explains how lodger
+      income is treated for Universal Credit, Housing Benefit and other benefits.
+    - GOV.UK says a lodger who shares your kitchen, bathroom or living room is likely to be an "excluded occupier", who is owed reasonable notice, and you do not need a court order to end the let. A lodger
+      who shares no living space has basic protection, which means a written notice to quit and a court order if they will not leave. Resident landlords do not have to protect a deposit in a government
+      scheme. In England, you must check that a tenant or lodger has the right to rent, including every adult aged 18 and over. Our page on taking in a lodger covers finding one and setting up the arrangement.
+  - h: If you live in the US
+    p:
+    - There is no US equivalent of the Rent a Room Scheme. The IRS says rental income and expenses generally go on Form 1040 (or 1040-SR) and Schedule E. If you use a home both yourself and as a rental,
+      you generally have to divide your expenses between rental use and personal use by the number of days used for each.
+    - The IRS has a special rule for a dwelling you use as a residence and rent out for fewer than 15 days in the year. In that case, you don't report any of the rental income and don't deduct any expenses
+      as rental expenses. The details are in IRS Publication 527; take questions about your own situation to a tax professional.
+  faq:
+  - q: How much can I earn tax free renting a room?
+    a: Up to £7,500 a year under the Rent a Room Scheme, or £3,750 if someone else also receives income from letting in the same property. The limit applies to gross receipts, including payments for meals
+      or cleaning.
+  - q: Do I need to tell HMRC about Rent a Room?
+    a: Not if your receipts are under the limit, as the exemption is automatic. Over it, you must complete a Self Assessment return, and if you have never sent one, GOV.UK says to tell HMRC by 5 October
+      after the tax year ends.
+  - q: Can I use Rent a Room if I rent my home?
+    a: Yes. HMRC says the scheme is for tenants as well as owner occupiers, as long as it is furnished accommodation in your only or main home. MoneyHelper says to make sure your lease allows you to take
+      a lodger.
+  - q: Does Rent a Room apply to Airbnb?
+    a: GOV.UK says that if you let occasionally through short-term rental apps, you should check whether you need to tell HMRC about the income. The scheme covers furnished accommodation in your only or
+      main home, including a bed and breakfast, but not space used as an office or for any business or a home converted into separate flats, and HMRC says short-term lets of a spare room through online
+      platforms may need to be reported. Check the HS223 helpsheet or ask HMRC.
+  - q: Can I claim expenses under the Rent a Room Scheme?
+    a: No. Under the scheme, HMRC says you cannot deduct any expenses or capital allowances. If your costs are high, the normal method, which taxes profit after expenses, may leave less to tax.
+  - q: Do I have to do a right to rent check on a lodger?
+    a: In England, yes. GOV.UK says landlords must check that a tenant or lodger can legally rent, including all adults aged 18 and over, even with no written agreement.
+  sources:
+  - label: GOV.UK, Rent a room in your home (full guide, printable version)
+    url: https://www.gov.uk/rent-room-in-your-home/print
+    checked: '2026-11-30'
+  - label: HMRC, HS223 Rent a Room Scheme (2026), updated 6 April 2026
+    url: https://www.gov.uk/government/publications/rent-a-room-for-traders-hs223-self-assessment-helpsheet/hs223-rent-a-room-scheme-2026
+    checked: '2026-11-30'
+  - label: GOV.UK, Self Assessment tax returns, who must send a tax return
+    url: https://gov.uk/self-assessment-tax-returns/who-must-send-a-tax-return
+    checked: '2026-11-30'
+  - label: GOV.UK, Check if you need to tell HMRC about your income from online platforms
+    url: https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms
+    checked: '2026-11-30'
+  - label: HMRC, Tax help for hustles, I rent out my property
+    url: https://taxhelpforhustles.campaign.gov.uk/i-rent-out-my-property
+    checked: '2026-11-30'
+  - label: GOV.UK, Checking your tenant's right to rent
+    url: https://www.gov.uk/check-tenant-right-to-rent-documents
+    checked: '2026-11-30'
+  - label: MoneyHelper, Rent a Room scheme, how it works and tax rules
+    url: https://moneyhelper.org.uk/en/homes/renting/rent-a-room-scheme-how-it-works-and-tax-rules
+    checked: '2026-11-30'
+  - label: IRS, Topic no. 415, Renting residential and vacation property (reviewed 9 November 2026)
+    url: https://www.irs.gov/taxtopics/tc415.html
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Rik Ludlow, from Nottinghamshire
+    line: He and his wife Marianne, both retired from teaching, have taken in lodgers for more than 15 years and have three at any one time in their six-bedroom house.
+    title: 'Cost of living crisis: could taking in a lodger help you pay your bills?'
+    outlet: The Guardian (via inkl)
+    url: https://www.inkl.com/news/cost-of-living-crisis-could-taking-in-a-lodger-help-you-pay-your-bills
+    checked: '2026-11-30'
+  related:
+  - take-in-a-lodger
+  - host-guests-in-your-spare-room
+  - host-an-international-student
+  - check-your-tax-code
 - id: cateran-yomp
   title: Walk the Cateran Yomp
   category: move
@@ -34999,21 +35445,189 @@
   regions:
   - uk
   - us
-  why: On a yacht at sea everyone has a job, from steering to sail handling to cooking, and on a live-aboard course you learn them by doing them. Neither of the standard beginner courses, the RYA Competent Crew in the UK and ASA 101 Basic Keelboat in the US, asks for any experience.
+  why: On a yacht at sea everyone has a job, from steering and sail handling to cooking and keeping watch at night, and you learn them by doing them. You don't need any experience to start, whether on a
+    live-aboard RYA course, a charity voyage or the training for an ocean race.
   start:
-  - Read the course page for your country and find a school near the water you want to sail on.
-  - Ask the school what the price includes, what kit it lends and whether the course has a night sail.
-  - Book a short taster sail first if you have never been on a yacht.
+  - Choose a first step from the table below, a five-day RYA Competent Crew course or a weekend on a charity yacht.
+  - Ask what the price includes, whether waterproofs and lifejackets are provided, and whether there is night sailing.
+  - Once you have some sea miles, look at longer voyages or the RYA Day Skipper courses.
   links:
   - label: 'RYA: Competent Crew practical course'
     url: https://www.rya.org.uk/course-finder/competent-crew-practical-course/
     region: uk
-    checked: '2026-10-19'
-  - label: 'ASA 101 Basic Keelboat Sailing'
-    url: https://americansailing.com/certifications/asa-101-basic-keelboat-sailing
+    checked: '2026-11-30'
+  - label: 'UKSA, Cowes: RYA Competent Crew'
+    url: https://uksa.org/course/rya-competent-crew/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Tall Ships Youth Trust: voyages for adult crew (18 and over)'
+    url: https://tallships.org/voyages/?_sft_voyage_type=adult-crew
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Clipper Race: frequently asked questions'
+    url: https://www.clipperroundtheworld.com/faq
+    region: any
+    checked: '2026-11-30'
+  - label: ASA 101, Keelboat Sailing 1
+    url: https://americansailing.com/certifications/asa-101-keelboat-sailing-1/
     region: us
-    checked: '2026-10-19'
-  safety: Learn with a recognised school, which provides safety briefings and equipment, and check with your GP (family doctor) first if you have a heart, joint or balance problem.
+    checked: '2026-11-30'
+  - label: 'US Sailing: Basic Keelboat certification'
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/basic-keelboat/
+    region: us
+    checked: '2026-11-30'
+  - label: 'Grays Harbor Historical Seaport: Two Weeks Before the Mast on Lady Washington'
+    url: https://historicalseaport.org/sail-training/
+    region: us
+    checked: '2026-11-30'
+  safety: Learn with an RYA-recognized school or an established sailing charity, which give a safety briefing and provide lifejackets, and on deck at night wear your lifejacket and clip on, as the RYA advises.
+    Check with your GP (family doctor) first if you have a heart, joint or balance problem.
+  seo_title: 'Crew on a yacht with no experience: courses and voyages'
+  description: How to crew a yacht with no experience, comparing the RYA Competent Crew, ASA 101, charity voyages and Clipper Race training, with costs and hard parts.
+  detail:
+  - h: What crewing is really like
+    p:
+    - The RYA Competent Crew course is based on the water, living aboard a cruising yacht, and is aimed at absolute beginners. Over five days you learn sea terms and the parts of the boat, sail handling,
+      steering, reefing and essential knots, along with fire precautions, personal safety equipment, man overboard drills, the weather and seasickness. At UKSA in Cowes the course covers about 100 miles,
+      with four night hours on watch.
+    - On a Tall Ships Youth Trust voyage the crew is divided into two watches, or teams, and everyone helps with food preparation, maintenance and cleaning. The Tall Ships Youth Trust warns of early starts
+      and late nights, and says mobile phones don't work at sea. On the Clipper Race's Level 2 training, crew learn the watch system for round-the-clock sailing, and to cook, clean and sleep whatever the
+      weather.
+  - h: The honest hard parts
+    list:
+    - 'Seasickness: it is part of the RYA Competent Crew syllabus, and the RYA lists it among the things that can impair a person''s ability on board.'
+    - 'Night watches: the RYA says it always gets cooler at night, so layers and a spray jacket are essential, along with hot drinks and high energy snacks. Watch rotas exist so that crew get enough rest.'
+    - 'Close quarters: Byron Blair, training for the Clipper Race, said that living on board with strangers had been fairly easy, but that the boats "are not exactly luxurious".'
+    - 'Long days: Grays Harbor Historical Seaport describes life as a volunteer on Lady Washington as long and tiring, and not suited to quiet relaxation.'
+  - h: Ways to get to sea, compared
+    table:
+      head:
+      - Course or voyage
+      - Where
+      - Length
+      - Cost (as last listed)
+      rows:
+      - - RYA Competent Crew at UKSA
+        - Cowes, Isle of Wight
+        - 5 days living aboard
+        - £810 (about $1,050) including food and accommodation; dates listed from February 2027
+      - - RYA Competent Crew at other RYA centers
+        - UK and abroad (RYA course finder)
+        - 5 days, or 3 weekends, or 3 days plus a weekend
+        - Set by each center
+      - - Tall Ships Youth Trust adult voyages (ages 18 to 80 on its adult crew page)
+        - Portsmouth, on 72ft (22 m) Challenger yachts
+        - A day sail to nearly two weeks offshore
+        - Solent Racing Weekend (ages 18 to 65, beginner), 2 nights, £285 (about $370), 4 to 6 December 2026; a past 7-night Channel Islands adult voyage (May 2026) was £1,050 (about $1,365), including
+          the cost of the RYA Competent Crew certificate
+      - - Clipper Race crew training
+        - UK, on the Solent and English Channel
+        - Four compulsory levels, each just under a week
+        - Not given on the FAQ; a training package plus a berth fee for each leg you race
+      - - ASA 101, Keelboat Sailing 1
+        - ASA schools across the US
+        - Most schools run it over two full days
+        - Set by each school
+      - - US Sailing Basic Keelboat
+        - US Sailing accredited schools
+        - Not stated
+        - Set by each school
+      - - Two Weeks Before the Mast, Lady Washington
+        - Lady Washington, run by Grays Harbor Historical Seaport (based in Aberdeen, Washington)
+        - 14 days aboard
+        - No cost to join as a volunteer, meals aboard included; you must first complete the online Recreational Marlinspike course, $799 (about £615); you pay your own travel and gear
+      - - Sea Expedition, Caribbean Voyage for Adult Learners (SEA)
+        - St. Croix, US Virgin Islands, on SSV Corwith Cramer
+        - 10 days
+        - $3,500 (about £2,700), last listed for a November 2025 session
+    after: Crewseekers lists sailing opportunities, from local sailing trips to offshore and ocean passages and yacht deliveries, with membership from £75 (about $100) for six months. It says it is not
+      a crew matching service and acts as an introducer only, without warranting the skills of skippers or crews or the suitability of boats, so check those yourself.
+  - h: The UK and US courses are not the same thing
+    p:
+    - The two courses often named as equivalents are built differently. The RYA Competent Crew trains you to be useful crew on a cruising yacht, living aboard for five days, and the RYA calls it the essential
+      starting point for its training; its course page links on to the Day Skipper courses.
+    - ASA 101 trains you to skipper a sloop-rigged keelboat of 20 to 27 feet (6 to 8 m) in daylight, in light to moderate winds of up to 15 knots, usually over two days. US Sailing's Basic Keelboat certifies
+      you to skipper and crew a simple daysailing keelboat of up to 27 feet (8 m) in familiar waters, in winds of 5 to 15 knots. Neither asks for any experience. Both are a good grounding in sailing, but
+      for the night watches and life aboard of a passage in the US, the tall ship and sea voyages in the table are closer to the real thing.
+  - h: How to build up
+    p:
+    - If a full week feels like a lot, the RYA says the Competent Crew course can be split over three weekends, or finished in three or four days if you have already done Start Yachting. A charity weekend
+      in the Solent is another short first step. Tall Ships Youth Trust issues lifejackets and waterproofs and starts every voyage with a thorough safety brief, and the Clipper Race includes foul-weather
+      kit in its training package.
+    - For an ocean, the Clipper Race asks for no experience; it says almost 30% of its past crew had none and that everyone does all four training levels. Byron Blair, who had been on motorboats but had
+      never stepped on a sailing boat until recently, first booked a 42-day leg, then switched to Leg 2, about 18 days at sea, which he said he chose because it was the shortest.
+  faq:
+  - q: Can I crew on a yacht with no experience?
+    a: Yes. The RYA Competent Crew course is aimed at absolute beginners, Tall Ships Youth Trust says no sailing experience is necessary on its adult voyages, and the Clipper Race requires no prior experience.
+  - q: How long is the Competent Crew course?
+    a: Five days living aboard, according to the RYA. It is often run over three weekends, or three days plus a weekend.
+  - q: What can I do after Competent Crew?
+    a: The RYA calls it the essential starting point for its training. The next steps it links to are the Day Skipper theory and practical courses.
+  - q: What is the US equivalent of the Competent Crew course?
+    a: ASA 101 and US Sailing Basic Keelboat are the usual starting courses, and neither needs experience. They train you to skipper a small keelboat in light to moderate winds, though, rather than to crew
+      a yacht overnight.
+  - q: How much does it cost to sail in the Clipper Race?
+    a: The Clipper Race FAQ gives no figure. You pay for a compulsory training package plus a berth fee for each leg, and it points to its Race Builder tool and Information Pack for prices.
+  - q: Do I need my own waterproofs to crew a yacht?
+    a: Not always. Tall Ships Youth Trust issues lifejackets and waterproofs for the voyage, and the Clipper Race includes foul-weather kit in its training package. Ask your school what it lends.
+  sources:
+  - label: RYA, Competent Crew practical course
+    url: https://www.rya.org.uk/course-finder/competent-crew-practical-course/
+    checked: '2026-11-30'
+  - label: UKSA, RYA Competent Crew
+    url: https://uksa.org/course/rya-competent-crew/
+    checked: '2026-11-30'
+  - label: RYA, Night cruising tips
+    url: https://www.rya.org.uk/blog/night-cruising-tips
+    checked: '2026-11-30'
+  - label: RYA, Know your limits
+    url: https://rya.org.uk/knowledge/safety/know-your-limits
+    checked: '2026-11-30'
+  - label: Tall Ships Youth Trust, Adult crew
+    url: https://tallships.org/sail-with-us/adult-crew/
+    checked: '2026-11-30'
+  - label: Tall Ships Youth Trust, Voyages for adult crew
+    url: https://tallships.org/voyages/?_sft_voyage_type=adult-crew
+    checked: '2026-11-30'
+  - label: Tall Ships Youth Trust, Adult Channel Islands Adventure Voyage (May 2026)
+    url: https://tallships.org/voyage/adult-channel-islands-adventure-voyage-cf849/
+    checked: '2026-11-30'
+  - label: Tall Ships Youth Trust, Life on board
+    url: https://tallships.org/sail-with-us/life-onboard/
+    checked: '2026-11-30'
+  - label: Clipper Race, FAQ
+    url: https://www.clipperroundtheworld.com/faq
+    checked: '2026-11-30'
+  - label: Clipper Race, Level 2 training, Living at sea
+    url: https://www.clipperroundtheworld.com/training/level-2
+    checked: '2026-11-30'
+  - label: Clipper Race, Byron's big adventure, from logistics to life on board
+    url: https://www.clipperroundtheworld.com/byrons-big-adventure-from-logistics-to-life-on-board
+    checked: '2026-11-30'
+  - label: American Sailing, ASA 101, Keelboat Sailing 1
+    url: https://americansailing.com/certifications/asa-101-keelboat-sailing-1/
+    checked: '2026-11-30'
+  - label: US Sailing, Basic Keelboat
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/basic-keelboat/
+    checked: '2026-11-30'
+  - label: Grays Harbor Historical Seaport, Sail training (Two Weeks Before the Mast)
+    url: https://historicalseaport.org/sail-training/
+    checked: '2026-11-30'
+  - label: SEA, Sea Expedition, Caribbean Voyage for Adult Learners
+    url: https://sea.edu/?p=9503
+    checked: '2026-11-30'
+  - label: Crewseekers, How it works
+    url: https://crewseekers.net/how-it-works
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Byron Blair, from Chorley, Lancashire
+    line: A logistics and operations director who had been on motorboats but never on a sailing boat until recently, he was preparing for the Clipper Race's Level 4 training in 2025, ahead of Leg 2, the
+      South Atlantic Challenge, about 18 days at sea.
+    title: 'Byron''s big adventure: From logistics to life on board'
+    outlet: Clipper Round the World Yacht Race
+    url: https://www.clipperroundtheworld.com/byrons-big-adventure-from-logistics-to-life-on-board
+    checked: '2026-11-30'
   story: clipper-race-atlantic-oban
   story_note: Joanne Currie and Sue Smith sailed in the Clipper Race, which runs its own crew training; these courses are a separate first step.
   kit:
@@ -35026,6 +35640,11 @@
   - name: Dry bag
     why: keeps your phone, keys and a spare layer dry on the water
     url: https://www.amazon.co.uk/s?k=dry+bag+10+litre
+  related:
+  - learn-to-sail
+  - sail-on-a-tall-ship
+  - learn-ropework-and-knots
+  - learn-celestial-navigation
 - id: learn-to-skateboard
   title: Learn to skateboard
   category: move
@@ -171241,3 +171860,1216 @@
   - try-woodblock-printing
   - learn-natural-dyeing
   - learn-shibori
+- id: learn-colored-pencil-drawing
+  title: Learn colored pencil drawing
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Colored pencils let you build color slowly, one layer over another, until fur, fabric or a petal looks real. Beginners' workshops teach the layering, blending and shadow colors that the rest depends
+    on, and some run for a single morning.
+  start:
+  - 'Book a beginners'' day or short course: a botanic garden, an adult-education college, an art center or an arboretum.'
+  - Check the supply list before you buy; tutors often name a brand of artist-quality pencils and ask for erasers and an HB pencil.
+  - Practice small studies at home, layering lightly, and look up a colored pencil society for exhibitions and local groups.
+  links:
+  - label: 'RHS Garden Hyde Hall: Coloured Pencil, Spring in Yellow (Essex)'
+    url: https://www.rhs.org.uk/gardens/hyde-hall/viewevent?EFID=3240&ESRC=CMS
+    region: uk
+    checked: '2026-11-30'
+  - label: 'West Dean College: Colour Pencil Drawing for Beginners (West Sussex)'
+    url: https://www.westdean.ac.uk/short-courses/slw42432-colour-pencil-drawing-for-beginners
+    region: uk
+    checked: '2026-11-30'
+  - label: 'University of Minnesota Landscape Arboretum: Drawing in Colored Pencils, Waxwing'
+    url: https://arb.umn.edu/learn/draw-waxwing
+    region: us
+    checked: '2026-11-30'
+  - label: 'Colored Pencil Society of America: membership'
+    url: https://cpsa.org/?p=1206
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Colored pencil drawing classes for beginners: how to start'
+  description: 'How to learn colored pencil drawing: what a beginners'' workshop covers, which pencils to bring, UK and US class costs, and the societies to join.'
+  detail:
+  - h: What you learn first
+    p:
+    - Beginners' courses concentrate on layering and mixing colors to match what you see, making different marks for different textures, and blending and using shadow colors to give depth. West Dean College's
+      beginners' course works from life and photographs, with fabric, fur and shiny and dull surfaces, and ends with a series of small finished studies.
+    - Most classes expect you to bring your own pencils. The RHS workshop at Hyde Hall recommends Faber-Castell Polychromos and asks for erasers, an HB pencil and 300gsm hot-pressed paper; the Minnesota
+      Landscape Arboretum provides pencils and paper and suggests a 36- or 48-pack of Prismacolor Premier if you bring your own.
+    - Both countries have a society for the medium. The UK Colour Pencil Society, founded in 2001, says it has over 800 members worldwide and holds three exhibitions a year. The Colored Pencil Society of
+      America is open to anyone 18 or over in any country, does not jury members in, and has district chapters.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - RHS Garden Hyde Hall, Essex
+        - One-day workshop with botanical artist Janie Pirie, Tuesday 30 March 2027, 10:30 a.m. to 4 p.m.; bring your own materials
+        - £72 (about $94)
+      - - West Dean College, West Sussex
+        - Colour Pencil Drawing for Beginners with Amber Halsall; accommodation available; smooth hot-pressed watercolor paper provided, bring your own pencils; no dates on the page
+        - £593 (about $771), accommodation extra
+      - - University of Minnesota Landscape Arboretum
+        - Single session, Wednesday 16 December 2026, 10 a.m. to 12:30 p.m.; all levels; pencils and paper provided
+        - $80 (about £62) members, $100 (about £77) non-members, including admission
+      - - Colored Pencil Society of America
+        - Membership with digital magazine, district chapters and exhibition opportunities
+        - $50 (about £38) a year
+    after: Dates and prices change; check each provider's page before you book.
+  faq:
+  - q: Do I need to be able to draw to take a colored pencil class?
+    a: No. The Minnesota Landscape Arboretum class welcomes all levels, and West Dean's course is aimed at beginners.
+  - q: Which colored pencils should a beginner buy?
+    a: Ask your tutor first, as supply lists differ. One UK workshop recommends Faber-Castell Polychromos and advises against small tins of 12, 24 or 36, while a Minnesota class suggests a 36- or 48-pack
+      of Prismacolor Premier.
+  - q: What paper is best for colored pencil?
+    a: Smooth, heavy paper. The RHS Hyde Hall workshop asks for 300gsm hot-pressed art paper, and West Dean provides smooth hot-pressed watercolor paper.
+  - q: Can anyone join the Colored Pencil Society of America?
+    a: Yes. Membership is open to anyone aged 18 or over in any country, and the society says artists at every skill level are eligible.
+  sources:
+  - label: 'RHS Garden Hyde Hall, Coloured Pencil: Spring in Yellow'
+    url: https://www.rhs.org.uk/gardens/hyde-hall/viewevent?EFID=3240&ESRC=CMS
+    checked: '2026-11-30'
+  - label: West Dean College, Colour Pencil Drawing for Beginners with Amber Halsall
+    url: https://www.westdean.ac.uk/short-courses/slw42432-colour-pencil-drawing-for-beginners
+    checked: '2026-11-30'
+  - label: 'University of Minnesota Landscape Arboretum, Drawing in Colored Pencils: Waxwing'
+    url: https://arb.umn.edu/learn/draw-waxwing
+    checked: '2026-11-30'
+  - label: Colored Pencil Society of America, How to Join
+    url: https://cpsa.org/?p=1206
+    checked: '2026-11-30'
+  - label: Mall Galleries, 25 Years of Creating with Colour (UK Colour Pencil Society)
+    url: https://www.mallgalleries.org.uk/node/141005
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Pat Heffer, past president of the UK Colour Pencil Society
+    line: Wrote a letter to an art magazine calling for a UK colored pencil society, which prompted founder Bob Ebdon to gather the colored pencil artists he knew; the society was founded in 2001.
+    title: 25 Years of Creating with Colour
+    outlet: Mall Galleries
+    url: https://www.mallgalleries.org.uk/node/141005
+    checked: '2026-11-30'
+  kit:
+  - name: Artist-quality colored pencil set
+    why: a set of your own to bring to class and to practice with at home
+    url: https://www.amazon.co.uk/s?k=artist+coloured+pencils+set+36
+  - name: Hot-pressed art paper pad
+    why: smooth, heavy paper that takes many layers of color
+    url: https://www.amazon.co.uk/s?k=hot+pressed+paper+pad+300gsm
+  - name: Colorless blender pencil and putty eraser
+    why: for blending layers and lifting color back out
+    url: https://www.amazon.co.uk/s?k=colourless+blender+pencil+putty+rubber
+  related:
+  - learn-to-draw
+  - learn-pen-and-ink-drawing
+  - learn-to-paint-with-pastels
+  - join-an-urban-sketchers-meet
+- id: learn-machine-knitting
+  title: Learn machine knitting
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A domestic knitting machine lets you make your own garments when you are short of time for hand knitting, and beginners' courses take you from casting on to a finished project such as a hat, scarf
+    or pair of socks. Clubs have machines and equipment to practice on and members who share what they know.
+  start:
+  - Take a beginners' course or visit a machine knitting club before you buy, so you learn on a machine that works.
+  - 'Decide what you want to knit: chunky machines suit heavyweight, thick garments, mid-gauge suits hand-knitting yarns, and standard or fine gauge suits 4ply and finer.'
+  - If you buy second-hand, check for rust on the needles, cracked plastic and a complete carriage, and look for the instruction book.
+  links:
+  - label: 'Knitting & Crochet Guild: buying a knitting machine'
+    url: https://kcguild.org.uk/learn/machine-knitting/buying-knitting-machine/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Nottingham Trent University: Domestic Machine Knitting for Beginners'
+    url: https://onlinestore.ntu.ac.uk/short-courses/creative-short-courses/fashion-textiles-and-costume/domestic-machine-knitting-for-beginners
+    region: uk
+    checked: '2026-11-30'
+  - label: Ewenique Machine Knitting Club, York (Knitting & Crochet Guild)
+    url: https://kcguild.org.uk/groups/ewenique-machine-knitting-club/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Textile Arts Center, Brooklyn: Machine Knitting 101'
+    url: https://www.active.com/brooklyn-ny/arts-and-crafts/camp/machine-knitting-101-4-week-2027
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Machine knitting for beginners: classes, clubs and machines'
+  description: How to start machine knitting, from beginners' courses and clubs to choosing a gauge and checking a second-hand knitting machine, with UK and US costs.
+  detail:
+  - h: Choosing and checking a machine
+    p:
+    - The Knitting & Crochet Guild suggests plastic-bed machines for beginners; they are often cheaper than metal-bed machines but have no patterning. Choose the gauge by what you want to make. Silver Reed
+      is the main maker of new machines sold in the UK, and the Guild notes that machines from overseas may carry import duty, VAT and handling charges.
+    - Many second-hand machines are sold by people who know little about machine knitting, the Guild warns, and "it worked when last used" could mean 20 years ago. Pull the needles forward to look for rust
+      that may otherwise be hidden, check the plastic for cracks, and make sure the carriage and tension mast are there, as they are costly to replace. Set a spending limit and, if you can, collect the
+      machine yourself.
+    - Clubs are a good place to try machines and ask questions. The Ewenique Machine Knitting Club in York, a Knitting & Crochet Guild group, has a demonstration by a member or visitor at each meeting,
+      show and tell when someone brings finished work, equipment to practice on, and two free taster sessions.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Nottingham Trent University, Nottingham
+        - 'Domestic Machine Knitting for Beginners: two days, 10 am to 4 pm; dates listed in February, April and July 2027'
+        - £320 (about $416)
+      - - Ewenique Machine Knitting Club, New Earswick, York
+        - Monthly meeting, 1:30 to 3:30 p.m. (not July or August), with demonstrations and equipment to practice on
+        - £5 (about $6.50) a session (September 2026 price); first two sessions free
+      - - Textile Arts Center, Brooklyn, New York
+        - Machine Knitting 101, four Tuesdays from 5 January 2027; your own Brother 864 machine in class, sample materials included
+        - $480 (about £369)
+      - - Textile Arts Center, Brooklyn, New York
+        - Machine Knitting 101 weekend intensive, 9 and 10 January 2027; free open studio time during and for up to a week after
+        - $450 (about £346)
+    after: The York club's page gives both the fourth and the last Tuesday of the month as its meeting day, so check with the organizers before you go.
+  faq:
+  - q: What does a machine knitting beginners' course cover?
+    a: The Textile Arts Center's Machine Knitting 101 in Brooklyn covers casting on and off, getting a finished edge, increasing and decreasing, and garment finishing, and students leave with a finished
+      project.
+  - q: What knitting machine should a beginner buy?
+    a: The Knitting & Crochet Guild suggests a plastic-bed machine for beginners, chosen by gauge for what you want to make. Mid-gauge suits clothes in hand-knitting yarns, chunky suits heavyweight garments,
+      and standard or fine gauge suits 4ply or finer.
+  - q: Is it safe to buy a second-hand knitting machine?
+    a: Often, but check it carefully. The Guild advises looking for rust on the needles, cracked plastic and missing major parts, and finding the instruction book or a copy online.
+  - q: Do I need my own machine for a machine knitting class?
+    a: Not necessarily. At the Textile Arts Center in Brooklyn each student works on their own Brother 864 machine in class, with materials for sample making included.
+  sources:
+  - label: Knitting & Crochet Guild, Buying a Knitting Machine
+    url: https://kcguild.org.uk/learn/machine-knitting/buying-knitting-machine/
+    checked: '2026-11-30'
+  - label: Nottingham Trent University online store, Domestic Machine Knitting for Beginners
+    url: https://onlinestore.ntu.ac.uk/short-courses/creative-short-courses/fashion-textiles-and-costume/domestic-machine-knitting-for-beginners
+    checked: '2026-11-30'
+  - label: Knitting & Crochet Guild, Ewenique Machine Knitting Club
+    url: https://kcguild.org.uk/groups/ewenique-machine-knitting-club/
+    checked: '2026-11-30'
+  - label: Textile Arts Center, Machine Knitting 101 (4 Week), on ACTIVE.com
+    url: https://www.active.com/brooklyn-ny/arts-and-crafts/camp/machine-knitting-101-4-week-2027
+    checked: '2026-11-30'
+  - label: Textile Arts Center, Machine Knitting 101 (Weekend Intensive), on ACTIVE.com
+    url: https://www.active.com/brooklyn-ny/knitting/classes/machine-knitting-101-weekend-intensive-2027
+    checked: '2026-11-30'
+  kit:
+  - name: Machine knitting yarn on cones
+    why: yarn wound on cones to feed through the machine's tension mast
+    url: https://www.amazon.co.uk/s?k=machine+knitting+yarn+cone
+  - name: Machine knitting transfer and latch tools
+    why: for moving stitches and picking up dropped ones
+    url: https://www.amazon.co.uk/s?k=knitting+machine+transfer+tools
+  - name: Machine oil
+    why: light oil for re-oiling the bed and carriage after cleaning
+    url: https://www.amazon.co.uk/s?k=knitting+machine+oil
+  related:
+  - learn-to-knit
+  - learn-fair-isle-knitting
+  - join-a-knitting-group
+  - join-a-spinners-and-weavers-guild
+- id: learn-lampshade-making
+  title: Make a lampshade
+  category: think
+  kind: project
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  collection: arts
+  why: A drum lampshade is one of the quickest ways to put a fabric you love to use, and in a morning's workshop you can go from a flat piece of cloth to a finished shade to take home. Once you know how,
+    you can match shades to any room.
+  start:
+  - Find a workshop at an adult-education college, a craft center or a fabric shop, and check which shape you will make (drum, empire or pleated).
+  - Ask how much fabric to bring and how wide it must be; most workshops ask you to bring your own.
+  - Check whether a materials fee is extra and what size of lamp base or fitting the shade will suit.
+  links:
+  - label: 'Brockenhurst College: Soft Furnishings Workshop, Lampshade (New Milton)'
+    url: https://www.brock.ac.uk/course/soft-furnishings-workshop-lampshade/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'The Goodlife Centre: Traditional and Modern Lampshade Making (London)'
+    url: https://www.thegoodlifecentre.co.uk/traditional-modern-lampshade-making/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Merchant & Mills: Hattie Eavis Pleated Lampshade Class (East Sussex)'
+    url: https://merchantandmills.com/us/hattie-eavis-lampshade-class
+    region: uk
+    checked: '2026-11-30'
+  seo_title: 'Lampshade making workshops: what you make and what it costs'
+  description: What happens at a lampshade making workshop, drum, empire and pleated shades, what fabric to bring and what UK workshops cost, with dates as last listed.
+  detail:
+  - h: What you make
+    p:
+    - Short workshops often make a drum shade. Brockenhurst College's short workshop makes a contemporary 30cm (about 12-inch) drum shade, and asks you to bring fabric at least 110cm wide by 40cm long (about
+      43 by 16 inches), sharp scissors, a tape measure and pins.
+    - Longer workshops give more choice. At the Goodlife Centre's one-day class you choose a 10-inch drum shade, its fabric stiffened with an adhesive backing, or a 12-inch empire shade, lined or unlined,
+      with a pleated effect possible on either; it says there is sometimes only time to finish one shade in a day, and no experience is needed. Merchant & Mills runs a pleated lampshade class with
+      Hattie Eavis that it says is not a sewing class; you bring fine cotton and they provide the rest.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Brockenhurst College, New Milton, Hampshire
+        - Three and a half hours, 10 a.m. to 1:30 p.m., Saturday 30 January or 17 April 2027; 30cm drum shade
+        - £38 (about $49), plus £8.50 (about $11) materials paid on the day
+      - - The Goodlife Centre, London
+        - One day, 10 a.m. to 5 p.m., Sunday 6 December 2026 or Sunday 7 February 2027; a drum or an empire shade; tools and materials included, bring about 1 meter (about 1 yard) of fabric
+        - £200 (about $260)
+      - - Merchant & Mills, East Sussex
+        - One day with Hattie Eavis, Saturday 30 January 2027; pleated shade on a frame with a candle clip; all materials but fabric included, bring 150cm by 25cm (about 59 by 10 inches) of fine cotton
+        - From £145 (about $189)
+    after: We could not find a US lampshade workshop with current dates and prices; craft centers and fabric shops sometimes run them, so it is worth asking locally.
+  faq:
+  - q: Do I need to sew to make a lampshade?
+    a: Not always. The Goodlife Centre says you do not need to have used a sewing machine, and Merchant & Mills says its pleated lampshade class is not a sewing class.
+  - q: How much fabric do I need for a drum lampshade?
+    a: It depends on the size. For a 30cm drum shade, Brockenhurst College asks for fabric at least 110cm wide by 40cm long.
+  - q: How long does a lampshade workshop take?
+    a: From a morning to a full day. Brockenhurst College's drum shade workshop runs three and a half hours, while the Goodlife Centre and Merchant & Mills run one-day classes.
+  sources:
+  - label: Brockenhurst College, Soft Furnishings Workshop – Lampshade
+    url: https://www.brock.ac.uk/course/soft-furnishings-workshop-lampshade/
+    checked: '2026-11-30'
+  - label: The Goodlife Centre, Traditional & Modern Lampshade Making
+    url: https://www.thegoodlifecentre.co.uk/traditional-modern-lampshade-making/
+    checked: '2026-11-30'
+  - label: Merchant & Mills, Hattie Eavis Pleated Lampshade Class
+    url: https://merchantandmills.com/us/hattie-eavis-lampshade-class
+    checked: '2026-11-30'
+  kit:
+  - name: Drum lampshade making kit
+    why: rings and adhesive panel for making a drum shade at home
+    url: https://www.amazon.co.uk/s?k=drum+lampshade+making+kit
+  - name: Double-sided lampshade tape
+    why: for fixing fabric edges to the rings
+    url: https://www.amazon.co.uk/s?k=lampshade+double+sided+tape
+  related:
+  - learn-to-upholster-a-chair
+  - learn-to-sew-your-own-clothes
+  - go-on-a-residential-craft-course
+  - weave-a-willow-basket
+- id: learn-wire-wrap-jewelry
+  title: Learn wire-wrapped jewelry
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Wire wrapping turns a polished stone, a crystal or a few beads into a pendant, ring or necklace by bending and coiling wire. A two- or three-hour class is enough to learn the basic tools and wraps
+    and come home with a finished piece.
+  start:
+  - Book a short beginners' class at a community college or a craft studio; some, such as Portland Community College's, include all supplies.
+  - Note which pliers, cutters and wire your tutor uses, so you can buy the same to practice at home.
+  - Try more classes to build up techniques, from rings and pendants to trees of life.
+  links:
+  - label: 'craftcourses.com: wire wrapping and wire work jewellery courses (UK)'
+    url: https://www.craftcourses.com/categories/jewellery/wire-wrapping-and-wire-work-jewellery
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Portland Community College: Wire-Wrapped Rings (Oregon)'
+    url: https://www.pcc.edu/schedule/winter/sew/9hb605r/
+    region: us
+    checked: '2026-11-30'
+  - label: 'Trackside Studios: Beginning Wire Wrapping (Asheville, North Carolina)'
+    url: https://www.exploreasheville.com/asheville/events/beginning-wire-wrapping-2
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Wire wrapping jewelry classes for beginners: how to start'
+  description: How to start wire-wrapped jewelry, what a beginners' class covers, the tools you need and what short wire wrapping classes cost in the UK and the US.
+  detail:
+  - h: What a first class covers
+    p:
+    - Beginners' classes start with the basic tools and types of wire, then walk you through one piece. At Trackside Studios in Asheville you make a wire-wrapped pendant around a stone; Portland Community
+      College's class makes a variety of rings using different wrapping methods, with all supplies included.
+    - In the UK, short wire classes, many of them two or three hours long, are listed on booking sites such as craftcourses.com, from wire-wrapped crystal necklaces and wirework rings to wire trees of life.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Hand Crafted Jewellery by Jo, Stourport-on-Severn (via craftcourses.com)
+        - Wire Wrapped Crystal Necklace Workshop, two hours, next listed 4 December 2026
+        - £40 (about $52)
+      - - Wire Wrapping Jewellery Course, St Helens, Merseyside (via craftcourses.com)
+        - Wire Wrapping Jewellery Course (Merseyside), two and a quarter hours, next listed 20 December 2026
+        - £72 (about $94)
+      - - Portland Community College, Oregon
+        - Wire-Wrapped Rings, Tuesday 19 January 2027, 6 to 8:50 p.m.; all supplies included
+        - $39 (about £30) tuition plus $25 (about £19) fees
+      - - Trackside Studios, Asheville, North Carolina
+        - Beginning Wire Wrapping with Rebecca King, listed 17 January to 21 February 2027, 1:30 to 4 p.m.; make a pendant around a stone
+        - Not listed; book through the studio
+    after: Prices and dates change; check the provider's page before you book.
+  faq:
+  - q: Is wire wrapping jewelry easy for beginners?
+    a: The basics can be learned in one session. Beginners' classes cover tools and wire types and take you through a pendant or ring step by step.
+  - q: What tools do I need for wire wrapping?
+    a: Your class will show which pliers and cutters it uses. Classes such as Portland Community College's include all supplies, so you can try it before you buy any.
+  - q: How much does a wire wrapping class cost?
+    a: Most group wire workshops on craftcourses.com were listed at £20 to £75 (about $26 to $98), and Portland Community College lists $39 tuition plus $25 fees for its ring class.
+  sources:
+  - label: craftcourses.com, Wire wrapping and wire work jewellery courses
+    url: https://www.craftcourses.com/categories/jewellery/wire-wrapping-and-wire-work-jewellery
+    checked: '2026-11-30'
+  - label: Portland Community College, Wire-Wrapped Rings (Winter 2027)
+    url: https://www.pcc.edu/schedule/winter/sew/9hb605r/
+    checked: '2026-11-30'
+  - label: Explore Asheville, Beginning Wire Wrapping (Trackside Studios)
+    url: https://www.exploreasheville.com/asheville/events/beginning-wire-wrapping-2
+    checked: '2026-11-30'
+  kit:
+  - name: Jewelry pliers set
+    why: round-nose, chain-nose and flat-nose pliers for bending and wrapping wire
+    url: https://www.amazon.co.uk/s?k=jewellery+pliers+set+round+nose
+  - name: Copper jewelry wire
+    why: inexpensive wire in several gauges for practice
+    url: https://www.amazon.co.uk/s?k=copper+jewellery+wire+gauges
+  - name: Flush cutters
+    why: for clean, flat cuts at the end of a wrap
+    url: https://www.amazon.co.uk/s?k=flush+cutters+jewellery
+  related:
+  - learn-beaded-jewellery
+  - make-silver-jewellery
+  - learn-silver-clay-jewellery
+  - sell-at-a-craft-fair
+- id: learn-northumbrian-smallpipes
+  title: Learn the Northumbrian smallpipes
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: The Northumbrian smallpipes are bellows-blown bagpipes, quiet enough to be played indoors, with a closed-ended chanter that gives the music a crisp, detached sound. The Northumbrian Pipers' Society
+    keeps a list of teachers, runs a hire scheme for members and a buddy scheme for new pipers, so there is a clear way in even if you have never held a set.
+  start:
+  - Look through the Northumbrian Pipers' Society's list of teachers; some take all levels face to face in the North East and Yorkshire, and some teach online, including one in Minnesota.
+  - Join the society to use its pipe hire scheme, which is for members only, rather than buying a set at the start; waiting lists for new pipes are often long.
+  - Once you can play a few tunes, look at a group such as the Sage Pipers in Gateshead or a weekend course such as Halsway Manor's in Somerset.
+  links:
+  - label: 'Northumbrian Pipers'' Society: piping teachers'
+    url: https://www.northumbrianpipers.org.uk/the-people/piping-teachers/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Northumbrian Pipers'' Society: getting a set of pipes (hire scheme)'
+    url: https://www.northumbrianpipers.org.uk/the-pipes/acquiring-a-set-of-pipes/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Halsway Manor: Northumbrian smallpipes weekend, March 2027 (Somerset)'
+    url: https://www.halswaymanor.org.uk/event/northumbrian-smallpipes-march-2027
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Dick Hensold: online Northumbrian smallpipes lessons (St Paul, Minnesota)'
+    url: https://dickhensold.com/teaching
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Learn the Northumbrian smallpipes: teachers and hire'
+  description: How the Northumbrian smallpipes work, where to find a teacher in the UK or online from the US, how to hire a set, and what a beginners' weekend costs.
+  detail:
+  - h: What it's really like
+    p:
+    - The pipes are blown with bellows under the arm rather than by mouth, and the Northumbrian Pipers' Society describes them as "rather quiet by comparison with other bagpipes," normally played indoors.
+      The chanter is closed at the end and played with closed fingering, giving what the society calls "a unique staccato character." Three drones usually accompany it, and keys added toward the end of
+      the 18th century took the chanter beyond an octave, so fiddle tunes fit alongside the old pipe tunes.
+    - The instrument is costly, so the society says it "sometimes makes sense to hire a set to get started"; its hire fleet is for members, and Alnwick Piping Society also has one. If you buy second-hand,
+      it advises asking an experienced piper or pipemaker first. The Morpeth Chantry Bagpipe Museum, which holds over 120 sets of pipes, has hosted drop-in gatherings of the society where visitors could
+      hear the pipes and talk to players; the one it listed was on 19 April 2025.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Ednie Wilson, booked through Side by Side Arts
+        - 10-week Monday evening course for absolute beginners, 7:30 to 8:30 p.m., starting in September and March; pipes provided. Also one-day tasters and one-to-one lessons face to face or on Zoom
+        - Ring or email for prices
+      - - Teachers on the Northumbrian Pipers' Society list
+        - One-to-one lessons in Northumberland, Tyneside, Teesside, North Yorkshire, South Yorkshire and Cumbria; some online only
+        - Set by each teacher
+      - - The Sage Pipers, The Glasshouse, Gateshead
+        - Thursday evening group lessons in term time, beginner to intermediate, for 7-key pipes in "Piper's F"; absolute beginners are advised to take a course first
+        - Contact the group
+      - - Halsway Manor, near Crowcombe, Somerset
+        - Weekend course, 5 to 7 March 2027, groups by ability from beginners up; tutor Andy May, more to be confirmed
+        - £185 (about $241) non-resident; £225 to £340 (about $293 to $442) residential, full board
+      - - Dick Hensold, St Paul, Minnesota
+        - Online lessons; he says he now focuses on teaching musicianship to pipers
+        - Not listed; email to ask
+    after: The Halsway page does not say whether pipes can be borrowed for the weekend, so ask when you book.
+  faq:
+  - q: How are Northumbrian smallpipes different from Scottish bagpipes?
+    a: They are blown with bellows rather than by mouth and are much quieter, so they are normally played indoors. The chanter has a closed end, which gives the music a staccato character.
+  - q: Can I hire Northumbrian pipes to learn on?
+    a: Yes. The Northumbrian Pipers' Society runs a hire scheme for its members, and Alnwick Piping Society also has a hire fleet.
+  - q: Can I learn the Northumbrian smallpipes online?
+    a: Yes. Several teachers on the society's list teach online, including Kevin Tilbury in Glasgow and Dick Hensold in St Paul, Minnesota.
+  - q: How long is the wait for a new set of smallpipes?
+    a: The society warns that waiting lists for new pipes are often quite long and that some makers may not be taking orders, which is one reason to hire first.
+  sources:
+  - label: Northumbrian Pipers' Society, Piping Teachers
+    url: https://www.northumbrianpipers.org.uk/the-people/piping-teachers/
+    checked: '2026-11-30'
+  - label: Northumbrian Pipers' Society, The Pipes
+    url: https://www.northumbrianpipers.org.uk/the-pipes/
+    checked: '2026-11-30'
+  - label: Northumbrian Pipers' Society, Getting a Set of Pipes
+    url: https://www.northumbrianpipers.org.uk/the-pipes/acquiring-a-set-of-pipes/
+    checked: '2026-11-30'
+  - label: Northumbrian Pipers' Society, About the society
+    url: https://www.northumbrianpipers.org.uk/about-the-society/
+    checked: '2026-11-30'
+  - label: Halsway Manor, Northumbrian Smallpipes, March 2027
+    url: https://www.halswaymanor.org.uk/event/northumbrian-smallpipes-march-2027
+    checked: '2026-11-30'
+  - label: North East Museums, Morpeth Chantry Bagpipe Museum, About
+    url: https://www.northeastmuseums.org.uk/morpethbagpipemuseum/about
+    checked: '2026-11-30'
+  - label: North East Museums, Northumbrian Pipers Society at Morpeth Chantry Bagpipe Museum
+    url: https://www.northeastmuseums.org.uk/morpethbagpipemuseum/whats-on/northumbrian-pipers-society
+    checked: '2026-11-30'
+  - label: Dick Hensold, Teacher & Workshop Leader
+    url: https://dickhensold.com/teaching
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Dick Hensold, from St Paul, Minnesota
+    line: Specializes in the Northumbrian smallpipes, one of very few professional players of them in the world, and composes, performs and teaches in North America and overseas.
+    title: St. Paul piper takes love for Celtic music around the state
+    outlet: MPR News
+    url: https://www.mprnews.org/story/2013/05/02/st-paul-piper-takes-love-for-celtic-music-around-the-state
+    checked: '2026-11-30'
+  kit:
+  - name: Chromatic tuner
+    why: for checking the chanter and tuning the drones against each other
+    url: https://www.amazon.co.uk/s?k=chromatic+tuner
+  - name: Northumbrian pipe tune book
+    why: printed tunes from the smallpipes repertoire to work through between lessons
+    url: https://www.amazon.co.uk/s?k=northumbrian+pipe+tunes+book
+  related:
+  - learn-the-bagpipes
+  - learn-the-uilleann-pipes
+  - play-in-a-folk-session
+  - join-a-folk-club
+- id: learn-the-mbira
+  title: Learn the mbira
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  collection: arts
+  why: The mbira dzavadzimu of Zimbabwe's Shona people has 22 to 28 metal keys in three rows, usually set inside a gourd with bottle caps that buzz as you play. Two players weave interlocking parts over
+    a cycling phrase, and online lessons mean you can learn from a specialist teacher wherever you live.
+  start:
+  - Get a traditional mbira, ideally in one of the common tunings (nyamaropa or mavembe), since lessons are taught in your instrument's tuning; the nonprofit MBIRA sells instruments from named makers.
+  - Book online lessons with Erica Azim through MBIRA, or join a group such as the Eastman Community Music School's beginning mbira ensemble in Rochester, New York.
+  - Find someone to play the second part with; the interlocking kushaura and kutsinhira parts cannot be played together over a video call.
+  links:
+  - label: 'MBIRA: online lessons in traditional Shona mbira music'
+    url: https://mbira.org/?p=93
+    region: any
+    checked: '2026-11-30'
+  - label: 'MBIRA: online lesson enrollment and prices'
+    url: https://mbira.org/?p=8429
+    region: any
+    checked: '2026-11-30'
+  - label: 'Eastman Community Music School: mbira ensembles (Rochester, New York)'
+    url: https://www.esm.rochester.edu/community/?p=204
+    region: us
+    checked: '2026-11-30'
+  - label: 'Kutsinhira: mbira and marimba classes (Eugene, Oregon)'
+    url: https://kutsinhira.org/classes/classes-schedule/
+    region: us
+    checked: '2026-11-30'
+  - label: 'The Rose Hill: mbira workshops with Linos Wengara Magaya (Brighton)'
+    url: https://therosehill.co.uk/events/mbira-zimbabwean-thumb-piano-workshops-with-linos-wengara
+    region: uk
+    checked: '2026-11-30'
+  seo_title: 'Learn the mbira: lessons, classes and your first mbira'
+  description: How the Zimbabwean mbira differs from a kalimba, where to find mbira lessons online and classes in the US and UK, and what a traditional instrument costs.
+  detail:
+  - h: Mbira or kalimba?
+    p:
+    - Both are played by plucking metal keys with the thumbs, but the instruments and music differ. The mbira dzavadzimu has 22 to 28 iron or brass keys in three ranks; the player hooks the right little
+      finger through a hole in the soundboard, plucks the high keys with the right thumb and index finger and the lower ranks with the left thumb. It is usually wedged into a deze, a hemispheric gourd with
+      bottle caps around the rim, which, as Grinnell College's instrument collection notes, "greatly increase the volume." It is closely tied to bira, Shona spirit possession ceremonies, though it is played
+      in secular settings too. The kalimba often sold to beginners is a different instrument; see our kalimba page if that is what you want.
+    - The music is built from two parts, kushaura ("to lead") and kutsinhira ("to accompany"), played on like-tuned instruments over a fast, cycling 48-beat phrase. MBIRA's online lessons last an hour,
+      with 55 minutes of teaching and an audio recording of what you learned made and sent in the last five minutes, but it suggests a camp, workshop or in-person visit for playing both parts together.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - MBIRA (Erica Azim), online
+        - One-to-one lessons by FaceTime or WhatsApp in your mbira's tuning; she has played Shona mbira music for over 50 years
+        - $73 (about £56) a lesson, or $268 (about £206) for four used within four months
+      - - Eastman Community Music School, Rochester, New York
+        - Beginning mbira ensemble, Monday evenings 6:30 to 8 p.m., grade 9 to adult, open to anyone regardless of experience; yearlong in two semesters
+        - $160 (about £123) a semester
+      - - Kutsinhira, Eugene, Oregon
+        - Mbira lessons offered class by class; beginning classes are not offered every term
+        - $20 (about £15) a class, $18 (about £14) for members (membership $50, about £38, a year)
+      - - The Rose Hill, Brighton
+        - Monday evening group, 7 to 9 p.m., with mbira master Linos Wengara Magaya, open to all, instruments supplied; the page gives no start date or year, so check it is running
+        - £12 (about $16) a session or £50 (about $65) for six weeks
+      - - MBIRA shop, online
+        - Traditional mbiras from named makers
+        - From $250 (about £192) for a nyunganyunga; many listed at $445 to $480 (about £342 to £369)
+    after: For online lessons, MBIRA recommends a computer or tablet rather than a phone, headphones or speakers, and a reliable internet connection.
+  faq:
+  - q: What is the difference between an mbira and a kalimba?
+    a: The traditional Zimbabwean mbira dzavadzimu has 22 to 28 keys in three rows and is usually played inside a gourd resonator with bottle-cap buzzers. The kalimba often sold to beginners is a different
+      instrument; see our kalimba page.
+  - q: Can I learn the mbira online?
+    a: Yes. MBIRA offers one-hour online lessons by FaceTime or WhatsApp in your instrument's tuning, at $73 a lesson (as last listed).
+  - q: How much does a real mbira cost?
+    a: MBIRA's shop lists a nyunganyunga from $250 and many other mbiras at about $445 to $480 (as last listed).
+  - q: Do I need a partner to play mbira?
+    a: Not to start, but the music is built from two interlocking parts, kushaura and kutsinhira, so you will want another player in time.
+  sources:
+  - label: Grinnell College Musical Instrument Collection, mbira dzavadzimu
+    url: https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1828
+    checked: '2026-11-30'
+  - label: MBIRA, Online Mbira Lessons with Erica Azim
+    url: https://mbira.org/?p=93
+    checked: '2026-11-30'
+  - label: MBIRA, What you see during a Skype mbira lesson
+    url: https://mbira.org/workshops-and-lessons/skype-mbira-lessons
+    checked: '2026-11-30'
+  - label: MBIRA, Online Mbira Lesson Enrollment Form
+    url: https://mbira.org/?p=8429
+    checked: '2026-11-30'
+  - label: MBIRA, Mbiras (shop)
+    url: https://mbira.org/product-category/mbiras
+    checked: '2026-11-30'
+  - label: Eastman Community Music School, Mbira Ensembles
+    url: https://www.esm.rochester.edu/community/?p=204
+    checked: '2026-11-30'
+  - label: Kutsinhira Cultural Arts Center, Classes and Lessons
+    url: https://kutsinhira.org/classes/classes-schedule/
+    checked: '2026-11-30'
+  - label: The Rose Hill, Mbira (Zimbabwean thumb piano) workshops with Linos Wengara
+    url: https://therosehill.co.uk/events/mbira-zimbabwean-thumb-piano-workshops-with-linos-wengara
+    checked: '2026-11-30'
+  inspire:
+  - kind: read
+    person: Chaka Zinyemba, in Edmonton, Alberta
+    line: Wanted to learn the mbira after hearing a Chiwoniso Maraire album down his high school dorm hallway in Zimbabwe, was taught by Tendai Muparutsa in Edmonton and formed the Mbira Renaissance Band.
+    title: How the mbira — an instrument with a complicated history in Zimbabwe — found a following in Western Canada
+    outlet: CBC News
+    url: https://amp.cbc.ca/lite/story/1.5879374
+    checked: '2026-11-30'
+  kit:
+  - name: Over-ear headphones
+    why: MBIRA recommends headphones or speakers for hearing your teacher clearly in online lessons
+    url: https://www.amazon.co.uk/s?k=over+ear+headphones
+  - name: Tablet stand
+    why: holds a tablet steady so you can watch the teacher's hands on screen while you play
+    url: https://www.amazon.co.uk/s?k=tablet+stand+adjustable
+  related:
+  - learn-the-kalimba
+  - learn-the-kora
+  - learn-the-marimba
+  - learn-the-djembe
+- id: learn-the-darbuka
+  title: Learn the darbuka
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: The darbuka, also called the doumbek, is a hand drum used to play the rhythms of the Arabic-speaking world. Two basic tones, dum and tak, build rhythms with names such as maqsoum and malfouf, and
+    a beginners' course teaches several of them within a term.
+  start:
+  - Get your own darbuka before you start; the Arab British Centre's courses ask students to have one to practice on between lessons.
+  - Book a beginners' term, such as the Taqasim Music School's Friday evening course in London or a Middle Eastern and North African rhythms class at Chicago's Old Town School of Folk Music.
+  - If there is nothing near you, try a one-to-one online lesson; several doumbek teachers on Lessonface offer a free trial.
+  links:
+  - label: 'Arab British Centre, Taqasim Music School: Darbuka Beginners (London)'
+    url: https://courses.arabbritishcentre.org.uk/p/oud-beginners-saturdays1
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Arab British Centre, Taqasim Music School: all darbuka courses'
+    url: https://courses.arabbritishcentre.org.uk/p/taqasim-music-school-darbuka
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Old Town School of Folk Music: adult drumming classes, including Middle Eastern and North African Rhythms (Chicago)'
+    url: https://www.oldtownschool.org/classes/adults/drumming/
+    region: us
+    checked: '2026-11-30'
+  - label: 'Lessonface: doumbek (darbuka) teachers, online'
+    url: https://www.lessonface.com/music-lessons/doumbek/teachers
+    region: any
+    checked: '2026-11-30'
+  seo_title: 'Learn the darbuka: beginner classes and online lessons'
+  description: What a beginners' darbuka course covers, the first rhythms you learn, and where to find darbuka or doumbek classes in London, Chicago and online.
+  detail:
+  - h: What it's really like
+    p:
+    - The first lessons are about holding the drum properly and getting two clean tones, dum and tak, from the right- and left-hand strokes. The Taqasim Music School's beginners' course at the Arab British
+      Centre in London then works through rhythms including wahda, maqsoum, ayyub, malfouf and thurayya, and leads on to intermediate, upper intermediate and advanced terms. The school is directed by the
+      Iraqi oud player Ahmed Mukhtar; its course book, The Mukhtar Method, is sold separately.
+    - Classes are usually weekly, so most of the progress happens at home. The London school is clear that you need your own drum to practice between lessons. In Chicago, the Old Town School of Folk Music's
+      Middle Eastern and North African Rhythms class is open to all levels, and the school's teacher Ryan Mayer teaches Middle Eastern and North African percussion in the traditional style he learned from
+      the Tunisian percussionist Najib Bahri.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Taqasim Music School, Arab British Centre, London
+        - 'Darbuka Beginners: ten two-hour Friday evening sessions, 29 January to 9 April 2027; bring your own drum'
+        - £300 (about $390) on the course page; £320 (about $416) on the school's course list
+      - - Old Town School of Folk Music, Chicago
+        - Middle Eastern and North African Rhythms, open to all, 80 minutes once a week for eight weeks; the listing does not name the drum, so check
+        - $272 (about £209), $252 for members
+      - - Lessonface, online
+        - One-to-one lessons with doumbek teachers; three of the six listed offer a free trial
+        - $20 to $50 (about £15 to £38) per 30 minutes
+    after: The Old Town School page does not give dates for this class; check its schedule before you book.
+  faq:
+  - q: Is a darbuka the same as a doumbek?
+    a: Yes, they are two names for the same drum. One Lessonface teacher, for example, describes his lessons as "darbuka (doumbek)."
+  - q: What do you learn first on the darbuka?
+    a: How to hold the drum and how to play the two basic tones, dum and tak. Beginners' courses then teach rhythms such as maqsoum and malfouf.
+  - q: Do I need my own darbuka for lessons?
+    a: For the Taqasim Music School in London, yes; students must have their own drum to practice on between lessons.
+  - q: Can I learn the darbuka online?
+    a: Yes. Lessonface lists doumbek teachers offering one-to-one lessons, from $20 to $50 per 30 minutes (as last listed), some with a free trial.
+  sources:
+  - label: Arab British Centre, Darbuka Beginners
+    url: https://courses.arabbritishcentre.org.uk/p/oud-beginners-saturdays1
+    checked: '2026-11-30'
+  - label: Arab British Centre, Taqasim Music School, Darbuka Courses
+    url: https://courses.arabbritishcentre.org.uk/p/taqasim-music-school-darbuka
+    checked: '2026-11-30'
+  - label: Old Town School of Folk Music, Adult drumming classes
+    url: https://www.oldtownschool.org/classes/adults/drumming/
+    checked: '2026-11-30'
+  - label: Old Town School of Folk Music, Ryan Mayer
+    url: https://www.oldtownschool.org/teachers/Ryan-Mayer/
+    checked: '2026-11-30'
+  - label: Lessonface, Doumbek teachers
+    url: https://www.lessonface.com/music-lessons/doumbek/teachers
+    checked: '2026-11-30'
+  - label: Al-Bustan Seeds of Culture, Community Percussion Ensemble (rhythms of the Arabic-speaking world on the doumbek)
+    url: https://albustanseeds.org/percussion-ensemble
+    checked: '2026-11-30'
+  kit:
+  - name: Darbuka drum
+    why: a drum of your own to practice on between lessons
+    url: https://www.amazon.co.uk/s?k=darbuka+drum
+  - name: Darbuka carry bag
+    why: protects the drumhead on the way to class
+    url: https://www.amazon.co.uk/s?k=darbuka+bag
+  - name: Metronome
+    why: for practicing rhythms at a steady tempo and speeding up gradually
+    url: https://www.amazon.co.uk/s?k=metronome
+  related:
+  - learn-belly-dancing
+  - learn-the-oud
+  - learn-the-djembe
+  - join-a-drumming-circle
+- id: learn-norwegian
+  title: Learn Norwegian
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  why: Norwegian has two official written standards, bokmål and nynorsk, and the national test lets you write in either. You can start free with a beginners' course from NTNU, Norway's university of science
+    and technology, then join an evening class in London or New York a term at a time.
+  start:
+  - Try LearnNoW, NTNU's free online beginners' course in 12 chapters, or City Lit's £19 (about $25) online taster.
+  - 'Book a beginners'' module: City Lit or the University of Westminster in London, or Scandinavia House in New York, which teaches in person and on Zoom.'
+  - Buy the course book only when the class names it; Westminster uses På vei and says to wait until the first session.
+  links:
+  - label: 'City Lit: Norwegian courses for beginners (online)'
+    url: https://www.citylit.ac.uk/courses/languages/european/norwegian
+    region: uk
+    checked: '2026-11-30'
+  - label: 'University of Westminster: Norwegian Beginners (London and online)'
+    url: https://www.westminster.ac.uk/languages-short-courses/norwegian/norwegian-beginners
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Scandinavia House: language courses (New York and Zoom)'
+    url: https://www.scandinaviahouse.org/sh/language-courses/language-courses-at-scandinavia-house/
+    region: us
+    checked: '2026-11-30'
+  - label: 'NTNU: LearnNoW, a free online beginners'' Norwegian course'
+    url: https://ntnu.edu/learnnow/info/welcome
+    region: any
+    checked: '2026-11-30'
+  seo_title: 'Learn Norwegian: classes in the UK and US, and a free course'
+  description: Where to learn Norwegian from scratch, from NTNU's free online course to evening classes at City Lit, Westminster and Scandinavia House in New York.
+  detail:
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - NTNU, LearnNoW
+        - Free online beginners' course in 12 chapters, with grammar, pronunciation, listening exercises and vocabulary
+        - Free
+      - - City Lit, London
+        - Online beginners' taster, then beginners' modules 1 to 3
+        - Taster £19 (about $25); each module £259 (about $337), £168 (about $218) concession
+      - - University of Westminster, London
+        - Beginners in three parts, online (12 weeks a part) or on campus at Regent Street (10 weeks a part); textbook På vei
+        - £315 (about $410) a part online, £380 (about $494) on campus
+      - - Scandinavia House, New York
+        - Norwegian 1 for absolute beginners, 20 hours, Tuesday and Wednesday evenings, in person or on Zoom; fall 2026 run September 29 to December 10, sold out
+        - $675 (about £519), $607.50 (about £467) for American-Scandinavian Foundation members, for fall 2026
+      - - Sons of Norway
+        - Online spoken Norwegian lessons for members
+        - Included with membership; the page does not give the membership price
+    after: Scandinavia House's fall 2026 Norwegian 1 is sold out, and the center says that if no classes are posted, registration for the semester has closed. Join its mailing list to hear about the next
+      term. City Lit's next beginners' module 1 starts January 14, 2027 and its taster January 7, 2027.
+  - h: The official Norwegian test
+    p:
+    - 'Norway''s Directorate for Higher Education and Skills (HK-dir) runs the Norwegian language test A1-B2, for people taking Norwegian courses and anyone who wants to show their level. It has four parts:
+      reading and listening, which are partly adaptive, an oral exam, and a writing test, which you must write in bokmål or nynorsk.'
+    - Westminster's beginners' course builds up in steps. Part Two assumes Part One or about 20 hours of study, and Part Three about 40 hours, so you can join further up if you already know some Norwegian.
+  faq:
+  - q: Is there a free Norwegian course online?
+    a: Yes. LearnNoW, from NTNU's Department of Language and Literature, is a free online beginners' course in 12 chapters.
+  - q: How much is a Norwegian evening class in London?
+    a: As last listed, City Lit charged £259 (about $337) for a beginners' module, or £168 (about $218) concession, and the University of Westminster £315 (about $410) a part online.
+  - q: Where can I take Norwegian classes in the US?
+    a: Scandinavia House in New York runs beginners' Norwegian in person and on Zoom, and Sons of Norway offers online spoken lessons to members.
+  - q: Do I learn bokmål or nynorsk?
+    a: Both are official written standards. The national test from HK-dir asks you to write in one or the other, so check which your course teaches.
+  sources:
+  - label: City Lit, Norwegian courses
+    url: https://www.citylit.ac.uk/courses/languages/european/norwegian
+    checked: '2026-11-30'
+  - label: University of Westminster, Norwegian Beginners
+    url: https://www.westminster.ac.uk/languages-short-courses/norwegian/norwegian-beginners
+    checked: '2026-11-30'
+  - label: Scandinavia House, Norwegian 1 (fall 2026)
+    url: https://www.scandinaviahouse.org/event/norwegian-1-fall-2026-enrollment-open/2026-09-29/
+    checked: '2026-11-30'
+  - label: Scandinavia House, Language courses at Scandinavia House
+    url: https://www.scandinaviahouse.org/sh/language-courses/language-courses-at-scandinavia-house/
+    checked: '2026-11-30'
+  - label: Sons of Norway, Member Benefits
+    url: https://www.sofn.com/?p=68
+    checked: '2026-11-30'
+  - label: NTNU, LearnNoW welcome
+    url: https://ntnu.edu/learnnow/info/welcome
+    checked: '2026-11-30'
+  - label: HK-dir, Norwegian language test A1-B2
+    url: https://prove.hkdir.no/en/norwegian-language-test-a1-b2
+    checked: '2026-11-30'
+  - label: HK-dir, Frequently asked questions about the Norwegian language test
+    url: https://prove.hkdir.no/en/frequently-asked-questions-about-the-norwegian-language-test-a1-b2
+    checked: '2026-11-30'
+  kit:
+  - name: På vei textbook
+    why: the course book the University of Westminster's beginners' classes use
+    url: https://www.amazon.co.uk/s?k=pa+vei+norwegian+textbook
+  - name: Norwegian-English dictionary
+    why: for looking up words between classes
+    url: https://www.amazon.co.uk/s?k=norwegian+english+dictionary
+  related:
+  - learn-swedish
+  - sail-the-norwegian-coast-on-the-hurtigruten
+  - learn-rosemaling
+  - learn-a-language-to-b1
+- id: learn-polish
+  title: Learn Polish
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  why: Polish has its own state certificate exams, from A1 to C2, set by a state commission and held abroad as well as in Poland. Beginners can start with an evening class in London, a Zoom class from a
+    Polish cultural institute in Minnesota, or a free app course.
+  start:
+  - Try Duolingo's free Polish course for English speakers, or City Lit's £19 (about $25) online taster.
+  - 'Book a beginners'' course: City Lit or UCL''s School of Slavonic and East European Studies (SSEES) in the UK, or the Polish American Cultural Institute of Minnesota on Zoom.'
+  - Get the book the class uses; UCL's Level 1 and the Minnesota institute both use Hurra po polsku.
+  links:
+  - label: 'City Lit: Polish courses (online)'
+    url: https://www.citylit.ac.uk/courses/languages/european/polish
+    region: uk
+    checked: '2026-11-30'
+  - label: 'UCL SSEES: online evening language courses, information and FAQs'
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/information-faqs
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Polish American Cultural Institute of Minnesota: Polish classes (Zoom)'
+    url: https://pacim.org/learning/polish-language-classes/
+    region: us
+    checked: '2026-11-30'
+  - label: 'District 214 Community Education: Polish Beginner-Intermediate (Arlington Heights, Illinois)'
+    url: https://d214.ce.eleyo.com/course/2983/fall-2026/polish-beginner-intermediate
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Learn Polish as a beginner: classes in the UK and US'
+  description: Where to learn Polish from scratch, from City Lit and UCL evening classes to Zoom classes from Minnesota, and the official Polish state certificate exams.
+  detail:
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Online beginners' taster, then an introduction and modules 2 and 3, live with a tutor
+        - Taster £19 (about $25); each course £259 (about $337), £168 (about $218) concession
+      - - UCL SSEES, London
+        - Online evening classes, two hours from 6:30pm, 30 lessons over three 10-week terms; Level 1 uses Hurra po polsku 1
+        - Not listed on the information page; see UCL's fees page when you enroll
+      - - Polish American Cultural Institute of Minnesota
+        - Small groups on Zoom, 90 minutes a week, 10-week sessions; levels A1 to A9 and B10 to B12, using Hurra! Po Polsku 1 and 2, and a conversation class
+        - $150 (about £115) a session, $125 (about £96) for members
+      - - District 214 Community Education, Arlington Heights, Illinois
+        - Beginner-intermediate class, Tuesdays 7 to 9 p.m.; fall 2026 term September 8 to December 15, already under way; book and workbook Polski, Krok Po Kroku Level 1
+        - $184 (about £142) for fall 2026
+      - - Duolingo
+        - Polish course for English speakers, app and web
+        - Free
+    after: Timing matters. UCL says beginners must start in the autumn term, so its next beginners' start is autumn 2027. The Minnesota institute's fall 2026 registration is closed, and its winter session
+      runs January 11 to March 19, 2027. City Lit's taster starts December 8, 2026.
+  - h: Polish state certificate exams
+    p:
+    - The certification scheme comes under the State Commission for the Certification of Proficiency in Polish as a Foreign Language. The adult version covers all six levels, A1 to C2, and there is a version
+      for children and teenagers from A1 to B2.
+    - According to NAWA, Poland's national agency for academic exchange, the exams have been held in Poland and internationally since 2004 and are open to all foreigners and to Polish citizens permanently
+      living abroad, however they learned the language. They test listening, grammar in use, reading, writing and speaking.
+  faq:
+  - q: Is there an official Polish language exam?
+    a: Yes. Poland has state certificate exams in Polish as a foreign language, from A1 to C2 for adults, under the State Commission for the Certification of Proficiency in Polish as a Foreign Language.
+  - q: Can I learn Polish online for free?
+    a: Duolingo lists a free Polish course for English speakers. For a class with a teacher, City Lit's online taster costs £19 (about $25).
+  - q: Where can I take Polish classes in the US?
+    a: The Polish American Cultural Institute of Minnesota teaches on Zoom, so you can join from anywhere, and community education programs such as District 214 in Illinois run classes in person.
+  - q: When do UCL's Polish evening classes start?
+    a: UCL SSEES says beginners must start in the autumn term (October). For 2026/27 that term began on October 5, 2026, and autumn enrollment ran from August 1 to September 30, 2026, so the next chance
+      for beginners is autumn 2027.
+  sources:
+  - label: City Lit, Polish online courses
+    url: https://www.citylit.ac.uk/courses/languages/european/polish
+    checked: '2026-11-30'
+  - label: UCL SSEES, Online evening language courses, information and FAQs
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/information-faqs
+    checked: '2026-11-30'
+  - label: UCL, Polish Level 1 Beginners
+    url: https://www.ucl.ac.uk/arts-humanities/polish-level-1-beginners
+    checked: '2026-11-30'
+  - label: Polish American Cultural Institute of Minnesota, Polish language classes
+    url: https://pacim.org/learning/polish-language-classes/
+    checked: '2026-11-30'
+  - label: District 214 Community Education, Polish Beginner-Intermediate
+    url: https://d214.ce.eleyo.com/course/2983/fall-2026/polish-beginner-intermediate
+    checked: '2026-11-30'
+  - label: Duolingo, Learn Polish
+    url: https://www.duolingo.com/course/pl/en/Learn-Polish
+    checked: '2026-11-30'
+  - label: Certyfikat Polski, Certification scheme
+    url: https://certyfikatpolski.pl/en/certification-scheme/
+    checked: '2026-11-30'
+  - label: NAWA, Certification
+    url: https://www.nawa.gov.pl/en/the-polish-language/certification
+    checked: '2026-11-30'
+  kit:
+  - name: Hurra po polsku textbook
+    why: the course book UCL's Level 1 and the Minnesota institute's classes use
+    url: https://www.amazon.co.uk/s?k=hurra+po+polsku
+  - name: Polish-English dictionary
+    why: for looking up words between classes
+    url: https://www.amazon.co.uk/s?k=polish+english+dictionary
+  - name: Polish grammar book
+    why: a reference for cases and verb forms at home
+    url: https://www.amazon.co.uk/s?k=polish+grammar+book
+  related:
+  - learn-russian
+  - learn-a-language-to-b1
+  - join-a-language-exchange
+  - learn-german
+- id: learn-danish
+  title: Learn Danish
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  why: Danish is famous for being spelled one way and said another, with a creaky "stød" sound that can tell two words apart. In London you can learn it at City Lit or at the Danish Church's own evening
+    school, and in the US at Nordic and Danish cultural centers.
+  start:
+  - Try Duolingo's free Danish course or City Lit's £19 (about $25) online taster to hear the sounds.
+  - 'Book a beginners'' class: City Lit online or Dansk 1 at the Danish Church in London; in the US, the National Nordic Museum in Seattle or the Danish American Center in Minneapolis.'
+  - Move up a term at a time; City Lit's module 2 is for those who have done module 1 or have basic Danish.
+  links:
+  - label: 'City Lit: Danish courses (online)'
+    url: https://www.citylit.ac.uk/courses/languages/european/danish/online
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Danish Church in London: evening classes for adults'
+    url: https://www.danskekirke.org/english/danish-lessons/eveningclasses
+    region: uk
+    checked: '2026-11-30'
+  - label: 'National Nordic Museum: Danish language classes (Seattle)'
+    url: https://nordicmuseum.org/events/danish-language-classes
+    region: us
+    checked: '2026-11-30'
+  - label: 'Danish American Center: Danish language (Minneapolis)'
+    url: https://danishamericancenter.org/classes-events/danish-language/
+    region: us
+    checked: '2026-11-30'
+  seo_title: 'Learn Danish as a beginner: classes in the UK and US'
+  description: Where to learn Danish from scratch, from City Lit and the Danish Church in London to Seattle's National Nordic Museum, and why it sounds tricky.
+  detail:
+  - h: Why Danish sounds the way it does
+    p:
+    - Writing for the British Council, Julie Larsen, who teaches Danish at the University of Edinburgh, explains that the last major spelling reform was in 1892, so later changes in pronunciation are not
+      reflected in the written language. Danish has three extra letters, Æ, Ø and Å, and about 40 vowel sounds, which she calls unusually many.
+    - The stød, which she says sounds like a creaky voice or a small glottal stop, can separate words such as ven (friend) and vend (to turn). She notes that it is hard to predict but not necessary for
+      learners, since most Danes in southern Denmark do not use it and context usually makes the meaning clear.
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Online beginners' taster, then beginners' modules 1 to 3
+        - Taster £19 (about $25); each module £259 (about $337), £168 (about $218) concession
+      - - Danish Church in London
+        - Evening school, Dansk 1 on Wednesdays or Thursdays, up to Dansk 4+5; three terms a year, the next from January 6 or 7, 2027
+        - £145 (about $189) a term or £390 (about $507) for the year, plus church membership
+      - - National Nordic Museum, Seattle
+        - DAN1A for absolute beginners, with the Scandinavian Language Institute; nine weeks in person, from age 16; the listed run, Thursdays September 24 to November 19, has ended
+        - $220 (about £169), $200 (about £154) for members
+      - - Danish American Center, Minneapolis
+        - Beginning and Beginner-Plus classes listed for fall 2026
+        - Not listed; contact the center
+      - - Duolingo
+        - Danish course for English speakers, app and web
+        - Free
+    after: The National Nordic Museum's listed class ran from September 24 to November 19 and the Danish American Center's were fall 2026 courses, so ask both about the next term. City Lit's taster starts
+      December 14, 2026 and its module 1 January 11, 2027.
+  faq:
+  - q: Why is Danish pronunciation so hard?
+    a: Spelling has not kept up with speech since the 1892 reform, and Danish has about 40 vowel sounds, according to a British Council article by a University of Edinburgh Danish teacher.
+  - q: What is the Danish stød?
+    a: A creaky voice or small glottal stop on some sounds that can tell words apart, such as ven (friend) and vend (to turn). Most Danes in southern Denmark do not use it.
+  - q: Where can I learn Danish in London?
+    a: City Lit runs online beginners' modules, and the Danish Church in London has an evening school from Dansk 1, at £145 (about $189) a term as last listed, plus membership.
+  - q: Is there a free Danish course?
+    a: Duolingo lists a free Danish course for English speakers.
+  sources:
+  - label: City Lit, Danish online courses
+    url: https://www.citylit.ac.uk/courses/languages/european/danish/online
+    checked: '2026-11-30'
+  - label: Danish Church in London, Evening classes adults
+    url: https://www.danskekirke.org/english/danish-lessons/eveningclasses
+    checked: '2026-11-30'
+  - label: National Nordic Museum, Danish language classes
+    url: https://nordicmuseum.org/events/danish-language-classes
+    checked: '2026-11-30'
+  - label: Danish American Center, Danish language
+    url: https://danishamericancenter.org/classes-events/danish-language/
+    checked: '2026-11-30'
+  - label: Duolingo, Learn Danish
+    url: https://www.duolingo.com/course/da/en/Learn-Danish
+    checked: '2026-11-30'
+  - label: British Council Voices, A few rules for spelling and pronunciation in Danish
+    url: https://www.britishcouncil.org/voices-magazine/spelling-pronunciation-danish
+    checked: '2026-11-30'
+  kit:
+  - name: Danish-English dictionary
+    why: for looking up words between classes
+    url: https://www.amazon.co.uk/s?k=danish+english+dictionary
+  - name: Danish grammar book
+    why: a reference for word order and verb forms at home
+    url: https://www.amazon.co.uk/s?k=danish+grammar+book
+  related:
+  - learn-swedish
+  - visit-the-viking-ship-museum-in-roskilde
+  - join-a-language-conversation-group
+  - learn-dutch
+- id: learn-ukrainian
+  title: Learn Ukrainian
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  why: Learning Ukrainian starts with a new alphabet, and the Open University's free course takes you through it in five weeks alongside greetings, food and family. After that, the Ukrainian Institute London
+    and the Ukrainian Institute of America both run online classes from beginner upward.
+  start:
+  - Start free with the Open University's Introduction to Ukrainian language and culture on OpenLearn, 25 hours over five weeks.
+  - 'Book a beginners'' class: the Ukrainian Institute London (online or in person), UCL SSEES online, or the Ukrainian Institute of America online.'
+  - Set aside time for homework; the Ukrainian Institute London says students usually spend 45 to 120 minutes a week.
+  links:
+  - label: 'Ukrainian Institute London: language school (London and online)'
+    url: https://uil.org.uk/language-school/
+    region: uk
+    checked: '2026-11-30'
+  - label: 'UCL SSEES: online evening language courses, information and FAQs'
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/information-faqs
+    region: uk
+    checked: '2026-11-30'
+  - label: 'Ukrainian Institute of America: Ukrainian language program (online)'
+    url: https://ukrainianinstitute.org/language/
+    region: us
+    checked: '2026-11-30'
+  - label: 'OpenLearn: Introduction to Ukrainian language and culture (free)'
+    url: https://www.open.edu/openlearn/languages/introduction-ukrainian-language-and-culture
+    region: any
+    checked: '2026-11-30'
+  seo_title: 'Learn Ukrainian: free course and classes in the UK and US'
+  description: Where to learn Ukrainian from scratch, from the Open University's free course to classes at the Ukrainian Institutes in London and New York and at UCL.
+  detail:
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Open University, OpenLearn
+        - Free introductory course, 25 hours over five weeks; alphabet, greetings, family, home, food and drink, education and healthcare; free statement of participation
+        - Free
+      - - Ukrainian Institute London
+        - A1 Absolute Beginner over three terms, 12 lessons a term, groups of up to eight; online evenings or in person at Holland Park or Paddington
+        - £250 (about $325) a term online, £270 (about $351) in person, £400 (about $520) twice a week online
+      - - UCL SSEES, London
+        - Online evening classes, two hours from 6:30pm, 30 lessons over three 10-week terms
+        - Not listed on the information page; see UCL's fees page when you enroll
+      - - Ukrainian Institute of America, New York
+        - Online classes from beginner (A1-A2) to advanced (C1-C2), 10-week semesters
+        - $400 (about £308) a semester
+      - - Duolingo
+        - Ukrainian course for English speakers, app and web
+        - Free
+    after: The next terms start in January. The Ukrainian Institute London's winter term runs from January 11 to April 9, 2027, and the Ukrainian Institute of America's winter semester starts January 11,
+      2027; UCL says beginners must start in the autumn, so its next beginners' start is autumn 2027.
+  - h: What to expect
+    p:
+    - The Ukrainian Institute London uses Yabluko Elementary Ukrainian as its main textbook from A1 to B1 and provides copies of the materials. Complete beginners need no placement test, and students who
+      attend more than 70% of a term's lessons get a certificate of completion, though the courses are not accredited.
+    - The institute also runs a course for fluent speakers of another Slavic language, and suggests the Open University's free OpenLearn course as extra practice.
+  faq:
+  - q: Is there a free Ukrainian course online?
+    a: Yes. The Open University's Introduction to Ukrainian language and culture on OpenLearn is free, about 25 hours over five weeks, and Duolingo lists a free Ukrainian course for English speakers.
+  - q: How much are Ukrainian classes in London?
+    a: As last listed, the Ukrainian Institute London charged £250 (about $325) for a 12-week term online and £270 (about $351) in person, with 10% off for booking three terms.
+  - q: Where can I learn Ukrainian in the US?
+    a: The Ukrainian Institute of America in New York teaches online in 10-week semesters at $400 (about £308), and the London courses online can be joined from anywhere.
+  - q: How much homework is there in a Ukrainian class?
+    a: The Ukrainian Institute London says its students typically spend 45 to 120 minutes a week on homework.
+  sources:
+  - label: Ukrainian Institute London, Language school
+    url: https://uil.org.uk/language-school/
+    checked: '2026-11-30'
+  - label: UCL SSEES, Online evening language courses, information and FAQs
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/information-faqs
+    checked: '2026-11-30'
+  - label: Ukrainian Institute of America, Learn Ukrainian
+    url: https://ukrainianinstitute.org/language/
+    checked: '2026-11-30'
+  - label: OpenLearn, Introduction to Ukrainian language and culture
+    url: https://www.open.edu/openlearn/languages/introduction-ukrainian-language-and-culture
+    checked: '2026-11-30'
+  - label: Duolingo, Learn Ukrainian
+    url: https://www.duolingo.com/course/uk/en/Learn-Ukrainian-Online
+    checked: '2026-11-30'
+  kit:
+  - name: Yabluko Elementary Ukrainian
+    why: the main textbook the Ukrainian Institute London uses from A1 to B1
+    url: https://www.amazon.co.uk/s?k=yabluko+elementary+ukrainian
+  - name: Ukrainian-English dictionary
+    why: for looking up words between classes
+    url: https://www.amazon.co.uk/s?k=ukrainian+english+dictionary
+  related:
+  - learn-pysanky
+  - learn-russian
+  - join-a-language-conversation-group
+  - learn-a-language-to-b1
