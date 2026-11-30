@@ -161,6 +161,9 @@ seasons:
   "Outdoor ice mid-December to mid-March; indoor ice walls all year": [12, 1, 2, 3]
   "Mid-October to February; best November to January": [11, 12, 1]
   "Mid-November to Christmas Eve": [11, 12]
+  "Early November to Christmas Eve": [11, 12]
+  "Late November to Christmas Eve": [12]
+  "Late November to late December": [12]
   "November to January in the UK; mid-December to March in California": [11, 12, 1, 2, 3]
   "November to February": [11, 12, 1, 2]
   "Summer (July)": [7]
@@ -358,7 +361,7 @@ notes:
   suggest_fixed_soon: "We have filled in the next date we found published. It is closer than our usual {weeks}-week run-up, so start soon. Check the date on the organiser's own website before you book anything."
   suggest_season: "We have filled in the first of its best months ({months}) that leaves our usual {weeks}-week run-up. Change it to suit you."
   # This season rather than next year's, when its best months start sooner than the run-up (28 Nov 2026, second run).
-  suggest_season_soon: "Its best months are {months}. Rather than wait a year, we have filled in this season's, which is closer than our usual {weeks}-week run-up, so the steps before it are closer together. Start soon, check dates with the organiser, and change it to suit you."
+  suggest_season_soon: "Its best time is {months}. Rather than wait a year, we have filled in this season's, which is closer than our usual {weeks}-week run-up, so the steps before it are closer together. Start soon, check dates with the organiser, and change it to suit you."
   # In the month picker, after each of the activity's best months (review finding 6).
   month_good: "{month}, a good time"
   suggest_any: "Any time of year suits this, so we have filled in a date that leaves our usual {weeks}-week run-up. Change it to suit you."
