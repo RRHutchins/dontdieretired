@@ -467,9 +467,9 @@ events:
   month: [5, 6, 7]
   when: Puffins start arriving in mid-April and are all gone by the end of July
   see: [boat]
-  see_note: Boats leave Martin's Haven every 30 minutes between 10am and noon. The island is open April to August, Tuesday to Sunday, with fewer sailings in September; there are no boats on Mondays except the Whitsun bank holiday. Day trips for 2027 go on sale at 00:01 on 1 December 2026, and boats are sometimes cancelled in bad weather. There is no cafe or shop, dogs are not allowed, and the 87 steps on arrival mean wheelchair users cannot visit.
+  see_note: Between 26 March and August, boats leave Martin's Haven every 30 minutes between 10am and noon, and return boats run from 3pm. The island is open April to August, Tuesday to Sunday, with fewer sailings in September (no day boats on Fridays that month); there are no boats on Mondays except the Whitsun bank holiday (31 May 2027). Day trips for 2027 go on sale at 00:01 on 1 December 2026, and boats are sometimes cancelled in bad weather. There is no cafe or shop, dogs are not allowed, and the 87 steps on arrival mean wheelchair users cannot visit.
   note: The Wildlife Trust of South and West Wales says puffins are on Skomer from May to July. The island has over 750,000 ground-nesting seabirds, and Manx shearwaters are there from April to September.
-  link: {label: 'The Wildlife Trust of South and West Wales: Skomer Island day trips', url: 'https://www.welshwildlife.org/skomer-island-day-trips', checked: '2026-11-21'}
+  link: {label: 'The Wildlife Trust of South and West Wales: Skomer Island day trips', url: 'https://www.welshwildlife.org/skomer-island-day-trips', checked: '2026-11-30'}
 - id: anglesey-abbey-snowdrops
   name: Snowdrops at Anglesey Abbey
   type: season
@@ -1097,12 +1097,13 @@ events:
   country: Chile
   continent: south-america
   see: [booked, guided]
-  see_note: Chile Travel says advance park tickets on pasesparques.cl and confirmed campsite or refuge bookings are mandatory. Hike only in daylight on marked trails; fires, smoking, pets and drones are banned. In winter 2025 (from 1 May), CONAF required a specialized guide on the open mountain trails, such as the W Circuit and Base Torres; check its page for the current winter.
+  see_note: Chile Travel says advance park tickets on pasesparques.cl and confirmed campsite or refuge bookings are mandatory. Hike only in daylight on marked trails; fires, smoking, pets and drones are banned. In winter 2026 CONAF required a specialized guide and suitable gear (such as microcrampons, poles and a headlamp) on the W Circuit and the Base Torres trail from 27 April, and lifted the guide rule from 16 September, while still recommending or requiring microcrampons and poles; check CONAF's notices for the coming winter.
   note: Chile Travel describes granite towers and the jagged Cuernos del Paine rising above terrain carved by ancient glaciers flowing from the Southern Patagonian Ice Field. The park is a UNESCO Biosphere Reserve with guanacos, Andean condors and pumas.
   link: {label: 'Chile Travel: Torres del Paine National Park', url: 'https://chile.travel/en/attractions/torres-del-paine-national-park/', checked: '2026-11-25'}
   more:
   - {label: 'Chile Travel: Torres del Paine', url: 'https://chile.travel/en/destinations/torres-del-paine/', checked: '2026-11-25'}
-  - {label: 'CONAF: Guides required in the winter period in Torres del Paine (in Spanish)', url: 'https://www.conaf.cl/conaf-exige-guias-a-turistas-durante-periodo-invernal-en-el-parque-nacional-torres-del-paine/', checked: '2026-11-25'}
+  - {label: 'CONAF: specialized guide required in Torres del Paine National Park (25 April 2026, in Spanish)', url: 'https://www.conaf.cl/conaf-exigira-guia-especializado-en-el-parque-nacional-torres-del-paine/', checked: '2026-11-30'}
+  - {label: 'CONAF: no guide required from 16 September (14 September 2026, in Spanish)', url: 'https://www.conaf.cl/conaf-no-exigira-guia-a-partir-del-16-de-septiembre-y-mantiene-medidas-de-seguridad-en-senderos/', checked: '2026-11-30'}
 - id: wadi-rum-desert-sky
   name: Wadi Rum desert and night sky
   type: sky
@@ -1224,7 +1225,7 @@ events:
   see: [guided]
   see_note: Parks Australia says these waterfalls are best seen by air during the tropical summer, and that day tours leave from Cooinda. It says the Jim Jim and Twin Falls area, including the walks and the Karnamarr campground, is closed in 2026, and that its access report is updated daily, so check it before you plan.
   note: Parks Australia describes heavy summer rains sending huge volumes of water crashing into the gorge below. In the dry season, it says, you can hike over boulders to the base of the falls.
-  link: {label: 'Parks Australia: Jim Jim and Twin Falls, Kakadu National Park', url: 'https://kakadu.gov.au/discover/regions/jim-jim-twin-falls/', checked: '2026-11-26'}
+  link: {label: 'Parks Australia: Jim Jim and Twin Falls, Kakadu National Park', url: 'https://kakadu.gov.au/discover/regions/jim-jim-twin-falls/', checked: '2026-11-30'}
 - id: turning-of-the-fagus
   name: The turning of the fagus in Tasmania
   type: season
@@ -1528,7 +1529,7 @@ events:
   month: [8, 9]
   when: SANParks says the park's flowers bloom for the limited months of August and September
   see: [own, vehicle]
-  see_note: SANParks says sedans can enter, but most of the park needs a 4x4, and fuel and cash machines are only in Springbok, 54 miles (87 km) away. The Skilpad, Korhaan and Heaviside trails, 2 to 4 miles (3 to 6 km), let you see the flowers up close SANParks adds that the Cape's spring flowers show best on cloudless days when the sun is strong.
+  see_note: SANParks says sedans can enter, but most of the park needs a 4x4, and fuel and cash machines are only in Springbok, 54 miles (87 km) away. The Skilpad, Korhaan and Heaviside trails, 2 to 4 miles (3 to 6 km), let you see the flowers up close. SANParks adds that the Cape's spring flowers show best on cloudless days when the sun is strong.
   note: SANParks says seasonal winter rains transform the arid region into one of the most spectacular floral kingdoms in the world.
   link: {label: "SANParks: flower season in the Northern and Western Cape's national parks", url: 'https://www.sanparks.org/travel/guide/flower-season', checked: '2026-11-29'}
 - id: cano-cristales
@@ -1569,6 +1570,90 @@ events:
   see_note: DNREC says spawning is usually highest around the new and full moons, at high tide, with the most crabs on nighttime high tides. Keep flashlights pointed down and voices low, and take your trash with you.
   note: DNREC says Delaware Bay hosts the world's largest concentration of spawning horseshoe crabs; the shorebirds that feed on their eggs arrive in May and are usually gone by the first week of June.
   link: {label: 'Delaware DNREC: horseshoe crab viewing', url: 'https://dnrec.delaware.gov/fish-wildlife/fishing/research/horseshoe-crab-viewing/', checked: '2026-11-29'}
+- id: kaas-plateau-flowers
+  name: Monsoon flowers on the Kaas Plateau
+  type: season
+  place: Kaas Plateau (Kaas Pathar), about 16 miles (25 km) from Satara, Maharashtra
+  country: India
+  continent: asia
+  month: [8, 9, 10]
+  when: Incredible India says the plateau blooms from August to October, in the monsoon
+  see: [own]
+  see_note: Incredible India says the number of visitors is restricted each day to protect the fragile ecosystem, at 3,000 a day in three slots of 1,000 (7 to 11am, 11am to 3pm and 3 to 6pm). The nearest railway station is Satara and the nearest airport Pune.
+  note: Incredible India says the plateau, which it describes as a UNESCO World Natural Heritage site often called Maharashtra's Valley of Flowers, has over 850 species of wildflowers, plants and grasses on more than 1,000 hectares (about 2,500 acres), in yellow, pink, blue, purple and white. It names purple Karvi, Smithia (locally the Mickey Mouse flower) and blue Cyanotis.
+  link: {label: 'Incredible India (Ministry of Tourism): Kaas Plateau, Satara', url: 'https://www.incredibleindia.gov.in/en/maharashtra/satara/kaas-plateau', checked: '2026-11-30'}
+- id: jinhae-cherry-blossom
+  name: Cherry blossom at the Jinhae Gunhangje Festival
+  type: season
+  place: Jinhae-gu, Changwon, South Gyeongsang Province, at spots such as Yeojwacheon Stream and Gyeonghwa Station
+  country: South Korea
+  continent: asia
+  month: [3, 4]
+  when: Late March to early April (VisitKorea gives the 2026 festival as 27 March to 5 April; Korea.net gives 29 March to 6 April for 2025)
+  see: [own]
+  see_note: VisitKorea says the festival runs throughout Jinhae-gu, centered on Jungwon and Bugwon Rotaries, and that during it visitors can enter the Korea Naval Academy and Naval Base Command, normally closed to the public. Korea.net's 2025 report describes Yeojwacheon Stream at sunset, when evening lights illuminate the blossoms.
+  note: VisitKorea says about 360,000 King cherry trees bloom in the season (Korea.net gives around 350,000), and that the festival began in 1952 as a memorial ceremony honoring Admiral Yi Sun-sin.
+  link: {label: 'VisitKorea (Korea Tourism Organization): Jinhae Gunhangje Festival', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=124524', checked: '2026-11-30'}
+  more:
+  - {label: 'Korea.net: Annual cherry blossom festival in port city ushers in spring (4 April 2025)', url: 'https://www.korea.net/NewsFocus/FoodTravel/view?articleId=269239', checked: '2026-11-30'}
+- id: kerama-humpback-whales
+  name: Humpback whales around the Kerama Islands
+  type: living
+  place: Kerama Islands (Zamamijima and Tokashikijima), Keramashoto National Park, Okinawa
+  country: Japan
+  continent: asia
+  month: [12, 1, 2, 3, 4]
+  when: Late December to April, as Japan's Ministry of the Environment gives it
+  see: [boat, own]
+  see_note: The ministry says many whale-watching boat tours run, and that boats slow down within 980 feet (300 m) of a whale, keep movement to a minimum within 330 feet (100 m) and never interfere with the whales. From land, it names the Inazaki and Takatsukiyama observatories on Zamamijima and the Teruyama Observatory and Mihanabaru Nature Trail on Tokashikijima, and suggests binoculars.
+  note: The ministry says humpback whales come to the area every year to breed, give birth and raise their young; you may see the blow, the tail slap and breaching, when a whale leaps with up to two-thirds of its body out of the water.
+  link: {label: 'National Parks of Japan (Ministry of the Environment): Whale Watching Around the Kerama Islands', url: 'https://www.japan.travel/national-parks/parks/keramashoto/see-and-do/whale-watching-around-the-kerama-islands/', checked: '2026-11-30'}
+- id: mount-bromo-sunrise
+  name: Sunrise over Mount Bromo
+  type: earth
+  place: Mount Penanjakan viewpoint, Bromo Tengger Semeru National Park, East Java
+  country: Indonesia
+  continent: asia
+  see: [own]
+  see_note: Indonesia Travel says the viewpoint is 2.5 hours from Malang; from Surabaya's Juanda airport the drive via Pasuruan and Wonokitri takes 2 to 3 hours, so it suggests leaving Surabaya between 11pm and midnight to arrive for sunrise, or staying overnight in Prigen or Tretes. A travel agent can arrange the trip. Ponies can take you across the sand sea to the foot of the steep stairs up to the crater.
+  note: From Mount Penanjakan, 9,090 feet (2,770 m) up, Indonesia Travel describes Mount Bromo, 7,850 feet (2,392 m), in the foreground with Mount Semeru smoking in the distance as the sun rises. Bromo has particular significance for the Tengger people, who hold the Kasada festival there once a year.
+  link: {label: 'Indonesia Travel (Ministry of Tourism): Mount Bromo', url: 'https://www.indonesia.travel/gb/en/destination/java/east-java/bromo-tengger-semeru-national-park---mount-bromo', checked: '2026-11-30'}
+- id: el-tatio-geysers
+  name: El Tatio geysers at dawn
+  type: earth
+  place: El Tatio, about 50 miles (80 km) from San Pedro de Atacama by Route B-245
+  country: Chile
+  continent: south-america
+  see: [guided, vehicle]
+  see_note: Chile Travel says tours leave San Pedro de Atacama at about 4am to reach the geysers at sunrise, and that you should arrive at dawn, between 6 and 7am. The drive takes about 1 hour 30 minutes on Route B-245, a gravel road; in a private 4x4, be ready for the high-altitude climb and temperatures below freezing. Early mornings can drop to -4°F (-20°C), and Chile Travel says warm clothing is mandatory.
+  note: Chile Travel says the field sits at more than 14,100 feet (4,300 m) and has more than 80 geysers; it describes it as the third largest geothermal field in the world, at its most striking at sunrise, when the extreme cold makes the columns of steam stand out.
+  link: {label: 'Chile Travel: Tatio Geysers', url: 'https://chile.travel/en/attractions/tatio-geysers/', checked: '2026-11-30'}
+- id: hermanus-southern-right-whales
+  name: Southern right whales at Hermanus
+  type: living
+  place: Walker Bay, Hermanus, Western Cape, about 75 miles (120 km) from Cape Town
+  country: South Africa
+  continent: africa
+  month: [6, 7, 8, 9, 10, 11]
+  when: South African Tourism says June to November (it gives the whale crier's season as June to December)
+  see: [own, boat]
+  see_note: South African Tourism says about 7 miles (11 km) of cliff paths follow the shore from the Blow Hole near the New Harbour to Grotto Beach, and that the whale crier works the coastline from about 10am to 4pm in season, sounding a kelp horn in a code that shows where whales have been seen. Boat-based whale watching lets you get closer; ask at the Hermanus tourism office.
+  note: South African Tourism says the whales shelter in Walker Bay and come very close to shore.
+  link: {label: 'South African Tourism: The whale crier of Hermanus', url: 'https://www.southafrica.net/gl/en/travel/article/the-whale-crier-of-hermanus', checked: '2026-11-30'}
+  more:
+  - {label: 'South African Tourism: Take a walk on the whale side, hiking in Hermanus', url: 'https://www.southafrica.net/gl/en/travel/article/take-a-walk-on-the-whale-side-hiking-in-hermanus', checked: '2026-11-30'}
+- id: western-australia-wildflowers
+  name: Western Australia's wildflower season
+  type: season
+  place: From the north of Western Australia through the Mid West and Perth to the South West and the south coast
+  country: Australia
+  continent: oceania
+  month: [6, 7, 8, 9, 10, 11]
+  when: Tourism Western Australia says the season begins in June in the north and sweeps south, finishing on the south coast in November
+  see: [guided]
+  see_note: Tourism Western Australia says a guided tour is one of the best ways to see some of the most admired species, from a guided bike tour of Kings Park in Perth to multi-day walks with specialist guides in Fitzgerald River National Park. It points to everlastings in the Mid West in July and August, and to more than 2,500 species blooming in the South West between August and November.
+  note: Tourism Western Australia says the state has more than 12,000 species of wildflower, 60 percent of them found nowhere else on Earth; Fitzgerald River National Park, a UNESCO World Biosphere Reserve, has more than 1,800 species of flowering plants.
+  link: {label: "Tourism Western Australia: How to see Western Australia's unique wildflowers", url: 'https://www.westernaustralia.com/en/plan-my-trip/planning-tools/travel-stories/how-to-see-western-australias-unique-wildflowers', checked: '2026-11-30'}
 guides:
 - slug: 2027-total-solar-eclipse
   title: How to see the 2027 total solar eclipse safely, and where

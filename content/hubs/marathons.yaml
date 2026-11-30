@@ -609,15 +609,16 @@ events:
   format: single
   month: [11]
   entry: [register, charity]
-  entry_note: No qualifying time is needed. The 2026 races sold out; the home page says registration for 2027 is now open. Runners must be 16 or over. Only the charities on the race's charity page may hand out places.
-  note: The 2026 race is on 22 November 2026 at 7am, starting at 22nd Street and the Benjamin Franklin Parkway; the 2027 date was not yet published. Walkers are allowed on the course, which is open for 7 hours, at a 16-minute-mile pace.
+  entry_note: No qualifying time is needed. The home page says registration for the 2027 race weekend is now open. Runners must be 16 or over. The FAQ also mentions guaranteed entry through a charity.
+  note: The 2027 race is on Sunday 21 November 2027 at 7am (the race weekend is 19 to 21 November), starting at 22nd Street and the Benjamin Franklin Parkway, near the Philadelphia Museum of Art. Walkers are allowed on the course, which is open for 7 hours, at a 16-minute-mile pace.
   time_limit: [{km: 42.2, hours: 7}]
   time_limit_text: '7 hours, a pace of 16 minutes a mile'
   walkers: true
   walkers_note: 'The FAQ says the marathon is walker-friendly and open to all, with few restrictions.'
   link: {label: 'Philadelphia Marathon: FAQ', url: 'https://www.philadelphiamarathon.com/info/faq/', checked: '2026-11-22'}
   more:
-  - {label: 'TIAA Philadelphia Marathon: home (2027 registration)', url: 'https://www.philadelphiamarathon.com/', checked: '2026-11-23'}
+  - {label: 'TIAA Philadelphia Marathon: home (2027 registration)', url: 'https://www.philadelphiamarathon.com/', checked: '2026-11-30'}
+  - {label: 'TIAA Philadelphia Marathon: the marathon (2027)', url: 'https://www.philadelphiamarathon.com/races/marathon/', checked: '2026-11-30'}
 - id: toronto-waterfront-marathon
   name: TCS Toronto Waterfront Marathon
   series: independent
@@ -1070,12 +1071,14 @@ events:
   format: single
   month: [11]
   entry: [open]
-  entry_note: Places are limited to 13,000 runners. Registration for 2026 closed on 20 November 2026, and the organizers may close it earlier if the race sells out. Non-Italian runners need a card from a World Athletics-affiliated federation, or a RUNCARD plus a health form; foreign runners with neither can only take part in the non-competitive race (timed but not ranked). Runners must be 20 or over.
-  note: The 2026 race is on Sunday 29 November 2026, starting at 8.30am. The time limit is 6 hours, with cut-offs of 3 hours at halfway and 4 hours 15 minutes at 30 km.
+  entry_note: The home page has an "Enter now" link for 2027. The rules below are from the 2026 regulation, when places were limited to 13,000 runners and the organizers could close registration early if the race sold out. Non-Italian runners needed a card from a World Athletics-affiliated federation, or a RUNCARD plus a health form; foreign runners with neither could only take part in the non-competitive race (timed but not ranked). Runners had to be 20 or over.
+  note: The 43rd race is on Sunday 28 November 2027, according to the organizer's home page. In 2026 the race started at 8.30am, with a time limit of 6 hours and cut-offs of 3 hours at halfway and 4 hours 15 minutes at 30 km.
   time_limit:
   - {km: 42.2, hours: 6}
-  time_limit_text: 6 hours, with cut-offs at halfway (3 hours) and 30 km (4 hours 15 minutes)
+  time_limit_text: 6 hours, with cut-offs at halfway (3 hours) and 30 km (4 hours 15 minutes), in the 2026 regulation
   link: {label: 'Firenze Marathon: marathon regulation', url: 'https://www.firenzemarathon.it/en/marathon-regulation/', checked: '2026-11-22'}
+  more:
+  - {label: 'Firenze Marathon: home (2027 date)', url: 'https://www.firenzemarathon.it/en/home-en/', checked: '2026-11-30'}
 - id: malaga-marathon
   name: Generali Maratón Málaga
   series: independent
@@ -2417,6 +2420,79 @@ events:
   time_limit: [{km: 42.2, hours: 5}]
   time_limit_text: 5 hours (2026 race)
   link: {label: 'Gyeongju International Marathon: info', url: 'https://en.gyeongjumarathon.com/53', checked: '2026-11-29'}
+- id: nagano-marathon
+  name: Nagano Marathon
+  series: independent
+  place: Nagano, from Nagano Sports Park to Nagano Olympic Stadium
+  country: Japan
+  continent: asia
+  km: [42.2]
+  distances: Marathon
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: Entry is first come, first served, with 10,000 places (including the visually impaired division and 300 places sold with accommodation), and stops once all places are filled. The race information page says entry for 2027 has closed. Runners must be 18 or over on race day (high school students cannot enter) and able to finish within 5 hours.
+  note: The 29th race is on Sunday 18 April 2027, starting at 8.30am. There are nine checkpoints, generally every 5 km, and runners who reach one after its closing time cannot continue. The detailed outline is in Japanese.
+  time_limit: [{km: 42.2, hours: 5}]
+  time_limit_text: 5 hours, with nine checkpoints along the course
+  link: {label: 'Nagano Marathon: outline (Japanese)', url: 'https://www.naganomarathon.gr.jp/information', checked: '2026-11-30'}
+  more:
+  - {label: 'Nagano Marathon: race information (English)', url: 'https://www.naganomarathon.gr.jp/english/information', checked: '2026-11-30'}
+  - {label: 'Nagano Marathon: entry procedure (English)', url: 'https://www.naganomarathon.gr.jp/english/entry', checked: '2026-11-30'}
+- id: kochi-ryoma-marathon
+  name: Kochi Ryoma Marathon
+  series: independent
+  place: Kochi, from the Kochi Prefectural Government Office, over Urado Bridge and past Katsurahama to a turn in Tosa City, finishing at GIKEN Stadium
+  country: Japan
+  continent: asia
+  km: [42.2]
+  distances: Marathon, a two-person pair relay (about 43 km) and a 1.4 km fun run for children and wheelchair users
+  terrain: [road]
+  format: single
+  month: [2]
+  entry: [open]
+  entry_note: Entry was first come, first served and closes when full, with 10,000 marathon places. The entry period for 2027 ran from 1 August to 31 October 2026. Runners must be 18 or over on race day (JAAF-registered high school seniors may also enter) and able to finish within 7 hours; wheelchairs are not allowed in the marathon or pair relay.
+  note: The 2027 race (the organizer counts it as the 13th) is on Sunday 21 February 2027, rain or shine, starting at 9am. Checkpoints are set along the course and runners who miss a cut-off cannot continue. The outline is in Japanese.
+  time_limit: [{km: 42.2, hours: 7}]
+  time_limit_text: 7 hours from the gun (finish closes at 4pm), with checkpoints on the course
+  link: {label: 'Kochi Ryoma Marathon 2027: outline (Japanese)', url: 'https://ryoma-marathon.jp/outline/', checked: '2026-11-30'}
+- id: napa-valley-marathon
+  name: Napa Valley Marathon
+  series: independent
+  place: Napa Valley, California, from Calistoga down the Silverado Trail to Vintage High School in Napa
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon and 5K
+  terrain: [road]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: The registration page showed the 2027 marathon as sold out on 28 November 2026 (the half was 92% full). The organizers say each race distance will sell out, and bibs cannot be transferred. Marathon runners must be 18 or over.
+  note: The 2027 race is on Sunday 7 March 2027, starting at 7.30am in Calistoga. The organizers describe a Boston-qualifying course with a net drop of 303 feet (92 m).
+  time_limit: [{km: 42.2, hours: 6}]
+  time_limit_text: 6 hours (a pace of 13:44 a mile); runners must reach the mile 22.7 shuttle point by 12:45pm
+  link: {label: 'Napa Valley Marathon: race weekend information', url: 'https://napavalleymarathon.org/race-information/', checked: '2026-11-30'}
+  more:
+  - {label: 'Napa Valley Marathon: registration', url: 'https://napavalleymarathon.org/registration/', checked: '2026-11-30'}
+- id: mountains-2-beach-marathon
+  name: Mountains 2 Beach Marathon
+  series: independent
+  place: From downtown Ojai, California, to near the pier in downtown Ventura
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon, 10K, 5K and a kids' 1K, plus combination challenges
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: You register with the organizer, which says space is limited and the race has sold out every year, several months early. The registration page lists marathon registration as closing on 17 April 2027 at 3pm. Marathon runners must be 16 or over.
+  note: The 2027 race weekend is 17 and 18 April 2027 (the organizer counts it as the 15th); the marathon is on Sunday 18 April, starting at 6.10am. The pages we opened give no time limit.
+  link: {label: 'Mountains 2 Beach Marathon: home', url: 'https://www.mountains2beachmarathon.com/', checked: '2026-11-30'}
+  more:
+  - {label: 'Mountains 2 Beach Marathon: events and registration', url: 'https://www.mountains2beachmarathon.com/Race/Events/CA/Ventura/Mountains2BeachMarathonandHalf', checked: '2026-11-30'}
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
