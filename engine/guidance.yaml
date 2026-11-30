@@ -244,8 +244,9 @@ guidance:
     applies: [hill]
     events: [mount-whitney]
     use: safety
-    text: Plan for the snow-free season, usually July to late September. When snow or ice is on the mountain it needs winter mountaineering skills and equipment.
-    for: [inyo-whitney, inyo-whitney-leaflet]
+    text: Plan for high summer. The Forest Service says the trail is usually snow-free from July to late September, and the National Park Service that ice axes and crampons are needed in spring and early summer but technical equipment is not usually needed from mid-July to early October. When snow or ice is on the mountain it needs winter mountaineering skills and equipment.
+    for: [inyo-whitney, inyo-whitney-leaflet, nps-seki-whitney]
+    note: The Sequoia & Kings Canyon page (last updated 25 August 2025, opened 30 Nov 2026) gives a slightly different window (mid-July to early October) and names ice axes and crampons; it does not mention mountaineering skills. Both windows are given rather than picking one.
 
   # ---------- multi-day ----------
   - id: back-to-back
@@ -483,7 +484,8 @@ guidance:
     applies: [running]
     use: advice
     text: Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches.
-    for: [greatrun-how-to-half, nhs-warm-up]
+    for: [greatrun-how-to-half, nhs-warm-up, nia-outdoor-safety]
+    note: The National Institute on Aging's outdoor safety tips for older adults (content reviewed 14 January 2025, opened 30 Nov 2026) say to warm up your muscles first, for example marching in place or light arm pumping; they give no duration and do not mention held stretches.
 
   # ---------- 10k (added 2 Nov 2026) ----------
   - id: tenk-long-run
@@ -695,7 +697,8 @@ guidance:
     applies: [multiday]
     use: advice
     text: To receive the Compostela you must walk at least 62 continuous miles (100 km) on one route to the cathedral in Santiago (124 miles, 200 km, by bike). Carry a pilgrim credential; if you walk only the minimum distance, get it stamped, with the date, at the start and end of each stage, even where you stamped the same place the night before.
-    for: [pilgrims-office-compostela]
+    for: [pilgrims-office-compostela, xunta-credential-compostela]
+    note: The Xunta de Galicia's credential page (opened 30 Nov 2026) backs the 100 km on foot (200 km by bicycle), the credential stamped on each stage, and at least two stamps a day over the final 100 km; it does not mention dates on the stamps or the same place twice, which come from the Pilgrim's Office.
     events: [camino-100km]
   - id: camino-beds-galicia
     topic: before you start
