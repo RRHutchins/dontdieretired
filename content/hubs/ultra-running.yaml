@@ -3298,6 +3298,186 @@ events:
   more:
   - {label: 'Bucovina Ultra Rocks by UTMB: List of races', url: 'https://bucovina.utmb.world/races', checked: '2026-11-29'}
   - {label: 'Bucovina Ultra Rocks by UTMB: About the event', url: 'https://bucovina.utmb.world/discover/the-event/concept', checked: '2026-11-29'}
+- id: race-to-the-stones
+  name: Race to the Stones
+  series: threshold
+  place: Lewknor to Avebury
+  country: England
+  continent: europe
+  km: [100, 50]
+  distances: 100km non-stop, 100km over two days (Thames Valley 50K and Ridgeline 50K), or 50km
+  climb: 1,350 m over the 100km
+  terrain: [trail]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Enter online (standard or charity entry) or register interest; the pages opened give no age or experience requirement.
+  note: The 2027 edition (July 10 to 11) follows the Ridgeway, which the organizer calls "the UK's oldest footpath," to the Avebury standing stones, and the two-day 100km stops overnight at the Lattin Down basecamp.
+  link: {label: 'Threshold Trail Series: Race to the Stones 2027', url: 'https://www.thresholdtrailseries.com/race-to-the-stones/', checked: '2026-11-30'}
+  more:
+  - {label: 'Threshold Trail Series: Race to the Stones, The Route', url: 'https://www.thresholdtrailseries.com/race-to-the-stones/the-route/', checked: '2026-11-30'}
+- id: pieniny-by-utmb
+  name: Pieniny by UTMB
+  series: utmb
+  place: Szczawnica
+  country: Poland
+  continent: europe
+  km: [137, 96, 65, 44]
+  distances: Spiski Wędrowiec 137 km, Niepokorny Mnich 96 km, Dziki Groń 65 km, Wielka Prehyba 44 km, plus 33 km, 23 km, 13 km, a 6.8 km vertical and a 1 km kids' race
+  climb: 6,115 m on the 137 km
+  terrain: [mountain, trail]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: UTMB Index holders could register from November 3, 2026, and everyone from November 5, until April 2, 2027 or a sell-out, with no waiting list; runners must be 18 on race day (16 and 17-year-olds only in the shorter races, with a guardian's permit). On November 30, 2026, every race from 13 km up showed as full.
+  note: The 2027 edition (April 22 to 25) runs through the Pieniny, Beskid Sądecki and Gorce mountains in southern Poland.
+  link: {label: 'Pieniny by UTMB', url: 'https://pieniny.utmb.world/', checked: '2026-11-30'}
+  more:
+  - {label: 'Pieniny by UTMB: Registration conditions', url: 'https://pieniny.utmb.world/runners/registration-conditions', checked: '2026-11-30'}
+- id: gauja-trail-by-utmb
+  name: Gauja Trail by UTMB
+  series: utmb
+  place: Sigulda to Cēsis
+  country: Latvia
+  continent: europe
+  km: [91, 53]
+  distances: 100 K (91 km), 50 K (53 km), plus a 20 K (21 km), a 10 K (13.5 km), a 12 km Three Castles run and youth and kids' races
+  climb: 2,200 m on the 100 K
+  terrain: [trail]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: UTMB Index holders could register first from October 6, 2026; after that registration is open to runners with or without an Index until the races sell out. Runners must be 18 on race day for all but the 10 K and the youth and kids' races.
+  note: The 100 K starts at 7:30 a.m. on August 7, 2027, at Sigulda New Castle and ends at Rozu laukums in the heart of Cēsis, through Gauja National Park.
+  time_limit: [{km: 91, hours: 18}]
+  link: {label: 'Gauja Trail by UTMB: 100 K', url: 'https://gauja.utmb.world/races/100K', checked: '2026-11-30'}
+  more:
+  - {label: 'Gauja Trail by UTMB: home', url: 'https://gauja.utmb.world/', checked: '2026-11-30'}
+  - {label: 'Gauja Trail by UTMB: Registration conditions', url: 'https://gauja.utmb.world/registration-conditions', checked: '2026-11-30'}
+- id: ice-ultra
+  name: Ice Ultra
+  series: independent
+  place: Swedish Lapland (base camp at Gällivare, finish at Jokkmokk)
+  country: Sweden
+  continent: europe
+  km: [230]
+  distances: 230 km in 5 stages over 5 days (a 7-day event)
+  terrain: [winter]
+  format: stage
+  month: [2]
+  entry: [qualifier]
+  entry_note: You must have finished a marathon-length event within 12 months of the race; there are 40 places, and the 2027 race is full with a waiting list (you pay only if a place comes up).
+  note: Beyond the Ultimate's Arctic race starts on February 16, 2027, across snowfields and tundra where it says day temperatures can be "as low as -40 degrees," and runners carry everything on the mandatory kit list.
+  link: {label: 'Beyond the Ultimate: Ice Ultra', url: 'https://www.beyondtheultimate.co.uk/race/ice-ultra/', checked: '2026-11-30'}
+  more:
+  - {label: 'Beyond the Ultimate: Enter the Ice Ultra 2027', url: 'https://www.beyondtheultimate.co.uk/enter-a-race/ice-ultra-2027/', checked: '2026-11-30'}
+- id: mountain-ultra-kyrgyzstan
+  name: Mountain Ultra
+  series: independent
+  place: Karakol Valley, Tian Shan mountains
+  country: Kyrgyzstan
+  continent: asia
+  km: [200]
+  distances: 200 km self-sufficient, in 5 stages over 5 days
+  climb: 10,500 m in total; highest point 3,907 m
+  terrain: [mountain, trail]
+  format: stage
+  month: [7]
+  entry: [qualifier, application]
+  entry_note: You need relevant experience to be accepted; a long-course finish at Beyond the Ultimate's Ice, Desert or Jungle Ultra or the full Montane Spine Race qualifies automatically, and staged races, mountain marathons and climbing experience are also considered.
+  note: The 2027 race starts on July 26 on a course the organizer calls "technical, requires resilience at altitude," with water and a medic at checkpoints about every 10 km.
+  link: {label: 'Beyond the Ultimate: Mountain Ultra', url: 'https://www.beyondtheultimate.co.uk/race/mountain-ultra/', checked: '2026-11-30'}
+- id: amazean-jungle-thailand
+  name: Amazean Jungle Thailand by UTMB
+  series: utmb
+  place: Betong Mongkollit Tunnel, Betong, Yala
+  country: Thailand
+  continent: asia
+  km: [115, 91, 56]
+  distances: BETONG 100M (115 km), TUNNEL 100K (91 km), JUNGLE 50K (56 km), plus 26 km, 17 km and a 4 km night run
+  climb: 5,600 m on the BETONG 100M
+  terrain: [trail]
+  format: single
+  month: [4, 5]
+  entry: [register]
+  entry_note: Register through the UTMB site; every race showed registrations open on November 30, 2026, and the pages opened give no qualifier or age rule, so check the registration conditions before entering.
+  note: The BETONG 100M starts at 4 p.m. on April 30, 2027, at the Betong Mongkollit Tunnel and finishes at the Betong Clock Tower, near the Thai-Malaysian border.
+  time_limit: [{km: 115, hours: 32}, {km: 91, hours: 24}, {km: 56, hours: 15}]
+  link: {label: 'Amazean Jungle Thailand by UTMB: BETONG 100M', url: 'https://amazean.utmb.world/races/Betong100M', checked: '2026-11-30'}
+  more:
+  - {label: 'Amazean Jungle Thailand by UTMB: home', url: 'https://amazean.utmb.world/', checked: '2026-11-30'}
+  - {label: 'Amazean Jungle Thailand by UTMB: TUNNEL 100K', url: 'https://amazean.utmb.world/races/TUNNEL100K', checked: '2026-11-30'}
+  - {label: 'Amazean Jungle Thailand by UTMB: JUNGLE 50K', url: 'https://amazean.utmb.world/races/JUNGLE50K', checked: '2026-11-30'}
+- id: arizona-monster-300
+  name: Arizona Monster 300
+  series: destination-trail
+  place: Patagonia to Superior, Arizona
+  country: USA
+  continent: north-america
+  km: [484]
+  distances: 300.5 miles (about 484 km), point to point
+  climb: 32,386 ft (about 9,870 m), as the page body gives it
+  terrain: [desert, mountain, trail]
+  format: single
+  month: [3, 4]
+  entry: [register]
+  entry_note: Register through UltraSignup; the pages opened mention no lottery or qualifying race.
+  note: The 2027 race (March 29 to April 4) crosses Southern Arizona's Sonoran desert and high mountains, with a 150-hour cutoff.
+  time_limit: [{km: 484, hours: 150}]
+  link: {label: 'Destination Trail: Arizona Monster 300', url: 'https://www.destinationtrailrun.com/arizona-monster-300', checked: '2026-11-30'}
+  more:
+  - {label: 'Destination Trail: 2027 Arizona Monster 300', url: 'https://www.destinationtrailrun.com/race-calendar/az-300-2027', checked: '2026-11-30'}
+- id: black-hills-100
+  name: Black Hills 100
+  series: independent
+  place: Sturgis City Park, Sturgis, South Dakota
+  country: USA
+  continent: north-america
+  km: [161, 80, 50]
+  distances: 100 miles, 50 miles, 50 km, plus 30 km
+  climb: 16,779 ft (about 5,114 m) of elevation gain and loss on the 100 miles
+  terrain: [trail]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: Registration is open through UltraSignup and closes June 1, 2027; the page mentions no lottery or qualifier.
+  note: The 100 miles starts at 10 a.m. on Friday, June 25, 2027, and goes out and back on trails that include the Centennial Trail (Trail #89).
+  time_limit: [{km: 161, hours: 34}, {km: 80, hours: 14}, {km: 50, hours: 12}]
+  entry_dates:
+  - {date: '2027-06-01', what: 'Registration closes', url: 'https://www.blackhills100.com/', checked: '2026-11-30'}
+  link: {label: 'Black Hills 100: Race information', url: 'https://www.blackhills100.com/', checked: '2026-11-30'}
+- id: mds-120-atlantic-coast
+  name: MDS 120 Atlantic Coast
+  series: mds
+  place: Plage Blanche, Atlantic coast
+  country: Morocco
+  continent: africa
+  km: [120, 100, 70]
+  distances: 70, 100 or 120 km over three stages
+  terrain: [desert]
+  format: stage
+  month: [1]
+  entry: [register]
+  entry_note: Registration is open online; you need a medical certificate on the organizer's official form, signed by a doctor less than 90 days before the start, and a passport.
+  note: The third edition (January 23 to 30, 2027) lets runners pick a 20, 40 or 60 km second stage on the day.
+  link: {label: 'Marathon des Sables: MDS 120 Atlantic Coast 2027', url: 'https://marathondessables.com/en/evenement/mds-120-atlantic-coast-2027', checked: '2026-11-30'}
+- id: mds-ultra
+  name: MDS Ultra
+  series: mds
+  place: Moroccan Sahara (hotel base at Erfoud)
+  country: Morocco
+  continent: africa
+  km: [160, 100]
+  distances: 100 miles (about 160 km) or 100 km, non-stop
+  climb: about 875 m on the 100 miles
+  terrain: [desert]
+  format: single
+  month: [1]
+  entry: [register]
+  entry_note: Registration is open online; you need the official medical certificate dated within 90 days of the start, a passport and an identity card, and you carry your own food for the whole race.
+  note: The second edition starts on January 10, 2027, from a single start to a common finish "on the footsteps of the MDS Legendary," in the organizer's words.
+  time_limit: [{km: 160, hours: 40}, {km: 100, hours: 40}]
+  link: {label: 'Marathon des Sables: MDS Ultra 2027', url: 'https://marathondessables.com/en/evenement/mds-ultra-2027', checked: '2026-11-30'}
 guides:
 - slug: kit-by-environment
   title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
@@ -3394,60 +3574,78 @@ guides:
   title: How to get a place in the big ultras
   short: Lotteries, qualifiers and Running Stones
   seo_title: 'Ultra entry explained: lotteries, qualifiers, Running Stones'
-  description: How entry works for Western States, UTMB, Hardrock, Lakeland, the Spine, Comrades and others, from lotteries and qualifying races to UTMB Running Stones.
-  standfirst: Some ultras sell out in minutes, some draw names from a hat and some will not take you without proof you can finish. Here is how the best-known ones decide.
+  description: How entry works for Western States, UTMB, Hardrock, Lakeland, the Spine, Comrades and others, from lotteries and qualifying races to UTMB Running Stones and Golden Tickets.
+  standfirst: Some ultras sell out in hours, some draw names from a hat and some will not take you without proof you can finish. Here is how the best-known ones decide, and when they do it.
   detail:
   - h: Four ways in
     p:
-    - Most big ultras use one or more of four routes. Open entry means you sign up when entries open, sometimes with a declaration about your experience. A ballot or lottery draws places from everyone who applies. A qualifying race asks you to prove you have finished something similar inside a time limit. A few races are by application or invitation, with the organisers deciding who starts.
+    - Most big ultras use one or more of four routes. Open entry means you sign up when entries open, sometimes with a declaration about your experience. A ballot or lottery draws places from everyone who applies. A qualifying race asks you to prove you have finished something similar inside a time limit. A few races are by application or invitation, with the organizers deciding who starts.
     table:
       head: [Race, How entry works, What you need first]
       rows:
-      - [Western States 100, Lottery in November and December, 'A qualifying race of 100 km or more in the qualifying year; you must be 18 or over']
-      - [UTMB, Lottery, At least one Running Stone from the past 24 months and a UTMB Index]
+      - [Western States 100, 'Lottery: registration in November, draw on the first Saturday in December', 'A qualifying race in the allotted time during the one-year qualifying period; you must be 18 or over on race day']
+      - [UTMB, Lottery, 'At least one Running Stone from the past 24 months and a UTMB Index (2026 rules; the 2027 conditions were not yet published on November 30, 2026)']
       - [Hardrock 100, Lottery in early December, See the race's rules]
       - [Leadville Trail 100, Lottery in early December, 'None for the lottery; entry coins are also won at other Leadville series races']
-      - [Lakeland 100 and 50, Ballot in early September, 'Strict criteria for the 100; none for the 50']
+      - [Lakeland 100 and 50, 'Ballot that opens on September 1 for 48 hours', 'Set criteria for the 100, such as a Lakeland 50 finish in under 16 hours; none for the 50']
       - [Montane Winter Spine, Entry with experience checks, 'Aged 21 or over and a 100-mile mountain, hill or moorland ultra, or a Spine Challenger finish']
       - [Centurion 100-mile races, Entry, A finish of at least 50 miles within 15 hours]
-      - [Comrades Marathon, Entry, 'A qualifying time, such as a marathon in under 4 hours 50 minutes']
+      - [Comrades Marathon, 'Entry windows in late August and early September, then a general ballot', 'For 2027, an officially timed marathon (42.2 km) in under five hours, by May 3, 2027']
       - [Badwater 135, Application (invitational), 'A qualifying standard, such as four finishes of 100 miles or more']
       - [Spartathlon, Application, 'A hard qualifying performance, such as 100 miles inside 21 hours (men) or 22 hours (women)']
       - [Dragon's Back Race, Entry, A participant declaration]
   - h: Lotteries
     p:
-    - Western States draws its field from a lottery each year. Everyone in it has finished a qualifying race of 100 km or more within the qualifying year, and anyone who misses out gets extra tickets the next time they enter. The race opened the 2027 lottery for three weeks in November 2026, with the draw on 5 December.
-    - Hardrock and Leadville also draw in early December. Lakeland's ballot opens on 1 September for 48 hours, and you cannot enter both the 50 and the 100 ballots.
+    - Western States draws its field from a lottery each year. For the 2027 race, applicants needed a qualifying race finished in the allotted time between November 3, 2025, and November 8, 2026; lottery registration ran from November 1 to 21, 2026, and the draw is on December 5, 2026. An application without a valid qualifier is rejected, and having more than one qualifier earns no extra tickets.
+    - Missing out builds your odds. The race's FAQ says you receive 2^(n-1) tickets, where n is the number of years you have applied, so someone entering for the third time after two misses has four tickets. The race's permit limits the field to 369 runners; its lottery page records 11,328 applicants for the 2026 race.
+    - Hardrock and Leadville also draw in early December. Lakeland's ballot opens on September 1 for 48 hours, and you cannot enter both the 50 and the 100 ballots; anyone who tries is rejected. For 2027, Lakeland's page says entries are full and closed with no waiting list, and entries cannot be deferred to the following year.
+  - h: Golden Tickets
+    p:
+    - Western States also gives places to the fastest runners at a short list of races. For 2027 there are six HOKA Golden Ticket races, among them the CCC at UTMB, Javelina Jundred, Black Canyon 100K, Tarawera's 102K, Chianti Ultra Trail's 120K and the Canyons 100K. At three of them the top two women and men qualify, and at the other three the top three. If a winner already has a place or turns it down, the ticket passes down the finishing order, as far as fifth place at the top-two races and seventh at the top-three races.
   - h: UTMB Running Stones
     p:
-    - To enter the lottery for UTMB, CCC or OCC in Chamonix you need at least one Running Stone earned in the previous two years, and Running Stones come only from finishing a UTMB World Series event. Each finish adds stones, which improve your chances in the draw. The four Majors (Ultra-Trail Australia, Val d'Aran, Kodiak and Chiang Mai for 2026) give double stones.
+    - Under the 2026 rules, to enter the lottery for UTMB, CCC or OCC in Chamonix you needed at least one Running Stone earned in the previous two years, and Running Stones come only from finishing a UTMB World Series event. Each finish adds stones, which improve your chances in the draw. The four Majors (Ultra-Trail Australia, Val d'Aran, Kodiak and Chiang Mai for 2026) give double stones.
     - From 2026, runners who commit to reaching the Chamonix valley without a car, by a lower-carbon route, get a 30% boost in the lottery. Western States finishers also earn stones through an agreement between the two races.
+    - On November 30, 2026, UTMB's registration conditions page said only that the 2027 conditions were being prepared and would be published there "in the coming months." Check that page before you plan a season around stones.
+  - h: Entry windows and ballots
+    p:
+    - Comrades, in South Africa, shows how a race can use several routes in one year. For its 2027 centenary edition the cap rose to 28,000. A first window, first come, first served, opened on August 25, 2026, for runners holding Green and Yellow Numbers and for 1,000 charity entries; the race says the Green and Yellow entries were all taken within about seven hours. A second window was for members of the Comrades Marathon Association, and a general ballot ran from September 9 to 22, 2026, with the draw the next day.
+    - You can enter Comrades before you qualify, but you must run an officially timed marathon in under five hours between June 15, 2026, and May 3, 2027, and update your entry profile by May 3.
   - h: Qualifying races
     p:
-    - Many races want proof that you can finish. Centurion's 100-mile races ask for a 50-mile finish inside 15 hours. The Spine's Challenger races ask for an ultra of over 60 miles. Comrades and Two Oceans set marathon qualifying times, and Two Oceans counts any officially measured and timed marathon or longer race inside its window.
+    - Many races want proof that you can finish. Centurion's 100-mile races ask for a 50-mile finish inside 15 hours. The Spine's Challenger races ask for an ultra of over 60 miles. Lakeland's 100 accepts, among other routes, a Lakeland 50 finish in under 16 hours from 2025 or 2026, and its organizers say the 100 "should not be approached as a first time ultra event." Two Oceans counts any officially measured and timed marathon or longer race inside its window.
     - At the top end, Badwater 135 and Spartathlon ask for long records of very long races. These are aims for after years of running, not first ultras.
   - h: A first ultra without the wait
     p:
-    - If you want a first ultra in Britain without a lottery or qualifier, the Lakeland 50 has no entry criteria (though the organisers advise a marathon on mountain terrain first, and entry is by ballot), and Dragon's Back's two-day and Hatchling formats ask only for a declaration. Two Oceans in Cape Town is 56 km on road, with a marathon qualifying time. Use the finder to filter for open entry in your region.
+    - If you want a first ultra in Britain without a lottery or qualifier, the Lakeland 50 has no entry criteria, though its organizers advise that you have already completed at least marathon distance on mountain terrain, ask for night navigation skills because the course is not waymarked, and say it is feasible to walk the whole 50 miles within the time limit at a steady pace; entry is by ballot. Dragon's Back's two-day and Hatchling formats ask only for a declaration. Two Oceans in Cape Town is 56 km on road, with a marathon qualifying time. Use the finder to filter for open entry in your region, and the entry dates page on this hub to see which windows open next.
   faq:
   - q: What is a Running Stone?
-    a: A token earned by finishing a UTMB World Series race. You need at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improve your chances.
+    a: A token earned by finishing a UTMB World Series race. Under the 2026 rules you needed at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improved your chances. UTMB had not published its 2027 conditions on November 30, 2026.
   - q: How do I qualify for Western States?
-    a: Finish a qualifying race of 100 km or longer inside its time limit within the qualifying year, then enter the lottery in November. The race publishes the list of qualifying races.
+    a: Finish a qualifying race in the allotted time during the one-year qualifying period, then enter the lottery in November. The race publishes the list of qualifying races, and each year you apply without getting in increases your tickets.
+  - q: How many tickets will I have in the Western States lottery?
+    a: The race's FAQ says 2^(n-1), where n is the number of years you have applied. Two misses mean four tickets in your third year. Extra qualifiers do not add tickets.
   - q: Can I enter the Lakeland 100 as my first ultra?
-    a: No. The 100 has strict qualification criteria. The Lakeland 50 has none, though the organisers advise running a marathon on mountain terrain first.
+    a: No. The 100 has set qualification criteria and its organizers say it should not be approached as a first ultra. The Lakeland 50 has none, though the organizers advise running at least a marathon on mountain terrain first.
+  - q: Can I enter Comrades before I have a qualifying time?
+    a: Yes, for 2027. You must then run an officially timed marathon in under five hours between June 15, 2026, and May 3, 2027, and update your entry profile by May 3.
   sources:
-  - {label: 'Western States, Entry process', url: 'https://www.wser.org/entry-process/', checked: '2026-11-17'}
+  - {label: 'Western States, Entry process (last updated October 20, 2026)', url: 'https://www.wser.org/entry-process/', checked: '2026-11-30'}
+  - {label: 'Western States, Lottery', url: 'https://www.wser.org/lottery/', checked: '2026-11-30'}
+  - {label: 'Western States, Frequently asked questions', url: 'https://www.wser.org/frequently-asked-questions/', checked: '2026-11-30'}
+  - {label: 'Western States, HOKA Golden Ticket races', url: 'https://www.wser.org/golden-ticket-races/', checked: '2026-11-30'}
   - {label: 'Western States, UTMB World Series', url: 'https://www.wser.org/utmb-world-series/', checked: '2026-11-17'}
+  - {label: 'HOKA UTMB Mont-Blanc, Registration conditions (2027: information coming soon)', url: 'https://montblanc.utmb.world/races-runners/registrationconditions', checked: '2026-11-30'}
   - {label: 'HOKA UTMB Mont-Blanc, UTMB World Series Finals', url: 'https://montblanc.utmb.world/discover/the-event/utmb-world-series', checked: '2026-11-17'}
   - {label: 'HOKA UTMB Mont-Blanc, Responsible mobility and the lottery boost', url: 'https://montblanc.utmb.world/get-involved/take-action/reduction-des-emissions-carbone-et-mobilite', checked: '2026-11-17'}
   - {label: 'UTMB World Series, The 2026 season', url: 'https://utmb.world/news/new-season-2026', checked: '2026-11-17'}
   - {label: 'Hardrock 100', url: 'https://hardrock100.com/', checked: '2026-11-17'}
   - {label: 'Leadville Race Series, Silver Rush 50 (LT100 qualification)', url: 'https://www.leadvilleraceseries.com/run/silverrush50run/', checked: '2026-11-17'}
-  - {label: 'Lakeland 50 and 100, Enter', url: 'https://lakeland100.com/enter-the-event/', checked: '2026-11-17'}
+  - {label: 'Lakeland 50 and 100, Enter', url: 'https://lakeland100.com/enter-the-event/', checked: '2026-11-30'}
   - {label: 'The Spine Race, Challenger North', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-challenger-north/', checked: '2026-11-17'}
   - {label: 'Centurion Running, Thames Path 100 2027', url: 'https://www.centurionrunning.com/races/thames-path-100-2027', checked: '2026-11-18'}
-  - {label: 'Comrades Marathon, Launch of the 2025 Comrades Marathon', url: 'https://comrades.com/blogs/launch-of-2025-comrades-marathon', checked: '2026-11-17'}
+  - {label: 'Comrades Marathon, Entry process for 2027 Comrades Marathon to open 25 August', url: 'https://comrades.com/blogs/entry-process-for-2027-comrades-marathon-to-open-25-august', checked: '2026-11-30'}
+  - {label: 'Comrades Marathon, First 2027 Comrades Marathon entry window closed', url: 'https://comrades.com/blogs/first-2027-comrades-marathon-entry-window-closed-record-for-charity-donations-already-broken', checked: '2026-11-30'}
   - {label: 'Two Oceans Marathon, Ultra Marathon', url: 'https://www.twooceansmarathon.org.za/ultra-marathon/', checked: '2026-11-17'}
   - {label: 'Badwater, Badwater 135', url: 'https://www.badwater.com/event/badwater-135/', checked: '2026-11-17'}
   - {label: 'Spartathlon, Race 2026 announcement', url: 'https://www.spartathlon.gr/en/spartathlon-race-2026/', checked: '2026-11-17'}
