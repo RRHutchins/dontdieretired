@@ -1,6 +1,10 @@
 ---
 title: "Mariusz Stepien's second Bronze Age hoard held clay molds that may have cast parts of his first"
 slug: mariusz-stepien-bronze-age-hoards
+photo_file: "File:Late Bronze Age, Axe Hoard (FindID 412514-301888).jpg"
+photo_caption: "A Late Bronze Age socketed ax-head, shown from four sides, from a hoard found by a metal detectorist at Pencoyd, Herefordshire, in 2005. It is not from Mariusz Stepien's hoards."
+photo_alt: "A green, corroded bronze ax-head with a side loop and ribbed decoration, photographed from the front, side and back beside a centimeter scale."
+photo_social: false  # the 29 Nov pack has already gone out and is not rewritten (§6d)
 date: 2026-11-29
 category: explore
 tags: [metal-detecting, archaeology, bronze-age, treasure-trove, scotland, scottish-borders, history, men]
