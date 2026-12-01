@@ -513,9 +513,9 @@ events:
   format: single
   month: [1]
   entry: [qualifier]
-  entry_note: Aged 21 or over. The full race needs a mountain, hill or moorland ultra of over 100 miles, or a Spine Challenger finish; the Challengers need an ultra of over 60 miles.
-  note: A 156-hour limit in January, with long nights on the moors. There is also a summer edition.
-  link: {label: 'Montane Winter Spine', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/', checked: '2026-11-17'}
+  entry_note: Aged 21 or over. The full race needs a mountain, hill or moorland ultra of over 100 miles, or a Spine Challenger finish, though other experience can count; the Challengers need an ultra of over 60 miles. The January 2027 races are sold out, with a waiting list.
+  note: A 156-hour limit in January, with long nights on the moors; the 2027 race starts at 8 a.m. on January 10 with 150 places. There is also a summer edition.
+  link: {label: 'Montane Winter Spine', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/', checked: '2026-12-01'}
 - id: centurion-thames-path-100
   name: Thames Path 100
   series: centurion
@@ -3478,6 +3478,132 @@ events:
   note: The second edition starts on January 10, 2027, from a single start to a common finish "on the footsteps of the MDS Legendary," in the organizer's words.
   time_limit: [{km: 160, hours: 40}, {km: 100, hours: 40}]
   link: {label: 'Marathon des Sables: MDS Ultra 2027', url: 'https://marathondessables.com/en/evenement/mds-ultra-2027', checked: '2026-11-30'}
+- id: rennsteiglauf-supermarathon
+  name: GutsMuths-Rennsteiglauf Supermarathon
+  series: independent
+  place: Eisenach to Schmiedefeld am Rennsteig, Thuringian Forest
+  country: Germany
+  continent: europe
+  km: [73.9]
+  distances: 73.9 km Supermarathon, plus shorter runs and hikes
+  climb: 1,470 m of uphill
+  terrain: [trail]
+  format: single
+  entry: [register]
+  entry_note: Register online; the organizer asks you to read that year's race announcement first, and the page sets no qualifier.
+  note: The Supermarathon runs point to point from Eisenach's market square along the Rennsteig ridge path; its highest point, Plänckners Aussicht (973 m), is just below the summit of the Großer Beerberg.
+  time_limit: [{km: 73.9, hours: 12}]
+  time_limit_text: Start at 6 a.m., finish closes at 6 p.m. (12 hours)
+  link: {label: 'Rennsteiglauf: Supermarathon (SM)', url: 'https://www.rennsteiglauf.de/en/race/courses/supermarathon/', checked: '2026-12-01'}
+- id: grand-union-canal-race
+  name: Grand Union Canal Race (GUCR)
+  series: independent
+  place: Gas Street Basin, Birmingham, to Little Venice, London
+  country: England, UK
+  continent: europe
+  km: [233]
+  distances: 145 miles (about 233 km) along the canal towpath
+  terrain: [trail]
+  format: single
+  month: [5]
+  entry: [ballot]
+  entry_note: Places are drawn by ballot through SiEntries, and the organizer says no formal qualifying races are required; the 2027 ballot closed on November 14, 2026.
+  note: The 2027 race is on May 29, and runners choose between two categories, Canal Crew and Bring Your Own Crew.
+  time_limit: [{km: 233, hours: 45}]
+  link: {label: 'Canal Race CIC: GUCR 145 2027', url: 'https://canalrace.org.uk/gucr-145-2027/', checked: '2026-12-01'}
+- id: american-river-50
+  name: American River 50 Mile Endurance Run
+  series: independent
+  place: Folsom Point, Folsom, to Overlook Park, Auburn, California
+  country: USA
+  continent: north-america
+  km: [80.5]
+  distances: 50 miles, plus 25-mile and 10-mile races
+  climb: 5,403 ft (about 1,647 m)
+  terrain: [trail]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Register online through Race Roster; the page mentions no lottery or qualifier.
+  note: The 2027 race is on Saturday, April 3, point to point from Folsom Point to the finish at Overlook Park in Auburn, much of it on singletrack.
+  time_limit: [{km: 80.5, hours: 14}]
+  link: {label: 'NorCalUltras: American River 50 Mile Endurance Run', url: 'https://www.ar50mile.com/', checked: '2026-12-01'}
+  more:
+  - {label: 'American River 50: Course and transportation', url: 'https://www.ar50mile.com/course.asp', checked: '2026-12-01'}
+- id: ice-age-trail-50
+  name: Ice Age Trail 50
+  series: independent
+  place: Nordic trailhead, Kettle Moraine, Wisconsin
+  country: USA
+  continent: north-america
+  km: [80.5, 50]
+  distances: 50 miles, 50 km, plus a half marathon
+  terrain: [trail]
+  format: single
+  month: [5]
+  entry: [open]
+  entry_note: Registration opens online at set times, staggered by distance, with early registration for some groups, such as nine-time finishers, 2026 volunteers and deferrals; the page sets no qualifier.
+  note: The 2027 races are on Saturday, May 8, mostly on single-track dirt trail through the Kettle Moraine; pacers are not allowed.
+  entry_dates:
+  - {date: '2026-12-13', what: 'Registration opens (50 miles at noon CST, 50 km at 3 p.m.)', url: 'https://iceagetrail50.com/2027-race-registration/', checked: '2026-12-01'}
+  link: {label: 'Ice Age Trail 50: 2027 race registration', url: 'https://iceagetrail50.com/2027-race-registration/', checked: '2026-12-01'}
+  more:
+  - {label: 'Ice Age Trail 50: 50 mile', url: 'https://iceagetrail50.com/50-mile/', checked: '2026-12-01'}
+  - {label: 'Ice Age Trail 50: Race info', url: 'https://iceagetrail50.com/race-info/', checked: '2026-12-01'}
+- id: squamish-50
+  name: Squamish 50
+  series: independent
+  place: Junction Park, Squamish, British Columbia
+  country: Canada
+  continent: north-america
+  km: [79.5, 50]
+  distances: 50 miles, 50 km, the 50/50 (both on consecutive days), plus 23 km
+  climb: 3,500 m (11,000 ft) on the 50 miles
+  terrain: [mountain, trail]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: Register through Race Roster; distances that sell out have no waitlist and no transfers, and the minimum age is 12.
+  note: Race weekend is August 14 to 15, 2027, and the organizer calls the course "exceptionally difficult" because most of the terrain is technical.
+  time_limit: [{km: 79.5, hours: 17}]
+  link: {label: 'Squamish 50: Registration', url: 'https://squamish50.com/registration/', checked: '2026-12-01'}
+  more:
+  - {label: 'Squamish 50: 50 mile', url: 'https://squamish50.com/50-miles/', checked: '2026-12-01'}
+- id: indomit-pedra-do-bau
+  name: Columbia INDOMIT Pedra do Baú
+  series: independent
+  place: São Bento do Sapucaí, São Paulo state (Serra da Mantiqueira)
+  country: Brazil
+  continent: south-america
+  km: [80, 50]
+  distances: 80 km and 50 km, plus 35, 21, 12 and 7 km
+  terrain: [mountain, trail]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: Register through the organizer's Ticket Sports link; the race page lists ITRA points by distance (80 km 4, 50 km 3) and asks you to check in advance how many points your race needs, and the race kit is handed over only with a complete medical certificate.
+  note: The 2027 edition runs March 18 to 20 in the Serra da Mantiqueira, with the 80 km starting at 10 p.m. on the Friday; aid stations have no plastic cups, so you carry your own cup or bottle.
+  link: {label: 'INDOMIT Pedra do Baú: A prova (in Portuguese)', url: 'https://indomit.com.br/saobento/a-prova/', checked: '2026-12-01'}
+  more:
+  - {label: 'INDOMIT Pedra do Baú: Inscrições (in Portuguese)', url: 'https://indomit.com.br/saobento/inscricoes/', checked: '2026-12-01'}
+- id: la-ultra-the-high
+  name: La Ultra – The High
+  series: independent
+  place: Leh, Ladakh
+  country: India
+  continent: asia
+  km: [555, 333, 222, 111]
+  distances: 111, 222, 333 or 555 km
+  terrain: [mountain]
+  format: single
+  month: [8]
+  entry: [application]
+  entry_note: Apply with six months of Strava, Garmin or race history and meet a benchmark (for the 111 km, 150 km or a 100-miler in about 20 hours); arrive in Leh at least 11 full days before the start; the 222 km and longer need two support vehicles and two crew teams; the 333 km is by invitation or vetting and the 555 km by invitation only.
+  note: The 2027 race runs August 23 to 28 over passes including Khardung La, Wari La and Tanglang La, with the field capped at 88 runners.
+  time_limit: [{km: 111, hours: 20}, {km: 222, hours: 48}, {km: 333, hours: 72}, {km: 555, hours: 126}]
+  entry_dates:
+  - {date: '2026-12-31', what: 'Applications close (end of the day, India time)', url: 'https://laultra.in/?p=6032', checked: '2026-12-01'}
+  link: {label: 'La Ultra – The High: Choose your La Ultra', url: 'https://laultra.in/?p=6032', checked: '2026-12-01'}
 guides:
 - slug: kit-by-environment
   title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
@@ -3584,11 +3710,11 @@ guides:
       head: [Race, How entry works, What you need first]
       rows:
       - [Western States 100, 'Lottery: registration in November, draw on the first Saturday in December', 'A qualifying race in the allotted time during the one-year qualifying period; you must be 18 or over on race day']
-      - [UTMB, Lottery, 'At least one Running Stone from the past 24 months and a UTMB Index (2026 rules; the 2027 conditions were not yet published on November 30, 2026)']
+      - [UTMB, Lottery, 'At least one Running Stone from the past 24 months and a UTMB Index (2026 rules; the 2027 conditions were not yet published on December 1, 2026)']
       - [Hardrock 100, Lottery in early December, See the race's rules]
       - [Leadville Trail 100, Lottery in early December, 'None for the lottery; entry coins are also won at other Leadville series races']
       - [Lakeland 100 and 50, 'Ballot that opens on September 1 for 48 hours', 'Set criteria for the 100, such as a Lakeland 50 finish in under 16 hours; none for the 50']
-      - [Montane Winter Spine, Entry with experience checks, 'Aged 21 or over and a 100-mile mountain, hill or moorland ultra, or a Spine Challenger finish']
+      - [Montane Winter Spine, Entry with experience checks, 'Aged 21 or over and a mountain, hill or moorland ultra of over 100 miles, or a Spine Challenger finish; other experience, such as mountain marathons, fell races or a challenge like the Bob Graham Round, can be put forward']
       - [Centurion 100-mile races, Entry, A finish of at least 50 miles within 15 hours]
       - [Comrades Marathon, 'Entry windows in late August and early September, then a general ballot', 'For 2027, an officially timed marathon (42.2 km) in under five hours, by May 3, 2027']
       - [Badwater 135, Application (invitational), 'A qualifying standard, such as four finishes of 100 miles or more']
@@ -3606,21 +3732,22 @@ guides:
     p:
     - Under the 2026 rules, to enter the lottery for UTMB, CCC or OCC in Chamonix you needed at least one Running Stone earned in the previous two years, and Running Stones come only from finishing a UTMB World Series event. Each finish adds stones, which improve your chances in the draw. The four Majors (Ultra-Trail Australia, Val d'Aran, Kodiak and Chiang Mai for 2026) give double stones.
     - From 2026, runners who commit to reaching the Chamonix valley without a car, by a lower-carbon route, get a 30% boost in the lottery. Western States finishers also earn stones through an agreement between the two races.
-    - On November 30, 2026, UTMB's registration conditions page said only that the 2027 conditions were being prepared and would be published there "in the coming months." Check that page before you plan a season around stones.
+    - On December 1, 2026, UTMB's registration conditions page still said only "We are currently preparing the registration conditions for the 2027 edition." Check that page before you plan a season around stones.
   - h: Entry windows and ballots
     p:
     - Comrades, in South Africa, shows how a race can use several routes in one year. For its 2027 centenary edition the cap rose to 28,000. A first window, first come, first served, opened on August 25, 2026, for runners holding Green and Yellow Numbers and for 1,000 charity entries; the race says the Green and Yellow entries were all taken within about seven hours. A second window was for members of the Comrades Marathon Association, and a general ballot ran from September 9 to 22, 2026, with the draw the next day.
     - You can enter Comrades before you qualify, but you must run an officially timed marathon in under five hours between June 15, 2026, and May 3, 2027, and update your entry profile by May 3.
   - h: Qualifying races
     p:
-    - Many races want proof that you can finish. Centurion's 100-mile races ask for a 50-mile finish inside 15 hours. The Spine's Challenger races ask for an ultra of over 60 miles. Lakeland's 100 accepts, among other routes, a Lakeland 50 finish in under 16 hours from 2025 or 2026, and its organizers say the 100 "should not be approached as a first time ultra event." Two Oceans counts any officially measured and timed marathon or longer race inside its window.
+    - Many races want proof that you can finish. Centurion's 100-mile races ask for a 50-mile finish inside 15 hours. The Spine's Challenger races ask for an ultra of over 60 miles, and the full Winter Spine says plainly, "This isn't a beginner friendly race." Lakeland's 100 accepts, among other routes, a Lakeland 50 finish in under 16 hours from 2025 or 2026, and its organizers say the 100 "should not be approached as a first time ultra event." Two Oceans counts any officially measured and timed marathon or longer race inside its window.
     - At the top end, Badwater 135 and Spartathlon ask for long records of very long races. These are aims for after years of running, not first ultras.
+    - Long does not always mean a qualifier. The Grand Union Canal Race, 145 miles along the towpath from Birmingham to London, fills its places by ballot, and its 2027 page says "No formal qualifying races are required." No qualifier does not mean an easy race, so read the time limits and the kit list too.
   - h: A first ultra without the wait
     p:
     - If you want a first ultra in Britain without a lottery or qualifier, the Lakeland 50 has no entry criteria, though its organizers advise that you have already completed at least marathon distance on mountain terrain, ask for night navigation skills because the course is not waymarked, and say it is feasible to walk the whole 50 miles within the time limit at a steady pace; entry is by ballot. Dragon's Back's two-day and Hatchling formats ask only for a declaration. Two Oceans in Cape Town is 56 km on road, with a marathon qualifying time. Use the finder to filter for open entry in your region, and the entry dates page on this hub to see which windows open next.
   faq:
   - q: What is a Running Stone?
-    a: A token earned by finishing a UTMB World Series race. Under the 2026 rules you needed at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improved your chances. UTMB had not published its 2027 conditions on November 30, 2026.
+    a: A token earned by finishing a UTMB World Series race. Under the 2026 rules you needed at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improved your chances. UTMB had not published its 2027 conditions on December 1, 2026.
   - q: How do I qualify for Western States?
     a: Finish a qualifying race in the allotted time during the one-year qualifying period, then enter the lottery in November. The race publishes the list of qualifying races, and each year you apply without getting in increases your tickets.
   - q: How many tickets will I have in the Western States lottery?
@@ -3642,7 +3769,9 @@ guides:
   - {label: 'Hardrock 100', url: 'https://hardrock100.com/', checked: '2026-11-17'}
   - {label: 'Leadville Race Series, Silver Rush 50 (LT100 qualification)', url: 'https://www.leadvilleraceseries.com/run/silverrush50run/', checked: '2026-11-17'}
   - {label: 'Lakeland 50 and 100, Enter', url: 'https://lakeland100.com/enter-the-event/', checked: '2026-11-30'}
-  - {label: 'The Spine Race, Challenger North', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-challenger-north/', checked: '2026-11-17'}
+  - {label: 'The Spine Race, Challenger North', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-challenger-north/', checked: '2026-12-01'}
+  - {label: 'The Spine Race, Montane Winter Spine (entry requirements)', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/', checked: '2026-12-01'}
+  - {label: 'Canal Race CIC, GUCR 145 2027', url: 'https://canalrace.org.uk/gucr-145-2027/', checked: '2026-12-01'}
   - {label: 'Centurion Running, Thames Path 100 2027', url: 'https://www.centurionrunning.com/races/thames-path-100-2027', checked: '2026-11-18'}
   - {label: 'Comrades Marathon, Entry process for 2027 Comrades Marathon to open 25 August', url: 'https://comrades.com/blogs/entry-process-for-2027-comrades-marathon-to-open-25-august', checked: '2026-11-30'}
   - {label: 'Comrades Marathon, First 2027 Comrades Marathon entry window closed', url: 'https://comrades.com/blogs/first-2027-comrades-marathon-entry-window-closed-record-for-charity-donations-already-broken', checked: '2026-11-30'}
