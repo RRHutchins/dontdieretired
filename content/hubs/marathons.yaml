@@ -1071,12 +1071,12 @@ events:
   format: single
   month: [11]
   entry: [open]
-  entry_note: The home page has an "Enter now" link for 2027. The rules below are from the 2026 regulation, when places were limited to 13,000 runners and the organizers could close registration early if the race sold out. Non-Italian runners needed a card from a World Athletics-affiliated federation, or a RUNCARD plus a health form; foreign runners with neither could only take part in the non-competitive race (timed but not ranked). Runners had to be 20 or over.
-  note: The 43rd race is on Sunday 28 November 2027, according to the organizer's home page. In 2026 the race started at 8.30am, with a time limit of 6 hours and cut-offs of 3 hours at halfway and 4 hours 15 minutes at 30 km.
+  entry_note: The 2027 regulation limits the race to 13,000 runners, and registration closes on 15 November 2027. The organizers may close registration earlier. Runners must be 20 or over. Non-Italian runners need a card from a World Athletics-affiliated federation, or a RUNCARD plus a health form; foreign runners with neither can only take part in the non-competitive race.
+  note: The 43rd race is on Sunday 28 November 2027, starting at 8.30am, according to the 2027 regulation, which sets cut-offs of 3 hours at halfway and 4 hours 15 minutes at 30 km.
   time_limit:
   - {km: 42.2, hours: 6}
-  time_limit_text: 6 hours, with cut-offs at halfway (3 hours) and 30 km (4 hours 15 minutes), in the 2026 regulation
-  link: {label: 'Firenze Marathon: marathon regulation', url: 'https://www.firenzemarathon.it/en/marathon-regulation/', checked: '2026-11-22'}
+  time_limit_text: 6 hours, in the 2027 regulation
+  link: {label: 'Firenze Marathon: regulation 2027', url: 'https://www.firenzemarathon.it/en/marathon-regulation/', checked: '2026-12-01'}
   more:
   - {label: 'Firenze Marathon: home (2027 date)', url: 'https://www.firenzemarathon.it/en/home-en/', checked: '2026-11-30'}
 - id: malaga-marathon
@@ -2123,7 +2123,7 @@ events:
   time_limit_text: course controls and marshaling close at 1:30pm (6 hours after the start), on a race-day page still being updated for 2027
   link: {label: 'ASICS Christchurch Marathon: 42 km marathon', url: 'https://www.christchurchmarathon.co.nz/42km-marathon', checked: '2026-11-27'}
   more:
-  - {label: 'ASICS Christchurch Marathon: 2027 entries now open', url: 'https://www.christchurchmarathon.co.nz/news-updates/2027-entries-now-open', checked: '2026-11-27'}
+  - {label: 'ASICS Christchurch Marathon: 2027 entries now open', url: 'https://www.christchurchmarathon.co.nz/news-updates/2027-entries-now-open', checked: '2026-12-01'}
   - {label: 'ASICS Christchurch Marathon: Race day info', url: 'https://www.christchurchmarathon.co.nz/race-day-info', checked: '2026-11-27'}
 - id: wellington-marathon
   name: Gazley Volkswagen Wellington Marathon
@@ -2265,7 +2265,7 @@ events:
   format: single
   month: [5]
   entry: [register]
-  entry_note: Registration for 2027 opens on Saturday 5 December 2026 at midnight. The pages we opened give no closing date or cap.
+  entry_note: Registration for 2027 opens on Saturday 5 December 2026 at midnight. The registration page lists entry periods running through 29 April at 6pm and does not mention a cap.
   note: The 2027 race, the 50th, is on 2 May 2027, with waves from 7am. It is a two-loop course; the half marathoners share the first loop, and water stations are never more than 2.5 miles (4 km) apart.
   time_limit: [{km: 42.2, hours: 6.25}]
   time_limit_text: 6 hours 15 minutes (14:18 minutes a mile); marathoners not at the half-finish turnoff by 10:20am are sent to the half finish
@@ -2274,6 +2274,7 @@ events:
   link: {label: 'Lincoln Marathon: Home', url: 'https://www.lincolnmarathon.org/', checked: '2026-11-28'}
   more:
   - {label: 'Lincoln Marathon: Race day', url: 'https://www.lincolnmarathon.org/raceday/', checked: '2026-11-28'}
+  - {label: 'Lincoln Marathon: Register', url: 'https://www.lincolnmarathon.org/register/', checked: '2026-12-01'}
 - id: sunshine-coast-marathon
   name: Sunshine Coast Marathon
   series: independent
@@ -2493,6 +2494,98 @@ events:
   link: {label: 'Mountains 2 Beach Marathon: home', url: 'https://www.mountains2beachmarathon.com/', checked: '2026-11-30'}
   more:
   - {label: 'Mountains 2 Beach Marathon: events and registration', url: 'https://www.mountains2beachmarathon.com/Race/Events/CA/Ventura/Mountains2BeachMarathonandHalf', checked: '2026-11-30'}
+- id: nice-cannes-marathon
+  name: Marathon des Alpes-Maritimes Nice-Cannes
+  series: independent
+  place: Nice to Cannes, Alpes-Maritimes; start Promenade des Anglais, Nice; finish Boulevard de la Croisette, Cannes
+  country: France
+  continent: europe
+  km: [42.2]
+  distances: Marathon, a 2 x 21.1K, a 20K and a marathon relay
+  terrain: [road]
+  format: single
+  month: [11]
+  entry: [open]
+  entry_note: 2027 entries are open and limited in number; the organizer says the event sells out more than six months ahead every year.
+  note: The 19th race is on Sunday 7 November 2027, starting in waves from 8am. The organizer says the point-to-point course follows the Mediterranean coast through Antibes Juan-les-Pins with about 330 feet (100 m) of total climb.
+  time_limit: [{km: 42.2, hours: 6}]
+  time_limit_text: 6 hours (2027 marathon page)
+  link: {label: 'Marathon des Alpes-Maritimes: the 2027 marathon (French)', url: 'https://www.marathon06.com/2027/epreuves/marathon/', checked: '2026-12-01'}
+  more:
+  - {label: 'Marathon des Alpes-Maritimes: 2027 home page (French)', url: 'https://www.marathon06.com/2027/', checked: '2026-12-01'}
+- id: san-diego-marathon
+  name: Rock 'n' Roll San Diego Marathon
+  series: independent
+  place: San Diego, California; start Balboa Park (Sixth Ave & Quince St), finish downtown San Diego
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon and 5K
+  terrain: [road]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: The organizer's 2027 registration page says presale registration is now open.
+  note: The 2027 marathon is on Sunday 6 June 2027, starting at 6.15am, in the 5 and 6 June race weekend. The organizer says the course runs through up to eight San Diego neighborhoods.
+  link: {label: 'Rock ''n'' Roll San Diego: event page', url: 'https://www.runrocknroll.com/events/san-diego', checked: '2026-12-01'}
+  more:
+  - {label: 'Rock ''n'' Roll San Diego: registration', url: 'https://www.runrocknroll.com/events/san-diego/register', checked: '2026-12-01'}
+  - {label: 'Rock ''n'' Roll San Diego: schedule', url: 'https://www.runrocknroll.com/events/san-diego/schedule', checked: '2026-12-01'}
+- id: columbus-marathon
+  name: Nationwide Children's Hospital Columbus Marathon
+  series: independent
+  place: Columbus, Ohio; 2026 start at North Bank Park (311 W Long St)
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon, 5K and 1 mile
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: The organizer's home page says registration opens on 1 January. The 2026 marathon sold out.
+  note: The 2027 race weekend is 16 and 17 October 2027; the organizer has not yet posted which day the marathon is or its start time (the 2026 marathon started at 7.30am). The organizer says the course has minimal elevation changes and passes through downtown, Bexley, Upper Arlington, Grandview Heights and Ohio State University.
+  link: {label: 'Columbus Marathon: home (2027 dates)', url: 'https://www.columbusmarathon.com/', checked: '2026-12-01'}
+  more:
+  - {label: 'Columbus Marathon: the marathon (2026 details)', url: 'https://www.columbusmarathon.com/marathon', checked: '2026-12-01'}
+- id: carmel-marathon
+  name: Carmel Marathon
+  series: independent
+  place: Carmel, Indiana; start and finish north of the Palladium on City Center Drive
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon, 10K and 5K
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: The organizer's home page links to registration for 2027; the pages we opened do not mention a cap.
+  note: The 2027 race is on Saturday 17 April 2027, starting at 8.10am. The organizer describes the course as flat to rolling with a few hills and says over 21% of 2024 finishers ran a Boston qualifying time.
+  time_limit: [{km: 42.2, hours: 6.5}]
+  time_limit_text: 6.5 hours (15:00 per mile pace)
+  link: {label: 'Carmel Marathon: home', url: 'https://www.carmelmarathon.com/', checked: '2026-12-01'}
+  more:
+  - {label: 'Carmel Marathon: the marathon', url: 'https://www.carmelmarathon.com/marathon', checked: '2026-12-01'}
+- id: daegu-marathon
+  name: Daegu Marathon
+  series: independent
+  place: Daegu, at the Gukchae-bosang Campaign (National Debt Redemption Movement) Memorial Park and downtown
+  country: South Korea
+  continent: asia
+  km: [42.2]
+  distances: Marathon, 10K and health run
+  terrain: [road]
+  format: single
+  month: [2]
+  entry: [register]
+  entry_note: The 2027 masters marathon was first come, first served, with 15,000 places; the marathon sign-up window was 12 to 18 October, and the application page showed the 10K and health run second rounds as closed on 1 December 2026. Check the organizer's page for any further places.
+  note: The 2027 race is on Sunday 28 February 2027, starting at 8am. The organizer gives the venue as the Gukchae-bosang Campaign Memorial Park and downtown Daegu.
+  time_limit: [{km: 42.2, hours: 6}]
+  time_limit_text: 6 hours
+  link: {label: 'Daegu Marathon: 2027 masters', url: 'https://daegumarathon.daegu.go.kr/eng/index.do?menu_id=00001839', checked: '2026-12-01'}
+  more:
+  - {label: 'Daegu Marathon: 2027 application', url: 'https://daegumarathon.daegu.go.kr/engAply/index.do', checked: '2026-12-01'}
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
