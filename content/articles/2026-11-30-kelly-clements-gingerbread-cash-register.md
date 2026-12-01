@@ -11,6 +11,7 @@ local: make-a-gingerbread-house
 photo_file: "File:National Gingerbread House Competition entries at the Omni Grove Park Inn in Asheville, N.C. 01.jpg"
 photo_caption: "Entries in the National Gingerbread House Competition on display at the Omni Grove Park Inn in Asheville, North Carolina, in 2008. None of them is Kelly Clements's work."
 photo_alt: "A row of gingerbread buildings on a long table: a tall clock tower, a house with a candy-covered roof and snowy gables, small icing trees and printed name cards."
+photo_checked: 2026-12-01
 photo_social: false  # the 30 Nov pack has already gone out and is not rewritten (§6d)
 hook: "Kelly Clements spent nearly 200 hours building a near life-size cash register out of gingerbread."
 social_card: "A South Carolina baker spent nearly 200 hours on a gingerbread cash register. It won first place."
