@@ -167,7 +167,7 @@ guidance:
     applies: [endurance]
     use: advice
     text: Use your long sessions to practise exactly what you will eat and drink on the day, building up gradually so your stomach gets used to it. Nothing new on the day.
-    for: [ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips]
+    for: [ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips, centurion-100-elements]
   - id: feet-first
     topic: feet
     applies: [walking, running, multiday]
@@ -494,7 +494,8 @@ guidance:
     applies: [running]
     use: advice
     text: For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60.
-    for: [greatrun-10k-plans]
+    for: [greatrun-10k-plans, mind-10k-beginner]
+    note: Mind's 12-week beginner 10km plan by Full Potential (opened 1 Dec 2026) gives every session in minutes and seconds, with run-walk intervals, and describes the long run as conversational, judged by effort and the talk test rather than pace; it backs measuring in minutes at an easy pace, not Great Run's 50 and 60 minute figures.
   - id: tenk-allow-time
     events: [first-10k]
     topic: before you start
@@ -723,15 +724,16 @@ guidance:
     events: [first-ultra]
     use: advice
     text: Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to.
-    for: [higdon-ultra-50k, irunfar-first-ultra]
+    for: [higdon-ultra-50k, irunfar-first-ultra, centurion-100-elements]
+    note: Centurion Running (opened 1 Dec 2026) asks whether you have practised hiking in training if a significant part of the race is likely to be hiked, and describes a steady hike on a steeper climb as a way to keep effort steady on long runs.
   - id: ultra-terrain
     topic: key session
     applies: [running]
     events: [first-ultra]
     use: rule
-    text: Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills; you do not need to train on the course itself.
-    for: [irunfar-first-ultra, cts-downhill-2026]
-    note: Opened 27 Nov 2026. iRunFar (Bryon Powell) says it would be beneficial to have run on a trail before a trail ultra, to log some climbing miles and to practise running down some relatively steep hills, without running on the course every weekend. Cliff Pittman of CTS (2 September 2026) suggests one downhill session every two to three weeks, outdoors on trails where possible, matching the typical descent of the goal event, and calls it a skills exercise; he adds that you will be sore after the first one or two.
+    text: Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills. Long runs on the course itself are ideal if you can manage them, but you do not need to train there every weekend.
+    for: [irunfar-first-ultra, cts-downhill-2026, centurion-100-elements]
+    note: Opened 27 Nov 2026. iRunFar (Bryon Powell) says it would be beneficial to have run on a trail before a trail ultra, to log some climbing miles and to practise running down some relatively steep hills, without running on the course every weekend. Cliff Pittman of CTS (2 September 2026) suggests one downhill session every two to three weeks, outdoors on trails where possible, matching the typical descent of the goal event, and calls it a skills exercise; he adds that you will be sore after the first one or two. Centurion Running (opened 1 Dec 2026) says to make long runs as similar to race day as possible, and that doing them on the race course itself is ideal if you can.
   - id: why-specific-ultra
     topic: why
     role: specific

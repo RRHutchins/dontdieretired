@@ -1,6 +1,6 @@
-# Guidance engine report (2026-11-30)
+# Guidance engine report (2026-12-01)
 
-158 sources, 102 statements, 13 event profiles. Core 91, supported 11, thin 0, contested 0.
+160 sources, 102 statements, 13 event profiles. Core 93, supported 9, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -147,6 +147,7 @@
 - Pilgrim's Reception Office, Santiago de Compostela (SAMI Catedral de Santiago), *The Compostela: accreditation of the pilgrimage to Santiago* (2026). Opened 2026-11-26.
 - U.S. National Park Service, Yosemite National Park, *Lightning Safety (last updated 21 January 2025)* (2025). Opened 2026-11-26.
 - USDA Forest Service, *Lightning (Know before you go; modified 28 November 2023)* (2023). Opened 2026-11-26.
+- Centurion Running (organizer of UK 50- and 100-mile trail races), *100 Mile Training Elements (no date on the page; site copyright 2016-2026, so year is the year opened)* (2026). Opened 2026-12-01.
 - Ramblers (Britain's walking charity), *How to know which Ramblers walk is right for you* (2026). Opened 2026-11-28.
 - U.S. National Park Service, Sequoia & Kings Canyon National Parks, *Seeing and Climbing Mt. Whitney (last updated 25 August 2025)* (2025). Opened 2026-11-30.
 - Xunta de Galicia (Way of Saint James in Galicia, official web), *The credential and Compostela* (2026). Opened 2026-11-30.
@@ -166,6 +167,7 @@
 - TrainingPeaks (Hal Higdon), *Should your running workouts only be hard and easy* (2014). Opened 2026-11-25.
 - Carmichael Training Systems (Cliff Pittman, CTS Pro Ultrarunning Coach), *Easy runs: the science behind ultramarathon's greatest training tool* (2026). Opened 2026-11-25.
 - Hal Higdon (marathon coach and author), *Ultramarathon 50K (26-week programme; page modified 14 January 2019)* (2019). Opened 2026-11-27.
+- Mind (plan by its training partner Full Potential, an independent coaching service), *Running 10km, beginner (12-week plan; no date on the document, so year is the year opened)* (2026). Opened 2026-12-01.
 - iRunFar (Bryon Powell, founder and ultrarunner), *Training for an Ultramarathon (15 October 2007, updated 2009; written for someone who has completed a marathon)* (2007). Opened 2026-11-27.
 - Carmichael Training Systems (Cliff Pittman, CTS Pro Ultrarunning Coach), *Downhill Running: How To Protect Against Muscle Damage (2 September 2026)* (2026). Opened 2026-11-27.
 
@@ -197,6 +199,7 @@
 | core | 13 | on the day | Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches. | greatrun-how-to-half, nhs-warm-up, nia-outdoor-safety |
 | core | 12 | progression | Increase your training a little at a time. Big week-to-week jumps (more than about 30 per cent) were linked with more overuse injuries in a study of 874 new runners; the familiar 10 per cent rule is a sensible cap but is not firmly proven. | nielsen-2014, nhs-c25k, greatrun-how-to-half |
 | core | 12 | progression | Every third or fourth week, ease back on volume to let your body absorb the work before building again; older runners and people under other stress may do best with every third week. | higdon-novice1, rc-down-weeks, bc-missing-weeks, meeusen-2013-overtraining |
+| core | 12 | fuel and drink | Use your long sessions to practise exactly what you will eat and drink on the day, building up gradually so your stomach gets used to it. Nothing new on the day. | ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips, centurion-100-elements |
 | core | 12 | warning signs | In the hills, leave your route and expected return time with someone. In an emergency in the UK call 999 or 112 and ask for Police, then Mountain Rescue (911 in the US); if you have registered for emergency SMS, you can text 999. | mrew-safety, ms-hypothermia, pcta-safety-tips, ramblers-hill-tips |
 | core | 12 | on the day | Before walking on a beach or below cliffs, check the tide times (ask someone who knows the area if you cannot read a tide table), keep an eye on which way the tide is moving, and plan to be back on safe ground well before you could be cut off. Carry a charged phone. If you are cut off, stay where you are rather than going into the water, and call 999 and ask for the Coastguard. | rnli-tidal-wales-2026, swcpa-safety, wcp-safety, ncc-holy-island-crossing |
 | core | 12 | before you start | If you are new to running, give yourself 8 to 12 weeks to get ready for a 10k rather than 6 (most beginner plans assume you can already run for 20 to 30 minutes), and if time is short use a run-walk approach. | greatrun-10k-how-long, greatrun-10k-plans, stjude-memphis-10k, emf-10k-beginner, lme-brighton-10k-plan |
@@ -213,7 +216,6 @@
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
-| core | 9 | fuel and drink | Use your long sessions to practise exactly what you will eat and drink on the day, building up gradually so your stomach gets used to it. Nothing new on the day. | ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips |
 | core | 9 | feet | Train in the footwear you will use on the day and break new shoes in gradually. Wear moisture-wicking socks and change them if your feet sweat. | nhs-blisters, ea-pavey-marathon, bmc-long-distance |
 | core | 9 | kit | In the later weeks, train with the pack and the kit you will carry on the day so nothing is new. | bmc-hill-fit, ydnpa-three-peaks, wanderlust-trek-prep, cyclinguk-first-touring |
 | core | 9 | on the day | In high mountains thunderstorms usually build in the afternoon. Check the forecast before you go and stay away if a high chance of thunderstorms is forecast; start early and plan to be down by noon; keep off hilltops and ridge tops in a storm, and at the first sign of one get below the treeline. Carry rain gear and warm layers. | nws-lightning-outdoors, usfs-elbert, nps-yose-lightning |
@@ -240,6 +242,8 @@
 | core | 7 | why | Easy sessions add fitness without leaving you too tired for the long session. Top endurance athletes do about four in five of their sessions at this low effort. | ea-training-pace, ijspp-2010-intensity |
 | core | 7 | why | Rest days are when your body recovers from the work and adapts to it. The NHS's beginner running plan puts a rest day between every run. | nhs-c25k, rc-down-weeks |
 | core | 7 | before you start | If you have trained for a marathon, you are well on the way to a first 50 km ultra on similar ground. One 50K plan follows marathon training for its first 18 weeks, then builds the long run to about five hours. | irunfar-first-ultra, higdon-ultra-50k, lakeland-enter |
+| core | 7 | key session | Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to. | higdon-ultra-50k, irunfar-first-ultra, centurion-100-elements |
+| core | 7 | key session | Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills. Long runs on the course itself are ideal if you can manage them, but you do not need to train there every weekend. | irunfar-first-ultra, cts-downhill-2026, centurion-100-elements |
 | core | 6 | body maintenance | Stretch after a long day if it feels good, but do not rely on stretching to prevent injury; trials found it made no difference, unlike strength and balance work. | lauersen-2014, bmc-hill-fit |
 | core | 6 | on the day | Thunderstorms and lightning are a serious hazard on a high mountain. If storms are forecast, plan to be off the summit by noon, and at the first sign of lightning leave the summit and any exposed ridge. Be ready for high wind, freezing temperatures, rain or snow in any month. | inyo-whitney-leaflet, nps-yose-lightning |
 | core | 6 | on the day | If you hear thunder, lightning is close enough to be a danger. Get off peaks, ridges and other high, exposed ground at once and head lower; the only safe shelter is a substantial building or a hard-topped vehicle, so make for one if it is near, and stay there until 30 minutes after the last thunder. | nps-yose-lightning, usfs-lightning |
@@ -270,13 +274,11 @@
 | supported | 5 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks |
 | supported | 5 | why | Hill repeats practise exactly what a hill challenge asks of you, climbing again and again, then coming down slowly and with control. | bmc-hill-fit, ydnpa-three-peaks |
 | supported | 5 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit |
+| supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
 | supported | 5 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills |
 | supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
-| supported | 4 | key session | Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to. | higdon-ultra-50k, irunfar-first-ultra |
-| supported | 4 | key session | Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills; you do not need to train on the course itself. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 3 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c |
-| supported | 3 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |
 
 ## Coverage by kind of challenge

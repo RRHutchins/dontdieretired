@@ -5262,7 +5262,8 @@
   regions:
   - uk
   - us
-  why: Fungi are a hidden kingdom, and a wood you thought you knew turns out to hold dozens of species once someone shows you where to look. A foray with a local group teaches you to see, smell and name what you find.
+  why: Fungi are a hidden kingdom, and a wood you thought you knew turns out to hold dozens of species once someone shows you where to look. A foray with a local group teaches you to see, smell and name
+    what you find.
   start:
   - Find your nearest fungus group or mushroom club through the national body's listings.
   - Ask when their next beginner-friendly foray runs and book a place.
@@ -5271,12 +5272,200 @@
   - label: 'British Mycological Society: local fungus groups'
     url: https://www.britmycolsoc.org.uk/field_mycology/recording-network/groups
     region: uk
-    checked: '2026-10-06'
+    checked: '2026-12-01'
   - label: 'North American Mycological Association: find a club'
     url: https://namyco.org/clubs/
     region: us
-    checked: '2026-10-06'
-  safety: Never eat a wild mushroom unless an expert has identified it; go on a guided foray first.
+    checked: '2026-12-01'
+  - label: Field Studies Council, Autumn Fungi, an introduction (one-day beginner course)
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/autumn-fungi-introduction/
+    region: uk
+    checked: '2026-12-01'
+  - label: Forestry England, Your Forest Fungi Code
+    url: https://www.forestryengland.uk/your-forest-fungi-code
+    region: uk
+    checked: '2026-12-01'
+  - label: Puget Sound Mycological Society, membership and field trips
+    url: https://psms.org/membership-benefits.php
+    region: us
+    checked: '2026-12-01'
+  safety: Never eat a wild mushroom unless an expert has identified it; death caps and destroying angels can look like mushrooms sold in stores, stay poisonous after cooking, and their symptoms can be delayed
+    for many hours. If someone may have eaten one, call 999 or NHS 111 in the UK, or Poison Control on 1-800-222-1222 in the US, at once rather than waiting for symptoms.
+  seo_title: Mushroom foraging course or fungus foray near me
+  description: What a guided fungus foray is really like, real clubs and courses with prices, the deadly look-alikes, and the UK and US rules on picking wild mushrooms.
+  detail:
+  - h: What a foray is really like
+    p:
+    - The North American Mycological Association (NAMA) describes most forays as small groups heading into a chosen habitat, spreading out along trails where collecting is permitted and searching soil,
+      fallen wood, moss, tree bases and leaf litter. The finds then come back to a central spot to be sorted and named, and beginners work alongside experienced identifiers. At large forays, a fairly small
+      area can yield hundreds of labeled species on the table.
+    - The British Mycological Society (BMS) runs its own forays on pre-selected sites where permission has been obtained. Many people return to a workroom to identify finds with books, microscopes and help
+      from others, identified specimens go on a display table for discussion, and records go into the national fungal records database. The BMS aims its own forays at people with some experience and calls
+      its affiliated local groups the ideal first contact for beginners.
+    - Those local groups are run by volunteers who want to share their knowledge and improve identification skills. The Hertfordshire and Bedfordshire Fungi Group, for example, runs forays in autumn and
+      spring and welcomes complete beginners. In the US, the Puget Sound Mycological Society holds field trips each spring and autumn at campgrounds in the Cascades or on the Olympic Peninsula, and the
+      New York Mycological Society walks almost every weekend of the year, rain or shine, with scheduled walks from early July to the end of October.
+  - h: Real ways in, side by side
+    table:
+      head:
+      - Option
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Local fungus group via the BMS list (UK)
+        - Volunteer-led forays, often autumn and spring; beginners welcome in groups such as Herts and Beds
+        - Ask the group about membership fees
+      - - Field Studies Council, Autumn Fungi, an introduction, Dounans Centre, Aberfoyle, Scotland (UK)
+        - One beginner day, 10am to 5pm, covering identification features, habitats and field notes; bring lunch
+        - £120 (about $156)
+      - - Autumn Fungi, an introduction, National Trust Quarry Bank, Cheshire (UK)
+        - Classroom learning plus field excursions with an expert tutor
+        - £65 (about $85)
+      - - Puget Sound Mycological Society, Washington (US)
+        - Members' spring and autumn field trips, low-cost classes, monthly meetings mostly open to the public
+        - $30 (about £23) a year, individual or family
+      - - Mass Audubon, Morning Mushroom Hike, Pleasant Valley program (US)
+        - 90-minute beginner walk of up to 1.5 miles (2.4 km) with a naturalist; no collecting, no edibles
+        - $15 (about £12) members, $20 (about £15) nonmembers
+      - - Brooklyn Botanic Garden, Foolproof Fungi, New York (US)
+        - Two-hour evening class on safe foraging practice and toxic and deadly look-alikes
+        - $50 (about £38), $45 (about £35) members
+    after: A club foray is the cheapest and most social route, and the one that teaches you most over a season. A one-day course suits you if you want structured teaching before you join a group.
+  - h: 'The honest hard part: deadly look-alikes'
+    p:
+    - The California Department of Public Health names two of the most toxic mushrooms as the death cap (Amanita phalloides) and the western destroying angel (Amanita ocreata). It warns that poisonous mushrooms
+      can look and taste like safe ones, can even look like mushrooms sold in grocery stores depending on their stage of growth, and stay poisonous after cooking, boiling, freezing or drying. Symptoms may
+      appear 6 to 24 hours after eating, early symptoms can pass within a day, and serious to fatal liver damage can still follow within 2 to 3 days. Its report of the outbreak from November 2025 to May
+      2026 counted 50 cases, 4 deaths and at least 4 liver transplants.
+    - America's Poison Control says the same in plainer words. There are many look-alikes, a few poisonous mushrooms cause no effects at first but damage the liver, and a liver transplant may be needed
+      to survive. The Woodland Trust's advice is to never eat a wild fungus unless you are absolutely certain of its identification, and to leave it alone if unsure.
+    - This page is not an eating guide and does not offer one. A foray teaches you to recognize fungi; it does not make anything safe to eat.
+    list:
+    - 'UK: the NHS lists certain plants and mushrooms among common causes of poisoning. Call 999 or go to A&E if you think someone may have swallowed something harmful; call NHS 111 if you are not sure.
+      Do not try to make them sick, do not give them food or drink, do not drive yourself to A&E, and take the substance with you if you can.'
+    - 'US: Poison Control says to call a poison center right away on 1-800-222-1222. California''s health department adds that you should seek medical care immediately and not wait for symptoms.'
+  - h: The rules on picking, UK against US
+    p:
+    - Picking rules depend on who owns the land, and the official pages are more specific than most foraging advice. A guided foray with a group that has permission sidesteps most of this.
+    table:
+      head:
+      - Question
+      - UK
+      - US
+      rows:
+      - - Do I need permission?
+        - The Woodland Trust says it is illegal to dig up or remove a plant, including fungi, without the landowner's or occupier's permission (Wildlife and Countryside Act 1981)
+        - Depends on the land; national forests and parks each publish their own rules
+      - - Picking for your own use
+        - Forestry England allows responsible picking for personal consumption by people confident of their identification; the Woodland Trust allows personal use only, and asks for no foraging at all on
+          some signed sites
+        - Mount Hood National Forest allows 1 gallon (about 3.8 liters) a day and 10 gallons a year without a permit; Mount Rainier National Park allows 1 gallon of edible fungi per person per day
+      - - Selling or commercial picking
+        - Not permitted on Forestry England or Woodland Trust land; report suspected commercial picking to police on 101
+        - Mount Hood needs a commercial permit, $1 (about 77p) a gallon or $4 (about £3) a gallon with matsutake, $20 (about £15) minimum; Mount Rainier bans commercial harvesting
+      - - Places where picking is banned
+        - Forestry England says it is illegal to pick protected fungi in SSSI areas (Sites of Special Scientific Interest), even for science
+        - Mount Hood bans picking in research areas, wilderness and developed recreation areas; Shenandoah bars collecting medicinal, woody shelf or any other inedible mushrooms, and protects plants under
+          36 CFR 2.1(c)
+      - - Protected species
+        - Some species are specially protected against picking under Schedule 8 of the Wildlife and Countryside Act
+        - Park and forest rules apply; check the superintendent's compendium for each national park
+    after: On the Theft Act point often quoted in Britain, the New Forest Association's 2018 summary of the law says the Theft Act 1968 makes taking wild fungi for commercial purposes illegal while allowing
+      purely personal foraging. The Woodland Trust also asks foragers to take only mushrooms with open caps, leave small "button" mushrooms, and take no more than they will use.
+  faq:
+  - q: How do I find a fungus foray near me?
+    a: In the UK, start with the British Mycological Society's list of local fungus groups; in the US, use NAMA's club directory; NAMA has more than 90 affiliated societies in the US, Canada and Mexico.
+      Some nature centers and botanic gardens, such as Mass Audubon and Brooklyn Botanic Garden, also run paid walks and classes in autumn.
+  - q: When is mushroom foraging season?
+    a: Autumn is the main season, and many groups also foray in spring; the Herts and Beds group and the Puget Sound society both run spring and autumn trips. The New York Mycological Society walks almost
+      every weekend of the year.
+  - q: How much does a mushroom foraging course cost?
+    a: As last listed, a one-day Field Studies Council course in Scotland was £120 (about $156) and a Quarry Bank course £65 (about $85); in the US, a Mass Audubon walk was $20 (about £15) and a year's
+      Puget Sound club membership $30 (about £23).
+  - q: Is it legal to pick wild mushrooms in the UK?
+    a: You need the landowner's permission; Forestry England and the Woodland Trust allow picking for personal use only on their land, and ban commercial picking. Some Woodland Trust sites ask for no foraging
+      at all, and Forestry England says picking protected fungi in its SSSI areas is illegal.
+  - q: Can you pick mushrooms in US national parks?
+    a: It depends on the park. Mount Rainier allows 1 gallon of edible fungi per person per day for personal use, while Shenandoah allows only small amounts of edible mushrooms under its compendium; check
+      each park's rules.
+  - q: What should I do if someone eats a wild mushroom?
+    a: Get help at once, before symptoms appear. In the UK call 999 or go to A&E if you think they may have swallowed something harmful, or call NHS 111 if you are not sure; in the US call Poison Control
+      on 1-800-222-1222.
+  sources:
+  - label: British Mycological Society, Fungus Groups
+    url: https://www.britmycolsoc.org.uk/field_mycology/recording-network/groups
+    checked: '2026-12-01'
+  - label: British Mycological Society, Field Events
+    url: https://www.britmycolsoc.org.uk/field_mycology/field-events
+    checked: '2026-12-01'
+  - label: British Mycological Society, Hertfordshire & Bedfordshire Fungi Group
+    url: https://britmycolsoc.org.uk/field_mycology/recording-network/groups/herts-beds
+    checked: '2026-12-01'
+  - label: North American Mycological Association, What Happens at a Mushroom Foray?
+    url: https://namyco.org/?p=163241
+    checked: '2026-12-01'
+  - label: North American Mycological Association, Why Joining a Mushroom Club Is One of the Best Ways to Learn Mycology
+    url: https://namyco.org/why-join-a-mushroom-club/
+    checked: '2026-12-01'
+  - label: NHS, Poisoning
+    url: https://www.nhs.uk/conditions/poisoning/
+    checked: '2026-12-01'
+  - label: 'Poison Control, Mushroom poisoning: Don''t invite "the death angel" to dinner'
+    url: https://www.poison.org/articles/wild-mushroom-warning
+    checked: '2026-12-01'
+  - label: California Department of Public Health, Poisonous Wild Mushrooms
+    url: https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx
+    checked: '2026-12-01'
+  - label: Forestry England, Your Forest Fungi Code
+    url: https://www.forestryengland.uk/your-forest-fungi-code
+    checked: '2026-12-01'
+  - label: Woodland Trust, Responsible foraging guidelines
+    url: https://woodlandtrust.org.uk/visiting-woods/things-to-do/foraging/foraging-guidelines
+    checked: '2026-12-01'
+  - label: New Forest Association, Fungi and the law (a summary)
+    url: https://newforestassociation.org/fungi-and-the-law-a-summary/
+    checked: '2026-12-01'
+  - label: USDA Forest Service, Mount Hood National Forest, Mushrooms
+    url: https://www.fs.usda.gov/r06/mthood/forest-products/mushrooms
+    checked: '2026-12-01'
+  - label: National Park Service, Mushroom Picking at Mount Rainier
+    url: https://www.nps.gov/mora/learn/nature/mushroom-picking.htm
+    checked: '2026-12-01'
+  - label: National Park Service, Shenandoah, Collecting Plants and Mushrooms
+    url: https://www.nps.gov/shen/learn/management/collecting-plants.htm
+    checked: '2026-12-01'
+  - label: Field Studies Council, Autumn Fungi, an introduction
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/autumn-fungi-introduction/
+    checked: '2026-12-01'
+  - label: National Trust, Quarry Bank, Autumn Fungi, an introduction
+    url: https://nationaltrust.org.uk/visit/cheshire-greater-manchester/quarry-bank/events/e1c43e52-06c0-4da9-884f-5b0b8f0f30d7
+    checked: '2026-12-01'
+  - label: Puget Sound Mycological Society, Membership
+    url: https://psms.org/membership-benefits.php
+    checked: '2026-12-01'
+  - label: New York Mycological Society, About
+    url: https://www.newyorkmyc.org/about/
+    checked: '2026-12-01'
+  - label: Mass Audubon, Morning Mushroom Hike
+    url: https://www.massaudubon.org/programs/pleasant-valley/102693-morning-mushroom-hike
+    checked: '2026-12-01'
+  - label: Brooklyn Botanic Garden, Foolproof Fungi
+    url: https://www.bbg.org/classes/foolproof_fungi
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Liz Frost, at Kingley Vale, West Sussex
+    line: Found a tiny tongue-shaped fungus in an ancient yew wood, asked the British Mycological Society's Facebook group for help, and DNA sequencing confirmed it as the first UK record of the blue-based
+      earthtongue.
+    title: 'A Rare Fungi Discovery at Kingley Vale National Nature Reserve: The First UK Sighting of the Blue-Based Earthtongue'
+    outlet: Natural England blog (GOV.UK)
+    url: https://naturalengland.blog.gov.uk/2026/03/26/a-rare-fungi-discovery-at-kingley-vale-national-nature-reserve-the-first-uk-sighting-of-the-blue-based-earthtongue
+    checked: '2026-12-01'
+  related:
+  - go-on-a-foraging-course
+  - learn-to-identify-lichens
+  - identify-twenty-trees
+  - city-nature-challenge
   kit:
   - name: Mushroom field guide
     why: for learning names; never eat a wild mushroom on the strength of a book
@@ -5284,6 +5473,9 @@
   - name: Flat basket
     why: carry finds without crushing them
     url: https://www.amazon.co.uk/s?k=foraging+basket
+  - name: Hand lens
+    why: for seeing gills, pores and other small identification features
+    url: https://www.amazon.co.uk/s?k=hand+lens+10x
 - id: take-up-beekeeping
   title: Take up beekeeping
   category: explore
@@ -11442,16 +11634,37 @@
   company: others
   regions:
   - uk
+  - us
   why: Guides are paid to know a place better than anyone and to tell its stories well. The Institute of Tourist Guiding sets the standard for the Blue and Green Badge qualifications.
   start:
-  - Read about the qualifications on the Institute of Tourist Guiding site.
+  - Read about the qualifications on the Institute of Tourist Guiding site; in Scotland, look at the Scottish Tourist Guides Association's courses.
   - Take a tour with a qualified guide and ask how they trained.
-  - Find the accredited course for your area and its next intake.
+  - Find the accredited course for your area and its next intake; in the US, check your own city's tour guide rules first.
   links:
   - label: Institute of Tourist Guiding
     url: https://www.itg.org.uk/
     region: uk
     checked: '2026-10-06'
+  - label: Institute of Tourist Guiding, our qualifications (Blue, Green and White Badge)
+    url: https://www.itg.org.uk/becoming-a-guide/our-qualifications
+    region: uk
+    checked: '2026-12-01'
+  - label: Scottish Tourist Guides Association, Blue Badge course
+    url: https://www.stga.co.uk/guide-courses-2/blue-badge-guide-course-2
+    region: uk
+    checked: '2026-12-01'
+  - label: NYC Department of Consumer and Worker Protection, Sightseeing Guide license
+    url: https://www.nyc.gov/site/dca/businesses/license-checklist-sightseeing-guide.page
+    region: us
+    checked: '2026-12-01'
+  - label: City of Charleston, tour guide certification
+    url: https://charleston-sc.gov/186/Tour-Guide-Certification
+    region: us
+    checked: '2026-12-01'
+  - label: Guides Association of New York City, membership application
+    url: https://ganyc.wildapricot.org/Membership-Application
+    region: us
+    checked: '2026-12-01'
   kit:
   - name: Local history book
     why: the stories you will tell on your tours
@@ -11462,6 +11675,166 @@
   - name: Compact umbrella
     why: tours go ahead in the rain
     url: https://www.amazon.co.uk/s?k=compact+umbrella
+  seo_title: 'How to become a tour guide: Blue Badge and US licenses'
+  description: Blue, Green and White Badge explained, real course fees and exams as listed, and city tour guide licenses in New York, DC, Charleston and St. Augustine.
+  detail:
+  - h: Blue, Green or White Badge, and what each lets you guide
+    p:
+    - In England, Northern Ireland and Jersey the Institute of Tourist Guiding regulates accredited guides and sets three qualifications. Courses are run by local guiding organizations or, for the White
+      Badge, generally by individual sites, so what you can take depends on where you live and when the next intake opens.
+    table:
+      head:
+      - Badge
+      - What it lets you guide
+      - Minimum training
+      - How it is assessed
+      rows:
+      - - Blue Badge
+        - A region or metropolitan area, on foot, at sites and by car, coach or train
+        - 600 hours of study, at least 360 of them contact hours; often part-time over 12 months
+        - Two written papers, a tour planning project and at least four practical guiding exams
+      - - Green Badge
+        - Sites and walking tours in a town, countryside or defined area
+        - 80 contact hours; often part-time over 5 to 6 months
+        - A written paper, a tour planning project and two practical guiding exams
+      - - White Badge
+        - One site (a museum, gallery, zoo or place of worship) or a fixed single-route tour such as a boat trip; paid or voluntary
+        - 28 contact hours plus private study; often 2 to 3 months
+        - A written paper and an on-site practical exam with an Institute Examiner
+    after: Scotland has its own Blue Badge, run by the Scottish Tourist Guides Association (STGA). You finish its course, then pass the STGA Final Accreditation Examination and join the association to receive
+      the badge.
+  - h: What real courses cost, side by side
+    table:
+      head:
+      - Course
+      - Length and format
+      - Fees (as last listed)
+      rows:
+      - - Yorkshire Blue Badge, 2027/28 intake
+        - 15 months part-time, January 2027 to March 2028; evening online lectures, Thursday practical days and 10 two-day study visits; 360 contact hours, 240 of them practical
+        - £5,650 (about $7,350) course fee; Institute exam fees extra, estimated at about £1,900 (about $2,470); £30 (about $39) interview fee
+      - - Scottish Blue Badge (STGA), 2027 to 2029
+        - 18 months; weekend sessions about twice a month, two residential weeks, and 1,200 to 1,600 hours of self-directed study
+        - Likely £7,800 to £8,200 (about $10,140 to $10,660); final exam fees likely around £660 (about $860)
+      - - Belfast Green Badge (Northern Ireland Tourist Guide Association), 2026/27
+        - September 2026 to April 2027; Tuesday evening classes and Saturday practical days; at least 90 contact hours
+        - £1,650 (about $2,150) plus £135 (about $175) Institute registration and four exam fees totaling £638 (about $830)
+    after: Both the Yorkshire and STGA fees are non-refundable once paid, and the Yorkshire prospectus adds that accommodation, travel and meals are not included. Yorkshire mentions bursaries for some applicants,
+      including speakers of additional languages.
+  - h: The honest hard parts
+    p:
+    - Getting a place is selective. Yorkshire shortlists applicants for interview, and the STGA limits its course to 36 places, chosen through an application, practical activities and an interview.
+    - The exams are many and separate. The Yorkshire Blue Badge has ten assessed elements, from a York walking tour and a York Minster tour to coach guiding and two full tour plans, and each retake carries
+      a fee, with up to three attempts. In Belfast every Green Badge exam has a 60% pass mark and all must be passed.
+    - The study load is real. Yorkshire asks candidates to plan for 10 hours of private study a week on top of classes and study visits.
+    - The income is freelance. The Yorkshire prospectus says most of its Blue Badge guides are self-employed, the work is often seasonal and can involve unsociable hours, and it says guides might charge,
+      in 2026/27, from £220 (about $286) for a half day or £350 (about $455) for a full day, with more for language specialists and driver guiding. This is general information, not financial advice.
+    - In Yorkshire, guiding in an additional language needs an extra language exam and fee, which you can take during or after the course; the STGA also charges extra to take its final exam in another language.
+  - h: How it works in the US, city by city
+    p:
+    - The US has no Blue Badge equivalent that we found. The rules are set by cities, and they differ a great deal, from a required license with an exam to a voluntary certificate.
+    table:
+      head:
+      - Place
+      - The rule
+      - Test
+      - Fees (as last listed)
+      rows:
+      - - England, Northern Ireland, Jersey
+        - Badges from the Institute of Tourist Guiding, which regulates accredited guides
+        - Written papers, a project and practical guiding exams
+        - Course fees plus exam fees, as in the table above
+      - - New York City
+        - A Sightseeing Guide license is needed "to guide or direct people to any place or point of public interest" (city page as checked 1 Dec 2026)
+        - 150 questions; at least 97 correct to pass
+        - $50 (about £38) exam, plus a license fee of up to $63 (about £48), depending on when you file; the license period is two years
+      - - Washington, DC
+        - Tour guide license from the Department of Licensing and Consumer Protection
+        - No exam details on the city page
+        - $150 (about £115) new; $85 (about £65) renewal
+      - - Charleston, South Carolina
+        - Voluntary certified tour guide; expires after three years
+        - 200 questions in two hours, 70% to pass, taken from the Tour Guide Training Manual
+        - $50 (about £38) exam, two attempts; manual $54 (about £42) plus tax
+      - - St. Augustine, Florida
+        - A business tax receipt for anyone who offers tours, renewed each year; 18 or over
+        - One-time exam on local history, points of interest and street names
+        - $12 (about £9) booklet and test; $8 (about £6) receipt plus $10 (about £8) fee
+    after: For training and contacts in the US, a local guides' association is the nearest thing to a guild. The Guides Association of New York City, founded in 1974, is affiliated with the National Federation
+      of Tourist Guide Associations and the World Federation of Tourist Guide Associations; new members apply, attend an interview held about once a month, and pay $180 (about £138) in first-year dues.
+  - h: The route in
+    list:
+    - Go on a tour first. A Blue Badge walk shows you what the finished skill looks like; see our page on taking one.
+    - Start at one site. A White Badge course at a museum or place of worship is the shortest accredited qualification, and the work can be paid or voluntary.
+    - Use a Green Badge as a step. Yorkshire Blue Badge students take a York Green Badge at the end of their first term, qualifying them to lead York walking tours and York Minster tours.
+    - 'In the US, read your city''s own page before paying for any course: in some cities you need a license to work at all, in others certification is optional.'
+  faq:
+  - q: How long does it take to become a Blue Badge guide?
+    a: The Institute of Tourist Guiding asks for at least 600 hours of study, often part-time over 12 months. As last listed, the Yorkshire course runs for 15 months and the Scottish course for 18 months.
+  - q: How much does Blue Badge training cost?
+    a: As last listed, the Yorkshire course costs £5,650 (about $7,350) plus Institute exam fees estimated at about £1,900 (about $2,470). The Scottish course is likely to cost £7,800 to £8,200 (about $10,140
+      to $10,660) plus final exam fees.
+  - q: What is the difference between a Blue, Green and White Badge guide?
+    a: A Blue Badge covers a whole region or city, including coach tours; a Green Badge covers sites and walking tours in a town or defined area; a White Badge covers one site or a single fixed route.
+  - q: Do you need a license to be a tour guide in the US?
+    a: It depends on the city. New York City requires a license, Washington, DC, licenses tour guides through its consumer protection department, St. Augustine requires a business tax receipt and an exam,
+      and Charleston's certification is voluntary.
+  - q: How much do tour guides earn in the UK?
+    a: Most Yorkshire Blue Badge guides are freelance, and the prospectus says guides might charge, in 2026/27, from £220 (about $286) for a half day and £350 (about $455) for a full day. The work is often
+      seasonal.
+  - q: Can I become a tour guide in another language?
+    a: Yes. On the Yorkshire Blue Badge course, an additional language needs an extra language exam and fee, taken during or after the course; the STGA charges an extra fee to take its final exam in another
+      language.
+  sources:
+  - label: Institute of Tourist Guiding, Our qualifications
+    url: https://www.itg.org.uk/becoming-a-guide/our-qualifications
+    checked: '2026-12-01'
+  - label: Institute of Tourist Guiding, Blue Badge
+    url: https://www.itg.org.uk/becoming-a-guide/our-qualifications/blue-badge
+    checked: '2026-12-01'
+  - label: Institute of Tourist Guiding, Green Badge
+    url: https://www.itg.org.uk/becoming-a-guide/our-qualifications/green-badge
+    checked: '2026-12-01'
+  - label: Institute of Tourist Guiding, White Badge
+    url: https://www.itg.org.uk/becoming-a-guide/our-qualifications/white-badge
+    checked: '2026-12-01'
+  - label: NYC Department of Consumer and Worker Protection, Sightseeing Guide license checklist
+    url: https://www.nyc.gov/site/dca/businesses/license-checklist-sightseeing-guide.page
+    checked: '2026-12-01'
+  - label: DC Department of Licensing and Consumer Protection, Tour guides
+    url: https://dlcp.dc.gov/tourguides
+    checked: '2026-12-01'
+  - label: City of Charleston, Tour guide information
+    url: https://charleston-sc.gov/186/Tour-Guide-Certification
+    checked: '2026-12-01'
+  - label: City of St. Augustine, Tour guide license
+    url: https://citystaug.com/474/Tour-Guide-License
+    checked: '2026-12-01'
+  - label: Yorkshire Blue Badge Tourist Guide Course, prospectus 2027/28
+    url: https://yorkshiresbestguides.co.uk/wp-content/uploads/2026/07/Yorkshire-Blue-Badge-Prospectus-4-1.pdf
+    checked: '2026-12-01'
+  - label: Scottish Tourist Guides Association, What is the Blue Badge course?
+    url: https://www.stga.co.uk/guide-courses-2/blue-badge-guide-course-2
+    checked: '2026-12-01'
+  - label: Northern Ireland Tourist Guide Association, Belfast Green Badge course information
+    url: https://nitga.co.uk/wp-content/uploads/2026/02/Belfast-Green-Badge-Course-Info.pdf
+    checked: '2026-12-01'
+  - label: Guides Association of New York City, Membership application
+    url: https://ganyc.wildapricot.org/Membership-Application
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Janet Robinson, from near London
+    line: Trained and worked as a State Registered Nurse before qualifying as a London Blue Badge Tourist Guide, and says the two jobs are not so different.
+    title: 'Because I''m A Londoner: From Nurse To Blue Badge Tourist Guide'
+    outlet: Guide London
+    url: https://www.guidelondon.org.uk/blog/around-london/from-nurse-to-blue-badge-tourist-guide
+    checked: '2026-12-01'
+  related:
+  - take-a-blue-badge-guided-walk
+  - guide-visitors-at-a-cathedral
+  - become-a-volunteer-city-greeter
+  - walk-the-blue-plaques
 - id: volunteer-national-trust
   title: Volunteer with the National Trust
   category: connect
@@ -13616,22 +13989,204 @@
   category: connect
   kind: experience
   effort: gentle
-  cost: free
+  cost: low
   time: afternoon
   setting: indoors
   company: others
   regions:
+  - uk
+  - us
   - anywhere
-  why: Rotary clubs are groups of local people who get practical things done, from fundraising to hands-on projects, in nearly every town in the world. Going once as a guest shows you whether it is your kind of room.
+  why: Rotary clubs are groups of local people who get practical things done, from fundraising to hands-on projects, in places from big cities to rural villages. Going once as a guest shows you whether
+    it is your kind of room.
   start:
-  - Find clubs near you on the Rotary site.
-  - Contact one and ask to come to a meeting as a guest.
-  - Ask what project they are working on and whether you could lend a hand.
+  - Find clubs near you with the Rotary GB&I club finder (UK) or Rotary International's join page (US and elsewhere), and note which meet at a time that suits you.
+  - Contact one and ask to come to a meeting as a guest; ask what the meal costs and whether guests pay.
+  - Ask what project they are working on and whether you could lend a hand before you think about joining.
   links:
-  - label: 'Rotary International: our clubs'
+  - label: 'Rotary International: join Rotary'
     url: https://www.rotary.org/en/get-involved/join
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-01'
+  - label: Rotary GB&I club finder (about 1,500 clubs in Great Britain and Ireland)
+    url: https://www.rotarygbi.org/club-finder/
+    region: uk
+    checked: '2026-12-01'
+  - label: Rotary GB&I e-clubs (meetings by video call)
+    url: https://rotarygbi.org/eclubs
+    region: uk
+    checked: '2026-12-01'
+  - label: Rotary Club of Washington, DC, membership process (an example of a US club's steps and fees)
+    url: https://rotaryclubdc.org/membership/membership-process/
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'How to join Rotary: meetings, membership cost, club types'
+  description: What a Rotary club meeting is really like, how invitation and membership work, real dues as clubs list them, and how Rotary compares with Lions and Probus.
+  detail:
+  - h: What a meeting is really like
+    p:
+    - Rotary International describes club meetings as the place where members strengthen their connections with friends and neighbors, discuss their community's needs and work out ways to meet them. Members
+      are asked to pay club dues, attend meetings and events, and put their professional skills to use.
+    - A real club shows the texture. The Rotary Club of Sleaford in Lincolnshire meets every Tuesday from 12:30pm to 2pm over a meal of a main course with tea or coffee. Meetings open with a grace or a
+      "Thought for the Day", include a loyal toast after the meal, and close with a toast to Rotary and world peace. Guests are welcome, the club pays for a first visit, and a volunteer looks after anyone
+      who approaches the club directly.
+    - A big-city club works differently. The Rotary Club of Washington, DC, meets every Wednesday from 12:30 to 1:30pm at the University Club, and guests' meals are charged at $42 (about £32). It also runs
+      a monthly early-evening orientation for prospective members.
+  - h: How membership works, and what it costs
+    p:
+    - 'Rotary International says plainly that clubs accept new members by invitation. Its online route runs in five steps: you say you want to join, you are matched with a club, the club contacts you, you
+      are invited to join, and you become a member. In practice you visit first. Sleaford asks applicants to attend a few meetings, then meet the President and Membership Chair; the application is circulated
+      to members for objections before induction. The Washington club asks for a letter from a sponsoring member, a letter explaining your interest, a headshot and a resume, which then go to its board.'
+    - 'Dues come in layers. Rotary International''s 2025 Council on Legislation raised the per capita dues every Rotary member pays to RI from $82 (about £63) for 2025-26 to $85.50 (about £66) for 2026-27,
+      with a further $3.75 (about £3) increase planned in each of the following two years. Districts add their own dues, and each club sets its own on top, plus the cost of meals. In the UK, Rotary GB&I
+      also offers direct membership: you join Rotary as an organization rather than one club, connect through an online forum and can work on projects with any club near you.'
+    table:
+      head:
+      - Example
+      - What is charged (as last listed)
+      - Notes
+      rows:
+      - - Rotary International per capita dues (worldwide)
+        - $85.50 (about £66) per member for 2026-27
+        - Billed to clubs per half-year ($42.75, about £33, per member, as District 7390 lists)
+      - - Rotary District 7390 (Pennsylvania, US)
+        - RI dues $85.50 (about £66), district dues $68 (about £52), US insurance $11.24 (about £9) and $1.27 (about £1), Council on Legislation $1 (about 77p)
+        - Club dues are set by each club and come on top
+      - - Rotary Club of Sleaford (UK)
+        - £120 (about $156) a year, plus £13 (about $17) a meal
+        - First visit paid by the club; members charged for a meal if they miss the apology deadline
+      - - Rotary Club of Washington, DC (US)
+        - $250 (about £192) application fee; $265 (about £204) a quarter club dues; $126 (about £97) a quarter for three prepaid meals, then $42 (about £32) a meal
+        - Lower rates for under-35s and family members; guests $42 (about £32) a meal
+    after: The gap between these clubs is the point. Ask any club you visit for its full yearly cost, including meals, before you agree to be proposed.
+  - h: The different kinds of club
+    p:
+    - Not every club meets over lunch each week. Rotary GB&I's e-clubs hold their meetings by video call and still take on hands-on projects and volunteering; its e-club page lists passport clubs in London,
+      North Wales and Northwest England, and Mercia and Marches. Rotary International notes that some clubs hold all or part of their meetings online, which can suit people with busy schedules, limited
+      mobility or no local club.
+    - Rotary International also encourages clubs to change meeting schedules and ease attendance rules, reminding them that members are volunteers, and lets clubs offer corporate memberships with their
+      own dues and attendance terms.
+    list:
+    - 'E-club: a Rotary club that meets mainly online (Rotary District 7080''s definition).'
+    - 'Satellite club: sponsored by a traditional club but with its own meetings, projects, bylaws and board.'
+    - 'Cause-based club: members who share a passion for one cause and focus their service on it.'
+    - 'Passport club: members can attend other Rotary clubs'' meetings, with a set number of meetings in their own club each year.'
+    - 'Corporate club: members who tend to work for the same employer.'
+    - 'Rotaract: Rotary International''s clubs for young professionals aged at least 18; Interact is for ages 12 to 18.'
+  - h: Rotary against the other service clubs
+    p:
+    - Rotary is one of several clubs that mix friendship with community service, and they differ more than the names suggest. Each column below comes from the organization's own pages.
+    table:
+      head:
+      - Club
+      - What it is for
+      - Meeting pattern
+      - How to join
+      rows:
+      - - Rotary
+        - Local and international service projects; members discuss community needs and meet them
+        - Set by each club; Sleaford and Washington, DC, meet weekly over lunch; e-clubs meet by video call
+        - By invitation, after visiting; use the club finder or Rotary's join form
+      - - Lions Clubs International
+        - Eight global causes including vision, hunger, diabetes, environment and disaster relief, plus local service; more than 1.4 million members
+        - Set by each club; ask
+        - Start from the Join page on the Lions Clubs International site
+      - - Kiwanis International
+        - Volunteering focused on children and young people
+        - Set by each club; ask
+        - Find a club near you on Kiwanis's join page
+      - - Probus (UK)
+        - Regular chances for retired people to meet others in similar circumstances; no service obligations
+        - Usually fortnightly, coffee mornings alternating with lunch or evening meetings, often with a speaker
+        - Contact a local club; the Probus Information Centre's records do not cover every club
+      - - Round Table and 41 Club (UK)
+        - Friendship plus community service; 41 Club supports Round Table
+        - 41 Club mostly monthly
+        - Round Table is for men 18 to 45; 41 Club is for past Round Tablers over 40, or by invitation from 45
+    after: For the separate step-by-step pages, see joining a Lions club and joining a Probus club on this list.
+  faq:
+  - q: How do I join a Rotary club?
+    a: Clubs accept new members by invitation, so the usual route is to find a club, visit as a guest a few times and then be proposed. Rotary International's join form can also match you with a club that
+      contacts you.
+  - q: How much does it cost to be in Rotary?
+    a: It varies by club. Every Rotary member pays Rotary International $85.50 (about £66) for 2026-27, districts add their own dues, and clubs add theirs and meals; Sleaford lists £120 (about $156) a year
+      plus £13 (about $17) a meal.
+  - q: Can I go to a Rotary meeting without being a member?
+    a: Yes, clubs welcome guests. Some pay for your first visit, as Sleaford does; others, like the Washington, DC, club, charge $42 (about £32) for a guest's meal.
+  - q: Is there an online Rotary club?
+    a: Yes. Rotary e-clubs meet by video call and still run projects, and Rotary GB&I lists e-clubs and passport clubs you can ask to join.
+  - q: What is the difference between Rotary and Probus?
+    a: Rotary is a service club that asks members to give time to projects. Probus clubs exist for retired people to meet socially, usually fortnightly with a speaker, without the obligations of a service
+      club.
+  sources:
+  - label: Rotary International, Join
+    url: https://www.rotary.org/en/get-involved/join
+    checked: '2026-12-01'
+  - label: Rotary International, Membership
+    url: https://rotary.org/en/about-rotary/membership
+    checked: '2026-12-01'
+  - label: Rotary International, Rotary clubs
+    url: https://www.rotary.org/en/get-involved/rotary-clubs
+    checked: '2026-12-01'
+  - label: Rotary International, 2025 Council approves dues increase, smaller club charters
+    url: https://www.rotary.org/en/2025-council-approves-dues-increase-smaller-club-charters
+    checked: '2026-12-01'
+  - label: Rotary International, club flexibility
+    url: https://my-cms.rotary.org/en/club-flexibility?embed=true
+    checked: '2026-12-01'
+  - label: Rotary GB&I, club finder
+    url: https://www.rotarygbi.org/club-finder/
+    checked: '2026-12-01'
+  - label: Rotary GB&I, e-clubs
+    url: https://rotarygbi.org/eclubs
+    checked: '2026-12-01'
+  - label: Rotary GB&I, direct membership
+    url: https://www.rotarygbi.org/direct-membership/
+    checked: '2026-12-01'
+  - label: Rotary District 7080, membership models
+    url: https://rotary7080.org/page/membership-models/
+    checked: '2026-12-01'
+  - label: Rotary District 7390, Rotary dues
+    url: https://rotary7390.org/page/rotary-dues
+    checked: '2026-12-01'
+  - label: The Rotary Club of Sleaford, information for new members
+    url: https://www.sleafordrotary.co.uk/information-for-new-members
+    checked: '2026-12-01'
+  - label: Rotary Club of Washington, DC, membership process
+    url: https://rotaryclubdc.org/membership/membership-process/
+    checked: '2026-12-01'
+  - label: Lions Clubs International, Join
+    url: https://www.lionsclubs.org/en/join
+    checked: '2026-12-01'
+  - label: Kiwanis International, Join us
+    url: https://www.kiwanis.org/join-us/
+    checked: '2026-12-01'
+  - label: Banbury Probus (Compton) Club, Probus UK, what is it all about
+    url: https://sites.google.com/view/banburyprobuscomptonclub/history/probus-u-k-what-is-it-all-about
+    checked: '2026-12-01'
+  - label: 41 Club, Who are 41 Club?
+    url: https://41club.org/who-are-we
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Dr Chidrawar Mukunda, from Walsall
+    line: Has led Rotary Global Grant projects worth $250,000 since joining Walsall Rotary Club in 2015, from children's heart surgery to an eye clinic in a Mumbai slum.
+    title: Surgeon giving back with Rotary
+    outlet: Rotary GB&I magazine
+    url: https://magazine.rotarygbi.org/surgeon-giving-back-with-rotary
+    checked: '2026-12-01'
+  related:
+  - join-a-lions-club
+  - join-a-probus-club
+  - join-u3a-or-olli
+  - toastmasters-first-speech
+  kit:
+  - name: Name badge holder
+    why: for wearing a name at your first meetings while people learn who you are
+    url: https://www.amazon.co.uk/s?k=name+badge+holder
+  - name: Pocket notebook
+    why: for noting names, projects and dates at the meeting
+    url: https://www.amazon.co.uk/s?k=pocket+notebook
 - id: join-the-wi
   title: Go along to a Women's Institute meeting
   category: connect
@@ -29315,7 +29870,9 @@
   company: others
   regions:
   - uk
-  why: Citizens Advice is the charity people turn to when a problem with money, housing or work has become too tangled to sort out alone. Its volunteers help people in their own community get the advice and support they need.
+  - us
+  why: Citizens Advice is the charity people turn to when a problem with money, housing or work has become too tangled to sort out alone. Its volunteers help people in their own community get the advice
+    and support they need.
   start:
   - Read the Citizens Advice "Volunteer with us" page and the linked guide on deciding whether it is right for you.
   - Use the volunteering opportunities search on that page to see current openings.
@@ -29325,6 +29882,183 @@
     url: https://www.citizensadvice.org.uk/about-us/browse/volunteer-with-us/
     region: uk
     checked: '2026-10-08'
+  - label: Citizens Advice, volunteer roles at local Citizens Advice
+    url: https://www.citizensadvice.org.uk/about-us/support-us/volunteering/about-volunteering-with-citizens-advice/volunteer_roles/
+    region: uk
+    checked: '2026-12-01'
+  - label: Citizens Advice Scotland, volunteer with your local bureau
+    url: https://www.cas.org.uk/volunteer
+    region: uk
+    checked: '2026-12-01'
+  - label: SHIP, volunteer as a Medicare counselor (find your state program)
+    url: https://www.shiphelp.org/volunteers
+    region: us
+    checked: '2026-12-01'
+  - label: AARP Foundation Tax-Aide, become a volunteer
+    url: https://www.aarp.org/aarp-foundation/get-involved/tax-aide/
+    region: us
+    checked: '2026-12-01'
+  - label: Legal Hand, volunteer (New York and North Carolina)
+    url: https://www.legalhand.org/get-involved
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Citizens Advice volunteer: roles, training and hours'
+  description: The real Citizens Advice volunteer roles, how long adviser training takes, hours and checks, and the closest US equivalents (SHIP, Tax-Aide) side by side.
+  detail:
+  - h: The roles, and what each asks of you
+    p:
+    - Every local Citizens Advice is an independent charity, so the exact roles vary from office to office. The national charity groups them into four areas, and says no previous experience or knowledge
+      is needed for any of them.
+    table:
+      head:
+      - Role
+      - What you do
+      - Time
+      - How soon you start
+      rows:
+      - - Information and advice
+        - Give information and advice to clients in person, on the phone or online; advisers have a supervisor
+        - At least 4 hours a week, usually Monday to Friday; more for some roles
+        - Information roles may take a few weeks; advice roles take longer
+      - - Admin, customer service and supporting volunteers
+        - Admin, customer service or supporting other volunteers
+        - At least 4 hours a week, usually 9am to 5pm
+        - Often quickly
+      - - Fundraising, media, research and campaigns
+        - Fundraising, media work, research and campaigning
+        - Often flexible hours
+        - Often quickly
+      - - Trustee
+        - Sit on the local board that leads the charity and makes sure the service meets local needs
+        - Around 8 hours a month on average; boards usually meet in the evenings
+        - Not stated; no specific experience or qualifications needed
+    after: Some offices run evening or weekend sessions and some roles are remote. Reasonable expenses such as travel are repaid under each office's own policy. If you were thinking of the court-based Witness
+      Service, Citizens Advice now says it is run by the charity Victim Support.
+  - h: What adviser training and the work are really like
+    p:
+    - The adviser role is the one with the most training, and local offices are more specific than the national pages. Citizens Advice Camden's trainee adviser listing (now expired) described 12 to 14 weeks
+      of group training, one or two sessions a week, followed by a gradual move to supervised client interviews, and asked for at least two days a week for 12 months. Citizens Advice Hull and East Riding
+      ideally asks for 8 hours a week over one or two days for at least 12 months, and says it can be flexible.
+    - The work itself is detailed casework. Hull and East Riding's volunteer advisers talk to clients by phone, face to face or online, work out what the problem is, explain the options and help the client
+      act, which can mean drafting letters, making calls, referring them elsewhere and writing a case summary. Camden's advisers also do calculations and negotiate for clients. Where the same unfair problem
+      keeps coming up, volunteers may write to elected officials about it.
+    - You are not left alone with it. Hull and East Riding says one of its team is always on hand in person, by phone or by video link.
+  - h: Checks and rules before you apply
+    list:
+    - 'Age: you must be 16 or older for roles that involve giving advice to clients.'
+    - 'Criminal record: it does not automatically bar you, except for sexual offences against vulnerable adults or children. You will be asked about unspent convictions, and a small number of roles may
+      ask about spent ones. The national pages we read did not mention a DBS check (the UK criminal record check), so ask your local office.'
+    - 'Benefits: you can volunteer while claiming benefits, as long as you keep to the conditions of the benefits you get.'
+  - h: Scotland and Northern Ireland
+    p:
+    - In Scotland the network is Citizens Advice Scotland and its local Citizens Advice Bureaux. Volunteers can be advisers or administrators, or work on social policy, fundraising, IT, communications and
+      social media, and the average time given is six hours a week. You apply to your local bureau. One of its stories is of Fiona, who began volunteering at Caithness Citizens Advice Bureau after a bereavement
+      and was offered paid work as a Welfare Rights Officer a year later.
+    - In Northern Ireland the citizens' advice organization is now Advice Space. Advice NI, a separate advice network, has also advertised volunteer administrator roles with its member organizations in
+      Belfast and Enniskillen, with training and expenses repaid.
+  - h: The US equivalents, side by side
+    p:
+    - We did not find one US charity that helps with money, housing, work and benefits under one roof the way Citizens Advice does. These programs each cover part of it, and their volunteer roles are the
+      closest match.
+    table:
+      head:
+      - Role
+      - What you do
+      - Training (as listed)
+      - Time
+      rows:
+      - - Citizens Advice volunteer adviser (England and Wales)
+        - Casework on money, housing, work and benefits
+        - Camden listed 12 to 14 weeks of group training, then supervised interviews
+        - At least 4 hours a week; some offices ask for 8 or more, for 12 months
+      - - SHIP Medicare counselor (Indiana's program shown)
+        - One-to-one Medicare counseling on site, by video or phone; talks; office support
+        - 24 to 30 hours of initial training, then two half-day sessions a year
+        - At least one year, completing at least 9 client contact forms a month
+      - - AARP Foundation Tax-Aide volunteer
+        - Prepare tax returns to IRS standards, greet clients, run technology or interpret
+        - All training provided
+        - 1 to 3 days a week, February to mid-April
+      - - Legal Hand volunteer (New York and North Carolina)
+        - Free legal information, help and referrals on housing, family, immigration and benefits
+        - Interviewing, subject basics and what non-lawyers can and cannot do
+        - One 3-hour remote shift a week for six months
+    after: SHIP (State Health Insurance Assistance Program) says volunteers need no prior experience in health insurance. You find your local SHIP by state or territory, and the details above are Indiana's,
+      so training and hours may differ where you live. None of these US pages mentioned background checks, so ask when you apply. For free tax help through the IRS's VITA program as well as Tax-Aide, see
+      our page on volunteering as a tax preparer.
+  faq:
+  - q: How long is Citizens Advice volunteer training?
+    a: It depends on the role. Citizens Advice says information roles may take a few weeks before you help clients and advice roles take longer; Citizens Advice Camden described 12 to 14 weeks of group
+      training before supervised client work.
+  - q: How many hours do Citizens Advice volunteers do?
+    a: Most give at least 4 hours a week, usually Monday to Friday, and some advice roles ask for 8 hours or two days a week for 12 months. Trustees average about 8 hours a month.
+  - q: Do you need a DBS check to volunteer for Citizens Advice?
+    a: The national pages do not mention one. They say a criminal record does not automatically bar you, except for sexual offences against vulnerable adults or children, and that you will be asked about
+      unspent convictions.
+  - q: Can I volunteer for Citizens Advice from home?
+    a: Some roles are remote, and advice is given by phone and online as well as face to face. Ask your local office which of its roles can be done from home.
+  - q: Is there a Citizens Advice in the US?
+    a: Not as one service. The nearest volunteer roles we found are SHIP Medicare counselors, AARP Foundation Tax-Aide tax volunteers, and legal help programs such as Legal Hand.
+  - q: Can I volunteer with Citizens Advice while claiming benefits?
+    a: Yes, as long as you keep to the conditions of the benefits you get.
+  sources:
+  - label: Citizens Advice, Volunteer roles at local Citizens Advice
+    url: https://www.citizensadvice.org.uk/about-us/support-us/volunteering/about-volunteering-with-citizens-advice/volunteer_roles/
+    checked: '2026-12-01'
+  - label: Citizens Advice, Volunteering FAQs
+    url: https://www.citizensadvice.org.uk/about-us/support-us/volunteering/about-volunteering-with-citizens-advice/volunteering_faqs/
+    checked: '2026-12-01'
+  - label: Citizens Advice, Witness Service volunteering FAQs
+    url: https://citizensadvice.org.uk/about-us/information/witness-service-volunteering-faqs
+    checked: '2026-12-01'
+  - label: Citizens Advice Hull and East Riding, Volunteer Adviser, local offices and hubs
+    url: https://app.betterimpact.com/PublicOrganization/5ad83054-a6df-4185-a58d-2d3e30e00012/Gvi/252a7566-6df7-49f3-9b14-c74eaf4bf962/1
+    checked: '2026-12-01'
+  - label: City St George's volunteering, Trainee adviser, Citizens Advice Camden (expired listing)
+    url: https://volunteering.city.ac.uk/node/8734
+    checked: '2026-12-01'
+  - label: Citizens Advice Scotland, Volunteer
+    url: https://www.cas.org.uk/volunteer
+    checked: '2026-12-01'
+  - label: Points of Light, 2266. Margaret Marshall
+    url: https://www.pointsoflight.gov.uk/advice-space/
+    checked: '2026-12-01'
+  - label: CommunityNI, Volunteering @AdviceNI
+    url: https://www.communityni.org/news/volunteer-independent-advice-network
+    checked: '2026-12-01'
+  - label: SHIP, Volunteers
+    url: https://www.shiphelp.org/volunteers
+    checked: '2026-12-01'
+  - label: Indiana SHIP, Become a SHIP volunteer
+    url: https://www.in.gov/ship/become-a-ship-volunteer/
+    checked: '2026-12-01'
+  - label: AARP Foundation, Become a volunteer with AARP Foundation Tax-Aide
+    url: https://www.aarp.org/aarp-foundation/get-involved/tax-aide/
+    checked: '2026-12-01'
+  - label: Legal Hand, Get involved
+    url: https://www.legalhand.org/get-involved
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Margaret Marshall, from Belfast
+    line: Has given free, confidential advice with Advice Space for more than 30 years, helping more than 3,500 people with benefits, social security and disability support, having started with Citizens
+      Advice in the early 1990s.
+    title: 2266. Margaret Marshall
+    outlet: Points of Light
+    url: https://www.pointsoflight.gov.uk/advice-space/
+    checked: '2026-12-01'
+  related:
+  - volunteer-as-a-tax-preparer
+  - run-a-benefits-check
+  - become-charity-trustee
+  - volunteer-with-the-witness-service
+  kit:
+  - name: Headset with microphone
+    why: for advice sessions given by phone or video
+    url: https://www.amazon.co.uk/s?k=headset+with+microphone
+  - name: A4 notebook
+    why: for notes during training sessions
+    url: https://www.amazon.co.uk/s?k=a4+notebook
 - id: volunteer-with-the-rnli
   title: Volunteer with the RNLI
   category: connect
@@ -136433,6 +137167,13 @@
     outlet: NPR (via WUSF)
     url: https://www.wusf.org/2026-03-27/jigsaw-puzzling-is-a-growing-competitive-activity-with-a-national-tournament
     checked: '2026-11-26'
+  - kind: read
+    person: Vicki Richardson, from Georgetown, Ontario
+    line: Went back to jigsaws after retiring in 2023, joined the Canadian Jigsaw Puzzle Association and won her category at the 2025 World Jigsaw Puzzle Championship in Valladolid.
+    title: GTA woman wins World Jigsaw Puzzle Championship in her category
+    outlet: CBC News
+    url: https://www.cbc.ca/lite/story/1.7649711
+    checked: '2026-12-01'
   kit:
   - name: 500-piece jigsaw puzzle
     why: the standard size for solo competitions, for timed practice at home
@@ -174694,3 +175435,1535 @@
   - hike-to-the-lake-agnes-teahouse
   - walk-on-a-glacier-with-a-guide
   - hike-the-highline-trail-in-glacier
+- id: become-a-driving-instructor
+  title: Become a driving instructor
+  category: earn
+  kind: project
+  effort: demanding
+  cost: high
+  time: year
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Teaching someone to drive is paid, one-to-one work where you can see the progress lesson by lesson. In Great Britain you qualify by passing three DVSA tests within two years of the first; in the
+    US, each state licenses instructors its own way, often through a driving school that employs you.
+  start:
+  - In Great Britain, start with the Safe Driving for Life suitability assessment linked from GOV.UK, then get a new DBS check (the UK criminal record check) and apply to DVSA.
+  - In the US, look up your state's licensing body for driving school instructors (the DMV in California, TDLR in Texas) and read its requirements before you approach a school.
+  - Find a trainer or school to prepare you. GOV.UK tells you to get a registered trainer for the three qualifying tests; California's license is tied to the driving school that employs you.
+  links:
+  - label: 'GOV.UK: become a car driving instructor, step by step'
+    url: https://www.gov.uk/become-car-driving-instructor
+    region: uk
+    checked: '2026-12-01'
+  - label: 'GOV.UK: approved driving instructor (ADI) fees'
+    url: https://www.gov.uk/approved-driving-instructor-adi-fees
+    region: uk
+    checked: '2026-12-01'
+  - label: 'California DMV: driving school instructor license'
+    url: https://www.dmv.ca.gov/portal/driving-school-instructor-license
+    region: us
+    checked: '2026-12-01'
+  - label: 'Texas TDLR: apply for a driver education instructor license'
+    url: https://www.tdlr.texas.gov/driver/education/instructors/apply.htm
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'How to become a driving instructor: UK ADI and US rules'
+  description: How to become a driving instructor, from the UK's three ADI tests, trainee licence and fees to US state licenses in California and Texas, compared.
+  detail:
+  - h: The route in
+    p:
+    - 'In Great Britain, DVSA (the Driver and Vehicle Standards Agency) runs the approved driving instructor (ADI) register. GOV.UK sets out the steps: get a new DBS check even if you already have one,
+      agree to the responsibilities in the ADI register guide, apply, find a registered trainer, then pass three tests. Part 1 is a theory test, Part 2 tests your own driving, and Part 3 tests your instructional
+      ability. Once you pass Part 1, you have 2 years to pass the other two or you start again. Northern Ireland has a separate process.'
+    - After Part 2 you can apply for a 6-month trainee licence, which lets you be paid for lessons while you get teaching experience. When it runs out you must stop being paid; GOV.UK says a second licence
+      is unlikely if you only want more time to pass Part 3. After passing all three tests you must register within 12 months, then face at least one standards check every 4 years, with registration and
+      a new DBS check renewed every 4 years.
+    - In the US there is no national instructor license. California's DMV asks driving school instructors to be at least 21, hold a valid California driver's license, show high school graduation or equivalent,
+      submit Live Scan fingerprints and a physician's health report, and pass a written exam covering traffic laws, first aid and teaching methods; fail it three times and you reapply. You need the license
+      number of the school employing you. Texas asks for a Texas driver's license held for at least three years in good standing, with no suspension or revocation in that time, plus a fingerprint background
+      check, and the license lasts one year.
+  - h: UK and US routes compared
+    table:
+      head:
+      - Route
+      - What you need
+      - Fees (as last listed)
+      rows:
+      - - Great Britain, DVSA ADI
+        - DBS check; Parts 1, 2 and 3 within 2 years of passing Part 1; register within 12 months
+        - Part 1 £81 (about $105); Part 2 £111 (about $144); Part 3 £111 (about $144); first ADI certificate £300 (about $390)
+      - - Great Britain, trainee licence (optional)
+        - Pass Part 2 first; lasts 6 months
+        - £140 (about $182)
+      - - California DMV
+        - Age 21; California license; high school or equivalent; fingerprints; health report; written exam; employing school
+        - $30 application, $1 family support program, $30 license fee (about £47 in all)
+      - - Texas TDLR
+        - Texas license held 3 years in good standing; fingerprint background check; renew yearly
+        - $50 application (about £38)
+    after: The DVSA fees alone for the British route come to £743 (about $966) with a trainee licence, before any training course. In California, renewal applicants can complete an approved 18-hour continuing
+      education program in place of the exam. This page is general information, not career advice.
+  faq:
+  - q: How much does it cost to become a driving instructor in the UK?
+    a: DVSA lists £81 for Part 1, £111 each for Parts 2 and 3, £140 for a trainee licence and £300 for the first ADI certificate. Training from a registered trainer is extra.
+  - q: How long do you have to pass the ADI tests?
+    a: Once you pass the Part 1 theory test, you must pass Parts 2 and 3 within 2 years or start the whole process again. You then have 12 months to register.
+  - q: Can I get paid as a trainee driving instructor?
+    a: Yes, with a trainee licence, which you can apply for after passing Part 2. It lasts 6 months, and you must stop being paid for lessons when it runs out.
+  - q: What do you need to be a driving instructor in California?
+    a: The California DMV asks for proof you are at least 21, a valid California driver's license, high school graduation or equivalent, fingerprints, a health report, a written exam and an employing driving
+      school.
+  sources:
+  - label: GOV.UK, Become a car driving instructor, step by step
+    url: https://www.gov.uk/become-car-driving-instructor
+    checked: '2026-12-01'
+  - label: GOV.UK, Check if you can become a driving instructor
+    url: https://www.gov.uk/become-a-driving-instructor
+    checked: '2026-12-01'
+  - label: GOV.UK, Approved driving instructor (ADI) fees
+    url: https://www.gov.uk/approved-driving-instructor-adi-fees
+    checked: '2026-12-01'
+  - label: GOV.UK, Get a trainee driving instructor licence, when your trainee licence runs out
+    url: https://www.gov.uk/trainee-driving-instructor-licence-the-rules/when-your-trainee-licence-runs-out
+    checked: '2026-12-01'
+  - label: GOV.UK, Apply to become a driving instructor
+    url: https://www.gov.uk/apply-to-become-a-driving-instructor
+    checked: '2026-12-01'
+  - label: California DMV, Driving school instructor license
+    url: https://www.dmv.ca.gov/portal/driving-school-instructor-license
+    checked: '2026-12-01'
+  - label: Texas Department of Licensing and Regulation, Apply for a driver education instructor license
+    url: https://www.tdlr.texas.gov/driver/education/instructors/apply.htm
+    checked: '2026-12-01'
+  kit:
+  - name: Magnetic L plates
+    why: for marking the car when you take a learner out
+    url: https://www.amazon.co.uk/s?k=magnetic+l+plates
+  - name: ADI Part 1 theory test book
+    why: revision for the instructor theory test
+    url: https://www.amazon.co.uk/s?k=ADI+part+1+theory+test
+  related:
+  - take-an-advanced-driving-course
+  - become-a-private-tutor
+  - volunteer-as-a-community-driver
+  - become-an-exam-invigilator
+- id: become-a-lifeguard
+  title: Qualify as a pool lifeguard
+  category: earn
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: A lifeguard course tests your swimming hard and ends with a two-year certificate that, in the American Red Cross version, includes CPR/AED for professional rescuers and first aid. Some pools waive
+    or refund the fee if you then work for them.
+  start:
+  - Practice the entry swim test first; in the UK that includes 50 meters in under 60 seconds, in the US 150 yards plus a timed retrieval of a 10-pound object from 7 to 10 feet.
+  - Find a course at a leisure center, university pool, city aquatics program or YMCA, and ask whether fees are waived or refunded if you work there.
+  - Block out the time; the UK NPLQ runs at least 42 hours, typically over five full days, and the American Red Cross course about 28 hours including online work.
+  links:
+  - label: 'Leeds Beckett University: National Pool Lifeguard Qualification'
+    url: https://www.leedsbeckett.ac.uk/beckett-sport/coaching-and-development/pool-lifeguard/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Richmond Council: National Pool Lifeguard Qualification'
+    url: https://richmond.gov.uk/services/sports/training_and_qualification_courses/national_pool_lifeguard_qualification
+    region: uk
+    checked: '2026-12-01'
+  - label: 'American Red Cross: lifeguard preparation and prerequisites'
+    url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+    region: us
+    checked: '2026-12-01'
+  - label: 'YMCA of San Francisco: become a certified YMCA lifeguard'
+    url: https://ymcasf.org/lifeguarding
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'How to become a lifeguard: NPLQ and Red Cross courses'
+  description: How to qualify as a pool lifeguard in the UK (NPLQ) or US (Red Cross, YMCA), with the swim tests, course hours, costs and how long the certificate lasts.
+  detail:
+  - h: The swim test and the course
+    p:
+    - Both sides of the Atlantic test your swimming before the course starts. Leeds Beckett University's NPLQ asks you to jump or dive into deep water, swim 50 meters in under 60 seconds, swim 100 meters
+      on front and back, tread water for 30 seconds, surface dive to the bottom and climb out without steps; places are confirmed only after the swim test.
+    - The American Red Cross test is a 150-yard swim (front crawl or breaststroke), 2 minutes treading water using only the legs, then 50 yards more, plus a timed event within 1 minute 40 seconds that includes
+      a surface dive of 7 to 10 feet (about 2 to 3 meters) for a 10-pound object. Its blended course is about 6 hours online and 21 hours 30 minutes in person.
+    - The UK NPLQ and the Red Cross certificate both last two years. The minimum age is 16 for the NPLQ (Richmond Council) and 15 for the Red Cross course; none of the pages opened sets an upper age limit.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Leeds Beckett University (UK)
+        - RLSS UK NPLQ, at least 42 hours, typically five full days
+        - £315 (about $410); £295 (about $384) for students and staff
+      - - Richmond Council, London (UK)
+        - NPLQ, physical training and classroom work, then a water practical test
+        - £300 (about $390)
+      - - Sioux Falls Parks and Recreation (US)
+        - Red Cross Lifeguard Training, about 28 hours
+        - $185 (about £142); free if you commit to working for the city's pools
+      - - YMCA of San Francisco (US)
+        - YMCA lifeguard course, about 8.5 hours of online pre-course work, swim test first
+        - $180 (about £138), reimbursed in full after 3 months' work at the Y in good standing
+  faq:
+  - q: How long does it take to become a lifeguard?
+    a: The UK NPLQ is a minimum of 42 hours, typically over five full days at Leeds Beckett. The American Red Cross blended course is about 6 hours online and 21 hours 30 minutes in person.
+  - q: What swim test do you need to pass to be a lifeguard?
+    a: For the NPLQ, swim 50 meters in under 60 seconds, 100 meters on front and back, tread water and surface dive. For the Red Cross, swim 150 yards, tread water for 2 minutes, swim 50 yards more, then
+      in a separate timed event retrieve a 10-pound object within 1 minute 40 seconds.
+  - q: How long does a lifeguard qualification last?
+    a: Two years for both the NPLQ and the American Red Cross Lifeguarding certificate.
+  - q: Is there an age limit to be a lifeguard?
+    a: There is a minimum age (16 for the NPLQ, 15 for the Red Cross course). None of the course pages we opened sets an upper age limit.
+  sources:
+  - label: Leeds Beckett University, National Pool Lifeguard Qualification
+    url: https://www.leedsbeckett.ac.uk/beckett-sport/coaching-and-development/pool-lifeguard/
+    checked: '2026-12-01'
+  - label: Richmond Council, National Pool Lifeguard Qualification
+    url: https://richmond.gov.uk/services/sports/training_and_qualification_courses/national_pool_lifeguard_qualification
+    checked: '2026-12-01'
+  - label: American Red Cross, Lifeguard preparation
+    url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+    checked: '2026-12-01'
+  - label: Sioux Falls Parks and Recreation, Lifeguard certifications
+    url: https://www.siouxfalls.gov/activities-recreation/aquatics/swim-lessons/lifeguard-certifications
+    checked: '2026-12-01'
+  - label: YMCA of San Francisco, Become a Certified YMCA Lifeguard
+    url: https://ymcasf.org/lifeguarding
+    checked: '2026-12-01'
+  - label: Royal Life Saving Society UK, Be a Lifesaver - Petra
+    url: https://www.rlss.org.uk/be-a-lifesaver-petra
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Petra, a researcher at the University of Leeds
+    line: Took up front crawl in her early 50s, qualified as an NPLQ pool lifeguard in 2018 while working full time in cardiology research, and began volunteer shifts at a community-run outdoor pool.
+    title: Be a Lifesaver - Petra
+    outlet: Royal Life Saving Society UK
+    url: https://www.rlss.org.uk/be-a-lifesaver-petra
+    checked: '2026-12-01'
+  kit:
+  - name: Brick retrieval training brick
+    why: practice the timed brick or object pick-up from the deep end
+    url: https://www.amazon.co.uk/s?k=diving+brick+swimming+training
+  - name: Lifeguard whistle
+    why: the standard signal used on poolside
+    url: https://www.amazon.co.uk/s?k=lifeguard+whistle
+  related:
+  - learn-first-aid
+  - masters-swimming
+  - swim-in-a-lido
+  - volunteer-with-the-rnli
+- id: become-a-notary-public
+  title: Become a notary public (US)
+  category: earn
+  kind: project
+  effort: moderate
+  cost: low
+  time: months
+  setting: either
+  company: others
+  regions:
+  - us
+  why: In the US a notary public is commissioned by the state, and getting the commission means working through a set list of steps, with a course or exam in some states and a four-year term in California,
+    Texas and New York. Each state sets its own rules, so the course, exam, bond and fees differ a good deal from one state to the next.
+  start:
+  - Read your own state's notary page, usually on the secretary of state's or department of state's website, for the eligibility rules and steps.
+  - Do any required course or exam first; California, for example, asks for a six-hour approved course and a written exam, and New York a $15 written exam.
+  - Arrange a surety bond if your state requires one, then apply, take the oath and file it within your state's deadline.
+  links:
+  - label: 'California Secretary of State: requirements to become a notary public'
+    url: https://sos.ca.gov/notary/qualifications/
+    region: us
+    checked: '2026-12-01'
+  - label: 'Texas Secretary of State: notary public forms and SOS Notary Portal'
+    url: https://www.sos.texas.gov/statdoc/notaryforms.shtml
+    region: us
+    checked: '2026-12-01'
+  - label: 'New York Department of State: become a notary public'
+    url: https://dos.ny.gov/become-notary-public
+    region: us
+    checked: '2026-12-01'
+  - label: 'The Notaries Society: what is a notary (England and Wales)'
+    url: https://www.thenotariessociety.org.uk/pages/what-is-a-notary
+    region: uk
+    checked: '2026-12-01'
+  seo_title: 'How to become a notary public: CA, TX and NY compared'
+  description: How to become a notary public in the US, with California, Texas and New York compared on course, exam, fees, bond and term, and why the UK is different.
+  detail:
+  - h: How it works
+    p:
+    - Notaries are commissioned by the state, so start with your own state's official page. California requires you to be 18 or older (it says there is no maximum age), a legal California resident, to complete
+      a six-hour course approved by the Secretary of State, pass a written exam with a score of 70 or more, and clear a background check with Live Scan fingerprints. You then file your oath and a $15,000
+      bond with the county clerk within 30 calendar days of the start of your commission, a deadline that cannot be extended.
+    - Texas requires a notary education course, taken through the SOS Notary Portal, and a $10,000 surety bond, and the commission runs four years. New York requires you to live or have an office or place
+      of business in the state, to be a US citizen or permanent resident, and to pass the state's notary exam; New York attorneys and some court clerks are exempt. A felony conviction generally rules you
+      out in New York, and California may recommend denial for some convictions.
+    - The fee you may charge is usually set by the state. AARP reports that fees run from as low as $2 to as much as $25 (about £1.50 to £19) per signature page, and that ten states and Puerto Rico do not
+      regulate them. This is general information, not legal or financial advice.
+    - This page is about the US. In England and Wales a notary is a qualified lawyer, which The Notaries Society calls a member of the oldest branch of the legal profession in the UK, appointed by the Court
+      of Faculties of the Archbishop of Canterbury and regulated by the Master of the Faculties, so there is no short commission route like the American one.
+  - h: Three states compared
+    table:
+      head:
+      - State
+      - Course and exam
+      - Fees, bond and term (as last listed)
+      rows:
+      - - California
+        - Six-hour approved course (three-hour refresher to renew); written exam, 70 to pass; Live Scan fingerprints
+        - $40 (about £31) exam and application fee; $15,000 (about £11,540) bond; four-year term
+      - - Texas
+        - Notary education course through the SOS Notary Portal; no exam mentioned on the state page
+        - $10,000 (about £7,690) surety bond; four-year term; application fee not stated on the pages checked
+      - - New York
+        - State notary exam (attorneys and some court clerks exempt)
+        - $15 (about £12) exam; $60 (about £46) application; no bond mentioned; four-year term
+    after: California's course certificates are valid for two years from issue, and its exam results arrive 15 to 20 business days after the exam. New York lets you apply online through New York Business
+      Express, uploading a signed Oath of Office form.
+  faq:
+  - q: How long does it take to become a notary in California?
+    a: It varies. The Secretary of State says the Department of Justice background check may take up to about four weeks and exam results come 15 to 20 business days after the exam.
+  - q: Do you need a bond to be a notary?
+    a: In some states. California lists a $15,000 bond and Texas a $10,000 surety bond; the New York pages we checked do not mention one.
+  - q: How long is a notary commission?
+    a: Four years in California, Texas and New York.
+  - q: Can I become a notary public in the UK?
+    a: Not in the American way. In England and Wales a notary is a qualified lawyer regulated by the Master of the Faculties, so it means legal training, not a short course.
+  sources:
+  - label: California Secretary of State, Requirements to become a notary public
+    url: https://sos.ca.gov/notary/qualifications/
+    checked: '2026-12-01'
+  - label: California Secretary of State, Complete approved education
+    url: https://www.sos.ca.gov/notary/checklist/complete-approved-education
+    checked: '2026-12-01'
+  - label: California Secretary of State, Take exam
+    url: https://www.sos.ca.gov/notary/checklist/take-exam
+    checked: '2026-12-01'
+  - label: California Secretary of State, File oath and bond
+    url: https://www.sos.ca.gov/notary/checklist/bond
+    checked: '2026-12-01'
+  - label: California Secretary of State, Notary public FAQs
+    url: https://sos.ca.gov/notary/faqs/
+    checked: '2026-12-01'
+  - label: San Bernardino County Assessor-Recorder-County Clerk, Registering as a Notary Public (07-01-2026)
+    url: https://arc.sbcounty.gov/wp-content/uploads/sites/70/arcforms/Registering-as-a-Notary-Public-07-01-2026.pdf
+    checked: '2026-12-01'
+  - label: Texas Secretary of State, Notary public educational information
+    url: https://www.sos.texas.gov/statdoc/edinfo.shtml
+    checked: '2026-12-01'
+  - label: Texas Secretary of State, Notary public forms
+    url: https://www.sos.texas.gov/statdoc/notaryforms.shtml
+    checked: '2026-12-01'
+  - label: New York Department of State, Become a notary public
+    url: https://dos.ny.gov/become-notary-public
+    checked: '2026-12-01'
+  - label: New York Department of State, Frequently asked questions, notary public
+    url: https://dos.ny.gov/frequently-asked-questions-notary-public
+    checked: '2026-12-01'
+  - label: The Notaries Society, What is a notary?
+    url: https://www.thenotariessociety.org.uk/pages/what-is-a-notary
+    checked: '2026-12-01'
+  - label: AARP, How to Become a Notary Public After 50
+    url: https://www.aarp.org/work/careers/how-to-become-a-notary-public
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Erin Taddei, from New Jersey
+    line: Became a notary public because she likes helping people, and has worked with clients over FaceTime.
+    title: How to Become a Notary Public After 50
+    outlet: AARP
+    url: https://www.aarp.org/work/careers/how-to-become-a-notary-public
+    checked: '2026-12-01'
+  kit:
+  - name: Notary journal
+    why: a bound record book for logging each notarization
+    url: https://www.amazon.co.uk/s?k=notary+journal
+  - name: Document folder with pockets
+    why: for keeping blank forms and client papers apart
+    url: https://www.amazon.co.uk/s?k=document+folder+pockets
+  related:
+  - go-freelance-for-one-client
+  - start-a-small-business
+  - become-a-celebrant
+  - volunteer-as-a-tax-preparer
+- id: join-a-scale-modelling-club
+  title: Join a scale modelling club
+  category: connect
+  kind: habit
+  effort: gentle
+  cost: low
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Plastic kit builders meet in church halls and fire stations to build together, swap techniques and enter monthly contests, and several of the clubs we looked at say visitors are welcome. In the UK
+    many clubs are branches of IPMS (UK), whose Scale ModelWorld show fills all three halls of the International Centre in Telford every November; IPMS/USA has over 215 US chapters.
+  start:
+  - Find a club near you through IPMS (UK)'s branch and Special Interest Group pages or the IPMS/USA chapter directory, and check its own page for meeting times.
+  - Go along as a visitor with a kit in progress or a finished model; many clubs have a relaxed build night as well as a monthly meeting.
+  - If you like it, pay the club's own subs and consider joining the national society too, which is a separate membership.
+  links:
+  - label: 'IPMS (UK): branches and Special Interest Groups'
+    url: https://ipmsuk.org/ipms-network/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'IPMS (UK): membership benefits'
+    url: https://ipmsuk.org/membership/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'IPMS (UK): Scale ModelWorld, Telford'
+    url: https://ipmsuk.org/ipms-scale-modelworld/about-scale-modelworld/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'IPMS/USA: frequently asked questions, chapters and the national convention'
+    url: https://ipmsusa.org/page/frequently-asked-questions-faq
+    region: us
+    checked: '2026-12-01'
+  - label: 'IPMS/USA: about the society and chapter directory'
+    url: https://ipmsu28.wildapricot.org
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Scale model clubs near me: IPMS UK and IPMS/USA'
+  description: How to find a scale modelling club through IPMS (UK) or IPMS/USA, what a club night is like, what membership costs and what happens at Scale ModelWorld.
+  detail:
+  - h: What a club night is like
+    p:
+    - IPMS Birmingham, a branch of IPMS (UK) that meets at Longbridge Methodist Church, is a good example. On Thursday build nights (7 to 10 p.m.) members bring their own tools, glue, paint, "a kit or two"
+      and a cutting mat; there is "no competition," just shared techniques and chat. Its Sunday afternoon meeting (3.30 to 6 p.m.) is informal, with a short business section, and from January to October
+      it includes a monthly themed competition. Visitors are welcome, and new members get a free three-month trial.
+    - US chapters run along similar lines. Silicon Valley Scale Modelers, a chapter of IPMS/USA, says its meetings "feature modeling subjects and programs covering all areas and genres of the hobby" and
+      "frequently feature a monthly contest," and are open to visitors. A 2015 Salisbury Post report on the IPMS Arm/Air chapter in Rowan County, North Carolina, described meetings twice a month at the
+      Spencer fire station, with members bringing models from their "stash" and a workshop on resin casting.
+    - Club and national membership are separate. IPMS (UK) says its branches may charge their own fees for things like room hire and newsletters; at IPMS Birmingham, club membership does not get you free
+      entry to Scale ModelWorld, which needs current IPMS (UK) membership.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - What you get
+      - Cost (as last listed)
+      rows:
+      - - IPMS (UK), national membership
+        - IPMS Magazine (a copy on joining plus six issues a year), free priority entry to both days of Scale ModelWorld, entry to the IPMS Championship, technical advisory services and a decal bank; terms
+          under review as of June 2026
+        - £35 (about $46) UK adult, £44 (about $57) for a two-member family, £15 (about $20) under 18
+      - - IPMS Birmingham, local branch
+        - Thursday build nights and Sunday meetings with monthly competitions; free three-month trial
+        - £20 (about $26) a year, juniors free, or £3.50 (about $5) a meeting as an associate
+      - - Scale ModelWorld, International Centre, Telford
+        - Two days every November; over 180 traders, over 170 club displays and typically over 1,000 competition entries
+        - Free for IPMS (UK) members; ticket prices not listed on the show page
+      - - IPMS/USA, national membership
+        - The IPMS/USA Journal, six times a year; a 5,000-member, all-volunteer society with over 215 chapters (including some in Canada and Puerto Rico); a national convention (held in Fort Wayne, Indiana,
+          in 2026)
+        - Dues are set on IPMS/USA's membership site; check there
+    after: If there is no branch near you, IPMS (UK) mentions internet-based virtual branches, and IPMS/USA lists two "cyber-chapters" that exist entirely online.
+  faq:
+  - q: How do I find a model club near me?
+    a: In the UK, start with IPMS (UK)'s branch and Special Interest Group pages; in the US, use the IPMS/USA chapter directory or region map. Then check the club's own page for meeting times.
+  - q: How much does it cost to join IPMS UK?
+    a: IPMS (UK) lists UK adult membership at £35 a year and junior at £15 (as last listed). Local branches charge their own, separate subs.
+  - q: Do I have to be good at modelling to join a club?
+    a: No. Abingdon IPMS says it welcomes members "from all backgrounds and skill levels," and IPMS Birmingham welcomes people of all abilities.
+  - q: When is Scale ModelWorld?
+    a: IPMS (UK) holds it over two days every November in all three halls of the International Centre in Telford; check its page for the year's dates.
+  sources:
+  - label: IPMS (UK), Membership
+    url: https://ipmsuk.org/membership/
+    checked: '2026-12-01'
+  - label: IPMS (UK) membership fees (membermojo)
+    url: https://membermojo.co.uk/ipmsuk
+    checked: '2026-12-01'
+  - label: IPMS (UK), IPMS Network
+    url: https://ipmsuk.org/ipms-network/
+    checked: '2026-12-01'
+  - label: IPMS (UK), About Scale ModelWorld
+    url: https://ipmsuk.org/ipms-scale-modelworld/about-scale-modelworld/
+    checked: '2026-12-01'
+  - label: IPMS/USA, Frequently Asked Questions
+    url: https://ipmsusa.org/page/frequently-asked-questions-faq
+    checked: '2026-12-01'
+  - label: IPMS/USA, National Convention news
+    url: https://ipmsusa.org/news-topics/national-convention
+    checked: '2026-12-01'
+  - label: IPMS/USA, about the society
+    url: https://ipmsu28.wildapricot.org
+    checked: '2026-12-01'
+  - label: IPMS Birmingham, About IPMS Birmingham
+    url: https://ipmsbirmingham.blogspot.com/p/about-ipms.html
+    checked: '2026-12-01'
+  - label: Abingdon IPMS (Abingdon-on-Thames Town Council listing)
+    url: https://www.abingdon.gov.uk/?p=56695
+    checked: '2026-12-01'
+  - label: Silicon Valley Scale Modelers, about the club
+    url: https://svsm.org/?p=19
+    checked: '2026-12-01'
+  - label: 'Salisbury Post, Some assembly required: Scale modelers ''share a passion'''
+    url: https://www.salisburypost.com/?p=136109
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Chris Bolick, of IPMS Arm/Air, Rowan County, North Carolina
+    line: Spent a year building an M26 tank retriever that won first place in a regional competition, having been started on models by his uncle as a boy.
+    title: 'Some assembly required: Scale modelers ''share a passion'''
+    outlet: Salisbury Post
+    url: https://www.salisburypost.com/?p=136109
+    checked: '2026-12-01'
+  kit:
+  - name: Self-healing cutting mat
+    why: IPMS Birmingham asks build-night members to bring a cutting mat along with their tools
+    url: https://www.amazon.co.uk/s?k=self+healing+cutting+mat+a4
+  - name: Plastic model cement
+    why: the glue for joining polystyrene kit parts
+    url: https://www.amazon.co.uk/s?k=plastic+model+cement
+  - name: Sprue cutters
+    why: snip parts cleanly from the frame they come on
+    url: https://www.amazon.co.uk/s?k=sprue+cutters
+  related:
+  - learn-miniature-painting
+  - join-a-model-railway-club
+  - join-a-model-engineering-society
+  - join-a-dolls-house-miniatures-club
+- id: learn-bookkeeping
+  title: Learn bookkeeping
+  category: earn
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Bookkeeping is a practical, learnable skill that can be useful for your own venture, a club's accounts or, with a recognized qualification, paying clients. In the UK, AAT says its Level 2 Certificate
+    in Bookkeeping usually takes around three months.
+  start:
+  - 'Pick a route: in the UK, an AAT or ICB bookkeeping qualification through a college or training provider; in the US, a beginner course such as the Intuit Academy Bookkeeping certificate, or a community
+    college course.'
+  - Check what the price includes. AAT's own fees (registration and assessments) are separate from what a training provider charges for tuition.
+  - AAT says you can start with any qualification depending on your skills and experience; if you already have some accounting experience, its Skillcheck suggests the best one to start with.
+  links:
+  - label: 'AAT: Level 2 Certificate in Bookkeeping'
+    url: https://www.aat.org.uk/qualifications-and-courses/bookkeeping/level-2-certificate-bookkeeping
+    region: uk
+    checked: '2026-12-01'
+  - label: 'AAT: Level 3 Certificate in Bookkeeping'
+    url: https://www.aat.org.uk/qualifications-and-courses/bookkeeping/level-3-certificate-bookkeeping
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Coursera: Intuit Academy Bookkeeping Professional Certificate'
+    url: https://www.coursera.org/professional-certificates/intuit-bookkeeping
+    region: us
+    checked: '2026-12-01'
+  - label: 'Tulsa Community College: Intuit Bookkeeping Certification'
+    url: https://tulsacc.edu/academics/workforce-continuing-education/workforce-trainings/intuit-bookkeeping-certification
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Learn bookkeeping: AAT, ICB and US certificates compared'
+  description: How to learn bookkeeping, from AAT and ICB qualifications in the UK to Intuit and AIPB certificates in the US, with study time and costs as listed.
+  detail:
+  - h: What you learn and how long it takes
+    p:
+    - AAT's Level 2 Certificate in Bookkeeping teaches the double-entry system and the documents around it, and how digital accounting systems automate some of those stages. Its two units cover setting
+      up bookkeeping systems, processing customer and supplier transactions and payments, control accounts, the journal, reconciling a bank statement with the cash book, and producing a trial balance. AAT
+      says you can start with any qualification depending on your skills, recommends a good standard of English and maths, and says Level 2 usually takes around three months. You study online, blended or
+      in a classroom, but you still need a training provider.
+    - AAT's Level 3 Certificate in Bookkeeping usually takes around 6 to 12 months and covers preparing financial statements for sole traders and partnerships, depreciation, and VAT and payroll. AAT says
+      passing it lets you apply to become an AAT bookkeeping member (AATQB), and that if you plan to start your own practice you can apply to become an AAT Licensed Bookkeeper.
+    - In the US there is no single national bookkeeping qualification. The Intuit Academy Bookkeeping certificate on Coursera is a four-course series for beginners covering bookkeeping basics, financial
+      statements, the accounting cycle and hands-on QuickBooks Online practice, and prepares you for the Intuit Academy Bookkeeping exam (US only). The AIPB Certified Bookkeeper (CB) designation is a step
+      up, with a four-part multiple-choice exam and an experience requirement of two years full time or 3,000 hours part time; one prep course says you can take the exam before you complete the experience.
+  - h: Ways in compared
+    table:
+      head:
+      - Route
+      - Format and length
+      - Cost (as last listed)
+      rows:
+      - - AAT Level 2 Certificate in Bookkeeping, UK
+        - Two unit assessments; online, blended or classroom through a training provider; around three months
+        - 'AAT fee £207 (about $269): £73 registration plus two assessments at £67; tuition from the provider £150 to £900 (about $195 to $1,170)'
+      - - AAT Level 3 Certificate in Bookkeeping, UK
+        - Two unit assessments; around 6 to 12 months
+        - AAT fee £233 (about $303), including £99 registration; tuition £150 to £900 (about $195 to $1,170)
+      - - ICB Level 2 Certificate in Bookkeeping, UK (listed by Pembrokeshire College)
+        - Three online assessments; no prior qualifications needed
+        - Price not shown on the listing
+      - - Intuit Academy Bookkeeping Professional Certificate, US (Coursera)
+        - Four online courses for beginners; about four months at under four hours a week
+        - $39 (about £30) a month after a 7-day free trial; around $160 (about £123) over four months
+      - - 'Certified Bookkeeper (Exam Cost Included), US: ed2go, listed through Borough of Manhattan Community College'
+        - Online, 6 months, 140 course hours; prepares for the AIPB CB exam; asks for two years' bookkeeping experience first
+        - $2,574 (about £1,980), including vouchers for exam Parts 1 and 2
+    after: AAT's assessment fees are paid to the training provider or assessment venue, which may add an administrative fee. AAT runs a bursary for people who are financially disadvantaged. This is general
+      information about courses, not career or financial advice.
+  faq:
+  - q: How long does it take to learn bookkeeping?
+    a: AAT says its Level 2 Certificate in Bookkeeping usually takes around three months and Level 3 around 6 to 12 months. Coursera estimates about four months for the Intuit Academy Bookkeeping certificate
+      at under four hours a week.
+  - q: How much does an AAT bookkeeping qualification cost?
+    a: AAT lists its Level 2 fee as £207 (about $269) and Level 3 as £233 (about $303), plus £150 to £900 (about $195 to $1,170) for tuition from a training provider, as last listed.
+  - q: Do I need experience to become a certified bookkeeper in the US?
+    a: For the AIPB Certified Bookkeeper designation, yes, two years full time or 3,000 hours part time, though you can sit the exam first. The Intuit Academy Bookkeeping certificate needs no prior experience.
+  - q: Can I work as a self-employed bookkeeper after AAT?
+    a: AAT says that after the Level 3 Certificate in Bookkeeping you can apply to become an AATQB member and, to run your own practice, an AAT Licensed Bookkeeper.
+  sources:
+  - label: AAT, Level 2 Certificate in Bookkeeping
+    url: https://www.aat.org.uk/qualifications-and-courses/bookkeeping/level-2-certificate-bookkeeping
+    checked: '2026-12-01'
+  - label: AAT, Level 3 Certificate in Bookkeeping
+    url: https://www.aat.org.uk/qualifications-and-courses/bookkeeping/level-3-certificate-bookkeeping
+    checked: '2026-12-01'
+  - label: Pembrokeshire College, ICB Affiliate Certificate in Bookkeeping Level 2
+    url: https://www.pembrokeshire.ac.uk/courses/icb-affiliate-certificate-in-bookkeeping-level-2/
+    checked: '2026-12-01'
+  - label: Coursera, Intuit Academy Bookkeeping Professional Certificate
+    url: https://www.coursera.org/professional-certificates/intuit-bookkeeping
+    checked: '2026-12-01'
+  - label: Tulsa Community College, Intuit Bookkeeping Certification
+    url: https://tulsacc.edu/academics/workforce-continuing-education/workforce-trainings/intuit-bookkeeping-certification
+    checked: '2026-12-01'
+  - label: ed2go, Certified Bookkeeper (Exam Cost Included)
+    url: https://www.ed2go.com/courses/business/accounting/ctp/bookkeeping-certification
+    checked: '2026-12-01'
+  kit:
+  - name: Desktop calculator with tape
+    why: for checking ledger totals by hand
+    url: https://www.amazon.co.uk/s?k=printing+calculator
+  - name: Analysis book
+    why: ruled columns for practicing double entry on paper
+    url: https://www.amazon.co.uk/s?k=analysis+book+accounts
+  related:
+  - start-a-small-business
+  - go-freelance-for-one-client
+  - volunteer-as-a-tax-preparer
+  - finish-an-openlearn-course
+- id: learn-heraldry
+  title: Learn heraldry and read a coat of arms
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  why: Coats of arms are all over old buildings, and learning to read them shows you how monarchs, churches, corporations and families marked their place. The Heraldry Society runs exams open to anyone,
+    from an Elementary certificate up to a diploma.
+  start:
+  - Download the Heraldry Society's free Heraldry For Beginners guide and learn the parts of a coat of arms and how they are described.
+  - Join a society for its lectures and journal (the Heraldry Society or a county society in the UK, the American Heraldry Society in the US), or take a short course such as Glasgow's heraldry walks.
+  - Work toward the Heraldry Society's Elementary examination, using its syllabus and sample papers.
+  links:
+  - label: 'The Heraldry Society: education and beginners'' guides'
+    url: https://www.theheraldrysociety.com/education/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'The Heraldry Society: examinations'
+    url: https://www.theheraldrysociety.com/examinations/
+    region: any
+    checked: '2026-12-01'
+  - label: 'The Heraldry Society: local heraldry societies in the UK'
+    url: https://www.theheraldrysociety.com/links/heraldry-societies-uk/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'University of Glasgow: Here be dragons, exploring heraldry on Glasgow''s buildings'
+    url: https://www.gla.ac.uk/study/short/courses/here-be-dragons--exploring-heraldry-on-glasgow-s-b/
+    region: uk
+    checked: '2026-12-01'
+  - label: American Heraldry Society
+    url: https://www.americanheraldry.org/about-the-society
+    region: us
+    checked: '2026-12-01'
+  - label: 'American Ancestors: Committee on Heraldry'
+    url: https://americanancestors.org/committee-heraldry
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'How to learn heraldry: courses, societies and exams'
+  description: How to learn heraldry and read a coat of arms, with UK and US societies, the Heraldry Society's exams, short courses and a College of Arms tour.
+  detail:
+  - h: What learning heraldry involves
+    p:
+    - The Heraldry Society's Elementary syllabus shows what a beginner learns. It covers the ordinaries, sub-ordinaries and most common charges (the shapes and figures on a shield); the rules of blazoning
+      (describing arms in words), emblazoning, hatching and tricking (drawing them); the field, party-fields and lines of partition; the full achievement and its parts; marshalling and cadency (how arms
+      are combined and how family members are told apart); personal, royal, church and corporate arms; the history of heraldry; and the officers of arms in the British Isles.
+    - The exams, run with the Institute of Heraldic and Genealogical Studies, are open to members and non-members. There are three levels, Elementary, Intermediate and Advanced, each with a certificate;
+      pass all three and you earn the Society's Diploma (DipHS). The Advanced level is a dissertation of around 10,000 words, with three years to complete it.
+    - The College of Arms in the City of London is, as a Heraldry Society article puts it, one of the few official heraldic authorities left in the world. Its Kings of Arms grant new arms, its officers
+      work under the Earl Marshal, and it keeps registers of arms and the genealogies of many thousands of English, Welsh and Irish families. The United States has no statutory regulation of heraldry and
+      no government authority over it, says the Committee on Heraldry of American Ancestors.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - The Heraldry Society
+        - Free Heraldry For Beginners and Historic Heraldry Handbook PDFs
+        - Free
+      - - The Heraldry Society membership
+        - Quarterly Heraldry Gazette, annual journal The Coat of Arms, lectures and study days
+        - £48 digital (about $62), £56 print in the UK (about $73), £25 student under 25 (about $33); 2025 rates
+      - - County societies (Cheshire, Norfolk, Somerset, Suffolk, Yorkshire and others)
+        - Local meetings and talks
+        - Varies by society
+      - - University of Glasgow short course
+        - 'Here be dragons: one classroom meeting and four heraldry walks around the city'
+        - £95 (about $124)
+      - - College of Arms, London
+        - Evening tour of the building and its heraldry, Wednesday 9 December 2026, 6pm to 8:30pm
+        - £45 (about $59) including a glass of wine
+      - - American Heraldry Society
+        - Newsletter Courant, annual journal The American Herald, events (many virtual) including the E Pluribus Unum lecture series
+        - Not listed on its About page
+    after: The Institute of Heraldic and Genealogical Studies lists a six-module, tutor-assessed distance-learning heraldry course; its page gives no price, so ask the Institute. The University of Edinburgh's
+      A Day of Scottish Heraldry was listed as currently unavailable.
+  faq:
+  - q: How do I learn to read a coat of arms?
+    a: Start with the Heraldry Society's free Heraldry For Beginners guide, then learn blazon, the formal way arms are described in words. The Society's Elementary exam syllabus is a good checklist of what
+      to learn.
+  - q: Is there a qualification in heraldry?
+    a: Yes. The Heraldry Society, with the Institute of Heraldic and Genealogical Studies, runs exams at Elementary, Intermediate and Advanced levels, open to non-members; passing all three earns the Society's
+      Diploma (DipHS).
+  - q: Can you visit the College of Arms?
+    a: Yes, on ticketed tours. An evening tour on 9 December 2026 was listed at £45 (about $59), including a glass of wine.
+  - q: Who regulates coats of arms in the United States?
+    a: Nobody. American Ancestors' Committee on Heraldry says the US has no statutory regulation of heraldry and no governmental authority over it; the committee records some arms borne by Americans for
+      a $50 (about £38) fee.
+  sources:
+  - label: The Heraldry Society, Education
+    url: https://www.theheraldrysociety.com/education/
+    checked: '2026-12-01'
+  - label: The Heraldry Society, Examinations
+    url: https://www.theheraldrysociety.com/examinations/
+    checked: '2026-12-01'
+  - label: The Heraldry Society, Examination syllabus
+    url: https://www.theheraldrysociety.com/examinations/exam-syllabus/
+    checked: '2026-12-01'
+  - label: The Heraldry Society, Membership
+    url: https://www.theheraldrysociety.com/membership
+    checked: '2026-12-01'
+  - label: The Heraldry Society, Heraldry societies UK
+    url: https://www.theheraldrysociety.com/links/heraldry-societies-uk/
+    checked: '2026-12-01'
+  - label: The Heraldry Society, The College of Arms
+    url: https://www.theheraldrysociety.com/articles/the-college-of-arms/
+    checked: '2026-12-01'
+  - label: Institute of Heraldic and Genealogical Studies, Heraldry examinations
+    url: https://www.ihgs.ac.uk/heraldry-examinations-1838
+    checked: '2026-12-01'
+  - label: Institute of Heraldic and Genealogical Studies, Heraldry course
+    url: https://www.ihgs.ac.uk/heraldry-526
+    checked: '2026-12-01'
+  - label: Ticket Tailor, A tour of the College of Arms
+    url: https://www.tickettailor.com/events/historichouses1/2279358
+    checked: '2026-12-01'
+  - label: 'University of Glasgow, Here be dragons: exploring heraldry on Glasgow''s buildings'
+    url: https://www.gla.ac.uk/study/short/courses/here-be-dragons--exploring-heraldry-on-glasgow-s-b/
+    checked: '2026-12-01'
+  - label: University of Edinburgh, A Day of Scottish Heraldry
+    url: https://www.course-bookings.lifelong.ed.ac.uk/courses/HS/history/HS048/a-day-of-scottish-heraldry
+    checked: '2026-12-01'
+  - label: American Heraldry Society, About the Society
+    url: https://www.americanheraldry.org/about-the-society
+    checked: '2026-12-01'
+  - label: American Ancestors, Committee on Heraldry
+    url: https://americanancestors.org/committee-heraldry
+    checked: '2026-12-01'
+  kit:
+  - name: Heraldry dictionary or glossary
+    why: for looking up the terms used in blazon
+    url: https://www.amazon.co.uk/s?k=heraldry+dictionary
+  - name: Introductory heraldry book
+    why: an illustrated guide to the parts of a coat of arms
+    url: https://www.amazon.co.uk/s?k=heraldry+guide+book
+  related:
+  - join-a-family-history-society
+  - visit-every-english-cathedral
+  - learn-calligraphy
+  - learn-gilding
+- id: learn-music-theory
+  title: Learn music theory
+  category: think
+  kind: skill
+  effort: moderate
+  cost: low
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  collection: arts
+  why: Music theory explains why a tune sits in a key, how chords move and how rhythm is counted, so the music you play or hear stops being a string of notes and starts making sense. You can begin with
+    a free eight-hour Open University course and go as far as graded exams or a live university extension class.
+  start:
+  - Try the free OpenLearn course An introduction to music theory, which covers staves, clefs, note values, meter and time signatures at roughly ABRSM Grades 1 to 3 level.
+  - If you want a teacher and homework, book a term-long class such as City Lit's Music theory grade 1 in London or online, Levine's online course for adults, or UC San Diego Extended Studies' Music Theory
+    101.
+  - Decide whether you want a goal; ABRSM theory Grades 1 to 5 are online exams you can book at any time and take within 28 days.
+  links:
+  - label: 'OpenLearn (The Open University): An introduction to music theory, free course'
+    url: https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory
+    region: any
+    checked: '2026-12-01'
+  - label: 'City Lit: music theory and musicianship courses (London and online)'
+    url: https://www.citylit.ac.uk/courses/performing-arts/music/music-theory-and-musicianship
+    region: uk
+    checked: '2026-12-01'
+  - label: 'ABRSM: exam dates and fees (UK)'
+    url: https://www.abrsm.org/en-gb/dates-and-fees/exam-dates-and-fees-latest
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Levine: Music Theory Online for Adults, Basics'
+    url: https://www.levinemusic.org/lessons-and-classes/course-catalog/course/music-theory-online-for-adults-basics/
+    region: us
+    checked: '2026-12-01'
+  - label: 'UC San Diego Extended Studies: Music Theory 101'
+    url: https://extendedstudies.ucsd.edu/courses/music-theory-101-mus-40054
+    region: us
+    checked: '2026-12-01'
+  - label: 'Music Institute of Chicago: RCM music theory classes'
+    url: https://www.musicinst.org/rcm-music-theory
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Learn music theory as an adult: courses, exams and costs'
+  description: Free and paid ways to learn music theory as an adult in the UK and US, from an Open University course to ABRSM exams and live online classes.
+  detail:
+  - h: Where to start, and how far to go
+    p:
+    - Theory courses usually assume you can already follow simple notation. City Lit's Music theory grade 1 is an introductory course but says it "is not suitable for absolute beginners" and expects you
+      to be learning an instrument or voice from notation; if you are not there yet, start with our learn to read music page. By contrast, Levine's online basics course and UC San Diego's Music Theory 101
+      both say no prior music reading is needed.
+    - What you cover at the start is much the same everywhere. City Lit's Grade 1 course, which can prepare you for the ABRSM Grade 1 theory exam, covers note values, 2/4, 3/4 and 4/4 time, treble and bass
+      clefs, sharps and flats, the major keys of C, G, D and F; UC San Diego's course goes on to major and minor scales, intervals, chords, chord progressions and counterpoint.
+    - Exams are optional. ABRSM theory Grades 1 to 5 are online exams available on demand, and you then have 28 days to sit the one you booked; Grades 6 to 8 are paper exams held in set sessions. In North
+      America, the Royal Conservatory (RCM) Certificate Program requires theory exams for its official certificates from Level 5 onward, and the Music Institute of Chicago says the program "welcomes adult
+      students." For how theory fits with ABRSM's practical grades, see our music grade page.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - OpenLearn (The Open University), online
+        - Self-paced, about 8 hours, introductory level; free Statement of Participation if you sign up
+        - Free
+      - - City Lit, London or online
+        - 'Music theory: grade 1, eight two-hour sessions over nine weeks, online on Monday afternoons (4.30 to 6.30pm) or in person on Thursday mornings; homework set weekly; textbook about £7 extra'
+        - £229 (about $298), or £183 (about $238) senior and £160 (about $208) concession
+      - - ABRSM theory exams, online (Grades 1 to 5)
+        - Book at any time, sit within 28 days; Grades 6 to 8 are paper-based in set sessions
+        - £43 (about $56) for Grade 1 to £60 (about $78) for Grade 5, as listed by MyMusicTheory in January 2026
+      - - Levine, online
+        - Music Theory Online for Adults, Basics; eight weekly units of video lessons, assignments and quizzes, no set class times; ages 16 and up
+        - $205 (about £158)
+      - - UC San Diego Extended Studies, live online
+        - Music Theory 101, nine weeks of Wednesday evening classes, no prior knowledge needed
+        - $325 (about £250)
+      - - Music Institute of Chicago (RCM Certificate Program)
+        - Theory classes in person or online alongside private lessons; RCM exams in person or virtually
+        - Not listed; ask the school
+    after: ABRSM's own fees page did not show current theory fees when we checked, so the ABRSM figures above come from MyMusicTheory, a theory teaching site; confirm on ABRSM's site before booking.
+  faq:
+  - q: Can I learn music theory for free?
+    a: Yes. The Open University's OpenLearn course An introduction to music theory is free, takes about 8 hours and covers staves, clefs, note values and time signatures.
+  - q: Do I need to read music before learning theory?
+    a: It depends on the course. City Lit's Grade 1 theory class expects you to follow simple notation already, while Levine's online basics course and UC San Diego's Music Theory 101 say no prior knowledge
+      is needed.
+  - q: Can adults take ABRSM music theory exams?
+    a: Yes. ABRSM theory Grades 1 to 5 are online exams you can book at any time and must take within 28 days of booking.
+  - q: How long does it take to learn music theory?
+    a: A first course is short; City Lit's Grade 1 class is eight sessions over nine weeks and Levine's basics course is eight weekly units. Going further is a step-by-step process, grade by grade.
+  sources:
+  - label: ABRSM, Exam dates and fees
+    url: https://www.abrsm.org/en-gb/dates-and-fees/exam-dates-and-fees-latest
+    checked: '2026-12-01'
+  - label: The Open University (OpenLearn), An introduction to music theory
+    url: https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory
+    checked: '2026-12-01'
+  - label: 'City Lit, Music theory: grade 1'
+    url: https://www.citylit.ac.uk/courses/music-theory-grade-1/mg451-2627
+    checked: '2026-12-01'
+  - label: MyMusicTheory, ABRSM theory exam dates and fees
+    url: https://mymusictheory.com/exam-boards/abrsm-theory-exam-dates-fees-trinity/
+    checked: '2026-12-01'
+  - label: Levine, Music Theory Online for Adults, Basics
+    url: https://www.levinemusic.org/lessons-and-classes/course-catalog/course/music-theory-online-for-adults-basics/
+    checked: '2026-12-01'
+  - label: UC San Diego Extended Studies, Music Theory 101
+    url: https://extendedstudies.ucsd.edu/courses/music-theory-101-mus-40054
+    checked: '2026-12-01'
+  - label: Music Institute of Chicago, RCM Music Theory
+    url: https://www.musicinst.org/rcm-music-theory
+    checked: '2026-12-01'
+  kit:
+  - name: Manuscript paper
+    why: City Lit asks theory students to bring manuscript paper for written exercises
+    url: https://www.amazon.co.uk/s?k=manuscript+paper+pad
+  - name: ABRSM Discovering Music Theory Grade 1 workbook
+    why: the textbook City Lit's Grade 1 class uses
+    url: https://www.amazon.co.uk/s?k=discovering+music+theory+grade+1+workbook
+  related:
+  - learn-to-read-music
+  - take-a-music-grade
+  - play-chamber-music
+  - learn-music-production
+- id: learn-pattern-cutting
+  title: Learn pattern cutting and draft your own sewing patterns
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  collection: arts
+  why: Pattern cutting (patternmaking, in American usage) means taking your own measurements, drafting a basic block, or sloper, and then turning it into skirts, sleeves, collars and bodices of your own
+    design. Once you can do it you are no longer limited to commercial patterns or to the sizes they come in.
+  start:
+  - Be honest about your sewing; City Lit says some clothes-making experience helps and SAIC requires it, while Central Saint Martins' online course needs none.
+  - Pick a short course that has you draft a block and make it up in calico, such as City Lit's Introduction to pattern cutting I or London College of Fashion's evening course for beginners.
+  - Gather the basic tools before the first class; a metric tape measure, pattern paper, a tracing wheel, a set square or pattern master and pins appear on most kit lists.
+  links:
+  - label: 'City Lit: Introduction to pattern cutting I (London)'
+    url: https://www.citylit.ac.uk/courses/introduction-to-pattern-cutting-i
+    region: uk
+    checked: '2026-12-01'
+  - label: 'London College of Fashion: Womenswear Pattern Cutting for Beginners'
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/pattern-cutting/womenswear-pattern-cutting-for-beginners-short-course-lcf
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Central Saint Martins: Introduction to Pattern Making Online'
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/pattern-cutting/introduction-to-pattern-making-online-short-course-csm
+    region: any
+    checked: '2026-12-01'
+  - label: 'School of the Art Institute of Chicago: Patternmaking and Construction, Below the Belt'
+    url: https://continuingstudies.saic.edu/ace/patternmaking-and-construction-below-belt/1430-2308
+    region: us
+    checked: '2026-12-01'
+  - label: 'Fashion Institute of Technology (FIT): Patternmaking credit certificate, New York'
+    url: https://fitnyc.edu/academics/academic-divisions/ccps/credit/certificates/patternmaking.php
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Pattern cutting courses: learn to draft your own patterns'
+  description: How to learn pattern cutting and draft your own sewing patterns, with beginners' courses in London, online and in Chicago compared by format and cost.
+  detail:
+  - h: What you actually learn
+    p:
+    - Beginners' courses start from a block, the plain fitted base pattern that every design is developed from. At City Lit you take body measurements, plot and draft a classic dress block, develop patterns
+      from a design of your own and sew a calico toile (a test garment) of it; the course covers measuring, sizing and ease, reading patterns and pattern-cutting symbols. London College of Fashion's evening
+      course instead works from "a standard size 12 template block" to make bodice, skirt and sleeve pieces, with collars and waistbands.
+    - 'Central Saint Martins'' online course uses size 10 basic blocks and covers tracing skirt blocks, adding seam allowances, slashing and spreading sleeves and pivoting darts into style lines, with live
+      sessions, weekly assignments and weekly feedback. In Chicago, SAIC has two Saturday courses: Below the Belt drafts a basic skirt and pants, slopers, waistbands, pockets and fly fronts, and its partner
+      course, Above the Waist, drafts a bodice from your own measurements or a dress form.'
+    - Pattern cutting sits alongside sewing rather than replacing it. If you cannot yet make a simple garment, our learn to sew your own clothes page is the place to begin; SAIC suggests its Sewing Techniques,
+      Fundamentals course as an introductory experience.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London (Keeley Street)
+        - Introduction to pattern cutting I, six sessions over six weeks, daytime or evening; draft a dress block and sew a calico toile; basic materials provided
+        - £449 (about $584) full fee; two lower rates also listed
+      - - London College of Fashion, London
+        - Womenswear Pattern Cutting for Beginners, five-week evening course on campus
+        - From £580 (about $754)
+      - - Central Saint Martins, online
+        - Introduction to Pattern Making Online, live sessions with weekly assignments and feedback; no previous experience required
+        - From £430 (about $559)
+      - - School of the Art Institute of Chicago (SAIC)
+        - Patternmaking and Construction, Below the Belt, Saturday mornings; previous sewing experience required; a sewing machine is needed if taking it online
+        - $695 (about £535)
+      - - Fashion Institute of Technology (FIT), New York
+        - Patternmaking credit certificate covering draping, marker making, patternmaking and sample-making
+        - Charged per credit; FIT's page does not give a total
+    after: Expect to buy tools as well as the fee. London College of Fashion's list includes a stiletto awl, metric tape measure, tracing wheel, fine steel pins and fabric and paper shears; Central Saint
+      Martins adds a set square or pattern master, a French curve, see-through pattern paper and 2 meters of medium-weight calico.
+  faq:
+  - q: Do I need to know how to sew before learning pattern cutting?
+    a: It helps. City Lit says some clothes-making experience is beneficial and SAIC requires previous sewing experience, but Central Saint Martins' online introduction needs none.
+  - q: Can I learn pattern cutting online?
+    a: Yes. Central Saint Martins runs an online Introduction to Pattern Making with live sessions and weekly feedback, from £430 (as last listed).
+  - q: How much does a pattern cutting course cost?
+    a: Beginners' courses we found ran from £430 online to £580 in London and $695 in Chicago (as last listed), plus tools.
+  sources:
+  - label: City Lit, Introduction to pattern cutting I
+    url: https://www.citylit.ac.uk/courses/introduction-to-pattern-cutting-i
+    checked: '2026-12-01'
+  - label: University of the Arts London, Womenswear Pattern Cutting for Beginners Short Course (LCF)
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/pattern-cutting/womenswear-pattern-cutting-for-beginners-short-course-lcf
+    checked: '2026-12-01'
+  - label: University of the Arts London, Introduction to Pattern Making Online Short Course (CSM)
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/pattern-cutting/introduction-to-pattern-making-online-short-course-csm
+    checked: '2026-12-01'
+  - label: 'SAIC Continuing Studies, Patternmaking and Construction: Below the Belt'
+    url: https://continuingstudies.saic.edu/ace/patternmaking-and-construction-below-belt/1430-2308
+    checked: '2026-12-01'
+  - label: 'SAIC Continuing Studies, Patternmaking and Construction: Above the Waist'
+    url: https://continuingstudies.saic.edu/product/3260
+    checked: '2026-12-01'
+  - label: Fashion Institute of Technology, Patternmaking certificate
+    url: https://fitnyc.edu/academics/academic-divisions/ccps/credit/certificates/patternmaking.php
+    checked: '2026-12-01'
+  kit:
+  - name: Pattern master ruler
+    why: on Central Saint Martins' kit list for drawing straight lines and curves on patterns
+    url: https://www.amazon.co.uk/s?k=pattern+master+ruler
+  - name: Tracing wheel
+    why: transfers pattern lines from one sheet to another; on both UAL course kit lists
+    url: https://www.amazon.co.uk/s?k=tracing+wheel+sewing
+  - name: Pattern drafting paper
+    why: Central Saint Martins asks for slightly see-through pattern-cutting paper
+    url: https://www.amazon.co.uk/s?k=pattern+drafting+paper+roll
+  related:
+  - learn-to-sew-your-own-clothes
+  - learn-to-knit
+  - go-on-a-residential-craft-course
+  - sell-your-crafts-online
+- id: learn-sanskrit
+  title: Learn Sanskrit
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Sanskrit is the language of the Vedas, the Upanishads, the Ramayana, the Mahabharata, the Gita and the Yoga Sutras, and a first beginners' term teaches you to read and write its Devanagari script.
+    Weekly evening classes run online from London, and US options range from university courses to a home-study audio course.
+  start:
+  - Choose a beginners' class with live teaching, such as City Lit's Sanskrit 1 or SOAS's Sanskrit Beginners 1, both online in the evening.
+  - Buy the set textbook your course names, but SOAS suggests waiting until your course is confirmed.
+  - Set aside time for homework every week; City Lit expects about one to two hours.
+  links:
+  - label: 'SOAS Language Centre: Sanskrit Beginners Course'
+    url: https://soas.ac.uk/study/find-course/sanskrit-beginners-course
+    region: uk
+    checked: '2026-12-01'
+  - label: 'City Lit: Sanskrit 1, module 1 (online)'
+    url: https://www.citylit.ac.uk/courses/sanskrit-1-module-1
+    region: uk
+    checked: '2026-12-01'
+  - label: 'The Bhavan, London: courses including Sanskrit'
+    url: https://www.bhavan.net/full-time-courses/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Oxford Department for Continuing Education: Sanskrit online'
+    url: https://www.conted.ox.ac.uk/about/sanskrit-language-courses
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Hindu University of America: Beginning Sanskrit I'
+    url: https://www.hua.edu/courses/beginning-sanskrit-i/
+    region: us
+    checked: '2026-12-01'
+  - label: 'Loyola Marymount University: Sanskrit for yoga studies'
+    url: https://bellarmine.lmu.edu/yoga/academics/sanskrit/
+    region: us
+    checked: '2026-12-01'
+  - label: 'American Sanskrit Institute: Sanskrit by Download or CD'
+    url: https://penguin-cylinder-a62a.squarespace.com/sanskrit-by-cd
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Learn Sanskrit: beginners'' courses online, UK and US'
+  description: Where to learn Sanskrit as a beginner, with classes from SOAS, City Lit and the Bhavan, US courses, the Devanagari script and what it costs.
+  detail:
+  - h: What a beginners' course covers
+    p:
+    - SOAS's Beginners course starts with reading and writing Devanagari, Sanskrit pronunciation and transliteration (the IAST system of writing Sanskrit in Roman letters), then grammar such as noun gender,
+      number and case, declensions, pronouns and basic verb forms. Each of its three sub-levels is a 10-week term of 20 hours, and it uses The Cambridge Introduction to Sanskrit by A.M. Ruppel. SOAS is
+      candid that at the end of Beginners 1 students read Devanagari with some difficulty and often rely on transliteration; by the end of Beginners 3 vocabulary reaches around 450 words.
+    - City Lit's ten-session Sanskrit 1 sets similar goals, reading and writing Devanagari, commonly used noun declensions and the most important verb conjugations, so that you can build and read simple
+      sentences in the present tense. It uses Michael Coulson's Complete Sanskrit and expects about one to two hours of homework a week.
+    - Loyola Marymount University's online Sanskrit I, aimed at yoga students, teaches pronunciation, reading, writing and a little grammar; Sanskrit II moves on to noun declension in all eight cases and
+      the rules of sandhi (how sounds change where words meet).
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - 'Sanskrit 1: module 1, ten online Wednesday evening sessions of 1.5 hours; last listed for October to December 2025, so check for a new run'
+        - £219 (about $285); £175 senior, £142 concession
+      - - SOAS Language Centre, London
+        - Online, 10-week terms; Beginners 1 on Tuesdays and Beginners 2 on Mondays, 6pm to 7:30pm, January to April 2027
+        - On SOAS's course fees page; materials not included
+      - - The Bhavan, London
+        - Level 1 for beginners on Saturday mornings, September to July; Level 2 on Zoom
+        - On the Bhavan's timetable and fees page
+      - - Oxford Department for Continuing Education
+        - Beginners' level online, pre-recorded lectures plus weekly live meetings on Teams
+        - No dates or fees listed when we checked
+      - - Hindu University of America
+        - Beginning Sanskrit I, 11 weeks online, Thursdays 9pm to 10:30pm Eastern, the Devanagari script; requires admission to its program; last listed for October to December 2026
+        - $350 to $415 (about £269 to £319)
+      - - Loyola Marymount University
+        - Sanskrit I online, on-demand video plus four live Zoom sessions, about eight weeks; the 2026 run (April to June) has finished
+        - Not listed
+      - - American Sanskrit Institute
+        - Sanskrit by Download, home study with the equivalent of 16 audio CDs and a 330-page text
+        - $195 (about £150); $295 for the CD version
+  faq:
+  - q: Is Sanskrit hard to learn?
+    a: It takes steady work. SOAS says students finishing its first beginners' term read Devanagari with some difficulty and often lean on transliteration, and City Lit expects one to two hours of homework
+      a week.
+  - q: Can I learn Sanskrit online?
+    a: Yes. City Lit, SOAS and Oxford's Department for Continuing Education have all listed online beginners' teaching, with live evening or weekly sessions, and Hindu University of America and Loyola Marymount
+      University run online courses from the US.
+  - q: Do I need to learn the Devanagari script to learn Sanskrit?
+    a: Beginners' courses teach it from the start. Both City Lit's and SOAS's first courses include reading and writing Devanagari, alongside transliteration into Roman letters.
+  - q: Which textbook is used for beginners' Sanskrit?
+    a: It depends on the course. SOAS uses The Cambridge Introduction to Sanskrit by A.M. Ruppel, and City Lit uses Complete Sanskrit by Michael Coulson.
+  sources:
+  - label: SOAS, Sanskrit Beginners Course
+    url: https://soas.ac.uk/study/find-course/sanskrit-beginners-course
+    checked: '2026-12-01'
+  - label: SOAS, All other languages short courses timetable
+    url: https://www.soas.ac.uk/study/short-courses-overview/language-centre-short-courses/term-enrolment/all-other-languages-short
+    checked: '2026-12-01'
+  - label: SOAS, Sanskrit language courses
+    url: https://soas.ac.uk/sanskrit-language-courses
+    checked: '2026-12-01'
+  - label: 'City Lit, Sanskrit 1: module 1'
+    url: https://www.citylit.ac.uk/courses/sanskrit-1-module-1
+    checked: '2026-12-01'
+  - label: The Bhavan, Full time courses
+    url: https://www.bhavan.net/full-time-courses/
+    checked: '2026-12-01'
+  - label: Oxford Department for Continuing Education, Sanskrit language courses
+    url: https://www.conted.ox.ac.uk/about/sanskrit-language-courses
+    checked: '2026-12-01'
+  - label: Hindu University of America, Beginning Sanskrit I
+    url: https://www.hua.edu/courses/beginning-sanskrit-i/
+    checked: '2026-12-01'
+  - label: 'Loyola Marymount University, Learning Pathways: Sanskrit'
+    url: https://bellarmine.lmu.edu/yoga/academics/sanskrit/
+    checked: '2026-12-01'
+  - label: American Sanskrit Institute, About ASI
+    url: https://penguin-cylinder-a62a.squarespace.com/our-story
+    checked: '2026-12-01'
+  - label: American Sanskrit Institute, Sanskrit by Download Interactive / CD
+    url: https://penguin-cylinder-a62a.squarespace.com/sanskrit-by-cd
+    checked: '2026-12-01'
+  - label: University of Chicago Graham School, At Last, Sanskrit
+    url: https://graham.uchicago.edu/article/last-sanskrit/
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Ralph Strohl, Returning Scholar at the University of Chicago
+    line: Retook intermediate and advanced Sanskrit classes after retiring from a nearly thirty-year career in fundraising research, resuming the language after a forty-year gap.
+    title: At Last, Sanskrit
+    outlet: University of Chicago Graham School
+    url: https://graham.uchicago.edu/article/last-sanskrit/
+    checked: '2026-12-01'
+  kit:
+  - name: The Cambridge Introduction to Sanskrit
+    why: the textbook SOAS's beginners' course uses
+    url: https://www.amazon.co.uk/s?k=cambridge+introduction+to+sanskrit+ruppel
+  - name: Complete Sanskrit by Michael Coulson
+    why: the textbook City Lit's beginners' course uses
+    url: https://www.amazon.co.uk/s?k=complete+sanskrit+coulson
+  related:
+  - learn-hindi
+  - learn-latin
+  - learn-ancient-greek
+  - yoga-class
+- id: learn-to-tow-a-caravan
+  title: Learn to tow a caravan or trailer
+  category: travel
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: outdoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Reversing a caravan round a corner is the skill that separates nervous tourers from relaxed ones, and a day or two of tuition teaches it on a quiet site rather than a busy campground. UK courses
+    supply the caravan, so you can learn before you buy one.
+  start:
+  - Check what your licence lets you tow; in Great Britain most car licences passed from 1 January 1997 now cover trailers up to 3,500 kg MAM, and in the US it depends on the state (California, for example,
+    needs a different license class or an endorsement for heavier trailers).
+  - Book a beginners' course; in the UK both big caravan clubs run them and provide the caravan, while you bring a car with a towbar.
+  - Learn your own outfit's weights (the trailer's maximum authorized mass and the hitch or nose weight) before your first trip.
+  links:
+  - label: 'Caravan and Motorhome Club: caravan towing courses'
+    url: https://www.caravanclub.co.uk/advice-and-training/training-courses/caravan-towing-courses/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Camping and Caravanning Club: Confidence Builder course'
+    url: https://www.campingandcaravanningclub.co.uk/club-courses/confidence-builder
+    region: uk
+    checked: '2026-12-01'
+  - label: 'GOV.UK: towing with a car, what you can tow'
+    url: https://www.gov.uk/towing-with-car/driving-licence-rules-and-what-you-can-tow
+    region: uk
+    checked: '2026-12-01'
+  - label: 'FMCA: RV driving and backing classes with the RV Driving School'
+    url: https://fmca.com/rv-driving-school
+    region: us
+    checked: '2026-12-01'
+  - label: 'California DMV: Recreational Vehicles and Trailers Handbook'
+    url: https://www.dmv.ca.gov/portal/file/recreational-vehicles-trailers-handbook-pdf
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Caravan towing course: learn to tow and reverse'
+  description: Caravan and trailer towing courses in the UK and US, what they cost and cover, and what your driving licence lets you tow on each side of the Atlantic.
+  detail:
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Caravan and Motorhome Club, Practical Caravanning (UK, 18 venues)
+        - 1.5 days for first-timers; hitching, curved reversing, recognizing pitching and snaking, weight, loading and balance; caravan provided
+        - £232 (about $302) per person
+      - - Caravan and Motorhome Club, Caravan Manoeuvring (UK)
+        - One day for more experienced tourers; reversing, levelling, cone practice
+        - £199 (about $259) per person
+      - - Camping and Caravanning Club, Confidence Builder (Coventry)
+        - Runs on a Saturday or Sunday at the Club's headquarters; towing law, loading and nose weight, levelling, slalom, reversing, one-to-one on-road drive; caravan provided
+        - £205 (about $267), £180 (about $234) for members
+      - - FMCA with the RV Driving School (US)
+        - RV Driving Class, two days (4 hours classroom, 4 hours behind the wheel) in your own RV; or a one-day RV Backing Class
+        - $425 (about £327) per person; $199 (about £153) per couple for backing
+    after: The Caravan and Motorhome Club's own caravans weigh up to 650 kg, and your car needs a towbar with a standard 50 mm towball. Both the Club and FMCA say finishing a course may lower your insurance.
+  - h: What your licence lets you tow
+    table:
+      head:
+      - ''
+      - Great Britain (GOV.UK)
+      - California (DMV handbook, 2011 edition)
+      rows:
+      - - Ordinary car licence
+        - Passed from 1 January 1997, a trailer up to 3,500 kg MAM (category BE); before 1997, usually a combined 8,250 kg MAM
+        - A recreational trailer endorsement is needed to pull a fifth-wheel over 10,000 lbs but not over 15,000 lbs GVWR
+      - - Heavier outfits
+        - C1+E tests allow a combined weight up to 12,000 kg MAM
+        - Noncommercial Class A for a travel trailer over 10,000 lbs or a fifth-wheel over 15,000 lbs GVWR
+    after: The British change came into force on 16 December 2021, when the DVSA confirmed that drivers who passed their car test from 1 January 1997 could tow trailers up to 3,500 kg without a separate
+      car and trailer test. US rules are set state by state, so check your own state's DMV.
+  faq:
+  - q: Do I need a special licence to tow a caravan in the UK?
+    a: Usually not in Great Britain. Since 16 December 2021, drivers who passed their car test from 1 January 1997 can tow trailers up to 3,500 kg MAM without a separate test, according to GOV.UK and the
+      DVSA.
+  - q: How much does a caravan towing course cost?
+    a: The Caravan and Motorhome Club lists £232 for its 1.5-day Practical Caravanning course, and the Camping and Caravanning Club £205 for its Confidence Builder (£180 for members).
+  - q: Do I need my own caravan for a towing course?
+    a: Not with the two big UK clubs, which provide a caravan; you bring a car with a towbar. The FMCA's US classes use your own RV.
+  - q: What causes a caravan or trailer to sway?
+    a: California's DMV handbook says improper weight distribution can cause a trailer to fishtail, and that travel trailers typically need a hitch weight of at least 10 percent of their gross weight.
+  safety: Load a trailer so that about 10 to 15 percent of its gross weight sits on the hitch, as California's DMV handbook advises; it warns that poor weight distribution causes sway and sharp steering
+    corrections can cause a jackknife.
+  sources:
+  - label: GOV.UK, Towing with a car, Driving licence rules and what you can tow
+    url: https://www.gov.uk/towing-with-car/driving-licence-rules-and-what-you-can-tow
+    checked: '2026-12-01'
+  - label: DVSA, Car and trailer rules coming into force (16 December 2021)
+    url: https://content.govdelivery.com/accounts/UKDVSA/bulletins/301309b
+    checked: '2026-12-01'
+  - label: California DMV, Recreational Vehicles and Trailers Handbook (DL 648)
+    url: https://www.dmv.ca.gov/portal/file/recreational-vehicles-trailers-handbook-pdf
+    checked: '2026-12-01'
+  - label: Caravan and Motorhome Club, Caravan towing courses
+    url: https://www.caravanclub.co.uk/advice-and-training/training-courses/caravan-towing-courses/
+    checked: '2026-12-01'
+  - label: Camping and Caravanning Club, Confidence Builder
+    url: https://www.campingandcaravanningclub.co.uk/club-courses/confidence-builder
+    checked: '2026-12-01'
+  - label: FMCA, RV Driving School
+    url: https://fmca.com/rv-driving-school
+    checked: '2026-12-01'
+  kit:
+  - name: Nose weight gauge
+    why: checks the downward load on the towball before you set off
+    url: https://www.amazon.co.uk/s?k=caravan+nose+weight+gauge
+  - name: Towing mirrors
+    why: extend your view past a caravan wider than the car
+    url: https://www.amazon.co.uk/s?k=caravan+towing+mirrors
+  related:
+  - take-an-rv-or-campervan-road-trip
+  - drive-north-coast-500
+  - drive-a-scenic-byway
+  - drive-route-66
+- id: take-a-mental-health-first-aid-course
+  title: Take a Mental Health First Aid course
+  category: connect
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Mental Health First Aid courses teach a simple action plan for noticing when someone may be struggling, starting the conversation and helping them toward professional support. The course runs in
+    both the UK and the US, takes 14 hours in the UK, or in the US a day-long session or 2 hours of online pre-work plus a half day, and the certificate lasts three years in both countries.
+  start:
+  - 'Find a course: in the UK, use the "Find this course near you" search on MHFA England''s site (it covers online courses too); in the US, use Find a Course on Mental Health First Aid USA''s site.'
+  - Choose a format. MHFA England runs four sessions in person or online; in the US you can take it fully in person, blended in person or fully virtual (blended courses start with 2 hours of self-paced
+    online work).
+  - Book through the course listing (in the US you secure your seat by contacting the Instructor), and note the date your certificate runs out so you can take the refresher.
+  links:
+  - label: 'MHFA England: Mental Health First Aid course for individuals'
+    url: https://mhfaengland.org/individuals/adult/mental-health-first-aid/
+    region: uk
+    checked: '2026-12-01'
+  - label: 'Mental Health First Aid USA: how training works and Find a Course'
+    url: https://mentalhealthfirstaid.org/individuals/training-process/
+    region: us
+    checked: '2026-12-01'
+  - label: 'Michigan State University Extension: Mental Health First Aid FAQs'
+    url: https://canr.msu.edu/mental-health-first-aid/faqs
+    region: us
+    checked: '2026-12-01'
+  seo_title: 'Mental Health First Aid course: UK and US compared'
+  description: What a Mental Health First Aid course teaches, how long it takes, what it costs and how long the certificate lasts, for MHFA England and MHFA USA.
+  detail:
+  - h: What the course teaches
+    p:
+    - MHFA England says that by the end of its course you should be able to explain what mental health is, look after your own wellbeing, describe the signs of possible poor mental health, explain some
+      risk factors, use the ALGEE action plan in a conversation, and describe the role of an MHFAider. It is instructor-led, with group discussion and activities, for up to 16 people, and needs no prior
+      mental health knowledge. You get a digital certificate and manual, a wallet card with the action plan, and three years of access to the MHFAider Support App.
+    - Mental Health First Aid USA, managed by the National Council for Mental Wellbeing and the Missouri Department of Mental Health, teaches the same ALGEE action plan, a set of steps you can use in any
+      order, including checking whether the person needs help, listening with care and respect, and helping them find professional support. It says plainly that MHFA is not meant to take the place of professional
+      help, and that First Aiders do not diagnose or provide therapy. Adult MHFA teaches adults to help other adults; Youth MHFA teaches adults to help young people aged 12 to 18.
+    - MHFA USA describes the training as a way to give support to someone until the right kind of help is available. If you want to keep using what you learn, a listening helpline or befriending role is
+      one place to do it.
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format and length
+      - Cost (as last listed)
+      rows:
+      - - MHFA England, Mental Health First Aid
+        - Four sessions, 14 hours in total, online (four half days recommended) or face to face; valid for three years
+        - £325 (about $423) recommended price, plus VAT where applicable; instructors set their own prices
+      - - Mental Health First Aid USA, Adult or Youth
+        - A day-long in-person session, or 2 hours of self-paced online work then a half-day session online or in person; valid for 3 years
+        - Pricing varies; each instructor sets fees, and some states, cities and organizations subsidize courses
+      - - Michigan State University Extension, Adult MHFA (open to anyone in the US)
+        - 2 hours of online pre-work, about 8 hours on Zoom in one day or two 4-hour days, about 30 minutes follow-up; 18 and over
+        - $45 (about £35)
+      - - Mental Health First Aid USA, recertification
+        - Online, under 60 minutes, after three or more years
+        - $30.95 (about £24)
+    after: MHFA England recommends its MHFA Refresher course every three years. In the US, you can recertify online or retake the full course.
+  faq:
+  - q: How long is a Mental Health First Aid course?
+    a: MHFA England's course is four sessions totaling 14 hours. In the US, it is a day-long session, or about 2 hours of self-paced work plus a half-day with an instructor.
+  - q: How long does a Mental Health First Aid certificate last?
+    a: Three years in both countries. MHFA England recommends a refresher every three years, and MHFA USA offers online recertification for $30.95 (about £24), as last listed.
+  - q: Is Mental Health First Aid training free?
+    a: MHFA USA says instructors set their own fees, and some states, cities and organizations subsidize the training; MHFA England lists a recommended price of £325 (about $423) plus VAT where applicable,
+      as last listed.
+  - q: Does Mental Health First Aid make you a counselor?
+    a: No. MHFA USA says the course is not meant to replace professional help and that First Aiders do not diagnose or provide therapy.
+  sources:
+  - label: MHFA England, Mental Health First Aid (individuals)
+    url: https://mhfaengland.org/individuals/adult/mental-health-first-aid/
+    checked: '2026-12-01'
+  - label: Mental Health First Aid USA, Training process
+    url: https://mentalhealthfirstaid.org/individuals/training-process/
+    checked: '2026-12-01'
+  - label: Mental Health First Aid USA, FAQ
+    url: https://mentalhealthfirstaid.org/faq/
+    checked: '2026-12-01'
+  - label: Mental Health First Aid USA, Programs
+    url: https://www.mentalhealthfirstaid.org/programs/
+    checked: '2026-12-01'
+  - label: Mental Health First Aid USA, Pricing
+    url: https://mentalhealthfirstaid.org/pricing/
+    checked: '2026-12-01'
+  - label: Mental Health First Aid USA, Recertification
+    url: https://mentalhealthfirstaid.org/recertification/
+    checked: '2026-12-01'
+  - label: Michigan State University Extension, Mental Health First Aid FAQs
+    url: https://canr.msu.edu/mental-health-first-aid/faqs
+    checked: '2026-12-01'
+  kit:
+  - name: Pocket notebook
+    why: for jotting the action plan and local helpline numbers
+    url: https://www.amazon.co.uk/s?k=pocket+notebook
+  - name: Card wallet
+    why: for carrying the course's action plan card
+    url: https://www.amazon.co.uk/s?k=card+wallet+slim
+  related:
+  - learn-first-aid
+  - volunteer-with-samaritans
+  - become-a-dementia-friend
+  - volunteer-as-a-befriender
+- id: volunteer-as-a-medicare-counselor
+  title: Volunteer as a Medicare counselor (SHIP)
+  category: connect
+  kind: habit
+  effort: moderate
+  cost: free
+  time: months
+  setting: either
+  company: others
+  regions:
+  - us
+  - uk
+  why: US states run State Health Insurance Assistance Programs (SHIPs), whose trained counselors sit down one to one with people working out Medicare enrollment, coverage and costs, and many of those counselors
+    are volunteers. Arizona's SHIP says no prior Medicare or insurance experience is required; the program trains you and, in some states, certifies you.
+  start:
+  - Find your state's SHIP through shiphelp.org and look for its volunteer page or application form.
+  - Check the next training dates. Arizona ran a five-week course on Wednesdays in June 2026; Iowa ran six weekly morning sessions in May and June, with applications closing in April.
+  - Expect a background check and a conflict-of-interest rule. Illinois asks you to agree to a background check, and North Carolina does not accept active insurance salespeople.
+  links:
+  - label: 'SHIP National Technical Assistance Center: find your local SHIP'
+    url: https://shiphelp.org/?amp=
+    region: us
+    checked: '2026-12-01'
+  - label: 'Arizona SHIP: become a SHIP volunteer'
+    url: https://azship.org/volunteer/
+    region: us
+    checked: '2026-12-01'
+  - label: 'Indiana SHIP: apply to become a SHIP counselor'
+    url: https://secure.in.gov/ship/ship-new-counselor-application
+    region: us
+    checked: '2026-12-01'
+  - label: 'SMP Resource Center: become a Senior Medicare Patrol volunteer'
+    url: https://smpresource.org/?p=329
+    region: us
+    checked: '2026-12-01'
+  - label: 'Age UK Berkshire: information and advice volunteer'
+    url: https://ageuk.org.uk/berkshire/get-involved/volunteer/information-and-advice-volunteer
+    region: uk
+    checked: '2026-12-01'
+  seo_title: How to become a SHIP Medicare volunteer counselor
+  description: How to volunteer as a SHIP Medicare counselor or Senior Medicare Patrol volunteer, with training, certification, hours and checks from state programs.
+  detail:
+  - h: What the work involves
+    p:
+    - SHIPs offer in-depth, one-on-one counseling on Medicare, and their national help site, shiphelp.org, is funded by the federal Administration for Community Living. Iowa's program describes its help
+      as free, confidential and unbiased, and says nearly 400 certified volunteer counselors help more than 40,000 Iowans a year. Some counselors work by phone or video; others meet people in person, for
+      example at a public library.
+    - Rules vary by state. Illinois asks counselors to complete the initial training, pass a certification exam, agree to a background check, keep up with ongoing education, complete a contact report for
+      each session and log their SHIP activities in the STARS system each month. North Carolina asks certified volunteers for 40 hours of service a calendar year and quarterly follow-up meetings, and bars
+      anyone who, or whose immediate family member, actively sells insurance. Indiana runs a criminal history check before it processes an application.
+    - Senior Medicare Patrol (SMP) is a sister program focused on fraud, errors and abuse. Its volunteers may help with admin, staff health fair booths, give talks, or review Medicare Summary Notices with
+      people. AARP reports that in Florida, Washington and some other states SMP volunteers must also be SHIP counselors, and that training and time commitments vary a lot by state.
+  - h: Ways in compared
+    table:
+      head:
+      - Program
+      - What you do
+      - Training and time (as last listed)
+      rows:
+      - - Arizona SHIP
+        - One-to-one Medicare counseling, by phone, video or in person
+        - Free five-week training, Wednesdays, June 3 to July 1, 2026; no Medicare experience needed
+      - - Iowa SHIIP-SMP
+        - Volunteer counselor at a local sponsor site
+        - Six weekly sessions, 9am to 12pm, May to June 2026; applications closed April 20
+      - - Illinois SHIP
+        - Counselor through a local sponsoring agency
+        - Initial training and certification exam; background check; ongoing education
+      - - North Carolina SHIIP
+        - Certified volunteer counselor
+        - Online basic training; 40 hours of service a calendar year; quarterly meetings
+      - - Senior Medicare Patrol (any state)
+        - Admin, exhibits, talks, counseling on billing, fraud cases
+        - Varies by state; one Texas volunteer told AARP he had four weeks of training
+      - - Age UK Berkshire (UK, not the same thing)
+        - Information and advice on benefits, health and social care, housing
+        - Training provided; at least 4 hours a week for at least a year; DBS check
+    after: SHIP is a US program. A comparable UK role is information and advice volunteering with a local Age UK, which covers welfare benefits, health and social care and housing, and asks for a DBS check
+      (the UK criminal record check) and two referees.
+  faq:
+  - q: Do I need insurance experience to be a SHIP counselor?
+    a: No. Arizona's SHIP says no prior Medicare or insurance experience is required, and states provide the training. You usually cannot be an active insurance salesperson.
+  - q: How many hours do SHIP volunteers give?
+    a: It depends on the state. North Carolina asks certified counselors for 40 hours of volunteer service per calendar year, plus quarterly meetings.
+  - q: What is the difference between SHIP and Senior Medicare Patrol?
+    a: SHIP counselors help people with Medicare enrollment, coverage and costs. Senior Medicare Patrol volunteers focus on spotting and reporting Medicare fraud, errors and abuse, and in some states must
+      also be SHIP counselors.
+  - q: Can I volunteer as a Medicare counselor from home?
+    a: In some states, yes. Arizona says some counselors help by phone or video apps such as Zoom, while others meet people in person.
+  sources:
+  - label: SHIP National Technical Assistance Center, Get Medicare help from your local SHIP program
+    url: https://shiphelp.org/?amp=
+    checked: '2026-12-01'
+  - label: Arizona SHIP, Make a real impact, become a SHIP volunteer
+    url: https://azship.org/volunteer/
+    checked: '2026-12-01'
+  - label: Iowa SHIIP-SMP, SHIIP-SMP seeking new volunteers
+    url: https://shiip.iowa.gov/shiip-smp-seeking-new-volunteers
+    checked: '2026-12-01'
+  - label: Illinois Department on Aging, SHIP counselor
+    url: https://ilaging.illinois.gov/ship/ship-counselor.html
+    checked: '2026-12-01'
+  - label: North Carolina Department of Insurance, SHIIP volunteer counselor participation requirements
+    url: https://ncdoi.gov/documents/consumer/shiip/volunteer-counselor-participation-requirements-1/open
+    checked: '2026-12-01'
+  - label: Indiana SHIP, Apply to become a SHIP counselor
+    url: https://secure.in.gov/ship/ship-new-counselor-application
+    checked: '2026-12-01'
+  - label: SMP Resource Center, Become a volunteer
+    url: https://smpresource.org/?p=329
+    checked: '2026-12-01'
+  - label: AARP, How to become a volunteer for your local Senior Medicare Patrol
+    url: https://www.aarp.org/medicare/how-to-volunteer-for-senior-medicare-patrol/
+    checked: '2026-12-01'
+  - label: Age UK Berkshire, Information and advice volunteer
+    url: https://ageuk.org.uk/berkshire/get-involved/volunteer/information-and-advice-volunteer
+    checked: '2026-12-01'
+  inspire:
+  - kind: read
+    person: Betsy Dubin, from Gainesville, Florida
+    line: A retired accountant and controller who became a SHINE Medicare counselor, saved one client $13,500 on a Part D plan, and went on to teach people to spot fraudulent charges with Senior Medicare
+      Patrol.
+    title: How to Become a Volunteer for Your Local Senior Medicare Patrol
+    outlet: AARP
+    url: https://www.aarp.org/medicare/how-to-volunteer-for-senior-medicare-patrol/
+    checked: '2026-12-01'
+  kit:
+  - name: Headset with microphone
+    why: for counseling sessions given by phone or video
+    url: https://www.amazon.co.uk/s?k=headset+with+microphone
+  - name: Document wallet folders
+    why: for keeping training notes and handouts together
+    url: https://www.amazon.co.uk/s?k=document+wallet+folders
+  related:
+  - volunteer-with-citizens-advice
+  - volunteer-as-a-tax-preparer
+  - volunteer-as-a-befriender
+  - join-americorps-seniors
