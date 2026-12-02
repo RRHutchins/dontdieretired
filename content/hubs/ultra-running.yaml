@@ -299,16 +299,19 @@ events:
   place: La Réunion, Indian Ocean (France)
   country: France (Réunion)
   continent: africa
-  km: [180, 106, 70, 50]
-  distances: Diagonale des Fous 180 km; Trail de Bourbon 106 km; Mascareignes and Métis Trail shorter
-  climb: 10,200 m (Diagonale des Fous)
-  terrain: [mountain, island]
+  km: [170, 100, 70, 50]
+  distances: Diagonale des Fous 170 km, Trail de Bourbon 100 km, Mascareignes 70 km, Trail de la Métis 50 km (plus the Zembrocal relay)
+  climb: "Diagonale des Fous: 10,500 m+; Trail de Bourbon: 6,090 m+; Mascareignes: 4,000 m+; Métis: 2,500 m+"
+  terrain: [mountain, trail, island]
   format: single
   month: [10]
-  entry: [open]
-  entry_note: See the organiser's site.
-  note: The Diagonale crosses the volcanic island from Saint-Pierre in the south to the finish at La Redoute stadium.
-  link: {label: 'Grand Raid: la Diagonale des Fous (French)', url: 'https://www.grandraid-reunion.com/fr/les-courses/la-diagonale-des-fous', checked: '2026-11-17'}
+  entry: [register]
+  entry_note: Register through the official site. On 2 December 2026 the registrations page showed no entry rules for 2027, so check it before planning.
+  note: The flagship Diagonale des Fous covers 170 km with 10,500 m of climbing across La Réunion; race numbers are collected at Ravine Blanche, Saint-Pierre.
+  link: {label: 'Grand Raid de la Réunion: our races', url: 'https://www.grandraid-reunion.com/en/our-races/', checked: '2026-12-02'}
+  more:
+  - {label: 'Grand Raid de la Réunion: home (2027 dates)', url: 'https://www.grandraid-reunion.com/en/', checked: '2026-12-02'}
+  - {label: 'Grand Raid de la Réunion: registrations', url: 'https://www.grandraid-reunion.com/en/registrations/', checked: '2026-12-02'}
 - id: spartathlon
   name: Spartathlon
   series: independent
@@ -993,9 +996,11 @@ events:
   format: stage
   month: [4]
   entry: [open]
-  entry_note: Online application; the organiser says registration is open to all individuals and teams.
+  entry_note: Complete a registration online and pay a deposit to secure your place; the field is limited to 150. The page lists no experience requirement.
   note: Self-supported, so you carry your own food and kit; the whole course is above 2,300 m (7,500 ft), over dunes, salt flats and river crossings.
-  link: {label: 'RacingThePlanet: Atacama Crossing at a glance', url: 'https://www.racingtheplanet.com/chile/atacama-crossing/at-a-glance', checked: '2026-11-19'}
+  walkers: true
+  walkers_note: The organizer estimates that about 60% of competitors mix running and walking and about 20% walk the whole course, and says cut-off times are based on a walking pace of 4 km an hour.
+  link: {label: 'RacingThePlanet: Atacama Crossing at a glance', url: 'https://www.racingtheplanet.com/atacamacrossing/at-a-glance', checked: '2026-12-02'}
 - id: gobi-march
   name: Gobi March
   series: racingtheplanet
@@ -1010,7 +1015,9 @@ events:
   entry: [open]
   entry_note: Online registration with a deposit to hold a place. The page lists no experience requirement.
   note: Runners carry their own gear and food; the organisers provide tents, water and medical support, across steppe, dunes, rocky valleys and river crossings.
-  link: {label: 'RacingThePlanet: Gobi March at a glance', url: 'https://www.racingtheplanet.com/mongolia/gobi-march/at-a-glance', checked: '2026-11-19'}
+  walkers: true
+  walkers_note: The organizer says you may run, walk or mix both, estimates that about 20% walk the whole distance, and says daily cut-offs are designed to accommodate all pacing styles.
+  link: {label: 'RacingThePlanet: Gobi March at a glance', url: 'https://www.racingtheplanet.com/mongolia/gobi-march/at-a-glance', checked: '2026-12-02'}
 - id: kepler-challenge
   name: Kepler Challenge
   series: independent
@@ -3604,6 +3611,236 @@ events:
   entry_dates:
   - {date: '2026-12-31', what: 'Applications close (end of the day, India time)', url: 'https://laultra.in/?p=6032', checked: '2026-12-01'}
   link: {label: 'La Ultra – The High: Choose your La Ultra', url: 'https://laultra.in/?p=6032', checked: '2026-12-01'}
+- id: spine-challenger-south
+  name: Montane Winter Spine Challenger South
+  series: spine
+  place: Edale, Derbyshire to Hawes, North Yorkshire
+  country: England, UK
+  continent: europe
+  km: [174]
+  distances: 108 miles along the southern Pennine Way
+  climb: 5,451 m
+  terrain: [trail, winter]
+  format: single
+  month: [1]
+  entry: [open, qualifier]
+  entry_note: You must be 21 or over; the qualification is an ultra over 60 miles or a previous Montane Spine event, and other experience such as mountain marathons, orienteering, fell races or Bob Graham-type rounds can be considered. 150 places; 2027 is listed as 'Sold out, join the waiting list'. Entries are 'first-come, first-served' through a virtual queue, with a waitlist when full.
+  note: An unsupported winter race over Kinder Plateau, Malham Cove and Pen-y-Ghent that the page calls 'one of Britain's Most Brutal endurance races'.
+  time_limit:
+  - {km: 174, hours: 60}
+  link: {label: 'The Spine Race: Montane Winter Spine Challenger South', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-challenger-south/', checked: '2026-12-02'}
+  more:
+  - {label: Winter Spine 2027 entry information, url: 'https://www.thespinerace.com/winter-spine-2027-entry-information/', checked: '2026-12-02'}
+- id: antelope-canyon-ultras
+  name: Antelope Canyon Ultras
+  series: aravaipa
+  place: Page, Arizona
+  country: USA
+  continent: north-america
+  km: [83, 55]
+  distances: 50 Mile (51.7 miles) and 55K; 30K and half marathon also offered
+  climb: 50 Mile +5,019 ft; 55K +3,413 ft (estimated)
+  terrain: [desert, trail]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: Register through UltraSignup; prices rise in tiers. Registration closes 1 March at 11:59pm MT (year not shown).
+  note: The course runs through slot canyons including Antelope Canyon and over 'deep sand, rising slickrock, and more sand' in the Navajo Nation, with ladders, cables and a via ferrata on the 50 Mile.
+  time_limit:
+  - {km: 83, hours: 19}
+  - {km: 55, hours: 13}
+  link: {label: 'Aravaipa Running: Antelope Canyon Ultras', url: 'https://www.aravaiparunning.com/antelope/', checked: '2026-12-02'}
+- id: ultra-x-wales
+  name: Ultra X Wales
+  series: independent
+  place: Abergavenny, Brecon Beacons
+  country: Wales, UK
+  continent: europe
+  km: [161, 110, 60, 50]
+  distances: 100 miles, 110km (single stage or two-day multi-stage), 60km, 50km; 25km and 12km also offered
+  climb: 100 miles 7,000m+; 110km 4,816m; 60km 2,650m; 50km 2,166m
+  terrain: [mountain, trail]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Tickets are released in three stages; the page shows 'THIRD RELEASE NOW OPEN!' with the 'Last 500 places'.
+  note: A rugged trail race through the Brecon Beacons / Bannau Brycheiniog in which all races are UTMB Index races.
+  time_limit:
+  - {km: 10, hours: 2.5}
+  time_limit_text: 2.5 hours for every 10 km (about 6 miles)
+  link: {label: 'Ultra X: Wales 2027', url: 'https://ultra-x.co/event/ultra-marathon-in-wales/', checked: '2026-12-02'}
+  more:
+  - {label: Ultra X 2027 race calendar, url: 'https://ultra-x.co/mexico', checked: '2026-12-02'}
+- id: burning-river-100
+  name: Burning River Endurance Run
+  series: independent
+  place: Cuyahoga Falls, Ohio
+  country: USA
+  continent: north-america
+  km: [161, 80]
+  distances: 100 miles (out and back) and 50 miles (point to point between Cuyahoga Falls and Silver Springs Park, Stow); marathon and 8-person 100-mile relay also offered
+  climb: 100M about 8,000 ft; 50M about 4,000 ft
+  terrain: [trail]
+  format: single
+  entry: [register]
+  entry_note: Register through RunSignup; fees rise by window. Runners can instead fundraise for charity to waive the fee.
+  note: The 100 miles runs through Cuyahoga Valley National Park and Summit Metro Parks, is a Western States lottery qualifier and is the third leg of the Midwest Grand Slam of Ultrarunning. The 100-mile has a 2am early start with 32 hours to finish (30 hours from the 4am start).
+  time_limit:
+  - {km: 161, hours: 30}
+  - {km: 80, hours: 15}
+  entry_dates:
+  - {date: '2027-06-30', what: Deadline to reach the fundraising minimum for a fee-waived entry, url: 'https://www.westernreserveracing.com/burning-river-endurance-run-and-relay', checked: '2026-12-02'}
+  link: {label: 'Western Reserve Racing: Burning River Endurance Run and Relay', url: 'https://www.westernreserveracing.com/burning-river-endurance-run-and-relay', checked: '2026-12-02'}
+- id: haliburton-forest-trail-race
+  name: Haliburton Forest Trail Race
+  series: independent
+  place: Haliburton Forest and Wild Life Reserve
+  country: Canada
+  continent: north-america
+  km: [161, 80, 50]
+  distances: 100 miles (4 loops), 50 miles (2 loops) and 50K; 26K and 12K also offered
+  terrain: [trail]
+  format: single
+  entry: [register]
+  entry_note: Register online through Race Roster; the 2027 registration date is not posted yet (2026 registration opened in January 2026).
+  note: Run since 1993 on privately owned forest land that the page describes as 'heavily forested, hilly and filled with lakes and streams'.
+  link: {label: 'Haliburton Forest Trail Race', url: 'https://haliburtonforest100.org/', checked: '2026-12-02'}
+  more:
+  - {label: Course descriptions, url: 'https://www.haliburtonforest100.org/course-descriptions/', checked: '2026-12-02'}
+- id: tenerife-bluetrail
+  name: Tenerife Bluetrail by UTMB
+  series: utmb
+  place: Los Cristianos to Puerto de la Cruz, Tenerife
+  country: Spain
+  continent: europe
+  km: [110, 82, 68]
+  distances: 110k, 82k and 68k (also 47k, 24k, 47k relay and a 6.5 km Vertical Night Challenge)
+  climb: '110k: 6,250 m+; 82k: 3,300 m+; 68k: 3,600 m+'
+  terrain: [mountain, trail, island]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Register through the UTMB registration portal. On 2 December 2026 the event page listed every race from the 24k up as full. Each race lists Running Stones (4 for the 110k, 3 for the 82k and 68k).
+  note: The 110k crosses the island from the south coast to the north coast through Teide National Park and over the summit of Mount Teide (3,555 m).
+  time_limit:
+  - {km: 110, hours: 27}
+  link: {label: 'Tenerife Bluetrail by UTMB 2027', url: 'https://tenerife.utmb.world/', checked: '2026-12-02'}
+  more:
+  - {label: Tenerife Bluetrail 110k race page, url: 'https://tenerife.utmb.world/races/tbt-100M', checked: '2026-12-02'}
+- id: stubai-ultra-trail
+  name: Stubai Ultra Trail by UTMB
+  series: utmb
+  place: Neustift im Stubaital, Tyrol
+  country: Austria
+  continent: europe
+  km: [100, 57]
+  distances: Stubai 100 (100 km) and Stubai Ultra (57 km); also 31 km, 23 km and 14 km
+  climb: 'Stubai 100: 5,800 m+; Stubai Ultra: 4,200 m+'
+  terrain: [mountain, trail]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Register online. On 2 Dec 2026 the page showed every race as open and said priority registration was open. The Stubai 100 lists 3 Running Stones and the Stubai Ultra lists 2.
+  note: All routes start and finish in Neustift and run through the Stubai Valley.
+  link: {label: 'Stubai Ultra Trail by UTMB 2027', url: 'https://stubai.utmb.world/', checked: '2026-12-02'}
+- id: ikara-ultra
+  name: Ikara Ultra Trail Marathon
+  series: independent
+  place: Wilpena Pound, Flinders Ranges, South Australia
+  country: Australia
+  continent: oceania
+  km: [170, 110, 100, 80, 50]
+  distances: 100 Mile (about 170 km), 100 KM (about 110 km), NorthSouth 50+50 (two days), 50 Mile and 50 KM
+  terrain: [trail]
+  format: single
+  month: [4, 5]
+  entry: [register, qualifier]
+  entry_note: Register through Race Roster, which the official site links to. For the 100 Mile you must have finished an 80 to 100 km race in the 18 months before the event.
+  note: The 100 Mile follows the Heysen Trail from Mt Little Station to Ikara and then loops north through Wilcolo, Yanyanna, Trezona and Aroona before finishing at Wilpena Pound.
+  walkers: true
+  walkers_note: 'The 100 KM has a Friday 3 pm start for runners expecting to take longer: the race page says 22+ hour runners and the Race Roster page says 20+ hour runners. Sub-20 hour runners start on Saturday at 6 am.'
+  entry_dates:
+  - {date: '2027-04-11', what: '100 Mile: deadline to meet the qualifying-race requirement', url: 'https://www.ikaraultra.com/100mile', checked: '2026-12-02'}
+  link: {label: 'Ikara Ultra Trail Marathon 2027', url: 'https://www.ikaraultra.com/', checked: '2026-12-02'}
+  more:
+  - {label: Ikara 100 Mile page, url: 'https://www.ikaraultra.com/100mile', checked: '2026-12-02'}
+  - {label: Ikara 100 KM page, url: 'https://www.ikaraultra.com/100km', checked: '2026-12-02'}
+  - {label: 'Registration: 2027 Ikara Ultra on Race Roster', url: 'https://raceroster.com/events/2027/127012/2027-ikara-ultra', checked: '2026-12-02'}
+- id: khardung-la-challenge
+  name: Khardung La Challenge
+  series: independent
+  place: Khardung village to Leh, Ladakh
+  country: India
+  continent: asia
+  km: [72]
+  distances: 72 km
+  climb: Starts at 3,975 m and crosses Khardung La (5,370 m), with about 60 km above 4,000 m
+  terrain: [mountain]
+  format: single
+  month: [9]
+  entry: [application, qualifier]
+  entry_note: Apply online and pay a non-refundable application fee. You must meet one of six eligibility criteria, for example finishing the 2026 Ladakh Marathon in under 6 hours, and be 20 or older on race day. Applications are verified within 15 working days.
+  note: The race climbs from Khardung village over Khardung La at 5,370 m and then descends to Leh Market.
+  time_limit:
+  - {km: 72, hours: 14}
+  link: {label: 'Ladakh Marathon: Khardung La Challenge 2027', url: 'https://ladakhmarathon.com/races/khardung-la-challenge', checked: '2026-12-02'}
+- id: mds-120-jordan
+  name: MDS 120 Jordan
+  series: mds
+  place: Wadi Rum Desert (arrive via Amman)
+  country: Jordan
+  continent: asia
+  km: [120, 100, 70]
+  distances: 70, 100 or 120 km, your choice, in three stages (about 25 to 30 km, then 20, 40 or 60 km, then about 25 to 30 km)
+  terrain: [desert]
+  format: stage
+  month: [10, 11]
+  entry: [register]
+  entry_note: The 2027 edition (30 October to 6 November 2027) is listed as open, with a Register Now link. You need an official medical certificate signed by a doctor less than 90 days before the start (a PPS certificate is not accepted). The page lists no experience requirement.
+  note: 'Fully self-sufficient for food: you carry four days of food, and water is handed out at checkpoints and after each stage. The page advertises generous cut-offs with a minimum speed of 3.5 km/h.'
+  walkers: true
+  walkers_note: The organizer says "Whether you prefer walking or running, choose the challenge that suits you", with a minimum speed of 3.5 km/h.
+  link: {label: 'Marathon des Sables: MDS 120 Jordan 2027', url: 'https://marathondessables.com/en/event/mds-120-jordan-2027', checked: '2026-12-02'}
+- id: ultra-x-scotland
+  name: Ultra X Scotland
+  series: independent
+  place: Inverness and Loch Ness (Dores, Fort Augustus)
+  country: Scotland, UK
+  continent: europe
+  km: [161, 110, 60, 50]
+  distances: 100 Mile (Inverness loop), 110 km single stage or two-day multi-stage (Dores to Inverness via Fort Augustus), 60 km, 50 km; also 25 km and The Dash
+  terrain: [trail]
+  format: single
+  month: [5]
+  entry: [ballot]
+  entry_note: 'The organizer says Ultra X Scotland "has outgrown open entry": 2027 places are allocated by a random ballot, with some places kept for charity fundraisers, GB Slam entrants and previous participants; entries may reopen later if places remain. The 100 Mile is limited to 100 places.'
+  note: Hill tracks and forest trails above Loch Ness, "with the water in view for much of the day"; the event village is at Queen's Park Athletics Stadium, Inverness.
+  time_limit:
+  - {km: 161, hours: 40}
+  - {km: 110, hours: 30}
+  link: {label: 'Ultra X: Scotland 2027', url: 'https://ultra-x.co/event/ultra-marathon-in-scotland/', checked: '2026-12-02'}
+  more:
+  - {label: 'Ultra X: Scotland 2027 ballot', url: 'https://ultra-x.co/blog/ultra-x-scotland-2027-ballot/', checked: '2026-12-02'}
+- id: baie-du-mont-saint-michel-by-utmb
+  name: Baie du Mont-Saint-Michel by UTMB
+  series: utmb
+  place: Mont-Saint-Michel to Granville, Normandy
+  country: France
+  continent: europe
+  km: [153]
+  distances: 100M (153 km, 2,200 m+) from Mont-Saint-Michel to Granville's Haute Ville; also 100K, 50K (Avranches) and 20K (Jullouville)
+  climb: 2,200 m+ (100M)
+  terrain: [trail]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register through the UTMB event site. On 2 December 2026 all four races for 14 to 17 October 2027 were listed as full; the 100M page offered a "Get notified" button and listed 4 Running Stones.
+  note: The 100M starts at Mont-Saint-Michel at 22:00 and crosses the bay, salt marshes, forest trails and coastal cliffs, with a maximum race time of 29 hours 30 minutes.
+  time_limit:
+  - {km: 153, hours: 29.5}
+  link: {label: 'Baie du Mont-Saint-Michel by UTMB: 100M', url: 'https://montsaintmichel.utmb.world/races/UTBMSM', checked: '2026-12-02'}
+  more:
+  - {label: 'Baie du Mont-Saint-Michel by UTMB: race list', url: 'https://montsaintmichel.utmb.world/races', checked: '2026-12-02'}
 guides:
 - slug: kit-by-environment
   title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
@@ -3710,7 +3947,7 @@ guides:
       head: [Race, How entry works, What you need first]
       rows:
       - [Western States 100, 'Lottery: registration in November, draw on the first Saturday in December', 'A qualifying race in the allotted time during the one-year qualifying period; you must be 18 or over on race day']
-      - [UTMB, Lottery, 'At least one Running Stone from the past 24 months and a UTMB Index (2026 rules; the 2027 conditions were not yet published on December 1, 2026)']
+      - [UTMB, Lottery, 'At least one Running Stone from the past 24 months and a UTMB Index (2026 rules; the 2027 conditions were not yet published on December 2, 2026)']
       - [Hardrock 100, Lottery in early December, See the race's rules]
       - [Leadville Trail 100, Lottery in early December, 'None for the lottery; entry coins are also won at other Leadville series races']
       - [Lakeland 100 and 50, 'Ballot that opens on September 1 for 48 hours', 'Set criteria for the 100, such as a Lakeland 50 finish in under 16 hours; none for the 50']
@@ -3732,11 +3969,13 @@ guides:
     p:
     - Under the 2026 rules, to enter the lottery for UTMB, CCC or OCC in Chamonix you needed at least one Running Stone earned in the previous two years, and Running Stones come only from finishing a UTMB World Series event. Each finish adds stones, which improve your chances in the draw. The four Majors (Ultra-Trail Australia, Val d'Aran, Kodiak and Chiang Mai for 2026) give double stones.
     - From 2026, runners who commit to reaching the Chamonix valley without a car, by a lower-carbon route, get a 30% boost in the lottery. Western States finishers also earn stones through an agreement between the two races.
-    - On December 1, 2026, UTMB's registration conditions page still said only "We are currently preparing the registration conditions for the 2027 edition." Check that page before you plan a season around stones.
+    - On December 2, 2026, UTMB's registration conditions page still said "We are currently preparing the registration conditions for the 2027 edition" and that the details would follow in the coming months. Check that page before you plan a season around stones.
   - h: Entry windows and ballots
     p:
     - Comrades, in South Africa, shows how a race can use several routes in one year. For its 2027 centenary edition the cap rose to 28,000. A first window, first come, first served, opened on August 25, 2026, for runners holding Green and Yellow Numbers and for 1,000 charity entries; the race says the Green and Yellow entries were all taken within about seven hours. A second window was for members of the Comrades Marathon Association, and a general ballot ran from September 9 to 22, 2026, with the draw the next day.
     - You can enter Comrades before you qualify, but you must run an officially timed marathon in under five hours between June 15, 2026, and May 3, 2027, and update your entry profile by May 3.
+    - Some races have moved from open entry to a ballot. Ultra X says its Scotland race, run on trails above Loch Ness with distances up to 100 miles, "has outgrown open entry", so 2027 places are drawn at random in a ballot. Charity fundraisers and GB Slam entrants can be guaranteed a place but still enter through the ballot, a limited number of places may go to previous participants outside it, and entries "may reopen at a later date" if places remain.
+    - Other races keep first come, first served but manage the rush. The Spine's 2027 entry page says "Entries are still first-come, first-served", through a virtual queue, and if a race is full you can join the waitlist.
   - h: Qualifying races
     p:
     - Many races want proof that you can finish. Centurion's 100-mile races ask for a 50-mile finish inside 15 hours. The Spine's Challenger races ask for an ultra of over 60 miles, and the full Winter Spine says plainly, "This isn't a beginner friendly race." Lakeland's 100 accepts, among other routes, a Lakeland 50 finish in under 16 hours from 2025 or 2026, and its organizers say the 100 "should not be approached as a first time ultra event." Two Oceans counts any officially measured and timed marathon or longer race inside its window.
@@ -3747,7 +3986,7 @@ guides:
     - If you want a first ultra in Britain without a lottery or qualifier, the Lakeland 50 has no entry criteria, though its organizers advise that you have already completed at least marathon distance on mountain terrain, ask for night navigation skills because the course is not waymarked, and say it is feasible to walk the whole 50 miles within the time limit at a steady pace; entry is by ballot. Dragon's Back's two-day and Hatchling formats ask only for a declaration. Two Oceans in Cape Town is 56 km on road, with a marathon qualifying time. Use the finder to filter for open entry in your region, and the entry dates page on this hub to see which windows open next.
   faq:
   - q: What is a Running Stone?
-    a: A token earned by finishing a UTMB World Series race. Under the 2026 rules you needed at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improved your chances. UTMB had not published its 2027 conditions on December 1, 2026.
+    a: A token earned by finishing a UTMB World Series race. Under the 2026 rules you needed at least one from the previous 24 months to enter the lottery for UTMB, CCC or OCC, and more stones improved your chances. UTMB had not published its 2027 conditions on December 2, 2026.
   - q: How do I qualify for Western States?
     a: Finish a qualifying race in the allotted time during the one-year qualifying period, then enter the lottery in November. The race publishes the list of qualifying races, and each year you apply without getting in increases your tickets.
   - q: How many tickets will I have in the Western States lottery?
@@ -3762,13 +4001,15 @@ guides:
   - {label: 'Western States, Frequently asked questions', url: 'https://www.wser.org/frequently-asked-questions/', checked: '2026-11-30'}
   - {label: 'Western States, HOKA Golden Ticket races', url: 'https://www.wser.org/golden-ticket-races/', checked: '2026-11-30'}
   - {label: 'Western States, UTMB World Series', url: 'https://www.wser.org/utmb-world-series/', checked: '2026-11-17'}
-  - {label: 'HOKA UTMB Mont-Blanc, Registration conditions (2027: information coming soon)', url: 'https://montblanc.utmb.world/races-runners/registrationconditions', checked: '2026-11-30'}
+  - {label: 'HOKA UTMB Mont-Blanc, Registration conditions (2027: information coming soon)', url: 'https://montblanc.utmb.world/races-runners/registrationconditions', checked: '2026-12-02'}
   - {label: 'HOKA UTMB Mont-Blanc, UTMB World Series Finals', url: 'https://montblanc.utmb.world/discover/the-event/utmb-world-series', checked: '2026-11-17'}
   - {label: 'HOKA UTMB Mont-Blanc, Responsible mobility and the lottery boost', url: 'https://montblanc.utmb.world/get-involved/take-action/reduction-des-emissions-carbone-et-mobilite', checked: '2026-11-17'}
   - {label: 'UTMB World Series, The 2026 season', url: 'https://utmb.world/news/new-season-2026', checked: '2026-11-17'}
   - {label: 'Hardrock 100', url: 'https://hardrock100.com/', checked: '2026-11-17'}
   - {label: 'Leadville Race Series, Silver Rush 50 (LT100 qualification)', url: 'https://www.leadvilleraceseries.com/run/silverrush50run/', checked: '2026-11-17'}
   - {label: 'Lakeland 50 and 100, Enter', url: 'https://lakeland100.com/enter-the-event/', checked: '2026-11-30'}
+  - {label: 'Ultra X, Ultra X Scotland 2027 ballot', url: 'https://ultra-x.co/blog/ultra-x-scotland-2027-ballot/', checked: '2026-12-02'}
+  - {label: 'The Spine Race, Winter Spine 2027 entry information', url: 'https://www.thespinerace.com/winter-spine-2027-entry-information/', checked: '2026-12-02'}
   - {label: 'The Spine Race, Challenger North', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-challenger-north/', checked: '2026-12-01'}
   - {label: 'The Spine Race, Montane Winter Spine (entry requirements)', url: 'https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/', checked: '2026-12-01'}
   - {label: 'Canal Race CIC, GUCR 145 2027', url: 'https://canalrace.org.uk/gucr-145-2027/', checked: '2026-12-01'}
