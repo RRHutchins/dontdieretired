@@ -186,9 +186,11 @@ def main():
         if acc >= 100:
             pts.append(b); cum.append(tot); acc = 0.0
     if pts[-1] != line[-1]: pts.append(line[-1]); cum.append(tot)
-    if hav(pts[0], (55.94, -4.32)) > hav(pts[-1], (55.94, -4.32)) and "highland" in name.lower():
-        # make the West Highland Way run south to north, Milngavie first, as the race does
-        pts = pts[::-1]; cum = [tot - c for c in cum[::-1]]
+    if len(sys.argv) > 4:
+        # run the line in the race's direction: the end nearer the given start point comes first
+        st0 = tuple(float(v) for v in sys.argv[4].split(","))
+        if hav(pts[0], st0) > hav(pts[-1], st0):
+            pts = pts[::-1]; cum = [tot - c for c in cum[::-1]]
 
     # heights from terrain tiles at z12 (about 38 m per pixel at the equator, ~22 m in Scotland)
     zh = 12
@@ -237,8 +239,10 @@ def main():
     k[sea] = 1.0
     img = np.clip(rgb * k[:, :, None], 0, 255).astype(np.uint8)
     im = Image.fromarray(img)
-    if im.width > 1400:
-        im = im.resize((1400, round(im.height * 1400 / im.width)), Image.LANCZOS)
+    big_side = max(im.width, im.height)
+    if big_side > 1500:
+        k = 1500 / big_side
+        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
     im.save(os.path.join(OUT, f"{out_id}-terrain.jpg"), quality=82, optimize=True)
 
     res = {
