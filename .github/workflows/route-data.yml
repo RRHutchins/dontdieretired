@@ -1,0 +1,25 @@
+name: Race map prototype - route data
+# Prototype only (Robin, 2 Dec 2026). Runs on pushes to this branch, never on main, so nothing deploys.
+on:
+  push:
+    branches: [route-data-prototype]
+    paths: ["tools/routes/**", ".github/workflows/route-data.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    if: "!contains(github.event.head_commit.message, '[route-data]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests numpy pillow
+      - run: python tools/routes/fetch_route.py west-highland-way-race "West Highland Way" "55.8,-5.5,56.9,-4.1"
+      - name: Commit results
+        run: |
+          git config user.name "route-data bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/routes/out
+          git commit -m "Route data for race map prototype [route-data]" || echo "nothing to commit"
+          git push
