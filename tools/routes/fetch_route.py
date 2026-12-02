@@ -147,14 +147,22 @@ def main():
     # 2) the OpenStreetMap API itself: the relation with all its ways and nodes
     if line is None and rid:
         try:
-            r = requests.get(f"https://api.openstreetmap.org/api/0.6/relation/{rid}/full.json", headers=UA, timeout=180)
-            print("osm api", r.status_code, len(r.content))
-            els = r.json()["elements"]
-            nodes = {e["id"]: e for e in els if e["type"] == "node"}
-            wd = {e["id"]: e for e in els if e["type"] == "way"}
-            relm = next(e for e in els if e["type"] == "relation" and e["id"] == rid)
-            ways = [{"geometry": [{"lat": nodes[n]["lat"], "lon": nodes[n]["lon"]} for n in wd[m["ref"]]["nodes"] if n in nodes]}
-                    for m in relm["members"] if m["type"] == "way" and m["ref"] in wd]
+            def rel_ways(r_id, depth=0):
+                r = requests.get(f"https://api.openstreetmap.org/api/0.6/relation/{r_id}/full.json", headers=UA, timeout=180)
+                print("osm api", r_id, r.status_code, len(r.content))
+                els = r.json()["elements"]
+                nodes = {e["id"]: e for e in els if e["type"] == "node"}
+                wd = {e["id"]: e for e in els if e["type"] == "way"}
+                relm = next(e for e in els if e["type"] == "relation" and e["id"] == r_id)
+                out = []
+                for m in relm["members"]:
+                    if m["type"] == "way" and m["ref"] in wd and m.get("role", "") in ("", "main", "forward", "backward"):
+                        out.append({"geometry": [{"lat": nodes[n]["lat"], "lon": nodes[n]["lon"]} for n in wd[m["ref"]]["nodes"] if n in nodes]})
+                    elif m["type"] == "relation" and depth < 2 and m.get("role", "") in ("", "main", "section", "stage"):
+                        time.sleep(1)
+                        out += rel_ways(m["ref"], depth + 1)
+                return out
+            ways = rel_ways(rid)
             print("member ways", len(ways))
             line, left = stitch(ways)
         except Exception as ex:
