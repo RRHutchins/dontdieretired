@@ -423,6 +423,18 @@
       let wk = iso(addDays(parse(d), -7)); if (wk < t0) wk = t0;
       steps.forEach(s => { const m = /^start-(\d+)$/.exec(s.id); if ((s.id === 'dates' || (m && +m[1] < BW.step)) && s.date > wk) s.date = wk; });
     }
+    // 2c. "Plan this race" (2 Dec 2026): when the plan's day is a race's day (a race page passes ?on=), that race's own entry
+    //     and ballot dates from the organizer's page become fixed booking steps, on their own dates, between today and the race.
+    //     Ids are entry-<yyyymmdd>-<n>, so a reader's ticks stay with the date. A month plan has no day, so gets none.
+    if (!byMonth && a.races && S.race_date) {
+      const t0 = iso(today);
+      a.races.filter(r => r.day === plan.date).forEach(r => r.dates.forEach((d, i) => {
+        if (d.date < t0 || d.date > plan.date) return;
+        steps.push({ id: 'entry-' + d.date.replace(/-/g, '') + '-' + i, strand: 'book', date: d.date, flexible: false,
+          text: fill(S.race_date.text, { race: r.name, what: d.what }), why: S.race_date.why,
+          links: [{ label: r.name + ': the organizer\'s page', url: d.url, region: 'any', why: '', aff: null }] });
+      }));
+    }
     // 3. Booking options the activity lists
     if (a.book && a.book.length) add('book', 'book', S.book.at, false, { text: S.book.text, why: S.book.why, links: links(a.book) });
     // 4. Training, from the engine only. With the engine's dated data (settings.training[event], from tools/engine.py

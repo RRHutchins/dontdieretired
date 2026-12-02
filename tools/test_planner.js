@@ -18,7 +18,7 @@ function checkSourced(a, plan) {
   const texts = new Set(a.start);
   const okText = s => texts.has(s.text) || Object.values(S).some(v => v.text && fills(v.text).test(s.text));
   const okWhy = s => Object.values(S).some(v => fills(v.why).test(s.why));
-  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : []));
+  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : [], (a.races || []).flatMap(r => r.dates.map(d => d.url))));
   const kit = new Set(a.kit.map(k => k.url));
   // training sessions: every word is one of the engine's own strings, with only the day names put in
   const TR = a.event && data.training[a.event.id], DAYRX = /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/g;
@@ -1001,4 +1001,22 @@ t('kit_early activities (29 Nov 2026 sweep): the kit comes before the training o
     }
   }
 });
+
+t('Plan this race (2 Dec 2026): on a race\'s own day, its entry and ballot dates are fixed booking steps; on any other day, none', () => {
+  const withRaces = acts.filter(a => (a.races || []).length);
+  assert.ok(withRaces.length, 'some activity should carry race entry dates');
+  for (const a of withRaces) for (const r of a.races) {
+    const today = r.dates[0].date < TODAY ? r.dates[0].date : TODAY;
+    const p = P.build(a, data, { date: r.day, level: 'active', today });
+    if (p.status !== 'ok') continue;   // too soon to train for it from this day: no plan at all, which is right
+    const got = p.steps.filter(s => s.id.startsWith('entry-'));
+    const want = a.races.filter(x => x.day === r.day).flatMap(x => x.dates.filter(d => d.date >= today && d.date <= x.day));
+    assert.strictEqual(got.length, want.length, `${a.id} ${r.id}: entry steps`);
+    got.forEach(s => { assert.ok(!s.flexible && s.strand === 'book' && /^[a-z0-9-]{1,40}$/.test(s.id), `${a.id}: entry step shape ${s.id}`); });
+    checkSourced(a, p);
+    const other = P.build(a, data, { date: plus(r.day, 1), level: 'active', today });
+    assert.ok(!other.steps.some(s => s.id.startsWith('entry-')), `${a.id}: entry steps on a day that is not the race day`);
+  }
+});
+
 console.log(n + ' tests passed');

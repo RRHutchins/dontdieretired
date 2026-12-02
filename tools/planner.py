@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
+STEP_KEYS = ("race_date", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -63,6 +63,40 @@ def _months_ok(m) -> bool:
     return isinstance(m, list) and all(isinstance(x, int) and 1 <= x <= 12 for x in m) and len(set(m)) == len(m)
 
 
+
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def race_entries(root: Path, today: dt.date) -> dict:
+    """Race entry and ballot dates for "Plan this race" (2 Dec 2026). For each activity a race hub plans with, the races whose
+    organizer's page gives the race day (in the first sentence of `note`, as build.py reads it) and that have dated
+    `entry_dates` still to come. The planner adds a race's dates as dated booking steps when a plan's day is that race day,
+    which is the day a race page passes in (?on=). Routing follows build.py: a race's own plan_activity, then the hub's
+    `plans` by distance (longest first, never for stage races), then the hub's plan_activity within plan_km."""
+    out: dict = {}
+    for f in sorted((root / "content" / "hubs").glob("*.yaml")):
+        h = _load(f) or {}
+        for e in h.get("events") or []:
+            ds = [d for d in (e.get("entry_dates") or []) if d.get("date") and dt.date.fromisoformat(str(d["date"])) >= today]
+            if not ds: continue
+            m = re.search(r"\bis on (?:[A-Z][a-z]+day )?(\d{1,2}) (" + "|".join(MONTH_NAMES) + r") (20\d\d)\b", re.split(r"(?<=\.)\s", e.get("note", ""))[0])
+            if not m: continue
+            day = dt.date(int(m.group(3)), MONTH_NAMES.index(m.group(2)) + 1, int(m.group(1)))
+            if day < today: continue
+            act = e.get("plan_activity") or h.get("plan_activity")
+            if act and not e.get("plan_activity") and h.get("plan_km") and not any(h["plan_km"][0] <= float(k) <= h["plan_km"][1] for k in e.get("km") or []):
+                act = None
+            if not e.get("plan_activity") and h.get("plans") and e.get("format") != "stage":
+                for pl in sorted(h["plans"], key=lambda q: -q["km"][1]):
+                    if any(pl["km"][0] <= float(k) <= pl["km"][1] for k in e.get("km") or []):
+                        act = pl["activity"]; break
+            if not act: continue
+            ds = sorted((d for d in ds if dt.date.fromisoformat(str(d["date"])) <= day), key=lambda d: str(d["date"]))
+            if ds:
+                out.setdefault(act, []).append({"id": e["id"], "name": e["name"], "day": day.isoformat(),
+                                                "dates": [{"date": str(d["date"]), "what": d["what"], "url": d["url"]} for d in ds]})
+    return out
+
 def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     """Return (data, warnings). Raises AssertionError on a malformed planning field, as build.py does elsewhere."""
     today = today or dt.date.today()
@@ -83,7 +117,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     for k in STEP_KEYS:
         v = steps.get(k) or {}
         assert v.get("why"), f"planner steps.{k}: needs why"
-        if k not in ("day_month", "day_span", "train_start", "book_window"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
+        if k not in ("day_month", "day_span", "train_start", "book_window", "race_date"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
         if k not in NO_TEXT + ("book_window",): assert v.get("text"), f"planner steps.{k}: needs text"
     for k in NOTE_KEYS: assert notes.get(k), f"planner notes.{k}: missing"
     # Where it is and getting there (Planner Plus day 8): the words, and the searches built from a place
@@ -286,6 +320,11 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         if c.get("collection"):
             goes += [m["id"] for m in chs if m is not c and m.get("collection") == c["collection"] and m["id"] not in goes]
         a["goes"] = goes[:GOES_MAX]
+    # Race entry and ballot dates (2 Dec 2026): attached only where there are some, to keep the file small
+    for act, rs in race_entries(root, today).items():
+        a = next((x for x in out if x["id"] == act), None)
+        if a is not None: a["races"] = rs
+        else: warn.append(f"race entry dates point at activity {act}, which is not in the catalogue")
     data = {"version": 1, "built": today.isoformat(),
             "kinds": {k: {"label": v["label"], "why": v["why"], "why_train": v.get("why_train", ""), "lead_weeks": v["lead_weeks"], "strands": v["strands"]} for k, v in kinds.items()},
             "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "events": events, "activities": out}

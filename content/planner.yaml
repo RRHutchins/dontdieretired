@@ -293,6 +293,11 @@ steps:
     text: "Check this year's dates"
     why: "It happens at the same time every year, but dates move: check this year's on the organiser's own website before you plan round it. The link here is where we read when it usually happens."
   # A start step dated by the organiser's own booking window (content/dates.yaml → book), not by the run-up
+  race_date:
+    # "Plan this race" (2 Dec 2026): a race's own entry or ballot date from the organizer's page, added when the plan's day
+    # is that race's day. {race} is the race's name, {what} the organizer's own words for the date.
+    text: "{race}: {what}"
+    why: "This is the organizer's own date, from its page, so it is fixed: plans around it cannot move it. Check the organizer's page before the day, as dates can change."
   book_window:
     why: "Dated by the entry or booking window the organiser has published for this year, not by the run-up: see the note here."
   book:
