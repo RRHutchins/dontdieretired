@@ -75,13 +75,30 @@ def stitch(ways):
         for i, l in enumerate(rest):
             opts = [(hav(main[-1], l[0]), "ea"), (hav(main[-1], l[-1]), "eb"), (hav(main[0], l[-1]), "sa"), (hav(main[0], l[0]), "sb")]
             d, k = min(opts)
-            if d < 400:
+            if d < 3000:
                 if k == "ea": main = main + l
                 elif k == "eb": main = main + l[::-1]
                 elif k == "sa": main = l + main
                 else: main = l[::-1] + main
                 rest.pop(i); changed = True; break
     return main, len(rest)
+
+
+def rel_ways(r_id, depth=0):
+    r = requests.get(f"https://api.openstreetmap.org/api/0.6/relation/{r_id}/full.json", headers=UA, timeout=180)
+    print("osm api", r_id, r.status_code, len(r.content))
+    els = r.json()["elements"]
+    nodes = {e["id"]: e for e in els if e["type"] == "node"}
+    wd = {e["id"]: e for e in els if e["type"] == "way"}
+    relm = next(e for e in els if e["type"] == "relation" and e["id"] == r_id)
+    out = []
+    for m in relm["members"]:
+        if m["type"] == "way" and m["ref"] in wd and m.get("role", "") in ("", "main", "forward", "backward"):
+            out.append({"geometry": [{"lat": nodes[n]["lat"], "lon": nodes[n]["lon"]} for n in wd[m["ref"]]["nodes"] if n in nodes]})
+        elif m["type"] == "relation" and depth < 2 and m.get("role", "") in ("", "main", "section", "stage"):
+            time.sleep(1)
+            out += rel_ways(m["ref"], depth + 1)
+    return out
 
 
 def lonlat_to_px(lon, lat, z):
@@ -118,50 +135,25 @@ def main():
         r = requests.get("https://hiking.waymarkedtrails.org/api/v1/list/search", params={"query": name, "limit": 10}, headers=UA, timeout=60)
         print("wmt search", r.status_code, r.text[:600])
         hits = [h for h in r.json().get("results", []) if (h.get("name") or "").strip().lower() == name.lower()]
-        if hits:
-            h = hits[0]; rid = h["id"]; kind = h.get("type", "relation")
-            gj = None
-            for path in ("geometry/geojson", "geometry"):
-                g = requests.get(f"https://hiking.waymarkedtrails.org/api/v1/details/{kind}/{rid}/{path}", headers=UA, timeout=120)
-                print("wmt geometry", path, g.status_code, len(g.content), g.text[:200])
-                if g.status_code == 200:
-                    gj = g.json(); break
-            if gj is None:
-                raise RuntimeError("no geometry")
-            geoms = gj.get("features", [gj])
-            parts = []
-            for f in geoms:
-                geo = f.get("geometry", f)
-                if geo["type"] == "LineString": parts.append(geo["coordinates"])
-                elif geo["type"] == "MultiLineString": parts += geo["coordinates"]
-            # Waymarked Trails returns Web Mercator (EPSG:3857) in some versions: convert if values are large
-            def ll(c):
-                x, y = c[0], c[1]
-                if abs(x) > 180 or abs(y) > 90:
-                    return (math.degrees(2 * math.atan(math.exp(y / 6378137)) - math.pi / 2), math.degrees(x / 6378137))
-                return (y, x)
-            ways = [{"geometry": [{"lat": ll(c)[0], "lon": ll(c)[1]} for c in pt]} for pt in parts]
-            line, left = stitch(ways)
+        best = None
+        for h in hits[:4]:
+            cand = h["id"]
+            try:
+                ws = rel_ways(cand)
+                ln, lf = stitch(ws)
+                L = sum(hav(ln[i], ln[i + 1]) for i in range(len(ln) - 1))
+                print("candidate", cand, "ways", len(ws), "km", round(L / 1000, 1), "unjoined", lf)
+                if best is None or L > best[0]:
+                    best = (L, cand, ln, lf)
+            except Exception as ex:
+                print("candidate failed", cand, ex)
+        if best:
+            _, rid, line, left = best
     except Exception as ex:
         print("wmt failed", ex)
     # 2) the OpenStreetMap API itself: the relation with all its ways and nodes
     if line is None and rid:
         try:
-            def rel_ways(r_id, depth=0):
-                r = requests.get(f"https://api.openstreetmap.org/api/0.6/relation/{r_id}/full.json", headers=UA, timeout=180)
-                print("osm api", r_id, r.status_code, len(r.content))
-                els = r.json()["elements"]
-                nodes = {e["id"]: e for e in els if e["type"] == "node"}
-                wd = {e["id"]: e for e in els if e["type"] == "way"}
-                relm = next(e for e in els if e["type"] == "relation" and e["id"] == r_id)
-                out = []
-                for m in relm["members"]:
-                    if m["type"] == "way" and m["ref"] in wd and m.get("role", "") in ("", "main", "forward", "backward"):
-                        out.append({"geometry": [{"lat": nodes[n]["lat"], "lon": nodes[n]["lon"]} for n in wd[m["ref"]]["nodes"] if n in nodes]})
-                    elif m["type"] == "relation" and depth < 2 and m.get("role", "") in ("", "main", "section", "stage"):
-                        time.sleep(1)
-                        out += rel_ways(m["ref"], depth + 1)
-                return out
             ways = rel_ways(rid)
             print("member ways", len(ways))
             line, left = stitch(ways)
