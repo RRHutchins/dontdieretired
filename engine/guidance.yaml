@@ -721,7 +721,7 @@ guidance:
   - id: ultra-walking
     topic: key session
     applies: [running]
-    events: [first-ultra]
+    events: [first-ultra, ultra-100km, ultra-100mile]
     use: advice
     text: Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to.
     for: [higdon-ultra-50k, irunfar-first-ultra, centurion-100-elements]
@@ -729,7 +729,7 @@ guidance:
   - id: ultra-terrain
     topic: key session
     applies: [running]
-    events: [first-ultra]
+    events: [first-ultra, ultra-100km, ultra-100mile]
     use: rule
     text: Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills. Long runs on the course itself are ideal if you can manage them, but you do not need to train there every weekend.
     for: [irunfar-first-ultra, cts-downhill-2026, centurion-100-elements]
@@ -738,8 +738,58 @@ guidance:
     topic: why
     role: specific
     applies: [running]
-    events: [first-ultra]
+    events: [first-ultra, ultra-100km, ultra-100mile]
     use: why
     text: The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort.
     short: it practises walking the climbs and running the descents, which your legs need to get used to
     for: [irunfar-first-ultra, cts-downhill-2026]
+  # ---------- 100 km and 100-mile ultras (added 2 Dec 2026) ----------
+  - id: ultra-back-to-back
+    topic: key session
+    applies: [running]
+    events: [ultra-100km, ultra-100mile]
+    use: rule
+    text: From the middle of the plan, some weekends pair the long run with a second, shorter long run the next day, so you learn to keep going on tired legs and to eat when you are tired. Not every weekend, though; alternate them with single long runs, build up to your biggest back-to-back about four to five weeks before the race, and watch closely for injury on the second day.
+    for: [vert-100mile, vert-100k, irunfar-rfp-ch2, centurion-100-elements, roche-ultra-survival]
+    note: Opened 2 Dec 2026. Vert.run's 100-mile guide (Max Keith) suggests about 3 to 5 hours on day 1 and 2 to 4 hours on day 2, building to two or three bigger blocks, with the biggest usually 4 to 5 weeks before race day; its 100k guide says not to do them every week and to alternate with single long-run weekends. Bryon Powell's Relentless Forward Progress (chapter 2) suggests one about 3 to 6 weeks before an ultra and two or three in a season, watching closely for injury on day two. Centurion Running splits long efforts across the weekend (its example is 20 miles on Saturday and 30 on Sunday) rather than one very long run. David Roche (Outside, 2025) adds back-to-backs for advanced athletes three weeks out.
+  - id: ultra-night-practice
+    topic: key session
+    applies: [running]
+    events: [ultra-100km, ultra-100mile]
+    use: rule
+    text: If your race goes through the night, and almost every 100-miler does, run some of your long sessions in the dark with the head torch you will race with, on trail like the race's, and find out how long its battery really lasts.
+    for: [vert-100mile, vert-100k, centurion-100-elements, runforce-100mile-int]
+    note: Opened 2 Dec 2026. Vert.run's 100k guide suggests at least 2 to 3 long runs in low light or darkness in the specific block (pre-dawn starts or evening runs into the night); its 100-mile guide says almost every 100-miler involves at least one night and to use your race headlamp on technical terrain. Centurion asks whether you have spent time running with your headlamp and are sure how long its battery lasts. The RunForce intermediate 100-mile plan includes night runs.
+  - id: ultra-race-kit
+    topic: kit
+    applies: [running]
+    events: [ultra-100km, ultra-100mile]
+    use: rule
+    text: Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends.
+    for: [centurion-100-elements, vert-100mile]
+    note: Opened 2 Dec 2026. Centurion says to train with the exact gear you will use on race day as often as you can, and to wear a mandatory pack fully loaded on long runs to find areas of chafing. Vert.run lists the pack, shoes, layers and poles among the gear to test on long runs and back-to-backs.
+  - id: ultra-time-not-miles
+    topic: progression
+    applies: [running]
+    events: [ultra-100km, ultra-100mile]
+    use: rule
+    text: Measure ultra training in hours, not miles. Trail, climbing and walking make miles a poor guide, so the long sessions in this plan are set in time on your feet.
+    for: [centurion-100-elements, vert-100mile, vert-100k]
+    note: Opened 2 Dec 2026. Centurion says "Don't look at the mileage element, look at the time element"; both Vert.run guides set weekly training in hours (100k peak 8 to 12 hours; 100 miles peak 10 to 14 or more).
+  - id: ultra-100mile-stepping-stones
+    topic: before you start
+    applies: [running]
+    events: [ultra-100mile]
+    use: advice
+    text: Do not make a 100-miler your first ultra. Use shorter races as stepping stones, ideally a 50-mile or 100 km race first, and several months of consistent training. Many 100-mile races ask for a qualifying finish anyway.
+    for: [vert-100mile, irunfar-rfp-ch2, runforce-100mile-int, centurion-100-elements]
+    note: Opened 2 Dec 2026. Vert.run suggests at least a 50K, ideally a 50-mile or 100K, plus several months of consistent training; Bryon Powell advises against a 100-miler as a first ultra and suggests a 50K plus a 50-miler or 100K beforehand; the RunForce intermediate plan asks for a finished 100K or 50-miler; Centurion recommends shorter races as stepping stones (and its Thames Path 100 entry needs a 50-mile finish, as our race finder records).
+  - id: ultra-100km-first
+    topic: before you start
+    applies: [running]
+    events: [ultra-100km]
+    use: advice
+    text: Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run.
+    for: [vert-100k, irunfar-rfp-ch2]
+    note: Opened 2 Dec 2026. Vert.run's 100k guide gives these minimums (and ideally two or more ultras, two strength sessions a week for 6 to 8 weeks and no injury for at least 6 weeks). Bryon Powell suggests building up through a 50K and a 50-miler or 100K before a 100-miler, which backs stepping up by distance but does not set the 100 km minimums; the statement is supported on Vert.run's figures.
+

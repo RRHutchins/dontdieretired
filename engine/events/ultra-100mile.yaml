@@ -1,0 +1,22 @@
+id: ultra-100mile
+name: A 100-mile ultra (about 161 km)
+kinds: [endurance, running]
+activity: run-a-100-mile-ultra
+demands: "About 100 miles (161 km) on foot, usually on trails or in the mountains, through at least one night; time limits are often around 30 hours (the Thames Path 100 and Western States both allow 30, as our race finder records from their pages). Time on your feet, eating when you are tired, the climbing and the night matter more than pace."
+sources: [vert-100mile, irunfar-rfp-ch2, centurion-100-elements]
+key_session:
+  name: long run
+  unit: hours
+  start: {starter: 2.5, active: 3, advanced: 3.5}
+  peak: 6.5
+  note: at an easy, conversational pace on trail like the race's, walking the steeper climbs and eating and drinking as you will on the day
+second_session: {name: easy run, minutes: 60}
+specific: {name: hilly run, from_week: 3, text: "60 to 90 minutes on a hilly route, walking the steeper climbs as you would on the day; every two or three weeks, also practise running down steeper ground with control, no harder than a moderate effort"}
+pack_from_fraction: 0.35
+back_to_back_statement: ultra-back-to-back
+back_to_back_from_fraction: 0.4
+back_to_back_every: 2
+back_to_back_fraction: 0.55
+night_from_fraction: 0.45
+weeks: {default: 24, min: 16}
+prerequisite: "This plan is for a 100-mile (161 km) ultra. Start it with a 50-mile or 100 km race finished, several months of steady running, about seven hours a week and a two-hour trail long run."

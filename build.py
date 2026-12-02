@@ -1207,11 +1207,18 @@ def build(make_social=True):
             # planner trains with an engine event, §6r) and a race may override it; the race page links to that activity's planner,
             # with ?on=<race day> when the note says "... is on <day> <month> <year>" in its first sentence and that day is still to come.
             _pa = e.get("plan_activity") or h.get("plan_activity")
-            e["plan_act"], e["race_day"] = None, None
+            e["plan_act"], e["race_day"], e["plan_note"] = None, None, h.get("plan_note", "")
             # A hub may set `plan_km: [min, max]`: only races offering a distance in that range get the hub's plan (the ultra plan is
             # for a first ultra of about 50 km, so a 100-mile race page must not offer it as if it fitted). A race's own plan_activity wins.
             if _pa and not e.get("plan_activity") and h.get("plan_km") and not any(h["plan_km"][0] <= float(k) <= h["plan_km"][1] for k in e["km"]):
                 _pa = None
+            # Several plans by distance (2 Dec 2026): `plans: [{activity, km: [min, max], note}]`, tried longest first, so a race
+            # offering 50 km and 100 miles gets the 100-mile plan; the note says which of the race's distances the plan is for.
+            # Multi-day (stage) races get none of these single-day plans.
+            if not e.get("plan_activity") and h.get("plans") and e.get("format") != "stage":
+                for _pl in sorted(h["plans"], key=lambda q: -q["km"][1]):
+                    if any(_pl["km"][0] <= float(k) <= _pl["km"][1] for k in e["km"]):
+                        _pa, e["plan_note"] = _pl["activity"], _pl.get("note", ""); break
             if _pa and not PHEN:
                 assert _pa in _chs_by and ((_chs_by[_pa].get("plan") or {}).get("event")), f"hub {h['id']} event {e['id']}: plan_activity {_pa} is not an activity with an engine training plan"
                 e["plan_act"] = _chs_by[_pa]

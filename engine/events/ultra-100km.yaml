@@ -1,0 +1,22 @@
+id: ultra-100km
+name: A 100 km ultra (about 62 miles)
+kinds: [endurance, running]
+activity: run-a-100km-ultra
+demands: "About 100 km (62 miles) of running and walking, usually on trails with climbing; a mountain 100 km can take 14 to 16 hours or more, so many runners finish in the dark. The hours on your feet, eating on the move and the climbing matter more than pace."
+sources: [vert-100k, roche-ultra-survival]
+key_session:
+  name: long run
+  unit: hours
+  start: {starter: 2, active: 2.5, advanced: 3}
+  peak: 5
+  note: at an easy, conversational pace on trail like the race's, walking the steeper climbs and eating and drinking as you will on the day
+second_session: {name: easy run, minutes: 50}
+specific: {name: hilly run, from_week: 3, text: "45 to 75 minutes on a hilly route, walking the steeper climbs as you would on the day; every two or three weeks, also practise running down steeper ground with control, no harder than a moderate effort"}
+pack_from_fraction: 0.35
+back_to_back_statement: ultra-back-to-back
+back_to_back_from_fraction: 0.4
+back_to_back_every: 2
+back_to_back_fraction: 0.6
+night_from_fraction: 0.45
+weeks: {default: 20, min: 14}
+prerequisite: "This plan is for a 100 km (62-mile) ultra. Start it with at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and with four to seven hours of running a week and a comfortable two-hour long run."

@@ -187,7 +187,13 @@ def weekly(e, has, vals, taper, weeks, use, cite, D):
     parts = [(names[r], W(r, True)) for r in ("long", "easy", "specific", "strength", "rest", "cutback", "pack", "taper")
              if r in why and (r != "specific" or sp) and (r != "pack" or pack_from)]
     cap = lambda t: t[:1].upper() + t[1:]
-    b2b = next((g for g in use if g["id"] == "back-to-back"), None)
+    # An event may name its own back-to-back statement (ultras use `ultra-back-to-back`), how often the second long day comes
+    # (`back_to_back_every: 2` = every other building week), and its length as a share of that week's long session.
+    b2b_id = e.get("back_to_back_statement", "back-to-back")
+    b2b = next((g for g in use if g["id"] == b2b_id), None)
+    b2b_every, b2b_frac = e.get("back_to_back_every", 1), e.get("back_to_back_fraction")
+    night_from = math.ceil(weeks * e["night_from_fraction"]) if e.get("night_from_fraction") else None
+    night_ok = "ultra-night-practice" in has
     out, prev = [], None
     peak_w = max((w for w, v in enumerate(vals, 1) if v is not None), key=lambda w: vals[w - 1])
     for w, v in enumerate(vals, 1):
@@ -199,8 +205,11 @@ def weekly(e, has, vals, taper, weeks, use, cite, D):
         cut = "cutback-weeks" in has and w <= build and w % 3 == 0
         if cut: notes.append("easier week")
         if pack_from and w == pack_from: notes.append("start carrying your loaded pack on the long session")
-        two = bool(b2b_from and "back-to-back" in has and b2b_from <= w <= build and w % 3 != 0)
-        if two: notes.append(f"add a second, shorter long day on {D[6]} instead of strength")
+        two = bool(b2b_from and b2b and b2b_from <= w <= build and w % 3 != 0 and (w - b2b_from) % b2b_every == 0)
+        b2b_len = fmt(round(v * b2b_frac * 4) / 4, unit) if (two and b2b_frac and v) else ""
+        if two: notes.append(f"add a second, shorter long day on {D[6]}{', ' + b2b_len if b2b_len else ''} instead of strength")
+        night = bool(night_from and night_ok and night_from <= w <= build and w % 3 != 0 and (w - night_from) % 2 == 0)
+        if night: notes.append("run part of the long session in the dark with your race head torch")
         if w == build + 1: notes.append("taper begins: same sessions, less of each")
         x = {"w": w, "v": v, "cut": cut}
         if v is None:
@@ -256,7 +265,7 @@ def weekly(e, has, vals, taper, weeks, use, cite, D):
              (3, "specific", cap(thu), sp["text"][:1].upper() + sp["text"][1:] + "." if on_sp else "", clean(W("specific"))) if on_sp else (3, "easy", cap(thu), "", clean(W("easy"))),
              (5, "long", f"{cap(ks['name'])}, {fmt(v, unit)}", key_detail, key_why)]
         if two and b2b:
-            S.append((6, "long", f"A second, shorter long day (instead of strength)", "", clean(b2b["text"] + " " + cite("back-to-back"))))
+            S.append((6, "long", f"A second, shorter long day{', ' + b2b_len if b2b_len else ''} (instead of strength)", "", clean(b2b["text"] + " " + cite(b2b_id))))
         else:
             S.append((6, "strength") + strength)
         x["sessions"] = S

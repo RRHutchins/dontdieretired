@@ -41,6 +41,18 @@ landing_noun: Ultras
 plan_activity: run-an-ultramarathon
 plan_km: [45, 60]
 plan_note: Our training plan is for a first ultra of about 50 km (31 miles), one of the distances this race offers, and it is written for runners who have already trained for or run a marathon. It is not a plan for the longer distances.
+# 2 Dec 2026: plans for the longer distances too (engine events ultra-100km and ultra-100mile). Tried longest first; a race's
+# own plan_activity still wins, and stage races get none.
+plans:
+- activity: run-a-100-mile-ultra
+  km: [145, 180]
+  note: Our training plan is for a 100-mile (161 km) ultra, one of the distances this race offers, and it is written for runners who have already finished a 50-mile or 100 km race.
+- activity: run-a-100km-ultra
+  km: [90, 115]
+  note: Our training plan is for a 100 km (62-mile) ultra, one of the distances this race offers, and it is written for runners who have at least one 50 km ultra behind them.
+- activity: run-an-ultramarathon
+  km: [45, 60]
+  note: Our training plan is for a first ultra of about 50 km (31 miles), one of the distances this race offers, and it is written for runners who have already trained for or run a marathon. It is not a plan for the longer distances.
 landings:
 - {slug: in-the-uk, title: Ultramarathons in the UK, short: UK, group: Where, filter: {country_has: UK}}
 - {slug: in-the-usa, title: Ultramarathons in the USA, short: USA, group: Where, filter: {country_has: USA}}
