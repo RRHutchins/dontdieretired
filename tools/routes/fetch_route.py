@@ -179,13 +179,16 @@ def main():
     print("relation", rid, "points", len(line), "unjoined pieces", left)
 
     # resample every ~100 m
-    pts = [line[0]]; acc = 0.0
+    # resample every ~100 m, keeping the true distance along the full line
+    pts = [line[0]]; cum = [0.0]; acc = 0.0; tot = 0.0
     for a, b in zip(line, line[1:]):
-        d = hav(a, b)
-        acc += d
+        d = hav(a, b); acc += d; tot += d
         if acc >= 100:
-            pts.append(b); acc = 0.0
-    if pts[-1] != line[-1]: pts.append(line[-1])
+            pts.append(b); cum.append(tot); acc = 0.0
+    if pts[-1] != line[-1]: pts.append(line[-1]); cum.append(tot)
+    if hav(pts[0], (55.94, -4.32)) > hav(pts[-1], (55.94, -4.32)) and "highland" in name.lower():
+        # make the West Highland Way run south to north, Milngavie first, as the race does
+        pts = pts[::-1]; cum = [tot - c for c in cum[::-1]]
 
     # heights from terrain tiles at z12 (about 38 m per pixel at the equator, ~22 m in Scotland)
     zh = 12
@@ -199,8 +202,7 @@ def main():
         fy, fx = py - i, px - j
         v = (dem[i, j] * (1 - fx) * (1 - fy) + dem[i, j + 1] * fx * (1 - fy) + dem[i + 1, j] * (1 - fx) * fy + dem[i + 1, j + 1] * fx * fy)
         ele.append(round(float(v), 1))
-    dist = [0.0]
-    for a, b in zip(pts, pts[1:]): dist.append(dist[-1] + hav(a, b))
+    dist = cum
     # smooth heights a little before summing climb (tile noise inflates it)
     e = np.convolve(np.array(ele), np.ones(5) / 5, mode="same"); e[:2] = ele[:2]; e[-2:] = ele[-2:]
     diffs = np.diff(e)
