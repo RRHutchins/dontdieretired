@@ -207,6 +207,14 @@ def main():
     lats = [p[0] for p in pts]; lons = [p[1] for p in pts]
     padlat = (max(lats) - min(lats)) * 0.08 + 0.05; padlon = (max(lons) - min(lons)) * 0.08 + 0.08
     S, N, W, E = min(lats) - padlat, max(lats) + padlat, min(lons) - padlon, max(lons) + padlon
+    # widen the box so the picture is between 0.8 and 1.5 times as wide as it is tall (no empty bands on the page)
+    for _ in range(2):
+        ax0, ay1 = lonlat_to_px(W, S, zt); ax1, ay0 = lonlat_to_px(E, N, zt)
+        ratio = (ax1 - ax0) / (ay1 - ay0)
+        if ratio < 0.8:
+            extra = (E - W) * (0.8 / ratio - 1) / 2; W -= extra; E += extra
+        elif ratio > 1.5:
+            mid = (S + N) / 2; half = (N - S) / 2 * ratio / 1.5; S, N = mid - half, mid + half
     x0, y1p = lonlat_to_px(W, S, zt); x1, y0p = lonlat_to_px(E, N, zt)
     tx0, ty0, tx1, ty1 = int(x0 // 256), int(y0p // 256), int(x1 // 256), int(y1p // 256)
     big = mosaic(zt, tx0, ty0, tx1, ty1)
