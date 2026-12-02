@@ -120,9 +120,14 @@ def main():
         hits = [h for h in r.json().get("results", []) if (h.get("name") or "").strip().lower() == name.lower()]
         if hits:
             h = hits[0]; rid = h["id"]; kind = h.get("type", "relation")
-            g = requests.get(f"https://hiking.waymarkedtrails.org/api/v1/details/{kind}/{rid}/geometry/geojson", headers=UA, timeout=120)
-            print("wmt geometry", g.status_code, len(g.content))
-            gj = g.json()
+            gj = None
+            for path in ("geometry/geojson", "geometry"):
+                g = requests.get(f"https://hiking.waymarkedtrails.org/api/v1/details/{kind}/{rid}/{path}", headers=UA, timeout=120)
+                print("wmt geometry", path, g.status_code, len(g.content), g.text[:200])
+                if g.status_code == 200:
+                    gj = g.json(); break
+            if gj is None:
+                raise RuntimeError("no geometry")
             geoms = gj.get("features", [gj])
             parts = []
             for f in geoms:
@@ -139,7 +144,22 @@ def main():
             line, left = stitch(ways)
     except Exception as ex:
         print("wmt failed", ex)
-    # 2) fall back to Overpass
+    # 2) the OpenStreetMap API itself: the relation with all its ways and nodes
+    if line is None and rid:
+        try:
+            r = requests.get(f"https://api.openstreetmap.org/api/0.6/relation/{rid}/full.json", headers=UA, timeout=180)
+            print("osm api", r.status_code, len(r.content))
+            els = r.json()["elements"]
+            nodes = {e["id"]: e for e in els if e["type"] == "node"}
+            wd = {e["id"]: e for e in els if e["type"] == "way"}
+            relm = next(e for e in els if e["type"] == "relation" and e["id"] == rid)
+            ways = [{"geometry": [{"lat": nodes[n]["lat"], "lon": nodes[n]["lon"]} for n in wd[m["ref"]]["nodes"] if n in nodes]}
+                    for m in relm["members"] if m["type"] == "way" and m["ref"] in wd]
+            print("member ways", len(ways))
+            line, left = stitch(ways)
+        except Exception as ex:
+            print("osm api failed", ex)
+    # 3) fall back to Overpass
     if line is None:
         rels = overpass(f'[out:json][timeout:170];relation["route"~"hiking|foot"]["name"="{name}"]({box});out tags;')["elements"]
         if not rels:
