@@ -115,7 +115,7 @@ def tile(z, x, y):
         r = requests.get(TILE.format(z=z, x=x, y=y), headers=UA, timeout=60)
         r.raise_for_status()
         a = np.asarray(Image.open(io.BytesIO(r.content)).convert("RGB")).astype(np.float64)
-        _cache[k] = a[:, :, 0] * 256 + a[:, :, 1] + a[:, :, 2] / 256 - 32768
+        _cache[k] = (a[:, :, 0] * 256 + a[:, :, 1] + a[:, :, 2] / 256 - 32768).astype(np.float32)
     return _cache[k]
 
 
@@ -170,37 +170,101 @@ def main():
     rel = {"id": rid, "tags": {"name": name}}
     print("relation", rid, "points", len(line), "unjoined pieces", left)
 
-    # resample every ~100 m
-    # resample every ~100 m, keeping the true distance along the full line
-    pts = [line[0]]; cum = [0.0]; acc = 0.0; tot = 0.0
-    for a, b in zip(line, line[1:]):
-        d = hav(a, b); acc += d; tot += d
-        if acc >= 100:
-            pts.append(b); cum.append(tot); acc = 0.0
-    if pts[-1] != line[-1]: pts.append(line[-1]); cum.append(tot)
+    # orient the line in the race's direction: the end nearer the given start point comes first
     if len(sys.argv) > 4:
-        # run the line in the race's direction: the end nearer the given start point comes first
         st0 = tuple(float(v) for v in sys.argv[4].split(","))
-        if hav(pts[0], st0) > hav(pts[-1], st0):
-            pts = pts[::-1]; cum = [tot - c for c in cum[::-1]]
+        if hav(line[0], st0) > hav(line[-1], st0):
+            line = line[::-1]
+    # resample at exactly every STEP metres along the line, interpolating between OSM nodes
+    STEP = 20.0
+    seg = [hav(a, b) for a, b in zip(line, line[1:])]
+    tot = sum(seg)
+    dense, dd = [], []
+    k, run = 0, 0.0
+    t = 0.0
+    while t <= tot:
+        while k < len(seg) - 1 and run + seg[k] < t:
+            run += seg[k]; k += 1
+        f = 0 if seg[k] == 0 else min(1, (t - run) / seg[k])
+        a_, b_ = line[k], line[k + 1]
+        dense.append((a_[0] + (b_[0] - a_[0]) * f, a_[1] + (b_[1] - a_[1]) * f)); dd.append(t)
+        t += STEP
+    dense.append(line[-1]); dd.append(tot)
 
-    # heights from terrain tiles at z12 (about 38 m per pixel at the equator, ~22 m in Scotland)
-    zh = 12
-    xs, ys = zip(*[lonlat_to_px(p[1], p[0], zh) for p in pts])
-    tx0, ty0, tx1, ty1 = int(min(xs) // 256), int(min(ys) // 256), int(max(xs) // 256), int(max(ys) // 256)
-    dem = mosaic(zh, tx0, ty0, tx1, ty1)
-    ele = []
-    for x, y in zip(xs, ys):
-        px, py = x - tx0 * 256, y - ty0 * 256
-        i, j = int(py), int(px)
-        fy, fx = py - i, px - j
-        v = (dem[i, j] * (1 - fx) * (1 - fy) + dem[i, j + 1] * fx * (1 - fy) + dem[i + 1, j] * (1 - fx) * fy + dem[i + 1, j + 1] * fx * fy)
-        ele.append(round(float(v), 1))
-    dist = cum
-    # smooth heights a little before summing climb (tile noise inflates it)
-    e = np.convolve(np.array(ele), np.ones(5) / 5, mode="same"); e[:2] = ele[:2]; e[-2:] = ele[-2:]
-    diffs = np.diff(e)
-    climb = float(diffs[diffs > 0].sum()); descent = float(-diffs[diffs < 0].sum())
+    # heights 1: AWS Terrain Tiles at z14 (about 9.5 m a pixel at the equator, 5 to 6 m in Britain), bilinear
+    zh = 14
+    def tt_height(lat, lon):
+        x, y = lonlat_to_px(lon, lat, zh)
+        x -= 0.5; y -= 0.5
+        i0, j0 = int(math.floor(y)), int(math.floor(x)); fy, fx = y - i0, x - j0
+        def px(i, j):
+            return tile(zh, j // 256, i // 256)[i % 256, j % 256]
+        return float(px(i0, j0) * (1 - fx) * (1 - fy) + px(i0, j0 + 1) * fx * (1 - fy) + px(i0 + 1, j0) * (1 - fx) * fy + px(i0 + 1, j0 + 1) * fx * fy)
+    ele = [tt_height(la, lo) for la, lo in dense]
+    print("terrain tiles fetched", len(_cache))
+    _cache.clear()
+
+    # heights 2 (independent check): Copernicus GLO-30 DEM, 1-degree COG tiles on AWS open data
+    cop = None
+    try:
+        import rasterio
+        groups = {}
+        for idx, (la, lo) in enumerate(dense):
+            groups.setdefault((math.floor(la), math.floor(lo)), []).append(idx)
+        cop = [None] * len(dense)
+        for (la0, lo0), ids in groups.items():
+            nm = f"Copernicus_DSM_COG_10_{'N' if la0 >= 0 else 'S'}{abs(la0):02d}_00_{'E' if lo0 >= 0 else 'W'}{abs(lo0):03d}_00_DEM"
+            url = f"/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{nm}/{nm}.tif"
+            with rasterio.open(url) as ds:
+                arr = ds.read(1).astype(np.float32); inv = ~ds.transform
+                for idx in ids:
+                    la, lo = dense[idx]
+                    c, r = inv * (lo, la); c -= 0.5; r -= 0.5
+                    i0, j0 = int(math.floor(r)), int(math.floor(c)); fy, fx = r - i0, c - j0
+                    i0 = min(max(i0, 0), arr.shape[0] - 2); j0 = min(max(j0, 0), arr.shape[1] - 2)
+                    cop[idx] = float(arr[i0, j0] * (1 - fx) * (1 - fy) + arr[i0, j0 + 1] * fx * (1 - fy) + arr[i0 + 1, j0] * (1 - fx) * fy + arr[i0 + 1, j0 + 1] * fx * fy)
+            print("copernicus tile", nm, len(ids))
+    except Exception as ex:
+        print("copernicus failed", ex); cop = None
+
+    def climb_h(e, thr):
+        """Total ascent and descent, counting a change only once it exceeds thr metres (removes data noise)."""
+        up = dn = 0.0; ref = e[0]
+        for v in e[1:]:
+            if v - ref >= thr: up += v - ref; ref = v
+            elif ref - v >= thr: dn += ref - v; ref = v
+        return up, dn
+    for thr in (0, 1, 2, 3, 5):
+        u1, _ = climb_h(ele, thr); u2 = climb_h(cop, thr)[0] if cop else None
+        print(f"climb threshold {thr} m: terrain tiles {u1:.0f} m, copernicus {u2 if u2 is None else round(u2)} m")
+    THR = 3.0
+    climb, descent = climb_h(ele, THR)
+    climb_cop = climb_h(cop, THR)[0] if cop else None
+
+    # known heights along the routes, to check the data (OS / Wikipedia summit heights)
+    CHECKS = [("Devil's Staircase top", 56.6764, -4.9135, 550), ("Cross Fell", 54.7028, -2.4869, 893), ("Pen-y-ghent", 54.1564, -2.2489, 694),
+              ("Great Shunner Fell", 54.3711, -2.2353, 716), ("Ditchling Beacon", 50.9013, -0.1063, 248), ("Lowther Hill", 55.3781, -3.7528, 725),
+              ("Round Hill, Urra Moor", 54.4069, -1.0889, 454)]
+    checks = []
+    for nm_, la, lo, h in CHECKS:
+        i = min(range(len(dense)), key=lambda q: hav(dense[q], (la, lo)))
+        dist_m = hav(dense[i], (la, lo))
+        if dist_m < 400:
+            checks.append({"name": nm_, "published_m": h, "route_m": round(ele[i]), "copernicus_m": round(cop[i]) if cop else None, "metres_from_summit": round(dist_m)})
+    print("checks", checks)
+
+    # keep every 50 m for the page, with the climb so far at each point (so a cut route can read its own climb)
+    keep = list(range(0, len(dense), 3)) + ([len(dense) - 1] if (len(dense) - 1) % 3 else [])
+    cum_up = [0.0]; ref = ele[0]; up = 0.0
+    for v in ele[1:]:
+        if v - ref >= THR: up += v - ref; ref = v
+        elif ref - v >= THR: ref = v
+        cum_up.append(up)
+    pts = [dense[i] for i in keep]
+    dist = [dd[i] for i in keep]
+    pele = [round(ele[i], 1) for i in keep]
+    pup = [round(cum_up[i]) for i in keep]
+    hi_i = max(range(len(ele)), key=lambda q: ele[q])
 
     # terrain image (hillshade + height tint) at z10 over the route box with a margin
     zt = 10
@@ -251,13 +315,16 @@ def main():
         "osm_name": rel.get("tags", {}).get("name"),
         "unjoined_pieces": left,
         "length_km": round(dist[-1] / 1000, 1),
-        "climb_m": round(climb), "descent_m": round(descent),
-        "high_m": round(max(ele)), "low_m": round(min(ele)),
+        "climb_m": round(climb), "descent_m": round(descent), "climb_copernicus_m": round(climb_cop) if climb_cop else None,
+        "climb_method": "heights every 20 m along the line; a rise or fall counts once it passes 3 m",
+        "high_m": round(ele[hi_i]), "high_km": round(dd[hi_i] / 1000, 2), "high_copernicus_m": round(max(cop)) if cop else None, "low_m": round(min(ele)),
+        "checks": checks,
         "terrain_bounds": [S, W, N, E],
-        "points": [[round(p[0], 5), round(p[1], 5), el, round(d / 1000, 2)] for p, el, d in zip(pts, ele, dist)],
+        "points": [[round(p[0], 5), round(p[1], 5), el, round(d / 1000, 3), u] for p, el, d, u in zip(pts, pele, dist, pup)],
         "sources": {
             "route": "OpenStreetMap relation %s, (c) OpenStreetMap contributors, ODbL" % rel["id"],
-            "terrain": "AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED, ETOPO1, EU-DEM and others)",
+            "terrain": "AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED, ETOPO1, EU-DEM, UK lidar and others), zoom 14",
+            "check": "Copernicus GLO-30 DEM (ESA, Copernicus programme), AWS open data",
         },
         "fetched": time.strftime("%Y-%m-%d"),
     }
