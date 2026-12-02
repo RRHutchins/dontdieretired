@@ -1,6 +1,6 @@
 # Guidance engine report (2026-12-02)
 
-165 sources, 108 statements, 15 event profiles. Core 96, supported 12, thin 0, contested 0.
+166 sources, 108 statements, 15 event profiles. Core 99, supported 9, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -138,6 +138,7 @@
 - British Triathlon, *Triathlon Tips for Beginners* (2026). Opened 2026-11-22.
 - USA Triathlon (Beatrice Black), *Feel good about open water swimming* (2023). Opened 2026-11-22.
 - Royal Parks Half Marathon (plan powered by Coopah), *Royal Parks Half Marathon Training Plan: Beginner* (2026). Opened 2026-11-23.
+- Marie Curie (organiser of its overseas charity treks), *Overseas treks training plan* (2026). Opened 2026-12-02.
 - Great Run (organiser of the Great North Run), *Hydration tips for runners* (2025). Opened 2026-11-23.
 - Lakeland 50 and 100 (race organizers), *Enter Lakeland 50 & 100* (2026). Opened 2026-11-29.
 - American Pilgrims on the Camino, *What to Expect on the Camino (last updated 14 May 2026)* (2026). Opened 2026-11-26.
@@ -237,9 +238,12 @@
 | core | 9 | kit | On a hill day carry a waterproof jacket and warm layers, even in summer, plus enough water for the day, food, sun protection and a small first aid kit, and wear sturdy footwear. Ramblers also lists a head torch, a charged phone, a whistle and a survival or bothy bag. | bmc-hill-weather, ramblers-hill-tips, pc-safety-tips |
 | core | 9 | key session | From the middle of the plan, some weekends pair the long run with a second, shorter long run the next day, so you learn to keep going on tired legs and to eat when you are tired. Not every weekend, though; alternate them with single long runs, build up to your biggest back-to-back about four to five weeks before the race, and watch closely for injury on the second day. | vert-100mile, vert-100k, irunfar-rfp-ch2, centurion-100-elements, roche-ultra-survival |
 | core | 9 | before you start | Do not make a 100-miler your first ultra. Use shorter races as stepping stones, ideally a 50-mile or 100 km race first, and several months of consistent training. Many 100-mile races ask for a qualifying finish anyway. | vert-100mile, irunfar-rfp-ch2, runforce-100mile-int, centurion-100-elements |
+| core | 8 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks, mariecurie-trek-training |
 | core | 8 | key session | Low-impact exercise such as cycling, swimming or rowing builds fitness with less pounding and is useful for everyone, not just the injured. | ea-training-pace, higdon-novice1, movingmedicine-cycling |
 | core | 8 | fuel and drink | Drink when you are thirsty rather than to a schedule. Drinking far more than you need can dilute the body's sodium, which can be dangerous; it affects walkers and recreational exercisers as well as racers. | eah-consensus-2015, wms-eah-2020-afp, greatrun-hydration (against: bc-sofa-50km, bc-nutrition-top10, rtc-first-long-ride) |
 | core | 8 | warning signs | In cold, wet or windy weather watch yourself and others for hypothermia. Shivering, slurred speech, confusion or clumsiness, and someone going quiet or drowsy are warning signs; drowsiness after the shivering stops is an emergency. Get them out of the wind and wet, replace wet clothes with dry layers and cover their head, and give a warm, sweet, non-alcoholic drink and sugary food if they are fully awake. Do not rub their arms and legs or use hot water bottles, and call 999 (Police, then Mountain Rescue, in the hills). | nhs-hypothermia, ms-hypothermia |
+| core | 8 | why | Hill repeats practise exactly what a hill challenge asks of you, climbing again and again, then coming down slowly and with control. | bmc-hill-fit, ydnpa-three-peaks, mariecurie-trek-training |
+| core | 8 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit, mariecurie-trek-training |
 | core | 8 | key session | Run at least three times a week, with rest days in between; beginner plans from the NHS and from Great Run both start with three runs a week. | nhs-c25k, greatrun-how-to-half, greatrun-half-plan |
 | core | 7 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges, with core work for balance on rough ground. | bmc-hill-fit, nhs-strength-exercises |
 | core | 7 | recovery | If you miss a session, do not worry about it; carry on with the plan, or repeat a week if you need to. | ea-pavey-marathon, nhs-c25k |
@@ -279,9 +283,6 @@
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
-| supported | 5 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks |
-| supported | 5 | why | Hill repeats practise exactly what a hill challenge asks of you, climbing again and again, then coming down slowly and with control. | bmc-hill-fit, ydnpa-three-peaks |
-| supported | 5 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
 | supported | 5 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills |
 | supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
