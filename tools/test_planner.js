@@ -18,7 +18,7 @@ function checkSourced(a, plan) {
   const texts = new Set(a.start);
   const okText = s => texts.has(s.text) || Object.values(S).some(v => v.text && fills(v.text).test(s.text));
   const okWhy = s => Object.values(S).some(v => fills(v.why).test(s.why));
-  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : [], (a.races || []).flatMap(r => r.dates.map(d => d.url))));
+  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : [], (a.races || []).flatMap(r => r.dates.map(d => d.url)), (a.reading || []).map(b => b.amazon), (a.inspire || []).map(x => x.url)));
   const kit = new Set(a.kit.map(k => k.url));
   // training sessions: every word is one of the engine's own strings, with only the day names put in
   const TR = a.event && data.training[a.event.id], DAYRX = /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/g;

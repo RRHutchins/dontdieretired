@@ -987,6 +987,9 @@ def build(make_social=True):
                     if not _shown.get(it["id"], True): print(f"LIST WARNING: film {it['id']} on {c['id']} held back (not confirmed by YouTube)"); continue
                 ins.append(it)
             c["inspire_items"] = ins
+            for b in c.get("reading") or []:
+                assert b.get("title") and b.get("author") and b.get("what") and str(b.get("url", "")).startswith("https://") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(b.get("checked", ""))) and str(b.get("amazon", "")).startswith("https://www.amazon.co.uk/s?k="), f"challenge {c['id']}: reading items need title, author, what, url, checked and an amazon.co.uk search"
+            if c.get("reading"): c["reading_checked"] = min(dt.date.fromisoformat(str(b["checked"])) for b in c["reading"]).strftime("%-d %B %Y")
             # Photograph (extra job 28 Oct 2026): same rules, licences and checks as a story's (RUNBOOK §6l), keyed list-<id>
             c["photo"] = story_photo(c, f"list-{c['id']}", credits)
             for k in c.get("kit") or []:

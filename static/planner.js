@@ -435,6 +435,16 @@
           links: [{ label: r.name + ': the organizer\'s page', url: d.url, region: 'any', why: '', aff: null }] });
       }));
     }
+    // 2d. Books worth reading (2 Dec 2026): one early step in the learn strand, each book linked as an Amazon search
+    if ((a.reading || []).length && S.reading && strands.has('learn')) {
+      add('reading', 'learn', S.reading.at, true, { text: S.reading.text, why: S.reading.why,
+        links: a.reading.map(b => ({ label: b.title + ' (' + b.author + ')', url: b.amazon, region: 'any', why: b.what, aff: 'amazon' })) });
+    }
+    // 2e. Someone who has done it (2 Dec 2026): the activity's real accounts, halfway through the run-up
+    if ((a.inspire || []).length && S.inspire && strands.has('learn')) {
+      add('inspire', 'learn', S.inspire.at, true, { text: S.inspire.text, why: S.inspire.why,
+        links: a.inspire.map(x => ({ label: x.person + ': ' + x.title + ' (' + x.outlet + ')', url: x.url, region: 'any', why: x.line, aff: null })) });
+    }
     // 3. Booking options the activity lists
     if (a.book && a.book.length) add('book', 'book', S.book.at, false, { text: S.book.text, why: S.book.why, links: links(a.book) });
     // 4. Training, from the engine only. With the engine's dated data (settings.training[event], from tools/engine.py

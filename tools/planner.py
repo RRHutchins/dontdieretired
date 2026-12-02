@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("race_date", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
+STEP_KEYS = ("race_date", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -290,6 +290,8 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             "finders": finders,
             "book": [{"label": b["label"], "why": b["why"], "url": b["url"], "aff": b.get("aff")} for b in c.get("book") or []],
             "kit": [{"name": x["name"], "why": x["why"], "url": x["url"]} for x in c.get("kit") or []],
+            "inspire": [{"person": x["person"], "title": x["title"], "outlet": x["outlet"], "url": x["url"], "line": x["line"]} for x in c.get("inspire") or [] if x.get("kind") == "read"],
+            "reading": [{"title": x["title"], "author": x["author"], "what": x["what"], "url": x["url"], "amazon": x["amazon"]} for x in c.get("reading") or []],
             "picks": _picks(c, shared_picks),
         })
     # Planner Plus day 10: "While you're there" (other activities tied to the same area: same `places` key; not a weekly

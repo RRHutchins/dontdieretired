@@ -46,6 +46,16 @@
   </section>
   {% endif %}
 
+  {# Books worth reading (2 Dec 2026): real books, described from the publisher's or author's own page opened on `checked`;
+     never a rating or a review we have not got. The buy link is an Amazon search (affiliate). #}
+  {% if c.reading %}
+  <section class="fl-reading" aria-labelledby="fl-read-h">
+    <h2 id="fl-read-h">Books worth reading</h2>
+    <ul>{% for b in c.reading %}<li class="prod">{{ kthumb(b.title, "book") }}<span class="prod-body"><a class="prod-btn" href="{{ b.amazon }}" rel="sponsored nofollow noopener" target="_blank" data-aff>{{ b.title }}<span class="prod-src">Amazon</span></a> <span class="prod-why">{{ b.author }}. {{ b.what }} <a href="{{ b.url }}" target="_blank" rel="noopener">About the book</a></span></span></li>{% endfor %}</ul>
+    <p class="disclosure">We describe each book from its publisher's or author's page, opened on {{ c.reading_checked }}; we have not reviewed them. The Amazon links are affiliate links and searches, so check the edition: if you buy through them we may earn a commission at no extra cost to you.</p>
+  </section>
+  {% endif %}
+
   {# Booking and kit sit near the top (Robin, 20 Nov 2026: "at the bottom people won't see them"). #}
   <div class="fl-shop">
   {% set xg_show = gifts_season and (c.kit or c.book or gift_for[c.id] or sf_for[c.id]) %}
