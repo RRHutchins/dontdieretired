@@ -112,17 +112,43 @@ def mosaic(z, x0, y0, x1, y1):
 def main():
     out_id, name, box = sys.argv[1], sys.argv[2], sys.argv[3]
     os.makedirs(OUT, exist_ok=True)
-    q = f'[out:json][timeout:170];relation["route"~"hiking|foot"]["name"="{name}"]({box});out tags;'
-    rels = overpass(q)["elements"]
-    if not rels:
-        sys.exit(f"no relation named {name}")
-    rel = rels[0]
-    print("relation", rel["id"], rel.get("tags", {}))
-    q = f'[out:json][timeout:170];relation({rel["id"]});(way(r);>;);out geom;'
-    data = overpass(f'[out:json][timeout:170];relation({rel["id"]});way(r);out geom;')
-    ways = [e for e in data["elements"] if e["type"] == "way"]
-    line, left = stitch(ways)
-    print("ways", len(ways), "points", len(line), "unjoined pieces", left)
+    rid, line, left = None, None, 0
+    # 1) Waymarked Trails (built on OpenStreetMap) gives the relation id and an ordered line, superroutes included
+    try:
+        r = requests.get("https://hiking.waymarkedtrails.org/api/v1/list/search", params={"query": name, "limit": 10}, headers=UA, timeout=60)
+        print("wmt search", r.status_code, r.text[:600])
+        hits = [h for h in r.json().get("results", []) if (h.get("name") or "").strip().lower() == name.lower()]
+        if hits:
+            h = hits[0]; rid = h["id"]; kind = h.get("type", "relation")
+            g = requests.get(f"https://hiking.waymarkedtrails.org/api/v1/details/{kind}/{rid}/geometry/geojson", headers=UA, timeout=120)
+            print("wmt geometry", g.status_code, len(g.content))
+            gj = g.json()
+            geoms = gj.get("features", [gj])
+            parts = []
+            for f in geoms:
+                geo = f.get("geometry", f)
+                if geo["type"] == "LineString": parts.append(geo["coordinates"])
+                elif geo["type"] == "MultiLineString": parts += geo["coordinates"]
+            # Waymarked Trails returns Web Mercator (EPSG:3857) in some versions: convert if values are large
+            def ll(c):
+                x, y = c[0], c[1]
+                if abs(x) > 180 or abs(y) > 90:
+                    return (math.degrees(2 * math.atan(math.exp(y / 6378137)) - math.pi / 2), math.degrees(x / 6378137))
+                return (y, x)
+            ways = [{"geometry": [{"lat": ll(c)[0], "lon": ll(c)[1]} for c in pt]} for pt in parts]
+            line, left = stitch(ways)
+    except Exception as ex:
+        print("wmt failed", ex)
+    # 2) fall back to Overpass
+    if line is None:
+        rels = overpass(f'[out:json][timeout:170];relation["route"~"hiking|foot"]["name"="{name}"]({box});out tags;')["elements"]
+        if not rels:
+            sys.exit(f"no relation named {name}")
+        rid = rels[0]["id"]
+        data = overpass(f'[out:json][timeout:170];relation({rid});(way(r);relation(r);way(r););out geom;')
+        line, left = stitch([e for e in data["elements"] if e["type"] == "way"])
+    rel = {"id": rid, "tags": {"name": name}}
+    print("relation", rid, "points", len(line), "unjoined pieces", left)
 
     # resample every ~100 m
     pts = [line[0]]; acc = 0.0
