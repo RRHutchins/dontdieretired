@@ -22,13 +22,22 @@ TILE = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
 OUT = os.path.join(os.path.dirname(__file__), "out")
 
 
+MIRRORS = [OVERPASS, "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+           "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
+
+
 def overpass(q):
-    for i in range(4):
-        r = requests.post(OVERPASS, data={"data": q}, headers=UA, timeout=180)
-        if r.status_code == 200:
-            return r.json()
-        time.sleep(20 * (i + 1))
-    r.raise_for_status()
+    for i in range(8):
+        url = MIRRORS[i % len(MIRRORS)]
+        try:
+            r = requests.post(url, data={"data": q}, headers=UA, timeout=180)
+            print(url, r.status_code)
+            if r.status_code == 200:
+                return r.json()
+        except requests.RequestException as ex:
+            print(url, ex)
+        time.sleep(10 * (i + 1))
+    sys.exit("Overpass unavailable")
 
 
 def hav(a, b):
