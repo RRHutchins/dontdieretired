@@ -323,7 +323,7 @@ def main():
         "points": [[round(p[0], 5), round(p[1], 5), el, round(d / 1000, 3), u] for p, el, d, u in zip(pts, pele, dist, pup)],
         "sources": {
             "route": "OpenStreetMap relation %s, (c) OpenStreetMap contributors, ODbL" % rel["id"],
-            "terrain": "AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED, ETOPO1, EU-DEM, UK lidar and others), zoom 14",
+            "terrain": "AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED, ETOPO1, EU-DEM and others), zoom 14",
             "check": "Copernicus GLO-30 DEM (ESA, Copernicus programme), AWS open data",
         },
         "fetched": time.strftime("%Y-%m-%d"),
