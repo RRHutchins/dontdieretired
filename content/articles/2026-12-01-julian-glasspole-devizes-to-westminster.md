@@ -12,6 +12,8 @@ art: fields
 local: paddle-devizes-to-westminster
 photo_file: "File:The Wharf on the Kennet and Avon - geograph.org.uk - 7780155.jpg"
 photo_caption: "Narrowboats moored at the wharf in Devizes, Wiltshire, on the Kennet and Avon Canal, in May 2024. The Devizes to Westminster race starts in Devizes."
+photo_checked: 2026-12-03
+photo_social: false  # photo passes §6l (no person, no logo), but the 1 Dec pack has already gone out and is not rewritten (§6d)
 photo_alt: "A red, green and yellow narrowboat moored against a stone wharf edge, with more narrowboats along a tree-lined canal behind it and a brick building on the left."
 hook: "Julian Glasspole had dropped out of a 125-mile canoe race twice. On his third try he paddled through the night to the finish."
 social_card: "Julian Glasspole dropped out of a 125-mile canoe race twice. The third time, he paddled all night and finished."

@@ -8,6 +8,9 @@ segments: [changer, learner]
 level: starter
 subject_age: 58  # her age when she retired in 2024; the source does not give her age now
 art: steps
+photo_file: "File:Silversmith's bench.jpg"
+photo_caption: "A gold and silversmith's workbench in Cortez, Colorado, in 2019. It is not Anna Hudick's studio."
+photo_alt: "A cluttered metal workbench under a white desk lamp, with pliers, files, a tray of small silver pieces, a soldering torch and hose, and tools hanging on a pegboard wall."
 local: make-silver-jewellery
 hook: "Anna Hudick used to design lighting for buildings. Now she makes silver jewelry by hand and teaches others to make it."
 social_card: "A lighting designer from Virginia retired to make silver jewelry. Her first full year of sales: about $23,000."

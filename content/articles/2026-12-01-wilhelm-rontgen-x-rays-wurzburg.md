@@ -10,6 +10,7 @@ art: grid
 photo_file: "File:Room where Röntgen found x-rays.jpg"
 photo_caption: "Wilhelm Röntgen's laboratory at the University of Würzburg, where he discovered X-rays, photographed between 1895 and 1900 (Deutsches Röntgen-Museum)."
 photo_alt: "A black and white photograph of a high-ceilinged laboratory: wooden tables of electrical apparatus, wires strung across the walls, a pendulum clock on the wall and a tall window on the left."
+photo_checked: 2026-12-03
 photo_social: false  # the 1 Dec pack has already gone out and is not rewritten (§6d)
 hook: "A covered tube, a glowing paper screen in a dark room and the first picture of the bones inside a living hand."
 social_card: "In 1895 a physics professor saw a screen glow in a dark room. Within weeks the world had X-rays."
