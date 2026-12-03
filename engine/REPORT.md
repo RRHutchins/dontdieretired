@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-02)
+# Guidance engine report (2026-12-03)
 
-166 sources, 108 statements, 15 event profiles. Core 99, supported 9, thin 0, contested 0.
+168 sources, 108 statements, 15 event profiles. Core 99, supported 9, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -152,6 +152,7 @@
 - Ramblers (Britain's walking charity), *How to know which Ramblers walk is right for you* (2026). Opened 2026-11-28.
 - U.S. National Park Service, Sequoia & Kings Canyon National Parks, *Seeing and Climbing Mt. Whitney (last updated 25 August 2025)* (2025). Opened 2026-11-30.
 - Xunta de Galicia (Way of Saint James in Galicia, official web), *The credential and Compostela* (2026). Opened 2026-11-30.
+- Ordnance Survey (OS Maps guide by Phillipa Cherryson with Jess Moon Bowen of Brecon Mountain Rescue Team), *Hill walking safety for beginners: advice from Mountain Rescue (27 March 2023, updated 2 September 2026)* (2026). Opened 2026-12-03.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -176,6 +177,7 @@
 - Bryon Powell (founder of iRunFar), Relentless Forward Progress, chapter 2 (sample chapter on iRunFar), *The Building Blocks of Ultramarathon Training (no date on the sample; year is the year opened)* (2026). Opened 2026-12-02.
 - Outside (David Roche, trail running coach), *The Ultramarathon Training Survival Guide (22 February 2025, updated 30 June 2025)* (2025). Opened 2026-12-02.
 - TrainingPeaks (plan by Adrien Thévenet, RunForce founder and head coach), *24-Week 100 Mile Ultramarathon Training Plan, Intermediate (plan description; no date, so year is the year opened)* (2026). Opened 2026-12-02.
+- Cicerone Press (Terry Marsh, author of Walking the Coast to Coast Path, 5th edition 2026), *Coast to Coast Path: a complete planning guide (last updated August 2026)* (2026). Opened 2026-12-03.
 
 **1. General**
 - Wanderlust (with advice from the Long Distance Walkers Association and experienced trekkers), *How to prepare for a long-distance trek* (2026). Opened 2026-10-27.
@@ -184,10 +186,10 @@
 
 | Status | Weight | Topic | Statement | Sources |
 |---|---|---|---|---|
-| core | 29 | kit | Carry a map and compass and know how to use them; do not rely on signs or a phone, whose signal and battery can fail. | ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav |
+| core | 29 | kit | Carry a map and compass and know how to use them; do not rely on signs or a phone, whose signal and battery can fail. | ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav, brecon-mrt-os-hill-safety |
+| core | 27 | on the day | Check the forecast and conditions, walk in daylight, leave your route and return time with someone, and turn back if conditions get beyond you; the mountain will be there another day. Summits are colder than valleys. | ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking, brecon-mrt-os-hill-safety |
 | core | 26 | body maintenance | Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third. | cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults (against: higdon-novice1) |
 | core | 24 | body maintenance | Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials. | cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults |
-| core | 24 | on the day | Check the forecast and conditions, walk in daylight, leave your route and return time with someone, and turn back if conditions get beyond you; the mountain will be there another day. Summits are colder than valleys. | ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking |
 | core | 21 | altitude | Headache with nausea, dizziness or tiredness can be altitude sickness. Stop climbing and rest; if it gets worse or has not improved after a day, go down. Confusion, poor balance, breathlessness at rest or a wet cough are emergencies; descend at once and get help. | nhs-altitude, nathnac-altitude, cdc-altitude, inyo-whitney-leaflet, nps-hale-hiking |
 | core | 20 | on the day | In hot, humid weather start walking early to avoid the midday heat, carry water and refill it before you set off each day, and take breaks when you need them, in the shade where you can, rather than treating the walk as a race. | tanabe-kumano-tips, nps-heat-illness, nhs-heat, fourdaagse-medical, mosp-katy-general, xunta-keeping-fit |
 | core | 19 | body maintenance | Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third. | sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention |
@@ -283,6 +285,7 @@
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
+| supported | 5 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
 | supported | 5 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills |
 | supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
@@ -290,7 +293,6 @@
 | supported | 5 | progression | Measure ultra training in hours, not miles. Trail, climbing and walking make miles a poor guide, so the long sessions in this plan are set in time on your feet. | centurion-100-elements, vert-100mile, vert-100k |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | before you start | Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2 |
-| supported | 3 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |
 
 ## Coverage by kind of challenge

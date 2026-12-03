@@ -193,7 +193,7 @@ guidance:
     applies: [hill]
     use: advice
     text: Carry a map and compass and know how to use them; do not rely on signs or a phone, whose signal and battery can fail.
-    for: [ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav]
+    for: [ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav, brecon-mrt-os-hill-safety]
     note: The National Park Service's Ten Essentials (2026) puts navigation first and also says to bring a physical map as a back-up and a spare phone battery. The Norwegian Mountain Code says to use a map and compass ("it always works") and to check the map regularly, even on marked trails. Ordnance Survey's compass guide (2026) says technology can fail through battery life or signal; Mountaineering Scotland's 2023 advice says that if a phone or GPS fails you need a map and compass and the ability to use them, and that 40% of hill users with devices had one stop working.
 
   # ---------- the event itself ----------
@@ -216,8 +216,8 @@ guidance:
     applies: [hill]
     use: safety
     text: Check the forecast and conditions, walk in daylight, leave your route and return time with someone, and turn back if conditions get beyond you; the mountain will be there another day. Summits are colder than valleys.
-    for: [ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking]
-    note: The Forest Service's Mount St. Helens climbing safety page (2025) backs checking the forecast and turning back; it does not cover the other points. The Norwegian Mountain Code (DNT with the Norwegian Red Cross, opened 17 Nov 2026) backs checking the forecast, telling someone where you are going and when you expect to return, and turning around in time ("there's no shame in turning around"). Haleakalā's safety page backs leaving your itinerary with someone and preparing for weather that can differ from the forecast; neither covers daylight or summit temperatures. SANParks' Safe Hiking page for Table Mountain (opened 17 Nov 2026) backs starting early and allowing enough time, telling someone your route and expected return, and turning back before you run late or if bad weather threatens ("weather changes rapidly"). Safetravel's hiking page (ICE-SAR, Iceland) backs checking the weather every day and leaving a travel plan with someone trustworthy; it gives no turn-back rule.
+    for: [ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking, brecon-mrt-os-hill-safety]
+    note: The Forest Service's Mount St. Helens climbing safety page (2025) backs checking the forecast and turning back; it does not cover the other points. The Norwegian Mountain Code (DNT with the Norwegian Red Cross, opened 17 Nov 2026) backs checking the forecast, telling someone where you are going and when you expect to return, and turning around in time ("there's no shame in turning around"). Haleakalā's safety page backs leaving your itinerary with someone and preparing for weather that can differ from the forecast; neither covers daylight or summit temperatures. SANParks' Safe Hiking page for Table Mountain (opened 17 Nov 2026) backs starting early and allowing enough time, telling someone your route and expected return, and turning back before you run late or if bad weather threatens ("weather changes rapidly"). Safetravel's hiking page (ICE-SAR, Iceland) backs checking the weather every day and leaving a travel plan with someone trustworthy; it gives no turn-back rule. Brecon Mountain Rescue Team's advice on OS Maps (opened 3 Dec 2026) backs checking the mountain weather forecast, leaving your route, start and finish, estimated return time and an emergency contact with someone you trust, and being prepared to turn back; it does not mention walking in daylight.
   - id: storms-off-summit-early
     topic: on the day
     applies: [hill]
@@ -370,7 +370,8 @@ guidance:
     events: [coast-to-coast]
     use: safety
     text: The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor.
-    for: [govuk-c2c]
+    for: [govuk-c2c, cicerone-c2c-planning]
+    note: Cicerone's planning guide by Terry Marsh (August 2026) calls the Lake District stages (1 to 4) the most demanding days, with steep fell crossings and exposed high ground, and names stages 3 and 4 as the toughest; it says waymarking is now generally excellent, with occasional route uncertainty south of Nine Standards Rigg in poor visibility, so it backs the difficulty but not the point about waymarks.
   - id: coast-cliff-safety
     topic: on the day
     applies: [walking]
