@@ -9,6 +9,8 @@ build.py calls draw_all(dist): dist/static/social/<slug>.png (1080 square), dist
 and dist/static/img/books/og-quiz.png (1200 x 630, link previews), each with both covers.
 """
 import datetime as dt, importlib.util, json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from social_window import locked   # packs Buffer may already hold (RUNBOOK §6d)
 
 import yaml
 from PIL import Image
@@ -102,7 +104,7 @@ def write_packs():
         if p["date"] > until:
             continue
         folder = ROOT / "social" / f"{p['date']}-{p['slug']}"
-        if (folder / "meta.json").exists() and p["date"] < today:
+        if locked(folder, p["date"]):
             kept += 1; continue
         utm = lambda s: f"{PAGE}?utm_source={s}&utm_medium=social&utm_campaign=book-quiz#quiz"
         if p.get("question"):

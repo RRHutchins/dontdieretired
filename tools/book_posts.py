@@ -8,6 +8,8 @@ build.py calls draw_all(dist) to make the cards: dist/static/social/<slug>.png (
 dist/static/img/<slug>.png (1200 x 675, X) and dist/static/img/books/og-<book>.png (1200 x 630, link previews).
 """
 import datetime as dt, json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from social_window import locked   # packs Buffer may already hold (RUNBOOK §6d)
 
 import yaml
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -243,7 +245,7 @@ def write_packs():
         if p["date"] > until:
             continue
         folder = ROOT / "social" / f"{p['date']}-{p['slug']}"
-        if (folder / "meta.json").exists() and p["date"] < today:
+        if locked(folder, p["date"]):
             kept += 1; continue                     # already sent: never change its text
         utm = lambda s: f"{PAGE}?utm_source={s}&utm_medium=social&utm_campaign=book-{book['id']}"
         ph = photo_for(data, p["date"], p)

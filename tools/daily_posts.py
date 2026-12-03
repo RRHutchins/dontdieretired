@@ -7,9 +7,12 @@
 build.py runs write_packs() on every full build and draw_all(dist, helpers) on every build (cards are drawn in CI).
 
 The day's posts: 08:00 UK puzzle, 13:00 UK (8am US Eastern) story, 8pm US Eastern (1am UK) thing to do (post_social.py reads `slot`; " ET" means US Eastern).
-Never rewrites a pack whose date has passed (its text may already be in Buffer, and changed text posts again).
+Never rewrites a pack whose date has passed, or a committed one inside the window Buffer is loaded ahead
+(tools/social_window.py): its text may already be in Buffer, and changed text posts again.
 """
 import datetime as dt, json, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from social_window import locked   # packs Buffer may already hold (RUNBOOK §6d)
 
 import yaml
 from PIL import Image, ImageDraw, ImageFont
@@ -109,7 +112,7 @@ def puzzle_text(days, extra, d):
 
 def _write(folder, meta, today):
     f = folder / "meta.json"
-    if f.exists() and meta["date"] < today:
+    if locked(folder, meta["date"], puzzle=bool(meta.get("same_day")), today=dt.date.fromisoformat(today)):
         return False
     if len(meta["posts"]["x"].rsplit("\n\n", 1)[0]) > 254:     # X counts a link as 23; keep the whole post under 280
         sys.exit(f"{folder.name}: text too long for X")

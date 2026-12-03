@@ -9,6 +9,8 @@ build.py calls draw_all(dist) once the paywall is on, to draw the cards (dist/st
 dist/static/img/<slug>.png for X) with the site's own make_card.
 """
 import datetime as dt, json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from social_window import locked   # packs Buffer may already hold (RUNBOOK §6d)
 
 import yaml
 
@@ -78,7 +80,7 @@ def write_packs():
     today = dt.date.today().isoformat()
     for date, p in dated(data):
         folder = ROOT / "social" / f"{date}-{p['slug']}"
-        if (folder / "meta.json").exists() and date < today:
+        if locked(folder, date):
             kept += 1; continue                     # already sent: never change its text
         utm = lambda s: f"{PAGE}?utm_source={s}&utm_medium=social&utm_campaign=plus-gift"
         meta = {

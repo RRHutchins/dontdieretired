@@ -10,6 +10,8 @@ dist/static/img/<slug>.png (1200 x 675, X) and dist/static/img/gifts/og-<page>.p
 Facts only from content/gifts.yaml and the activities it names; no prices, no delivery promises, no "best".
 """
 import datetime as dt, json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from social_window import locked   # packs Buffer may already hold (RUNBOOK §6d)
 
 import yaml
 from PIL import Image, ImageDraw, ImageFont
@@ -180,7 +182,7 @@ def write_packs():
     for p in posts["posts"]:
         if p["date"] > until: continue
         folder = ROOT / "social" / f"{p['date']}-{p['slug']}"
-        if (folder / "meta.json").exists() and p["date"] < today:
+        if locked(folder, p["date"]):
             kept += 1; continue                     # already sent: never change its text
         page = SITE + "/gifts/" + path_of(pages, p.get("page", ""))
         utm = lambda s: f"{page}?utm_source={s}&utm_medium=social&utm_campaign=gifts"

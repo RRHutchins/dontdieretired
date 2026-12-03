@@ -601,6 +601,11 @@ def social_pack(a, cfg):
     social_card(a, hook, "Don't Die Retired", folder / "story.png", (1080, 1920))
     social_card(a, hook, "Don't Die Retired", folder / "landscape.png", (1200, 630))
 
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from social_window import locked   # a committed pack inside Buffer's load-ahead window may already be in Buffer
+    if locked(folder, sdate):
+        return folder
     (folder / "meta.json").write_text(json.dumps({
         "title": a["title"], "url": a["abs_url"], "date": sdate,
         "category": a["category"], "tags": a["tags"], "segments": a.get("segments", []),

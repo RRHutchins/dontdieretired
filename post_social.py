@@ -4,7 +4,8 @@
 Runs in the deploy workflow after the site is live (GitHub Actions has the
 BUFFER_API_KEY secret; the cloud session's shell cannot reach Buffer).
 
-  python post_social.py            post today's and yesterday's packs that are not in Buffer yet
+  python post_social.py            post yesterday's, today's and the next few days' packs that are not in Buffer yet
+                                   (window and per-channel cap in tools/social_window.py; the puzzle only a day ahead)
   python post_social.py --check    read-only: list the connected channels and the API's input shapes
   python post_social.py --pack social/2026-10-06-slug   post one named pack
 
@@ -16,6 +17,8 @@ import argparse, datetime as dt, json, os, pathlib, re, sys, urllib.error, urlli
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).parent
+sys.path.insert(0, str(ROOT / "tools"))
+from social_window import AHEAD_DAYS, CAP_PER_CHANNEL, window_end   # Robin, 3 Dec 2026: show posts planned ahead in Buffer
 API = "https://api.buffer.com"
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
 SITE = "https://dontdieretired.com"
@@ -68,9 +71,10 @@ def norm(t):
 
 
 def existing_posts(org, channel_ids):
-    """The 50 newest posts Buffer holds for our channels (any state), for de-duplication and slot picking."""
+    """The 100 newest posts Buffer holds for our channels (any state), for de-duplication and slot picking
+    (enough for a few days loaded ahead plus two days sent, at about five posts a channel a day)."""
     q = """query($o: OrganizationId!, $c: [ChannelId!]) {
-      posts(first: 50, input: {organizationId: $o, filter: {channelIds: $c},
+      posts(first: 100, input: {organizationId: $o, filter: {channelIds: $c},
                                sort: [{field: createdAt, direction: desc}]}) {
         edges { node { id text status dueAt sentAt channelId channelService externalLink error { message } } } } }"""
     return [e["node"] for e in gql(q, {"o": org, "c": channel_ids})["posts"]["edges"]]
@@ -90,14 +94,15 @@ def packs_to_post(named=None):
     if named:
         return [pathlib.Path(named)]
     today = dt.datetime.now(UK).date()
-    days = {d.isoformat() for d in (today, today - dt.timedelta(days=1))}
+    lo, hi = (today - dt.timedelta(days=1)).isoformat(), window_end(False, today).isoformat()
     found = [p for p in sorted((ROOT / "social").iterdir())
-             if p.name[:10] in days and p.name[:10] >= START_DATE and (p / "meta.json").exists()]
-    today_s = today.isoformat()
+             if lo <= p.name[:10] <= hi and p.name[:10] >= START_DATE and (p / "meta.json").exists()]
+    today_s, puzzle_hi = today.isoformat(), window_end(True, today).isoformat()
     def meta(p):
         return json.loads((p / "meta.json").read_text(encoding="utf-8"))
-    # a pack marked same_day (the daily puzzle) goes out only on its own date: a day late it would be the wrong puzzle
-    found = [p for p in found if not (meta(p).get("same_day") and p.name[:10] != today_s)]
+    # a pack marked same_day (the daily puzzle) goes out only on its own date: a day late it would be the wrong puzzle.
+    # It is loaded at most PUZZLE_AHEAD_DAYS ahead, because a future puzzle pack can still be rewritten by the build.
+    found = [p for p in found if not (meta(p).get("same_day") and not today_s <= p.name[:10] <= puzzle_hi)]
     # packs that name a slot first (so they get it), then stories before guides, then the rest
     return sorted(found, key=lambda p: (p.name[:10], "slot" not in meta(p), kind_of(p.name[11:]) == "guide", p.name))
 
@@ -117,17 +122,20 @@ def wait_for(url, tries=12):
 
 
 def pick_slot(taken, now, want=None, day=None):
-    """The pack's own slot if free and still ahead (a " ET" slot on the pack's own date); else the first free preferred UK slot still ahead today;
-    if none, ten minutes from now, then every half hour."""
+    """The pack's own slot if free and still ahead (a " ET" slot on the pack's own date); else the first free preferred UK slot
+    still ahead on the pack's day (today for yesterday's pack); if none, ten minutes from now (09:00 UK on a future day),
+    then every half hour."""
+    today = now.astimezone(UK).date()
+    pday = max(dt.date.fromisoformat(day), today) if day else today
     for hhmm in ([want] if want else []) + SLOTS_UK:
         zone = ET if hhmm.endswith(" ET") else UK
         h, m = map(int, hhmm.replace(" ET", "").split(":"))
-        t = now.astimezone(zone).replace(hour=h, minute=m, second=0, microsecond=0)
+        t = dt.datetime.combine(pday, dt.time(h, m), tzinfo=UK)
         if zone is ET and day:   # a US Eastern slot belongs to the pack's own date (8pm ET on that date = 1am UK the next day)
             t = dt.datetime.combine(dt.date.fromisoformat(day), dt.time(h, m), tzinfo=ET)
         if t > now + dt.timedelta(minutes=10) and all(abs((t - x).total_seconds()) > 300 for x in taken):
             return t
-    t = now + dt.timedelta(minutes=10)
+    t = now + dt.timedelta(minutes=10) if pday == today else dt.datetime.combine(pday, dt.time(9, 0), tzinfo=UK)
     while any(abs((t - x).total_seconds()) < 1500 for x in taken):
         t += dt.timedelta(minutes=30)
     return t
@@ -152,16 +160,24 @@ def post(named=None):
     now = dt.datetime.now(dt.timezone.utc)
     taken = [dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) for p in live
              if p["status"] in ("scheduled", "needs_approval") and p.get("dueAt")]
-    failed, lines = 0, []
+    failed, lines, held = 0, [], []
+    today_s = dt.datetime.now(UK).date().isoformat()
+    # Buffer's free plan holds at most 10 waiting posts a channel: packs for later days wait while a channel is full
+    waiting = {c["id"]: sum(p["channelId"] == c["id"] and p["status"] in ("scheduled", "needs_approval") for p in live) for c in ch}
     for pack in packs:
         meta = json.loads((pack / "meta.json").read_text(encoding="utf-8"))
         slug = pack.name[11:]
+        ahead = pack.name[:10] > today_s
         same = lambda c, pool: [p for p in pool if p["channelId"] == c["id"]
                                 and norm(p["text"]) == norm(meta["posts"][SERVICES[c["service"]]])]
         # skip what Buffer already holds; retry a post that failed to publish once, not for ever
         todo = [c for c in ch if not same(c, live) and len(same(c, have)) < 2]
         if not todo:
             lines.append(f"{slug}: already in Buffer on every channel"); continue
+        if ahead:
+            todo = [c for c in todo if waiting[c["id"]] < CAP_PER_CHANNEL]
+            if not todo:
+                held.append(slug); continue
         when = pick_slot(taken, now, meta.get("slot"), pack.name[:10]); taken.append(when)
         cards = {"instagram": f"{SITE}/static/social/{slug}.png", "twitter": f"{SITE}/static/img/{slug}.png",
                  "facebook": f"{SITE}/static/social/{slug}.png"}
@@ -170,6 +186,8 @@ def post(named=None):
             inp = {"channelId": c["id"], "text": meta["posts"][SERVICES[svc]], "assets": [], "needsApproval": False,
                    "schedulingType": "automatic", "mode": "customScheduled",
                    "dueAt": when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")}
+            if (svc != "facebook" or meta.get("fb_image")) and ahead and not wait_for(cards[svc], tries=1):
+                lines.append(f"{slug} / {svc}: card not live yet, so it waits for a later run"); continue
             if svc == "facebook" and meta.get("fb_image"):   # picture post (puzzle, thing to do): the link is in the text
                 if not wait_for(cards[svc]):
                     failed += 1; lines.append(f"{slug} / {svc}: FAILED, image not live at {cards[svc]}"); continue
@@ -189,10 +207,13 @@ def post(named=None):
             except Exception as e:
                 r = {"__typename": "RequestError", "message": str(e)}
             if r["__typename"] == "PostActionSuccess":
+                waiting[c["id"]] += 1
                 lines.append(f"{slug} / {svc}: {r['post']['status']} for {when.astimezone(UK):%a %d %b %H:%M} UK")
             else:
                 failed += 1; lines.append(f"{slug} / {svc}: FAILED ({r['__typename']}) {r.get('message', '')[:300]}")
     # what happened to the posts already handed over: Buffer only reports a publishing failure after the event
+    if held:
+        lines.append(f"Waiting for room in Buffer (free plan: {CAP_PER_CHANNEL} queued a channel kept): " + ", ".join(held))
     recent = [p for p in have if (p.get("sentAt") or p.get("dueAt") or "") >= (now - dt.timedelta(days=2)).strftime("%Y-%m-%d")]
     for p in recent:
         if p["status"] == "error":
@@ -200,6 +221,8 @@ def post(named=None):
     sent = [p for p in recent if p["status"] == "sent"]
     lines.append(f"Last two days in Buffer: {len(sent)} published, "
                  f"{sum(p['status'] in ('scheduled', 'sending') for p in recent)} waiting, {sum(p['status'] == 'error' for p in recent)} failed")
+    lines.append("Queued now per channel: " + ", ".join(f"{c['service']} {waiting[c['id']]}" for c in ch)
+                 + f" (loads up to {AHEAD_DAYS} days ahead)")
     lines += [f"published on {p['channelService']}: {p['externalLink']}" for p in sent[:6] if p.get("externalLink")]
     bad = failed or any(p["status"] == "error" for p in recent)
     say("error" if failed else "warning" if bad else "notice", "Social posting\n" + "\n".join(lines))
