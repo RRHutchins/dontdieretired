@@ -2586,6 +2586,110 @@ events:
   link: {label: 'Daegu Marathon: 2027 masters', url: 'https://daegumarathon.daegu.go.kr/eng/index.do?menu_id=00001839', checked: '2026-12-01'}
   more:
   - {label: 'Daegu Marathon: 2027 application', url: 'https://daegumarathon.daegu.go.kr/engAply/index.do', checked: '2026-12-01'}
+- id: durban-international-marathon
+  name: Durban International Marathon
+  series: independent
+  place: Durban, KwaZulu-Natal
+  country: South Africa
+  continent: africa
+  km: [42.2]
+  distances: Marathon and 10K (6.2 miles)
+  terrain: [road]
+  format: single
+  month: [5]
+  entry: [register]
+  entry_note: The organizer's home page says you can register online from September 2026, through Entry Ninja or Webtickets, or enter in person at any Pick n Pay store. Its 42km page sets out the entry rules and phases but still mixes 2026 and 2027 details, so check it before you enter.
+  note: The 2027 race is on Sunday 2 May 2027, with a 42km marathon and a 10km race. The organizer had not posted a 2027 start time on its home page when we checked.
+  link: {label: 'Durban International Marathon: home (2027 date)', url: 'https://durbanmarathon.co.za/', checked: '2026-12-03'}
+  more:
+  - {label: 'Durban International Marathon: 42km race page', url: 'https://durbanmarathon.co.za/42km/', checked: '2026-12-03'}
+- id: zaragoza-marathon
+  name: Maratón de Zaragoza
+  series: independent
+  place: Zaragoza, Aragon; start and finish in the Plaza del Pilar
+  country: Spain
+  continent: europe
+  km: [42.2]
+  distances: Marathon; the organizer also stages a 10K (6.2 miles)
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: Entry is online, through the organizer's website, and the 2027 rules cap the field at 4,000 runners. You must be 18 or over.
+  note: The 2027 race is on Sunday 18 April 2027, starting at 8.30am in the Plaza del Pilar.
+  time_limit: [{km: 42.2, hours: 5}]
+  time_limit_text: 5 hours, with cut-offs at the half marathon (11:00), km 30 (12:05) and km 35 (12:40) (2027 rules)
+  link: {label: 'Maratón de Zaragoza: 2027 marathon rules (Spanish)', url: 'https://www.zaragozamaraton.com/reglamento_maraton.php', checked: '2026-12-03'}
+- id: oslo-marathon
+  name: DNB Oslo Maraton
+  series: independent
+  place: Oslo; start and finish at Rådhusplassen (City Hall Square)
+  country: Norway
+  continent: europe
+  km: [42.2]
+  distances: Marathon, half marathon, 10K (6.2 miles), a 10K wheelchair race, the Oslotriple (marathon, half marathon and 10K back to back) and children's races
+  terrain: [road]
+  format: single
+  month: [9]
+  entry: [open]
+  entry_note: The organizer's distances page says 2027 registration is open; it gives no closing date. Marathon runners must be 18 or older. The 2026 marathon sold out, and the 2027 Oslotriple is already sold out.
+  note: The 2027 race is on Saturday 18 September 2027. The marathon starts at 09:00 in three pools (09:00, 09:05 and 09:10), and the organizer says times may change. The course is two laps around the city.
+  time_limit: [{km: 42.2, hours: 6}]
+  time_limit_text: 6 hours; runners who do not pass halfway in under 3 hours are stopped before the second lap (2027 distances page)
+  link: {label: 'DNB Oslo Maraton: distances', url: 'https://oslomaraton.no/en/distanser/', checked: '2026-12-03'}
+- id: dresden-marathon
+  name: Dresden-Marathon
+  series: independent
+  place: Dresden, Saxony
+  country: Germany
+  continent: europe
+  km: [42.2]
+  distances: Marathon, marathon relay, half marathon, 10K (6.2 miles), 5K (3.1 miles) and children's runs
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: The organizer's home page links to online registration for 2027; it does not say how many places there are.
+  note: The 27th Dresden-Marathon is on Sunday 31 October 2027. The organizer calls it a flat, fast course past the baroque Old Town and through the Neustadt district. It had not posted a 2027 start time or time limit when we checked.
+  link: {label: 'Dresden-Marathon: home', url: 'https://www.dresden-marathon.com/en/', checked: '2026-12-03'}
+- id: baltimore-marathon
+  name: Baltimore Running Festival Marathon
+  series: independent
+  place: Baltimore, Maryland; 2026 start at Paca and Camden Streets, finish on Pratt Street by the USS Constellation
+  country: USA
+  continent: north-america
+  km: [42.2]
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles) and challenge events
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: The organizer's home page has a register link for 2027 but does not say whether registration is open. On the 2026 marathon page, registrants had to be 13 or older.
+  note: The 2027 Baltimore Running Festival is on Saturday 16 October 2027; the organizer had not posted the 2027 marathon start time when we checked (the 2026 marathon started at 8am). The 2026 marathon page said miles 16 to 20 are hilly, with a flat loop around Lake Montebello, and the last 5 miles are mostly downhill.
+  time_limit: [{km: 42.2, hours: 7}]
+  time_limit_text: under 7 hours (16 min/mile pace) (2026 marathon page)
+  walkers: true
+  walkers_note: The organizer's 2026 marathon page set out rules for walkers, who start at the back of the field and must finish inside the time limit.
+  link: {label: 'Baltimore Running Festival: home (2027 date)', url: 'https://www.thebaltimoremarathon.com/', checked: '2026-12-03'}
+  more:
+  - {label: 'Baltimore Running Festival: the marathon (2026 details)', url: 'https://www.thebaltimoremarathon.com/Race/TheBaltimoreRunningFestival/Page/Marathon', checked: '2026-12-03'}
+- id: lyon-marathon
+  name: Run in Lyon Marathon
+  series: independent
+  place: Lyon; finish at Place Bellecour
+  country: France
+  continent: europe
+  km: [42.2]
+  distances: Marathon
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: The organizer said in October 2026 that 2027 registrations would open to the general public on October 15, and its site now says registration for 2027 is open. It does not say how many places there are.
+  note: The 2027 race is on Sunday 3 October 2027. The organizer says the course starts along the Saône quays and passes the Old Town, the Paul Bocuse bridge, the Croix-Rousse quarter, the Parc de la Tête d'Or, the banks of the Rhône and the Stade de Gerland before finishing at Place Bellecour. It had not posted a start time or time limit when we checked.
+  link: {label: 'Run in Lyon: the marathon', url: 'https://www.runinlyon.com/en/races/marathon', checked: '2026-12-03'}
+  more:
+  - {label: 'Run in Lyon: 2027 registrations, save the dates', url: 'https://www.runinlyon.com/en/news/2027-registrations-save-the-dates-october-13-15/120', checked: '2026-12-03'}
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
