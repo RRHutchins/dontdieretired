@@ -65,6 +65,8 @@ landings:
 - {slug: in-new-zealand, title: Ultramarathons in New Zealand, short: New Zealand, group: Where, filter: {country_has: New Zealand}}
 - {slug: in-australia, title: Ultramarathons in Australia, short: Australia, group: Where, filter: {country_has: Australia}}
 - {slug: in-japan, title: Ultramarathons in Japan, short: Japan, group: Where, filter: {country_has: Japan}}
+- {slug: in-portugal, title: Ultramarathons in Portugal, short: Portugal, group: Where, filter: {country_has: Portugal}}
+- {slug: in-peru, title: Ultramarathons in Peru, short: Peru, group: Where, filter: {country_has: Peru}}
 - {slug: in-europe, title: Ultramarathons in Europe, short: Europe, group: Where, filter: {continent: europe}}
 - {slug: in-north-america, title: Ultramarathons in North America, short: North America, group: Where, filter: {continent: north-america}}
 - {slug: in-south-america, title: Ultramarathons in South America, short: South America, group: Where, filter: {continent: south-america}}
@@ -465,21 +467,26 @@ events:
   note: Across a mountain range that is a UNESCO World Heritage Site.
   link: {label: 'Mallorca by UTMB: the 104 km race', url: 'https://mallorca.utmb.world/races/100K', checked: '2026-11-17'}
 - id: ultra-trail-snowdonia
-  name: Ultra-Trail Snowdonia by UTMB
+  name: Eryri by UTMB (formerly Ultra-Trail Snowdonia)
   series: utmb
   place: Llanberis, Eryri (Snowdonia)
   country: Wales, UK
   continent: europe
-  km: [163, 56]
-  distances: 100 miles (163 km), 50K and shorter
-  climb: 9,200 m (100M)
+  km: [163, 100, 80, 50]
+  distances: Eryri 100M (163 km, 9,200 m+), 100K, 80K and 50K; also 25K
+  climb: 9,200 m+ (100M)
   terrain: [mountain]
   format: single
   month: [5]
-  entry: [open]
-  entry_note: Entry through UTMB; check the race page for any experience requirement.
-  note: A grand tour of Eryri that starts and finishes under Yr Wyddfa, the highest mountain in Wales, with a 48-hour limit.
-  link: {label: 'UTS 100M', url: 'https://snowdonia.utmb.world/races/uts-100m', checked: '2026-11-17'}
+  entry: [register, qualifier]
+  entry_note: Register through the UTMB event site (14 to 16 May 2027). The 100M needs a valid UTMB Index in the 100K or 100M category, and the organizer recommends an index of at least 380 to meet its cut-offs; the 100K, 80K and 50K are "not competitions for Ultra-Trail novices".
+  note: A grand tour of Eryri that starts and finishes in Llanberis, with a 48-hour limit on the 100M.
+  time_limit:
+  - {km: 163, hours: 48}
+  link: {label: 'Eryri by UTMB: Eryri 100M', url: 'https://eryri.utmb.world/races/Eryri-100M', checked: '2026-12-04'}
+  more:
+  - {label: 'Eryri by UTMB: required experience', url: 'https://eryri.utmb.world/races-runners/runner-info/required-experience', checked: '2026-12-04'}
+  - {label: 'Eryri by UTMB: about the event', url: 'https://eryri.utmb.world/discover/the-event/about-Eryri-by-UTMB', checked: '2026-12-04'}
 - id: lakeland-100
   name: Montane Lakeland 100 and 50
   series: independent
@@ -3853,6 +3860,254 @@ events:
   link: {label: 'Baie du Mont-Saint-Michel by UTMB: 100M', url: 'https://montsaintmichel.utmb.world/races/UTBMSM', checked: '2026-12-02'}
   more:
   - {label: 'Baie du Mont-Saint-Michel by UTMB: race list', url: 'https://montsaintmichel.utmb.world/races', checked: '2026-12-02'}
+- id: mont-aux-sources-ultra-trail
+  name: Mont-Aux Sources Ultra Trail
+  series: independent
+  place: Royal Natal National Park, uKhahlamba Drakensberg (race village at Mahai campsite)
+  country: South Africa
+  continent: africa
+  km: [50]
+  distances: 50 km; also 21 km
+  terrain: [mountain]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Enter online through the organizer's "Enter Your Race" link. The organizer's pages list no qualifying race or medical certificate; the 2027 edition is set for 10 to 12 September 2027.
+  note: Held since 1992 and formerly known as the Mont-Aux-Sources Challenge, the 50 km climbs the chain ladders onto the Drakensberg escarpment to the top of Tugela Falls.
+  link: {label: 'Mont-Aux Sources Ultra Trail: home page', url: 'https://www.montauxsourcesultratrail.co.za/', checked: '2026-12-04'}
+  more:
+  - {label: 'Mont-Aux Sources Ultra Trail: routes', url: 'https://www.montauxsourcesultratrail.co.za/blank-1', checked: '2026-12-04'}
+- id: transpeneda-geres
+  name: TransPeneda-Gerês
+  series: independent
+  place: Peneda-Gerês, finishing in Montalegre
+  country: Portugal
+  continent: europe
+  km: [110, 60]
+  distances: 110 km Ultra (6,479 m+), 60 km Long Trail (3,638 m+); also 40 km Short Trail and a 17 km walk
+  climb: 6,479 m+ (110 km)
+  terrain: [mountain, trail]
+  format: single
+  month: [5]
+  entry: [register]
+  entry_note: Register online on the organizer's site; for the 28 to 30 May 2027 edition, registration opened on 15 September 2026 and closes on 21 May 2027. The regulations ask for adult runners and a mandatory kit list that includes a GPS track, two headlamps, a phone and a hooded waterproof jacket.
+  note: A semi-self-sufficient 110 km run in one push from Saturday morning into Sunday, with drop bags at Vila do Gerês (40 km) and Paradela (80 km) and the finish in Montalegre.
+  link: {label: 'TransPeneda-Gerês 2027', url: 'https://www.carlossanatureevents.com/en/tpg', checked: '2026-12-04'}
+  more:
+  - {label: 'TransPeneda-Gerês: regulations (Portuguese)', url: 'https://carlossanatureevents.com/regulamentotpg', checked: '2026-12-04'}
+- id: azores-trail-run
+  name: Azores Trail Run (Whalers' Great Route and Ultra Blue Island)
+  series: independent
+  place: Faial Island, Azores (finish in Horta)
+  country: Portugal
+  continent: europe
+  km: [118, 65]
+  distances: 118 km Whalers' Great Route, 65 km Ultra Blue Island; also 42 km, 25 km and 10 km
+  terrain: [mountain, trail, island]
+  format: single
+  entry: [register]
+  entry_note: Register with the online form. The organizer's FAQ says no medical certificate is required, but strongly advises a regular check-up, and runners sign a disclaimer. On 4 December 2026 the site showed only the May 2026 edition, with "See you next year" for 2027.
+  note: The 118 km sets off at midnight from Porto do Comprido, climbs to the Caldeira do Faial past the old whalers' cliff-top lookouts and finishes on the seafront in Horta.
+  link: {label: "Azores Trail Run: Whalers' Great Route", url: 'https://www.azorestrailrun.com/whalersultratrail', checked: '2026-12-04'}
+  more:
+  - {label: 'Azores Trail Run: home page', url: 'https://www.azorestrailrun.com/', checked: '2026-12-04'}
+  - {label: 'Azores Trail Run: registrations', url: 'https://www.azorestrailrun.com/registrations', checked: '2026-12-04'}
+  - {label: 'Azores Trail Run: FAQ', url: 'https://www.azorestrailrun.com/faqs', checked: '2026-12-04'}
+- id: estrela-grande-trail
+  name: Estrela Grande Trail
+  series: independent
+  place: Manteigas, Serra da Estrela
+  country: Portugal
+  continent: europe
+  km: [85, 45]
+  distances: 85 km (4,500 m+), 45 km Orion Belt (2,400 m+); also 35 km, 15 km, a 6 km uphill and a walk
+  climb: 4,500 m+ (85 km)
+  terrain: [mountain, trail]
+  format: single
+  month: [5]
+  entry: [register]
+  entry_note: Register for each race through the entry link on the organizer's site (the site gives 7 to 9 May 2027 in one place and 8 to 9 May in its countdown). The home page lists no qualifying race or medical requirement.
+  note: A mountain festival in the Serra da Estrela, centered on the village of Manteigas and held since 2015.
+  link: {label: 'Estrela Grande Trail: home page', url: 'https://egt-estrelagrandetrail.pt/', checked: '2026-12-04'}
+- id: ultra-trail-cordillera-blanca
+  name: Ultra Trail Cordillera Blanca
+  series: independent
+  place: Huaraz
+  country: Peru
+  continent: south-america
+  km: [71, 47.5]
+  distances: 70K (71 km, 3,900 m+), 50K (47.5 km, 2,250 m+); also skyraces of 23 and 25.9 km and shorter runs
+  climb: 3,900 m+ (70K)
+  terrain: [mountain]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Register online through the event's entry platform (2027 edition, 2 to 4 July). The organizer says the 70K is for experienced runners who have done similar distances, and recommends acclimatizing for the 50K and 70K.
+  note: The event runs beneath Cordillera Blanca peaks of over 6,000 m; the 50K goes above 4,500 m with technical sections.
+  time_limit:
+  - {km: 71, hours: 15}
+  - {km: 47.5, hours: 11}
+  link: {label: 'Ultra Trail Cordillera Blanca 2027', url: 'https://utcb.pe/', checked: '2026-12-04'}
+- id: ultra-machu-picchu
+  name: Ultra Machu Picchu
+  series: independent
+  place: Ollantaytambo to Cusco
+  country: Peru
+  continent: south-america
+  km: [102.4, 49.5]
+  distances: 100K (102.4 km, 5,250 m+), 50K (49.5 km); also a 100K relay, 25K, 15K and a family run
+  climb: 5,250 m+ (100K)
+  terrain: [mountain, trail]
+  format: single
+  entry: [register]
+  entry_note: Register online. The organizer's entry documents include the regulations, a declaration of honor and a medical certificate. On 4 December 2026 the site still showed the June 2026 edition, so check for 2027 dates.
+  note: The routes follow the Qhapaq Ñan, the Inca road, from Ollantaytambo, Urubamba and Puka Pukara to the finish in Cusco.
+  time_limit:
+  - {km: 102.4, hours: 25}
+  - {km: 49.5, hours: 12}
+  link: {label: 'Ultra Machu Picchu: home page', url: 'https://ultramachupicchu.com/', checked: '2026-12-04'}
+- id: cusco-100k-ultra-marathon
+  name: Cusco 100K Ultra Marathon
+  series: independent
+  place: Lucre to the Plaza de Armas, Cusco
+  country: Peru
+  continent: south-america
+  km: [100, 50]
+  distances: 100K non-stop (more than 2,900 m+), 50K; also a 100K relay of four legs, 21K and 10K
+  climb: More than 2,900 m+ (100K)
+  terrain: [mountain, trail]
+  format: single
+  entry: [register]
+  entry_note: Entries for the October 2026 edition closed on 17 October 2026; check with the organizer, X Trail Series, for the next one. You do not need elite status for the 100K, but you must carry the mandatory kit, including a thermal blanket, a whistle and a waterproof jacket.
+  note: The 100K starts at 18:00 in Lucre, so much of it is run at night, including the climb from about 3,000 m to 4,200 m near Lamay.
+  time_limit:
+  - {km: 100, hours: 23}
+  link: {label: 'Andes Ultra: Cusco 100K Ultra Marathon', url: 'https://andesultra.com/carreras/cusco-100k-ultra-marathon/', checked: '2026-12-04'}
+- id: kokoda-challenge-gold-coast
+  name: Kokoda Challenge Gold Coast
+  series: independent
+  place: Gold Coast Hinterland, Mudgeeraba to Nerang (96 km)
+  country: Australia
+  continent: oceania
+  km: [96, 48]
+  distances: 96 km; also 48 km and 30 km
+  climb: Over 4,000 m (96 km)
+  terrain: [trail, mountain]
+  format: single
+  entry: [register]
+  entry_note: The event is built around teams, usually four people for the 96 km, and each team has a minimum fundraising target; there is a questionnaire to match runners with a team. The page also says "No solo entries" while listing a limited single entry for the 48 and 96 km, so check before you plan. The page showed the 2026 edition on 4 December 2026.
+  note: The 96 km crosses the Gold Coast Hinterland, "climbing over 4,000 metres", with a 39-hour limit.
+  time_limit:
+  - {km: 96, hours: 39}
+  link: {label: 'Kokoda Challenge: Gold Coast', url: 'https://www.kokodachallenge.com/gold-coast', checked: '2026-12-04'}
+- id: oxfam-trailwalker-hong-kong
+  name: Oxfam Trailwalker Hong Kong
+  series: independent
+  place: MacLehose Trail, Pak Tam Chung (Sai Kung) to Tuen Mun
+  country: Hong Kong
+  continent: asia
+  km: [100]
+  distances: 100 km
+  terrain: [trail, mountain]
+  format: single
+  entry: [ballot]
+  entry_note: You apply as a team of four during the application period, and places are drawn by lottery; every team must raise a minimum amount in donations. The page showed the November 2026 edition on 4 December 2026.
+  note: The route covers "most of the MacLehose Trail and a connected route" from Sai Kung to Tuen Mun, within a 48-hour limit.
+  time_limit:
+  - {km: 100, hours: 48}
+  link: {label: 'Oxfam Trailwalker Hong Kong: event information', url: 'https://www.oxfamtrailwalker.org.hk/en/event-information', checked: '2026-12-04'}
+- id: hasetsune-cup
+  name: Japan Mountain Endurance Race (Hasetsune Cup)
+  series: independent
+  place: Okutama mountains, starting in Itsukaichi, Akiruno City, Tokyo
+  country: Japan
+  continent: asia
+  km: [71.5]
+  distances: 71.5 km
+  terrain: [mountain, trail]
+  format: single
+  entry: [open]
+  entry_note: Runners from outside Japan enter through a separate entry site, first come, first served, in a June window until the 2,000 places are full. You must be 16 or older, carry the GPS device the organizer specifies and bring a passport copy and proof of address to reception. The page showed the October 2026 edition on 4 December 2026.
+  note: The course crosses the Okutama mountains over peaks including Mt. Mito (1,527 m); runners who reach a walking-only section after 19:00 are not allowed to run it.
+  time_limit:
+  - {km: 71.5, hours: 24}
+  link: {label: 'Hasetsune Cup: race guideline', url: 'https://www.hasetsune.jp/en/cup/', checked: '2026-12-04'}
+  more:
+  - {label: 'Hasetsune Cup: information on entry', url: 'https://www.hasetsune.jp/en/cup/entry.html', checked: '2026-12-04'}
+- id: mongolia-sunrise-to-sunset
+  name: Mongolia Sunrise to Sunset
+  series: independent
+  place: Hovsgol National Park (Camp Toilogt)
+  country: Mongolia
+  continent: asia
+  km: [100, 42]
+  distances: 100 km (2,120 m+), 42 km (1,400 m+)
+  climb: 2,120 m+ (100 km)
+  terrain: [mountain, trail]
+  format: single
+  month: [8]
+  entry: [register]
+  entry_note: Register through the race website (2027 race day 11 August, in a race week of 8 to 14 August). Race medics check everyone before the start and may stop anyone they judge unfit, and all runners attend a medical briefing and sign the Safety Notice.
+  note: The course follows lakeside singletrack north of Camp Toilogt, then crosses the Chichee and Khirvesteg passes, with a high point of 2,300 m.
+  time_limit:
+  - {km: 100, hours: 18}
+  link: {label: 'Mongolia Sunrise to Sunset: home page', url: 'https://ms2s.org/', checked: '2026-12-04'}
+  more:
+  - {label: 'Mongolia Sunrise to Sunset: rules and regulations', url: 'https://ms2s.org/about-race/rules-and-regulations/', checked: '2026-12-04'}
+  - {label: 'Mongolia Sunrise to Sunset: the course', url: 'https://ms2s.org/about-race/the-course/', checked: '2026-12-04'}
+- id: kettle-moraine-100
+  name: Kettle Moraine 100
+  series: independent
+  place: Southern Unit of Kettle Moraine State Forest, Wisconsin
+  country: USA
+  continent: north-america
+  km: [161, 100, 61, 50]
+  distances: 100 miles, 100 km, 38 miles and 50 km
+  terrain: [trail]
+  format: single
+  month: [6]
+  entry: [ballot]
+  entry_note: Places for 12 June 2027 go by lottery. Sign up between 10 and 30 December; the draw is on 1 January, and runners not picked go onto a waitlist. 2026 volunteers get guaranteed entry if they register from 1 to 9 December.
+  note: The race is "100% trail with the exception of a few road crossings", with 65 miles on the Ice Age Trail.
+  link: {label: 'Kettle Moraine 100: home page', url: 'https://kettlemoraine100.com/', checked: '2026-12-04'}
+- id: lost-soul-ultra
+  name: Lost Soul Ultra
+  series: independent
+  place: Lethbridge, Alberta
+  country: Canada
+  continent: north-america
+  km: [161, 100, 50]
+  distances: 100 miles, 100 km and 50 km
+  climb: About 1,100 m of total gain and loss per 50 km lap
+  terrain: [trail]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register through UltraSignup for 10 to 11 September 2027. Runners and pacers must be 18 or older, and 100-mile runners cannot drop to the 100 km during the race.
+  note: The course runs through the river valley coulees on public and private land, with 16 significant hills on each 50 km lap.
+  time_limit:
+  - {km: 161, hours: 33}
+  - {km: 100, hours: 21}
+  - {km: 50, hours: 11}
+  link: {label: 'Lost Soul Ultra: home page', url: 'https://lostsoulultra.com/', checked: '2026-12-04'}
+- id: great-ocean-trail-ultra
+  name: Great Ocean Trail Ultra
+  series: independent
+  place: Apollo Bay to Princetown on the Great Ocean Walk, Victoria
+  country: Australia
+  continent: oceania
+  km: [100, 45]
+  distances: 100 km solo; also 100 km team of two and 45 km
+  terrain: [trail]
+  format: single
+  entry: [register]
+  entry_note: Solo places are limited to 250. You collect your bib and attend a compulsory briefing in Apollo Bay the evening before, carry the mandatory kit and bring your own cup or bottle, as no cups are supplied. The page showed the October 2026 edition on 4 December 2026.
+  note: The race follows the Great Ocean Walk, and the organizer says "GOTU is essentially an unmarked course", so runners navigate with the map and Parks signage.
+  time_limit:
+  - {km: 100, hours: 20}
+  link: {label: 'Great Ocean Trail Ultra: 100 km solo', url: 'https://greatoceanultra.com/100km', checked: '2026-12-04'}
+  more:
+  - {label: 'Race Roster: Great Ocean Trail Ultra', url: 'https://raceroster.com/events/2026/112809/great-ocean-trail-ultra', checked: '2026-12-04'}
 guides:
 - slug: kit-by-environment
   title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
@@ -3895,7 +4150,7 @@ guides:
     - Every gram is carried for the whole week, so it is worth weighing your food and kit before you pack.
   - h: Snow and Arctic ultras
     p:
-    - In races run in deep cold the list is built around one question: can you survive a night alone on the trail? The Arrowhead 135 in northern Minnesota, held at the coldest time of year, makes you carry from start to finish a sleeping bag rated to -20°F (about -29°C) or colder (you must prove the rating at gear check, so leave the tags on), an insulated sleeping pad, a bivy sack or tent (a space blanket or tarp does not count), a stove, a pot of at least 1 pint, fire starters and fuel, and at least a day of readily edible food (3,000 calories). Its 2026 rules note that in 2019 the air reached -40°F with a wind chill of -55°F.
+    - 'In races run in deep cold the list is built around one question: can you survive a night alone on the trail? The Arrowhead 135 in northern Minnesota, held at the coldest time of year, makes you carry from start to finish a sleeping bag rated to -20°F (about -29°C) or colder (you must prove the rating at gear check, so leave the tags on), an insulated sleeping pad, a bivy sack or tent (a space blanket or tarp does not count), a stove, a pot of at least 1 pint, fire starters and fuel, and at least a day of readily edible food (3,000 calories). Its 2026 rules note that in 2019 the air reached -40°F with a wind chill of -55°F.'
     - Water is the hard part. Arrowhead asks for an insulated water container of 2 quarts (just under 2 liters), because water freezes in cold years and the only reliable sources are the checkpoints or snow you melt. Cold also drains batteries, so a headlamp needs spares, and you must be able to explain your plan for preventing frostbite at the gear check.
     - The Yukon Arctic Ultra in Canada goes further. Its rules ask for a sleeping bag with a comfort limit of -40°C (-40°F) or lower under the EN 13537 standard, a winter sleeping mat with an R-value of at least 6 plus a closed-cell foam pad, an expedition down jacket, an expedition multi-fuel stove, two head torches, and vacuum-insulated bottles holding at least 3 liters in all, with which you must leave each checkpoint; the rules add that water at remote checkpoints may not always be boiling hot. Its gear page explains that gas stoves are not allowed because they are unreliable below about -20°C (-4°F).
     - Both races stress managing sweat. The Yukon rules warn that "Not eating and not hydrating enough seriously increases the risk of hypothermia and frostbite!" and can hold a runner who reaches the first checkpoint sweating more than they should; Arrowhead says moisture management should be part of your race strategy and that wet clothes will not be dried at its MelGeorges or Gateway checkpoints.
@@ -4126,16 +4381,19 @@ guides:
     p:
     - Look up your race's aid station list before you plan your own food. Centurion Running's Autumn 100 in England lists 16 fully stocked aid stations with gels, chews, electrolyte drink, water, cola, chocolate, sweets and biscuits, nuts, fruit, sandwiches and wraps, and savoury snacks such as mini sausage rolls. Hot drinks are served on the later legs and hot food at the race base.
     - Check whether you need your own cup. Centurion puts a cup or mug on its mandatory kit list, alongside bottles or a bladder that hold at least 1 litre of water, because you carry what you need between aid stations.
+    - Some races serve no cups at all. The Great Ocean Trail Ultra in Australia, for example, is cup-free, and its 100 km page asks every runner to bring their own cup or bottle.
   - h: Drinking too much can be dangerous
     p:
     - Western States, the 100-mile race in California, tells its runners that those who develop symptoms of low blood sodium (hyponatraemia) have generally been overhydrating, and that the best way to avoid it is not to overhydrate. Its medical page says there is no evidence that extra sodium or electrolyte drinks instead of water prevent it.
     - The race also warns that weight change is not a reliable guide, because hyponatraemia can happen with weight gain or loss, and it does not weigh runners at aid stations. Its medical team watches how runners look, feel and think instead.
     - The symptoms Western States lists are bloating, nausea, vomiting, headache, confusion, poor coordination, dizziness and fatigue; untreated, it can lead to seizures, coma and death. It may get worse after you stop, as fluid still in the stomach is absorbed.
-    - The ISSN paper says electrolytes, mainly sodium, may be needed in drinks at higher concentrations than most commercial products provide. Western States' point is a different one: extra sodium does not protect you from drinking too much.
+    - 'The ISSN paper says electrolytes, mainly sodium, may be needed in drinks at higher concentrations than most commercial products provide. Western States'' point is a different one: extra sodium does not protect you from drinking too much.'
   - h: Training your stomach
     p:
-    - Stomach trouble is common: a 2023 systematic review in Nutrients, by Tansy Ryan and colleagues, cites estimates that gut symptoms during exercise affect between 30% and 90% of distance athletes. The review found seven studies of nutrition strategies for ultra-endurance athletes' gut symptoms. It concluded that avoiding high-FODMAP foods (certain fermentable carbohydrates) and practising eating carbohydrate repeatedly during training are promising, but that the studies were small.
-    - The ISSN position stand makes the same point: progressive gut training and, for some runners, a low-FODMAP diet can reduce stomach problems during racing.
+    - 'Stomach trouble is common: a 2023 systematic review in Nutrients, by Tansy Ryan and colleagues, cites estimates that gut symptoms during exercise affect between 30% and 90% of distance athletes. The review found seven studies of nutrition strategies for ultra-endurance athletes'' gut symptoms. It concluded that avoiding high-FODMAP foods (certain fermentable carbohydrates) and practising eating carbohydrate repeatedly during training are promising, but that the studies were small.'
+    - 'The ISSN position stand makes the same point: progressive gut training and, for some runners, a low-FODMAP diet can reduce stomach problems during racing.'
+    - 'What does gut training look like in a study? A 2023 systematic review in Sports Medicine, by Isabel Martinez, Ricardo Costa and colleagues, found eight studies in which people practised eating or drinking during exercise, over periods from 4 to 28 days and often for two weeks, commonly with 30 to 90 g of carbohydrate an hour. Two weeks of repeated carbohydrate feeding during exercise cut carbohydrate malabsorption by 45 to 54%, and gut discomfort fell in some studies.'
+    - "The studies were small (7 to 25 people each, by the review's own tables), mostly of men (79%), and too different from each other to combine. The authors say only that gut training 'may have exercise performance implications', which is not the same as a finding that it improves race times."
     - In practice, that means eating on every long training run, with the foods and drinks you will use on the day (including what the aid stations serve), and slowly building up the amount.
   - h: Caffeine, keto and painkillers
     p:
@@ -4153,6 +4411,8 @@ guides:
     a: The ISSN 2019 position stand suggests 150 to 400 kcal an hour, from a variety of foods, and practising it in training.
   - q: Should I drink to a schedule?
     a: The ISSN suggests 450 to 750 ml an hour as a range, more in the heat. Western States warns that overhydrating is what generally causes symptomatic hyponatraemia, so do not drink more than you need.
+  - q: How long does it take to train your stomach?
+    a: 'In the studies gathered by a 2023 review in Sports Medicine, gut-training periods ran from 4 to 28 days, often two weeks, and two weeks of repeated carbohydrate feeding during exercise reduced carbohydrate malabsorption. The studies were small, so treat it as a reason to practise, not a guarantee.'
   - q: Do salt tablets stop hyponatraemia?
     a: Western States says there is no evidence that extra sodium or electrolyte drinks prevent it. Not overdrinking is what it advises.
   kit:
@@ -4164,6 +4424,8 @@ guides:
   - {label: 'Ryan, Daly and Ryan, Exploring the nutrition strategies employed by ultra-endurance athletes to alleviate exercise-induced gastrointestinal symptoms: a systematic review, Nutrients, 2023', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10610183/', checked: '2026-11-19'}
   - {label: 'Western States Endurance Run, Medical and other risks', url: 'https://www.wser.org/medical-and-other-risks/', checked: '2026-11-19'}
   - {label: 'Centurion Running, Autumn 100 2026', url: 'https://www.centurionrunning.com/races/autumn-100-2026', checked: '2026-11-19'}
+  - {label: 'Martinez, Mika, Biesiekierski and Costa, The effect of gut-training and feeding-challenge on markers of gastrointestinal status in response to endurance exercise: a systematic literature review, Sports Medicine, 2023', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10185635/', checked: '2026-12-04'}
+  - {label: 'Great Ocean Trail Ultra, 100 km solo', url: 'https://greatoceanultra.com/100km', checked: '2026-12-04'}
 - slug: crewing-and-pacing
   title: Crews and pacers in an ultra, and the rules that come with them
   short: Who may help you, where, and how

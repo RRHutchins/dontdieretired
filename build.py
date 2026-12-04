@@ -1355,6 +1355,8 @@ def build(make_social=True):
                 assert sec.get("h") and (sec.get("p") or sec.get("list") or sec.get("table")), f"hub guide {g['slug']}: each section needs h and p, list or table"
                 if sec.get("table"):
                     assert all(len(r) == len(sec["table"]["head"]) for r in sec["table"]["rows"]), f"hub guide {g['slug']}: table rows must match head"
+                # An unquoted paragraph with ": " in it is read by YAML as a mapping and printed as {...}: quote it.
+                assert all(isinstance(x, str) for x in (sec.get("p") or []) + (sec.get("list") or [])), f"hub guide {g['slug']}: a paragraph or list item is not plain text (quote any line containing ': ')"
                 sec["p_html"] = [lk.plain(x) for x in sec.get("p") or []]
             for k in g.get("kit") or []:
                 assert k.get("name") and k.get("why") and str(k.get("url", "")).startswith("https://www.amazon.co.uk/"), f"hub guide {g['slug']}: kit needs name, why, amazon.co.uk url"
