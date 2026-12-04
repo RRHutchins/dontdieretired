@@ -9,6 +9,8 @@ level: starter
 subject_age: 58  # her age when she retired in 2024; the source does not give her age now
 art: steps
 photo_file: "File:Silversmith's bench.jpg"
+photo_checked: 2026-12-04
+photo_social: false  # photo passes §6l (CC0, no person or logo), but the 2 Dec pack has already gone out and is not rewritten (§6d)
 photo_caption: "A gold and silversmith's workbench in Cortez, Colorado, in 2019. It is not Anna Hudick's studio."
 photo_alt: "A cluttered metal workbench under a white desk lamp, with pliers, files, a tray of small silver pieces, a soldering torch and hose, and tools hanging on a pegboard wall."
 local: make-silver-jewellery
