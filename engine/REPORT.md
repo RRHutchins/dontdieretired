@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-03)
+# Guidance engine report (2026-12-04)
 
-168 sources, 108 statements, 15 event profiles. Core 99, supported 9, thin 0, contested 0.
+170 sources, 108 statements, 15 event profiles. Core 100, supported 8, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -153,6 +153,8 @@
 - U.S. National Park Service, Sequoia & Kings Canyon National Parks, *Seeing and Climbing Mt. Whitney (last updated 25 August 2025)* (2025). Opened 2026-11-30.
 - Xunta de Galicia (Way of Saint James in Galicia, official web), *The credential and Compostela* (2026). Opened 2026-11-30.
 - Ordnance Survey (OS Maps guide by Phillipa Cherryson with Jess Moon Bowen of Brecon Mountain Rescue Team), *Hill walking safety for beginners: advice from Mountain Rescue (27 March 2023, updated 2 September 2026)* (2026). Opened 2026-12-03.
+- Swim England (Open Water Swimming Hub, swimming.org), *How to practise open water sighting (published 7 December 2018, last modified 27 January 2021)* (2021). Opened 2026-12-04.
+- The Great Run Company (Great Swim), *Essential Outdoor Swimming Skills (undated page, copyright 2025)* (2025). Opened 2026-12-04.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -216,6 +218,7 @@
 | core | 11 | why | Strength and balance work is what keeps you in one piece. In trials it cut sports injuries to about a third, it is part of the official guidance for everyone on at least two days a week, and core and balance work helps on rough ground. | lauersen-2014, cmo-2019, bmc-hill-fit |
 | core | 11 | warning signs | In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. | rnli-cold-water-2025, swimeng-stay-safe, rnli-float, swimeng-hot-weather, oss-cold-water, rnli-cold-water-dipping, nws-cold-water |
 | core | 11 | warning signs | Get out if your stroke slows, weakens or loses its rhythm, or if you are shivering or slurring your words; these are signs that you are getting too cold. | swimeng-stay-safe, usms-open-water, nhs-hypothermia |
+| core | 11 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills, swim-england-ow-sighting, greatswim-outdoor-skills |
 | core | 10 | before you start | If you have a health condition or are worried about your health, speak to your GP (family doctor) before you start training. | nhs-c25k, nathnac-altitude |
 | core | 10 | key session | Build one long session a week at an easy effort, growing towards the length and duration of the challenge itself. | higdon-novice1, bmc-hill-fit, emf-half-beginner, bhf-l2b-training |
 | core | 10 | feet | Deal with a hot spot as soon as you feel it. Cover a blister with a soft or padded plaster and do not burst it; get advice if it shows signs of infection. | nhs-blisters, bmc-long-distance, apoc-what-to-expect |
@@ -287,7 +290,6 @@
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 5 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
-| supported | 5 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills |
 | supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
 | supported | 5 | kit | Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends. | centurion-100-elements, vert-100mile |
 | supported | 5 | progression | Measure ultra training in hours, not miles. Trail, climbing and walking make miles a poor guide, so the long sessions in this plan are set in time on your feet. | centurion-100-elements, vert-100mile, vert-100k |
