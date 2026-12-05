@@ -2690,6 +2690,173 @@ events:
   link: {label: 'Run in Lyon: the marathon', url: 'https://www.runinlyon.com/en/races/marathon', checked: '2026-12-03'}
   more:
   - {label: 'Run in Lyon: 2027 registrations, save the dates', url: 'https://www.runinlyon.com/en/news/2027-registrations-save-the-dates-october-13-15/120', checked: '2026-12-03'}
+- id: "seattle-marathon"
+  name: "UW Medicine Seattle Marathon"
+  series: "independent"
+  place: "Seattle, Washington; 2026 start at 5th Avenue and Harrison Street, finish at Wall Street and Alaskan Way by Pier 66"
+  country: "USA"
+  continent: "north-america"
+  km: [42.2]
+  distances: "Marathon, half marathon and a kids marathon"
+  terrain: [road]
+  format: "single"
+  month: [11]
+  entry: [register]
+  entry_note: "The organizer's pages we opened still show the 2026 race and do not say when 2027 registration opens."
+  note: "The organizer's FAQ gives the 2027 marathon as Sunday 28 November 2027. It had not posted a 2027 start time when we checked; in 2026 the marathon started at 7am, with a third wave at 7.10am for runners slower than 4 hours, walkers and late starters, and no one could start the marathon after 7.15am. The FAQ says finish line staff stay until every athlete has finished, and the roads reopen to traffic at 2.30pm."
+  walkers: true
+  walkers_note: "The organizer's FAQ says all registrants may run or walk as much as they like, and the 2026 marathon had a start wave for walkers."
+  link: {label: "Seattle Marathon: FAQ (2027 dates)", url: "https://www.seattlemarathon.org/faq", checked: "2026-12-05"}
+  more:
+  - {label: "Seattle Marathon: marathon and half marathon (2026 details)", url: "https://www.seattlemarathon.org/marathon-and-half-marathon", checked: "2026-12-05"}
+- id: "san-sebastian-marathon"
+  name: "Zurich Maratón Donostia San Sebastián"
+  series: "independent"
+  place: "San Sebastián (Donostia); start on Hernani Street, finish on the Boulevard"
+  country: "Spain"
+  continent: "europe"
+  km: [42.2]
+  distances: "Marathon and 10K (6.2 miles)"
+  terrain: [road]
+  format: "single"
+  month: [11]
+  entry: [register]
+  entry_note: "The organizer had not opened or dated 2027 entry when we checked. Under the 2026 rules the marathon was limited to 7,000 runners, who had to be 18 on race day, and the organizer announced on 8 June 2026 that all 7,000 marathon places had gone."
+  note: "No 2027 date was shown when we checked; the organizer's home page says only that the 48th edition is coming soon. The 2026 race, the 47th, was on Sunday 22 November 2026, with the marathon starting at 9am. The organizer calls it the second-oldest marathon in Spain and describes the city course, used since 2022, as central and flat, passing the Paseo de la Concha, Anoeta Stadium, the Cathedral of the Good Shepherd and the Kursaal, with a flat final straight of more than 1 km (0.6 miles)."
+  time_limit:
+  - {km: 42.2, hours: 5}
+  time_limit_text: "5 hours (2026 rules)"
+  link: {label: "Zurich Maratón San Sebastián: regulation (2026)", url: "https://zurichmaratonsansebastian.com/en/i-am-a-runner/regulation/", checked: "2026-12-05"}
+  more:
+  - {label: "Zurich Maratón San Sebastián: course (2026)", url: "https://zurichmaratonsansebastian.com/en/i-am-a-runner/course/", checked: "2026-12-05"}
+  - {label: "Zurich Maratón San Sebastián: home", url: "https://zurichmaratonsansebastian.com/en/", checked: "2026-12-05"}
+  - {label: "Zurich Maratón Donostia: news (Spanish)", url: "https://maratondonostia.com/noticias/?nombre=2643&sesion=1", checked: "2026-12-05"}
+- id: "sao-paulo-marathon"
+  name: "Maratona Internacional de São Paulo"
+  series: "independent"
+  place: "São Paulo; start and finish on Avenida Pedro Álvares Cabral by Ibirapuera Park"
+  country: "Brazil"
+  continent: "south-america"
+  km: [42.2]
+  distances: "Marathon, half marathon, 14K (8.7 miles) and 7K (4.3 miles), plus a 5K (3.1 miles) Race of Nations the day before"
+  terrain: [road]
+  format: "single"
+  month: [4]
+  entry: [register]
+  entry_note: "The 2027 rules limit the marathon to 8,000 runners, who must be at least 20. Entry is online through the organizer, Yescom, in batches running until 10 March 2027 or until the limit is reached."
+  note: "The 31st race is on 4 April 2027. Under the 2027 rules, the first marathon wave starts at 5.45am with the elite runners, and further waves follow at 5.55am, 6.05am and 6.15am; the organizer says times may move by 5 to 10 minutes. There are cut-off points along the way, the last at 33.8 km (21 miles) at 11.10am."
+  time_limit:
+  - {km: 42.2, hours: 6}
+  time_limit_text: "6 hours, with intermediate cut-offs"
+  link: {label: "Yescom: 31st São Paulo Marathon 2027 rules (PDF)", url: "https://www.yescom.com.br/maratonasp/2027/img/Regulamento-ING_31aMaratonaSP2027_atualizadoem25-06-2026.pdf", checked: "2026-12-05"}
+- id: "cali-marathon"
+  name: "Maratón de Cali"
+  series: "independent"
+  place: "Cali"
+  country: "Colombia"
+  continent: "south-america"
+  km: [42.2]
+  distances: "Marathon, 15K (9.3 miles), 4.2K (2.6 miles) and a kids run"
+  terrain: [road]
+  format: "single"
+  month: [4]
+  entry: [register]
+  entry_note: "The race site has a registration link. In a city of Cali news release of 24 November 2026, the race director said there are only 3,000 places in the marathon and that about half had already gone."
+  note: "The third edition is on Sunday 25 April 2027, with the 4.2K and kids run on Saturday 24 April. The organizer had not posted a start time, start place or time limit when we checked. It says the courses run through \"the most historical streets\" of Cali."
+  link: {label: "Maratón de Cali: the race", url: "https://maratondecali.co/en/the-race/", checked: "2026-12-05"}
+  more:
+  - {label: "Alcaldía de Cali: the Maratón de Cali prepares its third edition in 2027 (Spanish)", url: "https://www.cali.gov.co/boletines/publicaciones/195648/la-maraton-de-cali-continua-cruzando-fronteras-y-ya-prepara-su-tercera-edicion-en-2027/", checked: "2026-12-05"}
+- id: "krakow-marathon"
+  name: "Cracovia Maraton"
+  series: "independent"
+  place: "Kraków; start and finish on the Main Market Square"
+  country: "Poland"
+  continent: "europe"
+  km: [42.2]
+  distances: "Marathon, plus a Mini Cracovia Marathon of 4.2 km (2.6 miles), a 10K (6.2 miles) night run and an inline skating marathon"
+  terrain: [road]
+  format: "single"
+  month: [4]
+  entry: [register]
+  entry_note: "The organizer's pages we opened do not give 2027 registration details."
+  note: "The 24th race is on Sunday 18 April 2027. The organizer had not posted a start time or marathon time limit when we checked. It says the course passes the Cloth Hall, Wawel Royal Castle, the Na Skałce church, the TAURON Arena and the Father Bernatek footbridge, and that 2026 set a record with about 6,670 finishers."
+  link: {label: "Cracovia Marathon: about the event", url: "https://cracoviamaraton.pl/about-the-event?hl=en", checked: "2026-12-05"}
+  more:
+  - {label: "Cracovia Maraton: date of the 24th Cracovia Maraton (Polish)", url: "https://cracoviamaraton.pl/znamy-termin-24-cracovia-maratonu?hl=pl", checked: "2026-12-05"}
+- id: "hannover-marathon"
+  name: "ADAC Marathon Hannover"
+  series: "independent"
+  place: "Hanover; start and finish on Friedrichswall"
+  country: "Germany"
+  continent: "europe"
+  km: [42.2]
+  distances: "Marathon, half marathon (with Nordic walking) and a marathon relay"
+  terrain: [road]
+  format: "single"
+  month: [4]
+  entry: [register]
+  entry_note: "The organizer's general information page links to registration but does not say whether 2027 entry is open."
+  note: "The 2027 race is on Sunday 11 April 2027, with the marathon starting from 10am. The organizer says the course is one of the flattest in Germany, with only 19 m (62 ft) of elevation difference."
+  time_limit:
+  - {km: 42.2, hours: 6}
+  time_limit_text: "finish closes at 4pm for the 10am start, with a minimum pace of 8:20 per km (about 13:25 per mile)"
+  link: {label: "ADAC Marathon Hannover: general information (German)", url: "https://www.marathon-hannover.de/teilnehmer/allgemeine-infos.html", checked: "2026-12-05"}
+  more:
+  - {label: "ADAC Marathon Hannover: course (German)", url: "https://www.marathon-hannover.de/strecken/streckenverlauf.html", checked: "2026-12-05"}
+- id: "belgrade-marathon"
+  name: "Belgrade Marathon"
+  series: "independent"
+  place: "Belgrade"
+  country: "Serbia"
+  continent: "europe"
+  km: [42.2]
+  distances: "Marathon (the organizer names the 10K, half marathon and marathon as the 2027 championship races)"
+  terrain: [road]
+  format: "single"
+  month: [4]
+  entry: [register]
+  entry_note: "The organizer announced on 4 June 2026 that registration for 2027 was open, through the European Running Championships site."
+  note: "The 40th Belgrade Marathon weekend is 17 and 18 April 2027, when Belgrade also hosts the European Running Championships; the organizer says recreational runners run the same course on the same weekend as Europe's top athletes. The championship course page gives the marathon as Sunday 18 April 2027. No start time or time limit was posted when we checked."
+  link: {label: "Belgrade Marathon: registration opens for the 40th Belgrade Marathon", url: "https://bgdmarathon.org/registration-opens-for-the-historic-40th-belgrade-marathon-and-the-european-running-championships/?lang=en", checked: "2026-12-05"}
+  more:
+  - {label: "European Running Championships Belgrade 2027: course", url: "https://www.erch2027.com/course/", checked: "2026-12-05"}
+- id: "mesa-marathon"
+  name: "Mesa Marathon"
+  series: "independent"
+  place: "Mesa, Arizona; start below the Phoenix sign on Usery Mountain, finish at Riverview Park"
+  country: "USA"
+  continent: "north-america"
+  km: [42.2]
+  distances: "Marathon, half marathon, 10K (6.2 miles) and a free kids 1K"
+  terrain: [road]
+  format: "single"
+  month: [2]
+  entry: [register]
+  entry_note: "The home page has a register button but does not say whether 2027 entry is open; the organizer says entry is limited and its races from 2013 to 2020 all sold out."
+  note: "The 2027 race is on 13 February 2027. The marathon page, which does not show a year, gives a 6.30am start. The organizer calls its course fast, fun and scenic, and says the marathon has nearly 1,000 feet (about 300 m) of net elevation loss."
+  link: {label: "Mesa Marathon: home (2027 date)", url: "https://mesamarathon.com/", checked: "2026-12-05"}
+  more:
+  - {label: "Mesa Marathon: the marathon", url: "https://mesamarathon.com/plan-your-race/marathon/", checked: "2026-12-05"}
+- id: "cadbury-marathon"
+  name: "Cadbury Marathon"
+  series: "independent"
+  place: "Claremont, Tasmania; start at 100 Cadbury Road, finish at the Cadbury chocolate factory"
+  country: "Australia"
+  continent: "oceania"
+  km: [42.2]
+  distances: "Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles) and 1K"
+  terrain: [road]
+  format: "single"
+  month: [1]
+  entry: [register]
+  entry_note: "The marathon page links to 2027 registration on Race Roster; the closing date is to be confirmed. Marathon runners must be 18 or over on race day."
+  note: "The 2027 race is on Sunday 3 January 2027; the start time is to be confirmed. The race site calls it one of Australia's longest running marathons. The planned course, still to be confirmed, does two laps of the Cadbury estate, then heads west through Claremont and along Main Road and the Brooker Highway, crossing the Bowen Bridge before returning to the factory."
+  time_limit:
+  - {km: 42.2, hours: 6}
+  time_limit_text: "6 hours"
+  link: {label: "Cadbury Marathon: the marathon", url: "https://cadburymarathon.com.au/marathon/", checked: "2026-12-05"}
+  more:
+  - {label: "Cadbury Marathon: home", url: "https://cadburymarathon.com.au/", checked: "2026-12-05"}
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
