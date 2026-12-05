@@ -251,6 +251,7 @@ Each photo is resized for the web and not otherwise changed.
 | terracotta-army-discovery | File:Qin Terracotta Army, Pit 1 09.jpg | Gary Lee Todd, Ph.D. | CC0 | https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_09.jpg | 2026-11-03 |
 | todd-fisher-asteroid-leilani | File:USGS Lava on Makamae Street.jpg | USGS | Public domain | https://commons.wikimedia.org/wiki/File:USGS_Lava_on_Makamae_Street.jpg | 2026-11-06 |
 | trevor-barry-saturn-decagon | File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg | NASA / JPL-Caltech / SSI / Cornell | Public domain | https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg | 2026-10-14 |
+| vasanthi-cheruveettil-everest-base-camp | File:Everest Base Camp sits on top of melting glacier.jpg | Nirojsedhai | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg | 2026-12-05 |
 | virginia-ordaz-delta-college-degree | File:Delta College Campus.jpg | BronzeAnubis | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Delta_College_Campus.jpg | 2026-10-24 |
 | wilhelm-rontgen-x-rays-wurzburg | File:Room where Röntgen found x-rays.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Room_where_R%C3%B6ntgen_found_x-rays.jpg | 2026-12-02 |
 | wilson-bentley-snowflake-photographs | File:Bentley Snowflake 890.jpg | Wilson Bentley | Public domain | https://commons.wikimedia.org/wiki/File:Bentley_Snowflake_890.jpg | 2026-11-29 |
