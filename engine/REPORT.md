@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-04)
+# Guidance engine report (2026-12-05)
 
-170 sources, 108 statements, 15 event profiles. Core 100, supported 8, thin 0, contested 0.
+172 sources, 108 statements, 15 event profiles. Core 102, supported 6, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -155,6 +155,7 @@
 - Ordnance Survey (OS Maps guide by Phillipa Cherryson with Jess Moon Bowen of Brecon Mountain Rescue Team), *Hill walking safety for beginners: advice from Mountain Rescue (27 March 2023, updated 2 September 2026)* (2026). Opened 2026-12-03.
 - Swim England (Open Water Swimming Hub, swimming.org), *How to practise open water sighting (published 7 December 2018, last modified 27 January 2021)* (2021). Opened 2026-12-04.
 - The Great Run Company (Great Swim), *Essential Outdoor Swimming Skills (undated page, copyright 2025)* (2025). Opened 2026-12-04.
+- Blood Cancer UK (charity event organiser, training tips for its triathlon entrants), *Triathlon transition training guide (undated page; year is the year opened)* (2026). Opened 2026-12-05.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -180,6 +181,7 @@
 - Outside (David Roche, trail running coach), *The Ultramarathon Training Survival Guide (22 February 2025, updated 30 June 2025)* (2025). Opened 2026-12-02.
 - TrainingPeaks (plan by Adrien Thévenet, RunForce founder and head coach), *24-Week 100 Mile Ultramarathon Training Plan, Intermediate (plan description; no date, so year is the year opened)* (2026). Opened 2026-12-02.
 - Cicerone Press (Terry Marsh, author of Walking the Coast to Coast Path, 5th edition 2026), *Coast to Coast Path: a complete planning guide (last updated August 2026)* (2026). Opened 2026-12-03.
+- UltraRunning Magazine (Gary Dudney), *The Long Training Run (24 November 2013; written for a first ultra)* (2013). Opened 2026-12-05.
 
 **1. General**
 - Wanderlust (with advice from the Long Distance Walkers Association and experienced trekkers), *How to prepare for a long-distance trek* (2026). Opened 2026-10-27.
@@ -250,6 +252,7 @@
 | core | 8 | why | Hill repeats practise exactly what a hill challenge asks of you, climbing again and again, then coming down slowly and with control. | bmc-hill-fit, ydnpa-three-peaks, mariecurie-trek-training |
 | core | 8 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit, mariecurie-trek-training |
 | core | 8 | key session | Run at least three times a week, with rest days in between; beginner plans from the NHS and from Great Run both start with three runs a week. | nhs-c25k, greatrun-how-to-half, greatrun-half-plan |
+| core | 8 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run, bloodcancer-tri-transition |
 | core | 7 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges, with core work for balance on rough ground. | bmc-hill-fit, nhs-strength-exercises |
 | core | 7 | recovery | If you miss a session, do not worry about it; carry on with the plan, or repeat a week if you need to. | ea-pavey-marathon, nhs-c25k |
 | core | 7 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage |
@@ -261,6 +264,7 @@
 | core | 7 | key session | Walking is a normal part of an ultra, and it works in training too. Practise it on long runs, for example at aid stations and when you drink (drinking is easier while walking), and walk some hills even when you don't feel you need to. | higdon-ultra-50k, irunfar-first-ultra, centurion-100-elements |
 | core | 7 | key session | Train on ground like the race's. Run on trail before a trail ultra, log some climbing, and practise running down steeper hills. Long runs on the course itself are ideal if you can manage them, but you do not need to train there every weekend. | irunfar-first-ultra, cts-downhill-2026, centurion-100-elements |
 | core | 7 | key session | If your race goes through the night, and almost every 100-miler does, run some of your long sessions in the dark with the head torch you will race with, on trail like the race's, and find out how long its battery really lasts. | vert-100mile, vert-100k, centurion-100-elements, runforce-100mile-int |
+| core | 7 | progression | Measure ultra training in hours, not miles. Trail, climbing and walking make miles a poor guide, so the long sessions in this plan are set in time on your feet. | centurion-100-elements, vert-100mile, vert-100k, ultrarunning-long-run |
 | core | 6 | body maintenance | Stretch after a long day if it feels good, but do not rely on stretching to prevent injury; trials found it made no difference, unlike strength and balance work. | lauersen-2014, bmc-hill-fit |
 | core | 6 | on the day | Thunderstorms and lightning are a serious hazard on a high mountain. If storms are forecast, plan to be off the summit by noon, and at the first sign of lightning leave the summit and any exposed ridge. Be ready for high wind, freezing temperatures, rain or snow in any month. | inyo-whitney-leaflet, nps-yose-lightning |
 | core | 6 | on the day | If you hear thunder, lightning is close enough to be a danger. Get off peaks, ridges and other high, exposed ground at once and head lower; the only safe shelter is a substantial building or a hard-topped vehicle, so make for one if it is near, and stay there until 30 minutes after the last thunder. | nps-yose-lightning, usfs-lightning |
@@ -290,9 +294,7 @@
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 5 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
-| supported | 5 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run |
 | supported | 5 | kit | Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends. | centurion-100-elements, vert-100mile |
-| supported | 5 | progression | Measure ultra training in hours, not miles. Trail, climbing and walking make miles a poor guide, so the long sessions in this plan are set in time on your feet. | centurion-100-elements, vert-100mile, vert-100k |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | before you start | Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2 |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |

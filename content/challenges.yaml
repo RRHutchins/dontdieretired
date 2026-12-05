@@ -11294,21 +11294,175 @@
   regions:
   - uk
   - us
-  why: The official forecast shows what your record says today, which is often different from what people assume. Having the figure in front of you makes every other plan easier to think about.
+  why: The official forecast shows what your own record says today, which is often different from what people assume. In the UK it also shows any gaps and what filling them would cost, and in the US the
+    Social Security Statement shows estimates at nine different claiming ages.
   start:
-  - Go to the official government service for your country.
-  - Sign in or create an account, with your identity documents to hand.
-  - Download or print the forecast and check your record for gaps.
+  - 'UK: open GOV.UK''s "Check your State Pension forecast" (or the HMRC app) and sign in, with photo ID such as a passport or driving licence to hand. US: create or sign in to your my Social Security account
+    through Login.gov or ID.me.'
+  - Download or print the forecast or Statement, then open your National Insurance record (UK) or earnings history (US) and look for missing or wrong years.
+  - Write down any gaps or errors and your questions, then call the Future Pension Centre (UK) or Social Security (US) before you pay for anything or try to correct a year.
   links:
   - label: 'GOV.UK: check your State Pension forecast'
     url: https://www.gov.uk/check-state-pension
     region: uk
-    checked: '2026-10-06'
+    checked: '2026-12-05'
+  - label: 'GOV.UK: check your National Insurance record'
+    url: https://www.gov.uk/check-national-insurance-record
+    region: uk
+    checked: '2026-12-05'
+  - label: 'GOV.UK: check your State Pension age'
+    url: https://gov.uk/calculate-state-pension
+    region: uk
+    checked: '2026-12-05'
+  - label: 'GOV.UK: contact the Future Pension Centre'
+    url: https://gov.uk/future-pension-centre
+    region: uk
+    checked: '2026-12-05'
   - label: 'US Social Security Administration: my Social Security account'
     url: https://www.ssa.gov/myaccount/
     region: us
-    checked: '2026-10-06'
+    checked: '2026-12-05'
+  - label: 'Social Security Administration: get your Social Security Statement'
+    url: https://www.ssa.gov/myaccount/statement.html
+    region: us
+    checked: '2026-12-05'
   guide: check-your-state-pension-forecast-or-social-security-statement
+  seo_title: Check my State Pension forecast or Social Security statement
+  description: How to check your UK State Pension forecast or US Social Security Statement free, what it shows, how to spot gaps or errors, and who to ask before paying.
+  detail:
+  - h: What the forecast actually tells you
+    p:
+    - In the UK, GOV.UK's forecast service tells you how much State Pension you could get, when you can get it, and whether you can increase it, for example by paying to fill gaps. It sits alongside your
+      National Insurance record, which shows contributions paid up to the start of the current tax year (6 April 2026), any National Insurance credits, and the years that do not count because they are not
+      "qualifying years". You cannot use the forecast service if you already get your State Pension or have deferred it; GOV.UK sends you to the Pension Service instead.
+    - For scale, the full rate of the new State Pension is £241.30 (about $314) a week for the 2026 to 2027 tax year, up 4.8% from £230.25 in 2025 to 2026. You need 10 qualifying years on your National
+      Insurance record to get any new State Pension, and usually 35 for the full rate, or more if you were contracted out before 2016. GOV.UK warns that State Pension age is reviewed regularly, so your
+      results may change.
+    - In the US, the Social Security Statement shows your personal retirement benefit estimates at nine different ages as a bar graph, your earnings history, and estimates for disability and survivors benefits.
+      It also explains how to report an error if you find one.
+  - h: UK against US, side by side
+    table:
+      head:
+      - ''
+      - UK State Pension forecast
+      - US Social Security Statement
+      rows:
+      - - What you get
+        - How much you could get, when, and whether you can increase it; plus your National Insurance record and gaps
+        - Retirement estimates at nine ages, disability and survivors estimates, and your earnings history
+      - - How to get it online
+        - GOV.UK "Check your State Pension forecast" or the HMRC app
+        - my Social Security account at ssa.gov/myaccount
+      - - How you sign in
+        - HMRC sign-in; you may be asked to prove your identity, normally with photo ID such as a passport or driving licence
+        - Login.gov (email, government photo ID, phone number) or ID.me (email, government photo ID, a device with a camera); you must be 18 or over
+      - - Without going online
+        - Post form BR19, or call the Future Pension Centre (0800 731 0175, Monday to Friday 8am to 6pm) and it posts the forecast to you; both only if you reach State Pension age in more than 30 days
+        - Request a Statement by mail; it arrives in 4 to 6 weeks. If you have no online account and do not get benefits, one is mailed to you 3 months before your 60th birthday
+      - - How to fix a gap or error
+        - Gaps can sometimes be filled with voluntary National Insurance contributions, usually for the past 6 tax years only
+        - Report wrong earnings to Social Security with proof such as W-2s or pay stubs; you may be able to request it online or call 1-800-772-1213
+      - - Cost of seeing it
+        - No fee is listed
+        - No fee is listed
+    after: GOV.UK says applying online is the quickest way to get a UK forecast. Social Security says a mailed Statement takes 4 to 6 weeks.
+  - h: Gaps in a UK record and what filling them costs
+    p:
+    - A year counts toward the new State Pension if you were working and paying National Insurance, getting National Insurance credits (for example while unemployed, ill, or a parent or carer), or paying
+      voluntary contributions. Your online record shows whether you would benefit from paying voluntary contributions, how your forecast would change, whether you can pay online and how much it would cost.
+    - As last listed for 2026 to 2027, voluntary Class 3 contributions are £18.40 (about $24) a week and Class 2 are £3.65 (about $5) a week. At the Class 3 rate, a full 52-week year comes to £956.80 (about
+      $1,244). Older gaps are charged at the 2026 to 2027 rate, while Class 3 for the previous two tax years is charged at the original rates. You can usually only pay for the past 6 years, with a deadline
+      of 5 April each year; for example, you have until 5 April 2032 to fill the 2025 to 2026 tax year.
+    - GOV.UK says voluntary contributions do not always increase your State Pension, and MoneyHelper says they usually cannot be refunded. MoneyHelper lists situations where paying may not help, such as
+      already being on track for the full amount, getting Pension Credit, or reaching State Pension age before 6 April 2016.
+  - h: The decisions to take to the experts
+    p:
+    - This page is general information, not advice. Before paying for any gap, GOV.UK says to check first whether you can get National Insurance credits instead, and if you are below State Pension age to
+      contact the Future Pension Centre to see if you will benefit (the Pension Service if you have reached it). Useful questions are whether a given year would add to your pension, what the payment would
+      cost, and how long it would take to get that money back. MoneyHelper's pension specialists also answer State Pension questions free on 0800 011 3797, Monday to Friday 9am to 5pm.
+    - MoneyHelper's free Pension Wise appointment explains how you can take money from a defined contribution (pot) pension, so it is for private or workplace pot pensions rather than State Pension questions.
+    - In the US, earnings mistakes have a time limit. Social Security says you ordinarily cannot correct your earnings after 3 years, 3 months and 15 days from the end of the tax year, though some corrections
+      are still possible later, so check your earnings history each year. Ask Social Security directly about anything on your Statement you do not understand.
+    - Social Security warns that being charged a fee for a normally free government document is a sign of an imposter, and that it will never ask for sensitive or personal information by social media, email
+      or text message.
+  faq:
+  - q: How do I check my State Pension forecast?
+    a: Use GOV.UK's "Check your State Pension forecast" service or the HMRC app, and sign in with your HMRC sign-in details. You can also post form BR19 or call the Future Pension Centre on 0800 731 0175
+      if you reach State Pension age in more than 30 days.
+  - q: How do I get my Social Security statement?
+    a: Sign in to your my Social Security account at ssa.gov/myaccount, using Login.gov or ID.me. You can also request a paper Statement by mail, which Social Security says arrives in 4 to 6 weeks.
+  - q: How much is the full new State Pension in 2026/27?
+    a: GOV.UK lists the full rate of the new State Pension as £241.30 a week, from April 2026. You need 10 qualifying years to get any new State Pension and usually 35 years for the full rate.
+  - q: Is it worth paying voluntary National Insurance contributions?
+    a: It depends on your record, and GOV.UK says they do not always increase your State Pension. Check your National Insurance record first, then ask the Future Pension Centre (or the Pension Service if
+      you have reached State Pension age) whether paying for a particular year would benefit you.
+  - q: Does Social Security mail statements anymore?
+    a: Yes, in some cases. If you have no my Social Security account and do not get benefits, Social Security says it mails a paper Statement 3 months before your 60th birthday, and anyone can request one
+      by mail.
+  - q: What if my Social Security earnings record is wrong?
+    a: Gather proof such as W-2 forms or pay stubs and contact Social Security, online through your account where possible or on 1-800-772-1213. The usual time limit is 3 years, 3 months and 15 days after
+      the end of the tax year.
+  sources:
+  - label: GOV.UK, Check your State Pension forecast
+    url: https://www.gov.uk/check-state-pension
+    checked: '2026-12-05'
+  - label: GOV.UK, The new State Pension, What you'll get
+    url: https://www.gov.uk/new-state-pension/what-youll-get
+    checked: '2026-12-05'
+  - label: GOV.UK, The new State Pension, Eligibility
+    url: https://www.gov.uk/new-state-pension
+    checked: '2026-12-05'
+  - label: GOV.UK, Over 12 million pensioners to receive £575 State Pension boost (press release, 4 April 2026)
+    url: https://www.gov.uk/government/news/over-12-million-pensioners-to-receive-575-state-pension-boost
+    checked: '2026-12-05'
+  - label: GOV.UK, Check your National Insurance record
+    url: https://www.gov.uk/check-national-insurance-record
+    checked: '2026-12-05'
+  - label: GOV.UK, Voluntary National Insurance, How and when to pay
+    url: https://www.gov.uk/voluntary-national-insurance-contributions/deadlines
+    checked: '2026-12-05'
+  - label: GOV.UK, Voluntary National Insurance, Rates
+    url: https://www.gov.uk/voluntary-national-insurance-contributions/rates
+    checked: '2026-12-05'
+  - label: GOV.UK, Pay voluntary Class 3 National Insurance
+    url: https://www.gov.uk/pay-voluntary-class-3-national-insurance
+    checked: '2026-12-05'
+  - label: GOV.UK, Check your State Pension age
+    url: https://gov.uk/calculate-state-pension
+    checked: '2026-12-05'
+  - label: GOV.UK, Contact the Future Pension Centre
+    url: https://gov.uk/future-pension-centre
+    checked: '2026-12-05'
+  - label: MoneyHelper, Voluntary National Insurance contributions and State Pension
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/state-pension/voluntary-national-insurance-contributions-and-the-state-pension
+    checked: '2026-12-05'
+  - label: Social Security Administration, Creating an Account
+    url: https://www.ssa.gov/myaccount/creating-an-account.html
+    checked: '2026-12-05'
+  - label: Social Security Administration, Get Your Social Security Statement
+    url: https://www.ssa.gov/myaccount/statement.html
+    checked: '2026-12-05'
+  - label: Social Security Administration, How can I get a Social Security Statement?
+    url: https://www.ssa.gov/faqs/en/questions/KA-01741.html
+    checked: '2026-12-05'
+  - label: Social Security Administration, How do I correct my earnings record?
+    url: https://www.ssa.gov/faqs/en/questions/KA-02603.html
+    checked: '2026-12-05'
+  - label: Social Security Administration, Protect Yourself from Social Security Scams
+    url: https://www.ssa.gov/scam/
+    checked: '2026-12-05'
+  kit:
+  - name: Document folder
+    why: keeps your forecast, National Insurance record or Statement together for later calls
+    url: https://www.amazon.co.uk/s?k=document+folder+a4
+  - name: Notebook
+    why: for writing down gaps, questions and call reference numbers
+    url: https://www.amazon.co.uk/s?k=a5+notebook
+  related:
+  - find-your-lost-pensions
+  - book-a-pension-wise-appointment
+  - run-a-benefits-check
+  - check-your-tax-code
 - id: make-or-update-your-will
   title: Make or update your will
   category: money
@@ -33306,21 +33460,195 @@
   regions:
   - uk
   - us
-  why: Mentoring comes down to turning up reliably for one young person and listening. The King's Trust in the UK has volunteer mentors for education, employability and business, while Big Brothers Big
-    Sisters of America matches an adult with a child for everyday things such as lunch, sport or talking about school.
+  why: Mentoring comes down to turning up reliably for one young person and listening, often for about an hour a week, over a year or more. Programs such as MCR Pathways and YMCA Y Mentoring in the UK and
+    Big Brothers Big Sisters and iMentor in the US check and train you first, then match you and support the match.
   start:
-  - Read The King's Trust page on volunteering with young people, or the Big Brothers Big Sisters "Become a Big" page.
-  - Open the details of the mentor role that fits your experience, or search for your local Big Brothers Big Sisters agency.
-  - Complete the interest form or application and ask what checks come before you are matched.
+  - Compare the programs below and pick one that runs near you at a time you can keep for at least a year. In England, search Do IT or your local volunteer center; in the US, search MENTOR's Mentoring Connector
+    by zip code.
+  - Apply and complete the checks the program asks for, such as an enhanced DBS check in England (PVG in Scotland), or references, an interview and a background check in the US.
+  - Do the training before you are matched, and ask the volunteer coordinator how matching works and what support you will get once matched.
   links:
-  - label: The King's Trust "Volunteering with young people" roles page
-    url: https://careers.kingstrust.org.uk/content/Volunteering-With-Young-People/?locale=en_GB
+  - label: 'MCR Pathways: become a volunteer mentor (Scotland and parts of England)'
+    url: https://mcrpathways.org/become-a-mentor
     region: uk
-    checked: '2026-10-08'
-  - label: Big Brothers Big Sisters of America "Become a Big" page
+    checked: '2026-12-05'
+  - label: 'YMCA: Y Mentoring for young people aged 9 to 14 (UK)'
+    url: https://ymca.org.uk/y-mentoring
+    region: uk
+    checked: '2026-12-05'
+  - label: 'The King''s Trust: Employability and Progression Mentor volunteer role (UK)'
+    url: https://careers.kingstrust.org.uk/content/Employability-and-Progression-Mentor-Volunteer/?locale=en_GB
+    region: uk
+    checked: '2026-12-05'
+  - label: 'NCVO: how to find a volunteering opportunity in England, including Do IT and local volunteer centers'
+    url: https://www.ncvo.org.uk/ncvo-volunteering/why-volunteer
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Big Brothers Big Sisters of America: Become a Big'
     url: https://www.bbbs.org/get-involved/become-a-big/
     region: us
-    checked: '2026-10-08'
+    checked: '2026-12-05'
+  - label: 'MENTOR: the Mentoring Connector, search youth mentoring programs by zip code (US)'
+    url: https://www.mentoring.org/what-we-do/mentoring-connector/
+    region: us
+    checked: '2026-12-05'
+  - label: 'iMentor: become a mentor to a high school student (New York City, Chicago, Baltimore)'
+    url: https://imentor.org/get-involved/become-a-mentor
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to become a volunteer mentor for a young person
+  description: Youth mentoring programs in the UK and US side by side, with time each month, length of commitment, training, DBS and background checks, and matching.
+  detail:
+  - h: What it's really like
+    p:
+    - Big Brothers Big Sisters of America says you just need to be there, and suggests things like grabbing lunch, playing sports, exploring hobbies or talking about school. Its Bigs and Littles meet two
+      or three times a month for a few hours. YMCA Y Mentoring mentors collect the young person from home and plan local activities, while MCR Pathways describes its role as a safe listening ear for one
+      hour a week.
+    - Not all mentoring is one-to-one outings. The King's Trust has recruited group mentors for Liverpool schools, to deliver sessions on communication, goal setting and problem solving to pupils aged 11
+      to 18, and its employability mentors help young people toward education, training, volunteering or work, and can mentor remotely. MENTOR lists one-to-one, team, short-term and virtual mentoring as
+      options.
+  - h: The main programs side by side
+    table:
+      head:
+      - Program
+      - Where
+      - Time (as last listed)
+      - Length of commitment
+      - Training
+      - Checks
+      - In person or online
+      rows:
+      - - MCR Pathways
+        - Listed council areas in Scotland and in Ealing, Haringey, Hertfordshire, Middlesbrough, Newcastle upon Tyne, Sunderland and Surrey
+        - One hour a week
+        - At least a year
+        - Three hours, in person or online, plus a 30-minute safeguarding module
+        - DBS (England) or PVG (Scotland), plus two references
+        - In person, at schools, colleges and community settings
+      - - YMCA Y Mentoring
+        - 10 YMCAs in the UK; young people aged 9 to 14
+        - Up to two hours a week
+        - Around one year
+        - Specific training and ongoing support
+        - Safeguarding checks (PVG, DBS) and references
+        - In person, with local activities
+      - - The King's Trust Employability and Progression Mentor
+        - UK
+        - At least one one-to-one session a month, often more, plus texts or emails between sessions
+        - Not stated on the role page
+        - Not stated on the role page
+        - Not stated on the role page
+        - Can be done remotely
+      - - The King's Trust Education Mentor (Liverpool, 2026 role, now closed)
+        - Liverpool schools; pupils aged 11 to 18, in groups
+        - About an hour a week through two eight-week programs a year
+        - An academic year
+        - In-person session plus up to three hours online
+        - Enhanced DBS
+        - In person, on school sites during school hours; expenses not paid
+      - - Big Brothers Big Sisters of America
+        - Local agencies across the US
+        - About an hour a week; matches meet two or three times a month for a few hours
+        - Not given on the national page; ask your local agency
+        - Pre-match training, including child safety
+        - References, an interview, layered local, state and national criminal history checks and a home assessment, plus a driving record check for community-based matches
+        - Community-based or site-based, depending on the program
+      - - iMentor
+        - New York City, Chicago and Baltimore; high school students
+        - Weekly online messages and an in-person event each month
+        - Two years in high school, then two flexible years that can be virtual
+        - Group orientation
+        - Background check, fingerprinting and references; mentors must be 21 or older
+        - Both
+    after: Programs also keep in touch once you are matched. Big Brothers Big Sisters' national standards ask agencies to contact each match within its first two weeks, monthly through the first year and
+      every three months after that.
+  - h: Checks and how long it takes to start
+    p:
+    - For a DBS check, the organization you volunteer with requests it, not you on your own. GOV.UK says checks are free for volunteers and that standard and enhanced checks usually take around eight weeks.
+      MCR Pathways asks for a PVG check in Scotland instead.
+    - In the US, MENTOR says applying can involve a written application, personal and professional references, a background check and an interview, followed by training before you are matched. Big Brothers
+      Big Sisters' standards also require an updated criminal history check at least every three years while you volunteer. MCR Pathways sets out its own steps in order (register online, a one-hour interview,
+      checks and references, three hours of training, a safeguarding module, then a match). With DBS checks usually taking around eight weeks, expect a wait before you meet anyone.
+  - h: The honest hard parts
+    p:
+    - The commitment is the hard part. MENTOR says you are offering a substantial commitment of your time, and suggests thinking first about what you can really give; if that is less, it points to shorter
+      options such as tutoring or one-off projects. Most programs above ask for a year, and iMentor asks for up to four.
+    - Programs are not everywhere, and they change. iMentor's mentor page lists three cities, MCR Pathways only in its listed areas, and The King's Trust's school mentoring roles open and fill locally (a
+      Leeds education mentor role, for example, now shows as filled). Family Action's Friendship Works in London, which asked mentors to meet three weekends out of four for at least two years, is closed
+      to new referrals because of funding.
+    - The wait is on the young people's side. Big Brothers Big Sisters says more than 30,000 children are waiting for a Big, sometimes for as long as two years.
+    - Matches end. Big Brothers Big Sisters' standards say that when a match closes, staff contact the child, parent and volunteer separately, try to arrange a final meeting or call, and send everyone written
+      notice, including any risks of keeping in touch outside the program. Ask any program how it handles endings before you start.
+  faq:
+  - q: How do I become a mentor to a young person?
+    a: Apply through a mentoring program, such as MCR Pathways, YMCA Y Mentoring or The King's Trust in the UK, or Big Brothers Big Sisters or iMentor in the US. Programs like these check you and prepare
+      you, then match you with a young person.
+  - q: How many hours a week is youth mentoring?
+    a: As last listed, about an hour a week for MCR Pathways and Big Brothers Big Sisters, and up to two hours a week for YMCA Y Mentoring. iMentor asks for weekly online messages and a monthly in-person
+      event.
+  - q: Do I need a DBS check to be a mentor?
+    a: Most of the UK programs here ask for one. MCR Pathways asks for a DBS check in England or PVG in Scotland, and The King's Trust's Liverpool school role asked for an enhanced DBS. The organization
+      requests it, and GOV.UK says checks are free for volunteers.
+  - q: How long is the commitment for Big Brothers Big Sisters?
+    a: The national page asks for about an hour a week, and matches meet two or three times a month. It does not give a minimum length, so ask your local agency.
+  - q: Can I mentor a young person online?
+    a: Sometimes. The King's Trust's employability mentors can work remotely, and iMentor pairs message online every week but also meet in person monthly. MENTOR lists virtual mentoring among the options.
+  - q: What happens when a mentoring relationship ends?
+    a: Big Brothers Big Sisters plans for it. Its national standards ask staff to talk to everyone involved, try to arrange a final meeting and confirm the closure in writing.
+  sources:
+  - label: GOV.UK, Get a standard or enhanced DBS check for an employee or volunteer
+    url: https://www.gov.uk/dbs-check-applicant-criminal-record/get-a-standard-or-enhanced-dbs-check-for-an-employee-or-volunteer
+    checked: '2026-12-05'
+  - label: NCVO, Find a volunteering opportunity
+    url: https://www.ncvo.org.uk/ncvo-volunteering/why-volunteer
+    checked: '2026-12-05'
+  - label: MCR Pathways, Become a mentor
+    url: https://mcrpathways.org/become-a-mentor
+    checked: '2026-12-05'
+  - label: MCR Pathways, FAQs
+    url: https://mcrpathways.org/faqs
+    checked: '2026-12-05'
+  - label: YMCA, Y Mentoring
+    url: https://ymca.org.uk/y-mentoring
+    checked: '2026-12-05'
+  - label: The King's Trust, Employability and Progression Mentor Volunteer
+    url: https://careers.kingstrust.org.uk/content/Employability-and-Progression-Mentor-Volunteer/?locale=en_GB
+    checked: '2026-12-05'
+  - label: CharityJob, The King's Trust Education Mentor, Liverpool (closed listing)
+    url: https://www.charityjob.co.uk/volunteer-jobs/the-king-s-trust/education-mentor-liverpool/1084692
+    checked: '2026-12-05'
+  - label: Family Action, Friendship Works mentoring
+    url: https://www.family-action.org.uk/what-we-do/children-families/mentoring/
+    checked: '2026-12-05'
+  - label: Big Brothers Big Sisters of America, Become A Big
+    url: https://www.bbbs.org/get-involved/become-a-big/
+    checked: '2026-12-05'
+  - label: Big Brothers Big Sisters of America, Kids are waiting (Big Wait)
+    url: https://www.bbbs.org/bigwait/
+    checked: '2026-12-05'
+  - label: Big Brothers Big Sisters of America, Standards of Practice for Sponsored Agencies (2023)
+    url: https://standards-of-practice.bbbs.org/docs/2023_Standards-of-Practice-for-Sponsored-Agencies.pdf
+    checked: '2026-12-05'
+  - label: MENTOR, The Mentoring Connector
+    url: https://www.mentoring.org/what-we-do/mentoring-connector/
+    checked: '2026-12-05'
+  - label: MENTOR, Take the First Step to Becoming a Mentor
+    url: https://mentoring.org/take-action/become-a-mentor/
+    checked: '2026-12-05'
+  - label: The King's Trust, Education Mentor Leeds (Volunteer), position filled
+    url: https://careers.kingstrust.org.uk/job/Leeds-Education-Mentor-Leeds-(Volunteer)-LS1-5AW/1401255833/
+    checked: '2026-12-05'
+  - label: iMentor, FAQ
+    url: https://imentor.org/faq
+    checked: '2026-12-05'
+  - label: iMentor, Become a mentor
+    url: https://imentor.org/get-involved/become-a-mentor
+    checked: '2026-12-05'
+  related:
+  - help-children-read
+  - volunteer-as-a-casa
+  - become-a-sports-coach
+  - mentor-a-founder
   kit:
   - name: Book on mentoring
     why: how to listen, encourage and set goals
@@ -33607,20 +33935,166 @@
   regions:
   - uk
   - us
-  why: A credit report is the file lenders look at when you apply to borrow, and you are entitled to see it yourself. In the UK the credit reference agencies must supply a statutory report free of charge, and the US Consumer Financial Protection Bureau explains how to request and review your reports there.
+  why: A credit report is the file lenders look at when you apply to borrow, and each agency may hold different information about you, including old addresses and signs of identity fraud. In the UK the
+    credit reference agencies must give you a statutory report free, and in the US you can check your report from each of the three bureaus free once a week at AnnualCreditReport.com.
   start:
-  - Read the MoneyHelper guide to checking your credit report, or the Consumer Financial Protection Bureau's credit reports page.
-  - Request your report from each credit reference agency or credit reporting company the guide lists, since each may hold different information.
-  - Read every entry and note anything that looks mistaken, such as an old address.
+  - 'UK: request the free statutory report from Experian, Equifax and TransUnion on their own websites, listing every address from the past 6 years. US: go to AnnualCreditReport.com (or call 1-877-322-8228)
+    with your name, address, Social Security number and date of birth.'
+  - Read every entry in each report and mark anything that looks wrong, such as an account you do not recognize, a wrong late payment or an old address.
+  - Raise each mistake with the agency or bureau showing it and with the lender that supplied it (in writing in the US), keeping copies of everything you send.
   links:
-  - label: MoneyHelper guide "How to check your credit report for free" (UK government-backed)
+  - label: MoneyHelper guide "How to check your credit report for free" (UK)
     url: https://www.moneyhelper.org.uk/en/everyday-money/credit/how-to-check-your-credit-report
     region: uk
-    checked: '2026-10-08'
-  - label: Consumer Financial Protection Bureau credit reports and scores page (US federal agency)
-    url: https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/
+    checked: '2026-12-05'
+  - label: 'ICO: your credit file and how to correct it (UK)'
+    url: https://ico.org.uk/for-the-public/credit/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Experian: order your Statutory Credit Report (UK)'
+    url: https://www.experian.co.uk/consumer/statutory-report.html
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Equifax: free statutory credit report (UK)'
+    url: https://www.equifax.co.uk/products/credit/statutory-report
+    region: uk
+    checked: '2026-12-05'
+  - label: 'TransUnion: free statutory credit report (UK)'
+    url: https://www.transunion.co.uk/consumer/statutory-credit-report
+    region: uk
+    checked: '2026-12-05'
+  - label: 'AnnualCreditReport.com: free credit reports from the three US bureaus'
+    url: https://www.annualcreditreport.com/index.action?os=tmb0
     region: us
-    checked: '2026-10-08'
+    checked: '2026-12-05'
+  - label: 'FTC: disputing errors on your credit reports (US)'
+    url: https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports
+    region: us
+    checked: '2026-12-05'
+  - label: 'FTC: is a credit freeze or fraud alert right for you? (US)'
+    url: https://consumer.ftc.gov/credit-freeze-or-fraud-alert-right-you
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to check my credit report for free (UK and US)
+  description: How to get your credit report free in the UK and US, what is on it, how to dispute mistakes, and how freezes and fraud alerts work, side by side.
+  detail:
+  - h: What is on your report
+    p:
+    - In the UK, MoneyHelper says your report lists your credit accounts and payment history, including missed or late payments and defaults (kept for up to six years), people financially linked to you
+      such as a joint borrower, public records such as County Court Judgments and bankruptcies, electoral register entries, past addresses and names, and Cifas markers if you have been a victim of fraud.
+      It does not include your salary or criminal record. Checking your own report does not affect your score.
+    - The ICO names three main credit reference agencies, Equifax, Experian and TransUnion; MoneyHelper now also lists a fourth, Crediva. Each may hold different information, so MoneyHelper says it is worth
+      checking all of them, and suggests checking your report before applying for something important such as a mortgage.
+    - In the US, the three nationwide credit bureaus are Equifax, Experian and TransUnion. The FTC advises reviewing all three reports and checking that each is accurate, complete and up to date, and notes
+      that mistakes on a report might be a sign of identity theft.
+  - h: UK against US, side by side
+    table:
+      head:
+      - ''
+      - UK
+      - US
+      rows:
+      - - Who holds your file
+        - Experian, Equifax and TransUnion (MoneyHelper also lists Crediva)
+        - Equifax, Experian and TransUnion
+      - - How to get it free
+        - Ask each agency for its statutory report, online or by post, on its own website
+        - One central site, AnnualCreditReport.com, or call 1-877-322-8228, or mail the request form; the FTC says not to contact the bureaus individually for these
+      - - How often
+        - As often as you like; TransUnion and MoneyHelper both say so
+        - Once a week from each bureau, online, as last listed
+      - - How long it takes
+        - Experian lists up to 7 working days; Equifax says no longer than a calendar month by post; the ICO says agencies have one month to respond
+        - Online reports are available immediately; phone and mail requests are processed in about 15 days
+      - - How to fix an error
+        - Raise it with the agency and the lender; you can add a notice of correction to explain your side; complain to the ICO if an obvious error is not fixed
+        - Dispute in writing with the bureau and the business that supplied it; the bureau has 30 days to investigate; you can add a statement of dispute if it is not resolved
+      - - Freezes and alerts
+        - Not covered on the official pages we checked; report identity fraud to the organizations involved and to the police (Report Fraud, or Police Scotland on 101)
+        - A credit freeze is free, lasts until you lift it and must be placed with each bureau; a fraud alert lasts one year (seven years if you have had identity theft) and one bureau tells the other two
+    after: The ICO notes its credit guidance is under review because of the Data (Use and Access) Act, so details may change.
+  - h: How to get each report, step by step
+    p:
+    - 'UK: Experian sends a passkey by post within 5 working days if you choose to view its statutory report online, or you can post its form to PO Box 8000, Nottingham, NG80 7WF. Equifax gives the statutory
+      report through a free Equifax Basic account, or by post from PO Box 10036, Leicester LE3 4FS. TransUnion takes requests online or by post to PO Box 647, Unit 4, Hull, HU9 9QZ. List all your addresses
+      from the past 6 years, since Experian says that is how you see everything relevant.'
+    - Some agencies also sell paid products with free trials, such as Experian's Credit Expert. The statutory report is the free one, and the ICO says you do not have to pay a monthly subscription to get
+      it. MoneyHelper says free regular access is also available through TransUnion via the MoneySavingExpert Credit Club, Equifax via ClearScore, and Experian (score only).
+    - 'US: use AnnualCreditReport.com. Have your name, address, Social Security number and date of birth ready, plus a previous address if you moved in the last two years, and expect questions only you
+      would know. The FTC warns that other sites may pretend to be linked to AnnualCreditReport.com, and that the site and the bureaus will not email you asking for your Social Security number. The CFPB
+      warns that some "free report" sites only give you a report if you buy something.'
+  - h: Fixing mistakes and guarding against fraud
+    p:
+    - In the UK, the ICO says to raise an error with the agency whose file shows it and with the original lender, since lenders can update their own entries. Equifax manages a dispute with the lender for
+      you, gives the lender 21 days to respond and marks the entry as under dispute meanwhile. TransUnion's report shows any Notice of Dispute markers you have raised and any Notice of Correction you have
+      added; the ICO describes a notice of correction as a statement explaining your situation that anyone who checks your file will see. If an obvious mistake is not fixed, you can complain to the ICO,
+      which cannot decide financial disputes.
+    - 'In the US, the FTC sets out the steps: write to each bureau showing the error with copies (not originals) of your evidence, write to the business that supplied it, and wait while the bureau investigates,
+      which it has 30 days to do. You get the results in writing, and a free copy of your report if it changed. Report suspected identity theft at IdentityTheft.gov, and the CFPB takes complaints about
+      companies at consumerfinance.gov/complaint.'
+    - For fraud, the ICO says to tell the fraud departments of the organizations involved and the police, and that telling one UK agency is generally enough because they share victim-of-fraud information.
+      In the US, the FTC says a free credit freeze blocks new creditors from seeing your report without affecting your score or your existing cards.
+  faq:
+  - q: How do I check my credit report for free?
+    a: In the UK, ask Experian, Equifax and TransUnion for their free statutory reports on their own websites. In the US, use AnnualCreditReport.com or call 1-877-322-8228.
+  - q: How often can I get a free credit report?
+    a: In the US you can check your report from each bureau online for free once a week, as last listed by the CFPB and FTC. In the UK the statutory report is free and you can request it as often as you
+      like.
+  - q: Does checking my own credit report lower my score?
+    a: No. MoneyHelper says checking your own report does not affect your score.
+  - q: How do I get an error removed from my credit report?
+    a: Dispute it in writing with the agency or bureau that shows it and with the lender that supplied it, with copies of your evidence. In the US the bureau has 30 days to investigate; in the UK you can
+      add a notice of correction and complain to the ICO if an obvious error is not fixed.
+  - q: Is a credit freeze free?
+    a: Yes, in the US. The FTC says placing and lifting a freeze is free, it lasts until you remove it, and you must contact each of the three bureaus separately.
+  - q: What is a notice of correction?
+    a: A short statement you add to your UK credit file to explain an entry, which anyone who checks your file will see. TransUnion and the ICO both describe it.
+  sources:
+  - label: MoneyHelper, How to check your credit report for free
+    url: https://www.moneyhelper.org.uk/en/everyday-money/credit/how-to-check-your-credit-report
+    checked: '2026-12-05'
+  - label: Information Commissioner's Office, Credit
+    url: https://ico.org.uk/for-the-public/credit/
+    checked: '2026-12-05'
+  - label: Experian, Statutory Credit Report
+    url: https://www.experian.co.uk/consumer/statutory-report.html
+    checked: '2026-12-05'
+  - label: Experian, Personal Data and Your Rights
+    url: https://www.experian.co.uk/consumer/data-access/index.html
+    checked: '2026-12-05'
+  - label: Equifax UK, Statutory credit report
+    url: https://www.equifax.co.uk/products/credit/statutory-report
+    checked: '2026-12-05'
+  - label: TransUnion UK, Free Statutory Credit Report
+    url: https://www.transunion.co.uk/consumer/statutory-credit-report
+    checked: '2026-12-05'
+  - label: FTC Consumer Advice, Free Credit Reports
+    url: https://consumer.ftc.gov/articles/free-credit-reports
+    checked: '2026-12-05'
+  - label: FTC Consumer Advice, Disputing Errors on Your Credit Reports
+    url: https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports
+    checked: '2026-12-05'
+  - label: FTC Consumer Advice, Is a credit freeze or fraud alert right for you?
+    url: https://consumer.ftc.gov/credit-freeze-or-fraud-alert-right-you
+    checked: '2026-12-05'
+  - label: Consumer Financial Protection Bureau, How do I get a free copy of my credit reports?
+    url: https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/
+    checked: '2026-12-05'
+  - label: AnnualCreditReport.com, Home page
+    url: https://www.annualcreditreport.com/index.action?os=tmb0
+    checked: '2026-12-05'
+  kit:
+  - name: Document folder
+    why: keeps your reports and copies of dispute letters together
+    url: https://www.amazon.co.uk/s?k=document+folder+a4
+  - name: Highlighter pens
+    why: for marking entries to query as you read each report
+    url: https://www.amazon.co.uk/s?k=highlighter+pens
+  related:
+  - learn-to-spot-a-scam
+  - set-up-a-password-manager
+  - run-a-benefits-check
+  - take-a-free-personal-finance-course
 - id: run-a-benefits-check
   title: Run a benefits check
   category: money
@@ -45037,43 +45511,201 @@
   - uk
   - us
   collection: arts
-  why: Pinching, coiling and rolling out slabs are ways of making pots without a wheel. A beginners' hand-building course covers preparing the clay, pinch pots, coil pots, soft and hard slabs and press
-    moulding, and often decoration with slips and stamps.
+  why: Pinching, coiling and rolling out slabs let you make bowls, mugs, boxes and vases with your hands and a few simple tools, no wheel needed. Beginners' hand-building courses at adult-education colleges
+    and community colleges teach all three over a few weeks, and the studio usually fires your work in its kiln.
   start:
-  - Look for a hand-building or "ceramics for beginners" course at an adult education service, a community college or a pottery studio.
-  - Read the description to check it is hand-building, and what the fee covers. On one course, equipment and glazes are included but clay is charged by the kilo.
-  - Wear old clothes and bring an apron. If you later want to try the wheel, see the wheel-throwing activity.
+  - Look for a beginners' hand-building or "introduction to ceramics" course at an adult-education college, a community college or an arts center, using the table below as a guide to what is normal.
+  - 'Read the course page for three things: which techniques it teaches, what the fee covers (clay is often charged by weight), and when you can collect your fired pieces.'
+  - Check what to bring; course pages list items such as an apron, a pen and a notepad.
+  safety: City Lit warns that potter's wheel motors may pose a serious risk to people with pacemakers or internal defibrillators, so if you have one, ask the studio before you enroll, even for a hand-building
+    course.
   links:
-  - label: 'WAES: ceramic hand-building and surface decoration short course'
-    url: https://www.waes.ac.uk/courses/cat/ccu/ceramics/techniques-ceramic-hand-building/
+  - label: 'City Lit: Introduction to ceramics, hand-building with a wheel taster (London)'
+    url: https://www.citylit.ac.uk/courses/introduction-to-ceramics
     region: uk
-    checked: '2026-11-13'
-  - label: 'Office for the Arts at Harvard: ceramics courses (registration open to anyone over 18)'
-    url: https://ofa.fas.harvard.edu/ceramics/courses?page=0
+    checked: '2026-12-05'
+  - label: 'WAES: ceramic hand-building and surface decoration short course (London)'
+    url: https://www.waes.ac.uk/courses/cat/ccu/ceramics/C0021/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Activate Learning: Pottery and Ceramics for All, five weeks (adult course)'
+    url: https://adult.activatelearning.ac.uk/find-a-course/detail/pottery-and-ceramics-for-all-5-weeks/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Seattle Central College Continuing Education: Ceramics, Intro to Hand Building'
+    url: https://ce.seattlecentral.edu/category/art-history/ceramics-intro-hand-building
     region: us
-    checked: '2026-11-13'
+    checked: '2026-12-05'
+  - label: 'Office for the Arts at Harvard Ceramics Program: By Hand (2025 course, open to adults 18+)'
+    url: https://ofa.fas.harvard.edu/hand
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Hand-building pottery for beginners: pinch, coil, slab'
+  description: 'Pinch, coil and slab pottery compared, with real UK and US hand-building course costs, how firing works, and the hard parts: joins, drying and cracking.'
+  detail:
+  - h: Pinch, coil and slab, side by side
+    p:
+    - The courses below teach much the same set of techniques. WAES in London covers clay preparation, pinch pots, coil pots, soft and hard slab building and press molding, and Harvard's Ceramics Program
+      teaches pinching, coiling and slab-building for both sculpture and functional pieces. Here is what each one is for, as college course material describes it.
+    table:
+      head:
+      - Technique
+      - How it works
+      - What it is good for
+      - What to watch
+      rows:
+      - - Pinch
+        - A ball of clay is opened into a hollow with steady, even pressure between thumb and fingers
+        - Organic shapes and surface texture; it teaches how clay responds to touch
+        - Wall thickness, which the same course material says helps decide whether a piece holds together
+      - - Coil
+        - Ropes of clay are built up into a wall and joined with scoring, slip and compression
+        - Larger, taller and more complex forms; the coil marks can be smoothed away or left as a pattern
+        - The joins; careful joining decides whether a piece holds together
+      - - Slab
+        - A flat sheet of clay is rolled out, then cut, folded, curved and joined
+        - Boxes, plates, cylinders and relief panels; soft slabs bend, leather-hard slabs hold crisp edges
+        - Even thickness and compression, to prevent warping and cracking
+      - - Press molding
+        - Listed on the WAES course; Activate Learning lists potters' molds
+        - At City Lit, a press-molded base can be combined with coiling
+        - Not taught on every course, so check the description
+    after: Coalinga College's ceramics textbook covers pinch and coil first, then slabs, and has you combine slab skills with the pinch and coil methods.
+  - h: What a beginners' course costs
+    table:
+      head:
+      - Where
+      - Course
+      - What is included
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - 'Introduction to ceramics: pinching, coiling, textured clay sheets, decoration and glaze, with a wheel taster in the last session; Monday evenings, April to July 2027'
+        - Most ceramic materials; clay before firing charged at £3 (about $3.90) per 500g (1.1 lb)
+        - £599 (about $779), with lower rates listed
+      - - Central Saint Martins (UAL), London
+        - 'Ceramics For Beginners short course: slab-building, coiling, carving and pinching, plus the wheel'
+        - Bring your own apron, pen and notepad; only selected work is fired and glazed
+        - From £800 (about $1,040)
+      - - WAES, London
+        - 'Short course: pinch, coil, soft and hard slab, press molding, slip decoration'
+        - All equipment, decoration and glaze materials; clay charged per kilo (2.2 lb)
+        - Course fee not shown on the page; check when booking
+      - - Seattle Central College, Washington
+        - 'Intro to Hand Building: slab and coil, glazing and finishing; eight Tuesday evenings, winter 2027'
+        - Not stated on the page
+        - $550 (about £423)
+      - - Office for the Arts at Harvard, Massachusetts
+        - 'By Hand (2025 course): pinching, coiling and slab-building; Wednesday evenings, June to July 2025'
+        - Clays, bisque and glaze firing, glazes, and studio access seven days a week during the term
+        - $820 (about £631) for the adult community
+      - - Oklahoma State University arts center
+        - 'Beginning hand building (past course): pinch, coil and slab over four three-hour sessions'
+        - A 10 lb (4.5 kg) bag of clay, basic tools, glazes and firing
+        - $135 (about £104)
+    after: Fees vary as much by what is included as by length. Before you compare, check whether clay, glazes and firing are in the price, and whether the course also teaches the wheel.
+  - h: Why the work goes in a kiln, and what air-dry clay is for
+    p:
+    - Pottery clay dries in stages. At leather-hard it can still be carved, trimmed and joined; once bone dry (greenware) it cannot be reshaped or added to. Glendale Community College's study guide explains
+      that a first bisque firing, to about 1,800°F (about 980°C), hardens the ware so it can be handled and glazed, and a glaze firing to 2,350°F (about 1,290°C) finishes it. The college says each firing
+      takes about three days.
+    - Air-dry clay skips the kiln. An article from The Art of Education describes it as fragile, says thin parts break off easily, and says it is not food safe, so it is for decorative pieces only. You
+      still score and slip to join it, and drying it slowly helps it not crack.
+  - h: The honest hard parts
+    p:
+    - Joins fail. Coalinga College's course material says joins usually fail because of mismatched moisture or too little compression, and that a handle which seems firm while wet may crack or separate
+      as it dries, because a thin handle dries faster than a thick body. Very soft pieces can bond with pressure alone; firmer or leather-hard pieces need scoring and a modest amount of slip, not soaking.
+    - Drying has to be slow and even. Keep pieces away from drafts and direct heat, and wrap thin parts in plastic so they dry more slowly than the body. Glendale warns that work dried too fast can crack,
+      and that air trapped in clay can make a piece burst in the kiln, which is why clay is wedged first.
+    - Not everything comes home. Central Saint Martins says only selected work is fired, not every piece survives both firings, and glaze faults and breakages happen. Work also needs time to dry before
+      firing, so collection there can be three to four weeks after the course ends.
+  - h: How to build up
+    p:
+    - Start with pinch pots, then coils, then slabs, the order college course material follows. After a first course, WAES suggests its specialist short courses or an accredited Ceramics course starting
+      in September, and some programs include open studio time; Harvard's course came with studio access seven days a week.
+    - If you want to try the wheel next, or keep making with a kiln on hand, see the wheel-throwing and community pottery studio activities.
+  faq:
+  - q: Can you make pottery without a wheel?
+    a: Yes. Hand-building uses pinching, coiling and slab-building instead of a wheel, and beginners' courses such as WAES and Harvard's By Hand teach all three.
+  - q: What is the difference between pinch, coil and slab pottery?
+    a: A pinch pot is opened from a ball with thumb and fingers, a coil pot is built from ropes of clay joined together, and a slab piece is cut from a rolled-out sheet. Coils suit taller forms and slabs
+      suit boxes, plates and cylinders.
+  - q: Do hand-built pots need to be fired?
+    a: Pots made from pottery clay are fired in a kiln, first to harden them for glazing and then to finish the glaze. Air-dry clay does not need a kiln, but it stays fragile and is not food safe.
+  - q: Why does my clay crack when it dries?
+    a: Course material points to joins with mismatched moisture or too little pressure, and to drying too fast. Score and slip firm pieces, keep work away from drafts and direct heat, and wrap thin parts
+      in plastic.
+  - q: How much does a hand-building pottery class cost?
+    a: As last listed, from $135 (about £104) for a four-week past course at Oklahoma State University's arts center to £599 (about $779) for City Lit's evening course in London. Check whether clay and
+      firing are included.
+  - q: How long until I get my pots back from a pottery class?
+    a: Often a few weeks after the course ends, because pieces must dry before firing. Central Saint Martins says collection can be three to four weeks after its course finishes.
+  inspire:
+  - kind: read
+    person: Mitch Pilkington, near South Molton, North Devon, UK
+    line: Builds her pots mainly by coiling, working from an old hay loft and stables on the edge of Exmoor, and says her professional ceramics career only really got going in 2019, many years after she
+      studied ceramic design at Falmouth.
+    title: 'Studio Visit: Mitch Pilkington, South Molton, North Devon, UK'
+    outlet: Ceramics Monthly (Ceramic Arts Network)
+    url: https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/studio-visit-mitch-pilkington-south-molton-north-devon-uk
+    checked: '2026-12-05'
+  sources:
+  - label: City Lit, Introduction to ceramics
+    url: https://www.citylit.ac.uk/courses/introduction-to-ceramics
+    checked: '2026-12-05'
+  - label: WAES, Ceramic hand-building and surface decoration short course
+    url: https://www.waes.ac.uk/courses/cat/ccu/ceramics/C0021/
+    checked: '2026-12-05'
+  - label: University of the Arts London, Ceramics For Beginners Short Course (CSM)
+    url: https://www.arts.ac.uk/subjects/3d-design-and-product-design/short-courses/ceramics/ceramics-for-beginners-short-course-csm
+    checked: '2026-12-05'
+  - label: Activate Learning, Pottery and Ceramics for All (5 weeks)
+    url: https://adult.activatelearning.ac.uk/find-a-course/detail/pottery-and-ceramics-for-all-5-weeks/
+    checked: '2026-12-05'
+  - label: Seattle Central College Continuing Education, Ceramics, Intro to Hand Building
+    url: https://ce.seattlecentral.edu/category/art-history/ceramics-intro-hand-building
+    checked: '2026-12-05'
+  - label: Office for the Arts at Harvard, By Hand (Summer 2025)
+    url: https://ofa.fas.harvard.edu/hand
+    checked: '2026-12-05'
+  - label: Oklahoma State University arts center, Beginning hand building (past class)
+    url: https://artscenter.okstate.edu/adult-classes/pottery/217-past-pottery-classes/1484-beginning-hand-building-january
+    checked: '2026-12-05'
+  - label: Coalinga College (LibreTexts), Forming Techniques, Hand-Building, Pinch and Coil
+    url: https://human.libretexts.org/Courses/Coalinga_College/Introduction_to_Ceramics_Studio/03%3A_Forming_Techniques_Hand-Building-_Pinch_Coil
+    checked: '2026-12-05'
+  - label: Coalinga College (LibreTexts), Refining Hand-Built Forms, Joining, Handles, Lids and Spouts
+    url: https://human.libretexts.org/Courses/Coalinga_College/Introduction_to_Ceramics_Studio/03%3A_Forming_Techniques_Hand-Building-_Pinch_Coil/3.04%3A_Refining_Hand-Built_Forms_Joining_Handles_Lids_Spouts
+    checked: '2026-12-05'
+  - label: Coalinga College (LibreTexts), Hand-Building, Slab Construction
+    url: https://human.libretexts.org/Courses/Coalinga_College/Introduction_to_Ceramics_Studio/04%3A_Hand-Building_Slab_Construction
+    checked: '2026-12-05'
+  - label: Glendale Community College, Ceramic process study guide
+    url: https://glendale.edu/academics/academic-divisions/visual-performing-arts-division/ceramics/study-guides/ceramic-process
+    checked: '2026-12-05'
+  - label: The Art of Education, The Pros and Cons of Working With Air Dry Clay
+    url: https://theartofeducation.edu/2019/02/the-pros-and-cons-of-working-with-air-dry-clay/
+    checked: '2026-12-05'
   related:
   - try-pottery-on-the-wheel
+  - join-a-community-pottery-studio
   - learn-clay-sculpture
   - try-raku-firing
   book:
-  - label: "Search pottery workshops on GetYourGuide"
-    why: "hand-building and wheel workshops, often a few hours long"
+  - label: Search pottery workshops on GetYourGuide
+    why: hand-building and wheel workshops, often a few hours long
     url: https://www.getyourguide.com/s/?q=pottery+workshop
     aff: getyourguide
   kit:
-  - name: "Air-dry clay starter kit"
-    why: "clay, tools and paint to make small pieces at home without a kiln"
-    url: https://www.amazon.co.uk/s?k=air+dry+clay+starter+kit
-  - name: Air-dry clay
-    why: for practising pinch and coil pots at home
-    url: https://www.amazon.co.uk/s?k=air+dry+clay
   - name: Pottery tool set
     why: for shaping, smoothing and cutting slabs
     url: https://www.amazon.co.uk/s?k=pottery+tool+set+beginner
-  - name: Book on hand-building
-    why: projects using pinch, coil and slab
-    url: https://www.amazon.co.uk/s?k=hand+building+pottery+book
+  - name: Air-dry clay
+    why: for practicing pinch and coil shapes at home without a kiln
+    url: https://www.amazon.co.uk/s?k=air+dry+clay
+  - name: Canvas apron
+    why: keeps clay and slip off your clothes
+    url: https://www.amazon.co.uk/s?k=pottery+apron+canvas
 - id: try-raku-firing
   title: Fire your own pots in a raku workshop
   category: think
@@ -185706,3 +186338,1676 @@
   - hike-the-fire-wave-in-valley-of-fire
   - tour-lehman-caves-in-great-basin
   - drive-a-scenic-byway
+- id: learn-costume-making
+  title: Learn theater costume making
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Costume making mixes sewing with history and character, from cutting an 18th-century gown to turning a designer's drawing into something an actor can wear. You can learn on a short art-school course,
+    a college class or by helping in a theater's costume shop.
+  start:
+  - Get comfortable with a sewing machine first; some courses, such as the London College of Fashion one, ask for sewing and pattern-cutting experience.
+  - Pick a way in that matches your level, from a beginners' week at Central Saint Martins to a college costume construction class.
+  - Ask your local amateur or community theater whether its costume shop takes volunteers; some welcome beginners.
+  links:
+  - label: 'Central Saint Martins: Costume Making Short Course (London)'
+    url: https://www.arts.ac.uk/subjects/performance-and-design-for-theatre-and-screen/short-courses/costume/costume-making-short-course-csm
+    region: uk
+    checked: '2026-12-05'
+  - label: 'London College of Fashion: Costume Design and Production Short Course'
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/fashion-making/costume-design-and-production-short-course-lcf
+    region: uk
+    checked: '2026-12-05'
+  - label: 'FIT: Costume Design and Wardrobe Technician Certificate (online)'
+    url: https://fitnyc.edu/academics/academic-divisions/ccps/noncredit/wardrobe-technician.php
+    region: us
+    checked: '2026-12-05'
+  - label: 'Portland Community College: TA162 Intro to Costume Construction'
+    url: https://www.pcc.edu/schedule/winter/ta/ta162/
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Costume making courses: how to learn theater costume'
+  description: Ways to learn theater costume making, from art-school short courses to college classes and costume shop volunteering, with UK and US costs.
+  detail:
+  - h: What you actually make
+    p:
+    - On Central Saint Martins' Costume Making Short Course you make an 18th-century Robe à la Française to toile stage in calico, including the bodice, skirt, stomacher and sleeves, and learn to make a
+      corset shape for the mannequin. No prior experience is required, and it suits beginners with basic sewing skills.
+    - London College of Fashion's Costume Design and Production course goes from research and mood boards to draping, cutting and constructing a character costume, and asks for intermediate draping and
+      pattern-cutting skills. In the US, Portland Community College's Intro to Costume Construction teaches sewing, measuring, beginning drafting, draping and alterations, and students observe or contribute
+      to a Theatre Arts production.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Central Saint Martins, London
+        - Costume Making Short Course, on campus; next starts listed for December 2026 and July and August 2027
+        - From £620 (about $805)
+      - - London College of Fashion, East Bank, London
+        - Costume Design and Production Short Course, intensive, on campus; next start listed for June 2027
+        - From £940 (about $1,220)
+      - - Fashion Institute of Technology (FIT), New York
+        - Costume Design and Wardrobe Technician Certificate, remote, noncredit; covers basic hand sewing and wardrobe work
+        - Not listed on the page
+      - - Portland Community College, Oregon
+        - Intro to Costume Construction, 3 credits, in person, winter 2027 term
+        - Tuition by credit, plus a $12 (about £9) course fee
+      - - Springfield Little Theatre, Missouri
+        - Costume shop volunteering, show by show
+        - Volunteer role; all skill levels welcome
+    after: Springfield Little Theatre's costume shop says it welcomes volunteers of all skill levels, with jobs from machine and hand sewing to alterations, measurements and laundry. Other community theaters
+      may have similar shops, so ask near you.
+  faq:
+  - q: How do I get into theater costume making?
+    a: Short courses, college costume construction classes and volunteering in a theater's costume shop are all routes in. Springfield Little Theatre in Missouri, for example, takes costume shop volunteers
+      of all skill levels.
+  - q: Do I need to know how to sew to take a costume course?
+    a: It depends on the course. Central Saint Martins' Costume Making Short Course needs no prior experience and suits beginners with basic sewing skills, while London College of Fashion's course asks
+      for some sewing machine experience and intermediate pattern cutting.
+  - q: What is the difference between costume design and costume making?
+    a: Design is research, drawing and choosing how a character looks; making is cutting, draping and sewing the costume. FIT's certificate leans toward design and wardrobe work, while Portland Community
+      College's class is about construction.
+  - q: Can I learn costume design online?
+    a: Yes. FIT's Costume Design and Wardrobe Technician Certificate is taught remotely and needs a computer with a webcam and speakers.
+  sources:
+  - label: University of the Arts London, Costume Making Short Course (Central Saint Martins)
+    url: https://www.arts.ac.uk/subjects/performance-and-design-for-theatre-and-screen/short-courses/costume/costume-making-short-course-csm
+    checked: '2026-12-05'
+  - label: University of the Arts London, Costume Design and Production Short Course (London College of Fashion)
+    url: https://www.arts.ac.uk/subjects/fashion-making-and-pattern-cutting/short-courses/fashion-making/costume-design-and-production-short-course-lcf
+    checked: '2026-12-05'
+  - label: Fashion Institute of Technology, Costume Design and Wardrobe Technician Certificate
+    url: https://fitnyc.edu/academics/academic-divisions/ccps/noncredit/wardrobe-technician.php
+    checked: '2026-12-05'
+  - label: Portland Community College, TA162 Intro to Costume Construction
+    url: https://www.pcc.edu/schedule/winter/ta/ta162/
+    checked: '2026-12-05'
+  - label: Springfield Little Theatre, Costume design
+    url: https://springfieldlittletheatre.org/support/get-involved/costume-design/
+    checked: '2026-12-05'
+  kit:
+  - name: Calico fabric
+    why: for practice toiles; the Central Saint Martins course takes its gown to toile stage in calico
+    url: https://www.amazon.co.uk/s?k=calico+fabric+toile
+  - name: Hand sewing kit
+    why: needles, thread and pins for hand stitching, hems and attaching buttons and closures
+    url: https://www.amazon.co.uk/s?k=hand+sewing+kit+needles+thread
+  - name: Dressmaker's tape measure
+    why: for taking the measurements every costume starts from
+    url: https://www.amazon.co.uk/s?k=dressmaker+tape+measure
+  related:
+  - learn-to-sew-your-own-clothes
+  - learn-pattern-cutting
+  - learn-millinery
+  - join-amateur-theatre
+- id: learn-macro-photography
+  title: Learn macro photography
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: days
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Macro photography shows you the hairs on a bee, the scales on a moth's wing and the structure inside a flower. A one-day workshop at a nature reserve or botanic garden teaches the lenses, lighting
+    and focusing that make it work.
+  start:
+  - Check what you have. Some workshops ask for a camera with a macro lens; others suggest close-up filters or extension tubes, and a few accept a phone.
+  - Book a short workshop at a nature reserve, wildlife sanctuary or botanic garden, or try a self-paced online course.
+  - Practice on flowers and insects in a garden or park, using a tripod or other firm support to keep the camera still.
+  links:
+  - label: 'Learning with Experts: Macro Photography online course with Heather Angel'
+    url: https://www.learningwithexperts.com/photography/courses/macro-photography
+    region: any
+    checked: '2026-12-05'
+  - label: 'Cambridge University Botanic Garden: Macro photography, Get closer to nature'
+    url: https://www.botanic.cam.ac.uk/learning/courses/macro-photography-get-closer-to-nature/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Mass Audubon: Macro Photography (Broadmoor)'
+    url: https://www.massaudubon.org/programs/broadmoor/102310-macro-photography
+    region: us
+    checked: '2026-12-05'
+  - label: 'Chicago Botanic Garden: macro photography class'
+    url: https://www.chicagobotanic.org/learning/adult-classes/photography/macro-photography-unseen-world
+    region: us
+    checked: '2026-12-05'
+  seo_title: Macro photography workshops and courses for beginners
+  description: Where to learn macro photography of insects, flowers and textures, what kit workshops ask for, and what courses cost in the UK and US.
+  detail:
+  - h: What a workshop teaches
+    p:
+    - The RSPB's Introduction to Macro Photography at Ham Wall covers where to find small subjects and how to photograph them in their habitat with minimal disturbance, and how to add light without a flash.
+      Targets include plants, invertebrates, frogs and toads. Mass Audubon's class covers aperture for depth of field, lighting, composition and manual focusing.
+    - Longer classes go further. Chicago Botanic Garden's five-session class covers extreme macro, focus stacking, creative lighting and post-processing, with studio work and field sessions on flowers,
+      water drops and insects. A West Dean course page suggests building a windbreak to hold flowers still in the wind.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Learning with Experts (online)
+        - Macro Photography with Heather Angel, four self-paced lessons, about 13.5 hours in all
+        - £125 (about $163)
+      - - Cambridge University Botanic Garden
+        - One-day course, 10am to 4pm, all abilities (2026 course)
+        - £85 (about $110)
+      - - RSPB Ham Wall nature reserve
+        - Introduction To Macro Photography, 8-hour field workshop from 6am (past listing)
+        - £100.50 (about $131) members, £120.50 (about $157) non-members
+      - - Mass Audubon, Broadmoor
+        - Macro Photography, 2.5-hour class, all skill levels (2026 class)
+        - $62 (about £48) members, $77 (about £59) nonmembers
+      - - Chicago Botanic Garden
+        - Five weekly three-hour sessions, studio and field (past listing)
+        - $375 or $469 (about £288 or £361)
+    after: Kit needs differ. Mass Audubon's class accepts a smartphone, while Cambridge University Botanic Garden says phone cameras are not suitable and asks ideally for a DSLR or mirrorless camera with
+      a macro lens.
+  faq:
+  - q: Can you do macro photography with a phone?
+    a: Some classes accept one. Mass Audubon's class says to bring your own camera or smartphone, but Cambridge University Botanic Garden's course says mobile phone cameras are not suitable.
+  - q: Do I need a macro lens to start?
+    a: Not always. The RSPB's Ham Wall workshop lists a macro lens, close-up filters or extension tubes as optional, and West Dean asks for a lens that focuses close up and can be focused manually.
+  - q: What is focus stacking in macro photography?
+    a: It combines several shots focused at different depths so more of a tiny subject is sharp. Chicago Botanic Garden's macro class teaches it, using software such as Helicon.
+  - q: How do you photograph insects without disturbing them?
+    a: The RSPB's macro workshop teaches how to photograph small creatures in their natural habitat with minimal disturbance, including adding light without a flash.
+  sources:
+  - label: Learning with Experts, Macro Photography Online Course with Heather Angel
+    url: https://www.learningwithexperts.com/photography/courses/macro-photography
+    checked: '2026-12-05'
+  - label: Cambridge University Botanic Garden, Macro photography, Get closer to nature
+    url: https://www.botanic.cam.ac.uk/learning/courses/macro-photography-get-closer-to-nature/
+    checked: '2026-12-05'
+  - label: RSPB, Introduction To Macro Photography
+    url: https://events.rspb.org.uk/events/39718
+    checked: '2026-12-05'
+  - label: Mass Audubon, Macro Photography
+    url: https://www.massaudubon.org/programs/broadmoor/102310-macro-photography
+    checked: '2026-12-05'
+  - label: Chicago Botanic Garden, Macro photography class
+    url: https://www.chicagobotanic.org/learning/adult-classes/photography/macro-photography-unseen-world
+    checked: '2026-12-05'
+  - label: West Dean College, Macro and close-up photography
+    url: https://www.westdean.ac.uk/short-courses/swe30054-macro-and-close-up-photography
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Ryan Dale
+    line: Had his photograph of a tiny flower bee on a corn marigold highly commended in the Royal Entomological Society's 2024 photography competition for amateur photographers.
+    title: See into the astonishing world of bugs with these award-winning photos
+    outlet: Countryfile
+    url: https://www.countryfile.com/news/res-photography-competition-2024
+    checked: '2026-12-05'
+  kit:
+  - name: Extension tubes
+    why: let an ordinary lens focus closer; the RSPB workshop lists them as an option to a macro lens
+    url: https://www.amazon.co.uk/s?k=macro+extension+tubes
+  - name: Tripod
+    why: keeps the camera still for close focusing; several workshops ask for one
+    url: https://www.amazon.co.uk/s?k=tripod+camera
+  - name: Close-up filter set
+    why: screw onto a lens to focus closer, a cheaper way to try macro
+    url: https://www.amazon.co.uk/s?k=close+up+filter+set+macro
+  related:
+  - take-a-photography-course
+  - learn-smartphone-photography
+  - learn-photo-editing
+  - run-a-moth-trap
+- id: learn-manuscript-illumination
+  title: Learn manuscript illumination
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Illumination is the medieval art of decorating a letter or page with real gold leaf and paint, and raised gilding over gesso gives the brightest shine of all. Short courses take beginners from a
+    small test piece to a finished gilded and painted letter.
+  start:
+  - Pick a short course that says it is open to beginners, such as City Lit's illumination and gilding course in London or a two-day class at the San Francisco Center for the Book.
+  - Check what you need to bring; City Lit asks for a size 0 or 1 pointed brush, 2H and HB pencils, a good eraser and an A4 folder.
+  - Look up a local calligraphy group through the CLAS map in the UK or a state guild list in the US, since groups run workshops with visiting tutors.
+  links:
+  - label: 'City Lit: Calligraphy: illumination and gilding (London)'
+    url: https://www.citylit.ac.uk/courses/calligraphy-illumination-and-gilding/ve273-2627
+    region: uk
+    checked: '2026-12-05'
+  - label: 'The King''s Foundation School of Traditional Arts: Manuscript Illumination: Raised Gilding (London)'
+    url: https://schooloftraditionalarts.org/?p=794
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Calligraphy and Lettering Arts Society: find an affiliated group'
+    url: https://www.clas.co.uk/affiliated-groups/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'San Francisco Center for the Book: Illumination: Gilding & Decorative Painting'
+    url: https://sfcb.coursestorm.com/course/illumination-gilding-decorative-painting?page=2
+    region: us
+    checked: '2026-12-05'
+  - label: 'John Neal Books: calligraphy guilds by state'
+    url: https://www.johnnealbooks.com/pages.php?pageid=15
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Manuscript illumination classes: learn gilding and lettering'
+  description: How to learn medieval-style manuscript illumination with gold leaf and paint, with beginners' courses in the UK and US and what each one costs.
+  detail:
+  - h: What you learn
+    p:
+    - Courses usually start with flat gilding, laying gold leaf on a size, then move to raised gilding, where the gold goes over a built-up layer of gesso and is burnished. City Lit's five-week course covers
+      tools and materials, historical styles, designing an illuminated letter, and painting in gouache or watercolor; it does not teach writing.
+    - The King's Foundation School of Traditional Arts runs a five-day raised gilding course with real gold leaf and a gesso recipe. Students make a small test piece, then a larger motif such as an ornate
+      initial, and finish by painting the background. The San Francisco Center for the Book class has students copy medieval samples to practice gilding, washes, highlights and outlines with modern materials.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London (UK)
+        - Five weekly three-hour sessions, beginners welcome; next listed start 23 February 2027
+        - £249 (about $320), with lower rates listed
+      - - The King's Foundation School of Traditional Arts, London (UK)
+        - 'Manuscript Illumination: Raised Gilding, five days, 5 to 9 July 2027, up to 14 people, all levels'
+        - £385 (about $500), with concessions on application
+      - - San Francisco Center for the Book (US)
+        - Two-day class, about 12 hours, no prerequisites (2026 class)
+        - $300 (about £230)
+      - - Society of Scribes, New York (US)
+        - 'One-day introductory workshop: six simple ways of applying gold leaf, plus gold powders and metallic paints (2024 workshop)'
+        - $90 (about £70), including a $15 materials fee
+    after: The 2026 San Francisco class was full with a waitlist. In both countries, local calligraphy groups and guilds also bring in visiting tutors for workshops, so they are worth joining for later
+      classes.
+  faq:
+  - q: What is manuscript illumination?
+    a: It is decorating a manuscript letter or page with gold leaf and paint. Raised gilding, where the gold is laid over gesso, gives the most shine.
+  - q: Can a beginner learn illumination?
+    a: Yes. City Lit's course is suitable for beginners, and the School of Traditional Arts says all levels of ability and experience are welcome on its raised gilding course.
+  - q: Do I need to know calligraphy before learning illumination?
+    a: Not for every course. City Lit's illumination and gilding course does not include writing at all; it concentrates on gilding and painting.
+  - q: Is real gold used in illumination?
+    a: Often, yes. The School of Traditional Arts course uses real gold leaf, and the Society of Scribes workshop tried six ways of applying gold leaf alongside gold powders and metallic paints.
+  sources:
+  - label: 'City Lit, Calligraphy: illumination and gilding'
+    url: https://www.citylit.ac.uk/courses/calligraphy-illumination-and-gilding/ve273-2627
+    checked: '2026-12-05'
+  - label: 'The King''s Foundation School of Traditional Arts, Manuscript Illumination: Raised Gilding'
+    url: https://schooloftraditionalarts.org/?p=794
+    checked: '2026-12-05'
+  - label: 'San Francisco Center for the Book, Illumination: Gilding & Decorative Painting'
+    url: https://sfcb.coursestorm.com/course/illumination-gilding-decorative-painting?page=2
+    checked: '2026-12-05'
+  - label: Society of Scribes, Gold, Gold, and More Gold with Barry Morentz
+    url: https://societyofscribes.squarespace.com/gold-gold-and-more-gold-with-barry-morentz
+    checked: '2026-12-05'
+  - label: Calligraphy and Lettering Arts Society, Affiliated Groups
+    url: https://www.clas.co.uk/affiliated-groups/
+    checked: '2026-12-05'
+  - label: John Neal Books, Guilds
+    url: https://www.johnnealbooks.com/pages.php?pageid=15
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Sophie Theodose, Saint Germain en Laye, France
+    line: Left about 15 years in the fashion industry to apprentice with an illumination artist in Normandy, and now paints on parchment with pigments and gold leaf and teaches one-day illumination courses
+      near Paris.
+    title: Sophie Theodose, Parchment artist in Saint Germain en Laye, France, presented by Homo Faber
+    outlet: Homo Faber
+    url: https://www.homofaber.com/en/artisans/sophie-theodose-manuscript-illumination-france
+    checked: '2026-12-05'
+  kit:
+  - name: Transfer gold leaf
+    why: gold on backing paper for practicing flat gilding
+    url: https://www.amazon.co.uk/s?k=transfer+gold+leaf
+  - name: Pointed sable brush size 0
+    why: City Lit asks for a size 0 or 1 pointed brush for fine painting
+    url: https://www.amazon.co.uk/s?k=sable+pointed+brush+size+0
+  - name: Agate burnisher
+    why: for polishing gold leaf once it is laid
+    url: https://www.amazon.co.uk/s?k=agate+burnisher+gilding
+  related:
+  - learn-calligraphy
+  - learn-gilding
+  - learn-icon-painting
+  - learn-egg-tempera-painting
+- id: learn-music-composition
+  title: Learn to compose music
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Composition courses teach you to write your own pieces for instruments and voices, from harmony and counterpoint to texture and form. On some courses your finished piece is played through in class,
+    so you hear what you wrote.
+  start:
+  - Check your theory first. City Lit asks for theory to at least Grade 6 standard, so if you are not there yet, start with a music theory course.
+  - Choose between in-person classes (City Lit or WM College in London) and online courses (Berklee Online, San Francisco Conservatory of Music).
+  - Get manuscript paper and a pencil, or notation software such as Sibelius or Dorico, and start writing short pieces for an instrument you know.
+  links:
+  - label: 'City Lit: Composition techniques (London)'
+    url: https://www.citylit.ac.uk/courses/composition-techniques
+    region: uk
+    checked: '2026-12-05'
+  - label: 'WM College: Composition, Theory and Practice (Mixed Level), Camden'
+    url: https://www.wmcollege.ac.uk/course-detail/composition-theory-and-practice-mixed-level/18633/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Berklee Online: Developing Your Creativity as a Composer'
+    url: https://online.berklee.edu/courses/developing-your-creativity-as-a-composer
+    region: us
+    checked: '2026-12-05'
+  - label: 'San Francisco Conservatory of Music: continuing education classes'
+    url: https://sfcm.edu/study/continuing-education/classes-ensembles
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Music composition classes for adults: where to start'
+  description: Where adults can learn to compose music for instruments and voice, what the courses cover, what theory you need, and what they cost in the UK and US.
+  detail:
+  - h: What a composition course covers
+    p:
+    - This is writing for instruments and voices, not songwriting or making tracks on a computer. City Lit's Composition techniques class analyzes techniques and studies scores, and in its spring and summer
+      term works toward a project of your own; the summer aim is a short piece for an advanced City Lit student to play informally at the college. Student work is played through and critiqued in class.
+    - At WM College you can compose in any style, from classical to jazz or minimal, and learn the harmony, counterpoint, form and orchestration that style needs, in a room with notation software or writing
+      by hand. Berklee Online's Developing Your Creativity as a Composer includes a string trio, extended techniques for piano, strings and voice, and a unit on writing for voice.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Composition techniques, 10 or 11 weekly two-hour daytime classes in person; entry by short test after an advice chat
+        - £279 (about $363), with lower rates listed
+      - - WM College, Camden, London
+        - Composition, Theory and Practice (Mixed Level), 10-week terms in person, up to three terms a year
+        - Fee not listed on the course page; ask the college
+      - - Berklee Online
+        - Developing Your Creativity as a Composer, 12 weeks online, intermediate-plus level
+        - $1,575 (about £1,210) for 3 credits
+      - - San Francisco Conservatory of Music
+        - Introduction to Music Composition, live online Wednesday evenings (fall 2026 course)
+        - $375 (about £290)
+    after: Berklee's course lists Tonal Writing and Analysis, Music Theory and Composition 1 and 2, Counterpoint and notation software courses as prerequisites, or equivalent knowledge and experience. Its
+      page says musicians with rudimentary notation experience can also take it.
+  faq:
+  - q: Do I need to know music theory to learn composition?
+    a: For most courses, yes. City Lit asks for theory to at least Grade 6 standard plus experience on an instrument or voice, and Berklee Online lists theory and notation courses as prerequisites, or equivalent
+      knowledge and experience.
+  - q: Can I learn music composition online?
+    a: Yes. Berklee Online runs a 12-week online composition course, and the San Francisco Conservatory of Music has run a live online Introduction to Music Composition in its continuing education program.
+  - q: What is the difference between composing and songwriting?
+    a: Composition courses like City Lit's focus on writing for instruments and voices using harmony, counterpoint, texture and form, with scores played through in class. Songwriting courses center on songs,
+      melody and lyrics.
+  - q: What software do composers use to write music?
+    a: Notation software such as Sibelius or Dorico. City Lit lets you present your project as a Sibelius file, and Berklee lists Sibelius and Dorico courses among its prerequisites.
+  sources:
+  - label: City Lit, Composition techniques
+    url: https://www.citylit.ac.uk/courses/composition-techniques
+    checked: '2026-12-05'
+  - label: City Lit, Composition techniques (course detail)
+    url: https://www.citylit.ac.uk/courses/composition-techniques/mg854c-2526
+    checked: '2026-12-05'
+  - label: WM College, Composition, Theory and Practice (Mixed Level)
+    url: https://www.wmcollege.ac.uk/course-detail/composition-theory-and-practice-mixed-level/18633/
+    checked: '2026-12-05'
+  - label: Berklee Online, Developing Your Creativity as a Composer
+    url: https://online.berklee.edu/courses/developing-your-creativity-as-a-composer
+    checked: '2026-12-05'
+  - label: Berklee Online, Music Theory and Composition 1
+    url: https://online.berklee.edu/courses/music-theory-and-composition-1
+    checked: '2026-12-05'
+  - label: San Francisco Conservatory of Music, Classes and ensembles
+    url: https://sfcm.edu/study/continuing-education/classes-ensembles
+    checked: '2026-12-05'
+  kit:
+  - name: Manuscript paper pad
+    why: for writing scores by hand; City Lit asks students to bring manuscript paper, a pencil and an eraser
+    url: https://www.amazon.co.uk/s?k=manuscript+paper+pad
+  - name: MIDI keyboard
+    why: for playing in and hearing your parts on a computer; Berklee recommends one for its foundation course
+    url: https://www.amazon.co.uk/s?k=midi+keyboard+49+key
+  related:
+  - learn-music-theory
+  - learn-songwriting
+  - learn-music-production
+  - learn-to-conduct
+- id: learn-watchmaking
+  title: Learn to service and repair a watch
+  category: think
+  kind: skill
+  effort: moderate
+  cost: high
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Taking a mechanical wristwatch apart, cleaning it, oiling it and getting it to tick in time again is close, exacting work with a loupe in your eye. You can start with a weekend or week-long bench
+    class, or study at home through a distance course that leads to a recognized qualification.
+  start:
+  - Download the British Horological Institute's free Introduction and Lesson 1 to see whether the theory suits you before you pay for anything.
+  - Book a hands-on beginners' class where the tools and a practice movement are provided, such as the NAWCC School of Horology's wristwatch servicing workshop or AWCI's Watch 100.
+  - Buy a watchmaker's loupe; the NAWCC workshop requires one, and glasses wearers need loupes made for use with glasses.
+  links:
+  - label: 'British Horological Institute: distance learning Technician Grade (watch and clock servicing)'
+    url: https://bhi.co.uk/training-education/dlctechfaq/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'British Horological Institute: build your own watch weekend at Upton Hall'
+    url: https://bhi.co.uk/buildmywatch/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'NAWCC School of Horology: Introduction to Wristwatch Servicing (Columbia, Pennsylvania)'
+    url: https://www.nawcc.org/event/introduction-to-wristwatch-servicing/
+    region: us
+    checked: '2026-12-05'
+  - label: 'AWCI: class calendar, including Watch 100: Introduction to Watchmaking (Harrison, Ohio)'
+    url: https://awci.com/events/list
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Watch repair courses for beginners: UK and US options'
+  description: How to learn to service a mechanical wristwatch, with beginners' bench classes and distance courses in the UK and US and what each costs.
+  detail:
+  - h: What it's really like
+    p:
+    - A beginners' service follows the same order every time. On the NAWCC School of Horology's 20-hour workshop, students take apart, clean, reassemble, oil and adjust a Seagull ST-36 hand-wound movement,
+      then check it on a timing machine. The class also covers bench practice, tool care and the names of the parts.
+    - If you would rather learn at home, the British Horological Institute's Technician Grade is 12 lessons of about 80 pages each, roughly 420 hours of guided study at your own pace. It covers both watch
+      and clock servicing and is designed to be accessible at all levels. You need a small bench area and basic hand tools, and the course is sold only to BHI members.
+    - This page is about wristwatches. For pendulum clocks, see learning clock repair.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - British Horological Institute (UK)
+        - 'Distance learning Technician Grade: 12 lessons, study from home, leads to an accredited Level 3 diploma exam'
+        - £725 (about $940), plus BHI associate membership at £160 (about $210) a year in the UK
+      - - British Horological Institute, Upton Hall, Nottinghamshire (UK)
+        - 'Weekend course: build a watch with a Swiss movement, tools provided'
+        - £975 (about $1,270), including one night's accommodation and breakfast
+      - - NAWCC School of Horology, Columbia, Pennsylvania (US)
+        - 20-hour beginners' workshop on wristwatch servicing, eight places, tools and materials provided
+        - $795 (about £610) for members, $920 (about £710) for nonmembers
+      - - AWCI, Harrison, Ohio (US)
+        - 'Watch 100: Introduction to Watchmaking, a five-day survey course for new watchmakers'
+        - $1,295 (about £1,000)
+    after: The NAWCC workshop listed for January 2027 was full when checked, and AWCI lists three runs of Watch 100 in 2027. Check the calendars for the next dates.
+  faq:
+  - q: Can I learn watch repair at home?
+    a: Yes. The British Horological Institute's Technician Grade is a distance course you can start at any time, with a practical exercise at the end of each lesson. You need a small bench area and basic
+      hand tools.
+  - q: Do I need experience to take a watchmaking course?
+    a: Not for the beginners' courses. The BHI says its Technician Grade needs no previous qualifications or experience; basic arithmetic and some mechanical aptitude help, and can be developed with practice.
+  - q: How much does a watch repair course cost?
+    a: As last listed, from $795 (about £610) for a 20-hour NAWCC workshop for members to $1,295 (about £1,000) for AWCI's five-day Watch 100. The BHI distance course is £725 (about $940) plus membership.
+  - q: What tools do I need to start watch repair?
+    a: A watchmaker's loupe first. On the NAWCC beginners' workshop all other tools are provided, though you may bring your own screwdrivers and tweezers.
+  sources:
+  - label: British Horological Institute, Technician Grade distance learning FAQ
+    url: https://bhi.co.uk/training-education/dlctechfaq/
+    checked: '2026-12-05'
+  - label: British Horological Institute, Build your own watch
+    url: https://bhi.co.uk/buildmywatch/
+    checked: '2026-12-05'
+  - label: NAWCC, Introduction to Wristwatch Servicing
+    url: https://www.nawcc.org/event/introduction-to-wristwatch-servicing/
+    checked: '2026-12-05'
+  - label: AWCI, Events list
+    url: https://awci.com/events/list
+    checked: '2026-12-05'
+  - label: AWCI, Course catalog
+    url: https://awci.com/educationcareers/awci-course-catalog/
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Andrew Sharpe, Stukenbrock, Germany
+    line: Taught himself watch repair for three years, then took a formal watchmaking course funded through his Army resettlement package and set up a business repairing and modifying watches for clients
+      around the world.
+    title: Time for a change as soldier turns watchmaker
+    outlet: GOV.UK
+    url: https://www.gov.uk/government/news/time-for-a-change-as-soldier-turns-watchmaker
+    checked: '2026-12-05'
+  kit:
+  - name: Watchmaker's loupe
+    why: magnifies the movement while you work; the NAWCC workshop requires one
+    url: https://www.amazon.co.uk/s?k=watchmaker+loupe
+  - name: Watchmaker's screwdriver set
+    why: fine flat-blade screwdrivers for movement and case screws
+    url: https://www.amazon.co.uk/s?k=watchmaker+screwdriver+set
+  - name: Watchmaker's tweezers
+    why: for picking up and placing small parts
+    url: https://www.amazon.co.uk/s?k=watchmaker+tweezers
+  related:
+  - learn-clock-repair
+  - learn-a-heritage-craft
+  - join-a-woodturning-club
+- id: throw-at-a-highland-games
+  title: Compete in Highland Games heavy events
+  category: move
+  kind: event
+  effort: demanding
+  cost: low
+  time: months
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  season: Summer
+  why: The heavy events are the throwing half of a Highland Games, from the caber and the stone to the hammer and the 28 lb (13 kg) weight for distance. Some games in Scotland and the US run novice or amateur
+    classes alongside the professionals, and several US games list masters classes by age.
+  start:
+  - 'In Scotland, register as an athlete with the Royal Scottish Highland Games Association (RSHGA): its member games require it, registration is yearly, and it reopens in spring 2027.'
+  - In the US, look for a games that lists amateur, novice or masters classes, such as San Diego or Grandfather Mountain, and contact its athletics committee.
+  - Find people to train with before your first games; the Virginia Scottish Games offers to help find someone in your area to train with.
+  links:
+  - label: 'Royal Scottish Highland Games Association: athlete registrations'
+    url: https://rshga.org/registrations/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Aberdeen Highland Games: heavies events (novice and open)'
+    url: https://www.aberdeencity.gov.uk/node/8101
+    region: uk
+    checked: '2026-12-05'
+  - label: 'San Diego Scottish Highland Games: athletics registrations'
+    url: https://sdhighlandgames.org/?p=108
+    region: us
+    checked: '2026-12-05'
+  - label: 'Grandfather Mountain Highland Games: Highland athletics (North Carolina)'
+    url: https://gmhg.org/?p=1977
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Highland Games heavy events: how to compete'
+  description: How to enter Highland Games heavy events like the caber, stone and hammer, with novice, amateur and masters classes at games in Scotland and the US.
+  safety: Aberdeen's rules say it is not acceptable to warm up near the Heavies area, and the Virginia Scottish Games says its field is too small for inexperienced athletes, so learn the throws with others
+    first.
+  detail:
+  - h: Who can enter
+    p:
+    - In Scotland, the RSHGA describes itself as the officially recognized UK governing body for Highland games, with more than 50 member events and around 500 athletes a year. All athletes must register
+      with it once a year before competing at member events, and fully registered athletes get free personal injury insurance. Registration for 2026 has closed and reopens in spring 2027.
+    - US games set their own entry rules. Grandfather Mountain links to the rules of North American Scottish Games Athletics (NASGA), lists amateur, professional, masters and elite women's divisions, and
+      says some divisions may be invitation only. At the Virginia Scottish Games, Mid-Atlantic Scottish Athletics administers and judges the heavy events, and the games say its field is too small for inexperienced
+      athletes.
+  - h: Classes for newer and older throwers
+    table:
+      head:
+      - Games
+      - Classes and events
+      - Entry (as last listed)
+      rows:
+      - - Aberdeen Highland Games, Scotland (2025)
+        - 'Novice: light hammer, light ball, 28 lb (13 kg) weight for distance, 56 lb (25 kg) weight over the bar, caber. Open: heavy hammer, 22 lb (10 kg) stone, caber championship and more'
+        - RSHGA registration required; pre-entry, or on the day at the judge's discretion. Novice prizes £35 (about $46) for first; caber championship £150 (about $195)
+      - - San Diego Scottish Highland Games, California (June 2026)
+        - Novice men, men's A, B and C, lightweight classes, women's A, B and C, men's masters 40–49 to 70+, women's masters 40+
+        - Registration through the games' athletics page; fee not listed
+      - - Grandfather Mountain Highland Games, North Carolina (July 2027)
+        - Amateur, professional, masters and elite women's divisions; some may be invitation only
+        - 2027 details to be posted when registration opens; contact the Athletics Committee
+      - - Virginia Scottish Games (2025)
+        - Lightweight, professional, amateur men and women, masters men and women 40+
+        - Registration opens 30 days before the competition; not for inexperienced athletes
+    after: Dress rules vary. Aberdeen's competitor rules say you must wear a kilt with a plain or sponsor's vest or T-shirt, and the lead judge can disqualify unsuitable costume or footwear.
+  faq:
+  - q: Can anyone compete in the Highland Games?
+    a: Many games have classes for newer throwers, such as the novice events at Aberdeen and novice men's class at San Diego. In Scotland you must first register with the RSHGA, and some US divisions are
+      invitation only.
+  - q: What are the heavy events in the Highland Games?
+    a: They include the caber toss, stone put, hammer throw and weight throws for distance and height. Grandfather Mountain's 2026 women's event also included the sheaf toss.
+  - q: Do you have to wear a kilt to compete in the Highland Games?
+    a: At Aberdeen, yes; its rules say competitors must wear a kilt. Check each games' own rules.
+  - q: Are there masters classes in Highland Games?
+    a: At several US games, yes. San Diego lists men's masters classes from 40–49 to 70+ and a women's masters 40+ class.
+  sources:
+  - label: Royal Scottish Highland Games Association, Registrations
+    url: https://rshga.org/registrations/
+    checked: '2026-12-05'
+  - label: Royal Scottish Highland Games Association, About
+    url: https://rshga.org/about/
+    checked: '2026-12-05'
+  - label: Aberdeen City Council, Aberdeen Highland Games - Heavies Event
+    url: https://www.aberdeencity.gov.uk/node/8101
+    checked: '2026-12-05'
+  - label: Aberdeen City Council, Aberdeen Highland Games - Competition FAQs
+    url: https://www.aberdeencity.gov.uk/node/9542
+    checked: '2026-12-05'
+  - label: San Diego Scottish Highland Games, Athletics Registrations
+    url: https://sdhighlandgames.org/?p=108
+    checked: '2026-12-05'
+  - label: Grandfather Mountain Highland Games, Highland Athletics
+    url: https://gmhg.org/?p=1977
+    checked: '2026-12-05'
+  - label: Virginia Scottish Games, Athletics
+    url: https://www.vascottishgames.org/competitions-2/athletics/
+    checked: '2026-12-05'
+  - label: Grandfather Mountain, Dee McGillivray named overall winner in women's heavy athletics
+    url: https://grandfather.com/?p=102294
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Dee McGillivray, Albuquerque, New Mexico
+    line: Took up Highland Games athletics at her coach's suggestion, placed third in the amateur division at her first competition after three practices, and won the women's overall title at the 2026 Grandfather
+      Mountain Highland Games.
+    title: Dee McGillivray named overall winner in women's heavy athletics
+    outlet: Grandfather Mountain
+    url: https://grandfather.com/?p=102294
+    checked: '2026-12-05'
+  kit:
+  - name: Throwing kilt
+    why: Aberdeen's rules say competitors must wear a kilt
+    url: https://www.amazon.co.uk/s?k=highland+games+athletic+kilt
+  - name: Weightlifting belt
+    why: for heavy lifts in strength training
+    url: https://www.amazon.co.uk/s?k=weightlifting+belt
+  - name: Kettlebell
+    why: for strength training at home
+    url: https://www.amazon.co.uk/s?k=kettlebell+16kg
+  related:
+  - learn-highland-dancing
+  - try-olympic-weightlifting
+  - join-masters-athletics
+  - try-axe-throwing
+- id: try-aussie-rules-football
+  title: Play Australian rules football
+  category: move
+  kind: skill
+  effort: demanding
+  cost: low
+  time: months
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Australian rules football has men's and women's leagues in London, clubs elsewhere in Britain, and 52 men's and 27 women's clubs listed across the US. Clubs take beginners, and there are non-contact
+    versions where a one-handed touch replaces the tackle.
+  start:
+  - 'UK: look at the AFL London clubs list, or search for a club in your region, and email to ask when new players can come to training.'
+  - 'US: find your nearest club on the United States Australian Football League (USAFL) clubs page; it lists men''s and women''s clubs and a non-contact Rec version.'
+  - Bring football boots without metal studs and a mouthguard, and ask what the membership fee covers.
+  links:
+  - label: 'AFL London: about the league and its clubs'
+    url: https://www.afllondon.com/about
+    region: uk
+    checked: '2026-12-05'
+  - label: 'London Giants: FAQs for new players'
+    url: https://www.londongiants.com/faqs
+    region: uk
+    checked: '2026-12-05'
+  - label: 'USAFL: clubs across the US'
+    url: https://aussierulesusa.com/clubs
+    region: us
+    checked: '2026-12-05'
+  seo_title: Australian rules football clubs in the UK and US
+  description: How to start playing Aussie rules in the UK or US, from London league clubs to USAFL teams, with non-contact options, kit and what to expect.
+  safety: Full Aussie rules is a contact sport with tackling; one London club coaches new players in tackling and being tackled before they play and asks for a mouthguard.
+  detail:
+  - h: What it's really like
+    p:
+    - AFL London calls itself the premier Australian rules league outside Australia. It has eight clubs across five levels of competition, with three men's leagues (Premiership, Conference and Social) and
+      two women's (Premiership and Conference).
+    - One of its clubs, the London Giants, says it welcomes everyone "from newbie to seasoned pro." Its season runs from mid-April to early August, with training on Tuesdays and Thursdays and about ten
+      games on Saturdays.
+    - 'There are non-contact versions. The AFL''s own Nines handbook describes AFL 9s as tackle free: a one-handed touch replaces the tackle, games are nine-a-side over two 20-minute halves, and mixed sides
+      must have at least three women on the field. In the US, the USAFL''s Rec version is non-contact and open to all skill levels.'
+  - h: Ways in
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - AFL London clubs, UK
+        - Eight clubs; men's Premiership, Conference and Social leagues, women's Premiership and Conference
+        - Set by each club
+      - - London Giants, UK
+        - Men's and women's teams; season mid-April to early August, about ten Saturday games
+        - Membership fee on request; it covers kit, league entry, insurance and pitch hire
+      - - USAFL clubs, US
+        - 52 men's and 27 women's clubs listed, plus non-contact Rec; "no experience necessary"
+        - Fees not listed; ask the club
+      - - USAFL Nationals, US
+        - Club championship, 2026 edition held October 16 to 18 in Bradenton-Sarasota, Florida, after summer regional tournaments
+        - Registration details not listed; players join through local USAFL clubs
+    after: If there is no USAFL club near you, the USAFL suggests you start your own.
+  faq:
+  - q: Can you play Aussie rules in the UK?
+    a: Yes. AFL London runs men's and women's leagues with eight clubs, and there are clubs elsewhere in Britain.
+  - q: Is there a non-contact version of Australian rules football?
+    a: Yes. AFL 9s replaces the tackle with a one-handed touch, and the USAFL runs a non-contact Rec version open to all skill levels.
+  - q: Do I need experience to join an Aussie rules club?
+    a: No. The USAFL says no experience is necessary, and the London Giants say they will teach you everything you need to know.
+  - q: What do you wear to play Aussie rules?
+    a: The London Giants supply socks with membership and ask players to bring football boots without metal studs and a mouthguard.
+  sources:
+  - label: AFL London, About AFL London
+    url: https://www.afllondon.com/about
+    checked: '2026-12-05'
+  - label: London Giants, FAQs
+    url: https://www.londongiants.com/faqs
+    checked: '2026-12-05'
+  - label: AFL, AFL Nines Handbook
+    url: https://www.play.afl:443/sites/default/files/2023-10/AFL-Nines-Handbook.pdf
+    checked: '2026-12-05'
+  - label: USAFL, Clubs
+    url: https://aussierulesusa.com/clubs
+    checked: '2026-12-05'
+  - label: USAFL, USAFL Announces 2026 Tournament Schedule
+    url: https://aussierulesusa.com/?p=44838
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Jo Strong, Sheffield
+    line: Took up Aussie rules at the start of the year, playing for Nottingham Scorpions and North London, and within nine months was picked for the England women's team at the nine-a-side Euro Cup in
+      Bordeaux.
+    title: Sheffield Aussie Rules footballer Jo Strong goes from beginner to England team in nine months
+    outlet: Sheffield Star
+    url: https://www.thestar.co.uk/news/sheffield-aussie-rules-footballer-jo-strong-goes-from-beginner-to-england-team-in-nine-months-443347
+    checked: '2026-12-05'
+  kit:
+  - name: Australian rules football
+    why: an oval Aussie rules ball for kicking and handball practice
+    url: https://www.amazon.co.uk/s?k=australian+rules+football+ball
+  - name: Sports mouthguard
+    why: the London Giants ask players to bring one
+    url: https://www.amazon.co.uk/s?k=sports+mouthguard
+  - name: Moulded stud football boots
+    why: the London Giants ask for boots without metal studs
+    url: https://www.amazon.co.uk/s?k=moulded+stud+football+boots
+  related:
+  - try-gaelic-football
+  - play-touch-rugby
+  - play-ultimate-frisbee
+  - play-walking-rugby
+- id: try-flag-football
+  title: Play flag football
+  category: move
+  kind: skill
+  effort: moderate
+  cost: low
+  time: weeks
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Flag football is American football without the tackles. You stop the ball carrier by pulling a flag off their hip, and it is due to appear at the Los Angeles Olympic Games in 2028.
+  start:
+  - 'UK: use the British American Football Association (BAFA) Club Finder to find clubs near you, and ask which ones run non-contact flag teams.'
+  - 'US: look up your city or county parks and recreation department; some, such as Colorado Springs and Boise, run adult flag leagues by the season.'
+  - Get a few friends together or ask to join a team that is short of players, and buy a mouthguard before your first game.
+  links:
+  - label: 'BAFA: Club Finder (Great Britain)'
+    url: https://bafa.org.uk/clubs
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Colorado Springs Parks: adult flag football leagues'
+    url: https://coloradosprings.gov/adultfootball
+    region: us
+    checked: '2026-12-05'
+  - label: 'NFL FLAG: adult tournaments'
+    url: https://nflflag.com/events/adult-regional
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Adult flag football leagues: how to start playing'
+  description: How adult flag football works, how to find a club in the UK or a city league in the US, what team entry costs, and what kit you need to play.
+  detail:
+  - h: What it's really like
+    p:
+    - 'UK Sport describes flag football as "a high-octane, non-contact version of American football": tackles are made by pulling off flags that every player wears on their hips. The offense gets four attempts
+      (downs) to reach a set point on the field, and the defense tries to stop them.'
+    - BAFA, the governing body in Great Britain, says its 150-plus clubs run teams across both contact and non-contact disciplines, so check which kind a club offers. Its adult competition, the National
+      Flag Football League, is mixed, and its 2026 finals were scheduled for Coventry in September 2026. BAFA's 2026 flag rules strongly recommend a mouthguard in adult competition.
+  - h: Ways in
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - BAFA clubs, Great Britain
+        - Club teams; the adult National Flag Football League is mixed, with National, Premiership and Division One tiers
+        - Clubs are funded by member subscriptions; ask the club
+      - - City of Colorado Springs, US
+        - 8-on-8, 5-on-5 and 4-on-4 leagues, all men or coed (at least two women on the field); 18 and over
+        - '2025 seasons: $340 (about £262) per team for 8-on-8, $300 (about £231) for 5-on-5 or 4-on-4, plus officiating fees paid in cash'
+      - - City of Boise, US
+        - Men's 8-on-8 league, eight regular-season games then a knockout tournament; 16 and over
+        - $835 (about £642) per team, plus $20 non-resident fee
+      - - USA Football adult tournaments, US
+        - Men's and women's divisions under the international (IFAF) 5v5 flag rules
+        - Entry fees not listed (2023 series)
+    after: NFL FLAG also runs adult tournaments with divisions for men and women; check its events page for the current year's dates.
+  faq:
+  - q: Is flag football non-contact?
+    a: Yes. Instead of tackling, defenders stop the play by pulling a flag off the ball carrier's hip.
+  - q: How many players are on a flag football team?
+    a: It depends on the league. USA Football's adult tournaments used the international (IFAF) 5v5 rules, and the City of Colorado Springs runs 8-on-8, 5-on-5 and 4-on-4 adult leagues.
+  - q: How do I find an adult flag football league near me?
+    a: In Great Britain, use the BAFA Club Finder and ask clubs about their flag teams. In the US, check your city parks and recreation department, some of which run seasonal adult leagues.
+  - q: Do you need a mouthguard for flag football?
+    a: BAFA's 2026 flag rules strongly recommend one for adult competition and make it mandatory for other competition.
+  sources:
+  - label: BAFA, Football Clubs
+    url: https://bafa.org.uk/clubs
+    checked: '2026-12-05'
+  - label: UK Sport, Flag football
+    url: https://www.uksport.gov.uk/sports/olympic/flag-football
+    checked: '2026-12-05'
+  - label: AoC Sport, Flag football
+    url: https://www.aoc.co.uk/sport/get-involved/aoc-sport-introducing/flag-football
+    checked: '2026-12-05'
+  - label: Inside Britball, BAFA Confirms 2026 National Leagues Structures, Schedules and Finals Details
+    url: https://www.insidebritball.co.uk/post/bafa-confirms-2026-etails
+    checked: '2026-12-05'
+  - label: BAFRA, BAFA flag football rules 2026
+    url: https://rules.bafra.info/flag/2026/BAFA flag rules 2026.htm
+    checked: '2026-12-05'
+  - label: NFL, How to get involved in NFL Flag UK
+    url: https://www.nfl.com/news/how-to-get-involved-in-nfl-uk-flag
+    checked: '2026-12-05'
+  - label: City of Colorado Springs, Adult football
+    url: https://coloradosprings.gov/adultfootball
+    checked: '2026-12-05'
+  - label: City of Boise, Adult flag football league
+    url: https://cityofboise.org/departments/parks-and-recreation/adult-flag-football/adult-flag-football-league/
+    checked: '2026-12-05'
+  - label: USA Football, USA Football Announces Adult Elite Championship Tournament Series
+    url: https://usafootball.com/media-center/usa-football-announces-adult-elite-championship-tournament-series
+    checked: '2026-12-05'
+  - label: NFL FLAG, Adult tournaments
+    url: https://nflflag.com/events/adult-regional
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Chloe Southard, Liverpool
+    line: Joined the Liverpool Raptors mixed American football team after signing up at a university welcome fair, and later played a flag football exhibition game with the Great Britain flag team at Tottenham
+      Hotspur Stadium.
+    title: 'Team Sport Liverpool Blog: American Football'
+    outlet: University of Liverpool News
+    url: https://news.liverpool.ac.uk/?p=108494
+    checked: '2026-12-05'
+  kit:
+  - name: Flag football belt set
+    why: belts and flags for practice games with friends
+    url: https://www.amazon.co.uk/s?k=flag+football+belt+set
+  - name: Sports mouthguard
+    why: recommended for adult flag games under BAFA rules
+    url: https://www.amazon.co.uk/s?k=sports+mouthguard
+  - name: American football
+    why: for throwing and catching practice
+    url: https://www.amazon.co.uk/s?k=american+football+ball
+  related:
+  - play-touch-rugby
+  - play-ultimate-frisbee
+  - try-gaelic-football
+  - walking-football
+- id: try-laser-run
+  title: Enter a Laser Run
+  category: move
+  kind: event
+  effort: moderate
+  cost: low
+  time: afternoon
+  setting: outdoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Laser Run is the running and shooting part of modern pentathlon, done with a laser pistol. You run a loop, then must register five hits on a target or wait out 50 seconds before you can run again,
+    so holding steady while out of breath is the whole game.
+  start:
+  - Read Pentathlon GB's or USA Pentathlon's Laser Run page so you know your age group's distances and shooting rules.
+  - 'Find a club or event: Pentathlon GB lists clubs and hubs and posts events on its Sport80 calendar; USA Pentathlon has a Find a Club link and an events calendar.'
+  - 'Sort your membership: in the UK a day or individual Pentathlon GB membership, in the US an Adult Athlete membership for sanctioned events.'
+  links:
+  - label: 'Pentathlon GB: What is Laser Run'
+    url: https://pentathlongb.org/policies/what-is-laser-run-and-how-to-run-a-laser-run-3
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Pentathlon GB: schools, clubs and hubs'
+    url: https://www.pentathlongb.org/schools/
+    region: uk
+    checked: '2026-12-05'
+  - label: 'USA Pentathlon: Laser Run'
+    url: https://www.usapentathlon.org/laserrun
+    region: us
+    checked: '2026-12-05'
+  seo_title: What is Laser Run? How to enter your first event
+  description: How a Laser Run works, with distances, shoots and targets by age group, plus how to find a club or event and join Pentathlon GB or USA Pentathlon.
+  detail:
+  - h: How it works
+    p:
+    - 'Pentathlon GB describes Laser Run as alternating running and shooting with a laser pistol, with places decided by time. Each shoot ends when you register five hits (each hit shows as a green light)
+      or after 50 seconds, whichever comes first. USA Pentathlon describes the same rule: five hits within 50 seconds or you time out.'
+    - Distances depend on age group, from Under 9 to Masters 70+. The Senior group (22 to 39) runs five loops of about 660 yards (600 m), about 1.9 miles (3 km) in all, with four shoots at 33 feet (10 m).
+      Masters 40+ and 50+ run three loops, about 1.1 miles (1.8 km), with three shoots at 33 feet (10 m). Masters 60+ and 70+ run two loops, about 0.75 miles (1.2 km), with two shoots at 16 feet (5 m).
+      Relays for pairs have their own distances, mostly shorter for each athlete.
+    - Pentathlon GB says a Laser Run is open to anyone who wants to take part, with a valid membership or a day membership for the event date.
+  - h: Ways in
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Pentathlon GB events, UK
+        - Individual or relay; events listed on the Sport80 calendar
+        - Day or individual membership plus entry fee; amounts not listed on the pages we checked
+      - - UIPM Global Laser Run City Tour, Liverpool, UK
+        - '2026 event at Pier Head: members'' competition, individual or relay, on September 20; schools and youth day on September 21'
+        - Not listed
+      - - USA Pentathlon sanctioned events, US
+        - 'Example: 2026 Colorado Regional, Masters 50+ ran 3 x 660 yards (600 m) with 3 shoots at 33 feet (10 m)'
+        - Adult Athlete membership $75 (about £58), which includes liability insurance at sanctioned events; entry fee from the organizer
+    after: USA Pentathlon asks for athletic shoes and athletic clothing. Its 2026 Colorado Regional (May 9, 2026) also required annual membership, SafeSport training and a background check for athletes
+      over 18.
+  faq:
+  - q: How does a laser run work?
+    a: You run a loop, then shoot a laser pistol until you register five hits or 50 seconds pass, and repeat. The fastest total time wins.
+  - q: How far is a laser run?
+    a: It depends on age group. Under Pentathlon GB's format, the Senior group (22 to 39) runs five loops of 600 m, about 1.9 miles (3 km), and Masters 40+ and 50+ run three, about 1.1 miles (1.8 km).
+  - q: How far away is the target in laser run?
+    a: 33 feet (10 m) for most adult groups, and 16 feet (5 m) for younger children and Masters 60+ and 70+.
+  - q: Do I need to be a member to enter a laser run?
+    a: Usually. Pentathlon GB requires a valid membership or day membership, and USA Pentathlon's Adult Athlete membership gives access to sanctioned events.
+  sources:
+  - label: Pentathlon GB, What is Laser Run and how to run a Laser Run
+    url: https://pentathlongb.org/policies/what-is-laser-run-and-how-to-run-a-laser-run-3
+    checked: '2026-12-05'
+  - label: Pentathlon GB, Laser Run format description
+    url: https://pentathlongb.org/events/event-toolkit/laser-run-format-description
+    checked: '2026-12-05'
+  - label: Pentathlon GB, Our Events
+    url: https://www.pentathlongb.org/events
+    checked: '2026-12-05'
+  - label: Pentathlon GB, Schools, clubs and hubs
+    url: https://www.pentathlongb.org/schools/
+    checked: '2026-12-05'
+  - label: Pentathlon GB, FAQs
+    url: https://www.pentathlongb.org/faqs/
+    checked: '2026-12-05'
+  - label: Pentathlon GB, Membership Terms and Conditions
+    url: https://www.pentathlongb.org/membership-terms-and-conditions/
+    checked: '2026-12-05'
+  - label: Pentathlon GB, UIPM Global Laser Run City Tour Coming to Liverpool in September 2026
+    url: https://www.pentathlongb.org/uipm-global-laser-run-city-tour-liverpool-2026/
+    checked: '2026-12-05'
+  - label: USA Pentathlon, Laser Run
+    url: https://www.usapentathlon.org/laserrun
+    checked: '2026-12-05'
+  - label: USA Pentathlon, Membership
+    url: https://usapentathlon.org/membership
+    checked: '2026-12-05'
+  - label: USA Pentathlon, 2026 USAPM Colorado Regional
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt3fcbad9a27e197ef/69ca88c2414860518cec7acb/2026_Colorado_Regional.Final_1.pdf
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Tom Ellis, Great Britain
+    line: Won three gold medals in the para PMP4 category, in Biathle, Triathle and Laser Run, at the 2025 world championships in Mossel Bay, South Africa.
+    title: Six British World Champions Crowned in South Africa
+    outlet: Pentathlon GB
+    url: https://www.pentathlongb.org/six-british-world-champions-crowned-in-south-africa/
+    checked: '2026-12-05'
+  kit:
+  - name: Running shoes
+    why: USA Pentathlon asks for athletic shoes for the run
+    url: https://www.amazon.co.uk/s?k=running+shoes
+  - name: Laser shooting training target
+    why: for practicing your aim and trigger control at home
+    url: https://www.amazon.co.uk/s?k=laser+shooting+training+target
+  related:
+  - try-target-shooting
+  - do-a-duathlon
+  - try-aquathlon
+  - parkrun
+- id: try-olympic-weightlifting
+  title: Learn Olympic weightlifting
+  category: move
+  kind: skill
+  effort: demanding
+  cost: low
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Olympic weightlifting is the sport of two lifts, the snatch and the clean and jerk, where the bar goes from the floor to overhead in one or two fast movements. It is as much about timing and technique
+    as strength, and masters age groups start at 35. British Weight Lifting's masters championships run from 35 up, and USA Weightlifting has a Master Athlete membership for 35 and over.
+  start:
+  - Use the British Weight Lifting club finder or the USA Weightlifting club finder to find a club that coaches the snatch and clean and jerk.
+  - Book an introduction first, such as British Weight Lifting's half-day workshop or a club beginners' course, and learn the lifts from a coach.
+  - Once you can do both lifts, join your national body and look for a local meet; in the US your total from a local meet can qualify you for national events.
+  links:
+  - label: 'British Weight Lifting: find a club'
+    url: https://britishweightlifting.org/find-a-club
+    region: uk
+    checked: '2026-12-05'
+  - label: 'British Weight Lifting: find a weightlifting coach'
+    url: https://britishweightlifting.org/start-lifting/find-a-weightlifting-coach-or-to
+    region: uk
+    checked: '2026-12-05'
+  - label: 'USA Weightlifting: Weightlifting 101 (club finder, coach directory, how to compete)'
+    url: https://usaweightlifting.org/weightlifting-101
+    region: us
+    checked: '2026-12-05'
+  - label: 'USA Weightlifting: membership'
+    url: https://www.usaweightlifting.org/membership
+    region: us
+    checked: '2026-12-05'
+  seo_title: 'Olympic weightlifting for beginners: how to start'
+  description: How to start Olympic weightlifting, the snatch and clean and jerk, with a UK or US club or beginners' course, what it costs and how masters events work.
+  safety: Learn the snatch and clean and jerk with a coach, on a club beginners' course or British Weight Lifting's workshop, before lifting on your own.
+  detail:
+  - h: What it's really like
+    p:
+    - This is not general gym lifting. The sport has two lifts, the snatch and the clean and jerk, and beginners' courses focus on technique, drills and teaching exercises. British Weight Lifting's Introduction
+      to Olympic Weightlifting workshop, for example, is a four-hour practical session on the snatch, the clean and the jerk, with about three hours of e-learning beforehand on safety, warm-ups, mobility
+      and a six-week program.
+    - Competitions are open to masters. British Weight Lifting's 2026 British Masters Championships listed age groups from 35 up, with a minimum opening attempt of 21 kg (46 lb) for women and 26 kg (57
+      lb) for men, and all athletes had to be British Weight Lifting members. Its 2025 England Masters Championships (December 2025) was open entry, subject to a quota of 50 men and 50 women and a minimum
+      qualifying total. USA Weightlifting has a Master Athlete membership for ages 35 and up, and says you can qualify for national events with your total from a local meet.
+  - h: Ways in
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - British Weight Lifting, UK
+        - 'Introduction to Olympic Weightlifting workshop: half day, for anyone over 14 with some general experience of weight training'
+        - £100 (about $130)
+      - - British Weight Lifting, UK
+        - Introduction to Weightlifting online course, self-paced, no entry requirements
+        - £10 (about $13) on an introductory offer, usually £12
+      - - Aberdeen Sports Village, Scotland
+        - Past two-session course, 90 minutes each, for all fitness levels
+        - £35 (about $46) for members and non-members
+      - - University of Wisconsin–Madison Recreation & Wellbeing, US
+        - Eight-week Introduction to Olympic Weightlifting with a USA Weightlifting certified coach (prices listed for students and affiliate members)
+        - $150 (about £115) students, $250 (about £192) affiliate members
+      - - USA Weightlifting, US
+        - Master Athlete membership (35+); joining is step one of competing
+        - $79 (about £61) a year, or $19.99 then $9.99 a month
+    after: British Weight Lifting's club finder lists affiliated clubs, which it calls the places to go for the best support and coaching, and partner gyms that provide facilities. Its workshop awards no
+      certificate; it is a start, not a coaching qualification.
+  faq:
+  - q: Can you start Olympic weightlifting as an adult beginner?
+    a: Yes. British Weight Lifting's online introductory course is aimed at beginners and has no entry requirements, and Wisconsin's eight-week course is designed for the novice or intermediate lifter.
+  - q: Do you have to be a member to compete in weightlifting?
+    a: For national events, yes. All athletes at British Weight Lifting's 2026 British Masters Championships had to be members, and USA Weightlifting's first step to competing is to become a member.
+  - q: How old do you have to be for masters weightlifting?
+    a: Masters age groups start at 35. British Weight Lifting's 2026 British Masters Championships ran from M35 and W35 upward, and USA Weightlifting's Master Athlete membership is for ages 35 and up.
+  - q: How do I enter my first weightlifting competition in the US?
+    a: USA Weightlifting's four steps are to become a member, search for a local event, register through Sport80 or the event link, and compete.
+  sources:
+  - label: British Weight Lifting, Find a club
+    url: https://britishweightlifting.org/find-a-club
+    checked: '2026-12-05'
+  - label: British Weight Lifting, Find a weightlifting coach or technical official
+    url: https://britishweightlifting.org/start-lifting/find-a-weightlifting-coach-or-to
+    checked: '2026-12-05'
+  - label: British Weight Lifting, An Introduction to Olympic Weightlifting Workshop
+    url: https://shop.britishweightlifting.org/w/courses/190-an-introduction-to-olympic-weightlifting-workshop
+    checked: '2026-12-05'
+  - label: British Weight Lifting, Find Your Strong with our NEW Introduction to Weightlifting Online Course
+    url: https://britishweightlifting.org/article/find-your-strong-with-our-new-introduction-to-weightlifting-online-course
+    checked: '2026-12-05'
+  - label: British Weight Lifting, 2026 British Masters Championships qualification system
+    url: https://britishweightlifting.org/resources/2026-british-masters-championships-qualification-system-030226160808.pdf
+    checked: '2026-12-05'
+  - label: British Weight Lifting, England Masters Championships
+    url: https://britishweightlifting.org/competitions/england-masters-championships
+    checked: '2026-12-05'
+  - label: Aberdeen Sports Village, Olympic weightlifting course
+    url: https://www.aberdeensportsvillage.com/olympic-weightlifting-course
+    checked: '2026-12-05'
+  - label: USA Weightlifting, Weightlifting 101
+    url: https://usaweightlifting.org/weightlifting-101
+    checked: '2026-12-05'
+  - label: USA Weightlifting, Membership
+    url: https://www.usaweightlifting.org/membership
+    checked: '2026-12-05'
+  - label: USA Weightlifting, How to compete
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt15cf5dea2f0c18d0/677da583704a102e43413279/USAW_HowtoCompete.pdf
+    checked: '2026-12-05'
+  - label: University of Wisconsin–Madison Recreation & Wellbeing, Olympic Weightlifting
+    url: https://recwell.wisc.edu/olympicweightlifting/
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Trish Tenn, Hatherley, Cheltenham
+    line: Returned to weightlifting after a long break from the sport, became a three-time World Masters champion and held the masters world records for the snatch and total in the under-55 kg category.
+    title: Trish Tenn is chasing a clean sweep of world records
+    outlet: The Local Answer
+    url: https://thelocalanswer.co.uk/news/sport/weightlifting/trish-tenn-is-chasing-a-clean-sweep-of-world-records.aspx?area=all
+    checked: '2026-12-05'
+  kit:
+  - name: Weightlifting shoes
+    why: a raised, solid heel for squatting under the bar in the snatch and clean
+    url: https://www.amazon.co.uk/s?k=weightlifting+shoes
+  - name: Weightlifting wrist wraps
+    why: support for the wrists when the bar is overhead or racked on the shoulders
+    url: https://www.amazon.co.uk/s?k=weightlifting+wrist+wraps
+  - name: Chalk
+    why: a drier grip on the bar
+    url: https://www.amazon.co.uk/s?k=gym+chalk+block
+  related:
+  - learn-to-lift-weights
+  - learn-kettlebells
+  - join-masters-athletics
+  - enter-senior-games
+- id: volunteer-as-a-guide-runner
+  title: Become a guide runner for a blind or partially sighted runner
+  category: connect
+  kind: habit
+  effort: moderate
+  cost: low
+  time: weeks
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: A guide runner runs with a blind or partially sighted runner so they can train and race, and Achilles International tells its guides that the athlete's safety is the number one priority. In England
+    the training is a two-hour workshop, and in the US Achilles International's sign-up is free, with a $15 background check fee that it says is optional for you to cover.
+  start:
+  - In England, book England Athletics' Sight Loss Awareness and Guide Running workshop through the Athletics Hub.
+  - Finish the licence steps (DBS check, safeguarding and first aid training) so you can be listed on the Find a Guide database.
+  - In the US, create a free Achilles International account on Rosterfy, complete the background check, watch the guide training video and sign up for a chapter workout.
+  links:
+  - label: 'England Athletics: become a guide runner'
+    url: https://www.englandathletics.org/take-part/programmes/findaguide/become-a-guide-runner
+    region: uk
+    checked: '2026-12-05'
+  - label: 'British Blind Sport: Find a Guide'
+    url: https://britishblindsport.org.uk/findaguide
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Achilles International: how to volunteer'
+    url: https://achillesinternational.org/volunteer
+    region: us
+    checked: '2026-12-05'
+  - label: 'Achilles International: United in Stride'
+    url: https://www.achillesinternational.org/uis
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to become a guide runner for blind runners
+  description: How to train as a guide runner for a blind or partially sighted runner in the UK or US, what the course covers, what it costs and how you are matched.
+  detail:
+  - h: What the training covers
+    p:
+    - England Athletics' Sight Loss Awareness and Guide Running workshop lasts two hours and is open to anyone 18 or over. It covers types of visual impairment, suitable language and behavior, guiding techniques
+      and safety, and hands-on guide running practice. To be licensed you also need a DBS (criminal record) check and Tier 1 safeguarding and first aid training. The licence gives you England Athletics
+      insurance while guiding and lets you be listed on Find a Guide.
+    - Achilles International's guide training starts from a short list of principles. Your athlete's safety is the number one priority, you and your athlete are equal partners, and the best way to learn
+      how someone likes to be guided is to ask them.
+  - h: Ways in
+    table:
+      head:
+      - Provider
+      - Training
+      - Cost (as last listed)
+      - How you are matched
+      rows:
+      - - England Athletics and British Blind Sport, England
+        - Two-hour workshop, then DBS check and online safeguarding and first aid training
+        - £20 (about $26) for England Athletics-affiliated people, £30 (about $39) otherwise, covering workshop, DBS, licence and insurance; £20 safeguarding and first aid update every three years (as reported
+          December 2024)
+        - Listed on the Find a Guide database; runners 18 and over search by postcode and contact guides
+      - - Local sight loss society, UK
+        - None needed to start, though RNIB's help pages point to the England Athletics course
+        - Not listed
+        - The society may match you with someone with sight loss
+      - - Achilles International, US
+        - Approval, then a guide training video and weekly chapter workouts
+        - Free registration; $15 (about £12) background check, which the page says is optional to cover
+        - Meet athletes at chapter workouts in your city
+      - - United in Stride (run by Achilles International), US
+        - Achilles member process on Rosterfy, including a background check
+        - Not listed
+        - Online platform to search for blind or low-vision runners near you; runs are arranged by the participants, not supervised by a chapter
+    after: By April 2018, England Athletics said more than 720 guide runners had been licensed and more than 1,110 people trained through its workshop.
+  faq:
+  - q: How do I become a guide runner in the UK?
+    a: Book England Athletics' Sight Loss Awareness and Guide Running workshop, then complete a DBS check and safeguarding and first aid training to get your licence. Licensed guides can be listed on the
+      Find a Guide database.
+  - q: How much does guide runner training cost?
+    a: Runner's World UK reported in December 2024 that the England Athletics workshop was £20 for affiliated people and £30 for others, including the DBS check and licence. Achilles International registration
+      in the US is free; the $15 background check fee is optional for you to cover.
+  - q: Do you have to be a fast runner to be a guide runner?
+    a: None of the official pages set a speed. Achilles describes its volunteers supporting athletes who run, walk or ride, and says the best way to learn your athlete's preferences is to ask.
+  - q: How are guide runners matched with blind runners?
+    a: In the UK, runners search the Find a Guide database by postcode and contact guides near them. In the US, Achilles volunteers meet athletes at weekly chapter workouts, and United in Stride lets members
+      search for partners in their area.
+  sources:
+  - label: England Athletics, Become a Guide Runner
+    url: https://www.englandathletics.org/take-part/programmes/findaguide/become-a-guide-runner
+    checked: '2026-12-05'
+  - label: England Athletics, Sight Loss Awareness and Guide Running workshop
+    url: https://www.englandathletics.org/coaching/development/sight-loss-awareness
+    checked: '2026-12-05'
+  - label: England Athletics, New Look National Guide Runner Database - Find a Guide
+    url: https://www.englandathletics.org/news/new-look-national-guide-runner-database-find-a-guide/
+    checked: '2026-12-05'
+  - label: British Blind Sport, Find a Guide
+    url: https://britishblindsport.org.uk/findaguide
+    checked: '2026-12-05'
+  - label: RNIB, How can I become a Guide Runner?
+    url: https://help.rnib.org.uk/help/daily-living/become-guide-runner
+    checked: '2026-12-05'
+  - label: Yahoo Life UK (from Runner's World UK), Have you ever considered becoming a guide runner? Here's how to do it
+    url: https://uk.style.yahoo.com/ever-considered-becoming-guide-runner-121600374.html
+    checked: '2026-12-05'
+  - label: Achilles International, How to Volunteer with Achilles
+    url: https://achillesinternational.org/volunteer
+    checked: '2026-12-05'
+  - label: Achilles International, Guide Training
+    url: https://www.achillesinternational.org/guide-training
+    checked: '2026-12-05'
+  - label: Achilles International, United in Stride Joins Achilles International
+    url: https://www.achillesinternational.org/uis
+    checked: '2026-12-05'
+  - label: Achilles International, How to Use United in Stride
+    url: https://www.achillesinternational.org/uis-manual
+    checked: '2026-12-05'
+  kit:
+  - name: Guide running tether
+    why: a short loop or cord held by both runners
+    url: https://www.amazon.co.uk/s?k=guide+running+tether
+  - name: Guide bib
+    why: shows other runners and marshals that you are guiding
+    url: https://www.amazon.co.uk/s?k=guide+runner+bib
+  related:
+  - join-a-running-club
+  - volunteer-at-parkrun
+  - raise-a-guide-dog-puppy
+  - volunteer-with-be-my-eyes
+- id: volunteer-for-a-talking-newspaper
+  title: Read for a talking newspaper
+  category: connect
+  kind: habit
+  effort: gentle
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Talking newspapers and radio reading services turn local news and magazines into audio for people who cannot read print, and volunteers do the reading, editing and recording. A reader at Grantham
+    Talking Newspaper does about one session a month of around an hour and a half.
+  start:
+  - In the UK, search for the talking newspaper in your town; each is run locally by volunteers, and some, such as Grantham's, list reader, editor and technician roles online.
+  - In the US, use the International Association of Audio Information Services' Find a Service page to find a radio reading service in your state.
+  - Ask about the audition; Kansas's Audio-Reader, for example, uses a 50-word pronunciation test and reading samples that take about 45 minutes.
+  links:
+  - label: 'Grantham Talking Newspaper: volunteer'
+    url: https://sites.google.com/view/granthamtalkingnewspaper/volunteer
+    region: uk
+    checked: '2026-12-05'
+  - label: 'IAAIS: find a service'
+    url: https://www.iaais.org/find-a-service
+    region: us
+    checked: '2026-12-05'
+  - label: 'Audio-Reader Network (Kansas): volunteer opportunities'
+    url: https://reader.ku.edu/volunteer-opportunities
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to volunteer as a reader for a talking newspaper
+  description: How to read the news aloud for blind and partially sighted listeners at a UK talking newspaper or a US radio reading service, with roles and times.
+  detail:
+  - h: How it works
+    p:
+    - Local talking newspapers began in the UK in the 1960s so blind people could get local news in audio. Volunteers read, record and send out recordings of local newspaper content. The Talking News Federation
+      (TNF) is the umbrella group. Recordings traditionally went out on a USB stick or CD in the post; the Speech Talking Newspaper app and Alexa Skill carried audio from more than 290 local talking newspapers;
+      in June 2024 that service was announced as moving to TNF, with the app being decommissioned.
+    - In the US the same work is done by radio reading services, also called audio information services. The International Association of Audio Information Services, formed in 1977 as the Association of
+      Radio Reading Services, says it represents 80-some services, and its directory lists ways to listen including radio, telephone, internet, apps and podcasts.
+  - h: Ways in
+    table:
+      head:
+      - Service
+      - Role
+      - Time (as last listed)
+      rows:
+      - - Grantham Talking Newspaper, Lincolnshire
+        - Newsreader, after a simple audition
+        - About one session a month, from about 8:45am to 10:15am
+      - - Grantham Talking Newspaper, Lincolnshire
+        - Editor; technician (training given); distribution team
+        - Editors Fridays 7:45am to about 9:15am; technicians Fridays 8:30am to 11:30am; distribution weekly, about 9:30am to 11:30am
+      - - Lewes talking newspaper, East Sussex (appeal reported by the Sussex Express)
+        - Technician or assistant (setting up, recording, copying to memory sticks, tracking pouches); news editor; stand-in readers
+        - Technician and assistant three hours once every four weeks; editor about every six weeks; full training given
+      - - Audio-Reader Network, Kansas
+        - Volunteer broadcaster reader, 18 or older
+        - Set with the Coordinator of Volunteers; the 45-minute reading test can be done at the Lawrence studios or at home
+      - - Sun Sounds of Arizona
+        - Reader (live or pre-recorded), control room, office and outreach roles
+        - Booth schedules; volunteers with suitable equipment can record at home (volunteer handbook dated August 2014)
+  faq:
+  - q: How do I volunteer to read for the blind?
+    a: Contact a local talking newspaper in the UK or a radio reading service in the US; the IAAIS Find a Service page lists US services by state. Most ask readers to pass a short reading test or audition
+      first.
+  - q: What is a talking newspaper?
+    a: A local recording of news from local papers for people with sight loss, made by volunteers who read, record and distribute it. Listeners have traditionally received it on a USB stick or CD in the
+      post.
+  - q: Can I record for a radio reading service from home?
+    a: Sometimes. Sun Sounds of Arizona's volunteer handbook says volunteers whose equipment meets its standards can record at home, and Kansas's Audio-Reader lets you take its reading test at home.
+  - q: How much time does reading for a talking newspaper take?
+    a: Often not much. Grantham Talking Newspaper says most readers do around one session a month, and Lewes asks technicians and assistants for three hours once every four weeks.
+  sources:
+  - label: Grantham Talking Newspaper, Volunteer
+    url: https://sites.google.com/view/granthamtalkingnewspaper/volunteer
+    checked: '2026-12-05'
+  - label: Sussex Express, Lewes talking newspaper searching for volunteers to help read news to blind and partially-sighted residents
+    url: https://www.sussexexpress.co.uk/news/people/lewes-talking-newspaper-searching-for-volunteers-to-help-read-news-to-blind-and-partially-sighted-residents-3825393
+    checked: '2026-12-05'
+  - label: News Media Association, Local Talking Newspapers for Blind and Partially Sighted People
+    url: https://newsmediauk.org/?p=1328
+    checked: '2026-12-05'
+  - label: blind.org.uk, Unlocking local news with TNF
+    url: https://blind.org.uk/about-us/stories/unlocking-local-news-with-tnf/
+    checked: '2026-12-05'
+  - label: International Association of Audio Information Services, About
+    url: https://www.iaais.org/about-3
+    checked: '2026-12-05'
+  - label: International Association of Audio Information Services, Find a Service
+    url: https://www.iaais.org/find-a-service
+    checked: '2026-12-05'
+  - label: Audio-Reader Network, Volunteer Opportunities
+    url: https://reader.ku.edu/volunteer-opportunities
+    checked: '2026-12-05'
+  - label: Sun Sounds of Arizona, Volunteer Handbook
+    url: https://sunsounds.org/node/1898
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Cynthia Elek, Sun Sounds of Arizona (Tempe)
+    line: Produced and read Kids Space, a weekly program of children's books, and In Tune with Music for Sun Sounds' Tempe affiliate, and was recognized for drama and dramatic reading at an IAAIS conference
+      in Jacksonville, Florida.
+    title: Sun Sounds Volunteer Wins Award
+    outlet: Sun Sounds of Arizona
+    url: https://sunsounds.org/node/14295
+    checked: '2026-12-05'
+  kit:
+  - name: Closed-back headphones
+    why: for hearing your own reading while you record
+    url: https://www.amazon.co.uk/s?k=closed+back+headphones
+  - name: USB microphone
+    why: for services that accept recordings made at home on suitable equipment
+    url: https://www.amazon.co.uk/s?k=usb+microphone+voice+recording
+  related:
+  - volunteer-on-hospital-radio
+  - learn-audiobook-narration
+  - volunteer-with-be-my-eyes
+  - learn-braille
+- id: volunteer-with-girlguiding-or-girl-scouts
+  title: Volunteer as a Girlguiding or Girl Scouts leader
+  category: connect
+  kind: habit
+  effort: moderate
+  cost: low
+  time: months
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  why: Leaders plan and run the weekly meetings, trips and camps for a group of girls, and helpers back them up without the planning load. Girlguiding unit meetings usually last an hour to an hour and a
+    half once a week, and Girl Scouts says you can choose a role that fits your time and interests.
+  start:
+  - In the UK, register your interest on the Girlguiding website; a local volunteer aims to get in touch within a week, and you can visit a unit up to four times before your checks start.
+  - In the US, contact your local Girl Scout council, join as an adult member and choose a troop leader or troop volunteer role in your MyGS account.
+  - Expect two character references and a criminal record check (UK) or a background check (US), plus safeguarding training, before you work with girls on your own team.
+  links:
+  - label: 'Girlguiding: register to volunteer'
+    url: https://www.girlguiding.org.uk/interested
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Girlguiding: volunteer roles working with girls'
+    url: https://girlguiding.org.uk/link/a7d4d547160e48188bd2c62db737c88c.aspx
+    region: uk
+    checked: '2026-12-05'
+  - label: 'Girl Scouts of the USA: become a volunteer'
+    url: https://www.girlscouts.org/en/get-involved/become-a-volunteer.html
+    region: us
+    checked: '2026-12-05'
+  - label: 'Girl Scouts of the USA: how to start a troop'
+    url: https://www.girlscouts.org/en/get-involved/become-a-volunteer/start-a-troop.html
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to volunteer for Girlguiding or the Girl Scouts
+  description: The volunteer roles at Girlguiding and the Girl Scouts, the checks and training each asks for, the time involved and what adult membership costs.
+  detail:
+  - h: Roles and what they ask of you
+    table:
+      head:
+      - Organization
+      - Role
+      - What it involves
+      - Time (as last listed)
+      rows:
+      - - Girlguiding, UK
+        - Unit leader
+        - Runs the unit, leads the team and plans the program; new leaders work through the leader development program; the role is only open to women (sex at birth, as Girlguiding defines it)
+        - Not set; Girlguiding says the role is flexible and fits around your life
+      - - Girlguiding, UK
+        - Unit helper
+        - Helps plan activities and run meetings for Rainbows, Brownies, Guides or Rangers; needs a disclosure check and A Safe Space levels 1 and 2 training
+        - Meetings of an hour to an hour and a half once a week, plus ten minutes to an hour a week outside meetings
+      - - Girlguiding, UK
+        - Behind-the-scenes and one-off help
+        - Admin, accounts, recruitment, training other volunteers, grounds maintenance, or help with a single event or trip
+        - For people who cannot commit every week
+      - - Girl Scouts of the USA
+        - Troop leader
+        - Leads a troop, with a co-leader or troop volunteers; must be 18 or older and pass the council's screening; Troop Year Plans are provided
+        - Not listed
+      - - Girl Scouts of the USA
+        - Supportive adult volunteer
+        - Helps with meetings, activities or events
+        - Not listed; "no matter your schedule or experience"
+    after: Girl Scouts requires at least two unrelated, registered and approved adults, one of them female, whenever girls meet. Its Start a Troop page says leaders can be people of any gender.
+  - h: Checks, training and cost
+    p:
+    - Girlguiding asks every new adult volunteer for two character references. The criminal record check depends on where you live - a DBS check in England and Wales, membership of Disclosure Scotland's
+      PVG scheme in Scotland, and an AccessNI check in Northern Ireland. DBS and AccessNI checks are redone every three years. Most roles need Girlguiding's safety training, and Girlguiding says that from
+      the 2027 annual subscriptions process there will no longer be a subscription cost for adult volunteers.
+    - Girl Scouts of the USA says every adult volunteer must pass a background check, run under the local council's procedures, and take periodic child abuse prevention training. Adult membership dues are
+      $30 (about £23) a year as last listed, for the year October 1, 2026, to September 30, 2027, with local fees possible and financial aid available through some councils.
+  faq:
+  - q: Can men volunteer with Girlguiding?
+    a: Yes, for some roles. Girlguiding's sign-up page says some roles are women-only but men can also volunteer, and the unit leader role is only open to women, which Girlguiding defines as those whose
+      sex at birth was female. Ask your local contact which roles are open to you.
+  - q: Do Girl Scout volunteers need a background check?
+    a: Yes. Girl Scouts of the USA says all adult volunteers must pass a background check, following their local council's procedures, before meeting with girls.
+  - q: How much does it cost to be a Girl Scout leader?
+    a: Adult membership dues are $30 (about £23) a year as last listed for 2026-27, and local councils may add fees. Some councils offer financial aid.
+  - q: How much time does being a Brownie or Guide helper take?
+    a: Girlguiding's unit helper role description says meetings usually last an hour to an hour and a half once a week, plus between ten minutes and an hour a week outside meetings.
+  sources:
+  - label: Girlguiding, Register to volunteer
+    url: https://www.girlguiding.org.uk/interested
+    checked: '2026-12-05'
+  - label: Girlguiding, Ways of volunteering
+    url: https://www.girlguiding.org.uk/link/fd8dbb0926b24319bcd869c4746f83c3.aspx
+    checked: '2026-12-05'
+  - label: Girlguiding, Getting started as a volunteer
+    url: https://www.girlguiding.org.uk/link/ed453526f0b846f5855d3387b2bde1b0.aspx
+    checked: '2026-12-05'
+  - label: Girlguiding, Volunteer roles working with girls
+    url: https://girlguiding.org.uk/link/a7d4d547160e48188bd2c62db737c88c.aspx
+    checked: '2026-12-05'
+  - label: Girlguiding, Unit helper role description
+    url: https://www.girlguiding.org.uk/globalassets/docs-and-resources/volunteer-roles/unit-helper-role-description.pdf
+    checked: '2026-12-05'
+  - label: Girlguiding, Unit leader, assistant leader and leader in training role description
+    url: https://www.girlguiding.org.uk/globalassets/docs-and-resources/volunteer-roles/unit-leader-assistant-leader-leader-in-training-role-description.pdf
+    checked: '2026-12-05'
+  - label: Girlguiding, Adult volunteers and adult members policy
+    url: https://www.girlguiding.org.uk/link/b0d160ecaefa49009413614838bc6ba2.aspx
+    checked: '2026-12-05'
+  - label: Girlguiding, Recruitment and vetting procedure
+    url: https://girlguiding.org.uk/link/788c2cc395694c85b18d7b53adde1b8e.aspx
+    checked: '2026-12-05'
+  - label: Girlguiding, Our subscriptions process
+    url: https://www.girlguiding.org.uk/link/755ef6fff4fa4042b4738af404803c73.aspx
+    checked: '2026-12-05'
+  - label: Girl Scouts of the USA, Become a Volunteer
+    url: https://www.girlscouts.org/en/get-involved/become-a-volunteer.html
+    checked: '2026-12-05'
+  - label: Girl Scouts of the USA, How to Start a Troop
+    url: https://www.girlscouts.org/en/get-involved/become-a-volunteer/start-a-troop.html
+    checked: '2026-12-05'
+  - label: Girl Scouts of the USA, Zero tolerance abuse policy
+    url: https://girlscouts.org/en/footer/help/zero-tolerance-abuse-policy.html
+    checked: '2026-12-05'
+  inspire:
+  - kind: read
+    person: Hilary Cooper, North Tyneside
+    line: Leads a Rangers unit in North Tyneside after serving Girlguiding as an outdoor adviser, trainer and regional commissioner, and was awarded a BEM in the 2023 New Year Honours.
+    title: Our volunteers awarded New Year Honours
+    outlet: Girlguiding
+    url: https://www.girlguiding.org.uk/what-we-do/blog/congrats-to-our-volunteers-featured-in-the-new-year-honours
+    checked: '2026-12-05'
+  kit:
+  - name: First aid kit
+    why: for meetings, trips and outdoor activities
+    url: https://www.amazon.co.uk/s?k=first+aid+kit
+  - name: Head torch
+    why: for evening meetings outdoors and camps
+    url: https://www.amazon.co.uk/s?k=head+torch
+  related:
+  - volunteer-with-scouts
+  - mentor-a-young-person
+  - become-a-sports-coach
+  - learn-first-aid
+- id: volunteer-with-sea-cadets
+  title: Volunteer with the Sea Cadets
+  category: connect
+  kind: habit
+  effort: moderate
+  cost: free
+  time: months
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  why: Adult volunteers run the weekly evenings, boating and trips for young people in the Sea Cadets, and the UK charity says no prior experience is needed to become a watersports instructor, who can gain
+    RYA and BCU qualifications; its Guildford unit says all training is free. In the US, the Naval Sea Cadet Corps has roles from a regular monthly commitment down to a one-time talk.
+  start:
+  - In the UK, fill in the Sea Cadets online volunteer form with your postcode; your local unit will get in touch.
+  - In the US, fill in the Naval Sea Cadet Corps volunteer interest form; you will need a background check and an interview before joining.
+  - Before you commit, ask the unit which evenings it meets and whether a management role (such as treasurer or secretary) or a teaching role suits your time better.
+  links:
+  - label: 'Sea Cadets: volunteer'
+    url: https://sea-cadets.org/volunteer
+    region: uk
+    checked: '2026-12-05'
+  - label: 'U.S. Naval Sea Cadet Corps: volunteer'
+    url: https://www.seacadets.org/volunteer/
+    region: us
+    checked: '2026-12-05'
+  seo_title: How to volunteer with the Sea Cadets in the UK or US
+  description: The adult volunteer roles at the UK Sea Cadets and the US Naval Sea Cadet Corps, the time each takes, the checks, the training and how to apply.
+  detail:
+  - h: Roles and time
+    table:
+      head:
+      - Organization
+      - Role
+      - Time (as last listed)
+      rows:
+      - - Sea Cadets, UK
+        - Unit instructor, in uniform or your own clothes; runs lessons, activities and events
+        - Regular; at the Guildford unit, parade nights Monday and Thursday 6:45pm to 9pm (you need not attend every week), plus some weekends, camps and holiday training
+      - - Sea Cadets, UK
+        - Watersports instructor (kayaking, sailing, powerboating, canoeing, rowing, windsurfing)
+        - As for unit instructors; no prior experience needed
+      - - Sea Cadets, UK
+        - Unit management team (chair, treasurer, secretary, fundraising)
+        - At Guildford, about 10 evening meetings a year of roughly 90 minutes, some of it possible remotely
+      - - U.S. Naval Sea Cadet Corps
+        - Lead and mentor
+        - A regular monthly commitment
+      - - U.S. Naval Sea Cadet Corps
+        - Share your talents; event volunteer; support the mission
+        - One-time guest talk upward; monthly or occasional events; many support tasks can be done from home
+  - h: Checks and training
+    p:
+    - In the UK, unit and watersports instructors at the Guildford unit need an enhanced DBS (criminal record) check, which Sea Cadets pays for. Instructors take mandatory core modules covering safeguarding,
+      data governance and working with young people, with further training in first aid, catering and adventure training, and all training is free. No military background is needed.
+    - The US Naval Sea Cadet Corps asks for a background check and an interview before you join. Volunteers must be US citizens or legal permanent residents and free from felony convictions. It says it
+      has more than 2,400 volunteers giving more than 278,000 hours a year.
+  faq:
+  - q: Do you need a military background to volunteer with the Sea Cadets?
+    a: No. Sea Cadets Guildford says no military background is needed, and the national page says watersports instructors need no prior experience.
+  - q: How much time does volunteering with Sea Cadets take?
+    a: It depends on the role. At the Guildford unit, instructors are needed on Monday and Thursday evenings but need not attend every week, while the management team meets about 10 times a year.
+  - q: Is there a cost to volunteer with the Sea Cadets?
+    a: Sea Cadets Guildford says training is free and the charity pays for the enhanced DBS check. The US Naval Sea Cadet Corps volunteer page does not list a fee, so ask about any costs when you apply.
+  - q: Who can volunteer with the US Naval Sea Cadet Corps?
+    a: Adults who are US citizens or legal permanent residents, free from felony convictions, and who pass a background check and an interview.
+  sources:
+  - label: Sea Cadets, Volunteer
+    url: https://sea-cadets.org/volunteer
+    checked: '2026-12-05'
+  - label: Sea Cadets Guildford, Join the team! We're recruiting adult volunteers (17 September 2025)
+    url: https://www.sea-cadets.org/guildford/articles/2025/09/21950-join-the-team-were-recruiting-adult-volunteers
+    checked: '2026-12-05'
+  - label: U.S. Naval Sea Cadet Corps, Volunteer
+    url: https://www.seacadets.org/volunteer/
+    checked: '2026-12-05'
+  kit:
+  - name: Buoyancy aid
+    why: for time on the water if you train as a watersports instructor
+    url: https://www.amazon.co.uk/s?k=buoyancy+aid+adult
+  - name: Dry bag
+    why: keeps a phone, keys and spare clothes dry on boating evenings
+    url: https://www.amazon.co.uk/s?k=dry+bag
+  related:
+  - volunteer-with-scouts
+  - volunteer-with-the-rnli
+  - learn-to-sail
+  - learn-to-kayak
