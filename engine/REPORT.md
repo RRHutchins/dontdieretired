@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-05)
+# Guidance engine report (2026-12-06)
 
-172 sources, 108 statements, 15 event profiles. Core 102, supported 6, thin 0, contested 0.
+174 sources, 108 statements, 15 event profiles. Core 103, supported 5, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -34,6 +34,7 @@
 - Defense Centers for Public Health (U.S. Military Health System, ph.health.mil), *Injury Prevention for Active Duty Personnel: Foot Marching and Load-Carriage Injuries (last updated 10 September 2025)* (2025). Opened 2026-11-29.
 - HPRC (Human Performance Resources by CHAMP), *Load carriage strategies to improve military fitness (8 September 2021)* (2021). Opened 2026-11-29.
 - National Institute on Aging (National Institutes of Health), *Exercising Outdoors: Safety Tips for Older Adults (content reviewed 14 January 2025)* (2025). Opened 2026-11-30.
+- NHS, *Physical activity guidelines for older adults (last reviewed 15 August 2024)* (2024). Opened 2026-12-06.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -156,6 +157,7 @@
 - Swim England (Open Water Swimming Hub, swimming.org), *How to practise open water sighting (published 7 December 2018, last modified 27 January 2021)* (2021). Opened 2026-12-04.
 - The Great Run Company (Great Swim), *Essential Outdoor Swimming Skills (undated page, copyright 2025)* (2025). Opened 2026-12-04.
 - Blood Cancer UK (charity event organiser, training tips for its triathlon entrants), *Triathlon transition training guide (undated page; year is the year opened)* (2026). Opened 2026-12-05.
+- UTMB Mont Blanc (race organiser), *Mandatory equipment (undated page for the 2027 event; year is the year opened)* (2026). Opened 2026-12-06.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -193,7 +195,7 @@
 | core | 29 | kit | Carry a map and compass and know how to use them; do not rely on signs or a phone, whose signal and battery can fail. | ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav, brecon-mrt-os-hill-safety |
 | core | 27 | on the day | Check the forecast and conditions, walk in daylight, leave your route and return time with someone, and turn back if conditions get beyond you; the mountain will be there another day. Summits are colder than valleys. | ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking, brecon-mrt-os-hill-safety |
 | core | 26 | body maintenance | Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third. | cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults (against: higdon-novice1) |
-| core | 24 | body maintenance | Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials. | cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults |
+| core | 24 | body maintenance | Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials. | cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines |
 | core | 21 | altitude | Headache with nausea, dizziness or tiredness can be altitude sickness. Stop climbing and rest; if it gets worse or has not improved after a day, go down. Confusion, poor balance, breathlessness at rest or a wet cough are emergencies; descend at once and get help. | nhs-altitude, nathnac-altitude, cdc-altitude, inyo-whitney-leaflet, nps-hale-hiking |
 | core | 20 | on the day | In hot, humid weather start walking early to avoid the midday heat, carry water and refill it before you set off each day, and take breaks when you need them, in the shade where you can, rather than treating the walk as a race. | tanabe-kumano-tips, nps-heat-illness, nhs-heat, fourdaagse-medical, mosp-katy-general, xunta-keeping-fit |
 | core | 19 | body maintenance | Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third. | sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention |
@@ -253,6 +255,7 @@
 | core | 8 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit, mariecurie-trek-training |
 | core | 8 | key session | Run at least three times a week, with rest days in between; beginner plans from the NHS and from Great Run both start with three runs a week. | nhs-c25k, greatrun-how-to-half, greatrun-half-plan |
 | core | 8 | on the day | Ride the last part of the bike leg in an easier gear, then start the run controlled rather than fast; USA Triathlon suggests shortening your stride for the first half mile to a mile. | usat-brick, tri247-bike-pacing-run, bloodcancer-tri-transition |
+| core | 8 | kit | Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends. | centurion-100-elements, vert-100mile, utmb-mandatory-equipment |
 | core | 7 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges, with core work for balance on rough ground. | bmc-hill-fit, nhs-strength-exercises |
 | core | 7 | recovery | If you miss a session, do not worry about it; carry on with the plan, or repeat a week if you need to. | ea-pavey-marathon, nhs-c25k |
 | core | 7 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage |
@@ -294,7 +297,6 @@
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 5 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
-| supported | 5 | kit | Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends. | centurion-100-elements, vert-100mile |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | before you start | Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2 |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |

@@ -14,6 +14,8 @@ Read the full story → https://dontdieretired.com/travel/vasanthi-cheruveettil-
 
 #DontDieRetired
 
+Photo: Nirojsedhai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg). Cropped.
+
 ## instagram
 
 "Even my friends refused to believe me when I said I was training for Everest," Vasanthi Cheruveettil told Onmanorama, an Indian news site.
@@ -27,6 +29,8 @@ Our story covers how she trained and how to plan a trek like it.
 Is there a trek you have always wanted to do?
 
 Full story at the link in our bio (dontdieretired.com).
+
+Photo: Nirojsedhai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg). Cropped.
 
 #DontDieRetired #NeverRetireFromLife #TryNewThings #Adventure #EverestBaseCamp #Trekking
 
