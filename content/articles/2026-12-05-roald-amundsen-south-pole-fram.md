@@ -7,6 +7,9 @@ tags: [south-pole, antarctica, polar-exploration, skiing, norway, history, explo
 segments: [learner, changer]
 level: any
 art: mountains
+photo_file: "File:Amundsen-Fram.jpg"
+photo_caption: "The Fram, the ship that carried Amundsen's expedition south, under sail among sea ice. The photograph was published in his 1912 book The South Pole."
+photo_alt: "A black-and-white photograph of a three-masted wooden ship under sail, its dark hull among flat broken sea ice under a pale sky."
 hook: "Five men on skis, four sledges and 52 dogs set off for the South Pole, and all five came home."
 social_card: "On December 14, 1911, five Norwegians on skis reached the South Pole. All five came home."
 social_text: |-

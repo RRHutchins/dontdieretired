@@ -12,7 +12,9 @@ local: trek-to-everest-base-camp
 video: {id: "RbN2JxlElc8", title: "Kerala : 59-year-old Vasanthi Cheruveettil Reaches Everest Base Camp with YouTube Training | News9", channel: "NEWS9 Live"}
 photo_file: "File:Everest Base Camp sits on top of melting glacier.jpg"
 photo_caption: "Everest Base Camp on the Khumbu Glacier in Nepal, photographed in April 2024. The picture is not of Vasanthi Cheruveettil."
-photo_alt: "Yellow and orange tents scattered across a rocky glacier below snow-covered peaks, with a ridge of jagged ice in the foreground and a few tiny figures far off."
+photo_alt: "Yellow and orange tents scattered along a rocky glacier below snow-covered peaks and a white icefall, with a meltwater pool among ridges of ice in the foreground and a few tiny figures far off."
+photo_checked: 2026-12-06
+photo_social: true
 hook: "A tailor from Kerala learned from YouTube, trained with long morning walks, then trekked to Everest Base Camp."
 social_card: "A tailor from southern India trained with YouTube videos and morning walks. Then she walked to Everest Base Camp."
 social_text: |-

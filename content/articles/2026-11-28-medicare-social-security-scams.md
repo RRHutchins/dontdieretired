@@ -24,15 +24,16 @@ try_this_plus:
 social_date: 2026-12-27  # first date after 26 Dec with no existing social pack or article social_date
 social_card: "Social Security does sometimes call. Here's what it will never do, and where to report a scam"
 social_text: |
-  Social Security does sometimes call people. Its own FAQ says calls generally go to people who recently applied for a benefit, need to update their record, or asked for a call.
+  Social Security does sometimes call people. (Social Security is the US agency that pays retirement and disability benefits.) Its own FAQ says calls usually go to people who recently applied for a benefit, need to update their record, or asked for a call.
 
-  But it says it will never threaten you with arrest, suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
+  But it says it will never threaten you with arrest. It will never suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
 
-  Medicare says it will never call you to sell you anything or visit you at your home. The FTC says real Medicare cards are free and mailed to you automatically, so a caller offering a "new" card is a scammer.
+  Medicare, the US government health insurance, says it will never call you to sell you anything or visit you at your home. The FTC, the US consumer protection agency, says real Medicare cards are free and mailed to you automatically. Only scammers tell you to pay for one.
 
-  If a call worries you, hang up and call back on a number you looked up yourself. Social Security's Inspector General says real companies and agencies cannot transfer your call directly to Social Security.
+  If a call worries you, hang up. Then call the agency back on a number you know is correct.
 
-  Our guide sets out where to report each kind of scam, and what to do if you already paid. Who would you share it with?
+  Our guide sets out where to report each kind of scam, what to do if you already paid, and has a section for readers in the UK. Who would you share it with?
+social_reviewed: "2026-12-06, Claude Sonnet"
 sources:
   - {title: "Protect Yourself from Social Security Scams", publisher: "Social Security Administration", date: "accessed 28 November 2026", url: "https://www.ssa.gov/scam/"}
   - {title: "What should I do if I receive a call from someone claiming to be a Social Security employee?", publisher: "Social Security Administration", date: "11 December 2024", url: "https://www.ssa.gov/faqs/en/questions/KA-10018.html"}

@@ -1,14 +1,14 @@
 ## facebook
 
-Social Security does sometimes call people. Its own FAQ says calls generally go to people who recently applied for a benefit, need to update their record, or asked for a call.
+Social Security does sometimes call people. (Social Security is the US agency that pays retirement and disability benefits.) Its own FAQ says calls usually go to people who recently applied for a benefit, need to update their record, or asked for a call.
 
-But it says it will never threaten you with arrest, suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
+But it says it will never threaten you with arrest. It will never suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
 
-Medicare says it will never call you to sell you anything or visit you at your home. The FTC says real Medicare cards are free and mailed to you automatically, so a caller offering a "new" card is a scammer.
+Medicare, the US government health insurance, says it will never call you to sell you anything or visit you at your home. The FTC, the US consumer protection agency, says real Medicare cards are free and mailed to you automatically. Only scammers tell you to pay for one.
 
-If a call worries you, hang up and call back on a number you looked up yourself. Social Security's Inspector General says real companies and agencies cannot transfer your call directly to Social Security.
+If a call worries you, hang up. Then call the agency back on a number you know is correct.
 
-Our guide sets out where to report each kind of scam, and what to do if you already paid. Who would you share it with?
+Our guide sets out where to report each kind of scam, what to do if you already paid, and has a section for readers in the UK. Who would you share it with?
 
 
 Read the full story → https://dontdieretired.com/tech/medicare-social-security-scams/?utm_source=facebook&utm_medium=social&utm_campaign=daily
@@ -17,15 +17,15 @@ Read the full story → https://dontdieretired.com/tech/medicare-social-security
 
 ## instagram
 
-Social Security does sometimes call people. Its own FAQ says calls generally go to people who recently applied for a benefit, need to update their record, or asked for a call.
+Social Security does sometimes call people. (Social Security is the US agency that pays retirement and disability benefits.) Its own FAQ says calls usually go to people who recently applied for a benefit, need to update their record, or asked for a call.
 
-But it says it will never threaten you with arrest, suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
+But it says it will never threaten you with arrest. It will never suspend your Social Security number, demand immediate payment, or ask to be paid by gift card, wire transfer or cash.
 
-Medicare says it will never call you to sell you anything or visit you at your home. The FTC says real Medicare cards are free and mailed to you automatically, so a caller offering a "new" card is a scammer.
+Medicare, the US government health insurance, says it will never call you to sell you anything or visit you at your home. The FTC, the US consumer protection agency, says real Medicare cards are free and mailed to you automatically. Only scammers tell you to pay for one.
 
-If a call worries you, hang up and call back on a number you looked up yourself. Social Security's Inspector General says real companies and agencies cannot transfer your call directly to Social Security.
+If a call worries you, hang up. Then call the agency back on a number you know is correct.
 
-Our guide sets out where to report each kind of scam, and what to do if you already paid. Who would you share it with?
+Our guide sets out where to report each kind of scam, what to do if you already paid, and has a section for readers in the UK. Who would you share it with?
 
 
 Full story at the link in our bio (dontdieretired.com).
