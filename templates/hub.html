@@ -10,7 +10,7 @@
  {"@type":"ItemList","name":h.h1,"itemListElement":item_list}]} | tojson }}</script>{% endblock %}
 {% block content %}
 <header class="page-head hub-head" data-cat="{{ h.category }}">
-  <p class="kicker"><a href="/{{ h.category }}/">{{ categories[h.category].label }}</a> · <a href="/list/">Things to do</a></p>
+  <p class="kicker"><a href="/finders/">Finders</a> · <a href="/{{ h.category }}/">{{ categories[h.category].label }}</a> · <a href="/list/">Things to do</a></p>
   <h1>{{ h.h1 }}</h1>
   <p class="lead">{{ h.lead }}</p>
   {{ share_button(cfg.site.url ~ '/' ~ h.slug ~ '/', h.h1, 'hub') }}
@@ -114,5 +114,9 @@
   {% if h.about %}<p>{{ h.about }} Most recently checked {{ h.checked_human }}.</p>{% else %}<p>We list {{ h.noun_one or "a race" }} only after opening its organizer's own page, and every fact here comes from that page or another official page named in our guides. Dates, fees, limits and entry rules change each year: the organizer's page is the one to trust. Being listed does not mean any race or organizer endorses this site. We add more {{ h.noun_many or "races" }} every week; most recently checked {{ h.checked_human }}.</p>{% endif %}
   {% if h.safety %}<p>{{ h.safety }}</p>{% endif %}
 </div>
+<section class="more-finders" aria-labelledby="more-finders-h">
+  <div class="section-head"><h2 id="more-finders-h">More finders</h2><a href="/finders/">All finders</a></div>
+  <div class="cats finder-row">{% for hb in finders if hb.id != h.id %}<a class="cat cat-{{ hb.category }}" href="/{{ hb.slug }}/"><strong>{{ hb.label }}</strong><span>{{ hb.finder_title or "Race finder" }} and guides</span></a>{% endfor %}</div>
+</section>
 {% endblock %}
 {% block scripts %}<script src="/static/hub.js?v={{ asset_v }}" defer></script>{% endblock %}

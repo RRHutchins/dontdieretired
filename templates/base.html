@@ -47,14 +47,16 @@
       <details class="topics" data-topics>
         <summary>Topics</summary>
         <div class="dd">
+          {% if finders %}<a href="/finders/" class="dd-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}><strong>Finders</strong><span>Marathons, ultras, long walks, bike rides, swims and nature's spectacles worldwide.</span></a>{% endif %}
           {% for cid, c in categories.items() %}<a href="/{{ cid }}/" data-cat="{{ cid }}" {% if path.startswith('/' ~ cid ~ '/') %}aria-current="page"{% endif %}><strong>{{ c.label }}</strong><span>{{ c.blurb }}</span></a>{% endfor %}
           <a href="/scam-help/" class="dd-scam" {% if path.startswith('/scam-help/') %}aria-current="page"{% endif %}><strong>Scam checker</strong><span>Got a suspicious text, email, call or visitor? Check it before you act.</span></a>
         </div>
       </details>
+      {% if finders %}<a href="/finders/" class="hide-sm nav-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}>Finders</a>{% endif %}
       {% if gifts_season %}<a href="/gifts/" class="nav-gifts" {% if path.startswith('/gifts/') %}aria-current="page"{% endif %}>Gifts</a>{% endif %}
       {% if kit_live %}<a href="/kit/" class="nav-kit" {% if path.startswith('/kit/') %}aria-current="page"{% endif %}>Kit</a>{% endif %}
       <a href="/puzzle/" {% if path.startswith('/puzzle/') %}aria-current="page"{% endif %}>Puzzles</a>
-      <a href="/start-here/" class="hide-sm" {% if path.startswith('/start-here/') %}aria-current="page"{% endif %}>Start here</a>
+      <a href="/start-here/" class="hide-sm nav-start" {% if path.startswith('/start-here/') %}aria-current="page"{% endif %}>Start here</a>
       <a href="/videos/" class="hide-sm nav-videos" {% if path.startswith('/videos/') %}aria-current="page"{% endif %}>Videos</a>
       {% if cfg.feedback.live %}<a href="/your-say/" class="hide-sm" {% if path.startswith('/your-say/') %}aria-current="page"{% endif %}>Your say</a>{% endif %}
       <a href="/shop/" {% if path.startswith('/shop/') %}aria-current="page"{% endif %}>Shop</a>
@@ -98,7 +100,7 @@
     <div>
       <h2 class="foot-h">Explore</h2>
       {% for cid, c in categories.items() %}<a href="/{{ cid }}/">{{ c.label }}</a>{% endfor %}
-      <a href="/videos/">Videos</a><a href="/list/">Things to do</a><a href="/gifts/">Gift ideas</a><a href="/puzzle/">Daily puzzles</a><a href="/scam-help/">Scam checker</a><a href="/follow/">Follow in a feed reader</a>
+      <a href="/start-here/">Start here</a><a href="/videos/">Videos</a><a href="/list/">Things to do</a><a href="/finders/">Finders</a><a href="/gifts/">Gift ideas</a><a href="/puzzle/">Daily puzzles</a><a href="/scam-help/">Scam checker</a><a href="/follow/">Follow in a feed reader</a>
     </div>
     <div>
       <h2 class="foot-h">Support us</h2>

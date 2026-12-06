@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# Finders index (Robin, 6 Dec 2026: "make the hubs easier to find on the site. i can't find them at the moment"): every deep hub
+   (RUNBOOK §6u) in one place, linked from the main menu, the Topics menu, the home page, the footer and each hub. No totals (§6u). #}
+{% block title %}Finders: races, routes, rides, swims and nature's spectacles{% endblock %}
+{% block description %}Search big marathons, ultras, long-distance walks, bike rides, open-water swims and nature's spectacles worldwide, each checked against the official page.{% endblock %}
+{% block pagetype %}finders{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ItemList","name":"Finders","itemListElement":finder_items} | tojson }}</script>{% endblock %}
+{% block content %}
+<header class="page-head">
+  <p class="kicker"><a href="/list/">Things to do</a></p>
+  <h1>Finders: races, routes and spectacles worldwide</h1>
+  <p class="lead">Each finder lets you filter by where, when and how hard, and says how you actually get a place. Every entry links to its organizer's or authority's own page, with the date we checked it.</p>
+  {{ share_button(cfg.site.url ~ '/finders/', 'Finders: races, routes and spectacles worldwide', 'finders') }}
+</header>
+
+<section aria-label="Finders" class="finders">
+  <ul class="finder-cards">
+  {% for hb in finders %}
+    <li class="cat cat-{{ hb.category }} finder-card">
+      <a href="/{{ hb.slug }}/"><strong>{{ hb.label }}</strong><span class="finder-lead">{{ hb.lead }}</span></a>
+      {% if hb.guides %}<p class="finder-guides"><span class="meta">Guides:</span> {% for g in hb.guides[:4] %}<a href="/{{ hb.slug }}/{{ g.slug }}/">{{ g.short or g.title }}</a>{{ " · " if not loop.last }}{% endfor %}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<div class="prose narrow">
+  <p>Looking for something smaller or nearer home? <a href="/list/">Things to do</a> has classes, clubs, days out and challenges, each with how to start.</p>
+</div>
+{% endblock %}

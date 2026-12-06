@@ -796,6 +796,10 @@ def build(make_social=True):
             assert _h.get("id") == _hf.stem and re.fullmatch(r"[a-z0-9-]+", _h.get("slug", "")), f"hub {_hf.name}: id must match the file name and slug be plain"
             HUBS[_h["id"]] = _h
     env.globals.update(hubs=HUBS)
+    # The order finders are shown in (menus, home, /finders/): the broadest first; hubs not named here follow in file order
+    _f_order = ["marathons", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles"]
+    FINDERS = sorted(HUBS.values(), key=lambda h: (_f_order.index(h["id"]) if h["id"] in _f_order else 99))
+    env.globals.update(finders=FINDERS)
     # Gift ideas (RUNBOOK §6v, Robin 19 Nov 2026): content/gifts.yaml. Loaded here so activity pages can link to their gift page;
     # the /gifts/ pages are rendered after the hubs.
     GIFTS = load_yaml(CONTENT / "gifts.yaml") if (CONTENT / "gifts.yaml").exists() else None
@@ -1499,6 +1503,13 @@ def build(make_social=True):
         pages.append({"title": h["h1"], "key": h.get("seo_title") or "", "url": f"/{h['slug']}/", "category": h["category"], "excerpt": h["lead"],
                       "tags": [h["id"].replace("-", " ")] + list(h.get("tags") or []) + [w for e in h["events"] for w in re.findall(r"[a-z]+", e["name"].lower())],
                       "image": "/static/og-default.png", "art": "/static/og-default.png"})
+    # Finders index (Robin, 6 Dec 2026: "make the hubs easier to find"): every hub on one page, linked from the menus, home and footer
+    if HUBS:
+        _f_items = [{"@type": "ListItem", "position": n, "name": h["h1"], "url": f"{cfg['site']['url']}/{h['slug']}/"} for n, h in enumerate(FINDERS, 1)]
+        urls.append(out("/finders/", "finders.html", finder_items=_f_items))
+        pages.append({"title": "Finders: races, routes and spectacles worldwide", "key": "finders", "url": "/finders/", "category": "move",
+                      "excerpt": "Marathons, ultras, long-distance walks, bike rides, open-water swims and nature's spectacles worldwide.",
+                      "tags": ["finder", "finders", "race", "races", "events", "hubs"], "image": "/static/og-default.png", "art": "/static/og-default.png"})
     # Gift ideas (RUNBOOK §6v): /gifts/, /gifts/<group>/, /gifts/<occasion>/, /gifts/shared/ (a shared shortlist, noindex) and
     # /gifts/gifts.json (what the shortlist and shared pages draw from). Every idea is an activity, so its facts come from there.
     gift_pages = []

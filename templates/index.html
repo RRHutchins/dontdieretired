@@ -49,6 +49,12 @@
   <ul class="fl-grid">{% for c in home.deep %}{{ act(c) }}{% endfor %}</ul>
 </section>{% endif %}
 
+{% if finders %}<section class="home-finders" aria-labelledby="finders-h">
+  <div class="section-head"><h2 id="finders-h">Races, routes and spectacles</h2><a href="/finders/">All finders</a></div>
+  <p class="section-blurb">Filter by where, when and how hard, with how you actually get a place, each checked against the official page.</p>
+  <div class="cats finder-row">{% for hb in finders %}<a class="cat cat-{{ hb.category }}" href="/{{ hb.slug }}/"><strong>{{ hb.label }}</strong><span>{{ hb.finder_title or "Race finder" }} and guides</span></a>{% endfor %}</div>
+</section>{% endif %}
+
 {% if not home.topics and list_total %}<section class="gi-wrap" aria-label="Things to do">
   <a class="get-involved" href="/list/">
       <span class="gi-text"><span class="tile-k">Have a go <span class="pz-badge" data-fl-badge hidden></span></span><strong>Things to do</strong><span>Things worth doing, near you and anywhere, each with how to start and where to go. Pick your own, at any age, and keep a list of what you've done.</span></span>
