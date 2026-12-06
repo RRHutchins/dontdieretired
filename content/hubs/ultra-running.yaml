@@ -4108,6 +4108,275 @@ events:
   link: {label: 'Great Ocean Trail Ultra: 100 km solo', url: 'https://greatoceanultra.com/100km', checked: '2026-12-04'}
   more:
   - {label: 'Race Roster: Great Ocean Trail Ultra', url: 'https://raceroster.com/events/2026/112809/great-ocean-trail-ultra', checked: '2026-12-04'}
+- id: zagori-mountain-running
+  name: Zagori Mountain Running (TeRA 60 km)
+  series: independent
+  place: Tsepelovo, Zagori
+  country: Greece
+  continent: europe
+  km: [60]
+  distances: TeRA 60 km, the event's ultra distance
+  climb: Nearly 4,000 m
+  terrain: [mountain]
+  format: single
+  month: [7]
+  entry: [qualifier]
+  entry_note: You need a finish in at least two races from the organizer's list of criteria races (or a net time no more than 200% of the winner's), and a medical certificate; the field is capped at 300 runners. The 2027 race starts at 5am on 17 July.
+  note: The course starts and finishes at Tsepelovo High School, and the first checkpoint is at Dragon Lake.
+  time_limit:
+  - {km: 60, hours: 15}
+  link: {label: 'Zagori Mountain Running: TeRA 60 km', url: 'https://www.zagorirace.gr/en/tera-60km/', checked: '2026-12-06'}
+  more:
+  - {label: 'Zagori Mountain Running: criteria races', url: 'https://www.zagorirace.gr/en/criteria-races/', checked: '2026-12-06'}
+  - {label: 'Zagori Mountain Running: regulations', url: 'https://www.zagorirace.gr/en/zagori-mountain-running-regulations/', checked: '2026-12-06'}
+- id: cappadocia-ultra-trail
+  name: Salomon Cappadocia Ultra-Trail
+  series: independent
+  place: Ürgüp, Cappadocia
+  country: Turkey
+  continent: asia
+  km: [119]
+  distances: About 119 km (CUT), plus Medium, Short and Mini Trail races
+  climb: 3,761 m+ (119 km)
+  terrain: [trail]
+  format: single
+  entry: [open]
+  entry_note: Online registration closes when 750 runners have entered. You must be 18 or over and hold a valid medical certificate or a federation licence. The page showed the October 2026 edition on 6 December 2026.
+  note: The race starts and finishes in Ürgüp and runs through a UNESCO World Heritage site, semi-sufficient, within 24 hours.
+  time_limit:
+  - {km: 119, hours: 24}
+  link: {label: 'Cappadocia Ultra-Trail: CUT', url: 'https://cappadociaultratrail.com/en/events/cappadocia-ultra-trail-cut', checked: '2026-12-06'}
+- id: ultra-marin-grand-raid
+  name: L'Ultra Marin Grand Raid (Gulf of Morbihan)
+  series: independent
+  place: Vannes, round the Gulf of Morbihan, Brittany
+  country: France
+  continent: europe
+  km: [175, 100, 70]
+  distances: Grand Raid 175 km (also as a four-runner relay); also Raid 100 km and Le Réveil des Ducs 70 km
+  climb: About 1,430 m (175 km)
+  terrain: [trail]
+  format: single
+  month: [6]
+  entry: [ballot]
+  entry_note: Places in every race go by lottery; lottery entries for 2027 were taken from 19 to 23 October 2026. By 26 May 2027 you need a PPS (France's health-prevention pass), a licence or parental permission. The 175 km starts at 7pm on 25 June 2027.
+  note: Runners cross the mouth of the gulf by boat at mid-race, and the finish is at the port of Vannes.
+  time_limit:
+  - {km: 175, hours: 42}
+  link: {label: "L'Ultra Marin: Grand Raid", url: 'https://www.ultra-marin.fr/grand-raid-ultramarin', checked: '2026-12-06'}
+  more:
+  - {label: "L'Ultra Marin: how to enter", url: 'https://www.ultra-marin.fr/commentsinscrire', checked: '2026-12-06'}
+- id: trail-menorca-cami-de-cavalls
+  name: Trail Menorca Camí de Cavalls
+  series: independent
+  place: Ciutadella (start and finish), Menorca
+  country: Spain
+  continent: europe
+  km: [185, 100, 85, 58, 44]
+  distances: 185 km (also as a relay), plus 100, 85, 58, 44, 27 and 11 km
+  climb: 3,500 m+ (185 km)
+  terrain: [trail, island]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: The 185 km for 30 April to 2 May 2027 is sold out, and a waiting list opened on 1 October 2026. You must be 18 on race day; the organizer recommends a medical check. Kit includes a hydration system of at least one litre, a hooded waterproof jacket, lights, a thermal blanket, a whistle and a phone.
+  note: The race starts and finishes in Ciutadella; the 8:30am start gives 40 hours and the 3:30pm start 33.5 hours.
+  walkers: true
+  walkers_note: The regulations open the race to anyone who aims to finish "by running or walking", and the 8:30am start is for less experienced and slower-paced participants.
+  time_limit:
+  - {km: 185, hours: 40}
+  link: {label: 'Trail Menorca Camí de Cavalls: registration', url: 'https://trailmenorca.es/en/inscripcion/', checked: '2026-12-06'}
+  more:
+  - {label: 'Trail Menorca Camí de Cavalls: regulations', url: 'https://www.trailmenorca.es/en/reglamento/', checked: '2026-12-06'}
+- id: swissalpine-k78
+  name: Swissalpine K78
+  series: independent
+  place: Flims Laax (start and finish at Prau la Selva, Flims)
+  country: Switzerland
+  continent: europe
+  km: [78.4]
+  distances: K78 78.4 km; also K42 and hiking events
+  climb: About 4,541 m up and down (K78)
+  terrain: [mountain, trail]
+  format: single
+  month: [7]
+  entry: [open]
+  entry_note: Registration is online through Datasport. The 2027 K78 is on Saturday 17 July, starting at 5am in Flims.
+  note: The course passes the Ruinaulta, a gorge the organizer says was created by the Flims rockslide around 9,000 years ago.
+  time_limit:
+  - {km: 78.4, hours: 20}
+  link: {label: 'Swissalpine: K78', url: 'https://swissalpine.ch/en/trails/k78/', checked: '2026-12-06'}
+  more:
+  - {label: 'Swissalpine: registration', url: 'https://swissalpine.ch/en/running/registration/', checked: '2026-12-06'}
+- id: transvulcania
+  name: Transvulcania Ultramarathon
+  series: independent
+  place: Fuencaliente Lighthouse to Los Llanos de Aridane, La Palma, Canary Islands
+  country: Spain
+  continent: europe
+  km: [73]
+  distances: 73.06 km ultramarathon; the event also has a marathon, a half marathon, a vertical kilometer and a 12K Light
+  climb: 4,350 m+
+  terrain: [mountain, island]
+  format: single
+  month: [5]
+  entry: [open]
+  entry_note: Registration for the 2027 event (6 to 8 May) opened on the official website; on 6 December 2026 the ultramarathon's page offered a waiting list. Kit includes a vest or belt with water, a headlamp with a red rear light, an emergency blanket and a whistle.
+  note: The ultra starts at 6am at the Fuencaliente Lighthouse, and the finish in Los Llanos de Aridane closes at 10pm.
+  time_limit:
+  - {km: 73, hours: 16}
+  link: {label: 'Transvulcania: Ultramarathon', url: 'https://transvulcania.com/en/modalities/transvulcania-ultramarathon/', checked: '2026-12-06'}
+  more:
+  - {label: 'Transvulcania 2027 opens registration', url: 'https://transvulcania.com/en/transvulcania-adidas-2027-opens-registration-following-a-historic-event-that-set-eight-records/', checked: '2026-12-06'}
+  - {label: 'Transvulcania: regulation', url: 'https://transvulcania.com/en/regulation/', checked: '2026-12-06'}
+- id: fiambala-desert-trail
+  name: Fiambalá Desert Trail
+  series: independent
+  place: Fiambalá, Catamarca
+  country: Argentina
+  continent: south-america
+  km: [97, 50]
+  distances: Three-stage race of 97 km (25, 29 and 43 km); one-day races of 50, 35, 24 and 12 km
+  terrain: [desert, mountain]
+  format: stage
+  month: [4]
+  entry: [open]
+  entry_note: Register online through mistiempos.com.ar; the 2027 event runs from 19 to 24 April. The organizer advises protective glasses, gaiters and suitable clothing.
+  note: The town sits at 1,550 m, and runners in the stage race sleep in domes.
+  link: {label: 'Fiambalá Desert Trail 2027', url: 'https://southtrail.myportfolio.com/fiambala-desert-trail-2027', checked: '2026-12-06'}
+- id: tahoe-rim-trail-100
+  name: Tahoe Rim Trail Endurance Runs
+  series: independent
+  place: Carson City, Nevada (start at Western Nevada College)
+  country: USA
+  continent: north-america
+  km: [161, 100, 50]
+  distances: 100 miles (about 102 miles), 100 km and 50 km; also a 23 km fun run
+  climb: 18,140 ft (about 5,530 m) on the 100 miles
+  terrain: [mountain, trail]
+  format: single
+  month: [7]
+  entry: [qualifier]
+  entry_note: Registration for 17 to 18 July 2027 opens on 6 December 2026. 100-mile runners need a qualifying time (50 miles under 15 hours, 100 km under 22 hours, or an official 100-mile trail race, run since 1 July 2025) and eight hours of trail work between 1 July 2026 and 30 June 2027; anyone who misses the work is moved to the 100 km.
+  note: The course runs on high-elevation single track and dirt roads; the 100-mile finish closes at 5pm on Sunday, 36 hours after the start.
+  time_limit:
+  - {km: 161, hours: 36}
+  entry_dates:
+  - {date: '2026-12-06', what: 'Registration opens for the 2027 race', url: 'https://trter.com/', checked: '2026-12-06'}
+  link: {label: 'Tahoe Rim Trail Endurance Runs: 100 mile', url: 'https://trter.com/details/100-mile-event/', checked: '2026-12-06'}
+  more:
+  - {label: 'Tahoe Rim Trail Endurance Runs: home page', url: 'https://trter.com/', checked: '2026-12-06'}
+- id: speedgoat-by-utmb
+  name: Speedgoat Mountain Races by UTMB
+  series: utmb
+  place: Snowbird, Little Cottonwood Canyon
+  country: USA
+  continent: north-america
+  km: [50]
+  distances: 50 km (3,450 m+); also 31 km, 10 km and The Summit (5.6 km)
+  climb: 3,450 m+ (50 km)
+  terrain: [mountain]
+  format: single
+  month: [7]
+  entry: [open]
+  entry_note: Registrations are open for 22 to 24 July 2027 (the 50K is on 24 July); the 50K and 30K each carry 2 UTMB Running Stones.
+  note: The whole event is hosted at Snowbird, and the race is known for rugged vertical gain and technical terrain.
+  link: {label: 'Speedgoat Mountain Races by UTMB', url: 'https://speedgoat.utmb.world', checked: '2026-12-06'}
+- id: plain-100
+  name: Plain 100
+  series: independent
+  place: Lake Wenatchee area, Eastern Washington
+  country: USA
+  continent: north-america
+  km: [161, 100]
+  distances: 100 miles (two loops) and 100 km (one loop)
+  terrain: [mountain, trail]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Registration for 18 to 19 September 2027 is online; the site told runners to expect an email or Facebook post in late September when the 2027 race opens. The 2026 race was cancelled after the Little Giant fire closed trails on the course.
+  note: There are no pacers, no course flagging and no aid on the course except at Deep Creek between the loops, so you find your own way and carry your own supplies; the site says about 50% now finish.
+  link: {label: 'Plain 100: home page', url: 'https://www.plain100.com/', checked: '2026-12-06'}
+  more:
+  - {label: 'Plain 100: race rules', url: 'https://www.plain100.com/race-rules', checked: '2026-12-06'}
+- id: cruel-jewel-100
+  name: Cruel Jewel 100
+  series: independent
+  place: Camp Morganton, Blue Ridge, Georgia
+  country: USA
+  continent: north-america
+  km: [167]
+  distances: 104 miles
+  climb: 33,000 ft (about 10,060 m)
+  terrain: [mountain, trail]
+  format: single
+  month: [5]
+  entry: [qualifier]
+  entry_note: Registration is open for 14 to 16 May 2027. You need a finish in any 100-mile trail race, the Cruel Jewel 50 in under 20 hours, or a finish in the H9 Phat 50.
+  note: The race starts at noon on Friday on sometimes technical single track, with strict aid-station cut-offs; the 2027 race qualifies for the 2028 Western States and Hardrock lotteries.
+  time_limit:
+  - {km: 167, hours: 48}
+  link: {label: 'Dumass Events: Cruel Jewel 100', url: 'https://dumassevents.com/cruel-jewel-100/', checked: '2026-12-06'}
+- id: deep-japan-ultra-100
+  name: Deep Japan Ultra 100
+  series: independent
+  place: Uonuma, Nagaoka, Sanjo and Kamo, Niigata (reception in Yuzawa)
+  country: Japan
+  continent: asia
+  km: [160, 80]
+  distances: 160 km, 80 km and 30 km
+  terrain: [mountain, trail]
+  format: single
+  month: [6]
+  entry: [qualifier]
+  entry_note: Apply in advance through Run Japan from 25 September 2026 to 26 February 2027 (220 places in the 160 km). The 160 km needs ITRA points (10 or more from up to three races, or 6 from one race, earned 25 September 2022 to 26 February 2027, with at least one race since 25 September 2025) or a finish at an official test-run camp, and you must be 20 or over; the overview also lists a UTMB Index category (100M) for the 160 km.
+  note: Ropes, chains and ladders are fixed along the course, which crosses bear habitat and was set with care for rare birds of prey.
+  time_limit:
+  - {km: 160, hours: 46}
+  entry_dates:
+  - {date: '2027-02-26', what: 'Entry closes for the June 2027 race', url: 'https://www.deepjapanultra.com/overview-en', checked: '2026-12-06'}
+  link: {label: 'Deep Japan Ultra 100: overview', url: 'https://www.deepjapanultra.com/overview-en', checked: '2026-12-06'}
+  more:
+  - {label: 'Deep Japan Ultra 100: regulations', url: 'https://www.deepjapanultra.com/regulations-en', checked: '2026-12-06'}
+- id: tmbt-ultra-trail
+  name: The Most Beautiful Thing (TMBT) Ultra-Trail
+  series: independent
+  place: Kota Belud to Kundasang, Sabah
+  country: Malaysia
+  continent: asia
+  km: [109, 50]
+  distances: 109 km, 50 km, a 37 km night race, 30 km, 12 km and a 7.5 km fun run
+  terrain: [mountain, trail]
+  format: single
+  month: [9]
+  entry: [open]
+  entry_note: Register through the race website; the 2027 race is set for 11 and 12 September. The page says its information is still for 2026 and will be updated.
+  note: First run in 2011, it calls itself Malaysia's oldest Ultra-Trail marathon; the course crosses steep ridges and river valleys on hanging, bamboo and log bridges, with a high point just under 2,000 m.
+  time_limit:
+  - {km: 109, hours: 33}
+  link: {label: 'TMBT Ultra-Trail: race info', url: 'https://www.borneoultra.com/tmbt1/race-info', checked: '2026-12-06'}
+  more:
+  - {label: 'TMBT Ultra-Trail: itinerary', url: 'https://www.borneoultra.com/tmbt1/race-info/itinerary', checked: '2026-12-06'}
+- id: coast-to-kosci
+  name: Coast to Kosci
+  series: independent
+  place: Twofold Bay (Boydtown Beach) near Eden to Charlotte Pass, via the summit of Mt Kosciuszko, New South Wales
+  country: Australia
+  continent: oceania
+  km: [240]
+  distances: 240 km
+  terrain: [road, trail, mountain]
+  format: single
+  month: [11]
+  entry: [application]
+  entry_note: An invitational race for around 60 runners; each June the race directors announce when applications open. First-timers need two ultras in 2026/2027, one of them in 2027 - a primary race of at least 100 miles on trail, 180 km in 24 hours on track or road, or 30 backyard laps - and a secondary race of at least 100 km. Under the 2025 rules every runner must bring a dedicated support crew and vehicle.
+  note: The 2027 race starts on 19 November and runners have up to 46 hours; under the 2025 rules pacers are compulsory on the climbs of Big Jack, Beloka Hill and the summit path.
+  time_limit:
+  - {km: 240, hours: 46}
+  link: {label: 'Coast To Kosci: home page', url: 'https://coasttokosci.com/home/', checked: '2026-12-06'}
+  more:
+  - {label: 'Coast To Kosci: qualifying criteria', url: 'https://coasttokosci.com/qualifying-criteria/', checked: '2026-12-06'}
+  - {label: 'Coast To Kosci: race rules 2025 (PDF)', url: 'https://coasttokosci.com/wp-content/uploads/2025-Coast-To-Kosci-Race-Rules.pdf', checked: '2026-12-06'}
 guides:
 - slug: kit-by-environment
   title: Ultra running kit for mountains, desert, snow, jungle and lowland trails
@@ -4430,7 +4699,7 @@ guides:
   title: Crews and pacers in an ultra, and the rules that come with them
   short: Who may help you, where, and how
   seo_title: 'Ultra crew and pacer rules: what races allow'
-  description: Where crews may meet you, when a pacer may join and what they must not carry, from the rules of Western States, Centurion, Lakeland and UTMB.
+  description: Where crews may meet you, when a pacer may join and what they must not carry, from the rules of Western States, Badwater, Spartathlon, Centurion, Lakeland and UTMB.
   standfirst: Some ultras let friends meet you at checkpoints and run the last miles beside you. Others ban outside help altogether. The rules differ a lot from race to race, and breaking them can cost you the finish.
   detail:
   - h: Crew, pacer, supporter
@@ -4448,7 +4717,7 @@ guides:
     after: Taken from each race's pages opened on 20 November 2026. Check your own year's version before race day.
   - h: What a pacer may not do
     p:
-    - At Western States a pacer mostly keeps you company. Pacers may help fill bottles and restock at aid stations, but the pacer rules say they may not carry water, food, torches, shoes, clothing or other supplies for their runner, or give any other physical help. Carrying for your runner, known as muling, is "expressly forbidden". Pacers may carry their own food and supplies.
+    - At Western States a pacer mostly keeps you company. Pacers may help fill bottles and restock at aid stations, but the pacer rules say they may not carry water, food, flashlights, clothing, poles, medical or other supplies for their runner, or give any other physical help. Carrying for your runner, known as muling, is "strictly forbidden". Pacers may carry their own food and supplies.
     - Pacers there must enter and leave each aid station with their runner, and may not run ahead into an aid station to speed up refuelling. If the runner drops out, the pacer may not carry on along the trail alone. Each runner is issued three pacer numbers, used one at a time at set change points.
     - Centurion's Autumn 100 is just as strict about the company. Its supporter page says that if your runner has a pacer, only that pacer may run with them, and that running with them even "just for a few minutes" counts as pacing.
   - h: What a crew should know
@@ -4456,17 +4725,28 @@ guides:
     - Parking and access are where crews most often get their runner into trouble. Western States allows one crew vehicle per runner at most aid stations, does not allow motorhomes into any aid station except Foresthill, and lists aid stations that crews cannot reach by car at all. Centurion's South Downs Way 100 allows one crew vehicle no bigger than a long-wheelbase van and tells crews never to park illegally or block the road.
     - At Western States, crews must stay within 200 yards of the aid station while they help their runner, and in Foresthill they may give help at one place only. The crew advice page warns that stopping or parking at the Highway 49 crossing risks the runner's disqualification.
     - UTMB Mont-Blanc's 2027 regulations say a runner can be penalised or disqualified when their supporters break the rules. Their penalty table for the OCC, MCC and ETC races gives 30 minutes for help or crewing outside the authorised zones and 10 minutes for each time a runner is accompanied outside the tolerance zones, and says a failure by supporters to follow the organisers' instructions on parking, access or restricted areas is a breach of the rules.
+  - h: Races where you must bring a crew
+    p:
+    - On the long road ultras the rules turn round. Badwater 135 requires every runner to bring their own support crew of two to four people, at least two of them licensed to drive, in no more than one four-wheeled vehicle. Pacers may not join until mile 42 at the Stovepipe Wells checkpoint, though runners aged 65 or older may have one from mile 3.5. The rules also say runners must move under their own power, with no pushing, supporting or other physical help.
+    - Coast to Kosci in Australia, 240 km (149 miles) from the coast near Eden to the summit of Mount Kosciuszko and back down to Charlotte Pass, also makes a dedicated support crew and vehicle compulsory. Its 2025 rules allow only one support vehicle with a runner at a time, ban help from a moving vehicle, and let a pacer join after sunset (about 8:30pm on the Friday). Pacers there are compulsory on the climbs of Big Jack, Beloka Hill and the summit path.
+    - "One difference is worth knowing before you borrow a plan from another race: Coast to Kosci's 2025 rules say pacers \"may act as mules\" for their runners, the very thing Western States strictly forbids, while still banning physical help. Same job title, opposite rule."
+  - h: Crews allowed only at set checkpoints
+    p:
+    - Spartathlon in Greece sits in between. Its 2026 technical briefing lists 16 checkpoints where support crews may help (CPs 12, 22, 26, 29, 32, 35, 40, 43, 47, 52, 57, 60, 65, 68, 72 and 75) and says any help from crew members at other checkpoints, or between them, is strictly prohibited.
+    - The same briefing forbids driving alongside or near your runner, or accompanying them even on foot. Race officials can give a yellow card for a breach by the runner or the crew, and a second yellow card disqualifies the runner.
   - h: If your race allows neither
     p:
     - Plenty of good races are run with no crew and no pacer, and some runners prefer them. The aid stations do the crew's job, so read your race's aid station list and drop bag rules early. The Autumn 100 rules also forbid storing your own supplies along the trail, with a two-hour penalty, so everything you need comes from the aid stations, a drop bag the race allows, or your pack.
     - Your friends can still come. Ask the race where supporters are welcome, and point them at the finish.
   faq:
   - q: Can my pacer carry my water or food?
-    a: Not at Western States, where muling is expressly forbidden and pacers may carry only their own supplies. Other races set their own rules, so read your race's pacer page.
+    a: Not at Western States, where muling is strictly forbidden and pacers may carry only their own supplies. Other races set their own rules, so read your race's pacer page.
   - q: Can a friend run with me for a few minutes?
     a: Only where your race allows pacers, and only on the stretch it allows. Centurion's Autumn 100 counts even a few minutes beside you as pacing, and Lakeland does not allow pacers at all, apart from friends and family joining 50 runners on the first loop round Dalemain.
   - q: How old must a pacer be?
     a: At Western States, 18 or over, with exceptions asked for in advance from the race director. Check your own race's rules.
+  - q: Do any ultras make a crew compulsory?
+    a: Yes. Badwater 135 requires a crew of two to four people in one vehicle, and Coast to Kosci's 2025 rules require a dedicated support crew and vehicle for every runner. Most trail ultras do not, so read your race's own rules.
   kit:
   - {name: Folding camping chair, why: 'check the crew point allows chairs and that it packs small enough for the one crew vehicle', url: 'https://www.amazon.co.uk/s?k=compact+folding+camping+chair'}
   - {name: Crew box or large storage crate, why: 'check it fits the boot alongside your runner''s drop bag, and label it with the runner''s name and number', url: 'https://www.amazon.co.uk/s?k=storage+crate+with+lid'}
@@ -4480,6 +4760,9 @@ guides:
   - {label: 'Centurion Running, South Downs Way 100 2026: crew instructions', url: 'https://onecommunity.centurionrunning.com/races/south-downs-way-100-2026/section/crew%20instructions', checked: '2026-11-20'}
   - {label: 'Montane Lakeland 50 and 100, 4 weeks to go: spectating (26 June 2026)', url: 'https://lakeland100.com/2026/06/26/family-and-friends-supporting-on-the-course/', checked: '2026-11-20'}
   - {label: 'HOKA UTMB Mont-Blanc, 2027 regulations', url: 'https://montblanc.utmb.world/races-runners/other-information/regulation', checked: '2026-11-20'}
+  - {label: 'Badwater, Badwater 135 (event page and rules)', url: 'https://www.badwater.com/event/badwater-135/', checked: '2026-12-06'}
+  - {label: 'Coast To Kosci, Race Rules 2025 (10 September 2025, PDF)', url: 'https://coasttokosci.com/wp-content/uploads/2025-Coast-To-Kosci-Race-Rules.pdf', checked: '2026-12-06'}
+  - {label: 'Spartathlon, Technical Briefing 2026', url: 'https://www.spartathlon.gr/en/technical-briefing-2026/', checked: '2026-12-06'}
 - slug: running-through-the-night
   title: Running through the night in an ultra
   short: Lights, cold, sleepiness and roads after dark
