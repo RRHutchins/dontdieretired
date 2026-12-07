@@ -1943,6 +1943,296 @@ events:
   see_note: "Korea Tourism Organization says the festival's Firefly Mystery Exploration program takes visitors directly to firefly habitats to see them glow in the wild. The festival is run by the Muju Firefly Festival Committee, hosted by Muju-gun."
   note: "Korea Tourism Organization says the fireflies of Muju are a designated Natural Monument of Korea."
   link: {label: "Korea Tourism Organization (VisitKorea): Muju Firefly Festival", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96367", checked: "2026-12-05"}
+- id: lyrid-meteor-shower
+  name: Lyrid meteor shower
+  type: sky
+  place: Anywhere away from street lights (the Royal Observatory's guide is written for the UK)
+  country: UK
+  continent: europe
+  month:
+  - 4
+  when: Active 16 to 25 April; the Royal Observatory's Lyrid guide gives the 2027 peak as the night of 23 April (its shower
+    calendar says 22 April)
+  see:
+  - own
+  see_note: The Royal Observatory says the early morning of the peak day is generally the best time, once the radiant in Lyra
+    has risen in the east after midnight. It suggests lying on the ground to see as much sky as possible.
+  note: The Royal Observatory calls the Lyrids "the oldest recorded meteor shower still visible today," first recorded in
+    687 BCE. It links them to Comet Thatcher and lists about 18 meteors an hour at the peak, "bright fast meteors, some with
+    trains." In 2027 the peak falls a few days after the full Moon.
+  link:
+    label: 'Royal Observatory Greenwich: Lyrid meteor shower 2027, when and where to see it'
+    url: https://www.rmg.co.uk/stories/space-astronomy/lyrid-meteor-shower-when-where-see-it-uk
+    checked: '2026-12-07'
+  more:
+  - label: 'Royal Observatory Greenwich: meteor shower calendar 2026 and 2027'
+    url: https://www.rmg.co.uk/stories/space-astronomy/meteor-shower-guide-2026
+    checked: '2026-12-07'
+- id: eta-aquariid-meteor-shower
+  name: Eta Aquariid meteor shower
+  type: sky
+  place: Anywhere away from street lights; the Royal Observatory says the shower favors the Southern Hemisphere
+  country: UK
+  continent: europe
+  month:
+  - 4
+  - 5
+  when: Active 19 April to 28 May; peak between midnight and dawn on 6 May 2027
+  see:
+  - own
+  see_note: The Royal Observatory says the meteors are visible with the naked eye, so no binoculars or telescope are needed.
+    Look to the eastern sky before dawn, away from street lights, let your eyes adjust, and dress warmly.
+  note: The Royal Observatory links the Eta Aquariids to Halley's Comet and lists about 40 meteors an hour at the peak, entering
+    the atmosphere at up to 43 miles (70 km) per second. The shower sits low in the sky from northern places like the UK.
+    The 2027 peak coincides with a new Moon, which it calls "optimum conditions for spotting faint meteors."
+  link:
+    label: 'Royal Observatory Greenwich: Eta Aquariid meteor shower 2027, when and where to see it in the UK'
+    url: https://www.rmg.co.uk/stories/space-astronomy/eta-aquariid-meteor-shower-2027-when-where-see-it-uk
+    checked: '2026-12-07'
+  more:
+  - label: 'Royal Observatory Greenwich: meteor shower calendar 2026 and 2027'
+    url: https://www.rmg.co.uk/stories/space-astronomy/meteor-shower-guide-2026
+    checked: '2026-12-07'
+- id: washington-dc-cherry-blossom
+  name: Washington DC cherry blossoms
+  type: season
+  place: Tidal Basin, National Mall, Washington DC
+  country: USA
+  continent: north-america
+  month:
+  - 3
+  - 4
+  when: The National Park Service says peak bloom is most likely between the last week of March and the first week of April;
+    in 2026 it came on March 26
+  see:
+  - own
+  see_note: The National Park Service tracks the Tidal Basin's Yoshino cherries through five bud stages on its Bloom Watch
+    page, from green bud to "puffy blossoms," and says the trees typically bloom for several days.
+  note: The National Park Service defines peak bloom as the day 70% of the Yoshino blossoms are open. It says 3,020 trees
+    of twelve varieties were shipped from Yokohama as a gift from Tokyo, and the first two were planted on the Tidal Basin's
+    northern bank on March 27, 1912, by First Lady Helen Herron Taft and Viscountess Chinda. The National Cherry Blossom Festival
+    grew from that ceremony.
+  activity: see-the-cherry-blossom-in-dc
+  link:
+    label: 'National Park Service: Bloom Watch'
+    url: https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm
+    checked: '2026-12-07'
+  more:
+  - label: 'National Park Service: History of the Cherry Trees'
+    url: https://www.nps.gov/subjects/cherryblossom/history-of-the-cherry-trees.htm
+    checked: '2026-12-07'
+- id: rakiura-dark-sky-sanctuary
+  name: Stargazing on Stewart Island/Rakiura
+  type: sky
+  place: Stewart Island/Rakiura, south of the South Island
+  country: New Zealand
+  continent: oceania
+  month:
+  - 6
+  - 7
+  - 8
+  when: Tourism New Zealand says stargazing works year-round but winter (June to August) is the best time
+  see:
+  - own
+  - guided
+  - boat
+  see_note: Tourism New Zealand says the ferry takes about an hour from Bluff and flights about 30 minutes from Invercargill.
+    On the island, a Twinkle Dark Sky Tour runs at nearly 47 degrees south, which it calls "possibly the southernmost astrotour
+    in the world."
+  note: Tourism New Zealand says Rakiura means "the land of glowing skies" in Māori, after the aurora australis that often
+    appears there. The island became an International Dark Sky Sanctuary in 2019 and is "virtually free of light pollution."
+    Over 85% of it is national park.
+  link:
+    label: 'Tourism New Zealand: top 10 stargazing experiences'
+    url: https://www.newzealand.com/us/feature/top-10-stargazing-experiences/
+    checked: '2026-12-07'
+  more:
+  - label: 'Tourism New Zealand: Stewart Island/Rakiura'
+    url: https://www.newzealand.com/us/stewart-island-rakiura/
+    checked: '2026-12-07'
+- id: warrumbungle-dark-sky-park
+  name: Stargazing in Warrumbungle National Park
+  type: sky
+  place: Warrumbungle National Park, near Coonabarabran, New South Wales
+  country: Australia
+  continent: oceania
+  when: All clear nights; NSW National Parks gives no best season
+  see:
+  - own
+  - guided
+  see_note: NSW National Parks says you can camp in the park, for example at Burbie Camp or Camp Blackman. Siding Spring Observatory
+    has no public stargazing, but private observatories in Coonabarabran put on regular night shows; call ahead, as shows
+    depend on the weather.
+  note: NSW National Parks calls Warrumbungle "Australia's first Dark Sky Park and the first in the southern hemisphere."
+    It credits clear skies, low humidity and high altitude, and says there will be no street lighting in the Dark Sky Park
+    area. The Siding Spring Observatory research facility sits nearby.
+  link:
+    label: 'NSW National Parks: Dark Sky Parks'
+    url: https://www.nationalparks.nsw.gov.au/conservation-and-heritage/our-parks/dark-sky-parks
+    checked: '2026-12-07'
+  more:
+  - label: 'NSW National Parks: The starriest skies in NSW, Warrumbungle National Park'
+    url: https://www.nationalparks.nsw.gov.au/get-inspired/stories/the-starriest-skies-in-nsw-warrumbungle-national-park
+    checked: '2026-12-07'
+- id: exmoor-dark-sky-reserve
+  name: Stargazing in the Exmoor Dark Sky Reserve
+  type: sky
+  place: Exmoor National Park, Somerset and Devon
+  country: UK
+  continent: europe
+  when: All clear nights; the park's Dark Skies Festival ran 16 October to 1 November in 2026
+  see:
+  - own
+  - guided
+  see_note: Exmoor National Park suggests its Dark Sky Discovery Trail, "a short waymarked route through some of the darkest
+    parts of Exmoor." Its autumn Dark Skies Festival has had over 70 events, including astronomy and planetarium sessions
+    and bioluminescence walks.
+  note: Exmoor National Park says it was designated an International Dark Sky Reserve in 2011, and its festival page quotes
+    BBC Sky at Night calling Exmoor "Europe's first." The park says you can see "literally thousands of stars" and the Milky
+    Way with the naked eye.
+  link:
+    label: 'Exmoor National Park: Stargazing and Dark Skies'
+    url: https://www.exmoor-nationalpark.gov.uk/exmoor-for-everyone/stargazing-and-dark-skies
+    checked: '2026-12-07'
+  more:
+  - label: 'Exmoor National Park: Exmoor Dark Skies Festival'
+    url: https://www.exmoor-nationalpark.gov.uk/exmoor-for-everyone/stargazing-and-dark-skies/exmoor-dark-skies-festival
+    checked: '2026-12-07'
+- id: rottnest-quokkas
+  name: Quokkas on Rottnest Island
+  type: living
+  place: Rottnest Island (Wadjemup), off Perth, Western Australia
+  country: Australia
+  continent: oceania
+  when: All year; the Rottnest Island Authority says early morning or late afternoon is the time to spot them
+  see:
+  - own
+  see_note: The Rottnest Island guide names spots such as Garden Lake, the Ngank Yira Bidi trail to Bickley Bay, Digby Drive
+    and Bovell Way. You cannot touch or feed quokkas, and if one hops within about 6.5 feet (2 m), you should move back.
+  note: Rottnest Island says it has "the world's largest quokka population." Quokkas, kwoka in Noongar, are small marsupials
+    related to kangaroos and wallabies. They are nocturnal and often sleep through the day.
+  link:
+    label: 'Rottnest Island: Quokka spotting'
+    url: https://www.rottnestisland.com/visit/guides-tips/your-guide-to-spotting-quokkas-on-rottnest-island
+    checked: '2026-12-07'
+- id: andasibe-indri-lemurs
+  name: Indri lemurs of Andasibe-Mantadia
+  type: living
+  place: Andasibe-Mantadia National Park, eastern Madagascar
+  country: Madagascar
+  continent: africa
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  when: Madagascar National Parks says the best time to visit is the dry season, May to October
+  see:
+  - guided
+  see_note: Madagascar National Parks says guiding with local guides is compulsory, on marked circuits such as the 3-hour
+    Tsakoka trail for lemurs. Madagascar's tourism office says a morning hike is when you hear the indris singing through
+    the forest.
+  note: Madagascar's tourism office says the park, about three hours from the capital, shelters the indri, which it calls
+    "the biggest lemur of the world." Madagascar National Parks lists 14 lemur species in the park, which lies 87 miles (140
+    km) from the capital.
+  link:
+    label: 'Madagascar National Parks: Mantadia'
+    url: https://parcs-madagascar.com/en/parc/mantadia-2/
+    checked: '2026-12-07'
+  more:
+  - label: 'Madagascar Tourism Board: Andasibe-Mantadia National Park'
+    url: https://madagascar-tourisme.com/en/discover/the-east/andasibe-mantadia/
+    checked: '2026-12-07'
+- id: amboseli-elephants
+  name: Amboseli elephants under Kilimanjaro
+  type: living
+  place: Amboseli National Park, southern Kenya
+  country: Kenya
+  continent: africa
+  when: All year; Kenya Wildlife Service says Kilimanjaro is clearly visible on clear days in the early mornings and afternoons
+  see:
+  - vehicle
+  see_note: Kenya Wildlife Service says the park is reached by road through the Iremito, Kimana and Meshanani gates, about
+    137 miles (220 km) from Nairobi via Namanga, or by light aircraft to Kimana airstrip, and lists daily vehicle charges.
+    Activities include game viewing, bird watching and balloon safaris.
+  note: Kenya Wildlife Service says a single safari can bring "up to fifty herds of elephants" into close view. Springs linked
+    to Mount Kilimanjaro feed several swamps in the park, and Observation Hill gives a panoramic view.
+  link:
+    label: 'Kenya Wildlife Service: Amboseli National Park'
+    url: https://www.kws.go.ke/amboseli-national-park
+    checked: '2026-12-07'
+- id: jeju-canola-flowers
+  name: Jeju canola flowers
+  type: season
+  place: Jeju Island, including Noksan-ro in Gasi-ri, Seopjikoji and Sanbangsan
+  country: South Korea
+  continent: asia
+  month:
+  - 3
+  - 4
+  when: Visit Jeju says the best time to see canola blossoms is late March to April
+  see:
+  - own
+  see_note: Visit Jeju says Noksan-ro, the "Canola Flower Road" in Gasi-ri, lets you see canola and cherry blossoms together
+    along the roadside. The Seogwipo Canola Flower Festival is held nearby; in 2026 it ran 4 to 5 April.
+  note: Visit Jeju describes "waves of yellow canola flowers swaying in the spring breeze" at the Seogwipo festival, and calls
+    the canola festival on Noksan-ro one held for more than 30 years. It also lists Seopjikoji and Sanbangsan Mountain as
+    canola spots.
+  link:
+    label: 'Visit Jeju: Beautiful places to see spring flowers in Jeju'
+    url: https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000009553&menuId=DOM_000001832000000000
+    checked: '2026-12-07'
+  more:
+  - label: 'Visit Jeju: The 43rd Seogwipo Canola Flower Festival'
+    url: https://www.visitjeju.net/en/festival/view?contentsid=CNTS_300000000014187
+    checked: '2026-12-07'
+- id: grafton-jacaranda
+  name: Grafton jacaranda season
+  type: season
+  place: Grafton, Clarence Valley, New South Wales
+  country: Australia
+  continent: oceania
+  month:
+  - 10
+  - 11
+  when: Destination NSW lists Grafton's jacarandas for October to November; the festival usually runs late October into early
+    November
+  see:
+  - own
+  - guided
+  see_note: Destination NSW suggests cycling Grafton's wide tree-lined streets under the blossoms. The festival's Visit NSW
+    event page lists walking tours and a hop-on hop-off bus; in 2026 the festival ran 30 October to 8 November.
+  note: Destination NSW says Grafton, the "Jacaranda Capital," has more than 1,700 jacaranda trees, including the oldest in
+    the state, and its festival brings parades, floats and the crowning of a jacaranda queen. The festival's Visit NSW event
+    page says it started in 1934 and calls it "Australia's oldest floral festival."
+  link:
+    label: 'Visit NSW: Where to see spring flowers in bloom in NSW'
+    url: https://www.visitnsw.com/articles/spring-flowers-in-nsw
+    checked: '2026-12-07'
+  more:
+  - label: 'Visit NSW: Grafton Jacaranda Festival'
+    url: https://www.visitnsw.com/destinations/north-coast/clarence-valley/grafton/events/grafton-jacaranda-festival-3
+    checked: '2026-12-07'
+- id: ballestas-islands-wildlife
+  name: Humboldt penguins and sea lions of the Ballestas Islands
+  type: living
+  place: Ballestas Islands, off Paracas, Ica region
+  country: Peru
+  continent: south-america
+  when: All year; PromPerú gives no best season
+  see:
+  - boat
+  see_note: PromPerú says boat excursions to the Ballestas Islands leave from El Chaco Pier or the Paracas Tourist Marina,
+    about 3 hours 10 minutes overland from Lima.
+  note: PromPerú says the boat trip passes colonies of sea lions and flocks of guano birds, alongside Humboldt penguins. On
+    the way you can see El Candelabro, a huge geoglyph etched into the coastal dunes. Paracas takes its name from the powerful
+    local sandstorms.
+  link:
+    label: 'PromPerú (Peru.travel): Paracas and Ballestas Islands'
+    url: https://www.peru.travel/attractions/paracas-and-ballestas-islands
+    checked: '2026-12-07'
 guides:
 - slug: 2027-total-solar-eclipse
   title: How to see the 2027 total solar eclipse safely, and where
@@ -2321,7 +2611,7 @@ guides:
   title: How to photograph the night sky
   short: Night sky photography
   seo_title: 'How to photograph the night sky: stars, star trails, the Moon and the aurora'
-  description: Simple camera and phone settings for stars, star trails, the Moon, the northern lights and a solar eclipse, how to focus in the dark, where to go and how to keep your eyes and kit safe, from NASA, the National Park Service and Royal Museums Greenwich.
+  description: Simple camera and phone settings for stars, star trails, meteors, comets, the Moon, the northern lights and a solar eclipse, how to focus in the dark, where to go and how to keep your eyes and kit safe, from NASA, the National Park Service and Royal Museums Greenwich.
   standfirst: "You do not need an expensive camera to start. A tripod, a dark place and a few settings you can learn in daylight will get you your first starry sky. Here is how, taken from NASA, the US National Park Service and the astronomers at Royal Museums Greenwich."
   detail:
   - h: What you need
@@ -2352,6 +2642,16 @@ guides:
   - h: The Moon
     p:
     - "The Moon is bright, so it needs the opposite of star settings. RMG's guide suggests a telephoto lens of about 250 mm to start, a low ISO, and slightly underexposing \"to prevent bright details burning out\"; with an SLR on a long telescope and a tripod, a shutter speed of 1/30 of a second is fine. NASA's smartphone guide notes that a phone held behind the eyepiece of a modest telescope, or even binoculars, can do very well."
+  - h: Meteor showers
+    p:
+    - "Meteors are quick and you cannot tell where the next one will be, so the trick is to cover a lot of sky. NASA's guide to photographing a meteor shower, by Lyle Tavernier, says a wide-angle lens captures more of the sky, while a telephoto lens covers a smaller patch where a meteor is less likely to appear. It says meteor photography needs long exposures, so use a tripod (sandbags on the legs steady it), and a remote cable or the self-timer to avoid shaking the camera."
+    - "At night, NASA says, autofocus will struggle: set the focus near infinity, take test shots and zoom in on a star to fine-tune it. NASA says to aim the camera toward the general area of sky the meteors seem to come from (astronomers call it the radiant), and dim the camera's screen to keep your eyes adapted to the dark."
+    - "To keep stars as points, NASA uses the \"500 rule\": divide 500 by your lens's focal length in millimeters to get the longest exposure in seconds, so 25 seconds for a 20 mm lens. It suggests setting shutter priority at that time, letting the camera choose the rest, and changing one setting at a time if the picture is too dark. Rates peak, it says, in the hours after midnight and before dawn, so bring a lounge chair or a blanket."
+    - "The Royal Observatory's own meteor advice is for your eyes: give them at least 15 minutes to adjust, and leave binoculars and telescopes at home because they shrink the patch of sky you can see. Our spectacle finder lists the main showers with their 2027 peaks."
+  - h: Comets
+    p:
+    - "Royal Museums Greenwich's guide to photographing comets lists a camera with a cable release, a sturdy tripod, binoculars and a star chart or app, and says to find out where the comet will be from astronomy magazines or a local astronomy club, then set up away from city lights with a clear view of that part of the sky."
+    - "To find it, the guide suggests a one-minute exposure with a 50 mm lens at ISO 1600, then enlarging the picture to look for a small fuzzy patch. For the main shots it switches to a 200 to 300 mm lens and takes several identical 30-second exposures, stacking them afterward: longer single exposures blur as the Earth turns."
   - h: Where and when to go
     p:
     - "Darkness matters most. NASA's smartphone guide calls location \"a huge factor\", though it also says not to be discouraged if you cannot travel to a dark site. The NPS suggests looking up a dark sky map, and RMG's photographers advise scouting a dark site ahead of time and choosing clear, still nights."
@@ -2420,6 +2720,9 @@ guides:
   - {label: 'NASA Science: total solar eclipse safety', url: 'https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/safety/', checked: '2026-11-27'}
   - {label: 'NASA: five tips from NASA for photographing a total solar eclipse (21 March 2024)', url: 'https://www.nasa.gov/science-research/five-tips-from-nasa-for-photographing-a-total-solar-eclipse/', checked: '2026-11-27'}
   - {label: 'NASA Science: five tips for photographing the annular solar eclipse on Oct. 14 (10 October 2023)', url: 'https://science.nasa.gov/solar-system/skywatching/five-tips-for-photographing-the-annular-solar-eclipse-on-oct-14/', checked: '2026-11-27'}
+  - {label: 'NASA Science: how to photograph a meteor shower (Lyle Tavernier)', url: 'https://science.nasa.gov/solar-system/how-to-photograph-a-meteor-shower/', checked: '2026-12-07'}
+  - {label: 'Royal Museums Greenwich: how to photograph comets', url: 'https://www.rmg.co.uk/stories/space-astronomy/how-photograph-comets', checked: '2026-12-07'}
+  - {label: 'Royal Observatory Greenwich: Perseid meteor shower 2027 guide', url: 'https://www.rmg.co.uk/stories/topics/perseid-meteor-shower-guide-uk-when-where-to-see', checked: '2026-12-07'}
 - slug: what-to-see-when
   title: "What to see when: nature's spectacles month by month"
   short: Month by month

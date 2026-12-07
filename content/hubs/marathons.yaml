@@ -2857,6 +2857,278 @@ events:
   link: {label: "Cadbury Marathon: the marathon", url: "https://cadburymarathon.com.au/marathon/", checked: "2026-12-05"}
   more:
   - {label: "Cadbury Marathon: home", url: "https://cadburymarathon.com.au/", checked: "2026-12-05"}
+- id: sofia-marathon
+  name: Wizz Air Sofia Marathon
+  series: independent
+  place: Sofia; start and finish in front of the National Art Gallery, Knyaz Alexander I Square
+  country: Bulgaria
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 2 x half-marathon relay, 10K (6.2 miles) and 5K (3.1 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - open
+  entry_note: Online registration only, through the official website; the organizer says registration is open until the places
+    are filled. The FAQ says marathon runners must be at least 16.
+  note: The 2027 race is on Sunday 10 October 2027, starting at 9am, with the half marathon the day before. The organizer's
+    FAQ says the marathon is two laps of a course that is flat apart from small, gentle climbs over bridges, with a cut-off
+    of 5 hours 30 minutes from the official start.
+  link:
+    label: 'Sofia Marathon: home page (2027 dates and start times)'
+    url: https://sofiamarathon.bg/en/
+    checked: '2026-12-07'
+  more:
+  - label: 'Sofia Marathon: 42 km marathon'
+    url: https://sofiamarathon.bg/en/distances/marathon-42km/
+    checked: '2026-12-07'
+  - label: 'Sofia Marathon: FAQ (2026 details)'
+    url: https://sofiamarathon.bg/en/faq/
+    checked: '2026-12-07'
+  time_limit:
+  - km: 42.2
+    hours: 5.5
+  time_limit_text: 5 hours 30 minutes from the official start (organizer FAQ)
+- id: kosice-peace-marathon
+  name: Košice Peace Marathon (Medzinárodný maratón mieru)
+  series: independent
+  place: Košice; start and finish on Hlavná ulica (Main Street)
+  country: Slovakia
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  distances: Marathon, half marathon and a four-person marathon relay, plus handbike and inline races
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Advance online registration is the only way to enter (2026 rules). The organizer had not posted the 2027 date
+    when we checked. Marathon runners must be 18 or over (2026 rules).
+  note: The organizer had not posted a 2027 date when we checked; the 2026 race (the 103rd) was on Sunday 4 October 2026,
+    with the marathon starting at 9am and a 6-hour time limit. The organizer calls it the oldest marathon in Europe (our translation).
+  link:
+    label: 'Košice Peace Marathon: 2026 race rules (Slovak)'
+    url: https://www.kosicemarathon.com/propozicie-mmm/
+    checked: '2026-12-07'
+  more:
+  - label: 'Košice Peace Marathon: press release, 29 September 2026 (Slovak, PDF)'
+    url: https://www.kosicemarathon.com/wp-content/uploads/2026/09/TS-MMM-29092026.pdf
+    checked: '2026-12-07'
+- id: rotorua-marathon
+  name: Red Stag Rotorua Marathon
+  series: independent
+  place: Around Lake Rotorua; start and finish at the event village outside the Novotel Rotorua Lakeside
+  country: New Zealand
+  continent: oceania
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles), the Marae to Marae Relay and a kids mini marathon
+  terrain:
+  - road
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  entry_note: Enter online through the organizer's site; it does not say whether entries are capped. Marathon runners must
+    be 18 or over on race day.
+  note: The 2027 race is on Saturday 1 May 2027; the start time had not been announced when we checked. The marathon runs
+    around Lake Rotorua, and for 2027 it runs anti-clockwise, the direction of the first race in 1965, which the organizer
+    calls the biggest change to the event in over 50 years.
+  walkers: true
+  walkers_note: The organizer says it welcomes walkers in all events, though walkers are not eligible for merit results or
+    awards.
+  link:
+    label: 'Red Stag Rotorua Marathon: Red Stag Marathon 2027'
+    url: https://www.rotoruamarathon.co.nz/race-options/marathon
+    checked: '2026-12-07'
+  more:
+  - label: 'Red Stag Rotorua Marathon: A New Take on the Lake (2027 course)'
+    url: https://www.rotoruamarathon.co.nz/news/a-new-take-on-the-lake
+    checked: '2026-12-07'
+- id: little-rock-marathon
+  name: Little Rock Marathon
+  series: independent
+  place: Little Rock, Arkansas; start and finish on LaHarpe Boulevard
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles), kids marathon and an All Abilities Marathon
+  terrain:
+  - road
+  format: single
+  month:
+  - 3
+  entry:
+  - register
+  entry_note: Each race has a registration limit, and the organizer says the marathon has historically sold out about two
+    months before race day. Marathon runners must be at least 16.
+  note: The 2027 race is on Sunday 7 March 2027, starting at 7am, with an early start at 5am for those who need 6 to 8 hours.
+    The organizer describes the finisher's medal as "appropriately large".
+  time_limit:
+  - km: 42.2
+    hours: 8
+  time_limit_text: 6 hours for the 7am start; 8 hours for the 5am early start, whose runners may not go faster than 13:44
+    per mile (about 8:32 per km)
+  walkers: true
+  walkers_note: The organizer's FAQ says "We love walkers" and treats everyone as athletes whether they run or walk; the early
+    start is for those who need 6 to 8 hours; early starters must be pre-approved.
+  link:
+    label: 'Little Rock Marathon: marathon'
+    url: https://littlerockmarathon.com/marathon/
+    checked: '2026-12-07'
+  more:
+  - label: 'Little Rock Marathon: FAQs'
+    url: https://littlerockmarathon.com/faqs/
+    checked: '2026-12-07'
+- id: mississippi-blues-marathon
+  name: Mississippi Blues Marathon
+  series: independent
+  place: Jackson, Mississippi; start and finish at Mississippi Veterans Memorial Stadium
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, marathon relay, 10K (6.2 miles) and 5K (3.1 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 2
+  entry:
+  - register
+  entry_note: Register online through the race website.
+  note: The 2027 race is on Saturday 20 February 2027, starting at 7.30am. The organizer describes a rolling, USATF-certified
+    course with about 588 feet (179 m) of total climb and aid stations roughly every 2 miles (3 km).
+  time_limit:
+  - km: 42.2
+    hours: 7
+  time_limit_text: 7 hours; the course closes at 2.30pm
+  walkers: true
+  walkers_note: The organizer welcomes walkers in the marathon and half, but marathon walkers must keep a 15-minute-mile pace
+    (about 9:19 per km).
+  link:
+    label: 'Mississippi Blues Marathon: frequently asked questions'
+    url: https://runsignup.com/Race/MississippiBlues/Page/FrequentlyAskedQuestions
+    checked: '2026-12-07'
+- id: donna-marathon
+  name: 26.2 with DONNA The National Marathon to Finish Breast Cancer
+  series: independent
+  place: Jacksonville Beach, Florida; start at the Jacksonville Beach Seawalk Pavilion
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 5
+  distances: Marathon, half marathon, 5K (3.1 miles) and an ultramarathon
+  terrain:
+  - road
+  format: single
+  month:
+  - 2
+  entry:
+  - register
+  entry_note: Register online through the organizer's site.
+  note: The 2027 race is on Sunday 7 February 2027, starting at 7.30am. The organizer calls it a fast, flat USATF-certified
+    course through the beach communities of northeast Florida, and the race helps The DONNA Foundation support people living
+    with breast cancer.
+  link:
+    label: '26.2 with DONNA: the marathon'
+    url: https://breastcancermarathon.com/races-challenges/marathon/
+    checked: '2026-12-07'
+  more:
+  - label: '26.2 with DONNA: the course'
+    url: https://breastcancermarathon.com/the-course/
+    checked: '2026-12-07'
+  time_limit:
+  - km: 42.2
+    hours: 7
+  time_limit_text: 7 hours (a 16-minute-mile pace, about 9:57 per km)
+- id: knoxville-marathon
+  name: Covenant Health Knoxville Marathon
+  series: independent
+  place: Knoxville, Tennessee; race expo at the World's Fair Exhibition Hall, World's Fair Park
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 5
+  distances: Marathon, half marathon, 4-person relay, 5K (3.1 miles) and a kids run
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Register online through the organizer's site. Marathon runners must be 18 or over.
+  note: The 2027 race is on Sunday 11 April 2027, starting at 7.30am, with the 5K and kids run the evening before. The organizer
+    says the 2027 course is a Boston Marathon qualifier and is designed to show off Knoxville and several of its neighborhoods;
+    the published course map is 2026's, marked "2027 subject to change."
+  walkers: true
+  walkers_note: The organizer's FAQ says registered participants are welcome to walk any of the races, starting toward the
+    back; police and volunteers roll up the course at a 16-minute-mile pace (about 9:57 per km), and there is no separate
+    start for walkers.
+  link:
+    label: 'Covenant Health Knoxville Marathon: marathon'
+    url: https://knoxvillemarathon.com/marathon/
+    checked: '2026-12-07'
+  more:
+  - label: 'Covenant Health Knoxville Marathon: FAQs'
+    url: https://knoxvillemarathon.com/faqs/
+    checked: '2026-12-07'
+- id: bucharest-marathon
+  name: Raiffeisen Bank Bucharest Marathon
+  series: independent
+  place: Bucharest; start on Bulevardul Libertății by Izvor Park, finish in Constitution Square
+  country: Romania
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon, 4 x relay, 10K (6.2 miles) and a short fun race
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online through the organizer's site; the marathon page does not give a minimum age or a cap.
+  note: The 2027 race is on Sunday 10 October 2027, starting at 9am, on the second day of a two-day race weekend (9 and 10
+    October). The organizer says the course is AIMS and IAAF certified, fully paved and marked every kilometer.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours from the official start; later finishers are not ranked
+  link:
+    label: 'Bucharest Marathon: 42 km race'
+    url: https://bucharest-marathon.com/en/bucharest-marathon-maratonul-bucuresti-42km-42k/
+    checked: '2026-12-07'
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
