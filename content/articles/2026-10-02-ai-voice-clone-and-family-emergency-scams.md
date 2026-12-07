@@ -22,6 +22,7 @@ try_this_plus:
 sources:
   - {title: "Scammers use AI to enhance their family emergency schemes", publisher: "FTC", date: "20 March 2023", url: "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes"}
   - {title: "Scammers Use Fake Emergencies To Steal Your Money", publisher: "FTC", date: "September 2023", url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"}
+  - {title: "'Grandpa, I need your help!' How to spot and avoid grandkid scams", publisher: "Federal Trade Commission (consumer alert)", date: "18 November 2026", url: "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams"}
   - {title: "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud", publisher: "FBI Internet Crime Complaint Center (IC3)", date: "3 December 2024", url: "https://www.ic3.gov/PSA/2024/PSA241203"}
   - {title: "Deep-Fake Audio and Video Links Make Robocalls and Scam Texts Harder to Spot", publisher: "FCC", date: "n.d.", url: "https://www.fcc.gov/consumers/guides/deep-fake-audio-and-video-links-make-robocalls-and-scam-texts-harder-spot"}
   - {title: "Grandparent Scams Take Advantage of Your Love for Your Family", publisher: "AARP", date: "13 February 2025", url: "https://www.aarp.org/money/scams-fraud/grandparent/"}
@@ -44,7 +45,7 @@ The US Federal Trade Commission (FTC) describes the pattern. The caller poses as
 
 The new ingredient is voice cloning: software that copies how a person sounds. The FTC says all a scammer needs is "a short audio clip" of your relative's voice, which could come from content posted online, and a voice-cloning program. It gives no figure for how short. Starling Bank, in the UK, said in 2024 that as little as three seconds can be enough.
 
-The FBI's Internet Crime Complaint Center (IC3) put this in a public warning in December 2024: criminals generate short audio clips of a loved one's voice "to impersonate a close relative in a crisis situation".
+The FBI's Internet Crime Complaint Center (IC3) put this in a public warning in December 2024: criminals generate short audio clips of a loved one's voice "to impersonate a close relative in a crisis situation". In November 2026 the FTC added that some scammers "use digital tools to create fake videos or clone your loved one's voice", so a video call is no proof either.
 
 So "I would know his voice anywhere" no longer holds. The defences, happily, never depended on your ear.
 
@@ -108,3 +109,5 @@ Next time you see or ring your family, try something like this:
 Then save their current numbers, and carry on answering the phone to the people you love.
 
 Updated 7 October 2026: added National Trading Standards' February 2026 warning about fake "lifestyle survey" calls used to clone a voice and set up direct debits.
+
+Updated 7 December 2026: added the FTC's November 2026 warning that scammers can fake a relative's video as well as their voice.
