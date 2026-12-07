@@ -152,7 +152,7 @@ guidance:
     applies: [endurance]
     use: safety
     text: Drink when you are thirsty rather than to a schedule. Drinking far more than you need can dilute the body's sodium, which can be dangerous; it affects walkers and recreational exercisers as well as racers.
-    for: [eah-consensus-2015, wms-eah-2020-afp, greatrun-hydration]
+    for: [eah-consensus-2015, wms-eah-2020-afp, greatrun-hydration, lme-bighalf-medical]
     against: [bc-sofa-50km, bc-nutrition-top10, rtc-first-long-ride]
     note: British Cycling's beginner plan suggests sipping every 10 to 15 minutes on a ride, and Rails to Trails Conservancy's first long-distance ride guide (opened 25 Nov 2026) says to drink before and during training rides "even when you don't feel thirsty". The international consensus statement outranks them, so plans say drink to thirst and the cycling statement on fuel does not set a drinking schedule.
   - id: snack-little-often
@@ -202,8 +202,8 @@ guidance:
     applies: [endurance]
     use: rule
     text: In the final two weeks, cut your training volume by roughly 40 to 60 per cent while keeping the same number of sessions and some of the same effort, so you arrive fresh.
-    for: [bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner]
-    note: The meta-analysis studied competitive athletes and found two weeks best; Higdon's beginner plan uses three. Plans use two to three weeks depending on length.
+    for: [bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner, lme-bighalf-medical, higdon-half-novice1]
+    note: The meta-analysis studied competitive athletes and found two weeks best; Higdon's beginner plan uses three. Plans use two to three weeks depending on length. London Marathon Events' Big Half medical advice (opened 7 Dec 2026, compiled by Professor Sanjay Sharma) says to be at about 60 to 80 per cent of weekly mileage with two weeks to go and about a third in the final week; Hal Higdon's Novice 1 half marathon plan (opened 7 Dec 2026) drops to short runs and two rest days in race week.
   - id: pace-the-start
     topic: on the day
     applies: [endurance]
@@ -350,7 +350,8 @@ guidance:
     applies: [all]
     use: safety
     text: Stop if something does not feel right, and get it checked rather than training through it.
-    for: [nhs-c25k, ea-pavey-marathon]
+    for: [nhs-c25k, ea-pavey-marathon, lme-bighalf-medical]
+    note: London Marathon Events' Big Half medical advice (opened 7 Dec 2026) says not to run if you feel unwell or have just been unwell, that chest pain or discomfort on exertion, sudden shortness of breath or rapid palpitations mean continuing may be dangerous, and to start back gently after illness rather than catching up on lost mileage.
 
   - id: mountain-rescue-call
     topic: warning signs
