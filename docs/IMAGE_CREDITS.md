@@ -17,6 +17,7 @@ Each photo is resized for the web and not otherwise changed.
 | brenda-willison-town-crier-loudest-shout | File:High Street Newmarket - geograph.org.uk - 3054399.jpg | David Howard | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:High_Street_Newmarket_-_geograph.org.uk_-_3054399.jpg | 2026-11-13 |
 | carl-allamby-mechanic-to-emergency-doctor | File:Cleveland, Ohio Skyline at Sunrise at Edgewater Park (8668179983).jpg | Erik Drost | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cleveland,_Ohio_Skyline_at_Sunrise_at_Edgewater_Park_(8668179983).jpg | 2026-10-07 |
 | cath-bowie-fortnite-streamer-aberdeen | File:Aberdeen - Union Street - geograph.org.uk - 5269444.jpg | Colin Smith | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Aberdeen_-_Union_Street_-_geograph.org.uk_-_5269444.jpg | 2026-10-07 |
+| charles-graves-deaf-santa-sign-language | File:TexasSchoolDeaf4.JPG | WhisperToMe | Public domain | https://commons.wikimedia.org/wiki/File:TexasSchoolDeaf4.JPG | 2026-12-07 |
 | chieko-asakawa-ai-suitcase | File:Miraikan.jpg | Jason Ruck | Public domain | https://commons.wikimedia.org/wiki/File:Miraikan.jpg | 2026-10-24 |
 | cincinnati-tinker-team-repairs | File:Repair Cafe Katze Cat.jpg | WeltveraenderereV | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Repair_Cafe_Katze_Cat.jpg | 2026-10-24 |
 | clipper-race-atlantic-oban | File:Oban harbour at dawn - geograph.org.uk - 5229949.jpg | Andy Campbell | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Oban_harbour_at_dawn_-_geograph.org.uk_-_5229949.jpg | 2026-10-24 |
