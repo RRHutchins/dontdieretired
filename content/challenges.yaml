@@ -71775,6 +71775,7 @@
   photo_checked: '2026-11-18'
 - id: learn-cross-country-skiing
   title: Learn cross-country skiing
+  story: bill-horne-first-birkie-cross-country-ski-race
   category: move
   kind: skill
   effort: moderate
@@ -189747,3 +189748,34 @@
   - learn-to-make-pasta
   - take-a-cookery-holiday-in-italy
   - go-to-cookery-school
+- id: ski-the-american-birkebeiner
+  title: Ski a race at the American Birkebeiner
+  category: move
+  kind: event
+  effort: demanding
+  cost: mid
+  time: months
+  setting: outdoors
+  company: either
+  season: February
+  regions:
+  - us
+  story: bill-horne-first-birkie-cross-country-ski-race
+  why: The Birkie is a week of cross-country ski races in northern Wisconsin that ends on Main Street in Hayward. Besides the 50K race there is a 29K Kortelopet, a 15K Prince Haakon and a timed but non-competitive
+    Open Track version of each, where you choose your own start time within a window and ski with friends.
+  start:
+  - Learn classic or skate technique with lessons first, and ski regularly through the winter before you enter.
+  - Read the event pages and choose a distance and format; the 15K Prince Haakon and its Open Track version are the usual first races.
+  - Register online, book a place to stay early, and plan to pick up your bib in Hayward before race day.
+  links:
+  - label: 'American Birkebeiner: Prince Haakon 15K'
+    url: https://www.birkie.com/ski/events/prince-haakon
+    region: us
+    checked: '2026-12-07'
+  - label: 'American Birkebeiner: Open Track events'
+    url: https://www.birkie.com/ski/events/open-track
+    region: us
+    checked: '2026-12-07'
+  related:
+  - learn-cross-country-skiing
+  - learn-to-ski

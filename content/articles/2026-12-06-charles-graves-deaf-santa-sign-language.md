@@ -9,6 +9,9 @@ level: any
 subject_age: 54  # his age in Texas Highways' and AARP's 2024 profiles; neither later source gives his age
 art: houses
 local: learn-american-sign-language
+photo_file: "File:TexasSchoolDeaf4.JPG"
+photo_caption: "The roadside sign of the Texas School for the Deaf in Austin, where Charles Graves works as a night residential educator."
+photo_alt: "A stone sign bearing the Texas School for the Deaf seal, below two flagpoles flying the US and Texas flags, with trees behind and cars parked along the road."
 hook: "Charles Graves is a Deaf Santa. Children tell him their Christmas wishes in sign language, and he signs back."
 social_card: "Charles Graves is a Deaf Santa from Texas. Children who sign can share their wishes in their own language."
 social_text: |-
