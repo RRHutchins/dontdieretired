@@ -246,21 +246,23 @@ events:
 - id: rottnest-channel-swim
   name: Rottnest Channel Swim
   series: crossing
-  place: Cottesloe Beach to Rottnest Island, Western Australia
+  place: Cottesloe Beach (Mudurup) to Rottnest Island (Wadjemup), Perth, Western Australia
   country: Australia
   continent: oceania
   km: [19.7]
-  distances: 19.7 km (about 12.2 miles), as a solo, duo or team
+  distances: 19.7 km (about 12.2 miles)
   terrain: [sea]
   format: single
   month: [2]
-  entry: [open, qualifier]
-  entry_note: Registration opens in October through an online queue and runs until sold out (duo and team registration for 2027 was due to open on 27 and 28 October 2026; solo dates to be confirmed). Solo swimmers must have swum a Rottnest solo in 2025 or 2026, or finish a 10 km qualifying swim in 4 hours 15 minutes or less between 2 May 2026 and 25 January 2027.
-  note: First held in 1991. The 2026 swim, due on Saturday 21 February 2026, was cancelled for safety reasons because of forecast conditions; 2026 teams and duos get guaranteed entry to 2027 and 2026 soloists priority entry. No 2027 swim date was published when we checked.
-  link: {label: 'Rottnest Channel Swim: Registering for the Swim', url: 'https://rottnestchannelswim.com.au/registering/', checked: '2026-11-20'}
+  entry: [qualifier, register, charity]
+  entry_note: Enter as a solo, tandem solo, duo, team of four or charity team of four (charity teams must reach a fundraising minimum). Solo swimmers must first swim 10 km in 4 hours 15 minutes or less between 1 May 2026 and 26 January 2027, or have crossed solo in 2025 or 2026. Every entry needs its own support boat (tandem solos share one); a paddler is compulsory for each tandem swimmer and strongly recommended for others. Swimmers must be at least 14 on the day; under-18s are registered by a parent or guardian; duos and teams race in combined-age groups.
+  note: First held in 1991. The 37th annual swim is on Saturday, 20 February 2027, and the event finishes at 5 pm on Rottnest Island. Soloists must swim the whole 19.7 km unassisted. The 2026 swim, due on 21 February 2026, was cancelled for safety reasons because of forecast conditions.
+  link: {label: 'Rottnest Channel Swim: Home', url: 'https://rottnestchannelswim.com.au/', checked: '2026-12-08'}
   more:
+  - {label: 'Rottnest Channel Swim: Registration Categories', url: 'https://rottnestchannelswim.com.au/registration-categories/', checked: '2026-12-08'}
+  - {label: 'Rottnest Channel Swim: 10km Open Water Qualification', url: 'https://rottnestchannelswim.com.au/qualifying-swims', checked: '2026-12-08'}
+  - {label: 'Rottnest Channel Swim: Registration FAQs', url: 'https://rottnestchannelswim.com.au/registration-faqs/', checked: '2026-12-08'}
   - {label: 'Rottnest Channel Swim: A brief history', url: 'https://rottnestchannelswim.com.au/about/', checked: '2026-11-20'}
-  - {label: 'Rottnest Channel Swim: Key Dates', url: 'https://rottnestchannelswim.com.au/key-dates/', checked: '2026-11-20'}
   - {label: 'Rottnest Channel Swim: 2026 Event Cancellation', url: 'https://rottnestchannelswim.com.au/2026-cancellation/', checked: '2026-11-20'}
 - id: lorne-pier-to-pub
   name: Lorne Pier to Pub
@@ -362,6 +364,211 @@ events:
   link: {label: 'ACNEG: The Crossing', url: 'https://www.acneg.com/en/?p=209423', checked: '2026-11-20'}
   more:
   - {label: 'ACNEG: What should I know before applying for swim across the Strait of Gibraltar?', url: 'https://www.acneg.com/en/?p=209647', checked: '2026-11-20'}
+- id: la-jolla-cove-swim
+  name: La Jolla Cove Swim (La Jolla Rough Water Swim)
+  series: mass
+  place: La Jolla Cove, La Jolla, San Diego, California
+  country: USA
+  continent: north-america
+  km: [4.8, 1.6]
+  distances: 3 miles (about 4.8 km) out to Scripps Pier and back, and 1 mile (about 1.6 km); also a 250 m kids' swim
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register online with the organizer. The 3-mile swim is for ages 18 and up and the 1-mile swim for ages 13 and up. The organizer says the 3-mile swim is not for new open-water swimmers and strongly recommends recent open-water experience. Wetsuits are allowed, but wetsuit swimmers race in a separate Wetsuit division and are not eligible for age-group awards. Everyone must attend the pre-race briefing and wear the timing chip and event cap.
+  note: The 2026 race (13 September) was canceled because of surf, beach erosion and high tides, and entrants were offered a deferral to 2027; the organizer gives a tentative 2027 date of 12 September 2027. Certified lifeguards watch the course from kayaks and paddleboards, with San Diego Lifeguards and Wind-and-Sea Surf Club volunteers. The organizer says the swim has run almost every year since 1916.
+  link: {label: 'La Jolla Cove Swim: 3 Mile Swim', url: 'https://lajollacoveswim.com/open-water-swim-races/3-mile-swim/', checked: '2026-12-08'}
+  more:
+  - {label: 'La Jolla Cove Swim: Home (2026 cancellation notice)', url: 'https://lajollacoveswim.com/', checked: '2026-12-08'}
+  - {label: 'RunSignup: La Jolla Cove Swim (events, ages, cancellation)', url: 'https://runsignup.com/Race/CA/LaJolla/LaJollaRoughWaterSwim', checked: '2026-12-08'}
+- id: 20-bridges-manhattan
+  name: 20 Bridges Swim Around Manhattan
+  series: solo
+  place: Around Manhattan Island, usually from Pier A, Battery Park, New York City
+  country: USA
+  continent: north-america
+  km: [45.9]
+  distances: 28.5 miles (45.9 km)
+  terrain: [river]
+  format: single
+  entry: [application, qualifier]
+  entry_note: Apply to New York Open Water; applications for 2027 open on January 1, 2027, and places are not first come, first served. You need documented marathon swims from the previous three years (relays and wetsuit swims don't count), plus your pool pace, training volume, cold-water experience, a short bio and a feeding plan. Each swim includes a boat with captain, an escort paddler and an official observer; solo swimmers may bring one or two crew aged over 16.
+  note: A counterclockwise loop of Manhattan through the East, Harlem and Hudson Rivers, passing 20 bridges. 2027 swim windows were not yet announced when we checked; October water can be as low as 60°F (15.6°C). The organizer says it has been the only Marathon Swimmers Federation-recognized body for Manhattan Island swims since 2016.
+  link: {label: 'New York Open Water: 20 Bridges Swim Around Manhattan', url: 'https://www.nyopenwater.org/20-bridges-swim/', checked: '2026-12-08'}
+- id: swim-around-key-west
+  name: Swim Around Key West
+  series: crossing
+  place: Higgs Beach, Key West, Florida Keys
+  country: USA
+  continent: north-america
+  km: [20, 10]
+  distances: 12.5 miles (20 km) around the island, and 10 km; also 2-mile, 1-mile and 800-yard swims
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: Register online with the organizer, the College of the Florida Keys. Solo entries are by age group, and teams of two to six can enter the 20 km. Some distances have fins, monofin or mermaid-tail divisions. There is a compulsory safety meeting and packet pickup the day before.
+  note: The 2027 swim is on Saturday, June 19, 2027, starting and finishing at Higgs Beach; the 10 km finishes at Sigsbee. Lifeguards and safety boats cover the course under the direction of the Power Squadron. The college has been involved with the race since 1986.
+  link: {label: 'Active.com: CFK Swim Around Key West 2027 (organizer entry page)', url: 'https://www.active.com/key-west-fl/water-sports/swimming/cfk-swim-around-key-west-2027', checked: '2026-12-08'}
+- id: sun-moon-lake-swim
+  name: Sun Moon Lake Swimming Carnival
+  series: mass
+  place: Chaowu Wharf, Sun Moon Lake, Yuchi Township, Nantou County
+  country: Taiwan
+  continent: asia
+  km: [3]
+  distances: about 3,000 m (about 1.9 miles) across the lake
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: The scenic area's page gives no entry rules and points to the organizer's own site for times and details, which we could not open. Check registration, age limits and any required kit with the organizer before planning a trip.
+  note: The 2026 swim was on 20 September 2026; only 2026 details were published when we checked. Held each year around the Mid-Autumn Festival since 1983, it draws thousands of swimmers and is nicknamed the "10,000 People Sun Moon Lake Swim Meet". The scenic area says it was listed in the World's Swimming Hall of Fame in 2002.
+  link: {label: 'Sun Moon Lake National Scenic Area: 2026 Sun Moon Lake Swimming Carnival', url: 'https://www.sunmoonlake.gov.tw/en/Events/Activitys?a=24&id=6', checked: '2026-12-08'}
+  more:
+  - {label: 'Sun Moon Lake National Scenic Area: 2025 Sun Moon Lake Swimming Carnival', url: 'https://www.sunmoonlake.gov.tw/en/event/calendardetail/2508', checked: '2026-12-08'}
+- id: cook-strait
+  name: Cook Strait solo swim
+  series: solo
+  place: Between the North and South Islands
+  country: New Zealand
+  continent: oceania
+  km: [26]
+  distances: 26 km (about 16 miles)
+  terrain: [sea]
+  format: single
+  entry: [application]
+  entry_note: Book with the swim coordinator by phone or email; the organizer says swimmers usually book up to two years ahead and should allow at least two weeks for the swim. The coordinator arranges the captains, boats and support people, and an inflatable boat is provided, so you don't need your own kayaker.
+  note: Water is 14 to 19°C. The organizer says sharks are seen on about one swim in 15 to 20, and bluebottle jellyfish have been known to sting; feeds every 30 minutes are preferred.
+  link: {label: 'Cook Strait Swim: FAQs', url: 'https://cookstraitswim.org.nz/faqs/', checked: '2026-12-08'}
+- id: bondi-to-bronte
+  name: Bondi to Bronte Ocean Swim
+  series: mass
+  place: Bondi Beach to Bronte Beach, Sydney, New South Wales
+  country: Australia
+  continent: oceania
+  km: [2.2]
+  distances: 2.2 km (about 1.4 miles)
+  terrain: [sea]
+  format: single
+  month: [1]
+  entry: [register]
+  entry_note: Register online through the organizer's entry page. The page doesn't set out age limits or wetsuit rules, so check with the organizer before entering.
+  note: The rescheduled 2027 swim ("Take 2") is on Sunday, 24 January 2027, with an 8:00 am start; only the 2.2 km Bondi to Bronte is running, as the 1 km swims (including the junior wave) and the 5 km have been canceled. The organizer says this year marks 25 years of the swim.
+  link: {label: 'Bondi to Bronte Ocean Swim: entry page (Race Roster)', url: 'https://raceroster.com/events/2027/139227/macquarie-bondi-to-bronte-ocean-swim/', checked: '2026-12-08'}
+- id: robben-island-crossing
+  name: Robben Island crossing
+  series: solo
+  place: Robben Island to Big Bay, Blouberg
+  country: South Africa
+  continent: africa
+  km: [7.4]
+  distances: About 7.4 km (about 4.6 miles), depending on currents and where you leave the water
+  terrain: [sea]
+  format: single
+  month: [3, 4, 5]
+  entry: [qualifier, application]
+  entry_note: 'You must join the Cape Long Distance Swimming Association (CLDSA), know its swim rules, and have an official CLDSA observer, a boat skipper (who helps pick the day and get permissions and permits) and a seconder. The association suggests you should be able to swim 5 km non-stop with energy to spare and spend a couple of hours in cold water, and to check with a doctor before cold-water swimming. The CLDSA site has a Skippers section.'
+  note: 'The date depends on a weather window, and the association says lining up temperature, swell and wind can take weeks; March to May (the Cape Town autumn) is the most popular time. The association gives average water temperatures of 12–15°C and says most swimmers aim for a "skins" swim (costume, one cap and goggles), though wetsuit swims have been recognized since 2021. It says the route was first swum by Peter Bales in 1972 and that 3,092 swims had been ratified on it.'
+  link: {label: 'CLDSA: How to Swim a Robben Island Crossing', url: 'https://cldsa.co.za/how-to-swim-a-robben-island-crossing/', checked: '2026-12-08'}
+  more:
+  - {label: 'CLDSA: Swim routes, Robben Island', url: 'https://cldsa.co.za/news/cldsa-swim-routes-robben-island/', checked: '2026-12-08'}
+- id: lake-geneva-length-swim
+  name: Lake Geneva length swim (LGSA Signature swim)
+  series: solo
+  place: Chillon Castle, Veytaux, to Bains des Pâquis, Geneva
+  country: Switzerland
+  continent: europe
+  km: [70]
+  distances: About 70 km (about 43 miles)
+  terrain: [lake]
+  format: single
+  month: [6, 7, 8, 9]
+  entry: [qualifier, application]
+  entry_note: 'Book through the Lake Geneva Swimming Association, usually a year ahead and no later than 31 March of the swim year; speak to the LGSA Secretary before booking a pilot. Solo swimmers need a ratified self-assessment of a 10-hour swim followed by a 7-hour swim the next day, in water of 18°C or less, within 18 months before the swim window; relay swimmers need two 2-hour swims on the same day. LGSA medical and self-assessment forms must be completed after 1 January of the swim year and at least two weeks before the window. Solo swimmers may not wear anything that adds warmth, buoyancy or speed. Relays are allowed.'
+  note: 'Swims run from late June to early September; the association gives summer water temperatures of 18–25°C and a usual swim time of 24 to 34 hours. Each swim has an escort boat with skippers, lifeguards and observers, leaving from the dock in Villeneuve.'
+  link: {label: 'Lake Geneva Swimming Association: The Ultimate Trophy Swim Across Lake Geneva', url: 'https://lakegenevaswimmingassociation.com/en/signature', checked: '2026-12-08'}
+- id: x-waters-lake-bled
+  name: X-WATERS Slovenia (Lake Bled)
+  series: mass
+  place: Lake Bled
+  country: Slovenia
+  continent: europe
+  km: [0.5, 1.6, 5, 10]
+  distances: 500 m, 1 mile, 5 km and 10 km (about 0.3, 1.6, 3.1 and 6.2 miles), plus a 2 x 500 m relay and children's swims
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: 'Register on the X-WATERS website; places are capped at 450. Minimum age is 16 for the 500 m and relay and 18 for the 1 mile, 5 km and 10 km. Every swimmer wears an inflated safety buoy and a timing chip. Wetsuit rules depend on water temperature: banned above 24°C, compulsory below 18°C (full wetsuit for 3 km and longer), below 16°C full wetsuits on all distances, and below 14°C a full wetsuit and neoprene cap are compulsory. You can combine distances (for example 10 km plus 1 mile).'
+  note: 'The 2027 swims are on Sunday 12 September 2027, starting and finishing at the Olympic rowing center; the 1 mile goes around the island with its church and the 5 km goes around the whole lake (the 10 km is two laps). Cut-offs are 1 hour for the mile, 3 hours for 5 km and 6 hours for 10 km, with boats, rescue teams and ambulance crews on duty.'
+  link: {label: 'X-WATERS: X-WATERS Slovenia 2027', url: 'https://x-waters.com/events/slovenia/', checked: '2026-12-08'}
+- id: copenhagen-swim
+  name: TrygFonden Copenhagen Swim
+  series: mass
+  place: Canals around Christiansborg Palace, Copenhagen
+  country: Denmark
+  continent: europe
+  km: [1, 2, 10]
+  distances: 1,000 m, 2,000 m and 10,000 m (about 0.6, 1.2 and 6.2 miles), plus a 4 x 500 m relay
+  terrain: [sea]
+  format: single
+  month: [8]
+  entry: [register]
+  entry_note: 'Sign up through Sportstiming from the event website, no later than one hour before your heat. Minimum age is 15 (younger relay swimmers can apply for an exemption with parental consent), and everyone under 18 must wear a wetsuit; the organiser recommends wetsuits for all. The 10 km needs your own swim buoy with a GPS tracker, and the evening "By Night" swim needs a buoy with an LED light inside; buoys cannot be borrowed.'
+  note: 'The organiser says the swim is always on the last full weekend in August and the water is typically 18–20°C then; no 2027 date was shown on the pages we opened. The classic 2 km goes around Christiansborg Castle from a pontoon by the Black Diamond library, in heats of about 65 swimmers; the 10 km is five laps with a guide cut-off of 4 hours 15 minutes. SvømDanmark (the Danish swimming federation) can cancel if water quality is poor.'
+  link: {label: 'TrygFonden Copenhagen Swim: The Distances', url: 'https://copenhagenswim.com/en/the-distances/', checked: '2026-12-08'}
+  more:
+  - {label: 'TrygFonden Copenhagen Swim: FAQs', url: 'https://copenhagenswim.com/en/faqs/', checked: '2026-12-08'}
+- id: chillswim-coniston-end-to-end
+  name: Chillswim Coniston End to End
+  series: mass
+  place: Coniston Water, Lake District
+  country: England
+  continent: europe
+  km: [8.4]
+  distances: 5.25 miles (about 8.4 km)
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: 'Enter online through resultsbase.net (linked from the Chillswim page); charity places with Alzheimer''s Research UK were listed when we checked. Minimum age is 16 on the day, with no upper limit. You must be able to hold 65 minutes per mile over the full distance, and you choose a start wave by your mile pace. A tow float is compulsory; wetsuits are optional, with separate wetsuit and non-wetsuit age-group trophies.'
+  note: 'The 2027 swim is on Saturday 19 June 2027, from the southern end of the lake to its northern tip by Monk Coniston car park. The cut-off is 65 minutes per mile, with four boat feed stations, safety kayakers, support boats and a sweep boat; after the first mile swimmers stay within about 50 m of the shore.'
+  link: {label: 'Chillswim: Chillswim Coniston 5.25 Miles End to End', url: 'https://chillswim.com/chillswim-coniston-end-to-end/', checked: '2026-12-08'}
+- id: traversee-lac-annecy
+  name: Traversée du lac d'Annecy (Lake Annecy crossing)
+  series: mass
+  place: Lake Annecy, Annecy
+  country: France
+  continent: europe
+  km: [1, 2.4, 5, 10]
+  distances: 1,000 m, 2,400 m, 5,000 m and 10,000 m (about 0.6, 1.5, 3.1 and 6.2 miles)
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [register, qualifier]
+  entry_note: 'Register online at ffneaulibre.fr before the deadline (8 August in 2026). You need a French swimming federation (FFN) licence, or a medical certificate under six months old plus a promotional FFN open-water licence. The 10 km (limited to 70 swimmers) needs an email request to the organisers by 30 June and proof of a 5 km or 10 km open-water race in the current or previous two seasons. Wetsuit rules on the longer swims follow water temperature: compulsory from 14°C to 17.9°C, optional from 18°C to 19.9°C and banned above 20°C; 5 km and 10 km swimmers wear a Restube safety buoy.'
+  note: 'Only 2026 details were published when we checked: the swims were on 15 August 2026, run by the Les Dauphins d''Annecy club with the City of Annecy, finishing at the Jardins de l''Europe (the 5 km starts at Veyrier-du-Lac). Swimmers on the 2.4 km and 10 km must finish within 90 minutes of the first finisher of their gender, and 120 minutes on the 5 km.'
+  link: {label: 'Les Dauphins d''Annecy: Traversée du lac 2026 rules (English)', url: 'https://dauphins-annecy.auvergnerhonealpes-natation.fr/wp-content/uploads/sites/10/2026/03/Traversee-2026-English.pdf', checked: '2026-12-08'}
+- id: xterra-south-africa-swim
+  name: XTERRA South Africa Open Water Swim
+  series: mass
+  place: Eikenhof Dam, Grabouw (Elgin)
+  country: South Africa
+  continent: africa
+  km: [0.75, 1.5, 3]
+  distances: 750 m, 1.5 km and 3 km (about 0.5, 0.9 and 1.9 miles)
+  terrain: [lake]
+  format: single
+  month: [2]
+  entry: [register]
+  entry_note: 'Enter through the XTERRA race page; registration is also available on site. You must wear the swim cap provided; wetsuits are optional depending on water temperature (see the event rules). Music players and earphones are not allowed.'
+  note: 'The 2027 swims are on 27 February 2027, with check-in the day before at the Grabouw Country Club at Eikenhof Dam; the 3 km is two laps of 1.5 km. The swims are sanctioned by Triathlon South Africa under World Triathlon rules, and every finisher gets a medal.'
+  link: {label: 'XTERRA: XTERRA South Africa 3Km Open Water Swim', url: 'https://xterraplanet.com/race/xterra-south-africa-3km-open-water-swim', checked: '2026-12-08'}
+  more:
+  - {label: 'XTERRA: XTERRA South Africa 1.5Km Open Water Swim', url: 'https://xterraplanet.com/race/xterra-south-africa-15km-open-water-swim', checked: '2026-12-08'}
+  - {label: 'XTERRA: XTERRA South Africa 750m Open Water Swim', url: 'https://xterraplanet.com/race/xterra-south-africa-750m-open-water-swim', checked: '2026-12-08'}
 guides:
 - slug: open-water-safety-and-first-event
   title: 'Open water swimming: staying safe and your first event'
@@ -425,3 +632,57 @@ guides:
   - {label: 'Henley Swim: River Thames Swimming Event (Henley Classic)', url: 'https://henleyswim.com/henley-classic/', checked: '2026-11-20'}
   - {label: 'Level Water: Dart10k 2027', url: 'https://www.levelwater.org/dart10k-2027', checked: '2026-11-20'}
   - {label: 'Level Water: Bantham Swoosh Event Information', url: 'https://levelwater.org/bantham-swoosh-faqs', checked: '2026-11-20'}
+- slug: channel-swims-and-long-crossings
+  title: 'Channel swims and long crossings: pilots, qualifying swims and the rules'
+  short: Channel swims and crossings
+  seo_title: 'Channel swims and crossings: pilots, qualifiers and rules'
+  description: How a solo channel swim or long crossing works, from booking a pilot and the qualifying swim to what you may wear, observers, feeding, relays and medicals, from the governing bodies' own pages.
+  standfirst: 'A channel swim is not an event you enter like a fun run. You book a boat, prove you can cope with hours in cold water, and swim under rules an observer checks throughout. Here is how it works, from the pages of the bodies that ratify these swims, checked on 8 December 2026.'
+  detail:
+  - h: Book the boat first
+    p: ['For most solo crossings the first step is a boat, not an entry form. The Channel Swimming Association (CSA) says to book one of its registered pilots as early as possible, preferably in the year before your swim, and that its pilots are taking bookings three years ahead; make the contract yourself rather than leaving it to a third party. The Channel Swimming & Piloting Federation (CS&PF) says each pilot runs a separate business, so the booking is a contract solely between you and the pilot.', 'The Catalina Channel Swimming Federation in California works the same way: secure a date and contract with an independent boat pilot, then send the federation your application, which must arrive at least 45 days before the attempt.', 'Some swims are arranged differently. For Cook Strait in New Zealand, the swim coordinator arranges the captains, boats and support people, and swimmers usually book up to two years ahead. For the Lake Geneva length swim, the Lake Geneva Swimming Association asks you to speak to its secretary before booking a pilot and to book no later than 31 March of the swim year. For the 20 Bridges swim around Manhattan, New York Open Water takes applications, which it says are not first come, first served.']
+  - h: The swims side by side
+    table:
+      head: [Swim, Distance, How you book, Qualifying swim or experience]
+      rows:
+      - [English Channel (CSA), About 21 miles (32 km), 'Registered pilot, then register and pay before 30 April', '8 hours in water of 60F (about 15.5C) or less, verified, within 12 months of the swim']
+      - [English Channel (CS&PF), About 21 miles (32 km), 'Pilot contract, then application to the CS&PF office by 30 April', '6 hours in water of 61F (16C) or less, from 18 months before and at least 14 days before your tide']
+      - [Catalina Channel, About 20 miles (32 km), 'Independent pilot, then federation application at least 45 days ahead', 'The federation asks you to train for cold open water and recruit kayak support']
+      - [20 Bridges (Manhattan), 28.5 miles (45.9 km), Application to New York Open Water (opens 1 January 2027), 'Documented marathon swims from the previous three years (relays and wetsuit swims do not count)']
+      - [Lake Geneva length, About 43 miles (70 km), Through the association; speak to its secretary first, 'A ratified 10-hour swim followed by a 7-hour swim the next day, in water of 18C or less, within 18 months before the window']
+      - [Cook Strait, About 16 miles (26 km), 'Through the swim coordinator, usually up to two years ahead', Not stated on the FAQ page we opened]
+      - [Robben Island, About 4.6 miles (7.4 km), 'Join the CLDSA; arrange an observer, skipper and seconder', 'The CLDSA suggests 5 km non-stop with energy to spare and a couple of hours in cold water']
+  - h: The qualifying swim
+    p: ['Most qualifying swims for channel crossings are about time spent in cold water rather than speed. The CSA asks solo swimmers for a verified 8-hour swim in water of 60F or less and each relay swimmer for 2 hours, and its step-by-step guide suggests training in cool to cold water (56 to 60F, about 13 to 15.5C) whenever possible. The CS&PF asks solo swimmers for 6 hours in water of 61F (16C) or less; relay swimmers swim 1.5 hours, leave the water for between 1 and 1.5 hours, then swim 1 more hour.', 'Longer lake swims ask for more. The Lake Geneva Swimming Association wants a ratified 10-hour swim followed by a 7-hour swim the next day, in water of 18C or less, within 18 months before the swim window; relay swimmers need two 2-hour swims on the same day. Even shorter crossings have a bar: the Rottnest Channel Swim in Western Australia asks solo swimmers for 10 km in 4 hours 15 minutes or less, unless they have already crossed solo in 2025 or 2026.']
+  - h: What you may wear
+    p: ['Under CS&PF rules a swimmer may wear one textile swimsuit, in one or two pieces, that does not go past the shoulder or below the knee, plus one pair of goggles and one cap; caps may not be neoprene or any material with similar heat retention, while silicone or latex is fine. Nose clips and earplugs are allowed, and you may grease your body before the swim. Wetsuits, webbed gloves, paddles, fins, kinesiology tape and anything that aids speed, buoyancy, heat retention or endurance are barred in a standard attempt.', 'Other bodies set their own lines. The Lake Geneva Swimming Association says solo swimmers may not wear anything that adds warmth, buoyancy or speed. In Cape Town, the Cape Long Distance Swimming Association says most Robben Island swimmers aim for a "skins" swim (costume, one cap and goggles), and that it has recognized wetsuit swims since 2021. The Marathon Swimmers Federation, which documents independent swims, prohibits tow buoys as equipment that may increase buoyancy, and wearable devices that give real-time pace or navigation feedback.']
+  - h: Observers, crew and feeding
+    p: ['An observer is what turns a long swim into a recognized one. Under CS&PF rules the appointed observer has sole charge of timing and checks that the rules are kept, and a swim counts only with an official observer and a recognized pilot present. The Catalina federation assigns two official observers to each attempt. The Marathon Swimmers Federation, which does not provide observers, says the observer must be impartial (not a spouse or close relative), that video cannot fully replace one, and that continuous observation is non-negotiable; it also requires a GPS track.', 'Nobody may touch the swimmer, except to pass food and drink or to secure items such as light sticks for safety (CS&PF). The Cook Strait swim prefers feeds every 30 minutes. At Catalina you recruit your own kayak or paddle support, and the federation suggests learning to breathe to both sides, because you swim beside both a boat and a kayak at night.']
+  - h: Pacers and relays
+    list: ['Under CS&PF rules a solo swimmer may have one support swimmer, but not in the first 3 hours; each spell lasts up to 1 hour and cannot be repeated for 2 hours, and the support swimmer stays alongside, never in front.', 'A standard CS&PF relay has six swimmers who each swim 1 hour, in an order fixed by who first enters the water. Two- or three-person relays may choose 1- or 2-hour legs, declared before the start.', 'At a relay changeover the incoming swimmer enters from behind and swims past the outgoing swimmer, who must be out of the water within 5 minutes. Relays may not use pacers (CS&PF).']
+  - h: Medicals and getting checked first
+    p: ['The CSA, the CS&PF, the Catalina federation and the Lake Geneva Swimming Association all ask for a medical. The CSA says to arrange yours between October of the year before and March of the swim year; the CS&PF wants the medical form and swim assessment form no later than 2 weeks before the first day of your tide or 30 April, whichever is earlier; Catalina says last year''s physical is not acceptable, so book the doctor early in the year of the attempt. The Cape Long Distance Swimming Association advises checking with a doctor before cold-water swimming.', 'The RNLI recommends speaking to your GP (family doctor) before your first time in open water, particularly if you have a heart or other underlying health condition. If someone is in trouble at sea, call 999 or 112 and ask for the Coastguard in the UK (RNLI). In the US, the National Weather Service says to call 911 if someone is in trouble and no lifeguard is present.']
+  faq:
+  - {q: 'How far ahead do I need to book an English Channel swim?', a: 'The CSA says its registered pilots are taking bookings three years ahead and advises booking as early as possible, preferably in the year before your swim. You then register with the CSA or the CS&PF by 30 April of the swim year.'}
+  - {q: 'Can I wear a wetsuit on a channel swim?', a: 'Not for a standard solo attempt under CS&PF rules, which bar wetsuits and anything that adds heat retention or buoyancy. Some bodies recognize wetsuit swims separately: the Cape Long Distance Swimming Association has done so for Robben Island since 2021.'}
+  - {q: 'What is a qualifying swim?', a: 'A long swim in cold water, done before the attempt and verified. For a solo channel swim it ranges from 6 hours at 16C or less (CS&PF) to a 10-hour swim followed by a 7-hour swim the next day (Lake Geneva).'}
+  - {q: 'Do relay swimmers need to qualify too?', a: 'Yes, with shorter swims: each CSA relay swimmer needs a verified 2-hour cold-water swim, and CS&PF relay swimmers swim 1.5 hours, rest, then swim 1 more hour.'}
+  kit:
+  - {name: Silicone swim cap, why: 'Check it is silicone or latex rather than neoprene: CS&PF rules bar neoprene caps on a standard attempt.', url: 'https://www.amazon.co.uk/s?k=silicone+swim+cap+bright'}
+  - {name: Textile swimsuit, why: 'Check the cut against your ratifying body''s rules (CS&PF: textile, not past the shoulder or below the knee).', url: 'https://www.amazon.co.uk/s?k=textile+swimsuit+open+water'}
+  - {name: Clear and tinted goggles, why: 'Check you have a clear pair for a night or dawn start and a tinted pair for sun, and check your ratifying body''s rules on spares.', url: 'https://www.amazon.co.uk/s?k=open+water+goggles+clear+tinted'}
+  - {name: Light sticks for night swimming, why: 'Check with your pilot what lights they want on you and your cap for swimming in the dark.', url: 'https://www.amazon.co.uk/s?k=swimming+light+stick+clip'}
+  sources:
+  - {label: 'Channel Swimming Association: A Step by Step Guide', url: 'https://www.channelswimmingassociation.com/swim-advice/a-step-by-step-guide', checked: '2026-12-08'}
+  - {label: 'Channel Swimming & Piloting Federation: Booking a Swim', url: 'https://cspf.co.uk/booking-a-swim', checked: '2026-12-08'}
+  - {label: 'Channel Swimming & Piloting Federation: CS&PF Rules', url: 'https://cspf.co.uk/cs-and-pf-rules', checked: '2026-12-08'}
+  - {label: 'Catalina Channel Swimming Federation: Basic Swim Information', url: 'https://swimcatalina.org/basic-swim-information/', checked: '2026-12-08'}
+  - {label: 'Marathon Swimmers Federation: Frequently Asked Questions and Best Practices for MSF Documented Swims', url: 'https://marathonswimmers.org/swims/document/faq/', checked: '2026-12-08'}
+  - {label: 'New York Open Water: 20 Bridges Swim Around Manhattan', url: 'https://www.nyopenwater.org/20-bridges-swim/', checked: '2026-12-08'}
+  - {label: 'Lake Geneva Swimming Association: The Ultimate Trophy Swim Across Lake Geneva', url: 'https://lakegenevaswimmingassociation.com/en/signature', checked: '2026-12-08'}
+  - {label: 'Cook Strait Swim: FAQs', url: 'https://cookstraitswim.org.nz/faqs/', checked: '2026-12-08'}
+  - {label: 'CLDSA: How to Swim a Robben Island Crossing', url: 'https://cldsa.co.za/how-to-swim-a-robben-island-crossing/', checked: '2026-12-08'}
+  - {label: 'Rottnest Channel Swim: 10km Open Water Qualification', url: 'https://rottnestchannelswim.com.au/qualifying-swims', checked: '2026-12-08'}
+  - {label: 'RNLI: reminds New Year dippers and open water swimmers of risks', url: 'https://rnli.org/news-and-media/2025/december/30/rnli-reminds-new-year-dippers-and-open-water-swimmers-of-risks', checked: '2026-12-08'}
+  - {label: 'Channel Swimming Association: FAQ', url: 'https://www.channelswimmingassociation.com/faq', checked: '2026-12-08'}
+  - {label: 'National Weather Service: Rip current safety ahead of the Memorial Day weekend', url: 'https://www.weather.gov/news/242205-rip-current-safety', checked: '2026-12-08'}
