@@ -9,6 +9,9 @@ level: active
 subject_age: 65  # his age at the race, as given in his own essay (AARP; reposted by the Birkie, January 2026)
 art: forest
 local: learn-cross-country-skiing
+photo_file: "File:Cross Country Ski Trail Grooming with a snowmobile and a roller.jpg"
+photo_caption: "A snowmobile pulling a roller grooms a cross-country ski trail, with classic tracks set beside it. The picture is not of the Birkie trail."
+photo_alt: "A red snowmobile with a ribbed roller behind it stands on a wide groomed trail of corduroy snow, with two parallel ski tracks along one side, between snow-covered pine trees under a gray sky."
 hook: "Bill Horne had never raced on skis. His first race was 15K of Wisconsin hills at the Birkie, and it ended to cowbells."
 social_card: "Bill Horne had never entered a ski race. Then a friend texted one word: Birkie?"
 social_text: |-
