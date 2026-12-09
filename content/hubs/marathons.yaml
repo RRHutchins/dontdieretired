@@ -2946,7 +2946,7 @@ events:
   - register
   entry_note: Enter online through the organizer's site; it does not say whether entries are capped. Marathon runners must
     be 18 or over on race day.
-  note: The 2027 race is on Saturday 1 May 2027; the start time had not been announced when we checked. The marathon runs
+  note: The 2027 race is on Saturday 1 May 2027, starting at 8am on Hinemaru Street; the race timetable says the course closes at 5pm. The marathon runs
     around Lake Rotorua, and for 2027 it runs anti-clockwise, the direction of the first race in 1965, which the organizer
     calls the biggest change to the event in over 50 years.
   walkers: true
@@ -2960,6 +2960,9 @@ events:
   - label: 'Red Stag Rotorua Marathon: A New Take on the Lake (2027 course)'
     url: https://www.rotoruamarathon.co.nz/news/a-new-take-on-the-lake
     checked: '2026-12-07'
+  - label: 'Red Stag Rotorua Marathon: race weekend timetable (2027)'
+    url: https://www.rotoruamarathon.co.nz/athlete-info/timetable
+    checked: '2026-12-09'
 - id: little-rock-marathon
   name: Little Rock Marathon
   series: independent
@@ -3129,6 +3132,272 @@ events:
     label: 'Bucharest Marathon: 42 km race'
     url: https://bucharest-marathon.com/en/bucharest-marathon-maratonul-bucuresti-42km-42k/
     checked: '2026-12-07'
+- id: zagreb-marathon
+  name: Zagreb Marathon
+  series: independent
+  place: Zagreb; start and finish on Ban Josip Jelačić Square
+  country: Croatia
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon, 10K (6.2 miles), 4-runner relay and a children's race
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online through the organizer's registration site, which shows a limit of places for each race (1,100 for
+    the marathon). Adult races are for runners born in 2007 or earlier; younger runners need written consent from a parent or
+    guardian.
+  note: The 35th race is on Sunday 10 October 2027. The course page still shows the 2026 race, which started at 9am on Sunday
+    11 October 2026; the marathon was one lap of 21 km and two laps of 10 km through the city center, with a time limit of
+    5 hours 30 minutes.
+  time_limit:
+  - km: 42.2
+    hours: 5.5
+  time_limit_text: 5 hours 30 minutes (2026 course page)
+  link:
+    label: 'Zagreb Marathon: registration (2027)'
+    url: https://registration.zagreb-marathon.com/en/
+    checked: '2026-12-09'
+  more:
+  - label: 'Zagreb Marathon: marathon and half marathon course (2026)'
+    url: https://www.zagreb-marathon.com/en/staza-za-maraton-polumaraton/
+    checked: '2026-12-09'
+- id: singapore-marathon
+  name: Standard Chartered Singapore Marathon
+  series: independent
+  place: Singapore; start at the F1 Pit Building, finish at the Padang
+  country: Singapore
+  continent: asia
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles), ekiden relay and a kids' dash
+  terrain:
+  - road
+  format: single
+  month:
+  - 12
+  entry:
+  - register
+  entry_note: Under the 2025 rules, registration closed on 30 November or earlier if sold out, and marathon runners had to
+    be 18 by 31 December of the race year. Starting pens are chosen at registration by expected finish time.
+  note: The organizer's pages still show the 2025 race, when the marathon was on Sunday 7 December 2025, starting at 4.30am.
+    The route passed the National Stadium, Marina Bay, Gardens by the Bay and East Coast Park. The marathon cut-off was 7
+    hours 30 minutes, with intermediate cut-offs as well.
+  time_limit:
+  - km: 42.2
+    hours: 7.5
+  time_limit_text: 7 hours 30 minutes, with intermediate cut-offs (2025 rules)
+  walkers: true
+  walkers_note: The organizer's FAQ says "you may walk to complete the race within the cut-off timing stated" (2025 FAQ).
+  link:
+    label: 'Singapore Marathon: the marathon (2025)'
+    url: https://www.singaporemarathon.com/races/marathon/
+    checked: '2026-12-09'
+  more:
+  - label: 'Singapore Marathon: FAQ (2025)'
+    url: https://www.singaporemarathon.com/contact/faq/
+    checked: '2026-12-09'
+- id: chuncheon-marathon
+  name: Chuncheon Marathon
+  series: independent
+  place: Chuncheon, South Korea; start at Gongjicheon Bridge
+  country: South Korea
+  continent: asia
+  km:
+  - 42.2
+  - 10
+  distances: Marathon and 10K (6.2 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - open
+  - ballot
+  entry_note: The 2026 entry ran in several windows, mostly first come, first served, with a lottery for runners who had
+    finished the full course five to eight times. Marathon runners had to be 18 on race day. The entry pages are in Korean.
+  note: The organizer's page shows the 2026 race, hosted by the Chosun Ilbo newspaper with Chuncheon City, on Sunday 25 October 2026, with the marathon
+    starting at 9am. The certified course loops around Lake Uiam. The marathon time limit was 5 hours 30 minutes.
+  time_limit:
+  - km: 42.2
+    hours: 5.5
+  time_limit_text: 5 hours 30 minutes (2026)
+  link:
+    label: 'Chuncheon Marathon: race information (Korean, 2026)'
+    url: https://www.chuncheonmarathon.com/rally/info.html
+    checked: '2026-12-09'
+- id: wineglass-marathon
+  name: Guthrie Wineglass Marathon
+  series: independent
+  place: Bath to Corning, New York; finish on Historic Market Street, Corning
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 8
+  - 5
+  distances: Marathon, half marathon, 8K (5 miles), 5K (3.1 miles), a kids run, and marathon and half-marathon challenges
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online through the organizer's site; the marathon page does not give a cap. Marathon runners must
+    be 18 or older.
+  note: The 2027 race is on Sunday 3 October 2027, starting at 8.15am. The organizer describes a "fast, flat, scenic point-to-point
+    course through the Southern Finger Lakes", through small towns and along country roads from Bath to Corning. The course
+    time limit is 6.5 hours.
+  time_limit:
+  - km: 42.2
+    hours: 6.5
+  time_limit_text: 6.5 hours
+  link:
+    label: 'Wineglass Marathon: the marathon'
+    url: https://www.wineglassmarathon.com/races/guthrie-wineglass-marathon/
+    checked: '2026-12-09'
+- id: kanazawa-marathon
+  name: Kanazawa Marathon
+  series: independent
+  place: Kanazawa, Ishikawa; start in front of the Shiinoki Cultural Complex, finish at the Ishikawa Prefecture Seibu Ryokuchi
+    Park athletics field
+  country: Japan
+  continent: asia
+  km:
+  - 42.2
+  distances: Marathon only
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - open
+  entry_note: The English entry page is for overseas residents only, who enter without a lottery, first come, first served,
+    for 1,000 of the 15,000 places; the 2026 race was sold out. Entrants must be born before 1 April 2008. Wheelchairs are
+    not permitted.
+  note: The organizer's English page shows the 2026 race, on Sunday 25 October 2026 with an 8.30am start. The time limit was
+    7 hours from the first wave's gun, with nine checkpoints along the course that close in turn.
+  time_limit:
+  - km: 42.2
+    hours: 7
+  time_limit_text: 7 hours from the first wave's start, with nine checkpoint closing times (2026)
+  link:
+    label: 'Kanazawa Marathon: event outline (English, 2026)'
+    url: https://www.kanazawa-marathon.jp/outline/english.html
+    checked: '2026-12-09'
+- id: hawkes-bay-marathon
+  name: ASICS Runaway Hawke's Bay Marathon
+  series: independent
+  place: Hawke's Bay; start at Anderson Park, Greenmeadows, Napier, finish at Elephant Hill Estate & Winery
+  country: New Zealand
+  continent: oceania
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon, 10K (6.2 miles) and a kids run
+  terrain:
+  - road
+  - trail
+  format: single
+  month:
+  - 5
+  entry:
+  - open
+  entry_note: The 2027 entry opening date was still to be confirmed when we checked. Online entries close at 5pm on 14 May
+    2027, and late entries are taken in person at check-in unless the race has sold out. Marathon runners must be 18 on
+    race day.
+  note: The 2027 race is on Saturday 15 May 2027, starting at 8.20am (the organizer says start times are based on 2026 and subject to change). The organizer calls it a "flat course, easy running",
+    half on limestone trails and half on sealed roads and paths. The course closes at 4pm.
+  time_limit:
+  - km: 42.2
+    hours: 7.67
+  time_limit_text: The course closes at 4pm, 7 hours 40 minutes after the 8.20am start
+  link:
+    label: "Hawke's Bay Marathon: the marathon"
+    url: https://hawkesbaymarathon.co.nz/race-options/marathon/
+    checked: '2026-12-09'
+  more:
+  - label: "Hawke's Bay Marathon: entry information"
+    url: https://hawkesbaymarathon.co.nz/entry-info/
+    checked: '2026-12-09'
+  - label: "Hawke's Bay Marathon: race options"
+    url: https://hawkesbaymarathon.co.nz/race-options/
+    checked: '2026-12-09'
+- id: lewa-safari-marathon
+  name: Tusk's Lewa Safari Marathon
+  series: independent
+  place: Lewa Wildlife Conservancy, northern Kenya
+  country: Kenya
+  continent: africa
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles) and a children's 5K (3.1 miles)
+  terrain:
+  - trail
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  - charity
+  entry_note: International runners register with the organizers, Tusk and Lewa Wildlife Conservancy, and must meet a minimum fundraising requirement for
+    conservation; a place is confirmed only once the entry fee is paid. East African citizens and Kenyan residents register
+    separately. Full and half marathon runners must be 18 or older.
+  note: The next race is on 15 May 2027. It is run on dirt roads through the conservancy, which the organizer says is home
+    to the Big Five; marathon runners do two laps of a 13-mile loop. The race-information page still shows 2026 details and
+    gives no start time or time limit.
+  link:
+    label: 'Lewa Safari Marathon: home (2027 date)'
+    url: https://www.lewasafarimarathon.com/
+    checked: '2026-12-09'
+  more:
+  - label: 'Lewa Safari Marathon: race information (2026)'
+    url: https://www.lewasafarimarathon.com/race-information/
+    checked: '2026-12-09'
+- id: mendoza-marathon
+  name: Maratón Internacional de Mendoza
+  series: independent
+  place: Mendoza; marathon start at Puente Cacheuta, finish in Parque General San Martín
+  country: Argentina
+  continent: south-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 4
+  distances: Marathon, half marathon, 10K (6.2 miles) and 4K (2.5 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  entry_note: Register online through the organizer's site (in Spanish); the page does not give a cap or a minimum age.
+  note: The 2027 race is on Sunday 2 May 2027, with the marathon starting at 8am. Each distance starts in a different place
+    and all finish in Parque General San Martín. The organizer says the route runs beside the Mendoza River and the vineyards
+    of Luján de Cuyo, with the Andes as a backdrop.
+  link:
+    label: 'Maratón Internacional de Mendoza: 2027 (Spanish)'
+    url: https://maratondemendoza.com/2027/
+    checked: '2026-12-09'
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
