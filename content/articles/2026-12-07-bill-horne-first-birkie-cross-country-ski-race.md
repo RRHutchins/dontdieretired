@@ -11,6 +11,8 @@ art: forest
 local: learn-cross-country-skiing
 photo_file: "File:Cross Country Ski Trail Grooming with a snowmobile and a roller.jpg"
 photo_caption: "A snowmobile pulling a roller grooms a cross-country ski trail, with classic tracks set beside it. The picture is not of the Birkie trail."
+photo_checked: 2026-12-09
+photo_social: false  # photo passes §6l (no person; the maker's name on the snowmobile is small, not filling the frame), but the 7 Dec pack has already gone out and is not rewritten (§6d)
 photo_alt: "A red snowmobile with a ribbed roller behind it stands on a wide groomed trail of corduroy snow, with two parallel ski tracks along one side, between snow-covered pine trees under a gray sky."
 hook: "Bill Horne had never raced on skis. His first race was 15K of Wisconsin hills at the Birkie, and it ended to cowbells."
 social_card: "Bill Horne had never entered a ski race. Then a friend texted one word: Birkie?"

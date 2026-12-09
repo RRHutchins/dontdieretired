@@ -40,6 +40,9 @@ sources:
   - {title: "Maria Reiche: Who was the German governess who devoted her life to Peru's mysterious Nazca Lines?", publisher: "The Independent (Joe Sommerlad), via Yahoo News UK", date: "15 May 2018", url: "https://uk.news.yahoo.com/maria-reiche-german-governess-devoted-065201990.html"}
   - {title: "Blythe Intaglios", publisher: "US Bureau of Land Management", date: "accessed 8 December 2026", url: "https://www.blm.gov/visit/blythe-intaglios"}
   - {title: "White Horse Hill", publisher: "National Trust", date: "accessed 8 December 2026", url: "https://www.nationaltrust.org.uk/visit/oxfordshire-buckinghamshire-berkshire/white-horse-hill"}
+photo_file: "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG"
+photo_caption: "An aerial view of the Monkey, one of the best-known Nazca Lines figures, in the Nazca Desert of southern Peru, photographed in 2015."
+photo_alt: "Seen from the air, a pale outline of a monkey with a tightly spiraled tail is drawn across brown desert ground, crossed by long straight lines."
 ---
 On June 22, 1941, the shortest day of the southern winter, an American professor named Paul Kosok stood on a dry plateau in southern Peru and watched the sun go down. According to the history kept by the Maria Reiche association at the University of Applied Sciences in Dresden, one of the long, straight lines scratched into the desert floor pointed almost exactly toward the sunset.
 
