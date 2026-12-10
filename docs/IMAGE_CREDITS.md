@@ -21,6 +21,7 @@ Each photo is resized for the web and not otherwise changed.
 | charles-graves-deaf-santa-sign-language | File:TexasSchoolDeaf4.JPG | WhisperToMe | Public domain | https://commons.wikimedia.org/wiki/File:TexasSchoolDeaf4.JPG | 2026-12-07 |
 | chieko-asakawa-ai-suitcase | File:Miraikan.jpg | Jason Ruck | Public domain | https://commons.wikimedia.org/wiki/File:Miraikan.jpg | 2026-10-24 |
 | cincinnati-tinker-team-repairs | File:Repair Cafe Katze Cat.jpg | WeltveraenderereV | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Repair_Cafe_Katze_Cat.jpg | 2026-10-24 |
+| clair-harris-13-lakes-swim | File:Ullswater MMB 02.jpg | mattbuck ( category ) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ullswater_MMB_02.jpg | 2026-12-10 |
 | clipper-race-atlantic-oban | File:Oban harbour at dawn - geograph.org.uk - 5229949.jpg | Andy Campbell | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Oban_harbour_at_dawn_-_geograph.org.uk_-_5229949.jpg | 2026-10-24 |
 | clyde-tombaugh-pluto-blink-comparator | File:Zeiss Blink comparator at Lowell Observatory used in the discovery of Pluto by Clyde Tombaugh in 1930.jpg | nivium | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Zeiss_Blink_comparator_at_Lowell_Observatory_used_in_the_discovery_of_Pluto_by_Clyde_Tombaugh_in_1930.jpg | 2026-11-25 |
 | craig-johnston-record-ride-across-australia | File:Eyre Highway, Nullarbor, SA, 2017 (02).jpg | Bahnfrend | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Eyre_Highway,_Nullarbor,_SA,_2017_(02).jpg | 2026-10-07 |
