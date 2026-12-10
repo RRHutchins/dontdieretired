@@ -43,6 +43,8 @@ sources:
 photo_file: "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG"
 photo_caption: "An aerial view of the Monkey, one of the best-known Nazca Lines figures, in the Nazca Desert of southern Peru, photographed in 2015."
 photo_alt: "Seen from the air, a pale outline of a monkey with a tightly spiraled tail is drawn across brown desert ground, crossed by long straight lines."
+photo_checked: 2026-12-10
+photo_social: false  # passes §6l (no person, no logo), but the 8 Dec pack has already gone out and is not rewritten (§6d)
 ---
 On June 22, 1941, the shortest day of the southern winter, an American professor named Paul Kosok stood on a dry plateau in southern Peru and watched the sun go down. According to the history kept by the Maria Reiche association at the University of Applied Sciences in Dresden, one of the long, straight lines scratched into the desert floor pointed almost exactly toward the sunset.
 

@@ -9,6 +9,9 @@ level: advanced
 subject_age: 60  # she started the challenge on her 60th birthday, 12 July 2025 (Slough Express; Muscular Dystrophy UK)
 art: hills
 local: swim-the-great-north-swim
+photo_file: "File:Ullswater MMB 02.jpg"
+photo_caption: "Looking out over Ullswater in the Lake District, one of the 13 lakes on the route, photographed in 2013."
+photo_alt: "A wide lake seen from water level under a blue sky with white clouds, green fells rising on both sides and a single small sailboat far off on the right."
 hook: "Clair Harris swam the length of 13 Lake District lakes in 84 hours, with no wetsuit, and cycled between them."
 social_card: "Clair Harris swam 13 lakes end to end in 84 hours, without a wetsuit. No woman had before."
 social_text: |-
