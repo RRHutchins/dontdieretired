@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-09)
+# Guidance engine report (2026-12-10)
 
-178 sources, 108 statements, 15 event profiles. Core 103, supported 5, thin 0, contested 0.
+180 sources, 108 statements, 15 event profiles. Core 104, supported 4, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -160,6 +160,7 @@
 - The Great Run Company (Great Swim), *Essential Outdoor Swimming Skills (undated page, copyright 2025)* (2025). Opened 2026-12-04.
 - Blood Cancer UK (charity event organiser, training tips for its triathlon entrants), *Triathlon transition training guide (undated page; year is the year opened)* (2026). Opened 2026-12-05.
 - UTMB Mont Blanc (race organiser), *Mandatory equipment (undated page for the 2027 event; year is the year opened)* (2026). Opened 2026-12-06.
+- Lake District National Park Authority, *Walk safely (undated page; year is the year opened)* (2026). Opened 2026-12-10.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -191,6 +192,7 @@
 
 **1. General**
 - Wanderlust (with advice from the Long Distance Walkers Association and experienced trekkers), *How to prepare for a long-distance trek* (2026). Opened 2026-10-27.
+- Countryfile (BBC Countryfile Magazine; byline Vivienne Crow), *This epic, unmarked long-distance route climbs the equivalent of Everest and navigates three stunning national parks (9 May 2025)* (2025). Opened 2026-12-10.
 
 ## Statements, strongest first
 
@@ -241,6 +243,7 @@
 | core | 9 | kit | In the later weeks, train with the pack and the kit you will carry on the day so nothing is new. | bmc-hill-fit, ydnpa-three-peaks, wanderlust-trek-prep, cyclinguk-first-touring |
 | core | 9 | on the day | In high mountains thunderstorms usually build in the afternoon. Check the forecast before you go and stay away if a high chance of thunderstorms is forecast; start early and plan to be down by noon; keep off hilltops and ridge tops in a storm, and at the first sign of one get below the treeline. Carry rain gear and warm layers. | nws-lightning-outdoors, usfs-elbert, nps-yose-lightning |
 | core | 9 | key session | Build your training walks from a few miles up to a full day's distance, carrying the pack you will use. | wanderlust-trek-prep, bmc-hill-fit, csj-camino-training, apoc-prepare-camino |
+| core | 9 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning, lake-district-walk-safely, countryfile-c2c |
 | core | 9 | why | Strength and balance work is what keeps you in one piece. In trials it cut sports injuries to about a third, and it is part of the official guidance for everyone on at least two days a week. | lauersen-2014, cmo-2019 |
 | core | 9 | why | An easier week, every third week in this plan, lets the tiredness of the previous weeks clear, so your fitness can rebound before you build again. | rc-down-weeks, higdon-novice1, meeusen-2013-overtraining |
 | core | 9 | on the day | Before you get in, check the forecast, tides, currents and the water itself, and plan where you will get in and out, with a second exit in case. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, rnli-open-water-swimming, rnli-cold-water-dipping |
@@ -299,7 +302,6 @@
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
-| supported | 5 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning |
 | supported | 5 | key session | For a first 10k, measure your runs in minutes rather than miles, at an easy pace; Great Run's beginner plan builds the longest run to 50 minutes and its improver plan to 60. | greatrun-10k-plans, mind-10k-beginner |
 | supported | 4 | why | The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort. | irunfar-first-ultra, cts-downhill-2026 |
 | supported | 4 | before you start | Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2 |
