@@ -2450,6 +2450,111 @@ events:
     label: 'Botswana Tourism: Chobe National Park'
     url: https://www.botswanatourism.co.bw/explore/chobe-national-park
     checked: '2026-12-09'
+- id: eryri-dark-sky-reserve
+  name: 'Milky Way skies over Eryri'
+  type: sky
+  place: 'Eryri National Park (Snowdonia), North Wales'
+  country: UK
+  continent: europe
+  when: 'Any clear night; the park authority names no best months'
+  see: [own]
+  see_note: 'The Eryri National Park Authority says that "on a clear night in Eryri you can see the Milky Way, major constellations and shooting stars." Its 2024 Dark Skies Week news item pointed to Discovery in the Dark for dark-sky event listings.'
+  note: 'The park authority says Eryri "is one of 18 International Dark Sky Reserves in the world", areas "where there is little to no light pollution", a status awarded by the International Dark Sky Association. In its news item for Wales Dark Skies Week 2024 it called Eryri "the largest Dark Sky Reserve in the U.K." and Ynys Enlli (Bardsey Island) "Europe''s first and only Dark Sky Sanctuary."'
+  link: {label: 'Eryri National Park: Dark Skies', url: 'https://www.snowdonia.gov.wales/discover/landscapes-and-wildlife/dark-skies/', checked: '2026-12-11'}
+  more:
+  - {label: 'Eryri National Park Authority: Wales Dark Skies Week', url: 'https://authority.snowdonia.gov.wales/news/article/?id=28959', checked: '2026-12-11'}
+- id: arnside-tidal-bore
+  name: 'The Arnside tidal bore on the Kent estuary'
+  type: earth
+  place: 'Arnside Promenade, on the River Kent estuary at the top of Morecambe Bay'
+  country: UK
+  continent: europe
+  when: 'About 1.5 to 2 hours before high water; the National Landscape says it is "impossible to predict" when it will be at its most impressive, and gives no months'
+  see: [own]
+  see_note: 'The Arnside & Silverdale National Landscape suggests you "aim to be on Arnside Promenade 1.5-2 hours before high water", allowing for British Summer Time when reading tide tables. Do not go out on the sands: the bay has "fast flowing tides, ever changing channels and quicksands" and is "not to be attempted without the help of the Queen''s Guide." Arnside Knott, 525 feet (159 meters) high, south of the station, gives wide views across the bay, says Arnside Parish Council.'
+  note: 'The bore is "the tidal wave caused by the surge of the incoming tide meeting resistance from the sands and channels of the bay." Sun, moon, wind and rain all affect its height and speed, and the National Landscape adds that "it is said that the tide can sometimes come in as fast as a galloping horse!"'
+  link: {label: 'Arnside & Silverdale National Landscape: Arnside', url: 'https://www.arnsidesilverdaleaonb.org.uk/discover/things-to-see-do/explore-villages-aonb/arnside/', checked: '2026-12-11'}
+  more:
+  - {label: 'Arnside Parish Council: About Arnside', url: 'https://www.arnsideparishcouncil.gov.uk/about-arnside', checked: '2026-12-11'}
+- id: hortobagy-cranes
+  name: 'Autumn crane gathering at Hortobágy'
+  type: living
+  place: 'Hortobágy National Park, near the Hortobágy Fishponds'
+  country: Hungary
+  continent: europe
+  month: [9, 10, 11]
+  when: 'The park runs crane tours from late September to early November; an older park page says more than 100,000 cranes stay in October and a few tens of thousands remain in November'
+  see: [guided, booked, vehicle, own]
+  see_note: 'Hortobágy National Park Directorate runs guided dusk tours that start with a film and short talk at the Hortobágy Visitor Center, then follow a guide''s vehicle to a viewing site to wait for the cranes to fly in to roost; a few dawn tours run too. You need your own car, and places are only by advance registration through the park''s form. You can also watch on your own from the fishpond nature trail with an entry card, the park says. The 2026 tours ran 26 September to 1 November, with the last dates full; the page is in Hungarian.'
+  note: 'The park says "several tens of thousands" of common cranes (több tízezer daru) make a daily movement tied to dusk at Hortobágy, and its English pages call the park the "most important gathering place" of the European population during autumn migration.'
+  link: {label: 'Hortobágy National Park: Guided crane tours 2026 (Hungarian)', url: 'https://www.hnp.hu/hu/szervezeti-egyseg/turizmus/vilagorokseg/2325/vezetett-turak-a-darvak-nyomaban-2026', checked: '2026-12-11'}
+  more:
+  - {label: 'Hortobágy National Park: Saving cranes in Hortobágy (2014)', url: 'https://www.hnp.hu/en/szervezeti-egyseg/tourism/world-heritage/183/saving-cranes-in-hortobagy', checked: '2026-12-11'}
+- id: tortuguero-turtle-nesting
+  name: 'Sea turtle nesting at Tortuguero'
+  type: living
+  place: 'Tortuguero National Park, on the Caribbean coast'
+  country: Costa Rica
+  continent: north-america
+  month: [3, 4, 5, 6, 7, 8, 9, 10]
+  when: 'Green turtles are most numerous from July to October, leatherbacks nest from March to June, hawksbills from April to October and loggerheads from April to May (March to June in another section of the same guide), says Visit Costa Rica'
+  see: [guided, boat]
+  see_note: 'Visit Costa Rica says turtle watching "must always be carried out with an authorized local guide," who can be found in the area, and that you track turtles in small groups. Hatchling walks run in the early morning or just before sunset. Tortuguero is reached mainly by boat through rivers and lagoons, usually from La Pavona pier; Visit Costa Rica says to be there around 4:00 pm for the last boat.'
+  note: 'Four species nest on Tortuguero''s beaches according to Visit Costa Rica''s guide to the area - green, leatherback, hawksbill and loggerhead turtles. Its older turtle-watching leaflet says groups at Tortuguero "must be accompanied by a tourist agent authorized by the Tortuguero Conservation Area."'
+  link: {label: 'Visit Costa Rica: Miniguide of Tortuguero & Parismina (PDF)', url: 'https://www.visitcostarica.com/sites/default/files/2024-10/TORTUGUERO%20INGLES.pdf', checked: '2026-12-11'}
+  more:
+  - {label: 'Visit Costa Rica: Turtle watching in Costa Rica (PDF)', url: 'https://www.visitcostarica.com/sites/default/files/legacy/pdf/Observaci%C3%B3n%20de%20Tortugas.pdf', checked: '2026-12-11'}
+- id: bosque-del-apache-cranes-geese
+  name: 'Snow geese and sandhill cranes at Bosque del Apache'
+  type: living
+  place: 'Bosque del Apache National Wildlife Refuge, Middle Rio Grande Valley'
+  country: USA
+  continent: north-america
+  month: [10, 11, 12, 1]
+  when: 'The first cranes and geese usually arrive at the end of October; the refuge says the greatest numbers are there from early November to late January'
+  see: [own, vehicle]
+  see_note: 'Thousands of birds roost in water overnight and, near dawn, the geese take off together to feed in fields across the valley, followed by smaller groups of cranes. The US Fish and Wildlife Service says to "check the sunrise time and stop in our visitor center to learn the most recent roosting and feeding sites," as they change through the winter. You can also drive the auto tour loop or walk the trails.'
+  note: 'The refuge says "thousands of snow geese, Ross''s geese, and sandhill cranes spend the night in water to protect themselves from predators," and over 20 species of ducks and geese spend part of the winter there. Sandhill cranes are winter visitors, usually from late October through late January.'
+  link: {label: 'US Fish and Wildlife Service: Bosque del Apache species', url: 'https://www.fws.gov/refuge/bosque-del-apache/species', checked: '2026-12-11'}
+- id: phobjikha-black-necked-cranes
+  name: 'Black-necked cranes in the Phobjikha valley'
+  type: living
+  place: 'Phobjikha (Gangtey) Valley'
+  country: Bhutan
+  continent: asia
+  month: [10, 11, 12, 1, 2]
+  when: 'The cranes arrive from late October to February, says Bhutan Tourism; the Crane Festival at Gangtey Monastery marks the start of the season on November 11'
+  see: [guided]
+  see_note: 'Bhutan Tourism says it is mandatory for visitors to be accompanied by a guide at all times in Bhutan. It suggests winter visitors make "a visit to Phobjikha valley to see the Black-necked cranes Festival", held in the courtyard of the 17th-century Gangtey Monastery, with children''s crane dances and archery.'
+  note: 'Bhutan Tourism says the black-necked crane "is only found in parts of China, India and Bhutan" and breeds on the Tibetan plateau. It describes the birds, which it calls "birds of heaven", circling Gangtey Monastery three times before flying back to Tibet each spring. Bumdeling, in the east, is another winter home.'
+  link: {label: "Bhutan Tourism: Bhutan's festivals", url: 'https://bhutan.travel/journal/editorial/bhutan-s-astounding-festivals', checked: '2026-12-11'}
+  more:
+  - {label: 'Bhutan Tourism: Wildlife and nature in Bhutan', url: 'https://bhutan.travel/experiences-landing-pages-2/experiences-wildlife-and-nature', checked: '2026-12-11'}
+  - {label: 'Bhutan Tourism: FAQs (guides and permits)', url: 'https://bhutan.travel/faqs', checked: '2026-12-11'}
+- id: morning-glory-cloud
+  name: 'The Morning Glory roll cloud'
+  type: sky
+  place: 'Burketown and Normanton, Gulf Country, northwest Queensland'
+  country: Australia
+  continent: oceania
+  when: 'Early to mid-spring, arriving at the southern Gulf coast in the early morning, says the Bureau of Meteorology; it names no months'
+  see: [own]
+  see_note: 'The Bureau of Meteorology says the Morning Glory "can be reliably forecast and observed around Burketown and Normanton in the spring months."'
+  note: 'The Bureau explains that afternoon sea breezes from the east and west coasts of Cape York collide over the peninsula; with an inversion layer in place, moist air rises and condenses along the leading edge of a westward-moving front, which reaches the southern Gulf coast in the early morning. The clouds can be up to 0.6 to 1.2 miles (1 to 2 kilometers) tall and "can span up to 1000 km in length" (about 620 miles), sometimes as "a series of up to ten roll clouds, one after the other."'
+  link: {label: 'Bureau of Meteorology: Meet the locals (2019, updated 2021)', url: 'https://media.bom.gov.au/social/blog/2132/meet-the-locals-when-the-weather-gives-the-place-character/', checked: '2026-12-11'}
+- id: bryce-canyon-night-sky
+  name: 'Night skies at Bryce Canyon'
+  type: sky
+  place: 'Bryce Canyon National Park, Utah'
+  country: USA
+  continent: north-america
+  when: 'Darkest during the week of the new moon or the week before; the park holds an Astronomy Festival every summer (June 11-13 in 2026)'
+  see: [own, guided]
+  see_note: 'The National Park Service says Bryce offers "about 100 astronomy programs per year" and a summer Astronomy Festival. Full Moon Hikes need a ticket, flashlights are prohibited on them and "''lug traction'' footwear is required." Check the park calendar or visitor center for what runs during your visit.'
+  note: 'The park "officially gained International Dark Sky status" in 2019. The National Park Service says that during a new Moon on a clear night "you can see thousands of stars and the spectacular band of the Milky Way Galaxy," and credits Bryce''s high elevation, clean air and remote location.'
+  link: {label: 'NPS: Bryce Canyon night skies', url: 'https://www.nps.gov/brca/learn/nature/night-skies.htm', checked: '2026-12-11'}
+  more:
+  - {label: 'NPS: Bryce Canyon astronomy and night sky programs', url: 'https://www.nps.gov/brca/planyourvisit/astronomyprograms.htm', checked: '2026-12-11'}
 guides:
 - slug: 2027-total-solar-eclipse
   title: How to see the 2027 total solar eclipse safely, and where
@@ -2703,7 +2808,7 @@ guides:
   title: How to watch wildlife spectacles without disturbing them
   short: Watching wildlife well
   seo_title: 'Watching wildlife responsibly: distances, seasons and the codes'
-  description: How close to get to seals, deer, puffins, penguins, polar bears, elk, whales and other wildlife spectacles, how to use light around fireflies, glow-worms and nesting turtles, and what the official rules in the UK, the US, Antarctica, the Galápagos and beyond ask of visitors.
+  description: How close to get to seals, deer, puffins, penguins, polar bears, elk, whales, cranes and other wildlife spectacles, how to use light around fireflies, glow-worms and nesting turtles, and what the official rules in the UK, the US, Antarctica, the Galápagos and beyond ask of visitors.
   standfirst: The best wildlife spectacles are the ones the animals barely notice you watching. Here is what the official codes in the UK, the US and further afield ask, and why.
   detail:
   - h: The one rule every code agrees on
@@ -2769,6 +2874,14 @@ guides:
     - "The General Guidelines for Visitors to the Antarctic, which the tour operators' association IAATO carries on its site, say to keep at least 5 meters (about 16 feet) from wildlife on land in general, and 15 to 25 meters (about 50 to 80 feet), where practicable, from potentially dangerous or territorial wildlife such as fur seals, on land and at sea. Always give animals the right of way, move slowly and keep noise to a minimum. Do not feed wildlife, and do not fly drones near it."
     - "The same guidelines ask you to wash your boots carefully and clean all your equipment, including clothes and bags, paying particular attention to boot treads, Velcro fastenings and pockets, which could contain soil or seeds. Do not bring any plants or animals into the Antarctic. On foot, stay on established tracks whenever possible."
     - "In the Galápagos, the national park's \"Yo sí cumplo\" visitor campaign asks people to keep two meters (about 6.5 feet) from wildlife, cameras included, not to touch or feed the animals, not to take stones or sand, to walk only on the trails and to use authorized tour services. The park's rules also say to take pictures without flash, and that visits to its protected areas may only be made with a naturalist guide licensed by the park."
+  - h: Turtle beaches in Costa Rica
+    p:
+    - "At Tortuguero, Visit Costa Rica says turtle watching \"must always be carried out with an authorized local guide\", and you go in small groups. Its turtle-watching leaflet adds that guides explain each beach's rules before you go onto it."
+    - "The same leaflet says not to shout, talk loudly or use sound equipment on the beach, not to enter the nesting area or the dunes, and never to touch the turtles or their eggs. Put insect repellent on before you reach the beach, because it can harm the turtles. Flashlights, lanterns, cameras and video equipment may be used only if the park administration allows it."
+  - h: Crane roosts at dusk
+    p:
+    - "Hortobágy National Park in Hungary runs guided dusk tours to watch common cranes fly in to roost. Its tour page (in Hungarian, our translation) asks visitors to avoid making noise while watching, to avoid bright colors, and not to bring dogs or other pets; flash photography is not allowed, and places are by advance registration only."
+    - "At Bosque del Apache in New Mexico, the US Fish and Wildlife Service suggests checking the sunrise time and stopping at the visitor center to learn where the cranes and geese are roosting and feeding, as the sites change through the winter."
   - h: Dogs, cars and boats
     p:
     - "The Countryside Code asks you to keep your dog under effective control, away from wildlife, and says that between 1 March and 31 July you must keep it on a lead on open access land, even with no livestock about. Many US parks require a leash, most often 6 feet long, where dogs are allowed at all; Skomer allows no dogs."
@@ -2791,6 +2904,8 @@ guides:
     a: At the Great Smoky Mountains synchronous fireflies, the National Park Service asks you to cover your flashlight with red cellophane or use a red-light filter, point it at the ground and turn it off once you reach your viewing spot.
   - q: How close can I get to penguins and seals in Antarctica?
     a: The General Guidelines for Visitors to the Antarctic (on IAATO's site) say to keep at least 5 meters (about 16 feet) from wildlife on land in general, and 15 to 25 meters (about 50 to 80 feet), where practicable, from potentially dangerous or territorial wildlife such as fur seals, and always to give animals the right of way.
+  - q: Can I watch nesting turtles in Costa Rica on my own?
+    a: At Tortuguero, Visit Costa Rica says turtle watching must always be done with an authorized local guide, in small groups. Do not touch the turtles or eggs, keep quiet, and use lights or cameras only if the park allows it.
   - q: How close can I get to the deer in Richmond Park?
     a: The Royal Parks asks for at least 50 meters (about 165 feet), for people and dogs alike, and says never to approach, touch or photograph a deer at close range.
   kit:
@@ -2833,6 +2948,10 @@ guides:
   - {label: 'SANParks: Boulders Penguin Colony', url: 'https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony', checked: '2026-12-09'}
   - {label: 'Argentina.gob.ar (Viajá por Argentina): Caminar entre pingüinos de Magallanes (Spanish)', url: 'https://www.argentina.gob.ar/viaja-por-argentina/que-hacer/caminar-entre-pinguinos-de-magallanes', checked: '2026-12-09'}
   - {label: 'CONAF: Reserva Nacional Pingüino de Humboldt (Spanish)', url: 'https://www.conaf.cl/parque_nacionales/reserva-nacional-pinguino-de-humboldt/', checked: '2026-12-09'}
+  - {label: 'Visit Costa Rica: Miniguide of Tortuguero and Parismina (PDF)', url: 'https://www.visitcostarica.com/sites/default/files/2024-10/TORTUGUERO%20INGLES.pdf', checked: '2026-12-11'}
+  - {label: 'Visit Costa Rica: Turtle watching in Costa Rica (PDF)', url: 'https://www.visitcostarica.com/sites/default/files/legacy/pdf/Observaci%C3%B3n%20de%20Tortugas.pdf', checked: '2026-12-11'}
+  - {label: 'Hortobágy National Park: Guided crane tours 2026 (Hungarian)', url: 'https://www.hnp.hu/hu/szervezeti-egyseg/turizmus/vilagorokseg/2325/vezetett-turak-a-darvak-nyomaban-2026', checked: '2026-12-11'}
+  - {label: 'US Fish and Wildlife Service: Bosque del Apache species', url: 'https://www.fws.gov/refuge/bosque-del-apache/species', checked: '2026-12-11'}
 - slug: photographing-the-night-sky
   title: How to photograph the night sky
   short: Night sky photography

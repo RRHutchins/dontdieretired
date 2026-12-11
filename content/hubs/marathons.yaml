@@ -3398,6 +3398,335 @@ events:
     label: 'Maratón Internacional de Mendoza: 2027 (Spanish)'
     url: https://maratondemendoza.com/2027/
     checked: '2026-12-09'
+- id: enschede-marathon
+  name: Enschede Marathon
+  series: independent
+  place: Enschede; start and finish on Boulevard 1945
+  country: Netherlands
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  - 1
+  distances: Marathon, half marathon, 10K (6.2 miles) CityRUN, 5K (3.1 miles) FitRUN, a CompanyRUN and a 1K (0.6 miles) KidsRUN
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Registration for 2027 is through the organizer's "Register now" link. Group registration needs at least 9
+    participants.
+  note: The 2027 race is on Sunday 11 April 2027, starting at 10am on Boulevard 1945. The course crosses the University
+    of Twente campus, follows the F35 cycle highway and passes through the H.J. van Heekpark before finishing in the city
+    center. The organizer calls it "the oldest and therefore very first marathon of the Netherlands and Western Europe"; the
+    first edition was in 1947. The finish closes at 4pm and runners must pass 35.1 km before 3pm.
+  time_limit:
+  - km: 42.2
+    hours: 5.5
+  time_limit_text: 5 hours 30 minutes; finish closes at 4pm, with a cut-off at 35.1 km (21.8 miles) at 3pm
+  link:
+    label: Enschede Marathon - marathon page
+    url: https://www.enschedemarathon.nl/en/afstanden/elektramat-marathon/
+    checked: '2026-12-11'
+  more:
+  - label: Enschede Marathon home page
+    url: https://www.enschedemarathon.nl/en/
+    checked: '2026-12-11'
+- id: geneva-marathon
+  name: Generali Genève Marathon
+  series: independent
+  place: Geneva; start on Frank Thomas Road in Cologny, finish at the Mont Blanc Bridge
+  country: Switzerland
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, marathon relay (teams of 4 to 6), half marathon, wheelchair half marathon, 10K (6.2 miles) run,
+    10K (6.2 miles) walk and Nordic walk, 5K (3.1 miles) and junior races
+  terrain:
+  - road
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  entry_note: The organizer says "2027 registration is officially open!" Marathon runners must be 18 or older in the year
+    of the race. Places are in limited quantities.
+  note: The 2027 race weekend is 8-9 May 2027. The marathon page lists the marathon for 9 May 2027 at 9am, marked "subject
+    to change". The course is a 42.195 km (26.2 miles) loop from Cologny to the Mont Blanc Bridge in Geneva. Some race
+    times on the home page still show the 2025 edition, so check the timetable closer to the date.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours
+  link:
+    label: Generali Genève Marathon - marathon page
+    url: https://generaligenevemarathon.com/en/races/view/marathon
+    checked: '2026-12-11'
+  more:
+  - label: Generali Genève Marathon home page
+    url: https://generaligenevemarathon.com/en/
+    checked: '2026-12-11'
+- id: lausanne-marathon
+  name: Lausanne Marathon
+  series: independent
+  place: Lausanne; start at Place de Milan, finish at Place Bellerive
+  country: Switzerland
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon, 10K (6.2 miles) run, and 10K (6.2 miles) walking and Nordic walking
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Marathon and half marathon registration for 2027 is open; the 10K run and walks say "Registration opening
+    soon". An event closes once it reaches its maximum number of participants. Marathon runners must be 18 (year of birth
+    counts).
+  note: The 2027 race is on Sunday 24 October 2027. The organizer's 2027 pages list a 10:10am marathon start. All races
+    start at Place de Milan and finish at Place Bellerive, 420 meters apart. The organizer describes the marathon as "a course
+    through the heart of the Lavaux landscape, between Lake Geneva and the vineyards".
+  time_limit:
+  - km: 42.2
+    hours: 6.5
+  time_limit_text: 6 hours 30 minutes (as listed on the 2027 participant-info page)
+  link:
+    label: Lausanne Marathon - registration
+    url: https://lausanne-marathon.com/en/registration/
+    checked: '2026-12-11'
+  more:
+  - label: Lausanne Marathon - schedules and starts
+    url: https://lausanne-marathon.com/en/participant-info/
+    checked: '2026-12-11'
+- id: newport-wales-marathon
+  name: ABP Newport Marathon
+  series: independent
+  place: Newport; starts and finishes on the riverfront
+  country: UK
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 1.6
+  distances: Marathon, half marathon, 10K (6.2 miles) and a mile race (1.6 km) with the junior races
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  - charity
+  entry_note: General entries for the 2027 marathon have sold out; charity places, Business Challenge and City & Summit
+    bundle tickets were still available when checked. Runners must be 18 or older on race day.
+  note: The 2027 race is on Sunday 18 April 2027. It is a fully closed-road, marshaled route starting and finishing on Newport's
+    riverfront, passing the Transporter Bridge and the Gwent Levels. The organizer calls it "one of the flattest marathon
+    courses in Europe". The start time is not yet posted.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours
+  link:
+    label: ABP Newport Marathon - marathon entry
+    url: https://newportwalesmarathon.co.uk/register-marathon/
+    checked: '2026-12-11'
+  more:
+  - label: ABP Newport Marathon Festival home page
+    url: https://newportwalesmarathon.co.uk/
+    checked: '2026-12-11'
+- id: shamrock-marathon
+  name: Shamrock Marathon
+  series: independent
+  place: Virginia Beach, Virginia; start at 42nd Street and Atlantic Avenue, finish on the Virginia Beach Boardwalk
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 8
+  distances: Marathon, half marathon, 8K (5 miles), Final Mile and the Leprechaun Dash
+  terrain:
+  - road
+  format: single
+  month:
+  - 3
+  entry:
+  - register
+  entry_note: Registration is through the organizer's "Register Now" links. Minimum age for the marathon is 16.
+  note: The 2027 marathon is on Sunday 21 March 2027 at 7:30am, part of a race weekend on 19-21 March 2027. The course passes
+    First Landing State Park and finishes on the Virginia Beach Boardwalk near the King Neptune figure. The organizer says
+    the 2027 marathon is a 2028 Boston Marathon qualifier.
+  time_limit:
+  - km: 42.2
+    hours: 7.5
+  time_limit_text: 7 hours 30 minutes (17:09 per mile pace)
+  link:
+    label: Shamrock Marathon - marathon page
+    url: https://www.shamrockmarathon.com/marathon/
+    checked: '2026-12-11'
+  more:
+  - label: Shamrock Marathon - schedule of events
+    url: https://www.shamrockmarathon.com/schedule-of-events/
+    checked: '2026-12-11'
+- id: mississauga-marathon
+  name: Beneva Mississauga Marathon
+  series: independent
+  place: Mississauga, Ontario; start at Celebration Square, finish at Lakefront Promenade Park
+  country: Canada
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles), 10K Crew Challenge, 5K (3.1 miles) and Tims Trots for children 10
+    and under
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Registration is through the organizer's "Register Now" link. The course is limited to registered runners only.
+  note: The 2027 race is on Sunday 25 April 2027, with the marathon starting at 7:30am at Celebration Square. The organizer
+    describes it as a "Point to point, net downhill, scenic, fast course" finishing at Lakefront Promenade Park beside the Mississauga
+    Sailing Club, and a "Certified Boston Qualifier".
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours (approximately 8 1/2 minutes per km)
+  link:
+    label: Beneva Mississauga Marathon - races
+    url: https://www.mississaugamarathon.com/races/
+    checked: '2026-12-11'
+- id: montevideo-marathon
+  name: Maratón Montevideo
+  series: independent
+  place: Montevideo; start and finish on Av. 18 de Julio, opposite the Intendencia de Montevideo
+  country: Uruguay
+  continent: south-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon (42K), half marathon (21K) and 10K (6.2 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: The organizer's site has an "Inscribite" (sign up) button. Running-team registration is open from 15 December
+    2026 to 10 January 2027 through Tickantel; dates for individual entry are not stated.
+  note: The 2027 race is on Sunday 18 April 2027, starting at 7am on Av. 18 de Julio in front of the Intendencia de Montevideo.
+    The organizer's site does not yet describe the route.
+  entry_dates:
+  - date: '2026-12-15'
+    what: Running-team registration opens (until 10 January 2027)
+    url: https://maratonmontevideo.uy/inscripciones/
+    checked: '2026-12-11'
+  - date: '2027-01-10'
+    what: Running-team registration closes
+    url: https://maratonmontevideo.uy/inscripciones/
+    checked: '2026-12-11'
+  link:
+    label: Maratón Montevideo (Spanish)
+    url: https://maratonmontevideo.uy/
+    checked: '2026-12-11'
+  more:
+  - label: Maratón Montevideo - registration (Spanish)
+    url: https://maratonmontevideo.uy/inscripciones/
+    checked: '2026-12-11'
+- id: canberra-marathon
+  name: Canberra Times Marathon Festival
+  series: independent
+  place: Canberra; start on King George Terrace
+  country: Australia
+  continent: oceania
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  - 2
+  distances: Marathon and half marathon on Sunday; 10K (6.2 miles), 5K (3.1 miles) and a 2K (1.2 miles) Kids Dash on Saturday
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Registration is open through Sole Motive's "Register now" button. Marathon runners must be 18 or older on
+    race day.
+  note: The 2027 festival is on 10-11 April 2027; the marathon is on Sunday 11 April 2027 at 6:15am. The course loops around
+    Parliament House, climbs Anzac Parade toward the Australian War Memorial, runs through Barton and Weston Park and along
+    Lake Burley Griffin, and comes back via State Circle and King Edward Terrace.
+  time_limit:
+  - km: 42.2
+    hours: 7.75
+  time_limit_text: All marathoners have until 2pm to finish (6:15am start)
+  link:
+    label: Canberra Marathon Festival - marathon page
+    url: https://solemotive.com/pages/canberra-marathon-42k
+    checked: '2026-12-11'
+  more:
+  - label: Canberra Marathon Festival - all races
+    url: https://solemotive.com/pages/canberra-times-marathon-festival
+    checked: '2026-12-11'
+- id: tel-aviv-marathon
+  name: Tel Aviv Marathon
+  series: independent
+  place: Tel Aviv; all courses start and end at the gate on Rokach Boulevard by Park HaYarkon
+  country: Israel
+  continent: asia
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, hand bike race, 10K (6.2 miles), 5K (3.1 miles) and a children's Mini Marathon
+  terrain:
+  - road
+  format: single
+  month:
+  - 2
+  entry:
+  - register
+  entry_note: Registration for 2027 is through the organizer's "Register now" link.
+  note: The 2027 race is on 26 February 2027. The organizer's 2027 schedule lists a 7:20am marathon start, with all courses
+    starting and finishing at the gate on Rokach Boulevard. Intermediate cut-offs are 2 hours 25 minutes at Clock Tower Square
+    in Jaffa (18 km, 11.2 miles) and 4 hours 15 minutes at Dizengoff Square (31.5 km, 19.6 miles). The organizer has also
+    posted future dates of 25 February 2028 and 23 February 2029.
+  time_limit:
+  - km: 42.2
+    hours: 5.83
+  time_limit_text: 5 hours 50 minutes, with intermediate cut-offs at 18 km and 31.5 km
+  link:
+    label: Tel Aviv Marathon home page
+    url: https://www.tlvmarathon.co.il/
+    checked: '2026-12-11'
+  more:
+  - label: Tel Aviv Marathon - schedules and start times
+    url: https://www.tlvmarathon.co.il/Categories_en.aspx?Id=9273
+    checked: '2026-12-11'
+  - label: Tel Aviv Marathon - dates in coming years
+    url: https://www.tlvmarathon.co.il/Categories_en.aspx?id=9273&cid=3517
+    checked: '2026-12-11'
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
