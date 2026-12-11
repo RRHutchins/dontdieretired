@@ -7,6 +7,9 @@ tags: [vacuum-flask, thermos, james-dewar, royal-institution, invention, history
 segments: [learner]
 level: any
 art: grid
+photo_file: "File:Термос (1).jpg"
+photo_caption: "A modern stainless-steel vacuum flask taken apart: the flask with its cups, stopper and lid. Its double wall with a vacuum between is Dewar's idea."
+photo_alt: "A stainless-steel vacuum flask with a black handle, seen from above with its top open, beside its metal cup, a white plastic cup, a white stopper and a black screw lid on a white surface."
 hook: "James Dewar made the first vacuum flask in London in 1892, for liquid gases. Others made it the Thermos."
 social_card: "The vacuum flask began in a London lab in 1892, built to keep liquid gases cold."
 social_text: |-
