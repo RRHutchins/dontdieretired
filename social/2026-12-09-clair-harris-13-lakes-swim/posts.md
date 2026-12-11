@@ -16,6 +16,8 @@ Read the full story → https://dontdieretired.com/explore/clair-harris-13-lakes
 
 #DontDieRetired
 
+Photo: mattbuck ( category ), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ullswater_MMB_02.jpg). Cropped.
+
 ## instagram
 
 At 6:50 on a Saturday morning in July 2025, Clair Harris started swimming in Lake Windermere. It was her 60th birthday.
@@ -31,6 +33,8 @@ Our story has how she did it and how to start lake swimming safely.
 Would you swim the length of a lake?
 
 Full story at the link in our bio (dontdieretired.com).
+
+Photo: mattbuck ( category ), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ullswater_MMB_02.jpg). Cropped.
 
 #DontDieRetired #NeverRetireFromLife #TryNewThings #Outdoors #WildSwimming #OpenWaterSwimming
 
