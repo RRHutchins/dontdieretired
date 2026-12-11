@@ -87,15 +87,16 @@ guidance:
     applies: [all]
     use: rule
     text: Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third.
-    for: [cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults]
+    for: [cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults, acsm-2009-older-adults]
     against: [higdon-novice1]
-    note: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight.
+    note: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight. The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends muscle-strengthening activity using the major muscle groups on at least two days a week; it backs the first sentence, not the injury figure (Lauersen).
   - id: balance-work
     topic: body maintenance
     applies: [all]
     use: advice
     text: Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials.
-    for: [cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines]
+    for: [cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines, acsm-2009-older-adults]
+    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends balance exercise (progressively harder postures that gradually reduce the base of support, such as standing on one leg) for people who fall often or have mobility problems, and says it has no specific frequency for balance work; it backs including balance work, not the twice-a-week figure.
   - id: legs-and-core
     topic: body maintenance
     applies: [hill, walking]
@@ -132,7 +133,8 @@ guidance:
     applies: [all]
     use: advice
     text: Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third.
-    for: [sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention]
+    for: [sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention, acsm-2009-older-adults]
+    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) says multimodal programmes, usually including strength and balance exercise, and tai chi have been shown to reduce the risk of falls (its evidence category C); it gives no percentage, so the figures rest on the Cochrane review.
   - id: sleep-routine
     topic: recovery
     applies: [endurance]
@@ -744,7 +746,8 @@ guidance:
     use: why
     text: The hilly run practises what a trail ultra is made of. Walking the steep climbs is practice for race day, and running downhill is a skill your legs have to get used to; the first one or two sessions leave you sore, so keep the descents no harder than a moderate effort.
     short: it practises walking the climbs and running the descents, which your legs need to get used to
-    for: [irunfar-first-ultra, cts-downhill-2026]
+    for: [irunfar-first-ultra, cts-downhill-2026, bontemps-2020-downhill]
+    note: The Bontemps and colleagues 2020 review in Sports Medicine (opened 11 Dec 2026) finds that unaccustomed downhill running causes muscle damage and soreness (peaking about 48 hours later), that prior exposure to downhill running is the most effective way to limit it (the repeated bout effect), and recommends adding downhill sessions to runners' training progressively, with possibly longer recovery at first; it backs the downhill half and the gradual approach, not the walking of climbs or the moderate-effort figure, which rest on iRunFar and CTS.
   # ---------- 100 km and 100-mile ultras (added 2 Dec 2026) ----------
   - id: ultra-back-to-back
     topic: key session

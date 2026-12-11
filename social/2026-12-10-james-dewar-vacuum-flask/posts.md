@@ -14,6 +14,8 @@ Read the full story → https://dontdieretired.com/curious/james-dewar-vacuum-fl
 
 #DontDieRetired
 
+Photo: Schekinov Alexey Victorovich, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81_(1).jpg). Cropped.
+
 ## instagram
 
 Before it held anyone's coffee, the vacuum flask held gases chilled until they turned to liquid.
@@ -27,6 +29,8 @@ Dewar's first vacuum flask is on display in the Faraday Museum at the Royal Inst
 What do you keep in yours?
 
 Full story at the link in our bio (dontdieretired.com).
+
+Photo: Schekinov Alexey Victorovich, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81_(1).jpg). Cropped.
 
 #DontDieRetired #NeverRetireFromLife #TryNewThings #History #VacuumFlask #Thermos
 
