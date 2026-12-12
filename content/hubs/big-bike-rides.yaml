@@ -42,7 +42,7 @@ bands_def: [[short, Under 100 km, 0, 99.9], [century, 100 to 169 km, 100, 169.9]
 event_pages: true
 month_range: true
 facets:
-  continent: {europe: Europe, north-america: North America, africa: Africa, oceania: Oceania}
+  continent: {europe: Europe, north-america: North America, south-america: South America, africa: Africa, asia: Asia, oceania: Oceania}
   terrain: {road: Road, mountain: Mountain passes, gravel: Gravel, cobbles: Cobbles}
   entry: {open: Open entry (first come), register: Register with the organiser (see its rules), ballot: Ballot or lottery, charity: Charity place, tour: Travel package or tour operator, qualifier: Qualifying rides needed}
   series: {sportive: Sportive or challenge ride, gran-fondo: Gran fondo (timed and ranked), charity: Charity ride, tour: Multi-day ride, audax: Audax or randonnée, independent: Other}
@@ -388,6 +388,261 @@ events:
   more:
   - {label: 'Paris-Brest-Paris: Regulations', url: 'https://www.paris-brest-paris.org/en/rules-and-regulations-of-paris-brest-paris-randonneur/', checked: '2026-11-20'}
   - {label: 'Paris-Brest-Paris: Registration', url: 'https://www.paris-brest-paris.org/en/registration/', checked: '2026-11-20'}
+- id: oetztaler-radmarathon
+  name: Ötztaler Radmarathon
+  series: gran-fondo
+  place: Sölden loop via South Tyrol, Austrian and Italian Alps
+  country: Austria
+  continent: europe
+  km: [227]
+  distances: 227 km (about 141 miles)
+  climb: 5,500 m of ascent
+  terrain: [road, mountain]
+  format: single
+  month: [8]
+  entry: [ballot]
+  entry_note: Places go by lottery. For 2026, registration opened on 1 January and ran to 31 January 2026, and a second lottery was planned for early April. The field is limited to 4,000 starters.
+  note: Held in August; the 2026 edition was on 30 August 2026, and no 2027 date was posted yet. The loop starts and finishes in Sölden and crosses four Alpine passes, Kühtai, Brenner, Jaufen and Timmelsjoch.
+  link: {label: 'Sölden: Road cycle race in Ötztal', url: 'https://www.soelden.com/en/events-leisure-tips/events/oetztaler-cycle-marathon/the-race', checked: '2026-12-12'}
+  more:
+  - {label: 'Sölden: Ötztaler Cycle Marathon route', url: 'https://www.soelden.com/en/events-leisure-tips/events/oetztaler-cycle-marathon/race-track/marathon-route', checked: '2026-12-12'}
+  - {label: 'Sölden: Ötztaler Cycle Marathon news', url: 'https://www.soelden.com/en/events-leisure-tips/events/oetztaler-cycle-marathon/media-center/news', checked: '2026-12-12'}
+- id: quebrantahuesos
+  name: Quebrantahuesos
+  series: sportive
+  place: Sabiñánigo, Aragonese Pyrenees, via Somport and Portalet
+  country: Spain
+  continent: europe
+  km: [200, 85]
+  distances: 200 km (about 124 miles); the shorter Treparriscos is 85 km (about 53 miles)
+  terrain: [road, mountain]
+  format: single
+  month: [6]
+  entry: [ballot]
+  entry_note: Pre-register for the lottery (one application per person, and up to four others can join it as a group). Riders with 15 or more finishes get a place without the draw. Under the 2026 rules, riders must be over 18 and need a cycling licence from a UCI-affiliated federation or the organizer's one-day insurance, and 200 km riders also need a medical certificate (a sports medical check or stress test) dated within the year before the event.
+  note: The 2027 edition is on 19 June 2027, starting at 7:15 a.m. with control closing at 7:30 p.m. The organizer's 2026 rules describe it as a "marcha ciclodeportiva" for leisure that excludes competition, starting and finishing in Sabiñánigo and crossing into France.
+  link: {label: 'Quebrantahuesos: Quebrantahuesos', url: 'https://www.quebrantahuesos.com/en/quebrantahuesos-en/', checked: '2026-12-12'}
+  more:
+  - {label: 'Quebrantahuesos: Reglamento QH 2026 (PDF)', url: 'https://www.quebrantahuesos.com/wp-content/uploads/2026/06/QH-2026_Reglamento-ESP.pdf', checked: '2026-12-12'}
+  - {label: 'Quebrantahuesos: Descubre como conseguir tu plaza para la Quebrantahuesos 2027', url: 'https://www.quebrantahuesos.com/descubre-como-conseguir-tu-plaza-para-la-quebrantahuesos-2027/', checked: '2026-12-12'}
+- id: deloitte-ride-across-britain
+  name: Deloitte Ride Across Britain
+  series: tour
+  place: Land's End, Cornwall, to John o'Groats, Scotland
+  country: UK
+  continent: europe
+  km: [1577]
+  distances: 980 miles (about 1,580 km) over nine days
+  terrain: [road]
+  format: stage
+  entry: [tour, charity]
+  entry_note: You book a package (general, corporate, charity or hotel). Shorter England-only and Scotland-only route options are also offered.
+  note: No 2027 dates were posted; the site asks riders to register interest. The organizer calls it "The UK's premier Land's End to John O'Groats Cycle."
+  link: {label: 'Ride Across Britain: The UK''s premier Land''s End to John O''Groats Cycle', url: 'https://www.rideacrossbritain.com/', checked: '2026-12-12'}
+  more:
+  - {label: 'Ride Across Britain: Full Classic Route', url: 'https://www.rideacrossbritain.com/route/classic-9-day/', checked: '2026-12-12'}
+- id: nove-colli
+  name: Granfondo Nove Colli
+  series: gran-fondo
+  place: Cesenatico, Emilia-Romagna
+  country: Italy
+  continent: europe
+  km: [199, 137]
+  distances: 199 km (about 124 miles) or 137 km (about 85 miles)
+  climb: 3,814 m of ascent on the long route, 1,872 m on the medium
+  terrain: [road]
+  format: single
+  month: [5]
+  entry: [register]
+  entry_note: Online entry opened on 5 December 2026 and closes at noon on 3 May 2027, with on-site entry on 21 and 22 May; the field is capped at 10,000. You need an Italian competitive-cycling medical certificate uploaded by 30 April 2027 and an FCI/EPS card or an FCI day licence. Minimum age is 19 for the long route and 17 for the medium.
+  note: The 56th edition is on Sunday 23 May 2027, starting and finishing on the Cesenatico seafront. A separate 100 km gravel route on white roads is also part of the 2027 programme.
+  link: {label: 'Nove Colli: Regolamento — Nove Colli 2027', url: 'https://www.novecolli.it/regolamento.php', checked: '2026-12-12'}
+  more:
+  - {label: 'Nove Colli: Nove Colli 2027, iscrizioni aperte dal 5 dicembre', url: 'https://www.novecolli.it/it-IT/evento/nove-colli-2027-iscrizioni-aperte-dal-5-dicembre', checked: '2026-12-12'}
+- id: ride-joburg
+  name: Virgin Active Ride Joburg
+  series: gran-fondo
+  place: Johannesburg, finishing at the Kyalami Grand Prix Circuit
+  country: South Africa
+  continent: africa
+  km: [97]
+  distances: 97 km (about 60 miles)
+  climb: 1,398 m of ascent
+  terrain: [road]
+  format: single
+  month: [11]
+  entry: [register]
+  entry_note: Entry is through Howler. Entries for 2026 have closed, and the site says 2027 entries are opening soon. Start groups are seeded from road results.
+  note: Held in late November; the 2026 edition was on 22 November 2026 and runs along the M1 highway. The organizer calls it "the world's second-largest timed cycle race, after the Cape Argus Cycle Race."
+  link: {label: 'Ride Joburg: 97km Road Race', url: 'https://ridejoburg.co.za/road.html', checked: '2026-12-12'}
+- id: haute-route-alps
+  name: Haute Route Alps
+  series: tour
+  place: Megève to Chambéry, French Alps
+  country: France
+  continent: europe
+  km: [795]
+  distances: 795 km (about 494 miles) over seven days
+  climb: 18,696 m of ascent
+  terrain: [road, mountain]
+  format: stage
+  month: [8]
+  entry: [register]
+  entry_note: Register through the organizer's site, and check its rules for any age, licence or medical requirements before booking.
+  note: The 2027 edition runs 17–23 August 2027. The organizer's aim is "an unparalleled 'professional' experience for amateur cyclists."
+  link: {label: 'Haute Route: Haute Route Alps 2027', url: 'https://www.hauteroute.org/', checked: '2026-12-12'}
+  more:
+  - {label: 'Haute Route: The Haute Route Concept', url: 'https://www.hauteroute.org/about/unique-haute-route', checked: '2026-12-12'}
+- id: pan-mass-challenge
+  name: Pan-Mass Challenge
+  series: charity
+  place: Worcester or Wellesley to Provincetown, Massachusetts
+  country: USA
+  continent: north-america
+  km: [285, 261, 161, 40]
+  distances: 2026 two-day routes of 177 miles (about 285 km) from Worcester or 162 miles (about 261 km) from Wellesley to Provincetown; one-day options from 25 miles (about 40 km) to 100 miles (about 161 km)
+  terrain: [road]
+  format: stage
+  month: [8]
+  entry: [charity]
+  entry_note: Each rider commits to a fundraising minimum for the chosen route. Registration for 2027 opens in January in stages (returning riders first, new riders from January 14); main routes are for riders 15 and older, and the Sunday Wellesley loops take riders from 13.
+  note: The 2027 ride is Saturday, August 7, and Sunday, August 8, 2027. The 2027 routes are not yet posted. Founded in 1980, the PMC says 100 percent of every rider-raised dollar goes to Dana-Farber Cancer Institute.
+  link: {label: 'Pan-Mass Challenge: Routes', url: 'https://www.pmc.org/routes-logistics', checked: '2026-12-12'}
+  more:
+  - {label: 'Pan-Mass Challenge: FAQs', url: 'https://www.pmc.org/about/faq', checked: '2026-12-12'}
+- id: cycle-oregon-rally
+  name: Cycle Oregon Rally
+  series: tour
+  place: Elgin and Enterprise, Oregon
+  country: USA
+  continent: north-america
+  km: [301, 491]
+  distances: 187 to 305 miles (about 301 to 491 km) over five riding days, with paved and gravel route choices each day
+  terrain: [road, gravel]
+  format: stage
+  month: [8, 9]
+  entry: [register]
+  entry_note: Register with Cycle Oregon; general registration for 2027 opens January 19, 2027, and places are limited to 450 riders. Camping is included with registration.
+  note: The 2027 Rally runs August 27 to September 1, 2027, from basecamps in Elgin and Enterprise. Each day offers paved backroads or an unpaved gravel option.
+  link: {label: 'Cycle Oregon: RALLY ''27', url: 'https://www.cycleoregon.com/ride/the-classic/', checked: '2026-12-12'}
+- id: rbc-granfondo-whistler
+  name: RBC GranFondo Whistler
+  series: gran-fondo
+  place: Vancouver (Stanley Park) to Whistler, British Columbia
+  country: Canada
+  continent: north-america
+  km: [146, 122, 55]
+  distances: Forte 146 km (about 91 miles) and Gran Fondo 122 km (about 76 miles) from Vancouver to Whistler; Medio 55 km (about 34 miles) starting and finishing in Whistler Village
+  climb: 2,300 m of climbing (Gran Fondo), 2,712 m (Forte)
+  terrain: [road]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register online; the Forte is limited to 600 riders. Riders under 19 need a signed parent or guardian form and must ride with an adult.
+  note: The 2027 ride is Saturday, September 11, 2027, along the Sea to Sky Highway. Riders are timed, the Forte and Medio list age-group results, and there are cutoff times at rest stops.
+  link: {label: 'RBC GranFondo: Whistler Race Distances', url: 'https://www.rbcgranfondo.com/event-resources/whistler/distances', checked: '2026-12-12'}
+  more:
+  - {label: 'RBC GranFondo Whistler: FAQ', url: 'https://rbcgranfondo.com/whistler/the-ride/faqs', checked: '2026-12-12'}
+- id: texas-ms-150
+  name: 'Bike MS: ACC Texas MS 150'
+  series: charity
+  place: Houston, Austin or Bastrop to College Station, Texas, via La Grange
+  country: USA
+  continent: north-america
+  km: [155, 132]
+  distances: 'Two days: Saturday routes of 38 to 96 miles (about 61 to 155 km) from the Houston area, Austin or Bastrop to La Grange; Sunday routes up to 82 miles (about 132 km) to Texas A&M University in College Station. A one-day option is also offered.'
+  terrain: [road]
+  format: stage
+  month: [4]
+  entry: [charity]
+  entry_note: Register with the National MS Society and meet a fundraising minimum. The 2026 rules set a minimum age of 12; check the National MS Society page for 2027 registration.
+  note: The 2027 ride is April 24–25, 2027, with an overnight stop at the Fayette County Fairgrounds in La Grange. The organizer calls it "the largest fundraising event in Bike MS."
+  link: {label: 'National MS Society: Bike MS: ACC Texas MS 150 2026', url: 'https://events.nationalmssociety.org/bike-ms-acc-texas-ms-150-2026', checked: '2026-12-12'}
+  more:
+  - {label: 'National MS Society: ACC Texas MS 150 Details', url: 'https://events.nationalmssociety.org/pages/10235?eventID=2395', checked: '2026-12-12'}
+- id: around-the-bay
+  name: Around the Bay
+  series: sportive
+  place: Melbourne, Victoria
+  country: Australia
+  continent: oceania
+  km: [220, 135, 100, 50]
+  distances: The Classic 220 km (about 137 miles) around Port Phillip Bay; also 135 km (about 84 miles) from Geelong, 100 km (about 62 miles) and 50 km (about 31 miles), plus a family ride
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register online; 2027 entries are open. Riders on the 200 km-plus routes must be 15 or older, and under-18s on the shorter routes must be accompanied by a registered adult rider.
+  note: The 2027 ride is Sunday, October 24, 2027, starting at Albert Park; the longer routes take the ferry to Sorrento. Bicycle Network calls it "Australia's Biggest One Day Riding Festival."
+  link: {label: 'Bicycle Network: Around the Bay Overview', url: 'https://bicyclenetwork.com.au/rides-and-events/around-the-bay/', checked: '2026-12-12'}
+  more:
+  - {label: 'Bicycle Network: Around the Bay Routes & Prices', url: 'https://bicyclenetwork.com.au/rides-and-events/around-the-bay/routes-prices/', checked: '2026-12-12'}
+- id: peaks-challenge-falls-creek
+  name: Peaks Challenge Falls Creek
+  series: sportive
+  place: Falls Creek, Victoria
+  country: Australia
+  continent: oceania
+  km: [235]
+  distances: 235 km (about 146 miles) loop from Falls Creek via Tawonga Gap, Mount Hotham and Omeo
+  climb: 4,000+ m of climbing
+  terrain: [road, mountain]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: Register online; 2027 entries are open. Riders must finish within a 13-hour deadline.
+  note: The 2027 ride is March 7, 2027. The organizer calls it "the ultimate personal challenge" and says the route is equivalent to a mountain stage of the Tour de France, finishing up the back of Falls Creek.
+  link: {label: 'Bicycle Network: Peaks Challenge Falls Creek', url: 'https://bicyclenetwork.com.au/rides-and-events/peaks-challenge/', checked: '2026-12-12'}
+  more:
+  - {label: 'Bicycle Network: Peaks Challenge Routes & Prices', url: 'https://bicyclenetwork.com.au/rides-and-events/peaks-challenge/routes-and-prices/', checked: '2026-12-12'}
+- id: amys-gran-fondo
+  name: Amy's Great Ocean Road Gran Fondo
+  series: gran-fondo
+  place: Lorne, Victoria
+  country: Australia
+  continent: oceania
+  km: [122, 90, 45]
+  distances: 122 km (about 76 miles) as a timed age-group event or a recreational ride; 90 km (about 56 miles) out and back; 45 km (about 28 miles) from Apollo Bay to Lorne
+  terrain: [road]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: Register online. The 122 km age-group event is for riders 18 and older, with age groups up to 80+; riders on UCI-registered teams are left out of the age-group results but can ride the recreational category.
+  note: The 2027 ride is Sunday, September 12, 2027, on fully closed roads of the Great Ocean Road and the Otways. The top 25% in each age group are invited to the following year's UCI Gran Fondo World Championships.
+  link: {label: 'Amy''s Gran Fondo: Amy''s Great Ocean Road Gran Fondo', url: 'https://www.amysgranfondo.org.au/', checked: '2026-12-12'}
+  more:
+  - {label: 'Amy''s Gran Fondo: Amy''s Gran Fondo (AG)', url: 'https://www.amysgranfondo.org.au/amys-gran-fondo-ag/', checked: '2026-12-12'}
+- id: tour-de-okinawa-cycling
+  name: Tour de Okinawa cycling rides
+  series: sportive
+  place: Northern Okinawa (Yanbaru and Nago), Okinawa
+  country: Japan
+  continent: asia
+  km: [325, 163, 90]
+  distances: 325 km (about 202 miles) round-the-island ride over two days, 163 km (about 101 miles) Yanbaru Century Ride, 90 km (about 56 miles) gourmet ride, plus shorter rides of 40 to 73 km
+  terrain: [road]
+  format: single
+  month: [11]
+  entry: [register]
+  entry_note: Apply through the organizer's application form during the entry window. The 325 km and 163 km rides are for high school age and older and ask riders to hold an average of 25 km/h or faster.
+  note: The 2027 date is not posted yet; the most recent rides were November 7–8, 2026. These cycling rides are part of the Tour de Okinawa, which also holds international and citizen road races.
+  link: {label: 'Tour de Okinawa: サイクリング (Cycling)', url: 'https://www.tour-de-okinawa.jp/course-cycling.html', checked: '2026-12-12'}
+- id: gfny-punta-del-este
+  name: GFNY Punta del Este
+  series: gran-fondo
+  place: Punta del Este
+  country: Uruguay
+  continent: south-america
+  km: [146, 86]
+  distances: Long course 146 km (about 91 miles); medium course 86 km (about 53 miles)
+  climb: 1,700 m of climbing (long course), 715 m (medium)
+  terrain: [road]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: Register online. Only long-course finishers are ranked; the top 10% of each age group earn a Qualifier Corral spot at GFNY World events.
+  note: The 2027 event is March 14, 2027, finishing at Parador Pedro Figari on Playa Mansa. The organizer notes the Punta Ballena climb, about 10 km from the finish, and says road works on the route are expected to be finished in time.
+  link: {label: 'GFNY Punta del Este: Course', url: 'https://puntadeleste.gfny.com/course/?lang=en', checked: '2026-12-12'}
 guides:
 - slug: your-first-sportive
   title: 'Your first sportive: how big organised bike rides work'
@@ -438,3 +693,51 @@ guides:
   - {label: 'Mallorca 312: Rules', url: 'https://mallorca312.com/en/rules/', checked: '2026-11-20'}
   - {label: 'Fred Whitton Challenge: Entry', url: 'https://fredwhittonchallenge.co.uk/entry/', checked: '2026-11-20'}
   - {label: 'GFNY New York: Home', url: 'https://nyc.gfny.com/', checked: '2026-11-20'}
+- slug: multi-day-and-charity-rides
+  title: 'Multi-day and charity bike rides: how they work'
+  short: Multi-day and charity rides
+  seo_title: 'Multi-day and charity bike rides: how they work and how to enter'
+  description: How multi-day bike rides and charity rides work, from packages, camping and overnight stops to fundraising minimums, age rules and the road rules to know in the US and UK.
+  standfirst: Some of the best-known big rides last more than a day, and many are built around raising money for a charity. Here is how they work, what the organizers ask of you and how to ride safely on open roads.
+  detail:
+  - h: What a multi-day ride is
+    p: ['A multi-day ride splits a long route into daily stages, with a set place to stop each night. They range from a weekend to more than a week. The Pan-Mass Challenge in Massachusetts runs over a Saturday and Sunday, the Haute Route Alps covers 795 km (about 494 miles) in seven days from Megève to Chambéry, and Deloitte Ride Across Britain takes nine days to ride 980 miles (about 1,580 km) from Land''s End to John o''Groats.', 'Several of these events offer shorter options too: Ride Across Britain also offers England-only and Scotland-only routes, and the Pan-Mass Challenge has one-day options from 25 to 100 miles (about 40 to 161 km).']
+  - h: Where you sleep and what is included
+    p: ['Organizers handle the nights in different ways, so read what your place includes. Ride Across Britain sells places as packages (general, corporate, charity or hotel). Cycle Oregon includes camping with registration for its Rally, which runs from basecamps in Elgin and Enterprise and offers a paved or a gravel route each day. The ACC Texas MS 150 stops overnight at the Fayette County Fairgrounds in La Grange before the second day''s ride to College Station.']
+  - h: How charity rides work
+    p: ['On a charity ride, your place comes with a promise to raise money. The Pan-Mass Challenge asks each rider to commit to a fundraising minimum for the route they choose, and says 100 percent of every rider-raised dollar goes to Dana-Farber Cancer Institute. The ACC Texas MS 150 asks riders to register with the National MS Society and meet a fundraising minimum. Ride Across Britain offers charity packages alongside its other places.', 'Before you sign up, check the amount you are committing to, the date it must be raised by and what happens if you fall short. Those rules are set by each event, and its own page is the one to trust.']
+  - h: Some multi-day and charity rides in our finder
+    table:
+      head: [Ride, How long, How you get a place]
+      rows:
+      - ['Pan-Mass Challenge, Massachusetts', 'Two days (one-day options too)', Charity place with a fundraising minimum]
+      - ['ACC Texas MS 150, Texas', Two days, Register with the National MS Society and meet a fundraising minimum]
+      - ['Cycle Oregon Rally, Oregon', Five riding days, 'Register; places limited to 450 riders']
+      - ['Haute Route Alps, France', Seven days, Register with the organizer]
+      - ['Deloitte Ride Across Britain, UK', Nine days, 'Book a package, including charity packages']
+  - h: Age rules and other requirements
+    p: ['Many rides set a minimum age. On the Pan-Mass Challenge, the main routes are for riders 15 and older; the ACC Texas MS 150 says riders must be at least 12. Some European events ask for more: Granfondo Nove Colli in Italy needs an Italian competitive-cycling medical certificate and a cycling card or day licence, and the Quebrantahuesos in Spain asks for a cycling licence or its own one-day insurance, plus a medical certificate for its 200 km route.']
+  - h: Riding safely on open roads
+    p: ['Unless an event says its roads are closed, expect traffic. In the UK, the Highway Code says you should wear a cycle helmet that conforms to current regulations, is the correct size and is securely fastened, and that at night your bike must have white front and red rear lights lit. It also says you can ride two abreast and it can be safer to do so, but you should let drivers behind overtake when it is safe, for example by moving into single file or stopping.', 'In the US, the National Highway Traffic Safety Administration''s advice for adult riders is to wear a properly fitted helmet that meets the CPSC standard, check your bike fits and that its brakes work, ride with traffic and follow the rules of the road, and make yourself visible with bright or reflective gear and lights, especially at night.']
+  faq:
+  - {q: 'Do I have to raise money to ride a charity ride?', a: 'On rides such as the Pan-Mass Challenge and the ACC Texas MS 150, yes: each rider commits to a fundraising minimum. Check the amount and the deadline on the event''s own page before you register.'}
+  - {q: 'Where do riders sleep on a multi-day ride?', a: 'It depends on the event. Cycle Oregon includes camping with registration for its Rally, the ACC Texas MS 150 has an overnight stop at the Fayette County Fairgrounds in La Grange, and Ride Across Britain sells packages that include a hotel option.'}
+  - {q: 'Can I do just part of a long ride?', a: 'Often. Ride Across Britain offers England-only and Scotland-only routes, and the Pan-Mass Challenge has one-day options from 25 to 100 miles.'}
+  kit:
+  - {name: Bike lights (front and rear), why: 'Check they are bright enough for unlit roads and how long the battery lasts on the setting you will use; in the UK your bike must have white front and red rear lights lit at night.', url: 'https://www.amazon.co.uk/s?k=bike+lights+front+and+rear+rechargeable'}
+  - {name: High-visibility cycling vest, why: 'Check it has reflective strips and fits over a jacket.', url: 'https://www.amazon.co.uk/s?k=high+visibility+cycling+vest+reflective'}
+  - {name: Bike multi-tool, why: 'Check it has the hex key sizes your bike uses and a chain tool if you want one.', url: 'https://www.amazon.co.uk/s?k=bike+multi+tool+chain+tool'}
+  - {name: Frame or handlebar bag, why: 'Check it fits your frame or bars without touching cables, and how much it holds for snacks and a phone.', url: 'https://www.amazon.co.uk/s?k=bike+top+tube+bag'}
+  sources:
+  - {label: 'Pan-Mass Challenge: Routes', url: 'https://www.pmc.org/routes-logistics', checked: '2026-12-12'}
+  - {label: 'Pan-Mass Challenge: FAQs', url: 'https://www.pmc.org/about/faq', checked: '2026-12-12'}
+  - {label: 'National MS Society: Bike MS: ACC Texas MS 150', url: 'https://events.nationalmssociety.org/bike-ms-acc-texas-ms-150-2026', checked: '2026-12-12'}
+  - {label: 'National MS Society: ACC Texas MS 150 Details', url: 'https://events.nationalmssociety.org/pages/10235?eventID=2395', checked: '2026-12-12'}
+  - {label: 'Cycle Oregon: RALLY ''27', url: 'https://www.cycleoregon.com/ride/the-classic/', checked: '2026-12-12'}
+  - {label: 'Haute Route: Haute Route Alps 2027', url: 'https://www.hauteroute.org/', checked: '2026-12-12'}
+  - {label: 'Ride Across Britain: The UK''s premier Land''s End to John O''Groats Cycle', url: 'https://www.rideacrossbritain.com/', checked: '2026-12-12'}
+  - {label: 'Ride Across Britain: Full Classic Route', url: 'https://www.rideacrossbritain.com/route/classic-9-day/', checked: '2026-12-12'}
+  - {label: 'Nove Colli: Regolamento, Nove Colli 2027', url: 'https://www.novecolli.it/regolamento.php', checked: '2026-12-12'}
+  - {label: 'Quebrantahuesos: Quebrantahuesos', url: 'https://www.quebrantahuesos.com/en/quebrantahuesos-en/', checked: '2026-12-12'}
+  - {label: 'GOV.UK: The Highway Code, Rules for cyclists (59 to 82)', url: 'https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82', checked: '2026-12-12'}
+  - {label: 'NHTSA: Seven Smart Routes to Bicycle Safety (adults, September 2012)', url: 'https://www.nhtsa.gov/sites/nhtsa.gov/files/bikesafetyforadults.pdf', checked: '2026-12-12'}
