@@ -9,7 +9,10 @@ level: any
 subject_age: 61  # her age in the Lancaster Guardian's report of the final, 21 April 2026
 art: books
 local: join-a-quiz-league
-photo_social: false  # no photograph chosen yet; searches queued in tools/photo_queries.yaml
+photo_file: "File:Lancaster Priory Interior.jpg"
+photo_caption: "Inside Lancaster Priory, the church in Lancaster where Diane Howe volunteers."
+photo_alt: "The nave of Lancaster Priory: rows of wooden pews, stone arches on both sides, a timber roof with hanging lights and a stained-glass window at the far end."
+photo_social: false  # pack dated 11 Dec may already be in Buffer; photo chosen 12 Dec, to be checked once downloaded
 hook: "Diane Howe won the BBC quiz show Mastermind on a tie-break, with Apollo 13 commander Jim Lovell as her subject."
 social_card: "Diane Howe won the BBC quiz Mastermind by one point, in a tie-break. Her subject: the Apollo 13 commander."
 social_text: |-
