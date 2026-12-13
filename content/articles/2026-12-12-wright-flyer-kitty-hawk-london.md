@@ -9,8 +9,9 @@ level: any
 art: hills
 photo_file: "File:1903 Wright Flyer - DPLA - 913052369bd2468611aff158239166f4 (page 1).jpg"
 photo_caption: "The 1903 Wright Flyer, photographed against a black background for its catalog record (CC0, via the Digital Public Library of America)."
-photo_alt: "The Wright Flyer seen from the front left on a black background: two long, pale fabric-covered wings joined by thin wooden struts and crossed wires, a small engine on the lower wing and two tall propellers behind it."
-photo_social: false  # photo chosen 13 Dec; the 12 Dec pack has already gone out and is not rewritten (§6d)
+photo_alt: "The Wright Flyer on a black background: two long, pale fabric-covered wings joined by thin wooden struts and crossed wires, a small double elevator at the front, the engine on the lower wing, two narrow propellers and a twin rudder at the back."
+photo_checked: 2026-12-13
+photo_social: false  # photo checked 13 Dec (CC0, no person or logo); the 12 Dec pack has already gone out and is not rewritten (§6d)
 hook: "The Wright Flyer made four flights in December 1903, then spent 20 years in a London museum."
 social_card: "The Wright brothers' first airplane spent 20 years on loan to a London museum. Here's why."
 social_text: |-
