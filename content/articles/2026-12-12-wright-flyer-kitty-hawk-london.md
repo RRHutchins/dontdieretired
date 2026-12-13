@@ -7,7 +7,10 @@ tags: [wright-flyer, wright-brothers, aviation, first-flight, smithsonian, scien
 segments: [learner]
 level: any
 art: hills
-photo_social: false  # no photograph chosen yet; searches queued in tools/photo_queries.yaml
+photo_file: "File:1903 Wright Flyer - DPLA - 913052369bd2468611aff158239166f4 (page 1).jpg"
+photo_caption: "The 1903 Wright Flyer, photographed against a black background for its catalog record (CC0, via the Digital Public Library of America)."
+photo_alt: "The Wright Flyer seen from the front left on a black background: two long, pale fabric-covered wings joined by thin wooden struts and crossed wires, a small engine on the lower wing and two tall propellers behind it."
+photo_social: false  # photo chosen 13 Dec; the 12 Dec pack has already gone out and is not rewritten (§6d)
 hook: "The Wright Flyer made four flights in December 1903, then spent 20 years in a London museum."
 social_card: "The Wright brothers' first airplane spent 20 years on loan to a London museum. Here's why."
 social_text: |-
