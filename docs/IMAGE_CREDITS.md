@@ -262,3 +262,4 @@ Each photo is resized for the web and not otherwise changed.
 | virginia-ordaz-delta-college-degree | File:Delta College Campus.jpg | BronzeAnubis | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Delta_College_Campus.jpg | 2026-10-24 |
 | wilhelm-rontgen-x-rays-wurzburg | File:Room where Röntgen found x-rays.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Room_where_R%C3%B6ntgen_found_x-rays.jpg | 2026-12-02 |
 | wilson-bentley-snowflake-photographs | File:Bentley Snowflake 890.jpg | Wilson Bentley | Public domain | https://commons.wikimedia.org/wiki/File:Bentley_Snowflake_890.jpg | 2026-11-29 |
+| wright-flyer-kitty-hawk-london | File:1903 Wright Flyer - DPLA - 913052369bd2468611aff158239166f4 (page 1).jpg | Unknown author | CC0 | https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_-_DPLA_-_913052369bd2468611aff158239166f4_(page_1).jpg | 2026-12-13 |
