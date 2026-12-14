@@ -42,7 +42,7 @@ bands_def: [[short, Under 2 km, 0, 1.99], [mid, 2 to 4.9 km, 2, 4.99], [long, 5 
 event_pages: true
 month_range: true
 facets:
-  continent: {europe: Europe, north-america: North America, asia: Asia, africa: Africa, oceania: Oceania}
+  continent: {europe: Europe, north-america: North America, south-america: South America, asia: Asia, africa: Africa, oceania: Oceania}
   terrain: {lake: Lake, river: River, sea: Sea}
   entry: {open: Open entry (first come), register: Register with the organiser (see its rules), ballot: Ballot or lottery, charity: Charity place, qualifier: Qualifying swim or proof of experience, application: 'Application, selection or pilot booking'}
   series: {mass: Mass-participation event, crossing: Crossing or point-to-point swim, solo: Solo or relay channel swim, independent: Other}
@@ -569,6 +569,246 @@ events:
   more:
   - {label: 'XTERRA: XTERRA South Africa 1.5Km Open Water Swim', url: 'https://xterraplanet.com/race/xterra-south-africa-15km-open-water-swim', checked: '2026-12-08'}
   - {label: 'XTERRA: XTERRA South Africa 750m Open Water Swim', url: 'https://xterraplanet.com/race/xterra-south-africa-750m-open-water-swim', checked: '2026-12-08'}
+- id: dublin-city-liffey-swim
+  name: Dublin City Liffey Swim
+  series: mass
+  place: Rory O'Moore Bridge to Custom House Quay, River Liffey, central Dublin
+  country: Ireland
+  continent: europe
+  km: [2.2]
+  distances: 2.2 km (about 1.4 miles)
+  terrain: [river]
+  format: single
+  month: [9]
+  entry: [qualifier]
+  entry_note: You need a competitive Swim Ireland club membership or Special Membership (a joint Triathlon Swim Plus membership counts), and you must have finished four open-water events on the national open-water calendar; past winners are also eligible. Minimum age 14. Skins only, with no tech suits, race suits or jammers.
+  note: Only 2026 details were published when we checked; the 106th edition was on 12 September 2026, with separate female and open/male races. There is a 1-hour cut-off, as it is a competitive event, and safety briefings are held before each race. The course runs down the tidal Liffey through the city center.
+  link: {label: 'Swim Ireland: Entries Now Open for the 106th Dublin City Council Dublin City Liffey Swim', url: 'https://swimireland.ie/2026/08/31/entries-now-open-for-the-106th-dublin-city-council-dublin-city-liffey-swim/', checked: '2026-12-14'}
+- id: bodenseequerung-lake-constance
+  name: Bodenseequerung (Lake Constance crossing)
+  series: solo
+  place: Lake Constance (Bodensee), routes between Germany, Austria and Switzerland
+  country: Germany
+  continent: europe
+  km: [5, 12, 33, 66]
+  distances: 'Lindau to Bregenz about 5 km (about 3.1 miles); Friedrichshafen to Romanshorn about 11 to 13 km (about 7 to 8 miles); three-country crossing about 32 to 35 km (about 20 to 22 miles); full length, Bodman to Bregenz, about 64 to 69 km (about 40 to 43 miles)'
+  terrain: [lake]
+  format: single
+  entry: [application]
+  entry_note: Send the signed registration form and choose a start window of two to seven days. You need a sports medical certificate and a cold-water suitability form, both no more than six months old at the start, and you book your own escort boat (the minimum engine power depends on the route). Minimum age is 12 for the width crossing, 16 for the three-country crossing and 18 for the full length; swimmers under 12 on the 5 km need an accompanying swimmer. Wetsuit swims are listed separately and allowed only in water up to 25°C.
+  note: The crossings are organized by WoW-Events under rules dated August 2025, and swims are booked individually through the season (one example on the site is a double width crossing from Friedrichshafen on 13 September 2026). Swimmers wear the organizer's cap, and a rescue buoy is compulsory at night.
+  link: {label: 'Bodenseequerung: Bodenseequerung Reglement', url: 'https://www.bodenseequerung.de/Unterlagen/Bodenseequerung-Reglement.pdf', checked: '2026-12-14'}
+  more:
+  - {label: 'Bodenseequerung: Start Tobias Kupfer, Erfurt GER', url: 'https://www.bodenseequerung.de/start-tobias-kupfer-erfurt-ger-2/', checked: '2026-12-14'}
+- id: travesia-san-pedro-gijon
+  name: Travesía de San Pedro (Gijón)
+  series: mass
+  place: Dique de Santa Catalina to Playa de San Lorenzo, Gijón, Asturias
+  country: Spain
+  continent: europe
+  km: [1.9]
+  distances: About 1.9 km (about 1.2 miles)
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: Register online only, through the Empate platform; the 2026 window ran from 22 May to 25 June, with no entry on the day. Open to ages 14 to 79 (born 1947 to 2012); under-18s need a guardian's authorization. Wetsuits are compulsory below 18°C, and watches are not allowed.
+  note: Only 2026 details were published when we checked; the 27th edition was on 29 June 2026, run by Gijón's municipal sports body (PDM). The time limit is 57 minutes, and swimmers who have not passed the second buoy by 38 minutes are taken out. Support boats, kayaks and lifeguards cover the course.
+  link: {label: 'Ayuntamiento de Gijón: Normativa Travesía San Pedro 2026', url: 'https://www.gijon.es//sites/default/files/inline-files/NORMATIVA%20TRAVESI%CC%81A%20SAN%20PEDRO%202026_0.pdf', checked: '2026-12-14'}
+- id: travesia-puerto-de-malaga
+  name: Travesía a Nado del Puerto de Málaga
+  series: mass
+  place: Muelle 2, Dársena de Guadiaro, Port of Málaga
+  country: Spain
+  continent: europe
+  km: [1]
+  distances: 1 km (about 0.6 miles)
+  terrain: [sea]
+  format: single
+  entry: [register]
+  entry_note: Register online through the event's platform; the 2026 window ran from 9 to 30 July, with no changes or withdrawals on race day. Minimum age 14, with a declaration of good health. Wetsuits, pull buoys, floats and fins are not allowed.
+  note: Only 2026 details were published when we checked. The 2026 rules are for the 66th edition but do not give the date; the first heat starts at 10:15. Judges and a timing company supervise the swim.
+  link: {label: 'Ayuntamiento de Málaga: Reglamento travesía 2026', url: 'https://deporte.malaga.eu/export/sites/deporte/.galleries/Programas/DOCUMENTOS-Deporte-en-Feria/Reglamento-travesia-2026.pdf', checked: '2026-12-14'}
+- id: xterra-croatia-open-water-swim
+  name: XTERRA Croatia Open Water Swim
+  series: mass
+  place: Zadar and Ugljan Island, Adriatic Sea
+  country: Croatia
+  continent: europe
+  km: [1.5, 3]
+  distances: 1.5 km (about 0.9 miles) and 3 km (about 1.9 miles, two laps); the event page lists only the 1.5 km
+  terrain: [sea]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register through the XTERRA event page. Ages 18 and over. Wetsuits are allowed; fins and snorkels are not.
+  note: The 2027 swim is on 22 October 2027 at 16:00, part of the XTERRA Croatia weekend (22 to 24 October). There is no cut-off and the organizer calls it a non-competitive event. Rescue boats, paddleboards, canoes and an ambulance provide cover.
+  link: {label: 'XTERRA: Open Water Swim - XTERRA Croatia Zadar-Ugljan Island', url: 'https://www.xterraplanet.com/race/xterra-croatia-mali-losinj-open-water-swim', checked: '2026-12-14'}
+  more:
+  - {label: 'XTERRA: XTERRA Croatia Zadar-Ugljan Island', url: 'https://www.xterraplanet.com/event/xterra-croatia', checked: '2026-12-14'}
+- id: xterra-greece-ows-challenge
+  name: XTERRA Greece O.W.S. Challenge
+  series: mass
+  place: A' Beach Voula, Athens
+  country: Greece
+  continent: europe
+  km: [1, 2.5, 5, 10]
+  distances: 1 km, 2.5 km, 5 km and 10 km (about 0.6, 1.6, 3.1 and 6.2 miles), plus a 200 m super sprint
+  terrain: [sea]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Under-18s need signed permission from a guardian and may enter only the 1 km. For the 1 km, wetsuits are compulsory below 18°C and banned above 24°C, and wetsuit and non-wetsuit swimmers are ranked separately; check each distance's own page for its rules.
+  note: Only 2026 details were published when we checked; the swims were on 11 October 2026. The 1 km page says only the 10 km has a cut-off, and safety cover stays in place until the last swimmer finishes.
+  link: {label: 'XTERRA: XTERRA Greece O.W.S. Challenge', url: 'https://www.xterraplanet.com/event/xterra-ows-challenge', checked: '2026-12-14'}
+  more:
+  - {label: 'XTERRA: 1K Open Water Swim - XTERRA Greece O.W.S. Challenge', url: 'https://xterraplanet.com/race/xterra-ows-challenge-1k-open-water-swim', checked: '2026-12-14'}
+- id: x-waters-thailand-phuket
+  name: X-WATERS Thailand (Phuket)
+  series: mass
+  place: Bang Tao Beach, Phuket Island, Andaman Sea
+  country: Thailand
+  continent: asia
+  km: [1, 3, 5]
+  distances: 1 km, 3 km and 5 km (about 0.6, 1.9 and 3.1 miles), plus a 2 x 1 km relay and a 1 km finswimming race
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: Register on the X-WATERS website. Minimum age is 16 for the 1 km and 18 for the 3 km, 5 km and relay. Bring your passport to check-in, and swim with an inflated safety buoy. Wetsuits are banned when the water is above 24°C.
+  note: The 2027 swims are on 27 March 2027. Cut-offs are 30 minutes for 1 km, 1 hour 30 minutes for 3 km and 2 hours 30 minutes for 5 km, with motorboats, rescue boats and ambulance teams on duty.
+  link: {label: 'X-WATERS: X-WATERS Thailand 2027 Swimming in Phuket Island', url: 'https://x-waters.com/events/thailand/?lang=en', checked: '2026-12-14'}
+- id: swim-the-suck
+  name: Swim the Suck
+  series: crossing
+  place: Tennessee River Gorge, from Suck Creek Boat Launch, Chattanooga, Tennessee
+  country: USA
+  continent: north-america
+  km: [16.1]
+  distances: 10 miles (about 16.1 km); two-person relays also offered
+  terrain: [river]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Solo swimmers 18 and over need a USMS or USA Swimming membership (or a USMS single-day event membership); 14 to 17-year-olds can enter as USA Swimming members. Every solo swimmer needs a pilot in a kayak, and pilots register too; the organizer strongly encourages you to find your own, and a limited number can be hired. Solo and relay places are capped.
+  note: Only 2026 details were published when we checked; that edition started at 9:30am on Saturday, October 3, 2026. At a pre-swim briefing the evening before in downtown Chattanooga, swimmers who asked for a pilot meet them. Relays are two swimmers who take turns swimming and piloting.
+  link: {label: 'RunSignup: Swim the Suck 2026', url: 'https://runsignup.com/Race/TN/Chattanooga/SwimTheSuck', checked: '2026-12-14'}
+  more:
+  - {label: 'RunSignup: Swim the Suck 2026 (race info)', url: 'https://runsignup.com/Race/Info/TN/Chattanooga/SwimTheSuck', checked: '2026-12-14'}
+- id: great-chesapeake-bay-swim
+  name: Great Chesapeake Bay 4.4 Mile Swim and 1 Mile Bay Challenge
+  series: crossing
+  place: Chesapeake Bay, from Sandy Point State Park, Maryland
+  country: USA
+  continent: north-america
+  km: [7.1, 1.6]
+  distances: 4.4 miles (about 7.1 km); 1 mile (about 1.6 km) Bay Challenge
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [ballot, qualifier]
+  entry_note: There is a lottery for 2027 places, and registration opens on January 1, 2027. The 4.4 mile swim is for ages 13 to 99, and you must send proof of ability by May 18, 2027 (a witnessed swim, a 3-mile pool swim under 2 hours 15 minutes, or an open-water or triathlon swim of at least 1,500 m within the last two years). 1 Mile entrants must be able to finish a mile in open water within 40 minutes.
+  note: The 2027 swim is on Sunday, June 13, 2027, starting at 9:30am from Sandy Point State Park. Swimmers who miss a cut-off at any mile buoy are taken by boat to the finish. Proceeds go to the March of Dimes, the Chesapeake Bay Trust, the U.S. Coast Guard and other local charities.
+  link: {label: 'RunSignup: Great Chesapeake Bay 4.4 Mile Swim & 1 Mile Bay Challenge', url: 'https://runsignup.com/Race/MD/StevensvilleLibbysCoastalKitchen/2021GreatChesapeakeBay44MileSwim1MileBayChallenge', checked: '2026-12-14'}
+  more:
+  - {label: 'RunSignup: 4.4 Mile Swim Doc Instructions', url: 'https://runsignup.com/Race/2021GreatChesapeakeBay44MileSwim1MileBayChallenge/Page/4-4-Mile-Swim-Doc-Instructions', checked: '2026-12-14'}
+- id: boston-light-swim
+  name: Boston Light Swim
+  series: crossing
+  place: Boston Light, Little Brewster Island, to the L Street Bathhouse, South Boston, Massachusetts
+  country: USA
+  continent: north-america
+  km: [12.9]
+  distances: 8 miles (about 12.9 km); solo or relay teams of two to four
+  terrain: [sea]
+  format: single
+  month: [8]
+  entry: [ballot]
+  entry_note: Entry is by lottery. Lottery registration opens on January 15 and solo entries close on March 1; those picked must confirm by March 15, and unclaimed places go to the waitlist. You must hire an escort boat pilot. It is a non-wetsuit swim.
+  note: Only 2026 details were published when we checked; that edition was on Tuesday, August 4, 2026, held on a weekday because of Saturday boat traffic in the harbor. The swim dates from 1907, and the organizer, the Massachusetts Open Water Swimming Association, calls it the oldest open-water marathon swim in the US.
+  link: {label: 'MOWSA: General Info', url: 'https://www.massowsa.org/bls', checked: '2026-12-14'}
+  more:
+  - {label: 'MOWSA: Registration/Swimmer Lottery', url: 'https://www.massowsa.org/swimmer-lottery', checked: '2026-12-14'}
+- id: maui-channel-swim
+  name: Maui Channel Swim (relay)
+  series: crossing
+  place: Au'au Channel, from Club Lanai on Lanai to Ka'anapali Beach, Maui, Hawaii
+  country: USA
+  continent: north-america
+  km: [15.4]
+  distances: 9.6 miles (about 15.4 km); solo, three-person or six-person relay
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [application]
+  entry_note: Team captains send a signed registration form for every swimmer; the 2027 forms will be posted after April 1, 2027. You hire your own escort boat, which needs a boat captain, a safety spotter and a boat information form. Swimmers are typically 14 or older. Swimsuit and goggles only, no wetsuits.
+  note: The 2027 swim is on Saturday, September 4, 2027 (Labor Day weekend), starting at 8:00am, with a 6-hour time limit. Relay swimmers rotate in 30-minute legs; three-person teams switch to 10-minute legs after two rounds. The swim was established in 1972.
+  link: {label: 'The Maui Channel Swim: MCS 2027', url: 'https://mauichannelswim.com/', checked: '2026-12-14'}
+- id: alcatraz-sharkfest
+  name: Alcatraz Sharkfest Swim
+  series: crossing
+  place: Alcatraz Island to Aquatic Park, San Francisco, California
+  country: USA
+  continent: north-america
+  km: [2.4]
+  distances: 1.5 miles (about 2.4 km)
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [register]
+  entry_note: The organizer says the swim is for experienced open-water swimmers only and suggests being able to swim a mile in a pool in under 40 minutes. Swimmers 17 and under must be registered by an adult. There are wetsuit and non-wetsuit categories (a full-body or skin suit counts as wetsuit). No snorkels; fins are allowed but fin swimmers cannot win awards.
+  note: The 2027 swim is on Saturday, September 25, 2027, starting at 8:45am, with a 75-minute course cut-off; the date is set around the tides. A ferry takes swimmers out to the island. The page gives the water as about 58 to 64°F (14 to 18°C).
+  link: {label: 'Race Roster: 2027 Alcatraz Sharkfest Swim', url: 'https://raceroster.com/events/2027/165022/2027-alcatraz-sharkfest-swim', checked: '2026-12-14'}
+- id: lake-ontario-solo-crossing
+  name: Lake Ontario crossing (Solo Swims of Ontario)
+  series: solo
+  place: Niagara-on-the-Lake (Queen's Royal Park) to Marilyn Bell Park, Toronto
+  country: Canada
+  continent: north-america
+  km: [50.5]
+  distances: About 50.5 km (about 31.4 miles) on the traditional route (the association's pages also give 51.5 km); other Toronto finishes are 45.3 to 51.7 km (about 28 to 32 miles)
+  terrain: [lake]
+  format: single
+  month: [7, 8, 9]
+  entry: [application, qualifier]
+  entry_note: Before an attempt you must do a trial swim of one third of the planned distance (16 km at most) in open water; a Solo Swims of Ontario Swim Master must approve your training log and observe the trial, and the association's board makes the final decision. Swimmers must be 14 or older. Neoprene suits, sleeves and jammers are not allowed, and a lifeguard boat must stay beside the swimmer at all times.
+  note: The association says the water is usually warm enough from the last week of July to the second week of September, and warns that upwelling can drop the surface temperature from about 22°C to 10°C within hours. Marilyn Bell made the first successful crossing in September 1954, at 16.
+  link: {label: 'Solo Swims of Ontario: Lake Ontario', url: 'https://www.soloswims.org/lake-ontario', checked: '2026-12-14'}
+  more:
+  - {label: 'Solo Swims of Ontario: Trial Swim', url: 'https://www.soloswims.org/trial-swim', checked: '2026-12-14'}
+  - {label: 'Solo Swims of Ontario: Rules', url: 'https://www.soloswims.org/rules', checked: '2026-12-14'}
+- id: rei-e-rainha-do-mar-copacabana
+  name: Rei e Rainha do Mar (Copacabana)
+  series: mass
+  place: Copacabana Beach, Rio de Janeiro
+  country: Brazil
+  continent: south-america
+  km: [10, 3.5, 2, 1]
+  distances: 10 km, 3.5 km, 2 km and 1 km (about 6.2, 2.2, 1.2 and 0.6 miles) and 500 m; a 10 km pairs relay is also offered
+  terrain: [sea]
+  format: single
+  month: [12]
+  entry: [register]
+  entry_note: Most swims are for ages 14 and up, and under-18s need written permission from a parent or guardian. You need a medical certificate (valid for six months), plus proof of a similar swim of at least half the distance within 12 months or a coach's declaration. Wetsuits are allowed, recommended below 21°C and required below 17°C; a bright tow buoy is required for the 3.5 km and 10 km.
+  note: Only 2026 details were published when we checked; that edition was on 12 and 13 December 2026, under rules published in Portuguese. The 10 km goes from Copacabana to Ipanema and back, with a 5-hour limit and a 4 hour 30 minute cut-off at Pedra do Arpoador; the 3.5 km has a limit of 2 hours 20 minutes.
+  link: {label: 'Rei e Rainha do Mar: Regulamento Etapa Copacabana 2026', url: 'https://reierainhadomar.com.br/wp-content/uploads/2026/11/Regulamento_Copacaban_26_.pdf', checked: '2026-12-14'}
+- id: legend-of-the-lake-rotorua
+  name: Legend of the Lake (Rotorua)
+  series: mass
+  place: Lake Tikitapu (Blue Lake), Rotorua
+  country: New Zealand
+  continent: oceania
+  km: [3.5, 1.5, 0.5, 2]
+  distances: 3.5 km (about 2.2 miles) around the lake, 1.5 km (about 0.9 miles) and 500 m, plus a 2 km evening swim, Swim the Night
+  terrain: [lake]
+  format: single
+  month: [2]
+  entry: [open]
+  entry_note: Enter online with Ocean Swim NZ. Swimmers must attend the compulsory briefings, check the confirmed equipment and water-temperature rules for their swim, and bring a wetsuit where required. Swim the Night requires a tow float with a light.
+  note: The 2027 event is on Saturday, 27 February 2027. The 3.5 km starts at 9:00am and the daytime course closes at 12:15pm. The organizer warns that the lake can turn choppy and cold when the wind changes.
+  link: {label: 'Ocean Swim NZ: Banana Boat Legend of the Lake', url: 'https://www.oceanswim.co.nz/pages/banana-boat-legend-of-the-lake-rotorua', checked: '2026-12-14'}
+  more:
+  - {label: 'Ocean Swim NZ: 2026/27 Events and Swim Experiences', url: 'https://www.oceanswim.co.nz/pages/2026-2027-individual-and-swimxperiences', checked: '2026-12-14'}
 guides:
 - slug: open-water-safety-and-first-event
   title: 'Open water swimming: staying safe and your first event'
@@ -686,3 +926,55 @@ guides:
   - {label: 'RNLI: reminds New Year dippers and open water swimmers of risks', url: 'https://rnli.org/news-and-media/2025/december/30/rnli-reminds-new-year-dippers-and-open-water-swimmers-of-risks', checked: '2026-12-08'}
   - {label: 'Channel Swimming Association: FAQ', url: 'https://www.channelswimmingassociation.com/faq', checked: '2026-12-08'}
   - {label: 'National Weather Service: Rip current safety ahead of the Memorial Day weekend', url: 'https://www.weather.gov/news/242205-rip-current-safety', checked: '2026-12-08'}
+- slug: reading-the-water-sea-river-lake
+  title: 'Sea, river or lake: reading the water before you swim'
+  short: Reading the sea, rivers and lakes
+  seo_title: 'Open water swimming in the sea, rivers and lakes: what to check'
+  description: 'What changes between the sea, a river and a lake, and what to check before you swim: tides and rip currents, river flow and rain, wind and cold on lakes, and water quality in England and the US, from the RNLI, National Weather Service, Environment Agency, CDC and EPA.'
+  standfirst: 'The water in the finder ranges from a city river to a mountain lake to an ocean channel. Each kind behaves differently, and each has its own checks. Here is what safety bodies, regulators and organizers say to look at before you get in, checked on 14 December 2026.'
+  detail:
+  - h: 'The sea: tides, wind and rip currents'
+    p: ['The RNLI''s advice for open water swimmers is to check the weather forecast, the tide times and what the tide and currents are doing before you swim in the sea, and to stay out if the water is too rough. It warns that the wind can push you off course, and asks you to work out where you can get in and out and to keep an eye on your exit point so you can return to it.', 'Rip currents are strong currents running out to sea. The RNLI says they usually flow at 1 to 2 mph but can reach 4 to 5 mph, are especially powerful in bigger surf, and are also found around river mouths, estuaries, piers and groynes; sometimes you can see them as a channel of churning, choppy water. On a lifeguarded beach in the UK, swim between the red-and-yellow flags.', 'If you are caught, the RNLI says not to swim against the rip: if you can stand, wade; if not, swim parallel to the shore until you are free, then head in, or Float to Live, and raise your hand and shout for help. The National Weather Service gives the same core advice on its Florida rip current page: stay calm, signal for help and move sideways across the current rather than straight for shore.', 'Tide times differ from place to place. In the US, NOAA publishes its tide and tidal current predictions online at Tides and Currents (it stopped printing paper tide tables in 2020).']
+  - h: 'Rivers: flow, rain and your way out'
+    p: ['The Outdoor Swimming Society''s guide to rivers says more water means faster, deeper water, and that upland rivers with steep catchments can flood quickly after heavy rain, while a flood can take many hours to reach places further downstream. It says to always work out where you will get out before you get in, and suggests swimming upstream before downstream, where you can swim against the current.', 'Rain matters twice. The society notes that heavy rain can strengthen currents and change familiar exit points, and that rain can wash farm run-off and sewage discharges into rivers, so it is generally best not to swim just downstream of sewage or water recycling works after rain. It says heavy rain after a long dry spell is more of a problem, and that you can generally tell from the river''s level whether the flow has dropped.', 'Tidal stretches add another layer: the society warns of strong currents and, at lower tide, deep mud. Several swims in the finder are on tidal water, including the Dublin City Liffey Swim, which runs down the tidal Liffey through the city.']
+  - h: 'Lakes: wind, waves and sudden cold'
+    p: ['Lakes have no tide, but they are not always calm. The Outdoor Swimming Society says strong winds cause waves, especially on a lake, and that wind and rain make you colder. Ocean Swim NZ warns swimmers at Rotorua''s Legend of the Lake that the lake can turn choppy and cold when the wind changes.', 'Big lakes can change temperature fast. Solo Swims of Ontario warns that upwelling on Lake Ontario can drop the surface temperature from about 22°C (72°F) to 10°C (50°F) within hours, and says the water is usually warm enough for a crossing from the last week of July to the second week of September.']
+  - h: 'Is the water clean? Checking in England and the US'
+    p: ['In England, the Environment Agency rates designated bathing waters as Excellent, Good, Sufficient or Poor, from bacteria samples normally taken over four years; its December 2026 update says 89% of 463 bathing waters are Excellent or Good. Its Swimfo service gives pollution risk forecasts from May to September, with warnings at some sites. It also says designation does not guarantee the water is safe, so check local information and pollution warnings before you swim.', 'In the US, the CDC advises checking online whether a swim area is monitored, under an advisory or closed, especially after heavy rain. The EPA says states, tribes, territories and local governments decide whether to open or close a beach, so their own websites are where to look; its BEACON database holds reported monitoring data but not current advisories.', 'The CDC also says not to swallow the water, to stay out if you have diarrhea or an open cut or wound (and if you do go in while a wound is healing, to cover it completely with a waterproof bandage). It warns that discolored or smelly water could mean a harmful algal bloom. The Environment Agency describes blue-green algal blooms as blue-green, green or greenish brown, says blooms can look like flakes of green sawdust and scums like paint or jelly, says contact should be avoided, and warns that swallowing scum can be fatal to dogs. In England you can report suspected pollution to its hotline on 0800 807060.']
+  - h: What to check, side by side
+    table:
+      head: [Water, What to check, In England, In the US]
+      rows:
+      - [Sea, 'Forecast, tide times, currents and rips, your exit point', 'RNLI advice; lifeguards and red-and-yellow flags', 'NOAA Tides and Currents; the lifeguard or beach patrol (National Weather Service)']
+      - [River, 'Recent rain and river level, where you will get out, boats', Outdoor Swimming Society; Environment Agency Swimfo at designated river sites, State or local advisories (CDC)]
+      - [Lake, 'Wind and waves, water temperature, algae', 'Swimfo; Environment Agency algal bloom advice', 'State or local advisories; CDC algal bloom advice']
+  - h: How events deal with the water
+    p: ['Organizers plan around these things. The Alcatraz Sharkfest Swim sets its date around the tides. At the Great Chesapeake Bay Swim, swimmers who miss a cut-off at a mile buoy are taken by boat to the finish. Many sea swims in the finder, from X-WATERS Thailand to the Travesía de San Pedro in Gijón, set water-temperature rules for wetsuits and have boats, kayaks or lifeguards on the course. Read your event''s own rules and safety briefing: they are written for that water.']
+  - h: In an emergency
+    p: ['In the UK, call 999 or 112 and ask for the coastguard (RNLI); if you have no signal, the RNLI says you can still try. In the US, the National Weather Service says to call 911 if no lifeguard is present. Do not swim out to help someone caught in a current: the National Weather Service says to throw them something that floats and get help.']
+  faq:
+  - {q: 'How soon after rain can I swim in a river?', a: 'There is no set time. The Outdoor Swimming Society says you can generally tell from the level of the river whether the flow has dropped, that further downstream the water can take a while to go down, and that heavy rain after a dry spell is more of a problem. In England, check Swimfo; in the US, check your state or local beach advisories.'}
+  - {q: 'What should I do if a rip current pulls me out?', a: 'Do not swim against it. The RNLI says to wade if you can stand, otherwise swim parallel to the shore until you are free and then head in, or float on your back, and raise a hand and shout for help.'}
+  - {q: 'How do I know whether a US beach is under an advisory?', a: 'The EPA says states, tribes, territories and local governments make that call, so check their beach program websites. The CDC advises checking before you swim, especially after heavy rain.'}
+  - {q: 'Is a designated bathing water always safe?', a: 'No. The Environment Agency says designation does not guarantee the water is safe, and asks swimmers to check local information and pollution warnings first.'}
+  kit:
+  - {name: Floating swim thermometer, why: 'Check that it floats, that its scale reads in the temperatures you swim in, and that it is easy to read in daylight.', url: 'https://www.amazon.co.uk/s?k=floating+swimming+thermometer'}
+  - {name: Dry bag tow float, why: 'Check that it is brightly colored, that the closure seals properly, and that it meets your event''s rules if you will use it there.', url: 'https://www.amazon.co.uk/s?k=dry+bag+tow+float+swimming'}
+  - {name: Waterproof wound plasters, why: 'Check they are labeled waterproof and cover the whole cut, as the CDC advises covering a healing wound completely if you do swim.', url: 'https://www.amazon.co.uk/s?k=waterproof+plasters'}
+  sources:
+  - {label: 'RNLI: Open Water Swimming Safety Advice And Tips', url: 'https://rnli.org/water-safety/choose-your-activity/open-water-swimming', checked: '2026-12-14'}
+  - {label: 'RNLI: Rip Currents', url: 'https://rnli.org/water-safety/know-the-risks/rip-currents', checked: '2026-12-14'}
+  - {label: 'National Weather Service (Melbourne, FL): Rip Current Safety Rules', url: 'https://www.weather.gov/mlb/ripcurrent_rules', checked: '2026-12-14'}
+  - {label: 'National Weather Service: Actions to Take at the Beach to Protect You, Your Family and Others', url: 'https://www.weather.gov/safety/ripcurrent-beach', checked: '2026-12-14'}
+  - {label: 'NOAA Ocean Service: NOAA Tide and Tidal Current Predictions Available Online', url: 'https://oceanservice.noaa.gov/navigation/tidesandcurrents/tide-tables.html', checked: '2026-12-14'}
+  - {label: 'Outdoor Swimming Society: Understanding Rivers', url: 'https://www.outdoorswimmingsociety.com/understanding-rivers/', checked: '2026-12-14'}
+  - {label: 'Outdoor Swimming Society: Understanding Wind and Rain', url: 'https://www.outdoorswimmingsociety.com/understanding-rain-windy-weather/', checked: '2026-12-14'}
+  - {label: 'Environment Agency: Bathing water classifications 2026 (2 December 2026)', url: 'https://environmentagency.blog.gov.uk/2026/12/02/bathing-water-classifications-2026-what-do-bathing-water-classifications-mean-for-your-local-beach-river-or-lake/', checked: '2026-12-14'}
+  - {label: 'Environment Agency: Telling the difference between an algal bloom and sewage (22 June 2022)', url: 'https://environmentagency.blog.gov.uk/2022/06/22/telling-the-difference-between-an-algal-bloom-and-sewage/', checked: '2026-12-14'}
+  - {label: 'CDC: How to Safely Visit Oceans, Lakes, and Rivers', url: 'https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html', checked: '2026-12-14'}
+  - {label: 'EPA: Find Information about a Particular U.S. Beach', url: 'https://www.epa.gov/beaches/find-information-about-particular-us-beach', checked: '2026-12-14'}
+  - {label: 'Solo Swims of Ontario: Lake Ontario', url: 'https://www.soloswims.org/lake-ontario', checked: '2026-12-14'}
+  - {label: 'Ocean Swim NZ: Banana Boat Legend of the Lake', url: 'https://www.oceanswim.co.nz/pages/banana-boat-legend-of-the-lake-rotorua', checked: '2026-12-14'}
+  - {label: 'Race Roster: 2027 Alcatraz Sharkfest Swim', url: 'https://raceroster.com/events/2027/165022/2027-alcatraz-sharkfest-swim', checked: '2026-12-14'}
+  - {label: 'RunSignup: Great Chesapeake Bay 4.4 Mile Swim & 1 Mile Bay Challenge (4.4 Mile Swim Doc Instructions)', url: 'https://runsignup.com/Race/2021GreatChesapeakeBay44MileSwim1MileBayChallenge/Page/4-4-Mile-Swim-Doc-Instructions', checked: '2026-12-14'}
+  - {label: 'Swim Ireland: Entries Now Open for the 106th Dublin City Liffey Swim', url: 'https://swimireland.ie/2026/08/31/entries-now-open-for-the-106th-dublin-city-council-dublin-city-liffey-swim/', checked: '2026-12-14'}
