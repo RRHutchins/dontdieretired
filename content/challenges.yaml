@@ -11046,6 +11046,14 @@
     url: https://cs50.harvard.edu/x/2026/faqs/
     region: us
     checked: '2026-11-27'
+  - label: 'Harvard CS50P: Introduction to Programming with Python (free)'
+    url: https://cs50.harvard.edu/python
+    region: us
+    checked: '2026-12-14'
+  - label: 'City Lit: Introduction to Python (London or online)'
+    url: https://www.citylit.ac.uk/courses/introduction-to-python
+    region: uk
+    checked: '2026-12-14'
   - label: 'Code First Girls: free Coding Kickstarter classes'
     url: https://codefirstgirls.com/courses/classes/
     region: uk
@@ -11068,8 +11076,8 @@
   - name: Squared notebook
     why: for sketching out how your program should work
     url: https://www.amazon.co.uk/s?k=squared+notebook
-  seo_title: 'Learn to code for free: courses and first projects'
-  description: Free ways to learn to code compared, from freeCodeCamp and Harvard's CS50x to OpenLearn and Code First Girls, with a first project each one leads to.
+  seo_title: 'Learn to code: free courses, Python and a first project'
+  description: Free ways to learn to code compared, Python courses from Harvard's CS50P to City Lit and community colleges by cost per hour, and a first project for each.
   detail:
   - h: What it's really like
     p:
@@ -11087,7 +11095,7 @@
       - Cost (as last listed)
       rows:
       - - freeCodeCamp
-        - 'Self-paced online: lessons, workshops, labs, quizzes; five projects and a 50-question exam per certification'
+        - 'Self-paced online: lessons, workshops, labs, quizzes; five projects per certification (and a 50-question exam for the new Python certification)'
         - HTML and CSS, JavaScript, Python, relational databases
         - Free; freeCodeCamp is a donor-supported charity
       - - Harvard CS50x (through edX)
@@ -11116,6 +11124,35 @@
         - A free Basic plan with a core catalog of courses; paid Plus and Pro plans add members-only content and projects
     after: All prices as listed on 27 November 2026. Codecademy gives its Plus and Pro prices only on its checkout page. The Raspberry Pi Foundation writes its projects for young people and new coders;
       its Scratch, which it calls free and beginner-friendly, lets you snap blocks together instead of typing code.
+  - h: 'Python as a first language: courses compared by the hour'
+    p:
+    - Python is where several of the free courses above lead, and it has its own beginner courses. Harvard's CS50P, CS50's Introduction to Programming with Python, is designed for people with or without
+      programming experience, runs over ten weeks of lectures and problem sets, and needs only a web browser. It ends in a final project of your own.
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      - Cost per class hour
+      rows:
+      - - Harvard CS50P (free online, or through edX)
+        - 10 weeks at 3 to 9 hours a week, on demand; final project
+        - Free to take; an edX verified certificate is listed at $219 in one place and $299 in another on Harvard's page
+        - Free
+      - - City Lit, London (online or in person)
+        - 'Introduction to Python: four 3-hour evenings or Sundays (12 hours) or two 7-hour Saturdays (14 hours), dates from January to July 2027; no programming needed, but good general computer skills'
+        - £279, or £223 senior and £181 concession
+        - About £20 to £23 (£279 for 12 or 14 hours)
+      - - Austin Community College Continuing Education, Texas
+        - 'Python Development program (Introduction, Intermediate and Data Analysis courses): evening classes, 6 weeks at 6 hours a week'
+        - $830 to $1,150, books and fees extra
+        - About $23 to $32 (36 hours)
+      - - A-B Tech Community College, North Carolina, via ed2go
+        - 'Python 3 Programming, Introduction: online and self-paced'
+        - $75
+        - Not given (self-paced)
+    after: 'Cost per hour is our own sum: the listed fee divided by the class hours the provider gives. If you want a certificate at the end, the Python Institute''s PCEP exam (Certified Entry-Level Python
+      Programmer) is 35 questions in 50 minutes with a 70% pass mark and no prerequisites; it sells vouchers through the OpenEDG store and offers a free course, Python Essentials 1, to prepare.'
   - h: Pick a first project, then the course
     table:
       head:
@@ -11158,11 +11195,14 @@
   - q: Can I learn to code for free?
     a: Yes. freeCodeCamp, Khan Academy, OpenLearn, Code First Girls' Kickstarter classes and the Raspberry Pi Foundation's projects are free, and CS50x gives a free certificate. Codecademy has a free Basic
       plan and paid plans.
+  - q: Is there a free Harvard Python course?
+    a: Yes. CS50's Introduction to Programming with Python (CS50P) is free to take, with no prerequisites; you pay only if you want an edX verified certificate.
+  - q: How much does a Python course cost?
+    a: From free (CS50P, freeCodeCamp) to £279 for City Lit's 12-hour Introduction to Python in London or $830 to $1,150 for a course in Austin Community College's six-week Python Development program, as
+      last listed.
   - q: How long does it take to learn to code?
     a: A first course can take a couple of evenings (Code First Girls' eight one-hour modules) or eight weeks at three hours a week (OpenLearn's data course). Bigger courses take months; CS50x estimates
       10 to 20 hours a week for problem sets.
-  - q: Do I need any experience to start CS50x?
-    a: No. Harvard's FAQ says there are no prerequisites, though it suggests checking the course map to see if the course fits your level.
   - q: Do I need to install anything to start coding?
     a: Not for most beginner courses. freeCodeCamp says you do not need to install a separate application to run Python code in its workshops.
   sources:
@@ -11182,7 +11222,7 @@
     url: https://codefirstgirls.com/
     checked: '2026-11-27'
   - label: Khan Academy Help Center, What programming languages do you teach?
-    url: https://support.khanacademy.org/hc/tr/articles/202260394-What-programming-languages-do-you-teach
+    url: https://support.khanacademy.org/hc/en-us/articles/202260394-What-programming-languages-do-you-teach
     checked: '2026-11-27'
   - label: Khan Academy Help Center, Does it cost money to use Khan Academy?
     url: https://support.khanacademy.org/hc/en-us/articles/202260114-Does-it-cost-money-to-use-Khan-Academy
@@ -11196,6 +11236,24 @@
   - label: The Christian Science Monitor, At 82, she coded an app. She just wanted a game she could win
     url: https://csmonitor.com/World/Making-a-difference/2022/0309/At-82-she-coded-an-app.-She-just-wanted-a-game-she-could-win
     checked: '2026-11-27'
+  - label: Harvard CS50, CS50's Introduction to Programming with Python
+    url: https://cs50.harvard.edu/python
+    checked: '2026-12-14'
+  - label: Harvard Online, CS50's Introduction to Programming with Python
+    url: https://harvardonline.harvard.edu/course/cs50s-introduction-programming-python
+    checked: '2026-12-14'
+  - label: City Lit, Introduction to Python
+    url: https://www.citylit.ac.uk/courses/introduction-to-python
+    checked: '2026-12-14'
+  - label: Austin Community College Continuing Education, Python
+    url: https://continue.austincc.edu/python
+    checked: '2026-12-14'
+  - label: A-B Tech Community College, Python 3 Programming, Introduction
+    url: https://abtech.edu/continuing-education/python-3-programming-introduction-11
+    checked: '2026-12-14'
+  - label: Python Institute, PCEP Certified Entry-Level Python Programmer
+    url: https://pythoninstitute.org/pcep
+    checked: '2026-12-14'
   inspire:
   - kind: read
     person: Masako Wakamiya, from Japan
@@ -51475,115 +51533,282 @@
   why: Beginners on the flute start by making a sound on the head joint alone, then build up embouchure, breath control and tonguing until they can read and play simple tunes. Once you can manage a few
     notes, there are flute choirs and beginner bands that welcome players of all abilities.
   start:
-  - Book a beginners' class at an adult education college or a community music school; City Lit's Flute 1A suits complete beginners and returning players.
-  - Get a student flute, bought or hired by the month from a music shop, and the tutor books your course asks for.
-  - Once you can play a few notes, look up a flute choir near you in the British Flute Society's directory, or join a beginner band.
+  - Rent a student flute by the month before you think about buying; UK and US shops rent Yamaha student models usually with a three-month minimum.
+  - Find a teacher or a beginners' course, such as City Lit's yearlong beginners' flute in London (Flute 1A, 1B and 1C), or a New Horizons band in the US.
+  - Once you can play a few notes, look up a flute choir in the British Flute Society's directory, or the National Flute Association's adult amateur resources in the US.
   links:
-  - label: 'City Lit: Flute 1A, for beginners (London)'
-    url: https://www.citylit.ac.uk/courses/flute-1a
-    region: uk
-    checked: '2026-11-08'
   - label: 'British Flute Society: UK flute choir directory'
     url: https://bfs.org.uk/flute-choir-directory
     region: uk
-    checked: '2026-11-08'
+    checked: '2026-12-14'
+  - label: 'Dawkes Music: rent a Yamaha YFL-212 flute'
+    url: https://www.dawkes.co.uk/rent-a-flute
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Oldham Music Service: Late Starters adult training wind band'
+    url: https://www.oldham.gov.uk/info/200362/community_and_adult_groups/210/adult_community_wind_band
+    region: uk
+    checked: '2026-12-14'
   - label: 'National Flute Association: Adult Flutist and Amateur Resources Committee'
     url: https://www.nfaonline.org/committees/committee-web-pages/adult-flutist-amateur-resources-committee
     region: us
-    checked: '2026-11-08'
-  - label: 'Museum of Making Music: New Horizons Beginning Band, fall 2026 (Carlsbad, California)'
-    url: https://www.museumofmakingmusic.org/education/new-horizons-fall-band-session-2026
+    checked: '2026-12-14'
+  - label: 'Eastman Community Music School: New Horizons Green Band for beginners (Rochester, New York)'
+    url: https://www.esm.rochester.edu/community/?p=220
     region: us
-    checked: '2026-11-08'
-  seo_title: 'Flute lessons for adult beginners: classes and flute choirs'
-  description: What a beginners' flute course covers, hiring a flute, joining a flute choir or beginner band, and what classes cost in the UK and the US.
+    checked: '2026-12-14'
+  - label: 'Alamo Music Center: Yamaha flute rental (Texas)'
+    url: https://alamomusic.com/pages/flute-rental
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Flute lessons for adult beginners: costs, renting, grades'
+  description: Flute lessons for adult beginners in the UK and US, with class and lesson costs per hour, renting versus buying a flute and Grade 1 exams compared.
   detail:
   - h: What it's really like
     p:
-    - City Lit's Flute 1A, an 11-session Friday evening course in London, starts with first sounds on the head joint, then embouchure, breath control, tone, posture, tonguing and slurring, reading the treble
-      clef and playing tunes, with introductory scales and arpeggios. You do not need to read music beforehand. The college suggests at least 20 minutes' practice a day on at least four days a week.
-    - You bring your own flute and cleaning accessories, plus two tutor books. Hiring is an option; Dawkes Music's beginner flute rental includes a hard case, a cleaning rod and a cleaning swab.
-    - Playing with others comes early. The British Flute Society's directory lists flute choirs by region, and some take beginners. In the US, the National Flute Association has a committee for adult amateurs,
-      from beginners to returning players, which runs an adult flute choir at its convention.
-  - h: Ways in and what they cost
+    - The first job is a sound. Many method books start on the head joint alone, and a Yamaha guide for band teachers says to work on it for longer than you think. With no reed, small changes in the direction
+      of your air make a big difference, and about two-thirds of the air you blow goes around and across the flute rather than into it, so it takes more air than a tuba.
+    - City Lit in London teaches beginners in three termly courses, 1A to 1C, from complete beginner to simple scales and tunes. The third, Flute 1C, covers embouchure, air control, tone, posture, tonguing
+      and slurring, treble clef and introductory scales and arpeggios, with Abracadabra Flute as the course book. You bring your own flute, and the college suggests at least 20 minutes' practice on at least
+      four days a week.
+    - Playing with others comes early. The British Flute Society's directory lists UK flute choirs by region, and several take beginners, at £2.50 to £5 a session. In the US, the National Flute Association
+      has a committee for adult amateurs, from novices to people coming back to the flute, which ran an Adult Amateur Flute Choir at its 2026 convention in Portland.
+  - h: Ways in compared, by the hour
     table:
       head:
       - Where
       - Format
-      - Cost (as last listed)
+      - Price (as last listed)
+      - Per hour (our arithmetic)
       rows:
-      - - City Lit, London
-        - 'Flute 1A: 11 Friday evening sessions of 90 minutes from 18 September 2026; complete beginners and returners; bring your own flute'
-        - £229
-      - - Oldham Music Service, Oldham
-        - 'Late Starters band (Adult Training Wind Band): Wednesday evenings; for players with basic knowledge who can play and read a few notes'
-        - £71 a term
+      - - Glasgow Amateur Flute Ensemble (British Flute Society directory)
+        - 'Flute choir: Friday evenings, 7.15 to 9.15 pm, any level, with a learners class before it'
+        - £2.50 a week for full members
+        - About £1.25
       - - Flute-It!, Portsmouth (British Flute Society directory)
-        - 'Flute choir: Thursday evenings; all ages and abilities welcome'
+        - 'Flute choir: Thursday evenings, 7 to 9 pm; all ages and abilities welcome'
         - £3 a session
+        - £1.50
+      - - Chiddingfold Flute Group, Surrey (British Flute Society directory)
+        - 'Flute choir: first Wednesday of the month, 7 to 8.30 pm; all abilities, no audition'
+        - £5 a session, music included
+        - About £3.30
+      - - Oldham Music Service, Oldham
+        - 'Late Starters adult training wind band: Wednesdays, 7.15 to 8.45 pm; for players who can play and read five or six notes'
+        - £71 a term
+        - Not worked out (weeks per term not listed)
+      - - City Lit, London
+        - 'Flute 1C, third term of the beginners'' year: 12 Friday sessions of 90 minutes, 16 April to 9 July 2027'
+        - £249, or £174 concession
+        - About £13.80
+      - - Berkshire Music Trust, Berkshire
+        - Adult individual lessons, 2026-27 fees
+        - £70.50 for 60 minutes; £35.25 for 30
+        - £70.50
+      - - Eastman Community Music School, Rochester, New York
+        - 'New Horizons Green Band: Wednesdays, 9 to 11 am, a yearlong course in two semesters; true beginners welcome; bring your own instrument'
+        - $210 a semester, 2026-27
+        - Not worked out (weeks not listed)
       - - Museum of Making Music, Carlsbad, California
-        - 'New Horizons Beginning Band: Wednesdays, 12 August to 9 December 2026; for adults who have never learned a band instrument; flute among the instruments'
-        - $125 for the session
-    after: Dawkes Music listed its Yamaha YFL-212 beginner flute rental at £25 a month including VAT, with a three-month minimum and maintenance and insurance included.
+        - 'New Horizons Beginning Band: Wednesdays, 4 to 5.15 pm, for adults who have never learned a band instrument (fall 2026 session, now finished; the museum says it is best taken as a full year into
+          spring 2027)'
+        - $125 for the fall session
+        - Not worked out (number of sessions not listed)
+      - - MacPhail Center for Music, Minnesota
+        - Individual lessons with a Level One instructor, 17-week semester, 2026-27
+        - $101 for 60 minutes; $50.50 for 30
+        - $101
+    after: 'How we worked it out: we divided each listed price by the hours the provider gives (for example, City Lit''s £249 over 12 sessions of 90 minutes, or 18 hours). Where a provider does not say
+      how many weeks a term runs, we have not guessed. A flute choir costs a small fraction of a private lesson by the hour, though it assumes you can already play a few notes.'
+  - h: Rent or buy?
+    table:
+      head:
+      - Scheme or instrument
+      - What you get
+      - Price (as last listed)
+      - Terms
+      rows:
+      - - Dawkes Music, UK (rental)
+        - Yamaha YFL-212 student flute with hard case, cleaning rod and swab; new or previously rented
+        - £25 a month including VAT
+        - Three-month minimum, then return any time; maintenance and insurance included, £50 excess; from month four, half of each payment can go toward an instrument from Dawkes; UK addresses only
+      - - Normans, UK (rental)
+        - Montreux student flute; a curved-head version is also offered
+        - From £15 a month (curved head from £18)
+        - Three-month minimum, then rolling monthly; delivery and return from £20; no standard option to buy; 18 or over, with a soft credit check
+      - - Berkshire Music Trust, UK (hire)
+        - Student flute
+        - £35.20 a term for its own pupils; £66 a term for others
+        - £10 set-up fee for new hirers
+      - - Alamo Music Center, Texas (rental)
+        - Yamaha open-hole C flute, new or used; or a budget C flute
+        - $43 a month new, $35 used, $30 budget
+        - Maintenance and theft cover included; 12 months of full rental credited toward buying; no credit check, card on file
+      - - Flutistry, Boston (rental)
+        - Student flute (model not named)
+        - $75 a month long term; $100 for a single month
+        - Long-term plan has a three-month minimum
+      - - Buying new, UK (Dawkes Music)
+        - Yamaha YFL-212 with hard case; 14-day approval
+        - £581 including VAT
+        - In stock when we checked; buy-back of 90% of the price less VAT if returned in good condition within six months
+      - - Buying new, US (Chuck Levin's, Maryland)
+        - Yamaha YFL-222, a closed-hole student model, with case
+        - $1,322
+        - Sold out when we checked
+    after: 'Our arithmetic: a new Yamaha YFL-212 at Dawkes costs about the same as 23 months of its rent. Dawkes'' buy-back changes the sums for a short trial: six months'' rent is £150, while buying and
+      selling back after six months costs £145.25 on the shop''s own example. In the US, a year at Alamo Music Center''s new-flute rate is $516, all of which the shop credits toward buying. We did not find
+      the YFL-212 on sale at the US shops we checked; the Yamaha student model listed at the US shop we checked was the closed-hole YFL-222.'
+  - h: Grade exams side by side
+    table:
+      head:
+      - ''
+      - ABRSM Grade 1 flute (syllabus from 2022)
+      - Trinity College London Grade 1 flute (woodwind syllabus)
+      rows:
+      - - Pieces
+        - Three, one each from lists A, B and C; duets allowed
+        - Three, two accompanied and one unaccompanied, at most one duet (or four pieces on the digital repertoire-only route)
+      - - Technical work
+        - F and G major and E minor scales and arpeggios, one octave, from memory, tongued or slurred
+        - F and G major and E minor scales and arpeggios from memory, or three short exercises instead
+      - - Other tests
+        - Four or six bars of sight-reading and four short aural tests
+        - 'Face to face: two of sight reading, aural, improvisation and musical knowledge. Digital: marks for overall performance'
+      - - Range
+        - One octave and a bit, from the E above middle C to the F an octave above that
+        - Not checked
+      - - Marks
+        - Out of 150; pass 100, merit 120, distinction 130
+        - Out of 100; pass 60, merit 75, distinction 87
+      - - Fee (UK)
+        - Not listed on the page we opened
+        - £61 face to face, £55 digital (exams in 2026)
+    after: 'Grades are optional, but they give practice a target. ABRSM says you do not need to pass every section to pass overall. In the US the usual way in on the pages we opened is a band rather than
+      an exam: New Horizons bands, or the National Flute Association''s adult amateur program, which runs an adult flute choir and masterclass at its convention.'
+  - h: The honest hard parts
+    list:
+    - Making a first sound. James Gibbons, who went on to play in the New Horizons Band of Western New York, could not get a sound from the flute mouthpiece at his first introductory session.
+    - Air. Because so much of your breath goes across the flute rather than into it, the flute needs more air than you might expect, and the direction of the air matters more than on a reed instrument.
+    - Holding it. Yamaha's guide calls the flute long and awkward to hold, says holding it correctly can be tiring and holding it wrongly can cause poor tone and muscle strain, and notes you cannot see
+      your own fingers.
+    - Embouchure. Music & Arts lists a firm embouchure, breath control, some fingerings and holding a good posture for long periods as the main challenges for beginners.
+    - Not every group takes complete beginners. Oldham's Late Starters band asks that you can already play and read five or six notes.
   faq:
-  - q: Do I need to read music to learn the flute?
-    a: No. City Lit says you do not need to read music before Flute 1A; reading treble clef notation is taught on the course.
-  - q: Can I hire a flute instead of buying one?
-    a: Yes, from some music shops. Dawkes Music listed a beginner flute at £25 a month with a three-month minimum, and from month four half of each payment can be credited towards buying an instrument from
-      them.
+  - q: How much are flute lessons for adults?
+    a: As last listed, adult individual lessons were £70.50 an hour at Berkshire Music Trust and $101 an hour at MacPhail Center for Music. A term of City Lit's group class worked out at about £13.80 an
+      hour, and UK flute choirs at £1.25 to £3.30 an hour (our arithmetic).
+  - q: Can I rent a flute as an adult?
+    a: Yes. Dawkes Music rents a Yamaha YFL-212 for £25 a month with a three-month minimum, and Normans rents a student flute from £15 a month to people 18 or over. In the US, Alamo Music Center rents Yamaha
+      flutes from $35 a month used.
+  - q: How much does a beginner flute cost?
+    a: A new Yamaha YFL-212 was listed at £581 at Dawkes Music in the UK. In the US, the Yamaha YFL-222 student flute was listed at $1,322 at Chuck Levin's.
+  - q: Why can't I get a sound out of my flute?
+    a: 'It is common at first: with no reed, small changes in the direction of your air make a big difference. Yamaha''s guide suggests spending longer than you think on the head joint alone, and practicing
+      in a mirror.'
   - q: Are there flute choirs for beginners?
     a: Some. The British Flute Society's directory lists Piccolissimo in Southampton for beginners up to Grade 5, and groups such as Flute-It! in Portsmouth and the Chiddingfold Flute Group in Surrey welcome
       all abilities.
-  - q: How much should I practise the flute?
-    a: City Lit suggests at least 20 minutes a day on at least four days a week for its beginners' course.
+  - q: What is in a Grade 1 flute exam?
+    a: For ABRSM, three pieces, F and G major and E minor scales and arpeggios from memory, sight-reading and aural tests, marked out of 150 with 100 to pass. Trinity's Grade 1 also has three pieces, with
+      exercises allowed in place of scales.
   sources:
-  - label: City Lit, Flute 1A (ME111A)
-    url: https://www.citylit.ac.uk/courses/flute-1a
-    checked: '2026-11-08'
-  - label: Dawkes Music, Rent a flute in C
-    url: https://www.dawkes.co.uk/rent-a-flute-in-c
-    checked: '2026-11-08'
+  - label: City Lit, Flute 1C (ME111C)
+    url: https://www.citylit.ac.uk/courses/flute-1c
+    checked: '2026-12-14'
+  - label: City Lit, Choosing an instrumental class at City Lit (13 June 2022)
+    url: https://www.citylit.ac.uk/blog/choosing-instrumental-class-city-lit
+    checked: '2026-12-14'
+  - label: Dawkes Music, Rent a flute
+    url: https://www.dawkes.co.uk/rent-a-flute
+    checked: '2026-12-14'
+  - label: Dawkes Music, Yamaha YFL-212 Flute in C
+    url: https://www.dawkes.co.uk/yamaha-yfl-212-flute-in-c/16129
+    checked: '2026-12-14'
+  - label: Normans, Rent a flute
+    url: https://normans.co.uk/pages/rent-a-flute
+    checked: '2026-12-14'
+  - label: Alamo Music Center, Flute rental
+    url: https://alamomusic.com/pages/flute-rental
+    checked: '2026-12-14'
+  - label: Flutistry Boston, Flute rentals
+    url: https://www.flutistry.com/pages/flute-rentals
+    checked: '2026-12-14'
+  - label: Chuck Levin's Washington Music Center, Yamaha YFL-222 Standard Flute
+    url: https://chucklevins.com/products/yamaha-yfl-222-standard-flute
+    checked: '2026-12-14'
+  - label: Music & Arts, Flute rental guide
+    url: https://www.musicarts.com/cms/rental-guides/flute-rental-guide
+    checked: '2026-12-14'
+  - label: Yamaha Music, Set Up Your First-Year Flutes for Success (Aleah Fitzwater, 28 February 2023)
+    url: https://hub.yamaha.com/music-educators/instruments/winds-instruments/first-year-flutes-success
+    checked: '2026-12-14'
   - label: British Flute Society, Flute choir directory
     url: https://bfs.org.uk/flute-choir-directory
-    checked: '2026-11-08'
-  - label: British Flute Society, home page
-    url: https://bfs.org.uk
-    checked: '2026-11-08'
+    checked: '2026-12-14'
+  - label: British Flute Society, What we do
+    url: https://bfs.org.uk/about
+    checked: '2026-12-14'
   - label: Oldham Council, Adult Community Wind Band
     url: https://www.oldham.gov.uk/info/200362/community_and_adult_groups/210/adult_community_wind_band
-    checked: '2026-11-08'
+    checked: '2026-12-14'
+  - label: Berkshire Music Trust, Fees 2026-27 (PDF)
+    url: https://www.berksmusictrust.org.uk/wp-content/uploads/2026/07/Fees-2026-27-FINAL-EXT.pdf
+    checked: '2026-12-14'
   - label: National Flute Association, Adult Flutist and Amateur Resources Committee
     url: https://www.nfaonline.org/committees/committee-web-pages/adult-flutist-amateur-resources-committee
-    checked: '2026-11-08'
-  - label: Museum of Making Music, New Horizons Fall Band Session 2026
-    url: https://www.museumofmakingmusic.org/education/new-horizons-fall-band-session-2026
-    checked: '2026-11-08'
+    checked: '2026-12-14'
+  - label: Eastman Community Music School, New Horizons Green Band
+    url: https://www.esm.rochester.edu/community/?p=220
+    checked: '2026-12-14'
+  - label: Museum of Making Music, NHB Fall Session 2026
+    url: https://museumofmakingmusic.org/education/new-horizons-fall-band-session-2026
+    checked: '2026-12-14'
+  - label: Museum of Making Music, New Horizons Band
+    url: https://museumofmakingmusic.org/education/new-horizons-band
+    checked: '2026-12-14'
+  - label: MacPhail Center for Music, Tuition
+    url: https://www.macphail.org/tuition-macphail
+    checked: '2026-12-14'
+  - label: 'ABRSM, Practical Music Grades: Woodwind Syllabus from 2022 (Flute, PDF)'
+    url: https://www.abrsm.org/sites/default/files/2023-10/Woodwind%202022%20Practical%20syllabus%20(3%20Flute)%2020230911.pdf
+    checked: '2026-12-14'
+  - label: Trinity College London, Woodwind Syllabus (February 2026 edition, PDF)
+    url: https://trinitycollege.com/resource?id=7385
+    checked: '2026-12-14'
+  - label: Trinity College London, Woodwind & Jazz Woodwind grade exams
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/woodwind
+    checked: '2026-12-14'
+  - label: Trinity College London, Exam fees (UK)
+    url: https://www.trinitycollege.com/local-trinity/UK/music/book-exam/exam-fees
+    checked: '2026-12-14'
   - label: SUNY Fredonia news, James Gibbons of the New Horizons Band of Western New York (1 April 2009)
     url: https://www.fredonia.edu/news/footballs-%E2%80%A6-flutes-retired-coach-trades-whistles-woodwinds
-    checked: '2026-11-08'
+    checked: '2026-12-14'
   inspire:
   - kind: read
     person: James Gibbons, South Buffalo, New York
-    line: Took up the flute after four decades of coaching football, with no musical background, and became a regular member of the New Horizons Band of Western New York at SUNY Fredonia.
+    line: Took up the flute after four decades of coaching football, with no musical background and after failing to get a sound at his first session, and became a regular member of the New Horizons Band
+      of Western New York at SUNY Fredonia.
     title: James Gibbons of the New Horizons Band of Western New York
     outlet: SUNY Fredonia
     url: https://www.fredonia.edu/news/footballs-%E2%80%A6-flutes-retired-coach-trades-whistles-woodwinds
-    checked: '2026-11-08'
+    checked: '2026-12-14'
   kit:
-  - name: "Student flute"
-    why: "a closed-hole student flute with case; ask a teacher about hiring one first"
+  - name: Student flute
+    why: a closed-hole student flute with case; ask a teacher about renting one first
     url: https://www.amazon.co.uk/s?k=student+flute
   - name: Flute cleaning rod and cloth
     why: for drying the inside of the flute after you play
     url: https://www.amazon.co.uk/s?k=flute+cleaning+rod+cloth
   - name: Folding music stand
-    why: holds your tutor book at eye level while you practise
+    why: holds your tutor book at eye level; some beginner bands, such as Eastman's, ask you to bring one
     url: https://www.amazon.co.uk/s?k=folding+music+stand
   related:
   - join-community-orchestra-or-band
   - take-a-music-grade
+  - learn-the-clarinet
   - learn-the-piano
-  - learn-the-ukulele
 - id: learn-swing-dancing
   title: Learn to swing dance (Lindy Hop)
   category: move
@@ -52311,97 +52536,251 @@
   - uk
   - us
   collection: arts
-  why: A first clarinet course covers breathing, fingering and reading music, with pieces that run from classical to jazz and a chance to play in an ensemble. Beginner clarinets can be hired by the month,
+  why: A first clarinet course covers breathing, fingering and reading music, with pieces that run from classical to jazz and a chance to play in an ensemble. Beginner clarinets can be rented by the month,
     and adult beginner bands in the US take people who have never played.
   start:
-  - Book a beginners' class at an adult education college or join a New Horizons beginner band; City Lit's Clarinet 1A is for absolute beginners.
-  - Get a B flat clarinet, bought or hired; some music shops hire a beginner model with reeds, a case and a cleaning swab included.
-  - Buy a few soft reeds and the tutor book your course names, and plan on about 20 minutes' practice on at least four days a week.
+  - Rent a B flat student clarinet by the month; some shops include a mouthpiece, reeds, a case and a cleaning swab.
+  - Book a beginners' class or a teacher, such as City Lit's Clarinet 1A in London, or join a New Horizons beginner band in the US.
+  - Buy a box of soft reeds so you can rotate them, and plan on about 20 minutes' practice on at least four days a week.
   links:
-  - label: 'City Lit: Clarinet 1A, for absolute beginners (London)'
+  - label: 'City Lit: Clarinet 1A, for absolute beginners (London; check for the next term)'
     url: https://www.citylit.ac.uk/courses/clarinet-1a
     region: uk
-    checked: '2026-11-09'
+    checked: '2026-12-14'
   - label: 'Morley College: Big Band Beginners, for clarinet and other players at Grade 3-4 (London)'
-    url: https://morleycollege.ac.uk/?p=486057
+    url: https://www.morleycollege.ac.uk/courses/course/big-band-beginners
     region: uk
-    checked: '2026-11-09'
+    checked: '2026-12-14'
+  - label: 'Dawkes Music: rent a Yamaha YCL-255 clarinet'
+    url: https://www.dawkes.co.uk/rent-a-clarinet
+    region: uk
+    checked: '2026-12-14'
   - label: 'Baldwin Wallace Community Arts School: New Horizons Band (Berea, Ohio)'
-    url: https://cas.bw.edu/programming/new-horizons-band/
+    url: https://cas.bw.edu/departments/music/music-ensembles/new-horizons-band/
     region: us
-    checked: '2026-11-09'
+    checked: '2026-12-14'
   - label: 'Eastman Community Music School: New Horizons Green Band for beginners (Rochester, New York)'
     url: https://www.esm.rochester.edu/community/?p=220
     region: us
-    checked: '2026-11-09'
-  seo_title: 'Clarinet lessons for adult beginners: classes and hire'
-  description: What a beginners' clarinet course covers, which clarinet and reeds to start with, hiring one by the month, and what classes cost in the UK and US.
+    checked: '2026-12-14'
+  - label: 'Bill''s Music: rent-to-own student clarinet (Catonsville, Maryland)'
+    url: https://www.billsmusic.com/clarinetrent
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Clarinet lessons for adult beginners: costs, renting, grades'
+  description: Clarinet lessons for adult beginners in the UK and US, with costs per hour, renting versus buying a clarinet, reeds, squeaks and Grade 1 exams compared.
   detail:
   - h: What it's really like
     p:
-    - City Lit's Clarinet 1A in London is for absolute beginners. It covers articulation, breathing, dynamics and the fingering for the main notes, reading pitch and rhythm, simple improvising and playing
-      in an ensemble, with pieces from classical to jazz. It is the first of a series that continues with Clarinet 1B, and the college suggests at least 20 minutes' practice a day on at least four days
-      a week.
-    - You need your own B flat clarinet, reeds and a pencil from the first week, plus the course book, Abracadabra Clarinet (third edition), which City Lit put at about £10. Hiring spreads the cost; Dawkes
+    - City Lit's Clarinet 1A in London is for complete beginners. It covers articulation, breathing, dynamics and the fingering for the most common notes, reading music, pulse and rhythm, simple improvising
+      and playing in an ensemble, with pieces from classical to jazz. By the end you should produce a good tone and play several simple tunes. It is the first of three termly courses, and the college suggests
+      at least 20 minutes' practice on at least four days a week.
+    - You need your own B flat clarinet, reeds and a pencil from the first week, plus the course book, Abracadabra Clarinet (third edition), which City Lit put at about £10. Renting spreads the cost; Dawkes
       Music's beginner clarinet comes with a mouthpiece, ligature and cap, two strength 1.5 reeds, a case, a cleaning swab and cork grease.
-    - In the US, New Horizons bands teach adults a band instrument from scratch. Baldwin Wallace's band in Ohio welcomes adults who never had the chance to play, and Eastman's Green Band in Rochester takes
-      true beginners. Once you reach about Grade 3 to 4 (UK graded exams, roughly early intermediate), Morley College's big band course in London takes clarinet players.
-  - h: Ways in and what they cost
+    - In the US, New Horizons bands teach adults a band instrument from scratch. Baldwin Wallace's band in Ohio is for people who have never played as well as those who stopped after school, and Eastman's
+      Green Band in Rochester takes true beginners, with separate rehearsal space for them. Once you reach about Grade 3 to 4, Morley College's big band course in London takes clarinet players.
+  - h: Ways in compared, by the hour
     table:
       head:
       - Where
       - Format
-      - Cost (as last listed)
+      - Price (as last listed)
+      - Per hour (our arithmetic)
       rows:
       - - City Lit, London
-        - 'Clarinet 1A, autumn 2025: 11 Monday evening sessions of 90 minutes; absolute beginners; bring your own B flat clarinet'
+        - 'Clarinet 1A: 11 Monday evening sessions of 90 minutes for complete beginners; bring your own B flat clarinet (autumn 2025 term, now finished; check for the next)'
         - £219, or £153 concession
+        - About £13.30, or £9.30 concession
+      - - Oldham Music Service, Oldham
+        - 'Late Starters adult training wind band: Wednesdays, 7.15 to 8.45 pm; for players who can play and read five or six notes'
+        - £71 a term
+        - Not worked out (weeks per term not listed)
       - - Morley College, London
-        - 'Big Band Beginners: 12 Tuesday evenings of two hours from 15 September 2026; for players at about Grade 3-4 with little or no band experience'
-        - £285, or £215 concession
-      - - Baldwin Wallace Community Arts School, Berea, Ohio
-        - 'New Horizons Band: Tuesday evenings, 15 September 2026 to 6 May 2027; for adults who have never played as well as returners'
-        - $190 a semester or $350 the year, plus a $25 registration fee
+        - 'Big Band Beginners: 11 two-hour Tuesday evenings from 13 April 2027; for players at about Grade 3-4 with little or no band experience'
+        - £265, or £200 concession
+        - About £12, or £9.10 concession
+      - - Berkshire Music Trust, Berkshire
+        - Adult individual lessons, 2026-27 fees
+        - £70.50 for 60 minutes; £35.25 for 30
+        - £70.50
       - - Eastman Community Music School, Rochester, New York
-        - 'New Horizons Green Band: Wednesday mornings for a year in two semesters; true beginners welcome; bring your own instrument'
-        - $210 a semester (2026-27)
-    after: Dawkes Music listed its Yamaha YCL-255 B flat clarinet for hire at £25 a month including VAT, with a three-month minimum, maintenance and insurance included and a £50 excess for loss, theft or
-      damage beyond repair.
+        - 'New Horizons Green Band: Wednesdays, 9 to 11 am, a yearlong course in two semesters; true beginners welcome; bring your own instrument'
+        - $210 a semester, 2026-27
+        - Not worked out (weeks not listed)
+      - - Baldwin Wallace Community Arts School, Berea, Ohio
+        - 'New Horizons Band: weekly evening rehearsals, 15 September 2026 to 6 May 2027; for people who have never played and returners; bring your own instrument'
+        - $190 a semester or $350 the year
+        - Not worked out (weeks not listed)
+      - - MacPhail Center for Music, Minnesota
+        - Individual lessons with a Level One instructor, 17-week semester, 2026-27
+        - $101 for 60 minutes; $50.50 for 30
+        - $101
+    after: 'How we worked it out: we divided each listed price by the hours the provider gives (for example, Morley College''s £265 over 11 sessions of two hours, or 22 hours). Where a provider does not
+      say how many weeks a term runs, we have not guessed. A group class costs a fraction of a private lesson by the hour.'
+  - h: Rent or buy?
+    table:
+      head:
+      - Scheme or instrument
+      - What you get
+      - Price (as last listed)
+      - Terms
+      rows:
+      - - Dawkes Music, UK (rental)
+        - Yamaha YCL-255 B flat clarinet with mouthpiece, ligature and cap, two strength 1.5 reeds, case, swab and cork grease
+        - £25 a month including VAT
+        - Three-month minimum, then no time limit; maintenance and insurance included, £50 excess; from month four, half of each payment can go toward an instrument from Dawkes; UK addresses only
+      - - Berkshire Music Trust, UK (hire)
+        - Student clarinet
+        - £35.20 a term for its own pupils; £66 a term for others
+        - £10 set-up fee for new hirers
+      - - Bill's Music, Maryland (rental)
+        - A brand-name student clarinet with case and accessories; model not named
+        - $19.95 a month, plus $4 for optional security and maintenance cover; or $179 for nine months
+        - 'Monthly plan: rent-to-own, three-month minimum, 18 or over with a credit check. Nine-month plan: no credit check, card on file'
+      - - Buying new, UK (Dawkes Music)
+        - Yamaha YCL-255S with 4C mouthpiece, ligature, cap, case and accessory pack; 14-day approval
+        - £544 including VAT
+        - In stock when we checked; buy-back of 90% of the price less VAT if returned in good condition within six months
+      - - Buying new, US (Sweetwater)
+        - Yamaha YCL-255 with nickel keys, 4C mouthpiece, ligature and cap, hard case
+        - $1,395
+        - Backordered when we checked
+    after: 'Our arithmetic: the Yamaha YCL-255S at Dawkes costs about the same as 22 months of its rent. For a six-month trial, renting costs £150, while buying and selling back under Dawkes'' buy-back
+      costs £136 on the shop''s own example. In the US, a year on Bill''s Music''s monthly plan with cover comes to $287.40. Yamaha''s YCL-255 was listed at £544 (the 255S) in the UK and $1,395 (with nickel
+      keys) in the US.'
+  - h: Grade exams side by side
+    table:
+      head:
+      - ''
+      - ABRSM Grade 1 clarinet (syllabus from 2022)
+      - Trinity College London Grade 1 clarinet (woodwind syllabus)
+      rows:
+      - - Pieces
+        - Three, one each from lists A, B and C; some are duets
+        - Three, two accompanied and one unaccompanied, at most one duet (or four pieces on the digital repertoire-only route)
+      - - Technical work
+        - F and G major and A minor scales and arpeggios, one octave, from memory, tongued or slurred
+        - F and G major and A minor scales and arpeggios from memory, or three short exercises instead
+      - - Other tests
+        - Four or six bars of sight-reading and four short aural tests
+        - 'Face to face: two of sight reading, aural, improvisation and musical knowledge. Digital: marks for overall performance'
+      - - Range
+        - One octave, from the A below middle C to the A above it
+        - Not checked
+      - - Marks
+        - Out of 150; pass 100, merit 120, distinction 130
+        - Out of 100; pass 60, merit 75, distinction 87
+      - - Fee (UK)
+        - Not listed on the page we opened
+        - £61 face to face, £55 digital (exams in 2026)
+    after: 'Grades are optional, but they give practice a target, and some courses use them as a guide: Morley College''s big band asks for about Grade 3 to 4. ABRSM says you do not need to pass every section
+      to pass overall. In the US the usual way in on the pages we opened is a band rather than an exam, such as a New Horizons band.'
+  - h: The honest hard parts
+    list:
+    - 'Reeds. They wear out: D''Addario, a reed maker, says a beginner''s cane reed typically lasts a few weeks with regular practice, and suggests rotating three to five. Advice on strength varies. Dawkes''
+      rental comes with 1.5s, D''Addario suggests starting on 2 or 2.5, and a Yamaha guide for band teachers says most students start on 2.5. A reed that is too soft can sound buzzy or squeaky; one that
+      is too hard needs more breath and can tire your muscles. Ask your teacher.'
+    - Squeaks and notes that won't sound. A Yamaha guide for teachers says the most common issue for small-fingered students is not fully sealing the holes, especially the large right-hand ring-finger hole,
+      and suggests feeling the pads of your fingers covering each hole completely.
+    - The break. The clarinet overblows by a twelfth rather than an octave, so the same fingerings give different notes above the break. The Instrumentalist calls these the most resistant notes on the instrument,
+      needing much more air, and says fingers drifting off the holes, a slight shift in embouchure or worn pads can all cause squeaks there.
+    - Breath and embouchure. Music & Arts lists breath control, embouchure and some demanding fingerings between registers as the main challenges for beginners.
+    - Some groups expect your own instrument. Eastman and Baldwin Wallace both ask members to bring their own.
   faq:
-  - q: Which clarinet should a beginner start on?
-    a: A B flat clarinet. City Lit's beginners' course asks students to bring one, and Dawkes Music's beginner hire clarinet is a B flat.
+  - q: How much are clarinet lessons for adults?
+    a: As last listed, adult individual lessons were £70.50 an hour at Berkshire Music Trust and $101 an hour at MacPhail Center for Music. Group classes in London worked out at about £12 to £13.30 an hour
+      (our arithmetic).
+  - q: Can I rent a clarinet as an adult?
+    a: Yes. Dawkes Music rents a Yamaha YCL-255 for £25 a month with a three-month minimum, and Bill's Music in Maryland rents to people 18 or over from $19.95 a month.
+  - q: How much does a beginner clarinet cost?
+    a: A new Yamaha YCL-255S was listed at £544 at Dawkes Music in the UK, and a Yamaha YCL-255 at $1,395 at Sweetwater in the US.
   - q: What strength reed should a beginner clarinet use?
-    a: Start soft. Dawkes Music's beginner hire kit includes two strength 1.5 reeds; ask your teacher before moving to a harder reed.
-  - q: Can I rent a clarinet instead of buying one?
-    a: Yes. Dawkes Music listed a Yamaha beginner clarinet at £25 a month with a three-month minimum, and from month four half of each payment can be credited towards an instrument from them.
-  - q: How much should I practise the clarinet as a beginner?
-    a: City Lit suggests at least 20 minutes a day on at least four days a week.
+    a: Start soft and ask your teacher. Dawkes Music's beginner rental includes strength 1.5 reeds, while D'Addario suggests 2 or 2.5 and a Yamaha teaching guide says most students start on 2.5.
+  - q: Why does my clarinet squeak?
+    a: Often because a finger is not fully covering a hole. A reed that is too soft, a shift in your embouchure or worn pads can also cause squeaks, especially on notes above the break.
+  - q: What is in a Grade 1 clarinet exam?
+    a: For ABRSM, three pieces, F and G major and A minor scales and arpeggios from memory, sight-reading and aural tests, marked out of 150 with 100 to pass. Trinity's Grade 1 also has three pieces, with
+      exercises allowed in place of scales.
   sources:
   - label: City Lit, Clarinet 1A (ME107A)
     url: https://www.citylit.ac.uk/courses/clarinet-1a
-    checked: '2026-11-09'
-  - label: City Lit, Choosing an instrumental class at City Lit
+    checked: '2026-12-14'
+  - label: City Lit, Choosing an instrumental class at City Lit (13 June 2022)
     url: https://www.citylit.ac.uk/blog/choosing-instrumental-class-city-lit
-    checked: '2026-11-09'
-  - label: Morley College, Big Band Beginners (W26JPMA02A)
-    url: https://morleycollege.ac.uk/?p=486057
-    checked: '2026-11-09'
+    checked: '2026-12-14'
+  - label: Morley College, Big Band Beginners (W26JPMA02C)
+    url: https://www.morleycollege.ac.uk/courses/course/big-band-beginners
+    checked: '2026-12-14'
+  - label: Oldham Council, Adult Community Wind Band
+    url: https://www.oldham.gov.uk/info/200362/community_and_adult_groups/210/adult_community_wind_band
+    checked: '2026-12-14'
+  - label: Berkshire Music Trust, Fees 2026-27 (PDF)
+    url: https://www.berksmusictrust.org.uk/wp-content/uploads/2026/07/Fees-2026-27-FINAL-EXT.pdf
+    checked: '2026-12-14'
   - label: Dawkes Music, Rent a clarinet
     url: https://www.dawkes.co.uk/rent-a-clarinet
-    checked: '2026-11-09'
+    checked: '2026-12-14'
+  - label: Dawkes Music, Yamaha YCL-255S Bb Clarinet
+    url: https://www.dawkes.co.uk/yamaha-ycl-255s-bb-clarinet-clarinet/16176
+    checked: '2026-12-14'
+  - label: Bill's Music, Student clarinet rental
+    url: https://www.billsmusic.com/clarinetrent
+    checked: '2026-12-14'
+  - label: Sweetwater, Yamaha YCL-255 Student Clarinet with Nickel Keys
+    url: https://sweetwater.com/store/detail/YCL255N--yamaha-ycl-255-student-clarinet-with-nickel-keys
+    checked: '2026-12-14'
+  - label: Music & Arts, Clarinet rental guide
+    url: https://www.musicarts.com/cms/rental-guides/clarinet-rental-guide
+    checked: '2026-12-14'
+  - label: D'Addario, How to Choose the Best Clarinet Reeds for Beginners (8 November 2026)
+    url: https://www.daddario.com/blogs/woodwinds/how-to-choose-the-best-clarinet-reeds-for-beginners
+    checked: '2026-12-14'
+  - label: 'Yamaha Music, Fix It: Clarinet Teaching Tips (Shawn Goodman-Royer, 29 September 2020)'
+    url: https://hub.yamaha.com/music-educators/instruments/winds-instruments/clarinet-pedagogy
+    checked: '2026-12-14'
+  - label: The Instrumentalist, Tips for the Clarinet Break (Christine Damm, October 2019)
+    url: https://theinstrumentalist.com/october-2019/tips-for-the-clarinet-break/
+    checked: '2026-12-14'
   - label: Baldwin Wallace Community Arts School, New Horizons Band
-    url: https://cas.bw.edu/programming/new-horizons-band/
-    checked: '2026-11-09'
+    url: https://cas.bw.edu/departments/music/music-ensembles/new-horizons-band/
+    checked: '2026-12-14'
+  - label: ACTIVE.com, BW Community Arts School New Horizons Band 2026-27 registration
+    url: https://www.active.com/berea-oh/music/classes/new-horizons-band-2026
+    checked: '2026-12-14'
   - label: Eastman Community Music School, New Horizons Green Band
     url: https://www.esm.rochester.edu/community/?p=220
-    checked: '2026-11-09'
+    checked: '2026-12-14'
+  - label: MacPhail Center for Music, Tuition
+    url: https://www.macphail.org/tuition-macphail
+    checked: '2026-12-14'
+  - label: 'ABRSM, Practical Music Grades: Woodwind Syllabus from 2022 (Clarinet, PDF)'
+    url: https://www.abrsm.org/sites/default/files/2023-10/Woodwind%202022%20Practical%20syllabus%20(5%20Clarinet)%2020230911.pdf
+    checked: '2026-12-14'
+  - label: Trinity College London, Woodwind Syllabus (February 2026 edition, PDF)
+    url: https://trinitycollege.com/resource?id=7385
+    checked: '2026-12-14'
+  - label: Trinity College London, Exam fees (UK)
+    url: https://www.trinitycollege.com/local-trinity/UK/music/book-exam/exam-fees
+    checked: '2026-12-14'
+  - label: The Irish Times, Driving the cats wild with my clarinet (Olive Keogh, 12 February 2002)
+    url: https://www.irishtimes.com/news/education/driving-the-cats-wild-with-my-clarinet-1.1050163
+    checked: '2026-12-14'
+  inspire:
+  - kind: read
+    person: Des Lawless
+    line: Took up the clarinet at 48 after years of singing in a choral society, saving up for an instrument, advertising for a teacher and going to lessons first thing in the morning after night shifts
+      on power-cut repairs.
+    title: Driving the cats wild with my clarinet
+    outlet: The Irish Times
+    url: https://www.irishtimes.com/news/education/driving-the-cats-wild-with-my-clarinet-1.1050163
+    checked: '2026-12-14'
   kit:
-  - name: "Student clarinet"
-    why: "a B-flat student clarinet with case; ask a teacher about hiring one first"
+  - name: Student clarinet
+    why: a B flat student clarinet with case; ask a teacher about renting one first
     url: https://www.amazon.co.uk/s?k=student+clarinet+b+flat
-  - name: Clarinet reeds, strength 1.5
-    why: City Lit asks beginners to bring reeds; check they are for B flat clarinet
-    url: https://www.amazon.co.uk/s?k=b+flat+clarinet+reeds+1.5
+  - name: Clarinet reeds, box of 10
+    why: City Lit asks beginners to bring reeds; a box lets you rotate them; check the strength with your teacher
+    url: https://www.amazon.co.uk/s?k=b+flat+clarinet+reeds+box
   - name: Reed case
     why: keeps reeds flat and protected between practice sessions
     url: https://www.amazon.co.uk/s?k=clarinet+reed+case
@@ -67842,43 +68221,51 @@
   regions:
   - uk
   - us
-  why: On a trial lesson an instructor briefs you on the aircraft and its controls, takes off, then hands the controls to you for climbs, descents and turns. At several clubs and schools the time goes in a logbook and counts towards a pilot's licence if you carry on.
+  why: On a trial lesson an instructor briefs you on the aircraft and its controls, takes off, then hands the controls to you for climbs, descents and turns. At many clubs and schools the time goes in a
+    logbook and counts towards a pilot's licence if you carry on.
   start:
-  - Book a trial lesson at a flying club or school near you. Thirty- and sixty-minute lessons are common, and some clubs sell a starter pack of several hours.
-  - Check what the price covers and any weight limits. Derby Aero Club asks people over 16 stone (102 kg) to contact it before buying, and West London Aero Club adds a fuel supplement at checkout.
-  - Take a logbook so the lesson is recorded. If you want to go further, check the medical rules before you commit to a full course.
+  - Book a trial lesson, not an "experience" or "introductory" flight, at a flying club or school near you. Thirty- and sixty-minute lessons are common.
+  - Check what the price covers and any weight limits. Derby Aero Club asks anyone over 100 kg (about 16 stone, or 220 lb) to contact it before buying, and West London Aero Club adds a fuel supplement at
+    checkout.
+  - Ask the instructor to sign your logbook. If you want to go further, check the medical rules before you commit to a full course.
   links:
   - label: 'Civil Aviation Authority: National Private Pilot Licence (NPPL)'
     url: https://www.caa.co.uk/general-aviation/pilot-licences/uk-national-licences/national-private-pilot-licence-nppl/
     region: uk
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: 'Civil Aviation Authority: Private Pilot Licence for aeroplanes'
     url: https://www.caa.co.uk/General-aviation/Pilot-licences/Aeroplanes/Private-Pilot-Licence-for-aeroplanes
     region: uk
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: 'Derby Aero Club: trial lessons'
     url: https://www.derbyaeroclub.com/trial-lessons
     region: uk
-    checked: '2026-11-13'
-  - label: 'FAA: student pilot certificate requirements'
-    url: https://www.faa.gov/pilots/become/student_cert/
+    checked: '2026-12-14'
+  - label: 'FAA: become a pilot, student pilot certificate'
+    url: https://www.faa.gov/pilots/become/student_cert
     region: us
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: 'Nebraska Flight Center: discovery flights (Omaha area)'
     url: https://nebflight.com/flight-training/discovery-flights/
     region: us
-    checked: '2026-11-13'
-  seo_title: 'Trial flying lessons: what happens, cost and next steps'
-  description: What happens on a trial flying lesson, what it costs at UK and US clubs, and the hours, exams and medicals a pilot's licence needs after it.
+    checked: '2026-12-14'
+  seo_title: 'Trial flying lesson: what happens, cost and licence routes'
+  description: What happens on a trial flying lesson, what it costs in the UK and US, how it differs from an experience flight, and the four routes to a licence.
   detail:
-  - h: What happens, and where it can lead
+  - h: What happens on a trial lesson
     p:
-    - At Derby Aero Club you sit in the left seat with the instructor on the right. The instructor briefs you on the aircraft, the local flying area and the controls and instruments, takes off, then hands over the controls and teaches basic handling before landing and talking the flight through. The time you pay for is only the time the aircraft is moving. Nebraska Flight Center tells people to allow about two hours on site, including a walk round the aircraft for the pre-flight inspection.
-    - Derby says its trial lesson is the first part of the Private Pilot's Licence course and counts towards the required hours. Nebraska Flight Center says the instructor signs your logbook and the time counts towards a private pilot certificate.
-    - In the UK, the Civil Aviation Authority no longer issues the Light Aircraft Pilot Licence for aeroplanes; students who trained for one but did not have it issued before 1 October 2025 receive a National Private Pilot Licence (NPPL) instead. The CAA's guidance asks for at least 32 hours of flight time for the NPPL(A), not counting the skill test, including 10 hours of supervised solo with at least four hours of solo cross-country and one solo cross-country flight of at least 150 km (80 nautical miles). There are five theory exams. The NPPL can only be used on UK-registered aircraft inside UK airspace, unless an agreement with another country allows otherwise, and the minimum age is 17.
-    - The UK Private Pilot Licence for aeroplanes needs 40 hours of flight instruction, which can be reduced to 35 at an approved training organisation. That includes 10 hours of supervised solo and at least five hours of solo cross-country, with one flight of at least 270 km (150 nautical miles) landing at two other aerodromes, plus nine theory exams and a skill test with an examiner.
-    - In the US you do not need a student pilot certificate to take lessons, only before you fly solo. You must be at least 16 and able to read, speak and understand English. The FAA's minimum for a private pilot certificate on single-engine aeroplanes is 40 hours of flight time, including 20 hours of instruction and 10 hours solo, with set amounts of cross-country, night and instrument flying.
-    - 'Medicals: the CAA says it is fine to have a trial flight and some initial lessons, but advises checking the medical requirements before committing to a full course. A UK PPL needs a Class 2 medical certificate from an aeromedical examiner. NPPL students can train, including supervised solo, on a Pilot Medical Declaration, which pilots must not make unless they reasonably believe they meet the DVLA Group 1 (car) standard. In the US, the FAA says student pilots need at least a third-class medical certificate from an aviation medical examiner before the first solo flight.'
+    - At Derby Aero Club the instructor briefs you on the controls and the route, takes off, then lets you fly with them beside you before bringing you back to land. A debrief, photos by the aircraft and
+      a certificate follow. The briefing and chat are not charged; the clock runs only while the aircraft is moving.
+    - West London Aero Club's lesson covers the principles of flight and how the aircraft works, then time at the controls practicing climbs, descents, straight and level flight and turns. Nebraska Flight
+      Center, near Omaha, says its discovery flight lasts 45 to 60 minutes in the air and to allow around two hours on site.
+    - All three say the time counts towards a licence. West London says a trial lesson counts towards the training for a PPL or LAPL; Nebraska says the instructor signs your logbook and the time counts
+      towards a private pilot certificate.
+  - h: Trial lesson or experience flight? Check before you pay
+    p:
+    - In the UK, the Civil Aviation Authority separates the two. An "introductory flight" is an air experience tour, and the pilot need not be an instructor. If the pilot is not an instructor, the CAA says
+      control must not be handed to the passenger under any circumstances, and passenger time on an introductory flight will not count towards a pilot's licence.
+    - If you want to handle the controls, the CAA says to book a trial lesson with an instructor. So if a gift voucher says "experience" or "introductory flight", ask whether an instructor flies with you
+      and whether you will fly the aircraft yourself.
   - h: What a trial lesson costs
     table:
       head:
@@ -67887,67 +68274,120 @@
       - Cost (as last listed)
       rows:
       - - Derby Aero Club
-        - Trial lesson in a two-seat Cessna 152; briefing and debrief not counted in the flying time
-        - £112 for 30 minutes, £220 for 60 minutes; five-hour beginners' pack £999 with a year's club membership, logbook and checklist
+        - 30 or 60 minutes in a two-seat Cessna 152, or 60 minutes in a four-seat Cessna 172 if you bring a passenger; logbook and checklist with the five-hour starter pack
+        - From £112; starter pack price on the club's shop
       - - West London Aero Club
-        - Trial lesson in a four-seat Piper Warrior, with pre- and post-flight discussion
+        - 30 or 60 minutes in a four-seat Piper Warrior, with pre- and post-flight discussion and a certificate
         - £147 for 30 minutes, £240 for 60 minutes, plus a temporary fuel supplement of £9 or £18
-      - - Scottsdale Executive Flight Training
-        - Discovery flight with 30 minutes of ground briefing and one hour of flight
-        - $289 in a Cessna 152, $339 to $369 in a Cessna 172, $585 in a Cirrus SR20
       - - Nebraska Flight Center, Omaha area
         - Discovery flight of about 45 to 60 minutes; instructor signs your logbook
         - $235
-    after: Derby's vouchers are valid for nine months and are transferable but not refundable. Scottsdale asks for payment in advance; the payment is non-refundable but is held as a credit for six months.
+    after: Derby's vouchers are valid for nine months from purchase and can be extended once, by three months, for £30.
+  - h: Four routes to a licence compared
+    table:
+      head:
+      - Licence
+      - Minimum flying
+      - Medical
+      - Where and what you can fly
+      rows:
+      - - UK National Private Pilot Licence, NPPL(A)
+        - 32 hours, including 10 hours supervised solo (at least 4 solo cross-country, one of 150 km / 80 nautical miles); five theory exams
+        - A Pilot Medical Declaration lets you train, including solo
+        - UK-registered aircraft in UK airspace, unless another country agrees; minimum age 17
+      - - UK Private Pilot Licence, PPL(A)
+        - 40 hours of instruction (35 on a course at a training organisation approved for the reduction), including 10 hours supervised solo and one 270 km (150 nautical mile) cross-country; nine theory
+          exams and a skill test
+        - Class 2 medical certificate
+        - Minimum age 17
+      - - US sport pilot certificate
+        - 20 hours, including 15 with an instructor, 5 solo and 2 cross-country training, and one solo cross-country of 75 nautical miles (86 miles)
+        - An FAA medical certificate or a valid US driver's license
+        - Light-sport category aircraft; AOPA says the MOSAIC rule widens what sport pilots can fly
+      - - US private pilot certificate
+        - 40 hours, including 10 solo, with set cross-country, night and instrument training
+        - At least a third-class medical before your first solo
+        - You must be at least 16 to fly solo as a student
+    after: Minimums are minimums. Nebraska Flight Center says the national average in a traditional private pilot program is 70 hours of flight time, against the FAA minimum of 40.
+  - h: The honest hard parts
+    p:
+    - Time and money. Nebraska Flight Center's private pilot package starts at $15,000 for 45 hours in the aircraft; its standard rates are $180 an hour for the aircraft and $80 an hour for the instructor,
+      though it is not taking pay-by-the-hour students at present. It encourages at least two lessons a week, and says the timeline depends on how often you fly, the weather and your study.
+    - It is harder than people expect. Tim Clarke, who earned his PPL at 67, told FLYER it took 182.5 hours of flying, 15 instructors and 413 landings over more than three years, interrupted by lockdowns,
+      and that he failed his first skill test before passing on 27 October 2022. He had expected his physics degree and sailing to make it quick; it turned out to be one of the hardest things he had done.
+    - 'Medicals: in the US, BasicMed lets many private pilots fly without a regular FAA medical, but AOPA says that if you have never held a medical certificate you will need to be issued one, once. After
+      that, BasicMed means a physical exam with a state-licensed physician every 48 months and an online course every 24 months.'
   faq:
   - q: Does a trial flying lesson count towards a pilot's licence?
-    a: Often. Derby Aero Club and West London Aero Club say their trial lessons count towards licence training, and Nebraska Flight Center says the time counts towards a private pilot certificate. Ask the school to sign your logbook.
-  - q: How many hours do you need for a private pilot licence?
-    a: The minimum is 40 hours for a UK PPL(A), or 35 at an approved training organisation, and 32 hours of flight time for the UK NPPL(A). The FAA minimum for a US private pilot certificate on single-engine aeroplanes is 40 hours.
-  - q: Do I need a medical for a trial flying lesson?
-    a: No. The CAA says a trial flight and some initial lessons are fine. For a PPL you need a Class 2 medical certificate before your first solo; NPPL students can train on a Pilot Medical Declaration. The FAA says student pilots need at least a third-class medical certificate before the first solo flight.
-  - q: How much does a trial flying lesson cost?
-    a: At the two UK clubs above, £112 to £147 for 30 minutes and £220 to £240 for an hour. The two US schools charge from $235 for a discovery flight.
+    a: Usually, if an instructor flies with you and signs your logbook. Derby Aero Club, West London Aero Club and Nebraska Flight Center all say theirs count. A UK "introductory flight" with a non-instructor
+      pilot does not, the CAA says.
+  - q: How much is a trial flying lesson?
+    a: At the clubs above, from £112 at Derby and £147 for 30 minutes or £240 for an hour at West London, plus a fuel supplement there. Nebraska Flight Center's discovery flight is $235.
+  - q: How many hours does it take to get a pilot's licence?
+    a: The minimums are 32 hours for the UK NPPL(A), 40 hours of instruction for the UK PPL(A) (35 at an organisation approved for the reduction), 20 hours for a US sport pilot and 40 for a US private pilot.
+      Most people take longer; one US school puts the national average at 70 hours.
+  - q: Do I need a medical to take a flying lesson?
+    a: Not for a trial lesson. In the US you need at least a third-class medical before your first solo, unless you train as a sport pilot, who can use a driver's license. In the UK a PPL needs a Class
+      2 medical, while NPPL students can train on a Pilot Medical Declaration.
+  - q: Can I learn to fly at 60 or older?
+    a: The official licence pages above give minimum ages, not maximum ones; the medical is the thing to check first. Tim Clarke gained his UK PPL at 67.
+  - q: What is the difference between a sport pilot and a private pilot?
+    a: In the US a sport pilot certificate needs at least 20 hours and lets you fly light-sport category aircraft with a driver's license in place of a medical. A private pilot certificate needs at least
+      40 hours and a medical (or BasicMed once you have held one).
   sources:
-  - label: Civil Aviation Authority, Light Aircraft Pilot Licence for aeroplanes
-    url: https://caa.co.uk/general-aviation/pilot-licences/aeroplanes/light-aircraft-pilot-licence-for-aeroplanes
-    checked: '2026-11-13'
+  - label: Civil Aviation Authority, Introductory flights
+    url: https://www.caa.co.uk/general-aviation/pilot-training-organisations/introductory-flights/
+    checked: '2026-12-14'
   - label: Civil Aviation Authority, National Private Pilot Licence (NPPL)
     url: https://www.caa.co.uk/general-aviation/pilot-licences/uk-national-licences/national-private-pilot-licence-nppl/
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: 'Civil Aviation Authority, CAP 3181: The National Private Pilot''s Licence, requirements and guidance'
     url: https://www.caa.co.uk/publication/download/26206
-    checked: '2026-11-13'
-  - label: Civil Aviation Authority, Licensing and training simplification
-    url: https://www.caa.co.uk/general-aviation/pilot-licences/licensing-training-simplification
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: Civil Aviation Authority, Private Pilot Licence for aeroplanes
     url: https://www.caa.co.uk/General-aviation/Pilot-licences/Aeroplanes/Private-Pilot-Licence-for-aeroplanes
-    checked: '2026-11-13'
-  - label: Civil Aviation Authority, Medical requirements for pilots
-    url: https://www.caa.co.uk/general-aviation/pilot-licences/medical/medical-requirements-for-pilots/
-    checked: '2026-11-13'
-  - label: FAA, Student pilot's certificate requirements
-    url: https://www.faa.gov/pilots/become/student_cert/
-    checked: '2026-11-13'
+    checked: '2026-12-14'
+  - label: FAA, Become a pilot, student pilot's certificate requirements
+    url: https://www.faa.gov/pilots/become/student_cert
+    checked: '2026-12-14'
   - label: FAA, When is a medical examination required?
     url: https://www.faa.gov/faq/when-medical-examination-required
-    checked: '2026-11-13'
-  - label: 14 CFR 61.109, Aeronautical experience (eCFR)
-    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.109
-    checked: '2026-11-13'
+    checked: '2026-12-14'
+  - label: FAA, BasicMed
+    url: https://www.faa.gov/go/BasicMed/
+    checked: '2026-12-14'
+  - label: AOPA, BasicMed overview FAQs
+    url: https://www.aopa.org/advocacy/pilots/medical/basicmed/basicmed-overview-faqs
+    checked: '2026-12-14'
+  - label: 14 CFR 61.313, Aeronautical experience for a sport pilot certificate (eCFR)
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-J/section-61.313
+    checked: '2026-12-14'
+  - label: AOPA Pilot, Answers for pilots, Sport pilot defined (July 2026)
+    url: https://aopa.org/news-and-media/all-news/2026/july/pilot/answers-for-pilots-sport-pilot-defined
+    checked: '2026-12-14'
   - label: Derby Aero Club, Trial lessons
     url: https://www.derbyaeroclub.com/trial-lessons
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: West London Aero Club, Piper Warrior trial lesson
     url: https://www.wlac.co.uk/product/piper-warrior-trial-lesson/
-    checked: '2026-11-13'
-  - label: Scottsdale Executive Flight Training, Discovery flights
-    url: https://www.scottsdaleflighttraining.com/?p=1462
-    checked: '2026-11-13'
+    checked: '2026-12-14'
   - label: Nebraska Flight Center, Discovery flights
     url: https://nebflight.com/flight-training/discovery-flights/
-    checked: '2026-11-13'
+    checked: '2026-12-14'
+  - label: Nebraska Flight Center, Private pilot
+    url: https://nebflight.com/?p=154
+    checked: '2026-12-14'
+  - label: 'FLYER, Learn to Fly 2026: PPL at 67, "One of the hardest things I have ever done" (April 2026)'
+    url: https://flyer.co.uk/feature/ppl-at-67-one-of-the-hardest-things-i-have-ever-done
+    checked: '2026-12-14'
+  inspire:
+  - kind: read
+    person: Tim Clarke
+    line: Earned his private pilot's licence at Andrewsfield and Earls Colne after 182.5 hours of flying, 15 instructors and a failed first skill test, passing in October 2022.
+    title: 'Learn to Fly 2026: PPL at 67: ''One of the hardest things I have ever done'''
+    outlet: FLYER
+    url: https://flyer.co.uk/feature/ppl-at-67-one-of-the-hardest-things-i-have-ever-done
+    checked: '2026-12-14'
   kit:
   - name: Pilot logbook
     why: to record your trial lesson and every flight after it
@@ -203233,3 +203673,1224 @@
   - learn-french
   - interrail-pass-trip
   - learn-a-language-to-b1
+- id: learn-timber-framing
+  title: Learn timber framing
+  category: think
+  kind: skill
+  effort: demanding
+  cost: high
+  time: days
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Timber framing joins big beams with hand-cut joints such as the mortise and tenon, pinned with wooden pegs you shape yourself, and a beginners' course usually ends with the class raising the frame
+    it has cut. Week-long courses in England and the US take complete beginners, and some include or lend the tools.
+  start:
+  - Pick a beginners' course that ends with a frame raising, such as the Weald & Downland Living Museum's oak framing workshops in England or a week at the Port Townsend School of Woodworking, North House
+    Folk School or the Heartwood School in the US.
+  - Check what the fee covers; the Weald & Downland course includes tuition, tools and materials but not lunch.
+  - Get steel-toe safety boots and warm work clothes before you go; the Weald & Downland course requires the boots and works in an unheated workshop.
+  links:
+  - label: 'Weald & Downland Living Museum: Oak Timber Framing, Wall Framing workshop (England)'
+    url: https://www.wealddown.co.uk/events/oak-timber-framing-wall-framing-2/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Carpenters'' Fellowship: courses at Frame (England)'
+    url: https://carpentersfellowship.co.uk/frame-courses/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Heartwood School (Timber Framers Guild): course list and prices'
+    url: https://www.tfguild.org/heartwood-school/courses
+    region: us
+    checked: '2026-12-14'
+  - label: 'Port Townsend School of Woodworking: Intro to Timber Framing (Washington)'
+    url: https://www.ptwoodschool.org/course-map/intro-to-timber-framing
+    region: us
+    checked: '2026-12-14'
+  - label: 'North House Folk School: Basic Timber Framing (Grand Marais, Minnesota)'
+    url: https://northhouse.org/courses/basic-timber-framing
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Timber framing courses for beginners: UK and US'
+  description: What a beginners' timber framing course teaches, from square rule layout to raising the frame, what UK and US courses cost, and what to bring.
+  detail:
+  - h: What it's really like
+    p:
+    - Most beginners' courses follow the same arc. At the Heartwood School you lay out timbers by the square rule, a method developed in the early 1800s, learn to use and sharpen hand tools, shape pegs
+      on a shaving horse with a drawknife, and learn to lay out and cut mortise and tenon joints, braces and step-lap rafter seats. The class ends with a hand raising of the frame. North House Folk School's
+      five-day course also covers foundations, enclosing the frame, and wiring and plumbing, and finishes with the group raising a full-sized frame.
+    - It is physical work in real conditions. The Weald & Downland Living Museum's five-day wall framing workshop, taught by its carpenter in residence, Joe Thompson, works mostly in the unheated Gridshell
+      workshop, takes no more than eight people and requires steel-toe boots. You learn to work green oak, scribe with a plumb bob, and set out with a chalk line and spirit level; both hand and power tools
+      are demonstrated. It is one of three workshops that together cover the joints for a simple one-bay timber-framed building.
+    - If you want to go further, the Timber Framers Guild, which bought the Heartwood School in 2019, lists more than two dozen courses from two days to three weeks, including scribe joinery, roof geometry
+      and a course only for women and gender non-conforming people, with partial scholarships available. In the UK, the Carpenters' Fellowship, whose stated aim is "advancing the practice and study of timber
+      frame carpentry", runs summer courses for its members.
+  - h: Where beginners can learn
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Weald & Downland Living Museum, England
+        - 'Oak Timber Framing: Wall Framing, five days, up to 8 people; tools, materials and hot drinks included, lunch not'
+        - £650
+      - - Carpenters' Fellowship, Earth Trust, Oxfordshire
+        - Week-long summer courses at Frame, including a women-only cruck-framed shelter course for beginners and experienced carpenters; members only, camping on site (July 2026, now finished)
+        - Not shown on the course page
+      - - Port Townsend School of Woodworking, Washington
+        - Timber Framing, six days; New England square rule, hand-cut joints and a team build ending with the raising of a small building
+        - $1,410 including materials
+      - - Heartwood School (Timber Framers Guild)
+        - 'Timber framing core course: square rule layout, hand tools, pegs and joints, ending with a hand raising'
+        - $1,280 to $1,500, depending on length
+      - - North House Folk School, Grand Marais, Minnesota
+        - Basic Timber Framing, five days, 9am to 5pm, ending with the raising of a full-sized frame
+        - Not shown on the course page
+    after: All Carpenters' Fellowship course participants must be registered members, for insurance. North House requires closed-toed footwear and provides safety glasses and hearing protection; its list
+      of optional tools includes a 1 1/2 inch chisel, a mallet and a framing square.
+  faq:
+  - q: Do I need woodworking experience to do a timber framing course?
+    a: Not for a beginners' course. The Weald & Downland workshop is described as suitable for complete beginners through experienced carpenters, and Port Townsend's Intro to Timber Framing is intended
+      for beginners.
+  - q: How much does a timber framing course cost?
+    a: As last listed, the Weald & Downland Living Museum's five-day workshop was £650, Port Townsend's six-day course $1,410 including materials, and the Heartwood School's core course $1,280 to $1,500.
+  - q: Do I need my own tools for a timber framing course?
+    a: Not always. The Weald & Downland fee includes tools, and the Carpenters' Fellowship provides all tools for its shelter course but invites you to bring your own.
+  - q: What is the square rule in timber framing?
+    a: A traditional way of laying out timbers, developed in the early 1800s, according to the Heartwood School. Port Townsend's course teaches the New England square rule method.
+  sources:
+  - label: 'Weald & Downland Living Museum, Oak Timber Framing: Wall Framing'
+    url: https://www.wealddown.co.uk/events/oak-timber-framing-wall-framing-2/
+    checked: '2026-12-14'
+  - label: Carpenters' Fellowship, Courses at Frame
+    url: https://carpentersfellowship.co.uk/frame-courses/
+    checked: '2026-12-14'
+  - label: Carpenters' Fellowship, CF02 Cruck framed shelter course description
+    url: https://carpentersfellowship.co.uk/wp-content/uploads/2026/04/CF-02-Description-Shelter.pdf
+    checked: '2026-12-14'
+  - label: Timber Framers Guild, Heartwood School
+    url: https://tfguild.org/schools/heartwood-school
+    checked: '2026-12-14'
+  - label: Timber Framers Guild, Heartwood School courses
+    url: https://www.tfguild.org/heartwood-school/courses
+    checked: '2026-12-14'
+  - label: 'Timber Framers Guild, Heartwood School: Timber Framing'
+    url: https://www.tfguild.org/events/heartwood-school-timber-framing
+    checked: '2026-12-14'
+  - label: Port Townsend School of Woodworking, Intro to Timber Framing
+    url: https://www.ptwoodschool.org/course-map/intro-to-timber-framing
+    checked: '2026-12-14'
+  - label: Active.com, Timber Framing 2027 (Port Townsend School of Woodworking)
+    url: https://www.active.com/port-townsend-wa/other-technology/classes/timber-framing-2027
+    checked: '2026-12-14'
+  - label: North House Folk School, Basic Timber Framing
+    url: https://northhouse.org/courses/basic-timber-framing
+    checked: '2026-12-14'
+  kit:
+  - name: Steel-toe safety boots
+    why: required on some courses, for working around heavy oak
+    url: https://www.amazon.co.uk/s?k=steel+toe+safety+boots
+  - name: Framing square
+    why: for laying out joints on the timbers
+    url: https://www.amazon.co.uk/s?k=framing+square+steel
+  - name: Wooden mallet
+    why: for driving chisels when cutting mortises
+    url: https://www.amazon.co.uk/s?k=carpenters+wooden+mallet
+  related:
+  - learn-japanese-joinery
+  - try-green-woodworking
+  - learn-windsor-chair-making
+  - learn-a-heritage-craft
+- id: take-a-winter-skills-course
+  title: Take a winter skills course
+  category: move
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: days
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  season: Winter, roughly December to April
+  safety: Glenmore Lodge advises reading the mountain weather and avalanche forecasts all through the winter, not looking at them for the first time just before you head out.
+  why: Snow and ice turn a familiar hill into a different place, and a short course teaches the moves that make it possible, from kicking steps and walking with an ice axe to stopping a slide and climbing
+    in crampons. Beginners' courses in Scotland and Wales lend you the kit and ask only for some summer hillwalking.
+  start:
+  - Get some summer hillwalking behind you; Glenmore Lodge calls it desirable and Plas y Brenin expects it, though neither asks for winter experience.
+  - Book a beginners' course, such as Glenmore Lodge's two-day Intro to Winter Skills in the Cairngorms, Plas y Brenin's Welsh Winter Skills, or Northeast Mountaineering's One Day Mountain Skills Course
+    in the White Mountains.
+  - Start reading the mountain weather and avalanche forecasts now and keep at it through the season, as Glenmore Lodge advises.
+  links:
+  - label: 'Glenmore Lodge: Intro to Winter Skills, 2 days (Cairngorms)'
+    url: https://www.glenmorelodge.org.uk/winter-mountain/winter-mountain-skills/intro-to-winter-skills/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Plas y Brenin: Welsh Winter Skills, 2 days'
+    url: https://pyb.co.uk/course/welsh-winter-skills/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Plas y Brenin: Scottish Winter Skills (Glen Coe)'
+    url: https://booking.pyb.co.uk/courses/scottish-winter-skills/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Northeast Mountaineering: One Day Mountain Skills Course (New England)'
+    url: https://nemountaineering.com/courses/one-day-mountaineering-course
+    region: us
+    checked: '2026-12-14'
+  - label: 'American Alpine Institute: Winter Mountaineering Course (California and Colorado)'
+    url: https://www.alpineinstitute.com/programs/winter-mountaineering-course/
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Winter skills course: ice axe and crampon training'
+  description: What a winter skills course teaches, from ice axe self-arrest to crampons and avalanche awareness, what UK and US courses cost and the experience needed.
+  detail:
+  - h: What it's really like
+    p:
+    - Glenmore Lodge's two-day introduction, at one instructor to six people, covers kicking steps, walking with the ice axe, self-belay, cutting steps and self-arrest, then crampons going up and coming
+      down. It adds emergency procedures, avalanche awareness and safe route choice, core winter navigation, and planning a day from the weather and avalanche forecasts, with evening talks that may cover
+      navigation and avalanches.
+    - It is hard going and it runs in whatever the weather does. Glenmore Lodge calls winter walking arduous, recommends being fit enough for two days in a row on the hill, and runs the course regardless
+      of conditions. Plas y Brenin says its Welsh course still runs if there is no snow. Both lend or hire out the axes, crampons and other kit, so you do not need to buy anything first.
+    - US courses come in shorter and longer forms. Northeast Mountaineering's one-day course, run from December to April, teaches crampon technique, self-arrest from several falling positions and basic
+      rappelling, and needs no previous experience; avalanche training is a separate AIARE Avalanche 1 course. The American Alpine Institute, AMGA-accredited since 1986, runs a five-day Winter Mountaineering
+      Course in the Eastern Sierra that expects previous backpacking and camping on snow.
+  - h: Where beginners can learn
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Glenmore Lodge, Cairngorms, Scotland
+        - Intro to Winter Skills, 2 days, 1:6; kit loan, packed lunch and transport during the course included
+        - £230 without accommodation
+      - - Plas y Brenin, Wales
+        - Welsh Winter Skills, 2 days, 1:6; kit hire on site at no extra cost
+        - Prices on the booking site only
+      - - Plas y Brenin, Glen Coe, Scotland
+        - Scottish Winter Skills, 5 days, 1:6, residential with food and accommodation included
+        - £910 residential
+      - - Northeast Mountaineering, White Mountain National Forest
+        - One Day Mountain Skills Course, 9am to 4pm, December to April; gear rental through its affiliate mtnGEAR
+        - $325 for one person, down to $225 each for four
+      - - American Alpine Institute, Eastern Sierra, California
+        - Winter Mountaineering Course, 5 days, including a Mountaineers Route ascent of Mt. Whitney; for backpackers with some snow camping
+        - $1,950
+    after: In Scotland, the Scottish Avalanche Information Service forecasts for six mountain areas, and Glenmore Lodge publishes a guide to reading the forecast.
+  faq:
+  - q: Do I need experience to do a winter skills course?
+    a: Summer hillwalking, but not winter walking. Glenmore Lodge calls summer experience desirable and Plas y Brenin says you should have some; Northeast Mountaineering's one-day course needs no prior
+      experience.
+  - q: Do I need to buy an ice axe and crampons for a winter skills course?
+    a: No. Glenmore Lodge lends kit from its stores, Plas y Brenin hires it on site at no extra cost, subject to availability, and Northeast Mountaineering rents most of what you need through its affiliate,
+      mtnGEAR.
+  - q: What happens on a winter skills course if there is no snow?
+    a: It still runs. Plas y Brenin says its Welsh Winter Skills course goes ahead without snow, and Glenmore Lodge runs its introduction regardless of weather.
+  - q: What do you learn on a winter skills course?
+    a: Glenmore Lodge's two-day course covers moving on snow with an ice axe, self-arrest, crampon use, emergency procedures, avalanche awareness, winter navigation and planning with weather and avalanche
+      forecasts.
+  sources:
+  - label: Glenmore Lodge, Intro to Winter Skills (2 days)
+    url: https://www.glenmorelodge.org.uk/winter-mountain/winter-mountain-skills/intro-to-winter-skills/
+    checked: '2026-12-14'
+  - label: Glenmore Lodge, Reading the Scottish Avalanche Forecast
+    url: https://www.glenmorelodge.org.uk/how-to-read-a-uk-avalanche-forecast/
+    checked: '2026-12-14'
+  - label: Plas y Brenin, Welsh Winter Skills
+    url: https://pyb.co.uk/course/welsh-winter-skills/
+    checked: '2026-12-14'
+  - label: Plas y Brenin booking, Scottish Winter Skills
+    url: https://booking.pyb.co.uk/courses/scottish-winter-skills/
+    checked: '2026-12-14'
+  - label: Northeast Mountaineering, One Day Mountain Skills Course
+    url: https://nemountaineering.com/courses/one-day-mountaineering-course
+    checked: '2026-12-14'
+  - label: American Alpine Institute, Winter Mountaineering Course
+    url: https://www.alpineinstitute.com/programs/winter-mountaineering-course/
+    checked: '2026-12-14'
+  kit:
+  - name: Waterproof winter gloves
+    why: for holding an ice axe and handling snow all day
+    url: https://www.amazon.co.uk/s?k=waterproof+mountaineering+gloves
+  - name: Walking gaiters
+    why: to keep snow out of the tops of your boots
+    url: https://www.amazon.co.uk/s?k=walking+gaiters+waterproof
+  - name: Head torch
+    why: for walking off the hill if the light goes
+    url: https://www.amazon.co.uk/s?k=head+torch+walking
+  related:
+  - climb-ben-nevis
+  - try-ice-climbing
+  - learn-to-scramble
+  - learn-map-and-compass
+- id: learn-urdu
+  title: Learn Urdu
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Urdu is the language of Ghalib's ghazals and of many Bollywood song lyrics, written right to left in a script whose words cascade down the line. Beginners' courses run in 10-week blocks online and
+    in London, and a free University of North Carolina course covers the alphabet and 24 lessons.
+  start:
+  - Work through the free alphabet module on UNC's Darvazah site to learn the letters and hear the words in each lesson's glossary.
+  - 'Book a 10-week beginners'' block: SOAS Language Centre online in the UK, or sign up for news of the next American Institute of Pakistan Studies online course in the US.'
+  - If you already speak some Hindi, tell the course organizer before you enroll; the University of Arizona, for one, may steer Hindi speakers to a different Urdu class.
+  links:
+  - label: 'SOAS Language Centre: Urdu Beginners course (online)'
+    url: https://www.soas.ac.uk/study/find-course/urdu-beginners-course
+    region: uk
+    checked: '2026-12-14'
+  - label: 'King''s College London Modern Language Centre: course search (Urdu is in the language list)'
+    url: https://www.kcl.ac.uk/modern-language-centre/search
+    region: uk
+    checked: '2026-12-14'
+  - label: 'American Institute of Pakistan Studies: online Urdu Language and Culture course'
+    url: https://pakistanstudies.org/?p=2256
+    region: us
+    checked: '2026-12-14'
+  - label: 'University of Arizona Critical Languages Program: Hindi and Urdu'
+    url: https://clp.arizona.edu/languages/hindi-and-urdu
+    region: us
+    checked: '2026-12-14'
+  - label: 'University of North Carolina: Darvazah, a free online Urdu course'
+    url: https://tajurdu.unc.edu/
+    region: any
+    checked: '2026-12-14'
+  seo_title: 'Learn Urdu: beginners'' classes online, UK and US'
+  description: Where to learn Urdu as a beginner in the UK and US, what the Nastaliq script is like, what courses cost, and a free university course to start with.
+  detail:
+  - h: What it's really like
+    p:
+    - Urdu is written right to left, like Arabic and Persian, in an alphabet derived from both. The most common style is Nastaliq, in which, as UNC's Darvazah course puts it, each word tends to cascade
+      down from the upper right to the lower left. Expect the first weeks to go on the alphabet; SOAS lists using the Urdu alphabet among the aims of its first beginners' level.
+    - If you know some spoken Hindi, you are not starting from zero. Darvazah says Urdu and Hindi are essentially the same language in their colloquial spoken forms, while the University of Arizona notes
+      that Hindi is written in Devanagari and Urdu in the Perso-Arabic script.
+    - Courses come in short, stackable blocks. Each SOAS sub-level is 20 hours over a 10-week term, 15 of them live online lessons with a teacher and at least five of guided independent study, and Beginners
+      3 leads on to Elementary. There is plenty to read at the end of it; UCL's Urdu pages name Ghalib and Mir Taqi Mir among the classical poets and call the ghazal probably the best-known form.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - SOAS Language Centre, London (online)
+        - Urdu Beginners 1, 2 and 3; 10 weeks each, 15 hours of live online lessons plus at least 5 hours of guided study
+        - £299 per level
+      - - King's College London Modern Language Centre
+        - 10-week parts of 15 hours; Urdu is in the centre's language list
+        - £305 per part
+      - - American Institute of Pakistan Studies (online)
+        - 10-week asynchronous beginners' course, about 2 hours a week; spring 2026 course, now finished
+        - $259
+      - - University of North Carolina at Chapel Hill, Darvazah (online)
+        - Self-study; 24 lessons with videos, glossaries with audio and an alphabet module
+        - Free
+    after: SOAS runs courses subject to enough people enrolling each term, and has no concession rate for people on benefits.
+  faq:
+  - q: Is Urdu the same as Hindi?
+    a: In everyday speech they are very close; UNC's Darvazah course says they are essentially the same language in their colloquial spoken forms. They are written differently, Hindi in Devanagari and Urdu
+      in a Perso-Arabic script.
+  - q: Is the Urdu script hard to learn?
+    a: It takes some weeks. Urdu is written right to left in an alphabet derived from Arabic and Persian, usually in the Nastaliq style, where each word slopes down from upper right to lower left.
+  - q: Can I learn Urdu online?
+    a: Yes. SOAS Language Centre teaches Urdu Beginners online in 10-week levels at £299 each, the American Institute of Pakistan Studies runs a 10-week online course ($259 for spring 2026), and UNC's Darvazah
+      course is free.
+  - q: How long does an Urdu beginners' course take?
+    a: At SOAS, each of the three beginners' levels takes one 10-week term of 20 hours, and Beginners 3 leads on to Elementary.
+  sources:
+  - label: SOAS, Urdu Beginners Course
+    url: https://www.soas.ac.uk/study/find-course/urdu-beginners-course
+    checked: '2026-12-14'
+  - label: SOAS, Language Centre course fees
+    url: https://www.soas.ac.uk/language-centre-course-fees
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre fees
+    url: https://www.kcl.ac.uk/modern-language-centre/languages/our-fees
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre course search
+    url: https://www.kcl.ac.uk/modern-language-centre/search
+    checked: '2026-12-14'
+  - label: American Institute of Pakistan Studies, Online Urdu Language and Culture Course
+    url: https://pakistanstudies.org/?p=2256
+    checked: '2026-12-14'
+  - label: 'University of Wisconsin-Madison WISLI, Online course: Introduction to Urdu Language & Culture'
+    url: https://wisli.wisc.edu/event/online-course-introduction-to-urdu-language-culture/
+    checked: '2026-12-14'
+  - label: 'University of North Carolina, Darvazah: A Door Into Urdu'
+    url: https://tajurdu.unc.edu/
+    checked: '2026-12-14'
+  - label: 'University of North Carolina, The Urdu Alphabet: Introduction'
+    url: https://urdualphabet.unc.edu/introduction/
+    checked: '2026-12-14'
+  - label: University of Arizona Critical Languages Program, Hindi and Urdu
+    url: https://clp.arizona.edu/languages/hindi-and-urdu
+    checked: '2026-12-14'
+  - label: UCL, Urdu pages
+    url: https://www.ucl.ac.uk/atlas/urdu/more.html
+    checked: '2026-12-14'
+  - label: Dawn, Baba-i-Urdu of England mourned
+    url: https://www.dawn.com/news/321417/baba-i-urdu-of-england-mourned
+    checked: '2026-12-14'
+  inspire:
+  - kind: read
+    person: Ralph Russell, from Britain
+    line: Learned Urdu while serving with the British army in India in the Second World War, so he could talk with Indian soldiers, then studied it after the war and joined London University, where he stayed
+      from 1949 to 1981.
+    title: Baba-i-Urdu of England mourned
+    outlet: Dawn
+    url: https://www.dawn.com/news/321417/baba-i-urdu-of-england-mourned
+    checked: '2026-12-14'
+  kit:
+  - name: Urdu alphabet writing workbook
+    why: practicing the letters and how they join, by hand
+    url: https://www.amazon.co.uk/s?k=urdu+alphabet+writing+workbook
+  - name: Urdu-English dictionary
+    why: looking up words in class reading and song lyrics
+    url: https://www.amazon.co.uk/s?k=urdu+english+dictionary
+  related:
+  - learn-hindi
+  - learn-persian
+  - learn-arabic
+  - learn-calligraphy
+- id: learn-punjabi
+  title: Learn Punjabi
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Punjabi is spoken by over 100 million people in India and Pakistan and in large communities in Britain and North America, and it is written in two different scripts. A 10-week evening class in London
+    starts you on the Gurmukhi script, and in California UC Davis lets community members join its Punjabi classes.
+  start:
+  - Learn the Gurmukhi letters and vowel signs on Punjabi University, Patiala's Online Punjabi Teaching pages, which have a play button next to each sound.
+  - 'Join a beginners'' evening class: Imperial College London''s 10-week Punjabi 1, or check King''s College London''s Modern Language Centre, which lists Panjabi.'
+  - In California, ask UC Davis about taking Elementary Punjabi through its Open Campus program, which admits community members with the instructor's approval when there is space.
+  links:
+  - label: 'Imperial College London evening classes: Punjabi 1 (Beginners)'
+    url: https://www.imperial.ac.uk/evening-classes/winter-courses-list/punjabi/punjabi-1-beginners/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'King''s College London Modern Language Centre: course search (Panjabi is in the language list)'
+    url: https://www.kcl.ac.uk/modern-language-centre/search
+    region: uk
+    checked: '2026-12-14'
+  - label: 'UC Davis: Punjabi classes, open to community members through Open Campus'
+    url: https://mesa.ucdavis.edu/punjabi
+    region: us
+    checked: '2026-12-14'
+  - label: 'Punjabi University, Patiala: Online Punjabi Teaching (Gurmukhi script and sounds)'
+    url: https://learnpunjabi.org/intro1.asp
+    region: any
+    checked: '2026-12-14'
+  seo_title: 'Learn Punjabi: beginners'' classes in the UK and US'
+  description: Where to learn Punjabi as a beginner in the UK and US, how the Gurmukhi and Shahmukhi scripts differ, what classes cost and where to practice the alphabet.
+  detail:
+  - h: What it's really like
+    p:
+    - Punjabi has two scripts. The University of Pennsylvania's language center says it is written in Gurmukhi in India and in a Persian-based script known as Shahmukhi in Pakistan; EBSCO's reference entry
+      adds that Gurmukhi is the sacred script of the Sikhs and that some Hindus write Punjabi in Devanagari. Beginners' classes in the UK and US generally teach Gurmukhi; Columbia's elementary course begins
+      with it, and Imperial College London's introduces it so you can read basic words and phrases.
+    - Imperial's Punjabi 1 is aimed at people with no or very little Punjabi and concentrates on speaking for everyday situations such as greetings, introductions, directions, shopping and ordering food,
+      with pair and group practice and some culture, traditions and music. There are no exams, and classes are not recorded.
+    - In the US, university classes are the main route. UC Davis teaches Elementary Punjabi in person and lets community members enroll through its Open Campus program, paying by the unit. Its Punjabi program
+      notes there are over 130 million Punjabi speakers worldwide and that Punjabi is the third most common language spoken in California's Central Valley.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Imperial College London
+        - 'Punjabi 1 (Beginners): 10 weekly evening classes, 6pm to 8pm, in a classroom; autumn 2026 term, now finished'
+        - £290 standard, £280 early bird
+      - - King's College London Modern Language Centre
+        - 10-week parts of 15 hours; Panjabi is in the centre's language list
+        - £305 per part
+      - - UC Davis Open Campus, California
+        - 'Elementary Punjabi (PUN 001): in person, 5 units, 5 hours of lecture and discussion listed'
+        - $300 per unit
+      - - Punjabi University, Patiala (online)
+        - Self-study pages on the Gurmukhi script, vowel signs and tones, with audio for each sound
+        - No fee shown
+    after: UC Davis Open Campus places depend on the instructor's approval and on space in the class.
+  faq:
+  - q: What script is Punjabi written in?
+    a: Two. Punjabi is written in Gurmukhi in India and in a Persian-based script called Shahmukhi in Pakistan. Most beginners' classes in the UK and US teach Gurmukhi.
+  - q: Where can I take Punjabi classes in London?
+    a: Imperial College London runs a 10-week evening Punjabi 1 class for beginners (£290 standard for autumn 2026), and King's College London's Modern Language Centre lists Panjabi among its languages.
+  - q: Can I take a university Punjabi class in the US without being a student?
+    a: At UC Davis, yes. Community members can enroll through Open Campus at $300 per unit, with the instructor's approval and when there is space.
+  - q: How many people speak Punjabi?
+    a: Figures vary. The University of Pennsylvania's language center says over 105 million, while Columbia and UC Davis say more than 130 million worldwide.
+  sources:
+  - label: Imperial College London, Punjabi 1 (Beginners)
+    url: https://www.imperial.ac.uk/evening-classes/winter-courses-list/punjabi/punjabi-1-beginners/
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre fees
+    url: https://www.kcl.ac.uk/modern-language-centre/languages/our-fees
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre course search
+    url: https://www.kcl.ac.uk/modern-language-centre/search
+    checked: '2026-12-14'
+  - label: UC Davis Middle East/South Asia Studies, Punjabi
+    url: https://mesa.ucdavis.edu/punjabi
+    checked: '2026-12-14'
+  - label: UC Davis Continuing and Professional Education, Open Campus General Information
+    url: https://cpe.ucdavis.edu/open-campus/general-information
+    checked: '2026-12-14'
+  - label: UC Davis General Catalog, Punjabi (PUN)
+    url: https://catalog.ucdavis.edu/courses-subject-code/pun/
+    checked: '2026-12-14'
+  - label: University of Pennsylvania Penn Language Center, Punjabi
+    url: https://plc.sas.upenn.edu/languages/punjabi
+    checked: '2026-12-14'
+  - label: Columbia University Language Resource Center, Punjabi
+    url: https://www.lrc.columbia.edu/language/punjabi/
+    checked: '2026-12-14'
+  - label: EBSCO Research Starters, Punjabi Language
+    url: https://www.ebsco.com/research-starters/language-and-linguistics/punjabi-language
+    checked: '2026-12-14'
+  - label: Punjabi University, Patiala, Online Punjabi Teaching
+    url: https://learnpunjabi.org/intro1.asp
+    checked: '2026-12-14'
+  - label: Punjabi University, Patiala, ACTDPL home page
+    url: https://learnpunjabi.org/default.aspx
+    checked: '2026-12-14'
+  - label: SBS Voices, I treasure the time I spend learning my mother's native language
+    url: https://www.sbs.com.au/voices/article/i-treasure-the-time-i-spend-learning-my-mothers-native-language/xzlo6a0ae
+    checked: '2026-12-14'
+  inspire:
+  - kind: read
+    person: Hardeep Dhanoa, from Australia
+    line: Went back to Punjabi as an adult, reading stories from a children's book with her mother every other evening, with the aim of one day reading a whole novel in Punjabi.
+    title: I treasure the time I spend learning my mother’s native language
+    outlet: SBS Voices
+    url: https://www.sbs.com.au/voices/article/i-treasure-the-time-i-spend-learning-my-mothers-native-language/xzlo6a0ae
+    checked: '2026-12-14'
+  kit:
+  - name: Gurmukhi alphabet writing workbook
+    why: practicing the letters and vowel signs by hand
+    url: https://www.amazon.co.uk/s?k=gurmukhi+alphabet+workbook
+  - name: Punjabi-English dictionary
+    why: looking up words from class and from reading
+    url: https://www.amazon.co.uk/s?k=punjabi+english+dictionary
+  related:
+  - learn-hindi
+  - learn-the-dhol
+  - learn-the-tabla
+  - join-a-language-exchange
+- id: learn-catalan
+  title: Learn Catalan
+  category: think
+  kind: skill
+  effort: moderate
+  cost: free
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Catalan is a Romance language spoken in Catalonia, the Balearic Islands, Andorra and the corner of France around Perpignan. You can start free with Universitat Pompeu Fabra's 15-hour beginners' course
+    taught in English, then carry on to advanced level on the Catalan government's Parla.cat platform.
+  start:
+  - Sign up for the next session of Universitat Pompeu Fabra's free online Catalan for Beginners (A1.1) course; sessions are listed from January 2027.
+  - When you finish, register for Parla.cat's free self-managed Basic level, which leads on through Elementary, Intermediate and Advanced.
+  - For a class with a teacher, check King's College London's Modern Language Centre or City Lit's Catalan page and waiting list in London; in the US, Ohio State offers a self-paced Catalan on the Ground
+    course.
+  links:
+  - label: 'Universitat Pompeu Fabra: free Catalan for Beginners course, taught in English'
+    url: https://www.upf.edu/en/web/idiomesupf/catalanmooc
+    region: any
+    checked: '2026-12-14'
+  - label: 'Generalitat de Catalunya: Parla.cat online Catalan course'
+    url: https://tramits.gencat.cat/en/tramits/tramits-temes/Curs-de-catala-en-linia-Parla_cat
+    region: any
+    checked: '2026-12-14'
+  - label: 'City Lit: Catalan courses (London and online)'
+    url: https://citylit.ac.uk/courses/languages/european/catalan
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Ohio State University: ScarletWorld courses for the public, including Catalan on the Ground'
+    url: https://cllc.osu.edu/resources/scarletworld
+    region: us
+    checked: '2026-12-14'
+  - label: 'Institut Ramon Llull: universities around the world that teach Catalan'
+    url: https://www.llull.cat/english/aprendre_catala/mapa_llengua.cfm
+    region: any
+    checked: '2026-12-14'
+  seo_title: 'Learn Catalan: free online courses and classes'
+  description: How to learn Catalan from the UK or US, with free courses from a Barcelona university and the Catalan government, plus paid classes in London and Ohio.
+  detail:
+  - h: What it's really like
+    p:
+    - City Lit describes Catalan as a Romance language named after Catalunya, more closely related to French than to Spanish, with about 4 million native speakers in parts of Spain, France, Andorra and
+      Sardinia. It is also taught well beyond those places; the Institut Ramon Llull says 130 universities around the world teach Catalan.
+    - The easiest start is free. Universitat Pompeu Fabra's Catalan for Beginners course is taught in English, needs no previous Catalan and takes about 15 hours, which you can fit in as you like over three
+      weeks, with two extra weeks if you need them. Complete at least 70% and UPF emails you a certificate. Parla.cat, run by the Catalan government's language policy department, then takes you through
+      four levels from Basic (A2) to Advanced (C1), three courses each, free if you study on your own or paid if you want a tutor.
+    - Live classes are thinner on the ground. King's College London's Modern Language Centre lists Catalan among its languages, and City Lit keeps a waiting list when it has no Catalan course running. In
+      the US, Ohio State's Catalan on the Ground is a self-paced online course of about 25 hours.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Universitat Pompeu Fabra, Barcelona (online)
+        - Catalan for Beginners (A1.1), taught in English; about 15 hours over three weeks
+        - Free
+      - - Parla.cat, Generalitat de Catalunya (online)
+        - Four levels, A2 to C1, three courses each; self-managed or with a tutor
+        - Free self-managed; tutored fee set by the organization offering it
+      - - King's College London Modern Language Centre
+        - 10-week parts of 15 hours; Catalan is in the centre's language list
+        - £305 per part
+      - - Ohio State University, ScarletWorld (online)
+        - Catalan on the Ground, self-paced; about 25 hours, most courses have a 180-day time limit
+        - $250
+    after: UPF's 2026-27 sessions run 11 January to 12 February, 26 April to 28 May and 14 June to 16 July 2027; the minimum age is 16.
+  faq:
+  - q: Is Catalan closer to Spanish or French?
+    a: City Lit describes Catalan as a Romance language more closely related to French than to Spanish.
+  - q: Can I learn Catalan online for free?
+    a: Yes. Universitat Pompeu Fabra runs a free 15-hour beginners' course taught in English, and the Catalan government's Parla.cat platform is free to use on your own from Basic to Advanced level.
+  - q: Where is Catalan spoken?
+    a: In Catalonia, the Balearic Islands, Andorra and North Catalonia in France, around Perpignan. City Lit also lists Sardinia and puts native speakers at about 4 million.
+  - q: Are there Catalan classes in London?
+    a: King's College London's Modern Language Centre lists Catalan, in 10-week parts of 15 hours at £305 each, and City Lit has a Catalan page with a waiting list when no course is running.
+  sources:
+  - label: City Lit, Learn Catalan Online
+    url: https://citylit.ac.uk/courses/languages/european/catalan
+    checked: '2026-12-14'
+  - label: Universitat Pompeu Fabra, Catalan MOOC
+    url: https://www.upf.edu/en/web/idiomesupf/catalanmooc
+    checked: '2026-12-14'
+  - label: Generalitat de Catalunya, Curs de català en línia Parla.cat
+    url: https://tramits.gencat.cat/en/tramits/tramits-temes/Curs-de-catala-en-linia-Parla_cat
+    checked: '2026-12-14'
+  - label: Institut Ramon Llull, Map of Catalan at universities abroad
+    url: https://www.llull.cat/english/aprendre_catala/mapa_llengua.cfm
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre fees
+    url: https://www.kcl.ac.uk/modern-language-centre/languages/our-fees
+    checked: '2026-12-14'
+  - label: King's College London, Modern Language Centre course search
+    url: https://www.kcl.ac.uk/modern-language-centre/search
+    checked: '2026-12-14'
+  - label: Ohio State University Center for Languages, Literatures and Cultures, ScarletWorld
+    url: https://cllc.osu.edu/resources/scarletworld
+    checked: '2026-12-14'
+  - label: 'University of Liverpool, Postcard: A voyage through the Països Catalans'
+    url: https://news.liverpool.ac.uk/2026/03/09/postcard-a-voyage-through-the-paisos-catalans/
+    checked: '2026-12-14'
+  - label: Catalan News, Learning Catalan to make friends, discover culture, and speak to a dog
+    url: https://www.catalannews.com/society-science/item/learning-catalan-to-make-friends-discover-culture-and-speak-to-a-dog
+    checked: '2026-12-14'
+  inspire:
+  - kind: read
+    person: Alejandro Merayo, from Argentina
+    line: Took basic Catalan classes in Barcelona, gave up, then started again to connect with local people, his friends and his partner.
+    title: Learning Catalan to make friends, discover culture, and speak to a dog
+    outlet: Catalan News
+    url: https://www.catalannews.com/society-science/item/learning-catalan-to-make-friends-discover-culture-and-speak-to-a-dog
+    checked: '2026-12-14'
+  kit:
+  - name: Catalan-English dictionary
+    why: looking up words as you read and listen
+    url: https://www.amazon.co.uk/s?k=catalan+english+dictionary
+  - name: Catalan phrasebook
+    why: everyday phrases to try out on a visit
+    url: https://www.amazon.co.uk/s?k=catalan+phrasebook
+  related:
+  - learn-spanish
+  - learn-french
+  - learn-a-language-to-b1
+  - join-a-language-conversation-group
+- id: learn-croatian
+  title: Learn Croatian
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: University courses in the UK and US teach Croatian together with close neighbors such as Serbian (and, in the US, Bosnian and Montenegrin), so you learn to speak one standard while understanding
+    the others. A first-year course takes you from the alphabet and greetings to the past and future tenses and the case system.
+  start:
+  - Decide between a weekly evening class, such as UCL's online Serbian/Croatian course, or a live online university course such as UT Austin's.
+  - Try the first lessons of Columbia University's free Naš jezik materials to get a feel for the sounds and grammar.
+  - Book a beginners' course; UCL's beginners start in October, and UT Austin's first-year courses follow its semesters, starting in August or January.
+  links:
+  - label: 'UCL SSEES: online evening language courses, including Serbian/Croatian'
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses
+    region: uk
+    checked: '2026-12-14'
+  - label: 'UT Austin University Extension: online Bosnian, Croatian, Montenegrin and Serbian courses'
+    url: https://extension.utexas.edu/languages-slavic
+    region: us
+    checked: '2026-12-14'
+  - label: 'Indiana University Summer Language Workshop: Bosnian, Croatian and Serbian'
+    url: https://languageworkshop.indiana.edu/summer-language-workshop/overview/languages/bosniancroatianserbian/index.html
+    region: us
+    checked: '2026-12-14'
+  - label: 'Columbia University: Naš jezik, free elementary Bosnian, Croatian and Serbian'
+    url: https://bcs.lrc.columbia.edu/
+    region: any
+    checked: '2026-12-14'
+  seo_title: 'Croatian classes for adults: online and in the UK and US'
+  description: Where adults can learn Croatian in the UK and US, from UCL evening classes to UT Austin's live online course, what each costs, and a free course.
+  detail:
+  - h: What it's really like
+    p:
+    - Expect grammar early. UCL's first level covers the alphabet and pronunciation, greetings, numbers, family, food and directions, along with present, past and future tenses, cases and reflexive verbs.
+      Later levels move on to travel, health, history and film, then translating newspaper articles.
+    - Most courses are live and online, so you join at a set time each week. UCL's classes run 6:30 to 8:30pm, once a week over three ten-week terms, with usually 3 to 15 students. UT Austin's course is
+      fully online with live video, and it requires you to take part in real time.
+    - For a faster start, Indiana University's summer workshop is intensive, with 17 to 20 class hours a week plus daily independent study, and it is open to lifelong learners.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - UCL School of Slavonic and East European Studies, London (online)
+        - Serbian/Croatian, six levels; weekly two-hour evening class over three ten-week terms
+        - £310 a term, or £861 for three terms (external students, 2026/27)
+      - - UT Austin University Extension (online)
+        - 'BCM 506 First-Year Bosnian/Croatian/Montenegrin/Serbian I: live online, two classes a week (fall 2026 semester, now finished)'
+        - $1,100
+      - - Indiana University Summer Language Workshop (online)
+        - Eight-week intensive, about four hours of live class each weekday (summer 2026 session, now finished)
+        - $2,930 estimated ($2,580 in-state undergraduate tuition estimate plus $350 program fee)
+      - - Columbia University Language Resource Center
+        - 'Naš jezik: free digital textbook and website for beginners, aiming at A2'
+        - Free
+    after: UCL's textbooks cost extra, and its courses run only if enough people enroll. UT Austin's next course in the series, BCM 507, is listed for spring 2027 at $1,100.
+  faq:
+  - q: Is Croatian the same as Serbian?
+    a: They are taught together. UCL's course is called Serbian/Croatian and UT Austin's covers Bosnian, Croatian, Montenegrin and Serbian; Columbia's Naš jezik teaches you to speak and write one standard
+      while easily understanding the other two.
+  - q: Where can I learn Croatian in London?
+    a: UCL's School of Slavonic and East European Studies runs online evening Serbian/Croatian classes at six levels. International House London also runs face-to-face beginners' evening classes in Croatian/Serbian,
+      based on Croatian materials.
+  - q: Can I learn Croatian online for free?
+    a: Yes. Columbia University's Naš jezik is a free open textbook and website for beginners, and it says it can be used by independent learners as well as classes.
+  - q: Can anyone take UT Austin's online Croatian course?
+    a: UT Austin says its online Croatian courses are open to anyone, wherever they live and whether or not they are at a university. Everyone pays the same fee regardless of residency.
+  sources:
+  - label: UCL SSEES, Key course information (online evening language courses)
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses
+    checked: '2026-12-14'
+  - label: UCL SSEES, Serbian/Croatian Short Courses Levels
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/serbiancroatian-short-courses/serbiancroatian-short-courses-levels
+    checked: '2026-12-14'
+  - label: UCL SSEES, Fees (2026/27)
+    url: https://www.ucl.ac.uk/arts-humanities/ssees/study-us/welcome-ssees-online-evening-language-courses/information-faqs/fees-202627
+    checked: '2026-12-14'
+  - label: International House London, Beginners Croatian Face-to-Face Courses
+    url: https://www.ihlondon.com/foreign-languages/croatian-serbian-beginners
+    checked: '2026-12-14'
+  - label: UT Austin University Extension, Slavic languages
+    url: https://extension.utexas.edu/languages-slavic
+    checked: '2026-12-14'
+  - label: UT Austin University Extension, First-Year Bosnian/Croatian/Montenegrin/Serbian I
+    url: https://extension.utexas.edu/first-year-bosniancroatianserbian-i-6
+    checked: '2026-12-14'
+  - label: UT Austin, Study Croatian online at UT Austin
+    url: https://montenegrin.coerll.utexas.edu/?p=2541
+    checked: '2026-12-14'
+  - label: Indiana University Summer Language Workshop, Bosnian, Croatian, and Serbian
+    url: https://languageworkshop.indiana.edu/summer-language-workshop/overview/languages/bosniancroatianserbian/index.html
+    checked: '2026-12-14'
+  - label: Columbia University Language Resource Center, Naš jezik
+    url: https://lrc.columbia.edu/project/nas-jezik-digital-learning-resource-elementary-bosnian-croatian-and-serbian
+    checked: '2026-12-14'
+  - label: Columbia University, Naš jezik (bcs.lrc.columbia.edu)
+    url: https://bcs.lrc.columbia.edu/
+    checked: '2026-12-14'
+  kit:
+  - name: Colloquial Croatian
+    why: the beginners' course book UCL uses at its first two levels
+    url: https://www.amazon.co.uk/s?k=colloquial+croatian
+  - name: Croatian-English dictionary
+    why: for looking up words and noun genders as you read
+    url: https://www.amazon.co.uk/s?k=croatian+english+dictionary
+  related:
+  - learn-czech
+  - learn-polish
+  - join-a-language-exchange
+  - learn-a-language-to-b1
+- id: learn-tamil
+  title: Learn Tamil
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Tamil has its own script, and beginners' courses teach it alongside everyday conversation, using transliteration at first while you learn the alphabet. By the end of SOAS's three beginners' terms
+    you are reading Tamil poetry and writing in the script.
+  start:
+  - Try The Open University's free Beginners' Tamil taster on OpenLearn, about four hours on the script, sounds, greetings and numbers.
+  - Book SOAS's online Tamil Beginners 1 in London, or apply for the eight-week summer course at SASLI in the US.
+  - Practice the alphabet a little every day between classes; SOAS asks for at least five hours of self-study per term on top of lessons.
+  links:
+  - label: 'SOAS Language Centre: Tamil beginners course (online)'
+    url: https://soas.ac.uk/study/find-course/tamil-beginners-course
+    region: uk
+    checked: '2026-12-14'
+  - label: 'SOAS Language Centre: Tamil language courses'
+    url: https://www.soas.ac.uk/tamil-language-courses
+    region: uk
+    checked: '2026-12-14'
+  - label: South Asia Summer Language Institute (SASLI), University of Wisconsin-Madison
+    url: https://wisli.wisc.edu/sasli/
+    region: us
+    checked: '2026-12-14'
+  - label: 'OpenLearn (The Open University): Beginners'' Tamil taster course, free'
+    url: https://www.open.edu/openlearn/languages/beginners-tamil-taster-course/content-section-0?intro=1
+    region: any
+    checked: '2026-12-14'
+  seo_title: 'Tamil classes for adults: online, UK and US'
+  description: Where adults can learn Tamil, from SOAS's online beginners' classes to an intensive US summer course and a free taster from The Open University.
+  detail:
+  - h: What it's really like
+    p:
+    - SOAS teaches beginners in English and Tamil, and starts with transliteration while you learn the Tamil alphabet. Beginners 1 covers the alphabet, greetings, personal information and the present tense;
+      Beginners 2 adds numbers, time, directions and daily routines; Beginners 3 brings the past tense, shopping and restaurant situations, Tamil poetry and writing in the script.
+    - Each SOAS term is 15 hours of online lessons with a teacher over ten weeks, plus at least five hours of self-study, with classes normally limited to 16. Courses run only if enough people sign up.
+    - The US summer route is much more intense. SASLI teaches elementary and intermediate Tamil live on Zoom for four hours a day, Monday to Friday, over eight weeks, and counts it as two semesters of study.
+      It welcomes adult and heritage learners as well as students.
+  - h: Ways in
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - SOAS Language Centre, London (online)
+        - 'Tamil Beginners 2: 90 minutes a week on Wednesday evenings for 10 weeks (October to December 2026 term, now finished)'
+        - £299
+      - - SASLI, University of Wisconsin-Madison (online)
+        - Elementary or intermediate Tamil; eight weeks, four hours of live class each weekday
+        - Up to $5,000 tuition (the WISLI 2027 maximum), plus a $25 application fee and university fees
+      - - OpenLearn, The Open University
+        - 'Beginners'' Tamil taster: about four hours of self-study with activities and quizzes'
+        - Free
+    after: SOAS's Beginners 2 and 3 each assume you have done the level before or about 20 hours of guided learning. Wisconsin says tuition may be lower for its own students and for Wisconsin and Minnesota
+      residents.
+  faq:
+  - q: Is it hard to learn to read Tamil?
+    a: Courses build up to it. SOAS uses transliteration at first while students learn the alphabet, and its beginners write in the Tamil script by the third term.
+  - q: Can I learn Tamil online for free?
+    a: The Open University's Beginners' Tamil taster on OpenLearn is free and takes about four hours. You need to sign in, and finishing it earns a free statement of participation.
+  - q: Where can I learn Tamil in London?
+    a: SOAS Language Centre runs Tamil Beginners (online, in ten-week terms) and Tamil Elementary short courses. Classes are normally limited to 16 people.
+  - q: Are there intensive Tamil courses in the US?
+    a: Yes. The South Asia Summer Language Institute at the University of Wisconsin-Madison runs eight-week elementary and intermediate Tamil courses live on Zoom, and welcomes adult and heritage learners.
+  sources:
+  - label: SOAS, Tamil language courses
+    url: https://www.soas.ac.uk/tamil-language-courses
+    checked: '2026-12-14'
+  - label: SOAS Language Centre, Tamil Beginners course
+    url: https://soas.ac.uk/study/find-course/tamil-beginners-course
+    checked: '2026-12-14'
+  - label: SOAS online store, Tamil Beginners 2 Online (Oct-Dec 2026)
+    url: https://store.soas.ac.uk/product-catalogue/language-centre/oct-dec-2026-courses/south-asia/tamil-beginners-2-online-44418
+    checked: '2026-12-14'
+  - label: WISLI, South Asia Summer Language Institute (SASLI)
+    url: https://wisli.wisc.edu/sasli/
+    checked: '2026-12-14'
+  - label: WISLI, Frequently Asked Questions
+    url: https://wisli.wisc.edu/faqs/
+    checked: '2026-12-14'
+  - label: OpenLearn, Beginners' Tamil taster course
+    url: https://www.open.edu/openlearn/languages/beginners-tamil-taster-course/content-section-0?intro=1
+    checked: '2026-12-14'
+  kit:
+  - name: Tamil alphabet writing practice book
+    why: for practicing the letters by hand between lessons
+    url: https://www.amazon.co.uk/s?k=tamil+alphabet+writing+practice+book
+  - name: Tamil-English dictionary
+    why: for looking up words once you can read the script
+    url: https://www.amazon.co.uk/s?k=tamil+english+dictionary
+  related:
+  - learn-hindi
+  - learn-sanskrit
+  - finish-an-openlearn-course
+  - join-a-language-conversation-group
+- id: take-an-italian-cookery-class
+  title: Take a regional Italian cookery class
+  category: eat
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: A regional Italian class cooks the food of particular places, such as lemon ravioli and fish in "crazy water" from the Amalfi coast, or Roman saltimbocca and Neapolitan cauliflower with raisins and
+    pine nuts. You can learn in a single day in London, over nine evenings at a Glasgow college, or in a four-part intensive in New York that works its way down Italy region by region.
+  start:
+  - Decide how much time you have. La Cucina Caldesi in Marylebone, London, runs one-day regional classes; City of Glasgow College runs a nine-week evening course; the Institute of Culinary Education in
+    New York runs single evenings and a four-lesson Italian Boot Camp.
+  - Check whether you will cook or watch. Glasgow's course is demonstration-led, while Nazareth University's Casa Italiana in Rochester, New York, asks you to choose hands-on or observe when you register.
+  - If fresh pasta is the main thing you want to learn, our page on learning to make pasta covers classes that do only that.
+  links:
+  - label: 'La Cucina Caldesi: Regional Italian Cooking Class, A Day in Amalfi (Marylebone, London, on ClassBento)'
+    url: https://classbento.co.uk/regional-italian-cooking-class-a-day-in-amalfi-london
+    region: uk
+    checked: '2026-12-14'
+  - label: 'City of Glasgow College: Italian Cookery (nine Tuesday evenings)'
+    url: https://www.cityofglasgowcollege.ac.uk/courses/italian-cookery-2027-01-26
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Institute of Culinary Education, New York: Italian Boot Camp Intensive'
+    url: https://recreational.ice.edu/courses/italian-boot-camp/976
+    region: us
+    checked: '2026-12-14'
+  - label: 'Nazareth University, Frank DiMino Casa Italiana: cooking classes (Rochester, New York)'
+    url: https://www2.naz.edu/frank-dimino-casa-italiana/cooking-classes
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Italian cooking classes: regional Italian food, UK and US'
+  description: Where to take a regional Italian cooking class in London, Glasgow or New York, what you cook, whether it is hands-on, and what it costs as last listed.
+  detail:
+  - h: What it's really like
+    p:
+    - At La Cucina Caldesi in Marylebone, A Day in Amalfi runs from 10am to 4pm with chef Stefano, mixing demonstrations with hands-on cooking for up to 13 people. The menu lists deep-fried mozzarella sandwiches,
+      lemon ravioli, lemon chicken, fish in crazy water and a lemon and strawberry tiramisu, and you sit down to lunch with regional wine. Le Cordon Bleu's one-day Italian Cuisine Primi Piatti in Bloomsbury
+      focuses on first courses, including braised beef agnolotti, potato gnocchi and orecchiette with rapini, anchovies and chilli.
+    - The Institute of Culinary Education's Italian Boot Camp in New York is four six-hour lessons, each on a part of the country, covering fresh pasta and the northwest, the northeast with risotto and
+      tagliatelle Bolognese, the four classic pastas of Rome and central Italy, and the south and the islands with fish, eggplant fritters and fresh mozzarella. Students cook in teams and eat together,
+      with wine at most meals.
+    - A college course is slower and cheaper. City of Glasgow College's nine-week Italian Cookery covers pasta, pizza, focaccia, risotto, gnocchi, lasagne, minestrone, panna cotta and tiramisu, but it is
+      demonstration-led, and from week two you bring your own ingredients.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - La Cucina Caldesi, Marylebone, London
+        - A Day in Amalfi, 6 hours (10am to 4pm), demonstration and hands-on, up to 13 people, lunch with two drinks; dates listed 9 and 20 January 2027
+        - £180 per person (on ClassBento)
+      - - Le Cordon Bleu, Bloomsbury, London
+        - Italian Cuisine Primi Piatti, one day, 6 hours including a 30-minute break, demonstration and hands-on; listed for 27 March 2027
+        - £270
+      - - City of Glasgow College, City Campus
+        - Italian Cookery, nine Tuesday evenings, 6pm to 8pm, demonstration-led; from 26 January 2027, with another run from 20 April 2027
+        - £170, plus your own ingredients from week two
+      - - Institute of Culinary Education, New York
+        - Italian Boot Camp Intensive, four 6-hour hands-on lessons in teams; or Dinner in Italy, one 3-hour hands-on lesson; no dates scheduled when we looked
+        - $800 for the Boot Camp; $150 for Dinner in Italy
+      - - Nazareth University, Frank DiMino Casa Italiana, Rochester, New York
+        - Evening dinner classes, cooking hands-on or watching, then eating together; autumn 2026 series, now finished
+        - Price not shown; Casa members get a member rate
+    after: It asks you to bring an apron, a tea towel and kitchen-suitable shoes; Caldesi recommends non-slip shoes and gives you an apron to keep.
+  faq:
+  - q: What do you cook in an Italian cooking class?
+    a: It depends on the region. La Cucina Caldesi's Amalfi day cooks lemon ravioli, lemon chicken and fish in crazy water, while the Institute of Culinary Education's Dinner in Italy makes veal saltimbocca
+      alla romana, spaghetti carbonara and cauliflower with raisins and pine nuts.
+  - q: How much is an Italian cooking class in London?
+    a: As last listed, £180 for La Cucina Caldesi's six-hour Amalfi day and £270 for Le Cordon Bleu's one-day Primi Piatti class. City of Glasgow College's nine-week evening course is £170.
+  - q: Are Italian cooking classes hands-on?
+    a: Not always. City of Glasgow College's course is demonstration-led, Nazareth University's Casa Italiana lets you choose to cook or observe, and the Institute of Culinary Education's classes have students
+      cooking in teams.
+  - q: Do I need experience for an Italian cookery class?
+    a: No. La Cucina Caldesi says its Amalfi class is open to beginners, Le Cordon Bleu says no experience is needed for Primi Piatti, and City of Glasgow College has no entry requirements.
+  sources:
+  - label: ClassBento, Regional Italian Cooking Class, A Day in Amalfi (La Cucina Caldesi)
+    url: https://classbento.co.uk/regional-italian-cooking-class-a-day-in-amalfi-london
+    checked: '2026-12-14'
+  - label: 'Le Cordon Bleu London, Italian Cuisine: Primi Piatti'
+    url: https://www.cordonbleu.edu/london/italian-cuisine-primi-piatti-cookery-class/en?Page=2
+    checked: '2026-12-14'
+  - label: City of Glasgow College, Italian Cookery
+    url: https://www.cityofglasgowcollege.ac.uk/courses/italian-cookery-2027-01-26
+    checked: '2026-12-14'
+  - label: Institute of Culinary Education, Italian Boot Camp Intensive
+    url: https://recreational.ice.edu/courses/italian-boot-camp/976
+    checked: '2026-12-14'
+  - label: Institute of Culinary Education, Dinner in Italy
+    url: https://recreational.ice.edu/courses/italian-cooking-class/16472
+    checked: '2026-12-14'
+  - label: Nazareth University, Frank DiMino Casa Italiana, Cooking classes
+    url: https://www2.naz.edu/frank-dimino-casa-italiana/cooking-classes
+    checked: '2026-12-14'
+  kit:
+  - name: Parmesan grater
+    why: for grating hard cheese over pasta and risotto
+    url: https://www.amazon.co.uk/s?k=parmesan+grater
+  - name: Heavy-based saute pan
+    why: for risotto and braised dishes
+    url: https://www.amazon.co.uk/s?k=heavy+based+saute+pan
+  - name: Mezzaluna
+    why: for chopping herbs and garlic
+    url: https://www.amazon.co.uk/s?k=mezzaluna+herb+chopper
+  related:
+  - learn-to-make-pasta
+  - learn-italian
+  - take-a-cookery-holiday-in-italy
+  - go-to-cookery-school
+- id: take-a-french-cookery-class
+  title: Take a French cookery class
+  category: eat
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: A French cookery class teaches the methods behind the dishes, from knife cuts and marinating to glazing and braising, through classics such as boeuf bourguignon, sole à la Normande or moules frites.
+    You can learn in a 2.5-hour class at Le Cordon Bleu in London, a four-week evening course at St Helens College, or a three-hour bistro class in New York.
+  start:
+  - Pick savory cooking rather than baking. For croissants and cakes, see our patisserie course page.
+  - Choose a format. Le Cordon Bleu London runs single-dish classes and full days, St Helens College runs four evenings with ingredients included, and Anne Arundel Community College in Maryland teaches
+    online by video.
+  - Book early for the big-name schools. Le Cordon Bleu's boeuf bourguignon class was fully booked with a waiting list in December 2026.
+  links:
+  - label: 'Le Cordon Bleu London: Learn the French classics, boeuf bourguignon'
+    url: https://cordonbleu.edu/london/learn-boeuf-bourguignon-cooking-course/en
+    region: uk
+    checked: '2026-12-14'
+  - label: 'St Helens College: A Taste of France (four evenings, St Helens and Huyton)'
+    url: https://www.sthelens.ac.uk/course/a-taste-of-france/
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Institute of Culinary Education, New York: The French Bistro'
+    url: https://recreational.ice.edu/courses/french-bistro-cooking-class/16171
+    region: us
+    checked: '2026-12-14'
+  - label: 'Anne Arundel Community College, Maryland: French Cuisine at Home (online)'
+    url: https://www.aacc.edu/course-search/course/french-cuisine-at-home.php
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'French cooking classes: classic French cookery, UK and US'
+  description: Where to learn classic French cooking, from a boeuf bourguignon class in London to college evening courses and a New York bistro class, with prices.
+  detail:
+  - h: What it's really like
+    p:
+    - Le Cordon Bleu London's Learn the French classics class spends 2.5 hours on one dish, boeuf bourguignon, with each person at their own station and up to 16 in the room. Along the way you practice
+      knife cuts for the mirepoix and herbs, marinating, glazing the baby onions, braising beef shin, blanching the lardons and frying the croutons. Its full-day Taste of Le Cordon Bleu cuisine workshop
+      mixes chef demonstrations with hands-on work on a Parmesan sablé with aubergine caviar and a loin of lamb with a basil crust and Darphin potato.
+    - St Helens College's A Taste of France runs for four evenings, 6pm to 9pm, and starts with the basics of knife skills and stove control before you cook starters, mains and desserts yourself. Example
+      dishes include boeuf bourguignon, sole à la Normande, poulet sauté Bressane, flamiche and tarte Tatin, and the fee includes all ingredients.
+    - In New York, the Institute of Culinary Education's three-hour French Bistro class has students cooking in teams through steak tartare, a frisée salad with apples, lardons and goat cheese, and moules
+      frites with haricots verts amandine.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Le Cordon Bleu, Bloomsbury, London
+        - Learn the French classics, boeuf bourguignon; 2.5 hours, hands-on at your own station, up to 16; fully booked with a waiting list (December 2026)
+        - Price not shown
+      - - Le Cordon Bleu, London (Bloomsbury or Fleet Street)
+        - Taste of Le Cordon Bleu cuisine workshop, 6 hours including a 30-minute break, demonstration and hands-on, up to 16; listed for 9 January, 24 April, 11 June and 21 September 2027
+        - £295
+      - - St Helens College, St Helens and Huyton
+        - A Taste of France, four weekly evenings, 6pm to 9pm, hands-on; starts 9 February 2027 (St Helens) and 27 April 2027 (Huyton)
+        - £180, ingredients included
+      - - Institute of Culinary Education, New York
+        - The French Bistro, one 3-hour hands-on lesson in teams; no dates scheduled when we looked
+        - $150
+      - - Anne Arundel Community College, Maryland (online)
+        - French Cuisine at Home, chef demonstrations on video with a recipe packet, 8 January to 31 March 2027; not hands-on
+        - From $35, including a $10 fee
+    after: It asks you to bring flat shoes, an apron, a tea towel, an oven glove and a container to take food home.
+  faq:
+  - q: Do I need experience for a French cooking class?
+    a: No. Le Cordon Bleu London says its boeuf bourguignon class suits beginners and cooks with some experience, and St Helens College's A Taste of France has no entry requirements.
+  - q: How much is a French cooking class in London?
+    a: As last listed, Le Cordon Bleu's six-hour Taste of Le Cordon Bleu cuisine workshop costs £295. Its 2.5-hour boeuf bourguignon class showed no price while it was fully booked.
+  - q: Can I learn French cooking online?
+    a: Yes. Anne Arundel Community College in Maryland runs French Cuisine at Home as an online course of video demonstrations by a chef, with a recipe packet, from $35 including a fee.
+  - q: What should I bring to a cookery course?
+    a: St Helens College asks for strong flat shoes, an apron, a tea towel, an oven glove and a container for your food. Le Cordon Bleu provides the apron and tea towel and asks for flat-soled shoes and
+      a container.
+  sources:
+  - label: Le Cordon Bleu London, Learn the French classics, boeuf bourguignon
+    url: https://cordonbleu.edu/london/learn-boeuf-bourguignon-cooking-course/en
+    checked: '2026-12-14'
+  - label: Le Cordon Bleu London, Taste of Le Cordon Bleu, Cuisine Workshop
+    url: https://cordonbleu.edu/london/taste-cordon-bleu-cuisine-cooking-course/en
+    checked: '2026-12-14'
+  - label: St Helens College, A Taste of France
+    url: https://www.sthelens.ac.uk/course/a-taste-of-france/
+    checked: '2026-12-14'
+  - label: Institute of Culinary Education, The French Bistro
+    url: https://recreational.ice.edu/courses/french-bistro-cooking-class/16171
+    checked: '2026-12-14'
+  - label: Anne Arundel Community College, CAW-506 French Cuisine at Home
+    url: https://www.aacc.edu/course-search/course/french-cuisine-at-home.php
+    checked: '2026-12-14'
+  kit:
+  - name: Cook's knife
+    why: for the knife cuts, such as mirepoix, that French classes teach
+    url: https://www.amazon.co.uk/s?k=cooks+knife
+  - name: Cast iron casserole dish
+    why: for slow braises such as boeuf bourguignon
+    url: https://www.amazon.co.uk/s?k=cast+iron+casserole+dish
+  - name: Fine mesh sieve
+    why: for straining stocks and sauces
+    url: https://www.amazon.co.uk/s?k=fine+mesh+sieve
+  related:
+  - take-a-patisserie-course
+  - learn-french
+  - take-a-knife-skills-class
+  - go-to-cookery-school
+- id: take-a-japanese-cookery-class
+  title: Take a Japanese cookery class
+  category: eat
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Japanese home cooking rests on a few foundations, such as dashi stock, miso soup, tempura and noodles, and a single class can teach one of them properly. Le Cordon Bleu in London starts its Japanese
+    day with dashi, and the Institute of Culinary Education in New York covers soba, udon and ramen in one four-hour lesson.
+  start:
+  - Choose one thing to learn first, such as tempura, ramen or the dashi-based basics, rather than a general class; sushi has classes of its own.
+  - In London, look at Le Cordon Bleu's one-day Japanese course or the Tokyo College of Sushi & Washoku's tempura workshop in Shepherd's Bush. In the US, the Institute of Culinary Education and Sur La Table
+    stores run noodle and ramen classes.
+  - Mention allergies before you book. The Tokyo College's tempura class says it may not be suitable for guests with food allergies and offers no alternatives; dishes may contain egg, crustaceans, fish,
+    gluten and soy.
+  links:
+  - label: 'Le Cordon Bleu London: Japanese Cooking Course (Tastes of Asia)'
+    url: https://www.cordonbleu.edu/london/japanese-cooking-course/en
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Tokyo College of Sushi & Washoku London: Beginner Authentic Japanese Tempura Workshop (on ClassBento)'
+    url: https://classbento.co.uk/beginner-authentic-japanese-tempura-workshop-london
+    region: uk
+    checked: '2026-12-14'
+  - label: 'Institute of Culinary Education, New York: Handmade Japanese Noodles and Ramen'
+    url: https://recreational.ice.edu/Courses/Detail/810
+    region: us
+    checked: '2026-12-14'
+  - label: 'Sur La Table: Restaurant-Style Ramen in-store class'
+    url: https://www.surlatable.com/cooking-class/restaurant-style-ramen/CFA-10808087
+    region: us
+    checked: '2026-12-14'
+  seo_title: 'Japanese cooking classes: ramen, tempura and dashi'
+  description: Where to learn Japanese home cooking beyond sushi, from dashi and tempura in London to noodle and ramen classes in the US, with formats and prices.
+  detail:
+  - h: What it's really like
+    p:
+    - Le Cordon Bleu London's Japanese Cooking Course is a six-hour practical day, with a 30-minute break, at your own station in a group of up to 16. You make dashi stock and miso soup, roll sushi maki
+      and fold pork and shrimp dumplings, and take the food home. At the Tokyo College of Sushi & Washoku in Shepherd's Bush, the 2.5-hour tempura workshop opens with the teacher, Kotomi, demonstrating
+      seven kinds of tempura, which guests then make themselves in pairs. According to the Japanese Embassy, as reported by Jiji Press on Nippon.com, the school is the first in Britain to teach authentic
+      Japanese cuisine, with a six-month course in basic techniques such as knife use and dashi as well as short courses.
+    - In New York, the Institute of Culinary Education's Handmade Japanese Noodles and Ramen class, taught by chef Mamie Nishide, has students working in teams on zaru soba, tempura udon, kare udon, hiyashi
+      chuka, ramen with roast pork, and mochi for dessert. Sur La Table's two-hour Restaurant-Style Ramen class in its US stores makes miso ramen with chashu pork and homemade noodles, ramen eggs, chili
+      oil and gyoza.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Le Cordon Bleu, Bloomsbury, London
+        - Japanese Cooking Course, one 6-hour practical day including a 30-minute break, own station, up to 16; fully booked with a waiting list (December 2026)
+        - Price not shown
+      - - Tokyo College of Sushi & Washoku, Shepherd's Bush, London
+        - Beginner tempura workshop, 2.5 hours, demonstration then hands-on in pairs, up to 10 (needs 8 to run); one date listed, 20 December 2026
+        - £120 per person (on ClassBento)
+      - - Institute of Culinary Education, New York
+        - Handmade Japanese Noodles and Ramen, one 4-hour hands-on lesson in teams; no dates scheduled when we looked
+        - $125
+      - - Sur La Table, US stores
+        - Restaurant-Style Ramen, 2 hours, hands-on, intermediate level, up to 16; ages 14 and over
+        - $89 to $99 per person
+      - - Portland Community College, Oregon (online)
+        - Japanese Miso Ramen from Scratch, one live online class of about 3 hours (December 2025 class, now finished)
+        - $45
+  faq:
+  - q: What do you learn in a Japanese cooking class?
+    a: Le Cordon Bleu London's one-day course covers dashi stock, miso soup, sushi maki and dumplings. Other classes take one subject, such as tempura at the Tokyo College of Sushi & Washoku or noodles
+      and ramen at the Institute of Culinary Education.
+  - q: Is there a Japanese cooking school in London?
+    a: Yes. The Tokyo College of Sushi & Washoku has a London school in Shepherd's Bush, which the Japanese Embassy, as reported by Jiji Press, called the first in Britain to teach authentic Japanese cuisine,
+      with a six-month course and short courses.
+  - q: How long is a ramen cooking class?
+    a: Sur La Table's Restaurant-Style Ramen class lasts two hours, and the Institute of Culinary Education's noodle and ramen class lasts four.
+  - q: Can I take a Japanese cooking class with a food allergy?
+    a: Check first. The Tokyo College's tempura workshop says it may not be suitable for guests with food allergies and offers no alternatives; dishes may contain egg, crustaceans, fish, gluten and soy.
+  sources:
+  - label: Le Cordon Bleu London, Japanese Cooking Course, Tastes of Asia
+    url: https://www.cordonbleu.edu/london/japanese-cooking-course/en
+    checked: '2026-12-14'
+  - label: ClassBento, Beginner Authentic Japanese Tempura Workshop (Tokyo College of Sushi & Washoku London)
+    url: https://classbento.co.uk/beginner-authentic-japanese-tempura-workshop-london
+    checked: '2026-12-14'
+  - label: Nippon.com (Jiji Press), Authentic Japanese Cooking School Opens in London
+    url: https://nippon.com/en/news/yjj2024092400416
+    checked: '2026-12-14'
+  - label: Institute of Culinary Education, Handmade Japanese Noodles and Ramen
+    url: https://recreational.ice.edu/Courses/Detail/810
+    checked: '2026-12-14'
+  - label: Sur La Table, Restaurant-Style Ramen
+    url: https://www.surlatable.com/cooking-class/restaurant-style-ramen/CFA-10808087
+    checked: '2026-12-14'
+  - label: Portland Community College, Japanese Miso Ramen from Scratch
+    url: https://www.pcc.edu/schedule/fall/coo/9fd628h
+    checked: '2026-12-14'
+  kit:
+  - name: Rice cooker
+    why: for cooking short-grain rice to go with Japanese meals
+    url: https://www.amazon.co.uk/s?k=rice+cooker
+  - name: Deep-fry thermometer
+    why: for keeping tempura oil at a steady temperature
+    url: https://www.amazon.co.uk/s?k=deep+fry+thermometer
+  - name: Ramen bowls
+    why: deep bowls for serving noodles in broth
+    url: https://www.amazon.co.uk/s?k=ramen+bowls
+  related:
+  - learn-to-make-sushi
+  - learn-japanese
+  - sharpen-knives-on-japanese-whetstones
+  - tour-a-sake-brewery-in-japan
