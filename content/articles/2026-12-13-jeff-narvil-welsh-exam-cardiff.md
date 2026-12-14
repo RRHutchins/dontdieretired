@@ -8,7 +8,10 @@ segments: [learner, changer]
 level: starter
 subject_age: 57  # his age in the BBC's report (January 2026 exam); Cambrian News, February 2026, gives 58
 art: books
-photo_social: false  # no photograph yet; searches queued in tools/photo_queries.yaml (§6l)
+photo_file: "File:Main Building, Cardiff University (26233718003).jpg"
+photo_caption: "The Main Building of Cardiff University, in Cathays Park, Cardiff, in 2016."
+photo_alt: "A long, pale stone building with a central pediment and a green copper cupola, behind a curving path, a striped lawn and a tree in spring leaf, under a blue sky."
+photo_social: false  # photo chosen 14 Dec 2026; decide after the downloaded file is checked (§6l)
 hook: "A Mississippi judge learned Welsh in 14 months, mostly on his own, then traveled 4,000 miles to take the exam."
 social_card: "A Mississippi judge learned Welsh, mostly on his own, in 14 months. Then he traveled 4,000 miles to take the exam."
 social_text: |-
