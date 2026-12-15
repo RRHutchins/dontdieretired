@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-14)
+# Guidance engine report (2026-12-15)
 
-185 sources, 108 statements, 15 event profiles. Core 106, supported 2, thin 0, contested 0.
+186 sources, 108 statements, 15 event profiles. Core 106, supported 2, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -193,6 +193,7 @@
 - TrainingPeaks (plan by Adrien Thévenet, RunForce founder and head coach), *24-Week 100 Mile Ultramarathon Training Plan, Intermediate (plan description; no date, so year is the year opened)* (2026). Opened 2026-12-02.
 - Cicerone Press (Terry Marsh, author of Walking the Coast to Coast Path, 5th edition 2026), *Coast to Coast Path: a complete planning guide (last updated August 2026)* (2026). Opened 2026-12-03.
 - UltraRunning Magazine (Gary Dudney), *The Long Training Run (24 November 2013; written for a first ultra)* (2013). Opened 2026-12-05.
+- Cleveland Clinic Health Essentials (with Jessica Tomazic, MD, orthopaedic surgeon and sports medicine specialist), *How To Train for a Triathlon as a Beginner (26 March 2025)* (2025). Opened 2026-12-15.
 
 **1. General**
 - Wanderlust (with advice from the Long Distance Walkers Association and experienced trekkers), *How to prepare for a long-distance trek* (2026). Opened 2026-10-27.
@@ -214,9 +215,9 @@
 | core | 18 | before you start | Start from your current level and build up gradually; repeating a week is fine and is part of the plan, not a failure. | cmo-2019, nhs-c25k, who-2011-older, ramblers-grades |
 | core | 18 | altitude | Above 3,000 metres, sleep no more than 500 metres higher than the night before and take a rest day at the same height every three or four days. Avoid going from below 1,200 metres to above 3,500 metres in a day. | nhs-altitude, nathnac-altitude, tanapa-kili, cdc-altitude |
 | core | 17 | intensity | Do most of your training at an easy, conversational effort, about 2 to 3 out of 10, where you could hold a full conversation. Keep a small share for harder work. | ea-training-pace, ijspp-2010-intensity, higdon-novice1, cyclinguk-100km, lme-beginner-plan-2026, mind-marathon-beginner |
+| core | 17 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k, cleveland-clinic-tri-beginner |
 | core | 17 | taper | In the final two weeks, cut your training volume by roughly 40 to 60 per cent while keeping the same number of sessions and some of the same effort, so you arrive fresh. | bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner, lme-bighalf-medical, higdon-half-novice1 |
 | core | 16 | key session | Before a multi-day trip, practise long days back to back, such as a long walk on Saturday and another on Sunday, so you know how your body copes with the second day. | bmc-long-distance, ldwa-trailwalker, cicerone-hill-fit, cyclinguk-first-touring, rtc-first-long-ride, apoc-what-to-expect |
-| core | 15 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k |
 | core | 15 | altitude | See your GP or a travel clinic before a high-altitude trip, especially if you have a health condition or have had altitude sickness before; they can discuss preventive medicine. Make sure your insurance covers evacuation. | nhs-altitude, nathnac-altitude, cdc-altitude |
 | core | 15 | on the day | Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, swimeng-hot-weather, swt-snorkel-safety, nps-buis-safety, swimeng-ow-tips, rnli-cold-water-dipping |
 | core | 14 | warning signs | In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. | rnli-cold-water-2025, swimeng-stay-safe, rnli-float, swimeng-hot-weather, oss-cold-water, rnli-cold-water-dipping, nws-cold-water, british-rowing-cold-water |
