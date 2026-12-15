@@ -2555,6 +2555,154 @@ events:
   link: {label: 'NPS: Bryce Canyon night skies', url: 'https://www.nps.gov/brca/learn/nature/night-skies.htm', checked: '2026-12-11'}
   more:
   - {label: 'NPS: Bryce Canyon astronomy and night sky programs', url: 'https://www.nps.gov/brca/planyourvisit/astronomyprograms.htm', checked: '2026-12-11'}
+- id: jerte-valley-cherry-blossom
+  name: 'Cherry blossom in the Valle del Jerte'
+  type: season
+  place: 'Jerte Valley (Valle del Jerte), north of Cáceres, Extremadura'
+  country: Spain
+  continent: europe
+  month: [3, 4]
+  when: 'Mid-March to early April; the blossom "lasts about ten days," Spain''s tourist board says'
+  see: [own]
+  see_note: 'Spain''s tourist board says eleven villages welcome you to the valley, "which we recommend you travel to by car," and suggests two road trips, one circular and one linear. It also lists the Cherry Blossom Festival, which "unites culture, music, gastronomy and exhibitions around the tree."'
+  note: 'Spain''s tourist board says that "one and a half million cherry trees burst into bloom and turn the landscape completely white." Activities run "between March and early May," and fruit picking starts in May. The valley is "less than three hours west of Madrid."'
+  link: {label: 'spain.info: Valle del Jerte, cherry festival in spring', url: 'https://www.spain.info/en/discover-spain/jerte-valley-caceres/', checked: '2026-12-15'}
+- id: kerry-dark-sky-reserve
+  name: 'Stargazing in the Kerry International Dark-Sky Reserve'
+  type: sky
+  place: 'South Kerry, from Kells and Caherciveen to Portmagee, Valentia Island, Ballinskelligs, Waterville and Caherdaniel, County Kerry'
+  country: Ireland
+  continent: europe
+  when: 'Clear moonless nights; Discover Ireland names no best months'
+  see: [guided]
+  see_note: 'Discover Ireland says that on "clear moonless nights the sky in this South West region of Ireland is simply stunning," and asks, "Why not book a stargazing guide to introduce you to the joy of discovering astronomy?"'
+  note: 'Discover Ireland says Kerry was "recently designated as Ireland''s first Dark-Sky region (Gold Tier)" and that "This is the ONLY Gold Tiered Reserve in the whole of the Northern Hemisphere." Kerry County Council says visitors get "spectacular views of the Milky Way, the Andromeda Galaxy, Star Clusters and Nebula."'
+  link: {label: 'Discover Ireland: Kerry International Dark-Sky Reserve', url: 'https://www.discoverireland.ie/kerry/kerry-international-dark-sky-reserve', checked: '2026-12-15'}
+  more:
+  - {label: 'Kerry County Council: Enjoy the Stars', url: 'https://www.kerrycoco.ie/tourism/enjoy-the-stars/', checked: '2026-12-15'}
+- id: jasper-dark-sky-preserve
+  name: 'Stargazing in the Jasper Dark-Sky Preserve'
+  type: sky
+  place: 'Jasper National Park, Alberta'
+  country: Canada
+  continent: north-america
+  when: 'All year; best "Around new moon nights with clear skies, especially in fall and winter," Parks Canada says. The Dark-Sky Festival is every October.'
+  see: [own]
+  see_note: 'Parks Canada names Pyramid Island, Jasper Lake, Old Fort Point and the Toe of the Athabasca Glacier, saying "These areas are accessible and suitable for most visitors." It says "Every October, the park celebrates Dark-Sky Month," with Tourism Jasper''s Dark-Sky Festival of guest speakers, science demonstrations, kids'' activities and star parties.'
+  note: 'The Royal Astronomical Society of Canada named the park a Dark-Sky Preserve on March 26, 2011. Parks Canada says it "is over 11,000 km² in size" (over 4,200 square miles) "and is the second largest Dark-Sky Preserve in the world."'
+  link: {label: 'Parks Canada: Jasper National Park''s Dark-Sky Preserve', url: 'https://parks.canada.ca/pn-np/ab/jasper/gestion-management/designation/cieletoile-darksky', checked: '2026-12-15'}
+- id: blue-spring-manatees
+  name: 'West Indian manatees at Blue Spring State Park'
+  type: living
+  place: 'Blue Spring State Park, Florida'
+  country: USA
+  continent: north-america
+  month: [11, 12, 1, 2, 3]
+  when: 'Mid-November to March, Florida State Parks says'
+  see: [own, booked]
+  see_note: 'Florida State Parks says "visitors can view manatees in the crystal-clear spring water from the boardwalk." The park says "Effective July 15, 2026: All day-use visitors will be required to have a reservation to enter Blue Spring State Park."'
+  note: 'Florida State Parks says "From mid-November to March, hundreds of manatees congregate in the spring run to seek shelter from the cold," because "they cannot tolerate water temperatures colder than 68 degrees for long periods of time." Numbers have grown "from about 36 animals when research began in the 1970s to over 700 animals in 2023."'
+  link: {label: 'Florida State Parks: Manatees at Blue Spring State Park', url: 'https://www.floridastateparks.org/parks-and-trails/blue-spring-state-park/manatees-blue-spring-state-park', checked: '2026-12-15'}
+  more:
+  - {label: 'Florida State Parks: Blue Spring State Park', url: 'https://www.floridastateparks.org/parks-and-trails/blue-spring-state-park', checked: '2026-12-15'}
+- id: addo-elephants
+  name: 'Elephants of Addo Elephant National Park'
+  type: living
+  place: 'Addo Elephant National Park, near Gqeberha (Port Elizabeth), Eastern Cape'
+  country: South Africa
+  continent: africa
+  when: 'All year; SANParks names no best months'
+  see: [own, vehicle, guided, booked]
+  see_note: 'SANParks offers "self-drive game viewing, guided game drives." Guided drives of about two hours leave from Addo Main Camp reception at sunrise, morning, midday, afternoon, sunset and night; SANParks says "Booking in advance is essential. Confirm bookings 24 hours in advance." and "Children under the age of 6 years are not allowed on these drives."'
+  note: 'SANParks calls Addo "the third-largest national park" in South Africa, home to "the hundreds of grey mammoths" and to "the Big 7, which includes the Southern right whale and Great white shark in its marine environment." It is "a mere 30 minutes drive" from Gqeberha.'
+  link: {label: 'SANParks: Addo Elephant National Park', url: 'https://www.sanparks.org/parks/addo-elephant', checked: '2026-12-15'}
+  more:
+  - {label: 'SANParks: Game Drives, Addo Elephant National Park', url: 'https://www.sanparks.org/parks/addo-elephant/what-to-do/activities/game-drives', checked: '2026-12-15'}
+- id: vatnajokull-ice-caves
+  name: 'Blue ice caves in Vatnajökull National Park'
+  type: earth
+  place: 'Outlet glaciers of Vatnajökull, including Breiðamerkurjökull, Southeast Iceland'
+  country: Iceland
+  continent: europe
+  month: [11, 12, 1, 2, 3, 4, 5]
+  when: 'Winter; Visit Iceland says the season "typically runs from November to May," varying with the weather. The national park says the current ice cave season ends on "30 April 2027."'
+  see: [guided]
+  see_note: 'Visit Iceland says to "always go with professional glacier guides and the right equipment." The national park says 25 tourism companies "have agreements with the Nature Conservation Agency of Iceland to conduct commercial ice cave tours and glacier hikes."'
+  note: 'The national park''s rangers are "also responsible for the ice caves in Breiðamerkurjökull," and a December 2026 park notice describes works at the entrance to Glithellir Ice Cave to cut rockfall and landslide risk.'
+  link: {label: 'Visit Iceland: Ice-Cave Exploration, going inside a glacier', url: 'https://www.visiticeland.com/article/ice-cave-exploration/', checked: '2026-12-15'}
+  more:
+  - {label: 'Vatnajökull National Park: Temporary works at Glithellir Ice Cave', url: 'https://www.vatnajokulsthjodgardur.is/en/news/temporary-works-at-glithellir-ice-cave', checked: '2026-12-15'}
+  - {label: 'Vatnajökull National Park: Jökulsárlón', url: 'https://www.vatnajokulsthjodgardur.is/en/areas/jokulsarlon', checked: '2026-12-15'}
+- id: daisetsuzan-autumn-leaves
+  name: 'Autumn color in Daisetsuzan National Park'
+  type: season
+  place: 'Slopes of Mount Asahidake and Mount Kurodake, Daisetsuzan National Park, Hokkaido'
+  country: Japan
+  continent: asia
+  month: [9, 10]
+  when: 'Late September to early October, says the Japan National Tourism Organization'
+  see: [own]
+  see_note: 'JNTO says the Daisetsuzan Sounkyo Kurodake Ropeway "connects you to the Fifth Station on Mount Kurodake," with views of the Sounkyo Gorge. It calls it "Japan''s northernmost ropeway (excluding chair lifts)."'
+  note: 'JNTO says "The foliage season generally lasts from late September to early October in Hokkaido''s national parks," and that "In autumn, you''ll have the chance to see Japanese rowan covering the slopes above the tree line in this area."'
+  link: {label: 'National Parks of Japan (JNTO): Autumn in Japan''s National Parks', url: 'https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/autumn-in-japans-national-parks/', checked: '2026-12-15'}
+- id: namibrand-dark-sky-reserve
+  name: 'Night skies of the NamibRand Nature Reserve'
+  type: sky
+  place: 'NamibRand Nature Reserve, south-west Namib Desert, southern Namibia'
+  country: Namibia
+  continent: africa
+  when: 'All year; the reserve names no best months'
+  see: [guided, vehicle]
+  see_note: 'The reserve says guests explore "on foot, by cross-country vehicle or from the sky in a hot-air balloon," "accompanied by trained rangers and field-guides," and guides at Wolwedans and Tok-Tokkie Trails are "trained in aspects of astronomy." Tourism runs through the reserve''s concessionaires, and one lodge has "a separate ''star gazer'' room, completely open to the sky."'
+  note: 'NamibRand was "designated a Gold Tier International Dark Sky Reserve" ("In May 2012, IDA endorsed the recommendation") and the reserve calls it "the first International Dark Sky Reserve in the developing world and in Africa."'
+  link: {label: 'NamibRand Nature Reserve: Dark Sky', url: 'https://www.namibrand.org/dark-sky.html', checked: '2026-12-15'}
+  more:
+  - {label: 'NamibRand Nature Reserve: Tourism', url: 'https://www.namibrand.org/tourism.html', checked: '2026-12-15'}
+- id: vinicunca-rainbow-mountain
+  name: 'Vinicunca, the mountain of seven colors'
+  type: earth
+  place: 'Vilcanota Range, southeast of Cusco'
+  country: Peru
+  continent: south-america
+  when: 'Peru''s tourist board names no best months; it notes buses are slower in the "rainy season"'
+  see: [guided, own]
+  see_note: 'Peru''s tourist board says "booking through a reputable travel agency is your best bet," or "you can coordinate a private taxi from Checacupe to the trailhead." From Pampachari it is "a trek lasting roughly three hours." The trip is "approximately five hours by car and on foot."'
+  note: 'The mountain reaches "a staggering altitude of over 5,000 meters (16,400 ft)," and its colors come from "a unique blend of marine, lake, and river sediments" that "underwent a natural oxidation process." Peru''s tourist board says "Acclimatizing your body is essential" and recommends "cardiovascular exercise" in the days before.'
+  link: {label: 'Peru Travel (PROMPERÚ): Vinicunca, the beautiful mountain of seven colors', url: 'https://www.peru.travel/stories/vinicunca-the-beautiful-mountain-of-seven-colors', checked: '2026-12-15'}
+- id: franz-josef-glacier
+  name: 'Franz Josef Glacier / Kā Roimata o Hine Hukatere'
+  type: earth
+  place: 'Westland Tai Poutini National Park, near Franz Josef/Waiau, West Coast'
+  country: New Zealand
+  continent: oceania
+  when: 'All year; DOC says weather "can change rapidly" and the track can close'
+  see: [own]
+  see_note: 'The Department of Conservation lists the walk at 30 minutes, from the Glacier Access Road car park (about 2.5 miles (4 km) from the township) to a viewing area above the valley. DOC says "The track and access road can be closed due to flooding, rockfall or landslides" and "do not go past the barriers as areas of the valley are hazardous."'
+  note: 'DOC says the view takes in mountain tops, waterfalls, the upper glacier and the Waiho River, with the land left bare as the glacier retreats. It says "Always take warm and waterproof clothing."'
+  link: {label: 'Department of Conservation: Franz Josef Glacier/Kā Roimata o Hine Hukatere Walk', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/franz-josef-glacierka--roimata-o-hine-hukatere-walk/', checked: '2026-12-15'}
+- id: chilkat-bald-eagles
+  name: 'Bald eagles of the Chilkat River'
+  type: living
+  place: 'Alaska Chilkat Bald Eagle Preserve, Haines Highway near Haines, Alaska'
+  country: USA
+  continent: north-america
+  when: 'Late fall and early winter, Alaska State Parks says; it names no months'
+  see: [own]
+  see_note: 'Alaska State Parks says "Four main viewing pullouts are located between miles 18 and 21 of the Haines Hwy at the Council Grounds area," and asks visitors to "use pullouts along highway to stop and view the eagles and wildlife." There is also a 2-mile riverside trail. "Stay within the designated areas to prevent stressful conditions for the eagles."'
+  note: 'Alaska State Parks says the 48,000-acre preserve protects "one of the world''s largest concentration of Bald Eagles," and that the "largest congregation of Bald Eagles is during late fall and early winter."'
+  link: {label: 'Alaska State Parks: Chilkat Bald Eagle Preserve', url: 'https://dnr.alaska.gov/parks/aspunits/southeast/chilkatbep.htm', checked: '2026-12-15'}
+- id: bempton-cliffs-gannets
+  name: 'Gannets and seabirds at Bempton Cliffs'
+  type: living
+  place: 'RSPB Bempton Cliffs, near Bridlington, East Riding of Yorkshire'
+  country: UK
+  continent: europe
+  month: [3, 4, 5, 6, 7, 8]
+  when: 'March to August; the RSPB suggests visiting "between April and mid-July" to watch puffins nesting on the cliff edge'
+  see: [own, guided, boat]
+  see_note: 'The RSPB names the Bartlett Nab viewpoint, a level walk from the visitor center, and mentions "wildlife walks" and "RSPB Bempton Cliffs seabird cruises", which it lists on its events pages.'
+  note: 'The RSPB says "Around half a million seabirds gather here between March and August," and "There are more Gannets acrobatically diving into the deep here than anywhere else on mainland England."'
+  link: {label: 'RSPB: Bempton Cliffs Nature Reserve', url: 'https://www.rspb.org.uk/days-out/reserves/bempton-cliffs', checked: '2026-12-15'}
 guides:
 - slug: 2027-total-solar-eclipse
   title: How to see the 2027 total solar eclipse safely, and where
@@ -2654,6 +2802,17 @@ guides:
     - Never look through binoculars, a camera or a telescope while wearing eclipse glasses. A solar filter must be fitted to the front of the optics.
     - The Royal Observatory says eclipse glasses must be "the real deal, not 3D glasses or anything similar". The Royal Astronomical Society says old CE-marked eclipse glasses may be safe only if they were stored safely and are undamaged; check for tiny holes or wrinkles in the coating.
     - "Pinhole projection lets you watch the partial phases without looking at the Sun at all. NASA's warning: do not look at the Sun through the pinhole."
+  - h: 'Eclipse glasses: checking them before you buy'
+    p:
+    - The American Astronomical Society (AAS), whose Solar Eclipse Task Force keeps a list of manufacturers whose viewers have been tested by accredited labs, says "There's no way to tell just by looking at them whether eclipse glasses or handheld solar viewers are genuinely safe." A safety claim on the box is not enough either, because some companies have printed the name of a listed manufacturer on their own products. The AAS advises buying directly from a manufacturer on its list, or from a dealer that manufacturer names, rather than whatever "pops up in the ads or search results."
+    - For buyers in Europe, the AAS points to the Eclipse Seguro suppliers list run by Volunteer Astronomy Observers of Spain (OVAE), set up mainly for the 2026 and 2027 eclipses in Spain. The AAS says it does not supervise that vetting, and we have not checked the list ourselves.
+    - In the UK, the Royal Astronomical Society says "Eclipse glasses must bear the ISO 12312-2 safety standard," and the Royal Observatory Greenwich says to look for "ISO 12312-2" or "ISO 12312-2:2015" printed on the glasses. The AAS adds that ISO writes the standard but does not test products, so no package should call a viewer "ISO certified."
+    list:
+    - 'Test them indoors first. The AAS says "You shouldn''t be able to see anything through them, except perhaps very bright lights."'
+    - 'Then outdoors on a sunny day, glance at the Sun through them for less than a second. The AAS says you should see "a sharp-edged, round disk (the Sun''s visible ''face'') that''s comfortably bright, with a dark background all around it."'
+    - Throw them away if the filters are torn, scratched or punctured, or coming loose from the frame, the AAS says; NASA says to discard any that are "torn, scratched, or otherwise damaged."
+    - Old pairs from an earlier eclipse are a judgment call. The AAS says modern viewers "last for up to 10 years as long as they're stored and maintained in good condition"; the Royal Observatory says old glasses "may not be safe, especially if the lenses are creased or scratched," and suggests a fresh pair.
+    - NASA's rule for families is short. "Always supervise children using solar viewers."
   faq:
   - q: Can I look at the eclipse without glasses?
     a: Only during totality, when the Moon completely covers the Sun's bright face, and only if you are inside the path of totality. Put your eclipse glasses back on as soon as any bright Sun reappears. Outside the path, you need protection the whole time.
@@ -2694,6 +2853,12 @@ guides:
   - {label: 'NRIAG (Egypt): total solar eclipse 2027 in Luxor', url: 'https://www.nriag.sci.eg/luxoreclipse/', checked: '2026-12-03'}
   - {label: 'NASA: total solar eclipse of 2027 Aug 02, path table', url: 'https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2027Aug02Tpath.html', checked: '2026-12-03'}
   - {label: 'NASA: total solar eclipse of 2027 Aug 02, interactive map', url: 'https://eclipse.gsfc.nasa.gov/SEgoogle/SEgoogle2001/SE2027Aug02Tgoogle.html', checked: '2026-12-03'}
+  - {label: 'American Astronomical Society: how to tell if your eclipse glasses or handheld solar viewers are safe', url: 'https://eclipse.aas.org/eye-safety/how-to-tell-if-viewers-are-safe', checked: '2026-12-15'}
+  - {label: 'American Astronomical Society: about the ISO 12312-2 standard for solar viewers', url: 'https://eclipse.aas.org/eye-safety/iso12312-2', checked: '2026-12-15'}
+  - {label: 'American Astronomical Society: suppliers of safe solar viewers and filters', url: 'https://eclipse.aas.org/eye-safety/viewers-filters', checked: '2026-12-15'}
+  - {label: 'NASA Science: eclipse viewing safety', url: 'https://science.nasa.gov/eclipses/safety/', checked: '2026-12-15'}
+  - {label: 'Royal Astronomical Society: how to see best solar eclipse visible from UK since 1999 (6 August 2026)', url: 'https://ras.ac.uk/news-and-press/news/how-see-best-solar-eclipse-visible-uk-1999', checked: '2026-12-15'}
+  - {label: 'Royal Observatory Greenwich: how to see the 12 August 2026 partial solar eclipse', url: 'https://www.rmg.co.uk/stories/space-astronomy/how-see-12-august-2026-partial-solar-eclipse', checked: '2026-12-15'}
 - slug: northern-lights-when-and-where
   title: 'The northern lights: when and where to see them'
   short: Northern lights
