@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-15)
+# Guidance engine report (2026-12-16)
 
-186 sources, 108 statements, 15 event profiles. Core 106, supported 2, thin 0, contested 0.
+187 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -188,6 +188,7 @@
 - Carmichael Training Systems (Cliff Pittman, CTS Pro Ultrarunning Coach), *Downhill Running: How To Protect Against Muscle Damage (2 September 2026)* (2026). Opened 2026-11-27.
 - Vert.run (Max Keith, trail and ultrarunner, co-founder and coach), *100 Miles Training Guide (28 May 2025)* (2025). Opened 2026-12-02.
 - Vert.run (Max Keith, trail and ultrarunner, co-founder and coach), *100km Training Plan: How to Train for a 100k Ultra (1 April 2026)* (2026). Opened 2026-12-02.
+- Carmichael Training Systems (trainright.com; Darcie Murphy, CTS Pro Ultrarunning Coach), *What Can New Ultrarunners Expect to Accomplish in Their First 1-2 Years? (22 October 2025)* (2025). Opened 2026-12-16.
 - Bryon Powell (founder of iRunFar), Relentless Forward Progress, chapter 2 (sample chapter on iRunFar), *The Building Blocks of Ultramarathon Training (no date on the sample; year is the year opened)* (2026). Opened 2026-12-02.
 - Outside (David Roche, trail running coach), *The Ultramarathon Training Survival Guide (22 February 2025, updated 30 June 2025)* (2025). Opened 2026-12-02.
 - TrainingPeaks (plan by Adrien Thévenet, RunForce founder and head coach), *24-Week 100 Mile Ultramarathon Training Plan, Intermediate (plan description; no date, so year is the year opened)* (2026). Opened 2026-12-02.
@@ -305,12 +306,12 @@
 | core | 6 | on the day | Wind usually gets stronger with height and can make exposed ridges hard or dangerous, and hill fog can come down quickly, slowing you and making it easier to get lost or caught out by dark. Have a shorter or lower alternative route ready and use it, or wait for better weather, if the forecast or the conditions turn against you. | bmc-hill-weather, ramblers-hill-tips |
 | core | 6 | before you start | To receive the Compostela you must walk at least 62 continuous miles (100 km) on one route to the cathedral in Santiago (124 miles, 200 km, by bike). Carry a pilgrim credential; if you walk only the minimum distance, get it stamped, with the date, at the start and end of each stage, even where you stamped the same place the night before. | pilgrims-office-compostela, xunta-credential-compostela |
 | core | 6 | before you start | Galicia's public pilgrim hostels cannot be booked; beds are given out on arrival, for one night only, with priority to pilgrims with physical limitations and then to walkers. Most private albergues and hotels take reservations, and popular routes get busy from May to September, so book ahead if you need a bed. | xunta-public-hostels, apoc-where-to-sleep |
+| core | 6 | before you start | Step up through shorter ultras before a 100 km. Vert.run's guide sets the starting point at one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, with four to seven hours of running a week and a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2, cts-new-ultrarunner |
 | core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
 | core | 5 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019 |
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
-| supported | 4 | before you start | Before training for a 100 km, have at least one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, and be running four to seven hours a week with a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2 |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |
 
 ## Coverage by kind of challenge
