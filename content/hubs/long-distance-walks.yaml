@@ -722,6 +722,272 @@ events:
   entry_note: Anyone going beyond Hanakāpī'ai must have a valid camping permit, currently available 90 days in advance; the maximum stay in Nāpali Coast State Park is 5 nights. Hā'ena State Park needs an advance entry reservation (gohaena.com); Kalalau camping permit holders don't need the entry reservation, but overnight parking for them is reserved through the same site.
   note: Hawai'i State Parks says the trail crosses five valleys and is almost never level, and warns of flash floods and falling rocks.
   link: {label: 'Hawai''i DLNR State Parks: Kalalau Trail', url: 'https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/', checked: '2026-11-20'}
+- id: kerry-way
+  name: Kerry Way
+  series: independent
+  place: Loop from Killarney around the Iveragh Peninsula, County Kerry
+  country: Ireland
+  continent: europe
+  km: [232]
+  distances: 232.1 km (about 144 miles) loop; 9 days
+  climb: 5,310 m of ascent (the page's own description says about 5,400 m)
+  terrain: [hills, coast]
+  format: single
+  entry: [any]
+  entry_note: 'Starts and finishes in Killarney. Waymarked with a yellow arrow on a black background. Sport Ireland grades it strenuous and says dogs are not permitted on the Kerry Way. The page warns that the stretch between Derrycunnihy Church and Lord Brandon''s Cottage can flood, so ask locally.'
+  note: 'Circles the Iveragh Peninsula through Glenbeigh, Cahersiveen, Waterville, Sneem and Kenmare on quiet roads, open moorland, woodland, field paths and boreens. Off-road sections can be very wet and muddy, and the high point is 385 m at Windy Gap.'
+  link: {label: 'Sport Ireland: Kerry Way', url: 'https://www.sportireland.ie/outdoors/walking/trails/kerry-way', checked: '2026-12-16'}
+- id: rob-roy-way
+  name: Rob Roy Way
+  series: great-trail
+  place: Drymen to Pitlochry
+  country: Scotland
+  continent: europe
+  km: [127]
+  distances: 127 km (about 79 miles); 6 to 8 days. An optional extension via Glen Almond and Glen Quaich adds 27 km (17 miles), making 154 km
+  climb: 2,325 m of ascent
+  terrain: [hills, lowland]
+  format: single
+  entry: [any]
+  entry_note: 'Waymarked, but beyond Killin, on open hillside, the path is not always clearly defined. Scotland''s Great Trails suggests walking north-east to keep the prevailing wind at your back. Wild camping is legal if practiced responsibly under the Scottish Outdoor Access Code.'
+  note: 'Long sections share National Cycle Route 7, so the walking there is mainly on tarmac. Passes the Falls of Leny, the Glen Ogle viaduct, the Falls of Dochart at Killin and the Birks o'' Aberfeldy.'
+  link: {label: 'Scotland''s Great Trails: Rob Roy Way', url: 'https://www.scotlandsgreattrails.com/trail/rob-roy-way/', checked: '2026-12-16'}
+- id: raad-ny-foillan
+  name: Raad ny Foillan (Isle of Man Coastal Path)
+  series: independent
+  place: Loop around the Isle of Man coast, starting from Douglas
+  country: Isle of Man
+  continent: europe
+  km: [160]
+  distances: almost 100 miles (about 160 km) in 12 sections
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'Walk it in as many or as few stages as you like. Visit Isle of Man splits it into 12 sections, starting with Douglas Sea Terminal to Derbyhaven, and grades them from leisurely to strenuous (Port Erin to Niarbyl is strenuous). Report problems on the route via reportaproblem.im.'
+  note: 'The name means "The Way of the Gull" in Manx Gaelic. The path passes harbors, historic landmarks and wildlife, and mixes low-lying rocky stretches (Derbyhaven to Port St Mary) with plenty of uphill climbs (Port Erin to Niarbyl).'
+  link: {label: 'Visit Isle of Man: Raad ny Foillan Coastal Path', url: 'https://www.visitisleofman.com/see-and-do/active-and-adventure/walking-and-hiking/self-guided-walks/raad-ny-foillan-coastal-path', checked: '2026-12-16'}
+  more:
+  - {label: 'Visit Isle of Man: Raad ny Foillan sections', url: 'https://www.visitisleofman.com/see-and-do/active-and-adventure/walking-and-hiking/self-guided-walks/raad-ny-foillan-coastal-path/rnf-sections', checked: '2026-12-16'}
+- id: dales-way
+  name: Dales Way
+  series: independent
+  place: Ilkley (West Yorkshire) to Bowness-on-Windermere (Cumbria)
+  country: England
+  continent: europe
+  km: [128]
+  distances: 80 miles (128 km); most walkers take about 5 to 7 days
+  terrain: [lowland, hills]
+  format: single
+  month: [4, 5, 6, 7, 8, 9, 10]
+  entry: [any]
+  entry_note: 'Generally well waymarked, but the Dales Way Association advises carrying a map, guidebook or GPX route. Dog-friendly, with dogs on a lead where needed because some sections cross farmland with livestock. Accommodation includes B&Bs, inns, campsites and hostels. The association suggests walking between April and October, when the weather is generally milder and the days longer.'
+  note: 'Mostly riverside paths through the Yorkshire Dales National Park to the Lakeland foothills, with some high limestone pasture and peat moor. The association calls it one of the easier UK long-distance walks.'
+  activity: walk-the-dales-way
+  link: {label: 'Dales Way Association: The route', url: 'https://dalesway.org/the-route/', checked: '2026-12-16'}
+  more:
+  - {label: 'Dales Way Association: FAQs', url: 'https://dalesway.org/faqs/', checked: '2026-12-16'}
+- id: isle-of-wight-coastal-path
+  name: Isle of Wight Coastal Path
+  series: independent
+  place: Loop around the Isle of Wight via Cowes, Yarmouth, Brighstone, Niton, Sandown and Ryde
+  country: England
+  continent: europe
+  km: [109]
+  distances: 68 miles (about 109 km); six sections
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'Join from the ferry or hovercraft terminals at Yarmouth, Cowes or Ryde. Visit Isle of Wight says lots of walkers split it over a few days and plan where to stay in advance.'
+  note: 'Circles the whole island past sailing harbors, sandy beaches, Newtown Nature Reserve, the Needles and the chalk cliffs of Culver Down.'
+  activity: walk-the-isle-of-wight-coastal-path
+  link: {label: 'Visit Isle of Wight: Coastal Path', url: 'https://www.visitisleofwight.co.uk/things-to-do/walking/coastal-path', checked: '2026-12-16'}
+  more:
+  - {label: 'Visit Isle of Wight: Isle of Wight Walks', url: 'https://www.visitisleofwight.co.uk/things-to-do/walking', checked: '2026-12-16'}
+- id: otter-trail
+  name: Otter Trail
+  series: independent
+  place: Storms River Mouth to Nature's Valley, Garden Route National Park
+  country: South Africa
+  continent: africa
+  km: [45]
+  distances: 45 km (about 28 miles) by SANParks' daily distances, though its introduction says 42 km; 5 days and 4 nights, with days of 4.8 to 13.8 km
+  terrain: [coast]
+  format: single
+  entry: [huts]
+  entry_note: 'Book through SANParks. Each overnight stop has two six-bed huts and one toilet. Hikers must hand in a signed medical certificate and disclaimer. SANParks sets the minimum age at 12 and the maximum age at 65. Bring your own gas stove, pots and bedding. The Bloukrans River on day 4 is best crossed at low tide, and getting tide tables is the hiker''s job (escape route E6 if you cannot cross).'
+  note: 'Hugs the Tsitsikamma coast close to the surf, zigzagging up and down where the coastal plateau rises to about 200 m above steep cliffs.'
+  link: {label: 'SANParks: Otter Trail, Garden Route National Park', url: 'https://www.sanparks.org/parks/garden-route/what-to-do/activities/otter-trail', checked: '2026-12-16'}
+- id: jordan-trail
+  name: Jordan Trail
+  series: independent
+  place: Um Qais (north) to Aqaba (south)
+  country: Jordan
+  continent: asia
+  km: [675]
+  distances: more than 675 km (about 420 miles); 35 days of hiking in eight sections
+  terrain: [hills]
+  format: single
+  month: [2, 3, 4]
+  entry: [any]
+  entry_note: 'The Jordan Trail Association has waymarked the section from Um Qais to Ajloun. It recommends hiking with a local guide to reduce risk and links to lists of licensed guides. Its official Trail Pass is a hiking log and a document you can show to authorities; the site does not call it a required permit.'
+  note: 'Passes through 75 villages and towns, from the rolling wooded hills of the north to rugged wadis and cliffs above the Jordan Rift Valley. The association says March and April are best in the north, and February and March in the south.'
+  link: {label: 'Jordan Trail Association: About', url: 'https://www.jordantrail.org/about/', checked: '2026-12-16'}
+  more:
+  - {label: 'Jordan Trail Association: Planning your trip', url: 'https://www.jordantrail.org/planning-your-trip/', checked: '2026-12-16'}
+  - {label: 'Jordan Trail Association: Home', url: 'https://www.jordantrail.org/', checked: '2026-12-16'}
+- id: jeju-olle-trail
+  name: Jeju Olle Trail
+  series: independent
+  place: Network of routes around Jeju Island and its outlying islands
+  country: South Korea
+  continent: asia
+  km: [422]
+  distances: 422 km (about 262 miles) over 26 routes (21 main, 5 sub-routes) per Visit Jeju (page updated 2026); an older Visit Jeju page (2022) says 425 km over 26 trails. Each route takes about 1 to 8 hours
+  terrain: [coast, hills]
+  format: single
+  entry: [any]
+  entry_note: 'Each route is marked with directions and guiding flags. Visit Jeju does not mention any booking.'
+  note: 'Coastal and forest routes past beaches, farms and Gotjawal forest, some climbing oreum (volcanic cones), including Udo, Gapado and Chujado islands. Visit Jeju notes that Active Traveller magazine listed it among the world''s top 10 coastal walks. Opened in 2007.'
+  link: {label: 'Visit Jeju: Olle Trail', url: 'https://www.visitjeju.net/en/detail/view?contentsid=CNTS_200000000009571', checked: '2026-12-16'}
+  more:
+  - {label: 'Visit Jeju: A World''s Top 10 Coastal Walk: Jeju Olle Trails', url: 'https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000011293&menuId=DOM_000002100000000221', checked: '2026-12-16'}
+- id: inca-trail-to-machu-picchu
+  name: Inca Trail to Machu Picchu
+  series: independent
+  place: Piskacucho (Km 82 of the railway to Machu Picchu) to Machu Picchu
+  country: Peru
+  continent: south-america
+  km: [33.7]
+  distances: 'Main route (Route 1) 33.7 km (about 21 miles) in 4 days and 3 nights, per SERNANP; PromPerú describes the route as more than 40 km over 4 days, so the two official sources differ. SERNANP also lists a 3-day version from Km 82 (33 km) and a 1-day route from Chachabamba (Km 104, 10.5 km)'
+  terrain: [mountain]
+  format: single
+  month: [4, 5, 6, 7, 8, 9, 10]
+  entry: [permit, guide]
+  entry_note: 'Entry to the Inca Trail network is only through travel and tourism agencies authorized by the Historic Sanctuary of Machupicchu (SERNANP publishes the list of authorized agencies), and a paid entry ticket is required (SERNANP lists fees for Routes 1 to 5). Trail hours are 05:30 to 14:00. Use is governed by the Inca Trail Network tourist-use regulation (Resolución Presidencial 336-2016-SERNANP), which SERNANP recommends reading before you go.'
+  note: 'Part of the Inca road network (Qhapaq Ñan) through the Historic Sanctuary of Machupicchu, crossing the Warmiwañusca (Dead Woman''s) Pass and ending at the Inca citadel. SERNANP recommends April to October; November to March is the rainy season.'
+  activity: hike-the-inca-trail-to-machu-picchu
+  link: {label: 'SERNANP: Historic Sanctuary of Machupicchu', url: 'https://visitaareasnaturales.sernanp.gob.pe/en/anps/historic-sanctuary-of-machupicchu/', checked: '2026-12-16'}
+  more:
+  - {label: 'PromPerú (peru.travel): Inca Trail to Machupicchu, one of the best backpacking trips around the world', url: 'https://www.peru.travel/news/inca-trail-to-machupicchu-one-of-the-best-backpacking-trips-around-the-world', checked: '2026-12-16'}
+- id: torres-del-paine-w-trek
+  name: W Trek (Circuito W), Torres del Paine
+  series: independent
+  place: Torres del Paine National Park, from the Laguna Amarga entrance area to Paine Grande (catamaran across Lake Pehoé)
+  country: Chile
+  continent: south-america
+  km: [70]
+  distances: '70 km (about 43 miles); Chile Travel gives 5 days in its itinerary and 4 to 6 days on its W Circuit page'
+  terrain: [mountain]
+  format: single
+  entry: [huts, permit]
+  entry_note: 'You must have a confirmed reservation for every night in the refugios or campsites before arriving, and Chile Travel advises booking six months or more ahead; camping is only allowed in designated areas. CONAF requires advance registration (Booking Patagonia Safety Passport, separate from the park entry ticket) for the Coirón to Paine Grande section until 31 March 2027, and you must show it with your park entry and campsite reservations. In winter (the 2026 winter season ran to 30 August) CONAF required a specialized guide on the W and the Base Torres trail, and the W was closed to the public in June and July 2026. Walking only on marked trails and only in daylight; no fires or stoves outside authorized areas.'
+  note: 'Linear route through the Ascencio, French and Grey valleys past Lake Nordenskjöld, the Cuernos del Paine and the Grey Glacier, with long walking days (the W Circuit page says up to eight hours a day; the itinerary gives 8 to 10 hours on day 2). Chile Travel gives the season as spring and summer.'
+  activity: hike-torres-del-paine-w
+  link: {label: 'CONAF: Parque Nacional Torres del Paine', url: 'https://www.conaf.cl/parque_nacionales/parque-nacional-torres-del-paine/', checked: '2026-12-16'}
+  more:
+  - {label: 'Chile Travel: Torres del Paine W Trek, the definitive guide', url: 'https://chile.travel/en/itineraries/torres-del-paine-w-trek-the-definitive-guide/', checked: '2026-12-16'}
+  - {label: 'Chile Travel: W Circuit', url: 'https://chile.travel/en/attractions/w-circuit/', checked: '2026-12-16'}
+  - {label: 'CONAF: CONAF exigirá guía especializado en el Parque Nacional Torres del Paine', url: 'https://www.conaf.cl/conaf-exigira-guia-especializado-en-el-parque-nacional-torres-del-paine/', checked: '2026-12-16'}
+  - {label: 'CONAF: Cierre temporal del circuito W durante junio y julio', url: 'https://www.conaf.cl/conaf-informa-cierre-temporal-del-circuito-w-durante-junio-y-julio-por-condiciones-para-operar-en-invierno/', checked: '2026-12-16'}
+- id: bruce-trail
+  name: Bruce Trail
+  series: independent
+  place: Niagara to Tobermory, Ontario
+  country: Canada
+  continent: north-america
+  km: [900]
+  distances: 'Over 900 km (about 560 miles) of main trail, plus over 450 km (about 280 miles) of side trails'
+  terrain: [hills]
+  format: single
+  entry: [any]
+  entry_note: 'Main trail blazed with white painted rectangles, side trails with blue; if you go about 20 meters without seeing a blaze, turn back. Camping only in designated areas (camping elsewhere counts as trespassing). No bikes, horses or motor vehicles except on road sections and where permission is posted; dogs on leash, and not allowed in a few areas. Parking reservations are required in season at Lion''s Head and the Grotto in Bruce Peninsula National Park.'
+  note: 'Follows the Niagara Escarpment past cobble beaches, meadows, waterfalls, rocky crevices and old-growth forest, with stone cairns at each end. The Bruce Trail Conservancy calls it Canada''s oldest and longest marked footpath.'
+  link: {label: 'Bruce Trail Conservancy: Explore the trail', url: 'https://brucetrail.org/explore-the-trail/', checked: '2026-12-16'}
+- id: long-trail-vermont
+  name: Long Trail
+  series: independent
+  place: Massachusetts border to the Canadian border, Vermont
+  country: USA
+  continent: north-america
+  km: [438]
+  distances: '272 miles (about 438 km); the Green Mountain Club gives 20 to 30 days (3 to 4 weeks) for an end-to-end hike in one place and an average of 21 to 25 days in another'
+  terrain: [mountain]
+  format: single
+  month: [7, 8, 9]
+  entry: [any]
+  entry_note: 'The Green Mountain Club says individual hikers do not need a permit (some groups may need a special-use permit from the Green Mountain National Forest or the state). More than 70 free, first-come, first-served shelters and tent sites; use designated sites where possible, no tenting above 2,500 feet, and food storage is required in the national forest. White blazes mark the Long Trail, blue blazes its 88 side trails. Most hikers go north from Massachusetts, where the terrain starts gentler.'
+  note: 'Runs the length of Vermont''s Green Mountains; the Green Mountain Club calls it the oldest long-distance hiking trail in the United States. The club recommends starting in July, August or September (June is popular but may still have snow); April and May are mud season, when high-elevation hiking is discouraged.'
+  link: {label: 'Green Mountain Club: The Long Trail', url: 'https://greenmountainclub.org/hike/the-long-trail/', checked: '2026-12-16'}
+  more:
+  - {label: 'Green Mountain Club: Thru-Hiking', url: 'https://greenmountainclub.org/hike/thru-hiking/', checked: '2026-12-16'}
+- id: colorado-trail
+  name: Colorado Trail
+  series: independent
+  place: Denver to Durango
+  country: USA
+  continent: north-america
+  km: [912]
+  distances: '567 miles (about 912 km); Collegiate East and Collegiate West versions are 486 and 491 miles (about 782 and 790 km); a thru-hike generally takes 4 to 6 weeks'
+  climb: 'about 89,000 ft (about 27,100 m) of total gain on the stats panel, while the text says more than 90,000 ft; high point 13,271 ft (about 4,045 m), average elevation 10,300 ft (about 3,140 m)'
+  terrain: [mountain]
+  format: single
+  month: [7, 8, 9]
+  entry: [any]
+  entry_note: 'The Colorado Trail Foundation says no permit is needed except in wilderness areas, where a free self-service permit is required; a State Wildlife Area Pass may be needed for the first half-mile of Segment 12. Camping is allowed on most of the trail, but not in Waterton Canyon, and it should be avoided on private land. Considered well marked by western standards, but carry a guide.'
+  note: 'Crosses six national forests, six wilderness areas and eight of Colorado''s mountain ranges at high altitude. The foundation describes the season as primarily July, August and September (its FAQ says July and August), with lingering snow before and fall storms after.'
+  link: {label: 'Colorado Trail Foundation: The Trail', url: 'https://coloradotrail.org/trail/', checked: '2026-12-16'}
+  more:
+  - {label: 'Colorado Trail Foundation: Traveling the CT', url: 'https://coloradotrail.org/traveling-the-ct/', checked: '2026-12-16'}
+  - {label: 'Colorado Trail Foundation: FAQ', url: 'https://coloradotrail.org/traveling-the-ct/faq/', checked: '2026-12-16'}
+- id: arizona-trail
+  name: Arizona National Scenic Trail
+  series: us-nst
+  place: US–Mexico border to the Utah border
+  country: USA
+  continent: north-america
+  km: [1287]
+  distances: 800 miles (about 1,287 km) in 43 passages
+  terrain: [mountain]
+  format: single
+  entry: [permit]
+  entry_note: 'No permit is needed for the long-distance hike itself, but overnight camping and some parks need them, issued by each land agency, not the Arizona Trail Association. Saguaro National Park needs an entrance and a camping permit (developed campgrounds only); Grand Canyon needs a camping permit, with camping only at the Bright Angel and Cottonwood campgrounds (the 31 August 2026 update says Bright Angel Campground is closed). Crossing the roughly 91 miles of State Trust Land needs no permit if you stay in the trail corridor. As of 31 August 2026, 16 miles in the Grand Canyon (Passage 38, The Tipoff to North Kaibab Trailhead) were closed by flooding, so there was no continuous Mexico-to-Utah route for autumn 2026; the final mile at the border is also closed for border wall construction.'
+  note: 'Links the Sonoran Desert, sky island ranges, the Grand Canyon and the Kaibab Plateau.'
+  link: {label: 'Arizona Trail Association: The Trail', url: 'https://aztrail.org/the-trail/', checked: '2026-12-16'}
+  more:
+  - {label: 'Arizona Trail Association: Permits', url: 'https://aztrail.org/explore/permits/', checked: '2026-12-16'}
+  - {label: 'Arizona Trail Association: UPDATE for Autumn 2026 Thru-Hikers & Riders', url: 'https://aztrail.org/update-for-autumn-2026-thru-hikers-riders/', checked: '2026-12-16'}
+- id: ice-age-trail
+  name: Ice Age National Scenic Trail
+  series: us-nst
+  place: Interstate State Park (St. Croix Falls) to Potawatomi State Park (Sturgeon Bay), Wisconsin
+  country: USA
+  continent: north-america
+  km: [1930]
+  distances: 'About 1,200 miles (about 1,930 km), of which nearly 700 miles (about 1,130 km) are yellow-blazed trail segments and about 500 miles are unmarked connecting routes, typically rural roads and highways (an NPS FAQ answer also gives nearly 600 miles of open trail)'
+  terrain: [lowland, hills]
+  format: single
+  entry: [any]
+  entry_note: 'Completed segments are blazed yellow; connecting routes are unmarked. Camping is at drive-in campgrounds or walk-in sites in national, state and county forests and parks, so check with the local land manager. Open for hiking, backpacking and snowshoeing; biking only on some sections, no horses.'
+  note: 'Follows a landscape sculpted by glacial ice across Wisconsin. The NPS notes it is one of 11 National Scenic Trails and one of three lying entirely within one state.'
+  link: {label: 'Ice Age Trail Alliance: About the Ice Age National Scenic Trail', url: 'https://www.iceagetrail.org/explore/explore-the-trail/ice-age-trail/', checked: '2026-12-16'}
+  more:
+  - {label: 'National Park Service: Ice Age National Scenic Trail FAQs', url: 'https://www.nps.gov/iatr/faqs.htm', checked: '2026-12-16'}
+- id: superior-hiking-trail
+  name: Superior Hiking Trail
+  series: independent
+  place: Duluth area to the 270-degree Overlook near the Canadian border, Minnesota
+  country: USA
+  continent: north-america
+  km: [483]
+  distances: 'About 300 miles (about 483 km), not counting spur trails; full thru-hikes generally take 2 to 4 weeks'
+  terrain: [hills]
+  format: single
+  entry: [any]
+  entry_note: 'The Superior Hiking Trail Association says there are no reservations, fees or permits for its 94 campsites, which are shared and cannot be reserved; camping outside designated sites is prohibited along the whole trail. Shuttles can be fully booked in late summer and early fall.'
+  note: 'Gentler in the south and remote in the north, with plenty of roots and rocks, and weather that can change fast along Lake Superior. The association advises preparing for three-season conditions May to October.'
+  link: {label: 'Superior Hiking Trail Association: Thru-Hiking', url: 'https://superiorhiking.org/thru-hiking/', checked: '2026-12-16'}
+  more:
+  - {label: 'Superior Hiking Trail Association: FAQs', url: 'https://superiorhiking.org/faqs/', checked: '2026-12-16'}
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
@@ -859,3 +1125,85 @@ guides:
   - {label: 'Nepal Tourism Board: TIMS Card', url: 'https://ntb.gov.np/plan-your-trip/before-you-come/tims-card', checked: '2026-11-20'}
   - {label: 'Spain.info: The French Way of Saint James', url: 'https://www.spain.info/en/camino-santiago/french-way-camino-santiago/', checked: '2026-11-20'}
   - {label: 'NHS: Altitude sickness', url: 'https://www.nhs.uk/conditions/altitude-sickness/', checked: '2026-11-20'}
+- slug: ticks-heat-and-sun-on-a-long-walk
+  title: 'Ticks, heat and sun on a long-distance walk'
+  short: Ticks, heat and sun
+  seo_title: 'Ticks, heat and sun on long-distance walks: UK and US advice'
+  description: 'How to avoid tick bites and spot Lyme disease, tell heat exhaustion from heatstroke, stay sun-safe and drink enough on a long walk, using NHS, UKHSA and CDC advice.'
+  standfirst: 'Long days on the trail mean long grass, open sky and hot afternoons. Here is what the NHS, the UK Health Security Agency and the CDC advise on ticks, heat and sun, side by side, so you can plan for them and keep walking.'
+  detail:
+  - h: Where and when you meet ticks
+    p:
+    - 'The NHS says ticks that can cause Lyme disease are found across the UK, and that high-risk places include grassy and wooded areas in southern England and the Scottish Highlands. Ticks live in woods and long grass, and sometimes in urban parks and gardens. They do not jump or fly: they attach to people or animals that brush past them. Not all ticks carry the bacteria that cause Lyme disease.'
+    - 'The UK Health Security Agency (UKHSA) says cases of Lyme disease peak in the spring and summer months. Cases were reported in every region, but most confirmed cases in 2024 were in the South West, the South East and London.'
+    - 'In the US, the CDC says ticks live in grassy, brushy or wooded areas, or on animals, and that many people pick up ticks in their own yard or neighborhood. Ticks are most active in warmer months, April through September, but you can meet them year-round.'
+  - h: Avoiding tick bites on the trail
+    list:
+    - 'Stay on clearly defined paths and avoid brushing against vegetation (NHS and UKHSA).'
+    - 'Cover your skin and tuck your pants (trousers) into your socks, the NHS advises. Light-colored clothing makes ticks easier to spot.'
+    - 'Use insect repellent. The NHS and UKHSA both name DEET. The CDC advises a repellent registered with the US Environmental Protection Agency (EPA) that contains DEET, picaridin, IR3535, oil of lemon eucalyptus (OLE), PMD or 2-undecanone; look for an EPA registration number on the label. The EPA has a search tool to help you choose.'
+    - 'The CDC also suggests treating boots, clothing and camping gear with permethrin, or buying gear that is already treated.'
+    - 'If you use sunscreen as well, the CDC says to put the sunscreen on first and the repellent after.'
+  - h: Checking for ticks and removing one
+    p:
+    - 'UKHSA advises checking for ticks on all parts of the body soon after spending time outdoors, and checking your clothing too. The CDC lists the places to look closely: under the arms, in and around the ears, inside the belly button, the backs of the knees, in and around the hair, between the legs and around the waist. It also advises checking your daypack and coat, showering within two hours of coming indoors, and tumble-drying clothes on high heat for 10 minutes (damp clothes may need longer).'
+    - 'UKHSA says to remove an attached tick as soon as you find it. The NHS advises using fine-tipped tweezers or a tick-removal tool: grasp the tick as close to the skin as possible, pull slowly upward without squeezing or crushing it, dispose of it, then clean the bite with antiseptic or soap and water.'
+    - 'The CDC adds: pull away from the skin with steady, even pressure, and do not twist or jerk, which can leave mouthparts in the skin. If mouthparts stay in and are hard to remove, leave them; the skin usually pushes them out as it heals. Clean the bite and your hands with soap and water, rubbing alcohol or hand sanitizer, then check your body for other ticks.'
+    - 'Do not use petroleum jelly, heat, nail polish or other substances to make a tick let go. The CDC warns this may agitate the tick and force infected fluid into the skin.'
+    - 'The NHS says the risk of illness after a tick bite is low, and no further action is needed unless a rash appears or you feel unwell.'
+  - h: Signs of Lyme disease and when to get help
+    p:
+    - 'The NHS says a round or oval rash around the bite can be an early sign. It usually appears 1 to 4 weeks after the bite but can take up to 3 months, can last several weeks, and may gradually spread. It may have a darker or lighter center and is usually not hot or itchy. On white skin it looks pink, red or purple; on brown or black skin it is harder to see and may look like a bruise. Flu-like symptoms, such as fever or chills, headache, muscle and joint pain and tiredness, can appear days or weeks after a bite.'
+    - 'The CDC says the rash appears in about 70 to 80 percent of infected people, 3 to 30 days after the bite (on average about 7 days). It can spread to 12 inches (30 cm) or more and sometimes clears in the middle, but it does not always look like a classic bull''s-eye.'
+    - 'In the UK, the NHS says to ask for an urgent GP appointment or get help from NHS 111 (by phone or online) if you were bitten by a tick, or visited an area where infected ticks might be in the past 3 months, and you feel unwell with flu-like symptoms or have a round or oval rash. Mention any recent time in forests or grassy areas. UKHSA says to contact your GP (family doctor) or dial 111 if you notice a spreading circular rash, flu-like symptoms, nerve pain or a facial droop within a few weeks of a tick bite, and that prompt treatment with antibiotics is effective.'
+    - 'In the US, the CDC says to see your doctor if you develop a rash or fever in the weeks after removing a tick. Tell them about the bite, when it happened and where you were likely to have picked up the tick.'
+  - h: Planning a hot day's walk
+    list:
+    - 'Walk earlier or later. The NHS advises avoiding the sun between 11am and 3pm and avoiding extreme exercise. The CDC suggests scheduling activity earlier or later in the day, when it is cooler, and limiting outdoor activity at midday.'
+    - 'Start slowly and build up gradually, the CDC advises.'
+    - 'Check the forecast. In the US, the CDC points to its HeatRisk Dashboard, searchable by zip code, and suggests checking air quality too. The NHS suggests checking the UV index.'
+    - 'Wear loose, light-colored clothing (NHS and CDC).'
+    - 'Drink more cold drinks, especially when you are active, and avoid drinking too much alcohol (NHS). The CDC says to drink more water than usual and not to wait until you are thirsty.'
+  - h: Heat exhaustion and heatstroke
+    p:
+    - 'The NHS lists the signs of heat exhaustion as tiredness, dizziness, headache, feeling or being sick, heavy sweating with pale, clammy skin, muscle cramps, a high temperature, strong thirst and irritability. The CDC''s list includes heavy sweating, cold and clammy skin, a fast, weak pulse, nausea or vomiting, cramps and fainting.'
+    - 'What to do, according to the NHS: move the person somewhere cool and remove extra clothing; give them water, or an isotonic sports drink or rehydration powder to replace lost salt; cool their skin with cool water and fanning, or cold packs wrapped in cloth under the armpits or on the neck; and stay with them. They should start to improve within 30 minutes. If you are struggling to treat the symptoms or need advice, call NHS 111 or use 111 online.'
+    - 'The CDC says to move to a cool place, loosen clothing, apply cool wet cloths and sip water, and to get medical help right away if the person is vomiting, if symptoms get worse, or if they last longer than 1 hour. If you feel faint or weak while active, the CDC says to stop and get to a cool place.'
+    - 'The NHS counts still being unwell after 30 minutes of resting in a cool place, being cooled and drinking fluids as a sign of heatstroke. Other signs include a very high temperature, hot skin that is not sweating, fast breathing or heartbeat, confusion, seizures and loss of consciousness. Heatstroke is a medical emergency.'
+    - 'In the UK, the NHS says to call 999 if you suspect heatstroke, and not to drive yourself to hospital. While you wait, cool the person with a wet sheet, fanning or cold water. If they lose consciousness, put them in the recovery position and tell the ambulance service; check their breathing and pulse, and start CPR if they show no sign of life.'
+    - 'In the US, the CDC lists heat stroke signs as a body temperature of 103°F or higher, hot skin, a fast, strong pulse, confusion and passing out. It says to call 911 right away, move the person somewhere cooler, cool them with cool cloths or a cool bath, and not to give them anything to drink.'
+  - h: Staying sun-safe
+    p:
+    - 'The NHS advises avoiding strong sun in the UK from 11am to 3pm, March to October, and considering skin protection when the UV index reaches 3 or higher. The CDC also advises protecting your skin when the UV index is 3 or higher, and says UV is strongest in the continental US from roughly 10am to 4pm daylight saving time. It reminds you that UV still reaches you on cloudy and cool days, and reflects off water, sand, cement and snow.'
+    - 'Clothing and hat: the NHS recommends a wide-brimmed hat and covering clothes in close-weave fabric. The CDC suggests a brim that goes all the way around and shades your face, ears and the back of your neck; a baseball cap needs extra cover for ears and neck, sunscreen or shade.'
+    - 'Sunglasses: the NHS suggests wraparound lenses or wide arms, with the CE mark and British Standard marking. The CDC says to choose sunglasses that block both UVA and UVB rays, with wraparound styles working best.'
+    - 'Sunscreen: the NHS advises at least SPF 30 with at least 4-star UVA protection. The CDC advises broad-spectrum sunscreen of SPF 15 or higher, applied thickly to all exposed skin. The NHS says an adult covering the whole body needs roughly 6 to 8 teaspoons, and that applying it thinly reduces protection.'
+    - 'Reapply: the NHS says every 2 hours and after sweating, toweling or rubbing; the CDC says if you stay out more than 2 hours and after sweating or toweling off. Check the date too: the NHS points to the open-jar symbol, which shows how many months sunscreen lasts once opened, and the CDC says sunscreen without an expiration date lasts no more than 3 years.'
+  - h: Drinking enough on long hot days
+    p:
+    - 'The NHS says sweating a lot after exercise and too long in the sun or heat can both cause dehydration. Signs include thirst, headache, light-headedness, dizziness, tiredness, a dry mouth, lips and tongue, dark yellow, strong-smelling pee and peeing less often than usual. It suggests drinking enough during the day that your pee is pale.'
+    - 'The CDC advises drinking more water than usual in the heat and not waiting until you are thirsty. It notes that muscle cramping may be an early sign of heat-related illness.'
+    - 'If you are dehydrated, the NHS suggests water or diluted sugar-free squash (fruit cordial), starting with small sips if you feel sick, and avoiding caffeine and alcohol. A pharmacist can recommend oral rehydration solutions to replace the sugar, salts and minerals your body has lost.'
+    - 'The NHS says to ask for an urgent GP appointment or contact NHS 111 if you have dizziness on standing that does not go away, dark yellow pee or peeing less than normal, or a fast breathing or heart rate. It says to call 999 or go to A&E (the emergency department) for blue, gray, pale or blotchy skin, lips or tongue, cold skin, difficulty breathing, confusion, or being sleepier than normal or hard to wake, and not to drive yourself.'
+  faq:
+  - {q: 'Do I need to see a doctor after every tick bite?', a: 'Not necessarily. The NHS says the risk of illness after a tick bite is low and no further action is needed unless a rash appears or you feel unwell. If either happens, ask for an urgent GP appointment or contact NHS 111 in the UK; the CDC says to see your doctor in the US. Tell them about the bite.'}
+  - {q: 'Are ticks only a summer problem?', a: 'They are most common then, but not only then. UKHSA says Lyme disease cases peak in spring and summer, and the CDC says ticks are most active from April through September but can be met year-round.'}
+  - {q: 'How do I tell heat exhaustion from heatstroke?', a: 'The NHS says someone with heat exhaustion should start to improve within 30 minutes of cooling down, resting and drinking. It counts still being unwell after 30 minutes of rest, cooling and fluids as a sign of heatstroke, along with signs such as hot skin that is not sweating, confusion, fast breathing and seizures. Heatstroke is an emergency: the NHS says to call 999 in the UK, and the CDC says to call 911 in the US.'}
+  - {q: 'Which sunscreen should I pack?', a: 'The NHS advises at least SPF 30 with at least 4-star UVA protection. The CDC advises broad-spectrum sunscreen of SPF 15 or higher. The NHS says to reapply every 2 hours and after sweating; the CDC says to reapply if you are out for more than 2 hours and after sweating.'}
+  kit:
+  - {name: Tick remover, why: 'Check that it is a tick-removal tool or fine-tipped tweezers, the two options the NHS and UKHSA name. UKHSA says to remove an attached tick as soon as you find it.', url: 'https://www.amazon.co.uk/s?k=tick+remover'}
+  - {name: Insect repellent, why: 'Check the active ingredient on the label. The NHS and UKHSA name DEET; the CDC lists DEET, picaridin, IR3535, oil of lemon eucalyptus, PMD and 2-undecanone.', url: 'https://www.amazon.co.uk/s?k=insect+repellent+deet'}
+  - {name: Wide-brimmed sun hat, why: 'Check that the brim goes all the way around and shades your face, ears and the back of your neck, and that the fabric is tightly woven, as the CDC describes.', url: 'https://www.amazon.co.uk/s?k=wide+brimmed+sun+hat'}
+  - {name: Sunscreen SPF 30+, why: 'Check the label for SPF 30 or higher and at least 4-star UVA protection (the NHS guide), and the open-jar symbol showing how long it lasts once opened.', url: 'https://www.amazon.co.uk/s?k=sunscreen+spf+30+4+star+uva'}
+  sources:
+  - {label: 'NHS: Lyme disease', url: 'https://www.nhs.uk/conditions/lyme-disease/', checked: '2026-12-16'}
+  - {label: 'UKHSA (GOV.UK): UKHSA reminds public to stay tick aware this summer', url: 'https://www.gov.uk/government/news/ukhsa-reminds-public-to-stay-tick-aware-this-summer', checked: '2026-12-16'}
+  - {label: 'CDC: Preventing Tick Bites', url: 'https://www.cdc.gov/ticks/prevention/index.html', checked: '2026-12-16'}
+  - {label: 'CDC: What to Do After a Tick Bite', url: 'https://www.cdc.gov/ticks/after-a-tick-bite/index.html', checked: '2026-12-16'}
+  - {label: 'CDC: Signs and Symptoms of Untreated Lyme Disease', url: 'https://www.cdc.gov/lyme/signs-symptoms/index.html', checked: '2026-12-16'}
+  - {label: 'NHS: Heat exhaustion and heatstroke', url: 'https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/', checked: '2026-12-16'}
+  - {label: 'CDC: Heat-Related Illnesses (PDF)', url: 'https://www.cdc.gov/extreme-heat/media/pdf/Heat_Related_Illness.pdf', checked: '2026-12-16'}
+  - {label: 'CDC: Heat and Athletes', url: 'https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html', checked: '2026-12-16'}
+  - {label: 'NHS: Sunscreen and sun safety', url: 'https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/', checked: '2026-12-16'}
+  - {label: 'CDC: Sun Safety Facts', url: 'https://www.cdc.gov/skin-cancer/sun-safety/index.html', checked: '2026-12-16'}
+  - {label: 'NHS: Dehydration', url: 'https://www.nhs.uk/conditions/dehydration/', checked: '2026-12-16'}
