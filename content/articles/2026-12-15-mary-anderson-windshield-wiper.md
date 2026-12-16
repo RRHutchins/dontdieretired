@@ -20,7 +20,10 @@ social_text: |-
 
   Which everyday thing would you like to know the story behind?
 social_reviewed: "2026-12-15, Claude Sonnet"
-photo_social: false  # no photo yet; queued for the Photos workflow on 15 Dec 2026, and today's pack goes out before one can be checked (§6l)
+photo_file: "File:Münster, Stadthaus 3, Straßenbahn -- 2018 -- 0960-2.jpg"
+photo_caption: "Inside railcar 65, a preserved tram (streetcar) in Münster, Germany, photographed in 2018: a window wiper worked by a handle from inside. Münster's trams ran from 1901 to 1954. This is not Mary Anderson's own design."
+photo_alt: "The front window of an old wooden tram, seen from inside, with a metal wiper arm hanging across the glass and a handle with a black knob above the window to move it."
+photo_social: false  # photo chosen 16 Dec 2026; the 15 Dec pack has already gone out and is not rewritten (§6d)
 lesson: "A daily nuisance everyone puts up with is often an invention waiting to happen, even if the world takes years to catch up."
 standfirst: "Mary Anderson, a Birmingham, Alabama, property developer, watched a streetcar driver in New York struggle to see through the snow. Her answer, patented in 1903, was a blade worked by a handle from inside. The firm she approached about it said no."
 summary: "How Mary Anderson of Birmingham, Alabama, came to patent a 'window cleaning device' in 1903 after a snowy streetcar ride in New York, why no company would buy it, where the accounts of her story disagree, the rival British claim of Gladstone Adams of Whitley Bay, and where to see and read about both."

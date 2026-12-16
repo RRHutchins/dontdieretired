@@ -11,6 +11,7 @@ art: mountains
 photo_file: "File:BORMIO panoramica.jpg"
 photo_caption: "Bormio, the Alpine town in Lombardy where the figure skating at the 2024 Winter World Masters Games was held, seen in winter (2020)."
 photo_alt: "A snowy valley town spread across the valley floor, with forested slopes and snow-covered mountain peaks behind it under a blue sky with small white clouds."
+photo_checked: 2026-12-16
 photo_social: false  # photo chosen 15 Dec 2026; the 14 Dec pack has already gone out and is not rewritten (§6d)
 hook: "Susan Edwards works at a DIY shop and trains two or three hours a week. In Italy, she won world masters gold."
 social_card: "Susan Edwards works the front desk at a home-improvement shop. In the Italian Alps, she won figure skating gold."
