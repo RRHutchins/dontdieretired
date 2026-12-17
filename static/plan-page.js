@@ -5,9 +5,9 @@
    or content/planner.yaml (in the page as #pl-data), and a plan's training sessions from the guidance engine
    (/planner/training/<event>.json, day 6), drawn a week at a time. Nothing leaves the browser.
    Planner Plus day 15 (RUNBOOK §6t): the box offers two ways. "Plan it yourself" (free): the links only (DDRPlan.diy),
-   nothing saved. The dated planner: for everyone while the paywall is off ('open'), for members once it is on
-   ('member'); anyone else ('guest', static/plus.js) sees what Plus does, the price and the sample plan, and a plan
-   already saved in this browser stays visible read-only (calendar file and Remove still work: it is their own data).
+   nothing saved. The dated planner: free for everyone in the browser since 17 Dec 2026 (RUNBOOK §6x row 2; it was
+   members-only from the 24 Nov launch). Planner Plus adds what needs an account (every device, the calendar address):
+   a reader without it ('guest', static/plus.js) sees one line saying so once a plan is saved, never a locked plan.
    The sample page (/planner-plus/sample/) uses this file too, with data-pl-sample: one fixed plan, read-only. */
 (function () {
   const P = window.DDRPlan, L = window.DDRList, box = document.querySelector('[data-pl]'), raw = document.getElementById('pl-data');
@@ -15,9 +15,12 @@
   let data; try { data = JSON.parse(raw.textContent); } catch (e) { return; }
   const A = data.a, S = data.s, N = S.notes, id = A.id, X = data.x || {}, PP = S.plus || {};
   let sample = null; try { sample = box.dataset.plSample ? JSON.parse(box.dataset.plSample) : null; } catch (e) { return; }
-  // 'pending' until static/plus.js answers, then 'open' | 'member' | 'guest'; 'sample' on the sample page
+  // 'pending' until the page is ready, then 'free' (anyone can plan, §6x row 2); 'sample' on the sample page (read-only)
   let mode = sample ? 'sample' : 'pending';
-  const ro = () => mode !== 'open' && mode !== 'member';   // nothing can be changed or added (pending counts, so nothing slips through)   // X: the planner entries of the nearby and goes-well-with activities (day 10)
+  // Planner Plus, from static/plus.js: 'pending' | 'open' (no paywall) | 'member' | 'guest'. It changes only words: the
+  // "kept on your account" note for a signed-in member, and the "what Plus adds" line for a guest.
+  let plus = 'pending', early = false;
+  const ro = () => mode !== 'free';   // X: the planner entries of the nearby and goes-well-with activities (day 10)
   const $ = (s, r = box) => r.querySelector(s), $$ = (s, r = box) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fill = (t, v) => String(t || '').replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
@@ -232,9 +235,9 @@
       const ses = plan.steps.filter(x => x.week).length, other = plan.steps.length - ses;
       html += '<p class="meta">' + other + ' steps' + (ses ? ' and ' + ses + ' training sessions' : '') + ', from ' + esc(P.longDate(plan.starts)) + '. Each one says why it comes when it does.</p>';
       // a saved plan says so at the top, not only after its last step (interface day, row 24c)
-      if (saved && (mode === 'open' || mode === 'member')) html += '<p class="pl-inyear-top"><strong>In My year ✓</strong> <a href="' + yearHref(plan) + '">See it in My year</a></p>';
+      if (saved && mode === 'free') html += '<p class="pl-inyear-top"><strong>In My year ✓</strong> <a href="' + yearHref(plan) + '">See it in My year</a></p>';
       // ...and a plan not yet saved says that at the top too, with the button to save it (review finding 1, 24 Nov 2026)
-      if (!saved && (mode === 'open' || mode === 'member')) html += '<div class="pl-unsaved"><p><strong>' + esc(N.unsaved_head) + '</strong> ' + esc(N.unsaved) + '</p><p class="pl-acts"><button type="button" class="btn" data-pl-save>' + esc(N.save_btn) + '</button></p></div>';
+      if (!saved && mode === 'free') html += '<div class="pl-unsaved"><p><strong>' + esc(N.unsaved_head) + '</strong> ' + esc(N.unsaved) + '</p><p class="pl-acts"><button type="button" class="btn" data-pl-save>' + esc(N.save_btn) + '</button></p></div>';
     }
     html += '</div>';
     if (notes.length) html += '<ul class="pl-notes">' + notes.map(n => '<li>' + esc(n) + '</li>').join('') + '</ul>';
@@ -271,22 +274,25 @@
     // the safety line is its own dated step ("Before you go: stay safe"), and stays on the page above
     if (hasAff) html += '<p class="disclosure">' + esc(N.affiliate) + '</p>';
     if (mode === 'sample') { out.innerHTML = html; return; }
-    if (mode === 'guest') {   // a plan saved in this browser before the paywall (or by a lapsed member): see it, keep it, remove it
-      html += '<div class="pl-saved pl-ro"><p>' + esc(PP.saved_ro) + '</p><p><a href="' + yearHref(plan) + '">See it in My year</a></p>'
-        + '<div class="pl-cal"><p class="pl-acts"><button type="button" class="btn btn-small" data-pl-ics>Add to my calendar</button></p><p class="meta">' + esc(N.cal_help) + '</p><p class="pl-calmsg" data-pl-calmsg role="status" aria-live="polite"></p></div>'
-        + '<p class="pl-acts"><a class="btn btn-small" href="/account/">' + esc(PP.join) + '</a><button type="button" class="btn btn-small btn-ghost" data-pl-clear>Remove this plan</button></p></div>';
-      out.innerHTML = html; return;
-    }
     html += saved
-      ? '<div class="pl-saved"><p><strong>In My year ✓</strong> <a class="btn btn-small" href="' + yearHref(plan) + '">See it in My year</a> <a href="/list/#mine">See my list</a></p><p class="meta">' + esc(savedNote()) + '</p>'
+      ? '<div class="pl-saved"><p><strong>In My year ✓</strong> <a class="btn btn-small" href="' + yearHref(plan) + '">See it in My year</a> <a href="/list/#mine">See my list</a></p><p class="meta" data-pl-savednote>' + esc(savedNote()) + '</p>'
         + '<div class="pl-cal"><p class="pl-acts"><button type="button" class="btn btn-small" data-pl-ics>Add to my calendar</button></p><p class="meta">' + esc(N.cal_help) + '</p><p class="pl-calmsg" data-pl-calmsg role="status" aria-live="polite"></p></div>'
-        + '<p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" data-pl-change>' + (A.event ? 'Change the date or starting point' : 'Change the date') + '</button><button type="button" class="btn btn-small btn-ghost" data-pl-clear>Remove this plan</button></p></div>'
-      : '<div class="pl-unsaved pl-unsaved-end"><p><strong>' + esc(N.unsaved_head) + '</strong> ' + esc(N.unsaved_end) + '</p><p class="pl-acts"><button type="button" class="btn" data-pl-save>' + esc(N.save_btn) + '</button></p><p class="meta">' + esc(savedNote()) + '</p></div>';
+        + '<p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" data-pl-change>' + (A.event ? 'Change the date or starting point' : 'Change the date') + '</button><button type="button" class="btn btn-small btn-ghost" data-pl-clear>Remove this plan</button></p>'
+        + plusLine() + '</div>'
+      : '<div class="pl-unsaved pl-unsaved-end"><p><strong>' + esc(N.unsaved_head) + '</strong> ' + esc(N.unsaved_end) + '</p><p class="pl-acts"><button type="button" class="btn" data-pl-save>' + esc(N.save_btn) + '</button></p><p class="meta" data-pl-savednote>' + esc(savedNote()) + '</p></div>';
     out.innerHTML = html;
   }
   // Where a saved plan is kept: a signed-in member's list goes to the account too (DDRList sync, day 13), so "this device
   // only" would not be true for them (24 Nov review)
-  const savedNote = () => (mode === 'member' && L.flag && L.flag('acct') === '1' && N.saved_account ? N.saved_account : N.saved);
+  const savedNote = () => (plus === 'member' && L.flag && L.flag('acct') === '1' && N.saved_account ? N.saved_account : N.saved);
+  // what Planner Plus adds, for a reader without it once the paywall is on (§6x row 2): one line under a saved plan
+  const plusLine = () => (PP.adds ? '<p class="meta pl-plusline" data-pl-plusline' + (plus === 'guest' ? '' : ' hidden') + '>' + esc(PP.adds) + ' <a href="/planner-plus/">' + esc(PP.adds_link) + '</a></p>' : '');
+  // the membership answer can come after a plan is drawn: change only these words, never redraw the plan (review, 17 Dec)
+  function plusWords() {
+    $$('[data-pl-savednote]').forEach(x => { x.textContent = savedNote(); });
+    $$('[data-pl-plusline]').forEach(x => { x.hidden = plus !== 'guest'; });
+    const fl = $('[data-pl-freeline]'); if (fl) fl.hidden = plus !== 'guest';
+  }
   // My year opens on the plan's own day (its calendar, row 24b) or, for a month plan, on that month
   const yearHref = plan => '/my-year/#' + (plan.by_month ? plan.date.slice(0, 7) : plan.date);
   function saveFile(text, name) {   // a download made in the browser: nothing is sent anywhere
@@ -315,10 +321,8 @@
     current = { when, level: it.level, plan, place: it.where || '' }; draw(current.plan, true); form.hidden = true;
     return true;
   }
-  const guestBox = $('[data-pl-guest]'), checking = $('[data-pl-checking]');
   function reset() {
     if (!form) return;
-    if (mode === 'guest') { form.hidden = true; if (guestBox) guestBox.hidden = false; return; }   // what Plus does, the price, the sample
     form.hidden = false; setWhen(suggestion());
     // "Plan this race" on a hub race page (RUNBOOK §6u step 6) arrives with ?on=YYYY-MM-DD: the race day from the organizer's page
     let on = ''; try { on = new URLSearchParams(location.search).get('on') || ''; } catch (e) {}
@@ -330,7 +334,8 @@
 
   if (form) form.addEventListener('submit', e => {
     e.preventDefault(); err.hidden = true;
-    if (ro()) return;
+    if (mode === 'sample') return;
+    if (mode === 'pending') early = true;   // pressed before the page was ready: it waits for it below, and keeps their date
     const when = by() === 'month' ? { month: monthSel.value } : { date: dateIn.value };
     if (when.date !== undefined && !P.parse(when.date)) { err.textContent = 'Choose a day, or pick "Some time in a month".'; err.hidden = false; dateIn.focus(); return; }
     if (spanOn()) {
@@ -368,7 +373,7 @@
     if (e.target.closest('[data-pl-change]')) { form.hidden = false; suggestion(); (by() === 'month' ? monthSel : dateIn).focus(); return; }
     if (e.target.closest('[data-pl-clear]')) {
       L.plan(id, null); paintList(); out.innerHTML = '<p role="status">Plan removed. The activity stays on your list.</p>'; current = null; reset();
-      const r0 = mode === 'guest' ? null : radios.find(r => r.checked); if (r0) r0.focus();
+      const r0 = radios.find(r => r.checked); if (r0) r0.focus();
     }
   });
   out.addEventListener('keydown', e => {   // Enter in the place box shows the links (it is not inside a form)
@@ -430,7 +435,7 @@
   box.hidden = false;
   // "Add to my year" and "See the plan" at the top of the page jump to this box
   document.querySelectorAll('[data-pl-open],[data-pl-open2]').forEach(open => { open.hidden = false; open.addEventListener('click', e => { e.preventDefault(); box.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); box.focus({ preventScroll: true }); try { history.replaceState(null, '', '#plan'); } catch (x) {} }); });
-  if (sample) {   // the sample page: one fixed plan, as a member would see it
+  if (sample) {   // the sample page: one fixed plan, read-only
     ready.then(() => {
       const when = sample.until ? { date: sample.date, until: sample.until } : { date: sample.date };
       current = { when, level: sample.level || '', plan: make(when, sample.made, sample.level || ''), place: sample.place || '' };
@@ -438,11 +443,18 @@
     });
     return;
   }
-  const gate = window.DDRPlus ? DDRPlus.access() : Promise.resolve('open');
-  Promise.all([ready, gate]).then(([, m]) => {
-    mode = m === 'guest' || m === 'member' ? m : 'open';
-    if (checking) checking.hidden = true;
-    if (!showSaved()) reset();
-    if (location.hash === '#plan') box.scrollIntoView({ block: 'start' });
+  // The planner opens as soon as the page is ready: it no longer waits for the membership answer (§6x row 2), which only
+  // changes the words under a saved plan, so a signed-in reader on a slow connection is never kept waiting.
+  ready.then(() => {
+    mode = 'free';
+    if (!early) {   // (pressed early: the reader already asked for a plan, and the submit's own wait draws it)
+      if (!showSaved()) reset();
+      if (location.hash === '#plan') box.scrollIntoView({ block: 'start' });
+    }
+    const gate = window.DDRPlus ? DDRPlus.access() : Promise.resolve('open');
+    gate.then(m => {
+      plus = m === 'guest' || m === 'member' ? m : 'open';
+      plusWords();
+    });
   });
 })();

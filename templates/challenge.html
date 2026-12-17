@@ -23,7 +23,7 @@
   <div class="fl-cta fl-choices">
     <div class="fl-choice fl-choice-year" data-fl-choice>
       <a class="btn pl-open" href="#plan" data-pl-open hidden>Add to my year</a>
-      <p class="fl-choice-help">Pick a day or month, get a step-by-step plan, and see it in My year and your own calendar.{% if plus_paywall %} With Planner Plus.{% endif %}</p>
+      <p class="fl-choice-help">Pick a day or month, get a step-by-step plan, and see it in My year and your own calendar. Free.</p>
     </div>
     <div class="fl-choice" data-fl-choice>
       <button type="button" class="btn btn-ghost fl-add" data-fl-add="{{ c.id }}" aria-pressed="false">Save for later</button>
@@ -137,16 +137,11 @@
     <h2 id="pl-h">Add to my year</h2>
     <p class="pl-intro">{{ PP.intro }}</p>
     <div class="pl-way pl-plus" data-pl-plus>
-    <h3 class="pl-wayh">{{ PP.head if plus_paywall else PP.head_open }}</h3>
+    <h3 class="pl-wayh">{{ PP.head_open }}{% if plus_paywall %} <span class="pl-tag pl-tag-free">{{ PP.free_tag }}</span>{% endif %}</h3>
     <p>Choose when, and we will set out how to get ready, step by step, with a date and a reason for each. {{ pkind.why }}{% if c.plan.event and pkind.why_train %} {{ pkind.why_train }}{% endif %}</p>
-    {% if plus_paywall %}<p class="meta" data-pl-checking>{{ PP.checking }}</p>
-    <div class="pl-guest" data-pl-guest hidden>
-      <p>{{ PP.what }}</p>
-      <p class="pl-price">{{ PP.price }}</p>
-      <p class="pl-acts"><a class="btn" href="/account/">{{ PP.join }}</a><a class="btn btn-ghost" href="/planner-plus/sample/">{{ PP.sample }}</a></p>
-      <p class="meta"><a href="/account/">{{ PP.signin }}</a> · <a href="/planner-plus/">More about Planner Plus</a> · <a href="/planner-plus/gift/">Give it as a gift</a></p>
-    </div>{% endif %}
-    <form class="pl-form" data-pl-form novalidate{% if plus_paywall %} hidden{% endif %}>
+    {# §6x row 2 (17 Dec 2026): free for everyone in the browser; this line shows only to a reader without Planner Plus #}
+    {% if plus_paywall %}<p class="meta" data-pl-freeline hidden>{{ PP.free_line }} <a href="/planner-plus/">{{ PP.adds_link }}</a></p>{% endif %}
+    <form class="pl-form" data-pl-form novalidate>
       <fieldset>
         <legend>When do you want to do it?</legend>
         <div class="pl-when">

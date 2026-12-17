@@ -5,8 +5,9 @@
    guidance engine, /planner/training/<event>.json, day 6) are shown a week at a time, each with its own Done box. Every word of a plan comes from the
    activity's own fields or content/planner.yaml; the words around it (headings, buttons) are this page's. Nothing leaves
    the browser.
-   Planner Plus day 15: once the paywall is on, a reader without Plus (static/plus.js → 'guest') sees the plans saved in
-   this browser read-only: no ticks, moves or Add to my year; the calendar file still works (it is their own plan). */
+   Free for everyone in the browser since 17 Dec 2026 (RUNBOOK §6x row 2; from the 24 Nov launch until then a reader
+   without Plus saw their plans read-only). Planner Plus (static/plus.js) now changes only the words at the foot: "kept on
+   your account" for a signed-in member, and one line on what Plus adds for a guest. */
 (function () {
   const P = window.DDRPlan, L = window.DDRList, root = document.querySelector('[data-my]');
   if (!P || !L || !root) return;
@@ -24,7 +25,9 @@
   const AFF_REL = 'sponsored nofollow noopener', affUrl = (u, k) => (window.DDR && DDR.affUrl ? DDR.affUrl(u, k) : u);
   const addMonths = (m, n) => { const y = +m.slice(0, 4), mo = +m.slice(5, 7) - 1 + n; return (y + Math.floor(mo / 12)) + '-' + pad(((mo % 12) + 12) % 12 + 1); };
 
-  let S = null, byId = {}, view = 'year', month = thisMonth, all = null, ro = true, gated = false;   // read-only until static/plus.js answers
+  let S = null, byId = {}, view = 'year', month = thisMonth, all = null, gated = false;
+  const ro = false;   // §6x row 2: nobody's plans are read-only any more (kept so the drawing code reads as before)
+  let plus = 'pending';   // static/plus.js: 'open' | 'member' | 'guest'; words only
   let calMonth = thisMonth, calSel = '', opened = false;   // the calendar (row 24b): the month shown and the day picked
 
   /* ---------- put everything together ---------- */
@@ -350,13 +353,6 @@
     root.removeAttribute('aria-busy'); $('[data-my-loading]').hidden = true;
     const any = all.plans.length > 0;
     $('[data-my-empty]').hidden = any || ro; $('[data-my-main]').hidden = !any; $('[data-my-rest]').hidden = !any;
-    const rb = $('[data-my-ro]');
-    if (rb) {   // read-only: say why, and what Plus does (with nothing saved here, that is all there is to say)
-      const PP = S.plus || {};
-      rb.hidden = !ro;
-      if (ro) rb.innerHTML = '<p>' + esc(any ? PP.my_ro : PP.what) + '</p><p class="pl-price">' + esc(PP.price) + '</p><p class="pl-acts"><a class="btn" href="/account/">' + esc(PP.join) + '</a>'
-        + (any ? '' : '<a class="btn btn-ghost" href="/planner-plus/sample/">' + esc(PP.sample) + '</a>') + '</p><p class="meta"><a href="/account/">' + esc(PP.signin) + '</a></p>';
-    }
     drawIdeas();
     if (!any) return;
     if (!calSel && !location.hash) { const t = dayInfo(today); if (t.days.length || t.prep.length || t.ses.length) calSel = today; }   // today, when there is something on it
@@ -376,8 +372,15 @@
     const aff = all.steps.some(s => (s.links || []).some(l => l.aff) || (s.items || []).some(x => x.aff) || s.picks) || all.plans.some(p => p.plan && p.plan.status === 'ok' && p.away && p.cid && byId[p.cid]
       && P.trip(byId[p.cid], S, { place: (all.items[p.id] || {}).where || '', until: p.until }).near);
     const ad = $('[data-my-aff]'); ad.hidden = !(aff && view === 'month'); ad.textContent = S.notes.affiliate;
-    $('[data-my-saved]').textContent = S.notes.saved;
+    savedLine();
     $('[data-my-calhelp]').textContent = S.notes.cal_help;
+  }
+  // where the plans are kept (the foot of the page): on the account too for a signed-in member, else this browser, with
+  // one line on what Planner Plus adds for a reader without it once the paywall is on (§6x row 2)
+  function savedLine() {
+    const el = $('[data-my-saved]'), PP = S.plus || {}; if (!el) return;
+    const acct = plus === 'member' && L.flag && L.flag('acct') === '1' && S.notes.saved_account;
+    el.innerHTML = esc(acct ? S.notes.saved_account : S.notes.saved) + (plus === 'guest' && PP.adds ? ' ' + esc(PP.adds) + ' <a href="/planner-plus/">' + esc(PP.adds_link) + '</a>' : '');
   }
   /* ---------- Add to my calendar (day 5): every plan still to come, as this page shows it (moves included) ---------- */
   function saveCalendar() {
@@ -480,6 +483,9 @@
     const evs = [...new Set(L.live(L.load()).filter(it => it.cid && it.plan_made && byId[it.cid] && byId[it.cid].event).map(it => byId[it.cid].event.id))];
     S.training = {};
     return Promise.all(evs.map(e => fetch('/planner/training/' + encodeURIComponent(e) + '.json').then(r => (r.ok ? r.json() : null)).then(x => { if (x) S.training[e] = x; }).catch(() => {})))
-      .then(() => (window.DDRPlus ? DDRPlus.access() : 'open')).then(m => { ro = m === 'guest'; gated = true; draw(); });
+      .then(() => {
+        gated = true; draw();   // the plans first; the membership answer (it may need the network) only changes the foot
+        return (window.DDRPlus ? DDRPlus.access() : Promise.resolve('open')).then(m => { plus = m === 'guest' || m === 'member' ? m : 'open'; savedLine(); });
+      });
   }).catch(() => { root.removeAttribute('aria-busy'); $('[data-my-loading]').hidden = true; $('[data-my-fail]').hidden = false; });
 })();

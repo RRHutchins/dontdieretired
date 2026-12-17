@@ -6,10 +6,12 @@
 //        DDR_ACCOUNTS_API=http://localhost:8787 DDR_PLUS_PAYWALL=1 python3 build.py --no-social && cp -r dist /some/dir/site
 //   2. node tools/e2e_plus.js /some/dir/site [/some/dir/shots]      (then rebuild normally: python3 build.py)
 //
-// The journey: a reader is a guest (free links, sample, price); signs in on a phone and buys yearly; plans two things;
+// The journey: a reader who never signs in plans, ticks and saves a calendar file for free in the browser and is never
+// sent to the Worker (RUNBOOK §6x row 2, 17 Dec 2026); a reader signs in on a phone and buys yearly; plans two things;
 // signs in on a laptop and sees them (and a plan made there reaches the phone); cancels in the portal (keeps Plus to the
-// end of the paid time); the time runs out (plans read-only, nothing stored); a friend buys a gift, prints the card; the
-// first person redeems it (Plus again, saving works again); the friend sees "used"; a second gift is refunded unused and
+// end of the paid time); the time runs out (the free planner still works in the browser, the account stores nothing new);
+// a friend buys a gift, prints the card; the first person redeems it (Plus again: what they planned meanwhile reaches the
+// account); the friend sees "used"; a second gift is refunded unused and
 // can no longer be redeemed; deleting the friend's account ends nothing it gave. Every page is checked at its width for
 // sideways scroll and console errors, and every address the browsers asked for is checked for anything personal.
 //
@@ -235,14 +237,27 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
   const ALEX = 'alex.e2e@example.com', BEA = 'bea.e2e@example.com';
   let alexCus = null, giftCode = null, gift2 = null;
 
-  await step('a reader who has never signed in is a guest: free links, the price and the sample, never the Worker', async () => {
-    await phone.goto(SITE + '/list/take-up-beekeeping/#plan');
-    await vis(phone, '[data-pl-guest]');
-    assert.ok(await phone.locator('[data-pl-form]').isHidden(), 'no dated planner for a guest');
-    assert.ok((await phone.textContent('[data-pl-guest]')).includes('£2'), 'the price is shown');
+  await step('a reader who has never signed in plans for free in the browser: plan, tick, calendar file; never the Worker', async () => {
+    const guest = await device('guest', PHONE_W);
+    await guest.goto(SITE + '/list/take-up-beekeeping/#plan');
+    await vis(guest, '[data-pl-form]'); await vis(guest, '[data-pl-freeline]');
+    assert.strictEqual(await guest.locator('[data-pl-guest]').count(), 0, 'no paywall box any more');
+    await look(guest, 'guest-plan-this');
+    await planOn(guest, 'take-up-beekeeping', '2027-03-13');
+    await vis(guest, '[data-pl-change]'); await vis(guest, '.pl-plusline');
+    assert.match(await guest.textContent('.pl-plusline'), /every device/, 'one line on what Plus adds, under the saved plan');
+    await look(guest, 'guest-plan-saved');
+    const [dl] = await Promise.all([guest.waitForEvent('download'), guest.click('[data-pl-ics]')]);
+    assert.match(dl.suggestedFilename(), /\.ics$/, 'the calendar file is free');
+    await myYearHas(guest, 'beekeeping');
+    await guest.goto(SITE + '/my-year/#2027-03'); await vis(guest, '[data-my-tick]');   // the month of the day itself
+    await guest.locator('[data-my-tick]:visible').first().check();
+    assert.ok(await guest.evaluate(() => window.DDRList.live(window.DDRList.load()).some(it => it.ticks && Object.keys(it.ticks).length)), 'the tick is kept in the browser');
+    assert.match(await guest.textContent('[data-my-saved]'), /Planner Plus/, 'My year says what Plus adds');
+    await look(guest, 'guest-my-year');
     assert.ok(!seen.some(s => s.url.startsWith(API)), 'a reader who never signed in is never sent to the Worker');
-    await look(phone, 'guest-plan-this');
-    await phone.goto(SITE + '/planner-plus/sample/'); await phone.waitForLoadState('networkidle'); await look(phone, 'sample');
+    await guest.goto(SITE + '/planner-plus/sample/'); await guest.waitForLoadState('networkidle'); await look(guest, 'sample');
+    await guest.context().close();
   });
   await step('phone: sign in by emailed link, buy yearly on (stand-in) Stripe, back to "Planner Plus is on"', async () => {
     await signIn(phone, ALEX);
@@ -296,17 +311,17 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await look(laptop, 'account-ending');
     await planOn(laptop, 'brew-your-own-beer', '2027-03-20');   // still a member until the end
   });
-  await step('the paid time runs out: plans stay readable but nothing changes, and the account stores nothing new', async () => {
+  await step('the paid time runs out: the free planner still works in the browser, and the account stores nothing new', async () => {
     await periodEnds(alexCus);
     const before = env.DB.raw.prepare('SELECT data, rev FROM lists').get();
     await phone.goto(SITE + '/account/');
     await vis(phone, '[data-acct-buy=year]');
     await phone.goto(SITE + '/list/take-up-beekeeping/#plan');
-    await phone.waitForFunction(() => document.querySelector('[data-pl-ro]') || document.querySelector('.pl-ro'), null, { timeout: 15000 });
-    assert.strictEqual(await phone.locator('[data-pl-save], [data-pl-change]').count() === 0 || await phone.locator('[data-pl-save]:visible, [data-pl-change]:visible').count() === 0, true, 'no change buttons on a read-only plan');
-    await look(phone, 'plan-read-only');
-    await phone.goto(SITE + '/my-year/'); await vis(phone, '[data-my-ro]'); await look(phone, 'my-year-read-only');
-    await phone.waitForTimeout(2000);
+    await vis(phone, '[data-pl-change]'); await vis(phone, '.pl-plusline');
+    assert.strictEqual(await phone.locator('.pl-ro, [data-pl-guest]').count(), 0, 'nothing read-only any more');
+    await look(phone, 'plan-lapsed');
+    await planOn(phone, 'try-archery', '2027-07-10');   // planned while lapsed: kept in this browser only, for now
+    await phone.waitForTimeout(2500);
     const after = env.DB.raw.prepare('SELECT data, rev FROM lists').get();
     assert.strictEqual(after.rev, before.rev, 'a lapsed account stores nothing');
   });
@@ -354,6 +369,9 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     assert.match(await phone.textContent('[data-acct-code-ok]'), /until .*2027/);
     await look(phone, 'gift-redeemed');
     await planOn(phone, 'learn-the-ukulele', '2027-07-04');
+    await phone.waitForTimeout(2500);
+    const row = env.DB.raw.prepare('SELECT data FROM lists').all().map(r => r.data).find(d => d.includes('take-up-beekeeping'));
+    assert.ok(row && row.includes('learn-the-ukulele') && row.includes('try-archery'), 'Plus again: the plan made while lapsed reaches the account too');
   });
   await step('friend: the gift shows as used (never by whom); a second gift refunded unused can no longer be used', async () => {
     await friend.goto(SITE + '/account/');

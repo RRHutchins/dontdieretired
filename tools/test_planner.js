@@ -819,9 +819,12 @@ t('the sample plan builds a full plan with the trip sections, and its words are 
   checkSourced(a, plan);
   const r = P.trip(a, data, { place: sp.place, date: plan.date, until: plan.until });
   assert.ok(r.away && r.stay && r.stay.open && r.eat && r.near, 'the sample shows getting there, staying, eating and nearby');
-  for (const k of ['what', 'price', 'join', 'sample', 'saved_ro', 'my_ro', 'sample_intro']) assert.ok(data.plus[k], k);
+  for (const k of ['what', 'adds', 'adds_link', 'free_line', 'price', 'join', 'sample', 'sample_intro']) assert.ok(data.plus[k], k);
   assert.ok(!/today screen|gift/i.test(data.plus.what), 'Plus words claim only what works now (the calendar address since day 17)');
   assert.ok(/£2 a month or £20 a year/.test(data.plus.price));
+  // §6x row 2 (17 Dec 2026): the planner is free in the browser; Plus words name only what needs an account and works now
+  assert.ok(!/remind|e-?mail|every week/i.test(data.plus.what + data.plus.adds), 'no reminders promised before they are built (§6x rows 8–9)');
+  assert.ok(/free/i.test(data.plus.what) && /every device/.test(data.plus.adds) && /calendar/.test(data.plus.adds), 'what is free and what Plus adds');
 });
 t('a long plan: the next four training weeks in full, the rest one line each, gone weeks neither (day 21)', () => {
   const a = acts.find(x => x.event && data.training[x.event.id] && x.id === 'run-great-north-run') || acts.find(x => x.event && data.training[x.event.id]);

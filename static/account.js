@@ -100,7 +100,7 @@
     else if (p.member && p.ending) state.textContent = 'You have Planner Plus' + kind + ' until ' + (p.until ? day(p.until) : 'the end of the time you have paid for') + '. It will not renew, and you will not be charged again.';
     else if (p.member) state.textContent = 'You have Planner Plus' + kind + '.' + (p.until ? ' It renews on ' + day(p.until) + '.' : '');
     else if (p.status) state.textContent = (p.plan === 'gift' ? 'Your gift of Planner Plus has ended.' : 'Your Planner Plus membership has ended.') + (me.payments ? ' You can join again below.' : '');
-    else state.textContent = me.payments ? 'Planner Plus puts your year on one calendar on every device, with a dated plan for each thing you want to do.' : '';
+    else state.textContent = me.payments ? 'The planner is free in your browser. Planner Plus keeps your plans on your account, on every device where you sign in, with a calendar address that keeps itself up to date.' : '';
     giftsShow(me);
     feedShow(me);
     return p;

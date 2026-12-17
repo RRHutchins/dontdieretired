@@ -14,7 +14,6 @@
   <p class="meta" data-my-loading>Putting your plans together…</p>
   <p class="pl-err" data-my-fail role="alert" hidden>Your plans could not be loaded just now. Check your connection and reload the page. They are still saved on this device.</p>
 
-  <div class="pl-guest" data-my-ro hidden></div>
   <div class="my-empty" data-my-empty hidden>
     <h2>Nothing planned yet</h2>
     <p>Open anything in <a href="/list/">Things to do</a>, press <strong>Add to my year</strong> and choose a day or a month. It appears here on your calendar with your other plans, and you can tick off each step as you go.</p>
@@ -88,7 +87,7 @@
       <h2 id="my-cal-h" class="h3">Add to my calendar</h2>
       <p class="pl-acts"><button type="button" class="btn btn-small" data-my-ics>Add every plan to my calendar</button></p>
       <p class="meta" data-my-calhelp></p>
-      {% if accounts_api %}<p class="meta">Or add a calendar that keeps itself up to date, on every device: make your calendar address on <a href="/account/">your account</a>{% if plus_paywall %}, with Planner Plus{% endif %}.</p>{% endif %}
+      {% if accounts_api %}<p class="meta">Or add a calendar that keeps itself up to date, on every device: make your calendar address on <a href="/account/">your account</a>{% if plus_paywall %}, with <a href="/planner-plus/">Planner Plus</a>{% endif %}.</p>{% endif %}
       {% if plus_paywall %}<p class="meta">Know someone with plans for next year? <a href="/planner-plus/gift/">Give them a year of Planner Plus</a>.</p>{% endif %}
       <p class="pl-calmsg" data-my-calmsg role="status" aria-live="polite"></p>
     </section>

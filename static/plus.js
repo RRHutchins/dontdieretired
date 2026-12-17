@@ -1,7 +1,8 @@
 /* Planner Plus membership in the browser (RUNBOOK §6t, day 15). DDRPlus.access() → Promise of
    'open'   no paywall yet (site.yaml → plus.paywall false): the planner works for everyone, as before launch;
    'member' this device is signed in to an account that has Planner Plus;
-   'guest'  anyone else: the free "Plan it yourself" links, the sample plan and the price; saved plans read-only.
+   'guest'  anyone else. Since 17 Dec 2026 (RUNBOOK §6x row 2) this changes only words in the browser: the planner is
+            free for everyone there, and a guest is told what Plus adds. The Worker still keeps lists only for Plus.
    Membership is decided by the accounts Worker (/auth/me, from Stripe through the signed webhook); this file only asks.
    The paywall is a door, not a lock: the planner runs in the browser, so someone determined could open it. What Plus
    keeps on the server (the list and plans on the account, every device) is checked by the Worker itself.

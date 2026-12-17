@@ -649,16 +649,19 @@ plus:
   diy_place_help: "Type a town, venue or postcode to fill in the map, journey planner and hotel searches. It stays on this page and is not saved."
   diy_nearby: "Also on our list near there"
   diy_goes: "Goes well with"
-  head: "Your dated plan, with Planner Plus"
+  # Robin, 17 Dec 2026 (RUNBOOK §6x row 2): the dated planner is free in the browser; Planner Plus adds what needs our
+  # server. Describe in `what` and `adds` ONLY what works today (email reminders are not built yet: never mention them here).
+  head: "What Planner Plus adds"
   head_open: "Your dated plan"
-  checking: "Checking your Planner Plus membership…"
-  what: "Planner Plus turns the things you want to do into dated plans: when to book, each step to get ready and the reason it comes then, a training plan for physical events that have one, and, for the day itself, getting there, where to stay and eat, and more to do nearby. Everything sits together in My year and in your own calendar, on every device where you sign in."
+  free_tag: "Free"
+  free_line: "Free, with no account: your plans are kept in this browser."
+  what: "The planner is free: dated plans, My year, ticking steps off and a calendar file, all kept in your browser. Planner Plus adds what needs an account: your list and plans kept on your account, so they are the same on every device where you sign in, and a calendar address for Apple Calendar, Google Calendar or Outlook that keeps My year up to date by itself."
+  adds: "Planner Plus keeps your plans on your account, so they are on every device where you sign in, and puts My year in your calendar app through an address that updates itself."
+  adds_link: "What Planner Plus adds"
   price: "£2 a month or £20 a year, including VAT. Both renew automatically until you cancel; cancel any time and Plus runs to the end of the time you have paid for."
   sample: "See a sample plan"
   join: "Join Planner Plus"
   signin: "Already a member? Sign in"
-  saved_ro: "This is the plan saved in this browser. You can still see it, put it in your calendar or remove it. Changing it, or planning something new, comes with Planner Plus."
-  my_ro: "You can see the plans saved in this browser. Ticking steps off, moving them and adding new plans come with Planner Plus."
   # the one worked sample plan non-members see (/planner-plus/sample/): dates picked for the sample, not sourced dates
   sample_plan:
     activity: go-to-edinburgh-fringe
@@ -666,5 +669,5 @@ plus:
     until: "2027-08-18"
     made: "2027-03-01"
     place: "Edinburgh"
-  sample_title: "A sample Planner Plus plan"
-  sample_intro: "This is a real plan, made by the planner and shown as a member sees it, for a stay at the Edinburgh Festival Fringe. The dates were picked for this sample: they are not the Fringe's own, so check its site before you plan. In Planner Plus you choose the day or month, and the plan is built from that day."
+  sample_title: "A sample plan"
+  sample_intro: "This is a real plan, made by the planner and shown as you would see it, for a stay at the Edinburgh Festival Fringe. The dates were picked for this sample: they are not the Fringe's own, so check its site before you plan. On any activity page you choose the day or month, free, and the plan is built from that day."

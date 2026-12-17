@@ -55,9 +55,9 @@ accounts:
   api: "https://api.dontdieretired.com"
 
 plus:
-  # Planner Plus paywall (RUNBOOK §6t day 15). false = the planner works for every reader as it has since 3 Nov (a preview
-  # while Plus is built) and no price is shown anywhere. true = launch: the dated planner is for members only, non-members
-  # get "Plan it yourself" links, the sample plan and the price, and plans already in their browser are read-only.
+  # Planner Plus paywall (RUNBOOK §6t day 15). false = no price is shown anywhere. true = Plus is on sale (since 24 Nov).
+  # Since 17 Dec 2026 (RUNBOOK §6x row 2) the dated planner, My year, ticks and the calendar file are free in the browser
+  # for everyone either way; with this on, Plus adds the account on every device and the live calendar address.
   # Set true only on launch day, once accounts.api is set, Stripe is live and Robin has bought and refunded once.
   # DDR_PLUS_PAYWALL=1 turns it on for a local test build.
   paywall: true
