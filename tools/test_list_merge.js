@@ -7,6 +7,14 @@ const list = (items, o = {}) => ({ version: 1, title: 'Fifty at Fifty', target: 
 const ids = d => d.items.map(i => i.id);
 let n = 0; const t = (name, fn) => { fn(); n++; console.log('ok  ' + name); };
 
+t('kit "Got it" ticks (17 Dec 2026) are kept as plan ticks, survive clean() and merge per item', () => {
+  const base = { date: '2027-03-13', plan_made: '2026-12-17', status: 'planned' };
+  const a = item('take-up-beekeeping', Object.assign({}, base, { ticks: { 'kit-beekeeping-smoker': { done: true, at: '2026-12-17T10:00:00.000Z' } }, updated_at: '2026-12-17T10:00:00.000Z' }));
+  const b = item('take-up-beekeeping', Object.assign({}, base, { ticks: { 'kit-hive-tool': { done: true, at: '2026-12-17T11:00:00.000Z' } }, updated_at: '2026-12-17T11:00:00.000Z' }));
+  const m = L.merge(list([a]), list([b])).items[0];
+  assert.ok(m.ticks['kit-beekeeping-smoker'].done && m.ticks['kit-hive-tool'].done, 'both items got on two devices');
+  assert.ok(L.clean(list([item('x', Object.assign({}, base, { ticks: { ['kit-' + 'a'.repeat(36)]: { done: true, at: 'x' } } }))])).items[0].ticks['kit-' + 'a'.repeat(36)], 'a 40-character key is kept');
+});
 t('empty with empty', () => assert.deepStrictEqual(L.merge(L.empty(), L.empty()).items, []));
 t('empty account keeps the device list', () => assert.deepStrictEqual(ids(L.merge(list([item('parkrun'), item('wild-swim', { pos: 1 })]), L.empty())), ['parkrun', 'wild-swim']));
 t('empty device takes the other list', () => assert.deepStrictEqual(ids(L.merge(null, list([item('parkrun')]))), ['parkrun']));

@@ -1022,4 +1022,91 @@ t('Plan this race (2 Dec 2026): on a race\'s own day, its entry and ballot dates
   }
 });
 
+
+// Kit on the planner (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless")
+const STEPID = /^[a-z0-9-]{1,40}$/;
+t('kit: every real kit item has a key that list-store keeps, unique within its plan, and links only to published comparisons', () => {
+  const types = new Set(require('fs').readdirSync(path.join(__dirname, '..', 'content', 'kit')).map(f => f.replace(/\.yaml$/, '')));
+  let typed = 0;
+  for (const a of acts.filter(x => x.kit.length)) {
+    const plan = P.build(a, data, { date: plus(TODAY, 120), today: TODAY });
+    if (plan.status !== 'ok') continue;
+    const st = plan.steps.find(s => s.strand === 'kit'); assert.ok(st, a.id + ': a kit step');
+    const keys = st.items.map(x => x.key);
+    keys.forEach(k => assert.ok(STEPID.test(k) && k.startsWith('kit-') && k !== 'kit', a.id + ': key ' + k));
+    assert.ok(!plan.steps.some(s => keys.includes(s.id)), a.id + ': a kit key is never a step id');
+    st.items.forEach(x => { if (x.type) { typed++; assert.ok(types.has(x.type.id) && x.type.n >= 2 && x.type.name, a.id + ': kit type ' + JSON.stringify(x.type)); } });
+  }
+  assert.ok(typed > 50, 'kit items link to the reviewers\' comparisons: ' + typed);
+  assert.strictEqual(P.kitKey('Head torch (rechargeable)'), P.kitKey('head torch'));
+});
+t('kit: "Got it" per item; the kit step is Done once every item is got, and leaves the calendar file', () => {
+  const a = acts.find(x => x.kit.length >= 2 && !x.event);
+  const plan = P.build(a, data, { date: plus(TODAY, 90), today: TODAY });
+  const st = plan.steps.find(s => s.strand === 'kit');
+  const one = { ticks: { [st.items[0].key]: { done: true, at: 'x' } } };
+  let m = P.applyMarks(plan, one, data).find(s => s.strand === 'kit');
+  assert.ok(m.items[0].got && !m.items[1].got && !m.done, 'one of two got: not done');
+  const allGot = { ticks: Object.fromEntries(st.items.map(x => [x.key, { done: true, at: 'x' }])) };
+  m = P.applyMarks(plan, allGot, data).find(s => s.strand === 'kit');
+  assert.ok(m.done && m.items.every(x => x.got), 'all got: done');
+  const ics = P.ics([{ id: a.id, cid: a.id, title: a.title, label: plan.label, steps: P.applyMarks(plan, allGot, data) }], data, { today: TODAY, site: 'https://x' });
+  assert.ok(!ics.text.includes(P.kitKey(st.items[0].name)) && !/Get your kit/.test(ics.text), 'a kit step with everything got is not in the calendar file');
+});
+t('kit list: one row per thing across plans, both plans named, got only when got everywhere; past plans left out', () => {
+  const byKey = {};
+  acts.filter(x => x.kit.length && !x.event).forEach(x => x.kit.forEach(k => { (byKey[P.kitKey(k.name)] = byKey[P.kitKey(k.name)] || []).push(x); }));
+  const key = Object.keys(byKey).find(k => byKey[k].length >= 3);
+  const [a, b, c] = byKey[key];
+  const ent = (x, date, ticks, status) => ({ id: x.id, title: x.title, activity: x, item: { date, plan_made: TODAY, ticks: ticks || {}, moves: {}, status: status || 'planned' } });
+  const all = P.combine([ent(a, plus(TODAY, 60)), ent(b, plus(TODAY, 30)), ent(c, plus(TODAY, -5))], data, { today: TODAY });
+  const k1 = P.kitList(all.steps, { today: TODAY }), row = k1.find(r => r.key === key);
+  assert.deepStrictEqual(row.need.map(n => n.pid).sort(), [a.id, b.id].sort(), 'the plan already past is left out');
+  assert.ok(!row.got && row.by === row.need[0].by && row.need[0].by <= row.need[1].by, 'soonest first');
+  assert.strictEqual(new Set(k1.map(r => r.key)).size, k1.length, 'each thing once');
+  const all2 = P.combine([ent(a, plus(TODAY, 60), { [key]: { done: true, at: 'x' } }), ent(b, plus(TODAY, 30))], data, { today: TODAY });
+  const r2 = P.kitList(all2.steps, { today: TODAY }).find(r => r.key === key);
+  assert.ok(!r2.got && r2.need.find(n => n.pid === b.id).by === r2.by, 'got for one plan only: still to get, by the other plan\'s date');
+  const all3 = P.combine([ent(a, plus(TODAY, 60), { [key]: { done: true, at: 'x' } }), ent(b, plus(TODAY, 30), { [key]: { done: true, at: 'x' } })], data, { today: TODAY });
+  const k3 = P.kitList(all3.steps, { today: TODAY });
+  assert.ok(k3.find(r => r.key === key).got && k3[k3.length - 1].got, 'got everywhere: got, and listed after the things still to get');
+  assert.deepStrictEqual(P.kitList([], { today: TODAY }), []);
+});
+t('kit html: escaped, tick boxes only on a saved plan, comparison link only with a type', () => {
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const items = [{ key: 'kit-a', name: '<b>A</b>', why: 'w"', url: 'https://www.amazon.co.uk/s?k=a', aff: 'amazon', type: { id: 'head-torches', name: 'Head torches', n: 10 } }, { key: 'kit-b', name: 'B', why: 'w', url: 'https://example.org/b', aff: null, got: true }];
+  const h = P.kitItemsHtml(items, data.notes, { esc, aff: u => u + '&tag=t', pid: 'p1', tick: true });
+  assert.ok(!h.includes('<b>A</b>') && h.includes('&lt;b&gt;A&lt;/b&gt;'));
+  assert.ok(h.includes('href="/kit/head-torches/"') && h.includes('Compare the head torches 10 reviews recommend'));
+  assert.strictEqual((h.match(/data-kit-got=/g) || []).length, 2); assert.ok(/data-kit-got="kit-b"[^>]*checked/.test(h));
+  assert.ok(h.includes('rel="sponsored nofollow noopener"') && h.includes('rel="noopener"'));
+  assert.ok(!P.kitItemsHtml(items, data.notes, { esc, tick: false }).includes('data-kit-got'), 'no boxes on an unsaved plan');
+});
+t('kit review fixes: a done plan leaves the list; the old step Done counts for its items; unticking it puts them back; each plan keeps its own reason', () => {
+  const a = acts.find(x => x.kit.length >= 2 && !x.event), d = plus(TODAY, 60);
+  const plan = P.build(a, data, { date: d, today: TODAY }), st = plan.steps.find(s => s.strand === 'kit');
+  const ent = (ticks, status) => ({ id: a.id, title: a.title, activity: a, item: { date: d, plan_made: TODAY, ticks, moves: {}, status: status || 'planned' } });
+  assert.strictEqual(P.kitList(P.combine([ent({}, 'done')], data, { today: TODAY }).steps, { today: TODAY }).length, 0, 'a plan marked done has nothing to get');
+  const old = P.kitList(P.combine([ent({ kit: { done: true, at: '2026-12-01T00:00:00Z' } })], data, { today: TODAY }).steps, { today: TODAY });
+  assert.ok(old.length && old.every(k => k.got), 'kit ticked Done before items could be ticked: everything got');
+  const ticks = Object.fromEntries(st.items.map(x => [x.key, { done: true, at: '2026-12-01T00:00:00Z' }]));
+  ticks.kit = { done: false, at: '2026-12-02T00:00:00Z' };
+  const m = P.applyMarks(plan, { ticks }, data).find(s => s.strand === 'kit');
+  assert.ok(!m.done && m.items.every(x => !x.got), 'unticking the step later puts every item back');
+  ticks[st.items[0].key] = { done: true, at: '2026-12-03T00:00:00Z' };
+  const m2 = P.applyMarks(plan, { ticks }, data).find(s => s.strand === 'kit');
+  assert.ok(m2.items[0].got && !m2.items[1].got && !m2.done, 'an item ticked after that stays got');
+  // two activities wording one thing differently: each plan's own words travel with it
+  const byKey = {};
+  acts.filter(x => x.kit.length && !x.event).forEach(x => x.kit.forEach(k => { (byKey[P.kitKey(k.name)] = byKey[P.kitKey(k.name)] || []).push([x, k]); }));
+  const key = Object.keys(byKey).find(k => byKey[k].length >= 2 && new Set(byKey[k].map(p => p[1].why)).size > 1);
+  const [[x1, k1], [x2, k2]] = byKey[key];
+  const e2 = (x, dd) => ({ id: x.id, title: x.title, activity: x, item: { date: dd, plan_made: TODAY, ticks: {}, moves: {}, status: 'planned' } });
+  const row = P.kitList(P.combine([e2(x1, plus(TODAY, 40)), e2(x2, plus(TODAY, 80))], data, { today: TODAY }).steps, { today: TODAY }).find(r => r.key === key);
+  assert.strictEqual(row.need.find(n => n.pid === x1.id).why, k1.why); assert.strictEqual(row.need.find(n => n.pid === x2.id).why, k2.why);
+  assert.strictEqual(row.why, row.need[0].why, 'the row leads with the soonest plan\'s own words');
+  const esc = q => String(q).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const h = P.kitItemsHtml([{ key: 'kit-a', name: 'A', url: 'https://x', whys: ['P: <one>', 'Q: two'] }], data.notes, { esc, under: () => '<p>U</p>' });
+  assert.ok(h.indexOf('<p>U</p>') > h.indexOf('</a>') && h.includes('P: &lt;one&gt;') && h.includes('Q: two'));
+});
 console.log(n + ' tests passed');

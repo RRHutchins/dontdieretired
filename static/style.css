@@ -1648,3 +1648,17 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .tk-items .meta{font-size:.88rem}
 .tk-link{font-size:.88rem;display:inline-block;min-height:44px;line-height:44px}
 .tk-progress{font-weight:700}.tk-safety{padding:12px 16px;border-left:4px solid var(--brand);background:var(--stone);border-radius:6px}
+
+/* Kit on the planner (17 Dec 2026): "Got it" per item, the reviewers' comparison link, and My year's kit list */
+.pl-kit .pl-kitcmp{display:inline-block;padding:12px 0;font-size:.95em}
+.pl-got{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-weight:600}
+.pl-got input{width:22px;height:22px;margin:0;accent-color:var(--accent)}
+.pl-kit li.is-got > a:first-child{text-decoration:line-through}
+.my-kit{margin:2rem 0;padding:1rem 1.1rem;border:1px solid var(--line, #ddd);border-radius:12px}
+.my-kit-list{list-style:none;margin:0;padding:0}
+.my-kit-i{padding:.6rem 0;border-top:1px solid var(--line, #e5e5e5)}
+.my-kit-i:first-child{border-top:0}
+.my-kit-i > a:first-child{font-weight:700}
+.my-kit-i.is-got > a:first-child{text-decoration:line-through}
+.my-kit-by{margin:.1rem 0 .3rem}
+.my-kit-gotd summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}

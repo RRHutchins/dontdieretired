@@ -149,7 +149,7 @@
       + (s.strand === 'day' ? '<p class="pl-text"><a href="' + link(p) + '">' + esc(s.text) + '</a></p>' : '<p class="my-for"><a href="' + link(p) + '">' + esc(p.title) + '</a></p><p class="pl-text">' + esc(s.text) + '</p>')
       + (s.detail ? '<p class="pl-detail">' + esc(s.detail) + '</p>' : '')
       + (links.length ? '<ul class="pl-links">' + links.map(linkHtml).join('') + '</ul>' : '')
-      + (items.length ? '<ul class="pl-links pl-kit">' + items.map(x => '<li><a href="' + esc(x.aff ? affUrl(x.url, x.aff) : x.url) + '" target="_blank" rel="' + (x.aff ? AFF_REL : 'noopener') + '">' + esc(x.name) + '</a><span class="pl-lwhy">' + esc(x.why) + '</span></li>').join('') + '</ul>' : '')
+      + (items.length ? P.kitItemsHtml(items, S.notes, { esc, aff: affUrl, pid: s.pid, tick: !ro }) : '')
       + (s.picks ? P.picksHtml(s.picks, S.picks, { esc, aff: u => affUrl(u, 'amazon') }) : '')
       // a stay that began in an earlier month: point back to it rather than repeating "everything above is ready"
       + (s.strand === 'day' && s.until && !inPanel && view === 'month' && s.date.slice(0, 7) !== month
@@ -363,6 +363,7 @@
     opened = true;
     drawCal();
     drawClashes();
+    drawKit();
     $$('[data-my-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.myView === view)));
     $('[data-my-year]').hidden = view !== 'year'; $('[data-my-month]').hidden = view !== 'month';
     if (view === 'year') drawYear(); else drawMonth(focus);
@@ -374,6 +375,35 @@
     const ad = $('[data-my-aff]'); ad.hidden = !(aff && view === 'month'); ad.textContent = S.notes.affiliate;
     savedLine();
     $('[data-my-calhelp]').textContent = S.notes.cal_help;
+  }
+  /* ---------- the kit list (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless") ----------
+     Every item the plans still to come say to get (DDRPlan.kitList), once each, with the plans that need it and when by.
+     "Got it" here ticks it in every plan that needs it; the plan's kit step then shows Done once all its items are got. */
+  function kitRow(k) {
+    const by = k.need.filter(n => !n.got).length ? k.need.filter(n => !n.got) : k.need;
+    const titles = by.map(n => '<a href="' + link(planOf(n.pid)) + '">' + esc(n.title) + '</a>');
+    const tt = titles.length < 3 ? titles.join(' and ') : titles.slice(0, -1).join(', ') + ' and ' + titles[titles.length - 1];
+    const byLine = '<p class="meta my-kit-by">' + esc(S.notes.kit_list_by).replace('{date}', () => esc(dayText(k.by))).replace('{titles}', () => tt) + '</p>';
+    // each plan's own reason when they differ (they are the activities' own words, review 17 Dec 2026)
+    const whys = [...new Set(k.need.map(n => n.why))];
+    const item = { key: k.key, name: k.name, url: k.url, aff: k.aff, type: k.type, got: k.got, why: k.why };
+    if (whys.length > 1) item.whys = k.need.filter((n, i, a) => a.findIndex(m => m.why === n.why) === i).map(n => n.title + ': ' + n.why);
+    return P.kitItemsHtml([item], S.notes, { esc, aff: affUrl, pid: '', tick: !ro, under: () => byLine })
+      .replace('<ul class="pl-links pl-kit">', '').replace(/<\/ul>$/, '').replace(/^<li( class="is-got")?>/, m => '<li class="my-kit-i' + (k.got ? ' is-got' : '') + '" data-kit-key="' + esc(k.key) + '">');
+  }
+  function drawKit() {
+    const box = $('[data-my-kit]'); if (!box) return;
+    all.kit = P.kitList(all.steps, { today });
+    box.hidden = !all.kit.length;
+    if (!all.kit.length) return;
+    const need = all.kit.filter(k => !k.got), got = all.kit.filter(k => k.got);
+    $('[data-my-kit-h]').textContent = S.notes.kit_list_head;
+    $('[data-my-kit-help]').textContent = S.notes.kit_list_help;
+    $('[data-my-kit-items]').innerHTML = need.map(kitRow).join('');
+    const gw = $('[data-my-kit-gotwrap]'); gw.hidden = !got.length;
+    $('[data-my-kit-gotsum]').textContent = S.notes.kit_list_got.replace('{n}', got.length);
+    $('[data-my-kit-got]').innerHTML = got.map(kitRow).join('');
+    const ka = $('[data-my-kit-aff]'); ka.hidden = !all.kit.some(k => k.aff); ka.textContent = S.notes.kit_list_aff;
   }
   // where the plans are kept (the foot of the page): on the account too for a signed-in member, else this browser, with
   // one line on what Planner Plus adds for a reader without it once the paywall is on (§6x row 2)
@@ -456,9 +486,30 @@
     const t = $('[data-cal-day="' + nd + '"]'); if (t) t.focus();
   });
   root.addEventListener('change', e => {
+    const g = !ro && e.target.closest('[data-kit-got]');
+    if (g) {   // a kit item got (or not): in every plan still to come that needs it, else just this plan
+      const key = g.dataset.kitGot, k = (all.kit || []).find(x => x.key === key), inList = !!g.closest('[data-my-kit]');
+      const pids = [...new Set((k ? k.need.map(n => n.pid) : []).concat(g.dataset.kitPid ? [g.dataset.kitPid] : []))];
+      pids.forEach(pid => L.tick(pid, key, g.checked));
+      const was = g.checked, rows = $$('[data-my-kit-items] > li'), at = rows.indexOf(g.closest('li'));
+      draw();
+      let back = $$(inList ? '[data-my-kit] [data-kit-got]' : '[data-sid] [data-kit-got]').find(x => x.dataset.kitGot === key && (inList || x.dataset.kitPid === g.dataset.kitPid));
+      if (back && back.closest('details') && !back.closest('details').open) {   // it moved into the folded "Got already": go to the next thing still to get
+        const left = $$('[data-my-kit-items] [data-kit-got]');
+        back = left[Math.min(Math.max(at, 0), left.length - 1)] || $('[data-my-kit-gotsum]');
+      }
+      if (back) back.focus({ preventScroll: !inList });
+      say(was ? 'Got it: ticked off in ' + (pids.length === 1 ? 'its plan.' : pids.length + ' plans.') : 'Back on the list.');
+      return;
+    }
     if (ro || !e.target.matches('[data-my-tick]')) return;
     const li = e.target.closest('[data-sid]'), done = e.target.checked;
     L.tick(li.dataset.pid, li.dataset.sid, done);
+    if (li.querySelector('[data-kit-got]')) {   // a kit step's Done ticks (or unticks) every item on it: redraw, focus back
+      const pid = li.dataset.pid, sid = li.dataset.sid; draw();
+      const b = $$('[data-sid]').find(x => x.dataset.pid === pid && x.dataset.sid === sid); const c = b && $('[data-my-tick]', b); if (c) c.focus();
+      say(done ? 'Ticked off, with everything on it.' : 'Not done yet.'); return;
+    }
     li.classList.toggle('is-done', done);   // no full redraw, so keyboard focus stays on the box
     // the same step can be on screen twice (the day under the calendar and the month view): keep both the same
     $$('[data-sid]').forEach(x => { if (x !== li && x.dataset.pid === li.dataset.pid && x.dataset.sid === li.dataset.sid) { x.classList.toggle('is-done', done); const c = $('[data-my-tick]', x); if (c) c.checked = done; } });

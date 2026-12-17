@@ -29,7 +29,7 @@ NEAR_MAX, GOES_MAX = 6, 4
 COUNTRY = re.compile(r"[A-Z]{2}")
 NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_fixed", "suggest_fixed_soon", "suggest_season", "suggest_season_soon", "suggest_any", "month_good", "saved", "saved_past", "affiliate", "moved_you", "moved_day", "moved_busy", "clash_day", "clash_train", "cal_step", "cal_day_month", "cal_why", "cal_plan", "cal_help",
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
-             "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed")
+             "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff")
 PLUS_KEYS = ("intro", "diy_head", "diy_tag", "diy_help", "diy_open", "diy_book", "diy_place_help", "diy_nearby", "diy_goes", "head", "head_open", "free_tag", "free_line",
              "what", "adds", "adds_link", "price", "sample", "join", "signin", "sample_title", "sample_intro")
 
@@ -46,6 +46,27 @@ def resolve_picks(c: dict, shared: dict) -> dict | None:
         assert pk in shared, f"challenge {c['id']}: picks key {pk!r} is not in content/picks.yaml"
         pk = shared[pk]
     return copy.deepcopy(pk) if pk else None
+
+
+def _kit_types(root: Path) -> dict:
+    """The reviewers' comparison pages (/kit/<type>/, RUNBOOK §6w) a kit item can link to, by its normalised name: only
+    types the build publishes (at least one product recommended in two or more reviews), matched exactly as build.py
+    matches them (kit_names, brackets removed, lower case). {name: {"id", "name", "n" (reviews read)}}"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("kitscore", str(root / "tools" / "kitscore.py"))
+    km = importlib.util.module_from_spec(spec); spec.loader.exec_module(km)
+    out = {}
+    for f in sorted((root / "content" / "kit").glob("*.yaml")) if (root / "content" / "kit").exists() else []:
+        d = _load(f) or {}
+        sc = km.score_type(d)
+        if not sc["main"]: continue
+        for n in d.get("kit_names") or []:
+            out[_kit_norm(n)] = {"id": d["id"], "name": d["name"], "n": sc["N"]}
+    return out
+
+
+def _kit_norm(n) -> str:
+    return re.sub(r"\s*\(.*?\)", "", str(n).lower()).strip()
 
 
 def _picks(c: dict, shared: dict):
@@ -154,6 +175,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     pw = cfg.get("picks") or {}   # row 17: the words round an activity's reviewers' picks in the kit step
     for k in PICK_KEYS: assert isinstance(pw.get(k), str) and pw[k].strip(), f"planner picks.{k}: missing"
     shared_picks = _load(root / "content" / "picks.yaml") or {}
+    kit_types = _kit_types(root)   # kit in the plan links to the reviewers' comparison where there is one (17 Dec 2026)
     busy = cfg.get("busy_day", 3)
     assert isinstance(busy, int) and 2 <= busy <= 10, "planner busy_day: a whole number from 2 to 10"
 
@@ -289,7 +311,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             "links": [{"label": l["label"], "url": l["url"], "region": l.get("region", "any")} for l in c["links"] if l["url"].lower().rstrip("/") not in fnd],
             "finders": finders,
             "book": [{"label": b["label"], "why": b["why"], "url": b["url"], "aff": b.get("aff")} for b in c.get("book") or []],
-            "kit": [{"name": x["name"], "why": x["why"], "url": x["url"]} for x in c.get("kit") or []],
+            "kit": [dict({"name": x["name"], "why": x["why"], "url": x["url"]}, **({"type": kit_types[_kit_norm(x["name"])]} if _kit_norm(x["name"]) in kit_types else {})) for x in c.get("kit") or []],
             "inspire": [{"person": x["person"], "title": x["title"], "outlet": x["outlet"], "url": x["url"], "line": x["line"]} for x in c.get("inspire") or [] if x.get("kind") == "read"],
             "reading": [{"title": x["title"], "author": x["author"], "what": x["what"], "url": x["url"], "amazon": x["amazon"]} for x in c.get("reading") or []],
             "picks": _picks(c, shared_picks),

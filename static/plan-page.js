@@ -263,7 +263,7 @@
         + '<p class="pl-text">' + esc(st.text) + '</p>'
         + (st.detail ? '<p class="pl-detail">' + esc(st.detail) + '</p>' : '')
         + (links.length ? stepLinks(links, multi) : '')
-        + ((st.items || []).length ? '<ul class="pl-links pl-kit">' + st.items.map(x => '<li><a href="' + esc(x.aff ? affUrl(x.url, x.aff) : x.url) + '" target="_blank" rel="' + (x.aff ? AFF_REL : 'noopener') + '">' + esc(x.name) + '</a><span class="pl-lwhy">' + esc(x.why) + '</span></li>').join('') + '</ul>' : '')
+        + ((st.items || []).length ? P.kitItemsHtml(st.items, N, { esc, aff: affUrl, pid: id, tick: !!saved && mode === 'free' }) : '')
         + (st.picks ? P.picksHtml(st.picks, S.picks, { esc, aff: u => affUrl(u, 'amazon') }) : '')
         + '<p class="pl-why"><span>Why then:</span> ' + esc(st.why) + '</p>'
         + (st.moved ? '<p class="pl-why my-moved">' + esc(st.moved.why) + '</p>' : '')
@@ -375,6 +375,14 @@
       L.plan(id, null); paintList(); out.innerHTML = '<p role="status">Plan removed. The activity stays on your list.</p>'; current = null; reset();
       const r0 = radios.find(r => r.checked); if (r0) r0.focus();
     }
+  });
+  // "Got it" on a kit item of the saved plan (17 Dec 2026): a tick stored with the plan (DDRList.tick, key kit-<name>);
+  // the plan is redrawn so the kit step shows Done once everything is got, and focus goes back to the same box
+  out.addEventListener('change', e => {
+    const g = e.target.closest('[data-kit-got]'); if (!g || ro() || !current || !current.saved) return;
+    const key = g.dataset.kitGot;
+    L.tick(id, key, g.checked); showSaved();
+    const again = $$('[data-kit-got]').find(x => x.dataset.kitGot === key); if (again) again.focus();
   });
   out.addEventListener('keydown', e => {   // Enter in the place box shows the links (it is not inside a form)
     if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-pl-where-in]')) { e.preventDefault(); if (P.cleanPlace(e.target.value)) setPlace(e.target.value); }

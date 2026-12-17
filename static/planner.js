@@ -487,7 +487,7 @@
       // `kit_early` (29 Nov 2026): the kit is needed for the start steps themselves (making a jar of marmalade to enter),
       // so it comes with the first steps, not two weeks before the day
       const k = a.kit_early && S.kit_early ? S.kit_early : a.kind === 'skill' ? S.kit_after : S.kit_before;
-      add('kit', 'kit', k.at, true, Object.assign({ text: k.text, why: k.why, links: [], items: a.kit.map(x => ({ name: x.name, why: x.why, url: x.url, aff: /amazon\./.test(x.url) ? 'amazon' : null })) },
+      add('kit', 'kit', k.at, true, Object.assign({ text: k.text, why: k.why, links: [], items: a.kit.map(x => Object.assign({ key: kitKey(x.name), name: x.name, why: x.why, url: x.url, aff: /amazon\./.test(x.url) ? 'amazon' : null }, x.type ? { type: x.type } : {})) },
         a.picks && a.picks.options && a.picks.options.length ? { picks: a.picks } : {}));   // row 17: the reviewers' picks travel with the kit list
     }
     // 7. Safety, every line kept
@@ -532,6 +532,20 @@
     const N = settings.notes, ticks = (item && item.ticks) || {}, moves = (item && item.moves) || {};
     const steps = plan.steps.map(st => {
       const o = Object.assign({}, st, { done: !!(ticks[st.id] && ticks[st.id].done) });
+      // kit items ticked one by one ("Got it", 17 Dec 2026): stored as ticks keyed kit-<name>, so no new data; the kit
+      // step counts as done once every item on it is got
+      // The step's own Done box (older plans had only that) counts for every item ticked before it or never: so a kit
+      // step ticked Done before items could be ticked shows everything got, and unticking it puts them back on the list
+      // unless an item was ticked since (review, 17 Dec 2026). The step is Done exactly when every item is got.
+      if (st.items && st.items.length) {
+        const stp = ticks[st.id];
+        o.items = st.items.map(x => {
+          const own = x.key && ticks[x.key];
+          const got = own && (!stp || (own.at || '') >= (stp.at || '')) ? !!own.done : stp ? !!stp.done : false;
+          return Object.assign({}, x, { got });
+        });
+        o.done = o.items.every(x => x.got);
+      }
       const to = moves[st.id] && moves[st.id].date;
       if (to && to !== st.date && st.flexible && allowed(plan, st, to)) {
         o.moved = { from: st.date, by: 'you', why: fill(N.moved_you, { from: longDate(parse(st.date)) }) };
@@ -546,6 +560,60 @@
     steps.sort((x, y) => (x.date < y.date ? -1 : x.date > y.date ? 1 : 0) || (STRAND_ORDER[x.strand] - STRAND_ORDER[y.strand]) || x._i - y._i);
     steps.forEach(s => { delete s._i; });
     return steps;
+  }
+
+  /* kitKey(name) → the id a kit item's "Got it" tick is stored under: 'kit-' + the name without brackets, as a slug of
+     at most 36 characters (list-store.js step ids are [a-z0-9-]{1,40}). The same thing in two plans has the same key. */
+  function kitKey(name) {
+    const slug = String(name || '').toLowerCase().replace(/\s*\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 36).replace(/-+$/, '');
+    return 'kit-' + (slug || 'item');
+  }
+  /* kitList(steps, { today }) → [{ key, name, why, url, aff, type, got, by, need: [{ pid, title, by, got }] }]   PURE.
+     My year's kit list (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless"): every item in the
+     "Get your kit" steps of plans still to come (the plan's day, or the end of its stay or month, not yet past; not
+     marked done), gathered by item so a head torch two plans need is listed once with both. `by` is the earliest
+     kit-step date among the plans that still need it. Things still to get first, soonest first; things got after. */
+  function kitList(steps, opts) {
+    const today = iso(todayUTC(opts && opts.today)), end = {}, out = {};
+    (steps || []).forEach(s => {
+      if (s.strand !== 'day') return;
+      const last = s.until || (s.by_month ? iso(new Date(Date.UTC(+s.date.slice(0, 4), +s.date.slice(5, 7), 0))) : s.date);
+      if (!end[s.pid] || last > end[s.pid]) end[s.pid] = last;
+    });
+    (steps || []).forEach(s => {
+      if (s.strand !== 'kit' || s.pdone || !s.items || !s.items.length || !end[s.pid] || end[s.pid] < today) return;
+      s.items.forEach(x => {
+        const k = x.key || kitKey(x.name);
+        const o = out[k] || (out[k] = { key: k, type: x.type || null, need: [] });
+        if (!o.type && x.type) o.type = x.type;
+        o.need.push({ pid: s.pid, title: s.ptitle, by: s.date, got: !!x.got, name: x.name, why: x.why, url: x.url, aff: x.aff || null });
+      });
+    });
+    const list = Object.keys(out).map(k => {
+      const o = out[k];
+      o.need.sort((a, b) => (a.by < b.by ? -1 : a.by > b.by ? 1 : a.pid < b.pid ? -1 : 1));
+      o.got = o.need.every(n => n.got);
+      const open = o.need.filter(n => !n.got), lead = (open.length ? open : o.need)[0];
+      // the name, reason and shop search are the plan's own that comes first (review: two activities can word the same
+      // thing differently, e.g. "Binoculars (8x42)"); each plan keeps its own reason in `need`
+      o.by = lead.by; o.name = lead.name; o.why = lead.why; o.url = lead.url; o.aff = lead.aff;
+      return o;
+    });
+    return list.sort((a, b) => (a.got - b.got) || (a.by < b.by ? -1 : a.by > b.by ? 1 : 0) || (a.name < b.name ? -1 : 1));
+  }
+
+  /* kitItemsHtml(items, words, { esc, aff, pid, tick }) → the kit list inside a "Get your kit" step, used by the activity
+     page and My year alike. Each item: the shop search (affiliate, disclosed by the page), the activity's own reason,
+     "Compare what N reviews recommend" where a reviewers' comparison exists (/kit/<type>/, RUNBOOK §6w), and, on a saved
+     plan, a "Got it" box (data-kit-got = the item's key, data-kit-pid = the plan). PURE: strings only. */
+  function kitItemsHtml(items, W, o) {
+    const esc = o.esc, rel = x => (x.aff ? 'sponsored nofollow noopener' : 'noopener');
+    return '<ul class="pl-links pl-kit' + (o.cls ? ' ' + o.cls : '') + '">' + (items || []).map(x => '<li' + (x.got ? ' class="is-got"' : '') + '><a href="' + esc(x.aff && o.aff ? o.aff(x.url, x.aff) : x.url) + '" target="_blank" rel="' + rel(x) + '">' + esc(x.name) + '</a>'
+      + (o.under ? o.under(x) : '')   // My year's kit list: when, and for which plans (HTML the caller has escaped)
+      + (x.whys ? x.whys.map(w => '<span class="pl-lwhy">' + esc(w) + '</span>').join('') : '<span class="pl-lwhy">' + esc(x.why) + '</span>')
+      + (x.type ? '<a class="pl-kitcmp" href="/kit/' + esc(x.type.id) + '/">' + esc(fill(W.kit_compare, { n: x.type.n, name: x.type.name.toLowerCase() })) + '</a>' : '')
+      + (o.tick && x.key ? '<label class="pl-got"><input type="checkbox" data-kit-got="' + esc(x.key) + '" data-kit-pid="' + esc(o.pid || '') + '"' + (x.got ? ' checked' : '') + '> ' + esc(W.kit_got) + '<span class="sr-only">: ' + esc(x.name) + '</span></label>' : '')
+      + '</li>').join('') + '</ul>';
   }
 
   /* combine(entries, settings, { today }) → { plans, steps, clashes }   PURE.
@@ -572,7 +640,7 @@
         if (b.status === 'ok' && !b.until) p.until = '';   // e.g. a habit: no stay
         if (b.status === 'ok') p.label = b.label;
         p.plan = b;
-        if (b.status === 'ok') applyMarks(b, it, settings, { today }).forEach(st => steps.push(Object.assign(st, { pid: e.id, ptitle: e.title, by_month: b.by_month })));
+        if (b.status === 'ok') applyMarks(b, it, settings, { today }).forEach(st => steps.push(Object.assign(st, { pid: e.id, ptitle: e.title, by_month: b.by_month }, it.status === 'done' ? { pdone: true } : {})));
       } else {
         // a date or month on the list with no saved plan: shown as the day only
         steps.push(Object.assign({ id: 'day', strand: 'day', date: it.date || it.month + '-01', flexible: false, text: e.title, why: '', links: [], done: false, pid: e.id, ptitle: e.title, by_month: !it.date, bare: true }, until ? { until } : {}));
@@ -778,5 +846,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { VERSION, LEVELS, MAX_SPAN, picksHtml, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, applyMarks, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { VERSION, LEVELS, MAX_SPAN, picksHtml, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });
