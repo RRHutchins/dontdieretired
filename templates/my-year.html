@@ -31,7 +31,7 @@
       </div>
       <p class="cal-mplans" data-cal-mplans hidden></p>
       <table class="cal-grid">
-        <caption class="sr-only">Your plans in <span data-cal-cap></span>. Use the arrow keys to move between days, and Enter to see a day's plans.</caption>
+        <caption class="sr-only">Your plans in <span data-cal-cap>this month</span>. Use the arrow keys to move between days, and Enter to see a day's plans.</caption>
         <thead><tr>{% for d in ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'] %}<th scope="col"><abbr title="{{ d }}">{{ d[:3] }}</abbr></th>{% endfor %}</tr></thead>
         <tbody data-cal-body></tbody>
       </table>

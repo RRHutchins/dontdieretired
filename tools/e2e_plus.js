@@ -371,9 +371,10 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await vis(laptop, '#acct-code-err');
     await look(friend, 'gifts-used-refunded');
   });
-  await step('friend: pays monthly, then uses a gift: is walked through stopping the renewal and comes back with the code filled in; nothing is lost', async () => {
+  await step('friend: pays yearly, then uses a gift: is walked through stopping the renewal and comes back with the code filled in; nothing is lost', async () => {
     await friend.goto(SITE + '/account/');
-    await vis(friend, '[data-acct-buy=month]'); await friend.click('[data-acct-buy=month]');
+    assert.strictEqual(await friend.$('[data-acct-buy=month]'), null, 'monthly is no longer offered (17 Dec 2026)');
+    await vis(friend, '[data-acct-buy=year]'); await friend.click('[data-acct-buy=year]');
     await friend.waitForURL(/checkout\.stripe\.com/); await friend.click('#pay'); await friend.waitForURL(SITE + '/account/**');
     await friend.waitForFunction(() => /renewing on|renews on/.test(document.querySelector('[data-acct-plus-state]').textContent), null, { timeout: 15000 });
     await friend.click('[data-acct-gift-buy]'); await friend.waitForURL(/checkout\.stripe\.com/); await friend.click('#pay'); await friend.waitForURL(SITE + '/account/**');

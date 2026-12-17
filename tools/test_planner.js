@@ -821,7 +821,7 @@ t('the sample plan builds a full plan with the trip sections, and its words are 
   assert.ok(r.away && r.stay && r.stay.open && r.eat && r.near, 'the sample shows getting there, staying, eating and nearby');
   for (const k of ['what', 'price', 'join', 'sample', 'saved_ro', 'my_ro', 'sample_intro']) assert.ok(data.plus[k], k);
   assert.ok(!/today screen|gift/i.test(data.plus.what), 'Plus words claim only what works now (the calendar address since day 17)');
-  assert.ok(/£2 a month or £20 a year/.test(data.plus.price));
+  assert.ok(/^£20 a year/.test(data.plus.price) && !/a month/.test(data.plus.price));
 });
 t('a long plan: the next four training weeks in full, the rest one line each, gone weeks neither (day 21)', () => {
   const a = acts.find(x => x.event && data.training[x.event.id] && x.id === 'run-great-north-run') || acts.find(x => x.event && data.training[x.event.id]);

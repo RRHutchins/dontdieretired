@@ -165,8 +165,9 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     for (const u of [c.body.success_url, c.body.cancel_url]) assert.ok(!/robin|@|%40|cus_|sub_/.test(u));
     const m = stripeCalls().find(x => x.url.includes('/prices'));
     assert.ok(m.url.includes('lookup_keys%5B%5D=ddr_plus_year'));
-    await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie });
-    assert.strictEqual(stripeCalls().filter(x => x.url.endsWith('/checkout/sessions') && x.method === 'POST').pop().body['line_items[0][price]'], 'price_month');
+    await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
+    assert.strictEqual(stripeCalls().filter(x => x.url.endsWith('/checkout/sessions') && x.method === 'POST').pop().body['line_items[0][price]'], 'price_year');
+    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie })).status, 400, 'monthly is no longer offered (17 Dec 2026)');
     assert.strictEqual(stripeCalls().filter(x => x.url.endsWith('/customers')).length, 1, 'the same customer every time');
   });
   await t('Stripe unreachable at checkout: payments read as closed and nothing is passed on', async () => {
@@ -196,7 +197,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     assert.deepStrictEqual(m.plus, { member: true, plan: 'year', until: 1893456000, ending: false, status: 'active', gift_until: null, then: null, paid_plan: null, paid_until: null, gifts: 0 });
     assert.strictEqual(m.payments, true);
     assert.strictEqual(e.DB.raw.prepare('SELECT stripe_customer FROM users').get().stripe_customer, 'cus_2');
-    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie })).status, 409, 'cannot pay twice');
+    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie })).status, 409, 'cannot pay twice');
     assert.strictEqual((await hook(e, completed('sub_2', a.id, 'cus_2'))).status, 200, 'the same event twice is harmless');
     assert.strictEqual(e.DB.raw.prepare('SELECT COUNT(*) n FROM memberships').get().n, 1);
   });
@@ -229,7 +230,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     const e = env(), a = await login(e); makeSub('sub_6', 'cus_6', { end: 1800000000 });
     await hook(e, completed('sub_6', a.id, 'cus_6'));
     S.subs.sub_6.status = 'canceled'; await hook(e, evt('customer.subscription.deleted', { id: 'sub_6', object: 'subscription' }));
-    await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie });
+    await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
     const c = stripeCalls().filter(x => x.url.endsWith('/checkout/sessions') && x.method === 'POST').pop();
     assert.strictEqual(c.body.customer, 'cus_6'); assert.strictEqual(c.body.customer_email, undefined);
     assert.ok(!stripeCalls().some(x => x.url.endsWith('/customers')), 'no new customer');
@@ -348,7 +349,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
     const cus = e.DB.raw.prepare('SELECT stripe_customer c FROM users').get().c;
     makeSub('sub_20', cus, { metadata: { user_id: a.id, site: SITE } });   // paid in tab 1; the webhook is still on its way
-    const r = await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie });
+    const r = await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
     assert.strictEqual(r.status, 409);
     assert.strictEqual((await me(e, a.cookie)).plus.member, true, 'and the account learns about it at once');
   });
@@ -434,7 +435,8 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
       const conf = st.posts.find(x => x.p === 'billing_portal/configurations').b;
       assert.strictEqual(conf['features[subscription_cancel][mode]'], 'at_period_end');
       assert.strictEqual(conf['business_profile[terms_of_service_url]'], 'https://dontdieretired.com/planner-plus/terms/', 'the portal links the terms (day 19)');
-      assert.strictEqual(conf['features[subscription_update][products][0][prices][1]'], 'price_1');
+      assert.strictEqual(conf['features[subscription_update][products][0][prices][0]'], 'price_1', 'the portal offers the yearly price only (17 Dec 2026)');
+      assert.strictEqual(conf['features[subscription_update][products][0][prices][1]'], undefined);
       const hk = st.posts.find(x => x.p === 'webhook_endpoints').b;
       assert.strictEqual(hk.url, 'https://api.dontdieretired.com/stripe/webhook'); assert.strictEqual(hk.api_version, P.STRIPE_VERSION);
       assert.strictEqual(fs.readFileSync(out, 'utf8'), 'whsec_made');
@@ -503,7 +505,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
   });
   await t('review day 20: a plan page left open is closed before a new one opens, so two cannot both be paid; gift pages are left', async () => {
     const e = env(), a = await login(e, 'two.tabs@example.com');
-    let r = await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie }); assert.strictEqual(r.status, 200);
+    let r = await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie }); assert.strictEqual(r.status, 200);
     const first = (await r.json()).url.split('/').pop(), cus = S.sessions[first].customer;
     S.sessions.cs_test_giftpage = { id: 'cs_test_giftpage', status: 'open', customer: cus, mode: 'payment' };
     r = await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie }); assert.strictEqual(r.status, 200);
@@ -546,7 +548,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
   });
   await t('review day 20: deleting an account forgets its Stripe customer as soon as Stripe has deleted it', async () => {
     const e = env(), a = await login(e, 'gone@example.com');
-    await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie });
+    await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
     assert.ok(await P.endSubscriptions(e, a.id));
     assert.strictEqual(e.DB.raw.prepare('SELECT stripe_customer FROM users').get().stripe_customer, null);
   });
