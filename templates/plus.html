@@ -2,7 +2,7 @@
 {# The Planner Plus sales page (RUNBOOK §6t, day 19). Describes only what works today; anything later is labelled "coming".
    Not indexed and not in the sitemap until plus.paywall is true (launch). No member counts, reviews or "most popular". #}
 {% block title %}Planner Plus: plan the things you want to do this year — {{ cfg.site.name }}{% endblock %}
-{% block description %}Planner Plus turns the things you want to do into dated plans, with getting there, where to stay and more to do nearby, all on one calendar. £20 a year.{% endblock %}
+{% block description %}Planner Plus turns the things you want to do into dated plans, with getting there, where to stay and more to do nearby, all on one calendar. £2 a month or £20 a year.{% endblock %}
 {% block robots %}{% if not plus_paywall %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
 {% block pagetype %}plus{% endblock %}
 {% from "_macros.html" import howto %}{% block content %}
@@ -37,7 +37,7 @@
 
 <h2 class="h3">The price</h2>
 <div class="pp-price">
-  <p><strong>£20 a year</strong>, including VAT. It renews each year until you cancel.</p>
+  <p><strong>£2 a month</strong> or <strong>£20 a year</strong>, including VAT. Both renew automatically until you cancel.</p>
   <p>You pay on Stripe's secure page; we never see your card. Cancel any time from your account: Plus then runs to the end of the time you have paid for, and you are not charged again. If you change your mind within 14 days of paying, ask us and we refund that payment in full, and your membership ends. The details are in the <a href="/planner-plus/terms/">Planner Plus terms</a>.</p>
   <p class="pp-acts"><a class="btn" href="/account/">Join Planner Plus</a> <a class="btn btn-ghost" href="/planner-plus/sample/">See a sample plan</a></p>
   <p class="meta"><a href="/account/">Already a member? Sign in</a></p>

@@ -19,7 +19,7 @@ import * as Gifts from './gifts.js';                 // day 16: gift codes, paid
 export const STRIPE_VERSION = '2025-03-31.basil';   // pinned, so Stripe's answers keep the shape this file reads
 export const LOOKUP = { month: 'ddr_plus_month', year: 'ddr_plus_year', gift: 'ddr_plus_gift' };
 const PLAN_OF = { [LOOKUP.month]: 'month', [LOOKUP.year]: 'year' };
-export const OFFERED = ['year'];   // plans a new checkout may start (17 Dec 2026: one price, £20 a year)
+export const OFFERED = ['month', 'year'];   // plans a new checkout may start (Robin, 17 Dec 2026: keep £2 a month and £20 a year)
 // past_due: a renewal failed and Stripe is retrying; the member keeps Plus while it does (Stripe ends it if all fail)
 export const MEMBER = new Set(['active', 'trialing', 'past_due']);
 const DONE = new Set(['canceled', 'incomplete_expired']);   // final in Stripe: such a subscription never starts again
@@ -277,8 +277,7 @@ export async function customerFor(env, s) {
   return again && (again.stripe_mode || 'test') === mode ? again.stripe_customer : null;
 }
 
-// POST /plus/checkout {plan: "year"}: a signed-in account starts paying on Stripe's own page. Since 17 Dec 2026 (RUNBOOK §6x)
-// only the yearly price is offered; a monthly subscription made before then still counts as membership (PLAN_OF).
+// POST /plus/checkout {plan: "month" | "year"}: a signed-in account starts paying on Stripe's own page (OFFERED).
 export async function checkout(env, s, body, h) {
   if (!payReady(env)) return h.json(env, { error: 'payments closed' }, 503);
   const plan = body.plan;

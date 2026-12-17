@@ -81,12 +81,12 @@ if (conf) {
   if (!conf.business_profile || conf.business_profile.terms_of_service_url !== PROFILE.terms_of_service_url) {
     await call('POST', 'billing_portal/configurations/' + conf.id, { business_profile: PROFILE }); say('customer portal set-up: terms link added');
   }
-  // 17 Dec 2026 (RUNBOOK §6x): one price, £20 a year; switching plan in the portal offers the yearly price only
+  // Robin, 17 Dec 2026: switching plan in the portal offers both prices (an earlier change that day offered the yearly only)
   const su = conf.features && conf.features.subscription_update;
-  const offered = su && su.products && su.products[0] && su.products[0].prices;
-  if (su && su.enabled && !(offered && offered.length === 1 && offered[0] === year)) {
-    await call('POST', 'billing_portal/configurations/' + conf.id, { features: { subscription_update: { enabled: 'true', default_allowed_updates: ['price'], proration_behavior: 'create_prorations', products: [{ product: plus, prices: [year] }] } } });
-    say('customer portal set-up: switching plan now offers the yearly price only');
+  const offered = (su && su.products && su.products[0] && su.products[0].prices) || [];
+  if (su && su.enabled && !(offered.length === 2 && offered.includes(month) && offered.includes(year))) {
+    await call('POST', 'billing_portal/configurations/' + conf.id, { features: { subscription_update: { enabled: 'true', default_allowed_updates: ['price'], proration_behavior: 'create_prorations', products: [{ product: plus, prices: [month, year] }] } } });
+    say('customer portal set-up: switching plan offers monthly and yearly');
   }
   // 20 Nov 2026: cancelling must never end Plus at once (Robin); put it back if it was changed in the Dashboard
   const sc = conf.features && conf.features.subscription_cancel;
@@ -102,7 +102,7 @@ else {
       invoice_history: { enabled: 'true' },
       payment_method_update: { enabled: 'true' },
       subscription_cancel: { enabled: 'true', mode: 'at_period_end' },
-      subscription_update: { enabled: 'true', default_allowed_updates: ['price'], proration_behavior: 'create_prorations', products: [{ product: plus, prices: [year] }] },
+      subscription_update: { enabled: 'true', default_allowed_updates: ['price'], proration_behavior: 'create_prorations', products: [{ product: plus, prices: [month, year] }] },
     },
     metadata: { ddr: 'plus' },
   });

@@ -155,6 +155,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     const c = stripeCalls().find(x => x.url.endsWith('/checkout/sessions'));
     assert.strictEqual(c.headers.authorization, 'Bearer sk_test_abc'); assert.strictEqual(c.headers['stripe-version'], P.STRIPE_VERSION);
     assert.strictEqual(c.body.mode, 'subscription'); assert.strictEqual(c.body['line_items[0][price]'], 'price_year');
+    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'week' }, { cookie: a.cookie })).status, 400, 'only the offered plans');
     assert.strictEqual(c.body.client_reference_id, a.id); assert.strictEqual(c.body['subscription_data[metadata][user_id]'], a.id);
     const cus = stripeCalls().find(x => x.url.endsWith('/customers'));
     assert.strictEqual(cus.body.email, 'robin@example.com'); assert.strictEqual(cus.body['metadata[user_id]'], a.id);
@@ -167,7 +168,6 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     assert.ok(m.url.includes('lookup_keys%5B%5D=ddr_plus_year'));
     await post(e, '/plus/checkout', { plan: 'year' }, { cookie: a.cookie });
     assert.strictEqual(stripeCalls().filter(x => x.url.endsWith('/checkout/sessions') && x.method === 'POST').pop().body['line_items[0][price]'], 'price_year');
-    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'month' }, { cookie: a.cookie })).status, 400, 'monthly is no longer offered (17 Dec 2026)');
     assert.strictEqual(stripeCalls().filter(x => x.url.endsWith('/customers')).length, 1, 'the same customer every time');
   });
   await t('Stripe unreachable at checkout: payments read as closed and nothing is passed on', async () => {
@@ -435,8 +435,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
       const conf = st.posts.find(x => x.p === 'billing_portal/configurations').b;
       assert.strictEqual(conf['features[subscription_cancel][mode]'], 'at_period_end');
       assert.strictEqual(conf['business_profile[terms_of_service_url]'], 'https://dontdieretired.com/planner-plus/terms/', 'the portal links the terms (day 19)');
-      assert.strictEqual(conf['features[subscription_update][products][0][prices][0]'], 'price_1', 'the portal offers the yearly price only (17 Dec 2026)');
-      assert.strictEqual(conf['features[subscription_update][products][0][prices][1]'], undefined);
+      assert.strictEqual(conf['features[subscription_update][products][0][prices][1]'], 'price_1');
       const hk = st.posts.find(x => x.p === 'webhook_endpoints').b;
       assert.strictEqual(hk.url, 'https://api.dontdieretired.com/stripe/webhook'); assert.strictEqual(hk.api_version, P.STRIPE_VERSION);
       assert.strictEqual(fs.readFileSync(out, 'utf8'), 'whsec_made');
