@@ -289,12 +289,12 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) { return `
     await hook(e, evt('customer.subscription.created', { id: 'sub_t', object: 'subscription' }));
     const m = (await me(e, b.cookie)).plus;
     assert.strictEqual(m.member, true); assert.strictEqual(m.gift_until, until); assert.strictEqual(m.plan, 'year', 'the plan that carries on is shown');
-    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'month' }, { cookie: b.cookie })).status, 409, 'not a second plan');
+    assert.strictEqual((await post(e, '/plus/checkout', { plan: 'year' }, { cookie: b.cookie })).status, 409, 'not a second plan');
     // under three days left: no trial (Stripe needs 48 hours); the plan starts straight away
     const e2 = env(), a2 = await login(e2, 'x@example.com'), b2 = await login(e2, 'y@example.com');
     const g2 = await buy(e2, a2); await redeem(e2, b2, g2.code);
     e2.DB.raw.prepare(`UPDATE memberships SET period_end = ? WHERE plan = 'gift'`).run(nowS() + 86400);
-    const d2 = await (await post(e2, '/plus/checkout', { plan: 'month' }, { cookie: b2.cookie })).json();
+    const d2 = await (await post(e2, '/plus/checkout', { plan: 'year' }, { cookie: b2.cookie })).json();
     assert.strictEqual(S.sessions[d2.url.split('/').pop()].form['subscription_data[trial_end]'], undefined);
   });
   await t('refunds: an unused gift stops working; a used one is left with its owner; a part refund changes nothing', async () => {
