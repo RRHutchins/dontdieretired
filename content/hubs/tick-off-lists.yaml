@@ -1,0 +1,649 @@
+# Deep hub (RUNBOOK §6u, "Tick-off lists hub"): Lists to tick off (Robin chose it 17 Dec 2026). `kind: list`: each entry is a LIST
+# kept by an authority, not an event. Every item is copied from the authority's own published list (`items_source`, opened on its
+# `checked` date); a count only as the authority states it; if a list cannot be read in full on an official page, no items and an
+# `items_note` saying where to find them. No prices; ids are permanent; the site never states a total of lists.
+id: tick-off-lists
+kind: list
+slug: tick-off-lists
+category: explore
+label: Lists to tick off
+h1: 'Lists to tick off: national parks, high points, trails and more'
+seo_title: 'Lists to tick off: national parks, high points and more'
+description: 'Every US national park, the 50 state high points, the 15 UK national parks and the National Trails: each list in full from the body that keeps it, with a box to tick for each.'
+lead: Some of the best plans come with a list. Here are the famous ones in full, taken from the bodies that keep them, with a box to tick for each one you have done.
+intro:
+- 'People keep lists like these for years: every national park, every state''s highest point, every long-distance trail. Each list here comes from the organization that keeps it, with a link to its own page and the date we opened it.'
+- Open a list to see every entry and tick the ones you have done. Your ticks stay in your browser on that device; nothing is sent to us. More lists are on the way, including Scotland's Munros once we can read the Scottish Mountaineering Club's own list in full.
+activities:
+- visit-every-us-national-park
+- climb-all-50-state-high-points
+- visit-all-15-uk-national-parks
+- walk-a-national-trail
+- collect-national-park-passport-stamps
+tags:
+- tick off
+- bucket list
+- list
+- national parks
+- high points
+- highpointing
+- state high points
+- national trails
+- peak bagging
+- munros
+- wainwrights
+finder_title: Find a list
+search_hint: List, place or item
+noun_one: a list
+noun_many: lists
+none_text: No list matches those choices yet.
+button_text: See the lists
+chip_text: lists in full, to tick off
+back_text: More lists to tick off
+word: list
+words: lists
+event_pages: true
+review_text: not reviewed by any of the bodies that keep these lists.
+about: We add a list only after opening the page of the body that keeps it, and every entry on a list page is copied from that body's own published list. Where we cannot read a list in full on an official page, we say where to find it rather than guess. Lists change, so the keeper's page is the one to trust. Being listed does not mean any of these bodies endorses this site.
+safety: Some entries on these lists are serious mountains or remote country. Check the keeper's page and the local advice before you go, and in an emergency call 999 in the UK or 911 in the US.
+facets:
+  continent:
+    uk: UK and Ireland
+    us: United States
+    canada: Canada
+    world: Rest of the world
+  type:
+    mountains: Mountains and hills
+    parks: Parks and places
+    trails: Trails
+    heritage: Heritage
+    other: Other
+events:
+- id: us-national-parks
+  name: Every US national park
+  type: parks
+  continent: us
+  country: United States
+  activity: visit-every-us-national-park
+  what: The places the National Park Service designates as national parks, from Acadia in Maine to the National Park of American Samoa. They are one kind of unit among the many the Service looks after.
+  authority: the National Park Service
+  count: 64
+  count_text: 64 national parks
+  notes:
+  - The National Park Service says it manages 434 units in all, with at least 19 naming designations (national monuments, historic sites, seashores and more), and many people call all of them parks. This list is only the ones designated national parks.
+  - The newest is Chiricahua, in Arizona. The park's own page says Congress redesignated it a national park through the Chiricahua National Park Act, signed into law on September 30, 2026, making it the 64th; it was first protected as a national monument in 1924.
+  start:
+  - 'Tick the ones you have already been to: most people find they have more than they thought.'
+  - 'Pick a cluster for your next trip: the list shows several states with more than one park, such as Utah''s five and California''s nine.'
+  - 'Before you go, open the park''s own page for passes and reservations. Some busy parks need a timed-entry booking in summer: in 2026 Rocky Mountain National Park needed one to enter between 9 a.m. and 2 p.m. from May 22 to October 12, booked only through Recreation.gov.'
+  - Decide what counts as a visit for you (a night, a hike, or simply getting there) and keep to it, so the list means something to you.
+  link:
+    label: 'NPS: National Park System units (National Parks)'
+    url: https://www.nps.gov/aboutus/national-park-system.htm
+    checked: '2026-12-17'
+  more:
+  - label: 'NPS: Chiricahua National Park FAQs'
+    url: https://www.nps.gov/chir/faqs.htm
+    checked: '2026-12-17'
+  - label: 'NPS: Rocky Mountain timed entry permit system'
+    url: https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm
+    checked: '2026-12-17'
+  items_source:
+    label: the National Park Service's list of National Parks
+    url: https://www.nps.gov/aboutus/national-park-system.htm
+    checked: '2026-12-17'
+  items:
+  - name: Acadia National Park
+    where: Maine
+    url: https://www.nps.gov/acad/index.htm
+  - name: Arches National Park
+    where: Utah
+    url: https://www.nps.gov/arch/index.htm
+  - name: Badlands National Park
+    where: South Dakota
+    url: https://www.nps.gov/badl/index.htm
+  - name: Big Bend National Park
+    where: Texas
+    url: https://www.nps.gov/bibe/index.htm
+  - name: Biscayne National Park
+    where: Florida
+    url: https://www.nps.gov/bisc/index.htm
+  - name: Black Canyon of the Gunnison National Park
+    where: Colorado
+    url: https://www.nps.gov/blca/index.htm
+  - name: Bryce Canyon National Park
+    where: Utah
+    url: https://www.nps.gov/brca/index.htm
+  - name: Canyonlands National Park
+    where: Utah
+    url: https://www.nps.gov/cany/index.htm
+  - name: Capitol Reef National Park
+    where: Utah
+    url: https://www.nps.gov/care/index.htm
+  - name: Carlsbad Caverns National Park
+    where: New Mexico
+    url: https://www.nps.gov/cave/index.htm
+  - name: Channel Islands National Park
+    where: California
+    url: https://www.nps.gov/chis/index.htm
+  - name: Chiricahua National Park
+    where: Arizona
+    url: https://www.nps.gov/chir/index.htm
+  - name: Congaree National Park
+    where: South Carolina
+    url: https://www.nps.gov/cong/index.htm
+  - name: Crater Lake National Park
+    where: Oregon
+    url: https://www.nps.gov/crla/index.htm
+  - name: Cuyahoga Valley National Park
+    where: Ohio
+    url: https://www.nps.gov/cuva/index.htm
+  - name: Death Valley National Park
+    where: California and Nevada
+    url: https://www.nps.gov/deva/index.htm
+  - name: Denali National Park
+    where: Alaska
+    url: https://www.nps.gov/dena/index.htm
+  - name: Dry Tortugas National Park
+    where: Florida
+    url: https://www.nps.gov/drto/index.htm
+  - name: Everglades National Park
+    where: Florida
+    url: https://www.nps.gov/ever/index.htm
+  - name: Gates of the Arctic National Park
+    where: Alaska
+    url: https://www.nps.gov/gaar/index.htm
+  - name: Gateway Arch National Park
+    where: Missouri and Illinois
+    url: https://www.nps.gov/jeff/index.htm
+  - name: Glacier Bay National Park
+    where: Alaska
+    url: https://www.nps.gov/glba/index.htm
+  - name: Glacier National Park
+    where: Montana
+    url: https://www.nps.gov/glac/index.htm
+  - name: Grand Canyon National Park
+    where: Arizona
+    url: https://www.nps.gov/grca/index.htm
+  - name: Grand Teton National Park
+    where: Wyoming
+    url: https://www.nps.gov/grte/index.htm
+  - name: Great Basin National Park
+    where: Nevada
+    url: https://www.nps.gov/grba/index.htm
+  - name: Great Sand Dunes National Park
+    where: Colorado
+    url: https://www.nps.gov/grsa/index.htm
+  - name: Great Smoky Mountains National Park
+    where: North Carolina and Tennessee
+    url: https://www.nps.gov/grsm/index.htm
+  - name: Guadalupe Mountains National Park
+    where: Texas
+    url: https://www.nps.gov/gumo/index.htm
+  - name: Haleakalā National Park
+    where: Hawaii
+    url: https://www.nps.gov/hale/index.htm
+  - name: Hawai'i Volcanoes National Park
+    where: Hawaii
+    url: https://www.nps.gov/havo/index.htm
+  - name: Hot Springs National Park
+    where: Arkansas
+    url: https://www.nps.gov/hosp/index.htm
+  - name: Indiana Dunes National Park
+    where: Indiana
+    url: https://www.nps.gov/indu/index.htm
+  - name: Isle Royale National Park
+    where: Michigan
+    url: https://www.nps.gov/isro/index.htm
+  - name: Joshua Tree National Park
+    where: California
+    url: https://www.nps.gov/jotr/index.htm
+  - name: Katmai National Park
+    where: Alaska
+    url: https://www.nps.gov/katm/index.htm
+  - name: Kenai Fjords National Park
+    where: Alaska
+    url: https://www.nps.gov/kefj/index.htm
+  - name: Kings Canyon National Park
+    where: California
+    url: https://www.nps.gov/seki/index.htm
+  - name: Kobuk Valley National Park
+    where: Alaska
+    url: https://www.nps.gov/kova/index.htm
+  - name: Lake Clark National Park
+    where: Alaska
+    url: https://www.nps.gov/lacl/index.htm
+  - name: Lassen Volcanic National Park
+    where: California
+    url: https://www.nps.gov/lavo/index.htm
+  - name: Mammoth Cave National Park
+    where: Kentucky
+    url: https://www.nps.gov/maca/index.htm
+  - name: Mesa Verde National Park
+    where: Colorado
+    url: https://www.nps.gov/meve/index.htm
+  - name: Mount Rainier National Park
+    where: Washington
+    url: https://www.nps.gov/mora/index.htm
+  - name: National Park of American Samoa
+    where: American Samoa
+    url: https://www.nps.gov/npsa/index.htm
+  - name: New River Gorge National Park and Preserve
+    where: West Virginia
+    url: https://www.nps.gov/neri/index.htm
+  - name: North Cascades National Park
+    where: Washington
+    url: https://www.nps.gov/noca/index.htm
+  - name: Olympic National Park
+    where: Washington
+    url: https://www.nps.gov/olym/index.htm
+  - name: Petrified Forest National Park
+    where: Arizona
+    url: https://www.nps.gov/pefo/index.htm
+  - name: Pinnacles National Park
+    where: California
+    url: https://www.nps.gov/pinn/index.htm
+  - name: Redwood National Park
+    where: California
+    url: https://www.nps.gov/redw/index.htm
+  - name: Rocky Mountain National Park
+    where: Colorado
+    url: https://www.nps.gov/romo/index.htm
+  - name: Saguaro National Park
+    where: Arizona
+    url: https://www.nps.gov/sagu/index.htm
+  - name: Sequoia National Park
+    where: California
+    url: https://www.nps.gov/seki/index.htm
+  - name: Shenandoah National Park
+    where: Virginia
+    url: https://www.nps.gov/shen/index.htm
+  - name: Theodore Roosevelt National Park
+    where: North Dakota
+    url: https://www.nps.gov/thro/index.htm
+  - name: Virgin Islands National Park
+    where: Virgin Islands
+    url: https://www.nps.gov/viis/index.htm
+  - name: Voyageurs National Park
+    where: Minnesota
+    url: https://www.nps.gov/voya/index.htm
+  - name: White Sands National Park
+    where: New Mexico
+    url: https://www.nps.gov/whsa/index.htm
+  - name: Wind Cave National Park
+    where: South Dakota
+    url: https://www.nps.gov/wica/index.htm
+  - name: Wrangell-St. Elias National Park
+    where: Alaska
+    url: https://www.nps.gov/wrst/index.htm
+  - name: Yellowstone National Park
+    where: Idaho, Montana, and Wyoming
+    url: https://www.nps.gov/yell/index.htm
+  - name: Yosemite National Park
+    where: California
+    url: https://www.nps.gov/yose/index.htm
+  - name: Zion National Park
+    where: Utah
+    url: https://www.nps.gov/zion/index.htm
+- id: us-state-high-points
+  name: The 50 US state high points
+  type: mountains
+  continent: us
+  country: United States
+  activity: climb-all-50-state-high-points
+  what: The highest natural point in each of the 50 states. Some are a short walk from a parking lot; others are serious mountain climbs.
+  authority: the Highpointers Club
+  count: 50
+  count_text: 50 state high points
+  notes:
+  - The Highpointers Club's mission includes promoting visits to the highest point in each of the 50 states, and it treats the US Geological Survey's Elevations and Distances as its official source. The Club recognizes reaching 25 state highpoints, with special recognition for 48 Finishers and 50 Completers.
+  - The Club's guide also lists the District of Columbia and US territories. They are not part of the 50 and are left off the list below.
+  - The Club's own guide says it is not a definitive online guide; the list below is the table on that guide, and the Club explains its adjustments to the USGS list on its page of state highpoints it recognizes.
+  start:
+  - 'Tick the easy ones near you first: the Club''s guide rates each high point on the Martin scale of difficulty, and many are rated 1, the lowest rating in its table.'
+  - Check access before every trip. The Club keeps information on access restrictions, including closures, permits and private-property concerns, and its guide marks the type of restriction for each peak.
+  - Before each trip, research the route, weather, access, terrain and the equipment you need, as the Club advises.
+  - Leave the serious mountains until you have the skills, a team or a guide.
+  safety: A few high points are serious mountaineering. The Club's guide gives Denali its highest Martin rating, 10, and rates Mount Rainier, Granite Peak and Gannett Peak 9 and Borah Peak and Mount Hood 8. In an emergency in the US, call 911.
+  link:
+    label: 'Highpointers Club: US Highpoint Guide'
+    url: https://highpointers.org/us-highpoint-guide/
+    checked: '2026-12-17'
+  more:
+  - label: 'Highpointers Club: Highpointing'
+    url: https://highpointers.org/highpointing/
+    checked: '2026-12-17'
+  - label: 'Highpointers Club: state highpoints recognized by the Club'
+    url: https://highpointers.org/state-highpoints-recognized-by-the-club/
+    checked: '2026-12-17'
+  items_source:
+    label: the Highpointers Club's US Highpoint Guide
+    url: https://highpointers.org/us-highpoint-guide/
+    checked: '2026-12-17'
+  items:
+  - name: Cheaha Mountain
+    where: Alabama
+  - name: Denali (Mount McKinley)
+    where: Alaska
+  - name: Humphreys Peak
+    where: Arizona
+  - name: Magazine Mountain (Signal Hill)
+    where: Arkansas
+  - name: Mount Whitney
+    where: California
+  - name: Mount Elbert
+    where: Colorado
+  - name: Mount Frissell-South Slope
+    where: Connecticut
+  - name: Ebright Azimuth
+    where: Delaware
+  - name: Britton Hill
+    where: Florida
+  - name: Brasstown Bald
+    where: Georgia
+  - name: Mauna Kea (Pu’u Wekiu)
+    where: Hawaii
+  - name: Borah Peak
+    where: Idaho
+  - name: Charles Mound
+    where: Illinois
+  - name: Hoosier High Point
+    where: Indiana
+  - name: Hawkeye Point
+    where: Iowa
+  - name: Mount Sunflower
+    where: Kansas
+  - name: Black Mountain
+    where: Kentucky
+  - name: Driskill Mountain
+    where: Louisiana
+  - name: Mount Katahdin (Baxter Peak)
+    where: Maine
+  - name: Backbone Mountain (Hoye Crest)
+    where: Maryland
+  - name: Mount Greylock
+    where: Massachusetts
+  - name: Mount Arvon
+    where: Michigan
+  - name: Eagle Mountain
+    where: Minnesota
+  - name: Woodall Mountain
+    where: Mississippi
+  - name: Taum Sauk Mountain
+    where: Missouri
+  - name: Granite Peak
+    where: Montana
+  - name: Panorama Point
+    where: Nebraska
+  - name: Boundary Peak
+    where: Nevada
+  - name: Mount Washington
+    where: New Hampshire
+  - name: High Point
+    where: New Jersey
+  - name: Wheeler Peak
+    where: New Mexico
+  - name: Mount Marcy
+    where: New York
+  - name: Mount Mitchell
+    where: North Carolina
+  - name: White Butte
+    where: North Dakota
+  - name: Campbell Hill
+    where: Ohio
+  - name: Black Mesa
+    where: Oklahoma
+  - name: Mount Hood
+    where: Oregon
+  - name: Mount Davis
+    where: Pennsylvania
+  - name: Jerimoth Hill
+    where: Rhode Island
+  - name: Sassafras Mountain
+    where: South Carolina
+  - name: Black Elk Peak (Harney Peak)
+    where: South Dakota
+  - name: Clingmans Dome
+    where: Tennessee
+  - name: Guadalupe Peak
+    where: Texas
+  - name: Kings Peak
+    where: Utah
+  - name: Mount Mansfield
+    where: Vermont
+  - name: Mount Rogers
+    where: Virginia
+  - name: Mount Rainier
+    where: Washington
+  - name: Spruce Knob
+    where: West Virginia
+  - name: Timms Hill
+    where: Wisconsin
+  - name: Gannett Peak
+    where: Wyoming
+- id: uk-national-parks
+  name: The 15 UK national parks
+  type: parks
+  continent: uk
+  country: England, Wales and Scotland
+  activity: visit-all-15-uk-national-parks
+  what: 'The protected landscapes designated as national parks in the UK: ten in England, three in Wales and two in Scotland, from the Broads to the Cairngorms.'
+  authority: National Parks UK
+  count: 15
+  count_text: 15 national parks (10 in England, 3 in Wales, 2 in Scotland)
+  notes:
+  - National Parks UK says each park is looked after by its own authority, and that authority does not own all the land inside the park. It describes them as living and working landscapes.
+  start:
+  - Tick the ones you know already, then pick one you have never seen.
+  - 'Open the park''s page from the list below to choose a first day out: National Parks UK suggests walking, cycling, paddling or watching wildlife.'
+  - 'If you are heading onto hills or moors, ask yourself AdventureSmart UK''s three questions before you set off: do I have the right gear, do I know what the weather will be like, and am I confident I have the knowledge and skills for the day?'
+  link:
+    label: 'National Parks UK: your national parks'
+    url: https://nationalparks.uk/parks/
+    checked: '2026-12-17'
+  more:
+  - label: 'National Parks UK: what is a national park?'
+    url: https://nationalparks.uk/what-is-a-national-park/
+    checked: '2026-12-17'
+  - label: 'AdventureSmart UK: business toolkit (the three questions)'
+    url: https://www.adventuresmart.uk/toolkit/
+    checked: '2026-12-17'
+  items_source:
+    label: National Parks UK's list of parks
+    url: https://nationalparks.uk/parks/
+    checked: '2026-12-17'
+  items:
+  - name: Bannau Brycheiniog (Brecon Beacons)
+    where: Wales
+    url: https://nationalparks.uk/park/brecon-beacons/
+  - name: Broads
+    where: England
+    url: https://nationalparks.uk/park/broads/
+  - name: Cairngorms
+    where: Scotland
+    url: https://nationalparks.uk/park/cairngorms/
+  - name: Dartmoor
+    where: England
+    url: https://nationalparks.uk/park/dartmoor/
+  - name: Eryri (Snowdonia) National Park
+    where: Wales
+    url: https://nationalparks.uk/park/eryri-snowdonia/
+  - name: Exmoor
+    where: England
+    url: https://nationalparks.uk/park/exmoor/
+  - name: Lake District
+    where: England
+    url: https://nationalparks.uk/park/lake-district/
+  - name: Loch Lomond & The Trossachs
+    where: Scotland
+    url: https://nationalparks.uk/park/loch-lomond-the-trossachs/
+  - name: New Forest
+    where: England
+    url: https://nationalparks.uk/park/new-forest/
+  - name: North York Moors
+    where: England
+    url: https://nationalparks.uk/park/north-york-moors/
+  - name: Northumberland
+    where: England
+    url: https://nationalparks.uk/park/northumberland/
+  - name: Peak District
+    where: England
+    url: https://nationalparks.uk/park/peak-district/
+  - name: Pembrokeshire Coast
+    where: Wales
+    url: https://nationalparks.uk/park/pembrokeshire-coast/
+  - name: South Downs
+    where: England
+    url: https://nationalparks.uk/park/south-downs/
+  - name: Yorkshire Dales
+    where: England
+    url: https://nationalparks.uk/park/yorkshire-dales/
+- id: national-trails
+  name: The National Trails of England and Wales
+  type: trails
+  continent: uk
+  country: England and Wales
+  activity: walk-a-national-trail
+  what: Long-distance routes designated by the government and waymarked with an acorn, from the Pennine Way, Britain's first, to the King Charles III England Coast Path, which National Trails calls the newest.
+  authority: National Trails
+  count: 16
+  count_text: 16 National Trails
+  notes:
+  - National Trails says all are open to walkers, and that cyclists and horse riders can use the Pennine Bridleway and the South Downs Way as well as sections of the others. In Scotland the equivalent routes are called Scotland's Great Trails.
+  - 'The King Charles III England Coast Path is not finished: some sections are open and more are opening. The National Trails home page also features the Coast to Coast Path National Trail, which is not yet on its list of trails; we will add it when it is.'
+  start:
+  - 'Tick any you have walked end to end. You do not have to walk one in a single trip: walking a trail in sections still gets you to the end.'
+  - For a first trail, National Trails suggests the Thames Path for people new to long-distance walking.
+  - Plan where you will sleep each night before you set off, and follow the acorn waymarks.
+  - Ask yourself AdventureSmart UK's three questions about gear, weather, and knowledge and skills before each day.
+  link:
+    label: 'National Trails: the trails'
+    url: https://www.nationaltrail.co.uk/en_GB/trails/
+    checked: '2026-12-17'
+  more:
+  - label: 'National Trails: home page'
+    url: https://www.nationaltrail.co.uk/en_GB/
+    checked: '2026-12-17'
+  - label: 'AdventureSmart UK: business toolkit (the three questions)'
+    url: https://www.adventuresmart.uk/toolkit/
+    checked: '2026-12-17'
+  items_source:
+    label: the National Trails list of trails
+    url: https://www.nationaltrail.co.uk/en_GB/trails/
+    checked: '2026-12-17'
+  items:
+  - name: Cleveland Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/cleveland-way/
+  - name: Cotswold Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/cotswold-way/
+  - name: Glyndŵr’s Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/glyndwrs-way/
+  - name: Hadrian's Wall Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/
+  - name: King Charles III England Coast Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/england-coast-path/
+  - name: North Downs Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/north-downs-way/
+  - name: Offa's Dyke Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/
+  - name: Peddars Way and Norfolk Coast Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/peddars-way-and-norfolk-coast-path/
+  - name: Pembrokeshire Coast Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/pembrokeshire-coast-path/
+  - name: Pennine Bridleway
+    url: https://www.nationaltrail.co.uk/en_GB/trails/pennine-bridleway/
+  - name: Pennine Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/pennine-way/
+  - name: South Downs Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/south-downs-way/
+  - name: South West Coast Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/south-west-coast-path/
+  - name: Thames Path
+    url: https://www.nationaltrail.co.uk/en_GB/trails/thames-path/
+  - name: The Ridgeway
+    url: https://www.nationaltrail.co.uk/en_GB/trails/the-ridgeway/
+  - name: Yorkshire Wolds Way
+    url: https://www.nationaltrail.co.uk/en_GB/trails/yorkshire-wolds-way/
+guides:
+- slug: how-to-choose-a-list
+  title: How to choose a list and start ticking it off
+  short: Choosing a list
+  seo_title: How to choose a list to tick off, and start
+  description: 'National parks, state high points or National Trails: how to pick a list that suits you, set your own rules, plan the next tick and stay safe, from official pages.'
+  standfirst: A good list turns "one day" into a next trip. Here is how to pick one that suits the way you like to spend a day, and how to make a start this season.
+  detail:
+  - h: Pick a list that fits the days you enjoy
+    p:
+    - Lists differ more in what a tick asks of you than in how many entries they have. A national park can be ticked from a scenic drive or a short walk; a National Trail means days of walking end to end; a state high point can be an easy roadside visit or a technical climb that may need a guide.
+    - Start with the kind of day you already like, then choose the list that gives you more of it.
+    table:
+      head:
+      - List
+      - Kept by
+      - What a tick asks of you
+      rows:
+      - - Every US national park
+        - National Park Service
+        - 'Getting to each one: the list runs from Maine to American Samoa'
+      - - The 50 US state high points
+        - Highpointers Club
+        - 'Anything from a short stroll to a serious climb: the Club''s guide rates each on the Martin scale'
+      - - The 15 UK national parks
+        - National Parks UK
+        - Walking, cycling, paddling or watching wildlife
+      - - The National Trails of England and Wales
+        - National Trails
+        - Walking a whole long-distance route, in one go or in sections
+    after: 'Our own summary of each list''s page. Distances, rules and access change: the authority''s page is the one to trust.'
+  - h: Start with the ticks you already have
+    p:
+    - Open the list and tick what you have already done. Most people find a few, and a list with a head start is easier to keep going.
+    - 'On each list page here you can tick entries as you go. The ticks are saved in your browser on that device only: nothing is sent to us, and they will not follow you to another phone or computer.'
+  - h: Decide your own rules
+    p:
+    - 'Lists rarely say what counts as a visit, so decide before you start: a night in the park, a walk from the car, or the whole trail from end to end. The point is that the list means something to you.'
+    - Some clubs do set rules. The Highpointers Club, for example, recognizes reaching 25 state highpoints and gives special recognition to 48 Finishers and 50 Completers; it treats the US Geological Survey's Elevations and Distances as its official source, with some adjustments the Club lists separately.
+  - h: Plan the next one, not all of them
+    p:
+    - 'A list of 50 or 64 can feel endless. Plan only the next trip, and look for clusters: the National Park Service''s list shows five national parks in Utah and nine in California.'
+    - 'Check bookings early. Some busy places need them: in 2026, Rocky Mountain National Park needed a timed-entry reservation to enter between 9 a.m. and 2 p.m. from May 22 to October 12, booked only through Recreation.gov.'
+    - Lists change. The National Park Service's list grew to 64 when Chiricahua in Arizona became a national park in 2026, so check the authority's page now and then.
+  - h: Stay safe on the harder ticks
+    p:
+    - 'Before every trip into hills, moors or mountains, ask yourself AdventureSmart UK''s three questions: do I have the right gear, do I know what the weather will be like, and am I confident I have the knowledge and skills for the day?'
+    - 'The Highpointers Club gives similar advice for high points: research the route, weather, access requirements, terrain and the equipment you may need before each trip, and check its information on closures, permits and private property.'
+    - In an emergency, call 999 in the UK or 911 in the US.
+  faq:
+  - q: Do I have to do a list in order?
+    a: No. None of the lists here asks for an order. Start with what is nearest, or what you most want to see.
+  - q: What happens if the list changes?
+    a: The authority's own list is the one that counts. The US national parks list, for example, went from 63 to 64 in 2026 when Chiricahua became a national park.
+  - q: Where are my ticks kept?
+    a: In your browser, on the device you ticked them on. They are not sent to us and do not sync between devices. Clearing your browser's data clears them too.
+  - q: Can I put a list in my planner?
+    a: Each list page links to our how-to-start page for that list, and on that page you can add it to your year with the planner. The ticks themselves stay on the list page.
+  sources:
+  - label: 'NPS: National Park System units'
+    url: https://www.nps.gov/aboutus/national-park-system.htm
+    checked: '2026-12-17'
+  - label: 'NPS: Chiricahua National Park FAQs'
+    url: https://www.nps.gov/chir/faqs.htm
+    checked: '2026-12-17'
+  - label: 'NPS: Rocky Mountain timed entry permit system'
+    url: https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm
+    checked: '2026-12-17'
+  - label: 'Highpointers Club: Highpointing'
+    url: https://highpointers.org/highpointing/
+    checked: '2026-12-17'
+  - label: 'Highpointers Club: US Highpoint Guide'
+    url: https://highpointers.org/us-highpoint-guide/
+    checked: '2026-12-17'
+  - label: 'National Parks UK: your national parks'
+    url: https://nationalparks.uk/parks/
+    checked: '2026-12-17'
+  - label: 'National Trails: the trails'
+    url: https://www.nationaltrail.co.uk/en_GB/trails/
+    checked: '2026-12-17'
+  - label: 'AdventureSmart UK: business toolkit'
+    url: https://www.adventuresmart.uk/toolkit/
+    checked: '2026-12-17'

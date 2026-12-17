@@ -1,0 +1,58 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# One list to tick off (RUNBOOK §6u, `kind: list`): what it is, who keeps it, how to start, and every item from the authority's
+   own published list with a tick box. Ticks are kept in this browser only (static/ticks.js); nothing is sent anywhere. #}
+{% block title %}{{ e.seo_title }}{% endblock %}
+{% block description %}{{ e.description | metadesc }}{% endblock %}
+{% block pagetype %}hub{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
+ {"@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":h.label,"item":cfg.site.url ~ "/" ~ h.slug ~ "/"},
+  {"@type":"ListItem","position":2,"name":e.name,"item":cfg.site.url ~ e.url}]}]} | tojson }}</script>{% endblock %}
+{% block content %}
+<article class="article fl-page hub-guide hub-race hub-tick" data-cat="{{ h.category }}">
+  <p class="kicker"><a href="/{{ h.slug }}/">{{ h.label }}</a> · {{ h.facets.type[e.type] }} · {{ e.country }}</p>
+  <h1>{{ e.name }}</h1>
+  <p class="lead">{{ e.what }}</p>
+  {{ share_button(cfg.site.url ~ e.url, e.name, 'hub') }}
+  <section class="fl-detail">
+    <h2>The list at a glance</h2>
+    <dl class="hub-e-facts hub-race-facts">
+      <div><dt>Kept by</dt><dd>{{ e.authority[0] | upper }}{{ e.authority[1:] }}</dd></div>
+      {% if e.count_text %}<div><dt>How many</dt><dd>{{ e.count_text }} <span class="meta">(as {{ e.authority }}'s page showed on {{ e.link.checked_human }})</span></dd></div>{% endif %}
+      <div><dt>Where</dt><dd>{{ e.country }}</dd></div>
+      {% if e.time_text %}<div><dt>How long</dt><dd>{{ e.time_text }}</dd></div>{% endif %}
+    </dl>
+    {% for n in e.notes or [] %}<p>{{ n }}</p>{% endfor %}
+    <p><a href="{{ e.link.url }}" target="_blank" rel="noopener" data-fl-out>{{ e.link.label }}</a> <span class="meta">(opened {{ e.link.checked_human }})</span>{% for m in e.more or [] %}<br><a href="{{ m.url }}" target="_blank" rel="noopener" data-fl-out>{{ m.label }}</a> <span class="meta">(opened {{ m.checked_human }})</span>{% endfor %}</p>
+  </section>
+  <section class="fl-detail">
+    <h2>How to start</h2>
+    <ol class="fl-start">{% for s in e.start %}<li>{{ s }}</li>{% endfor %}</ol>
+    {% if e.safety %}<p class="tk-safety"><strong>Stay safe:</strong> {{ e.safety }}</p>{% endif %}
+  </section>
+  {% if e.act %}
+  <aside class="hub-promo" data-cat="{{ e.act.category }}"><h2 class="h4">Our guide to getting started</h2><p><a href="/list/{{ e.act.id }}/">{{ e.act.title }}</a>: first steps, where to go, kit and costs. On that page you can also add it to your year with the planner.</p></aside>
+  {% endif %}
+  <section class="fl-detail tk" aria-labelledby="tk-h" data-tk="{{ e.id }}">
+    <h2 id="tk-h">The list</h2>
+    {% if e.list_items %}
+    <p>Every entry below is copied from <a href="{{ e.items_source.url }}" target="_blank" rel="noopener" data-fl-out>{{ e.items_source.label }}</a> (opened {{ e.items_source.checked_human }}), in the order and with the names it uses. If {{ e.authority }} changes its list, theirs is the one that counts.</p>
+    <p class="tk-store meta" data-tk-store hidden>Your ticks are saved in this browser on this device only. They are not sent to us, and they will not appear on your other devices or if you clear your browser's data.</p>
+    <p class="tk-progress" data-tk-progress aria-live="polite" hidden></p>
+    {% for grp, its in e.item_groups %}
+    {% if grp %}<h3 class="h4">{{ grp }}</h3>{% endif %}
+    <ul class="tk-items">
+    {% for it in its %}<li><label><input type="checkbox" data-tk-item="{{ it.key }}" disabled> <span class="tk-txt"><span class="tk-name">{{ it.name }}</span>{% if it.where %} <span class="meta">{{ it.where }}</span>{% endif %}</span></label>{% if it.url %} <a class="tk-link" href="{{ it.url }}" target="_blank" rel="noopener" data-fl-out aria-label="{{ it.name }}: official page">official page</a>{% endif %}</li>{% endfor %}
+    </ul>
+    {% endfor %}
+    <p class="tk-clear" data-tk-clear-wrap hidden><button type="button" class="btn btn-ghost btn-small" data-tk-clear>Clear my ticks on this list</button></p>
+    {% else %}
+    <p>{{ e.items_note }}</p>
+    {% endif %}
+  </section>
+  <p class="hub-back"><a class="btn" href="/{{ h.slug }}/">{{ h.back_text or "More lists to tick off" }}</a></p>
+  {% if others or h.guides %}<aside class="hub-more"><h2 class="h4">More lists to tick off</h2><ul>{% for g in h.guides %}<li><a href="{{ g.url }}">{{ g.title }}</a></li>{% endfor %}{% for o in others %}<li><a href="{{ o.url }}">{{ o.name }}</a></li>{% endfor %}</ul></aside>{% endif %}
+  <p class="disclosure fl-sources">Where this comes from: <a href="{{ e.link.url }}" target="_blank" rel="noopener">{{ e.link.label }}</a>{% for m in e.more or [] %}; <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.label }}</a>{% endfor %}{% if e.items_source and e.items_source.url != e.link.url %}; <a href="{{ e.items_source.url }}" target="_blank" rel="noopener">{{ e.items_source.label }}</a>{% endif %}. Written with AI from these pages and checked against them. Being listed here does not mean {{ e.authority }} endorses this site.</p>
+</article>
+{% endblock %}
+{% block scripts %}<script src="/static/ticks.js?v={{ asset_v }}" defer></script>{% endblock %}

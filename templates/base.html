@@ -47,7 +47,7 @@
       <details class="topics" data-topics>
         <summary>Topics</summary>
         <div class="dd">
-          {% if finders %}<a href="/finders/" class="dd-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}><strong>Finders</strong><span>Marathons, ultras, long walks, bike rides, swims and nature's spectacles worldwide.</span></a>{% endif %}
+          {% if finders %}<a href="/finders/" class="dd-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}><strong>Finders</strong><span>Marathons, ultras, long walks, bike rides, swims, nature's spectacles and lists to tick off.</span></a>{% endif %}
           {% for cid, c in categories.items() %}<a href="/{{ cid }}/" data-cat="{{ cid }}" {% if path.startswith('/' ~ cid ~ '/') %}aria-current="page"{% endif %}><strong>{{ c.label }}</strong><span>{{ c.blurb }}</span></a>{% endfor %}
           <a href="/scam-help/" class="dd-scam" {% if path.startswith('/scam-help/') %}aria-current="page"{% endif %}><strong>Scam checker</strong><span>Got a suspicious text, email, call or visitor? Check it before you act.</span></a>
         </div>

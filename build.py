@@ -797,7 +797,7 @@ def build(make_social=True):
             HUBS[_h["id"]] = _h
     env.globals.update(hubs=HUBS)
     # The order finders are shown in (menus, home, /finders/): the broadest first; hubs not named here follow in file order
-    _f_order = ["marathons", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles"]
+    _f_order = ["marathons", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles", "tick-off-lists"]
     FINDERS = sorted(HUBS.values(), key=lambda h: (_f_order.index(h["id"]) if h["id"] in _f_order else 99))
     env.globals.update(finders=FINDERS)
     # Gift ideas (RUNBOOK §6v, Robin 19 Nov 2026): content/gifts.yaml. Loaded here so activity pages can link to their gift page;
@@ -1198,7 +1198,95 @@ def build(make_social=True):
     _chs_by = {c["id"]: c for c in (chs if "chs" in locals() else [])}
     BANDS_ULTRA = [("u100", "Under 100 km", 0, 99.9), ("100k", "100 to 149 km", 100, 149.9), ("100m", "About 100 miles (150 to 180 km)", 150, 180), ("long", "Over 180 km", 180.1, 99999)]
     MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    # `kind: list` (Lists to tick off, 17 Dec 2026, RUNBOOK §6u "Tick-off lists hub"): each entry is a LIST (the Munros, US national
+    # parks...) kept by an authority, not an event. Handled here on its own so the race and phenomenon hubs build exactly as before.
+    # An entry: id, name, type (facet), continent (facet: region), country, what, authority, link (the authority's page, checked),
+    # optional count (int, only as the authority states it) with count_text, time_text (only if a source says so), start (steps),
+    # safety, activity, more (links), notes; `items` (each {name, where?, url?, group?}) read in full from `items_source` (checked),
+    # or no items and `items_note` saying where to find them. /<slug>/<id>/ per list with a tick box per item (kept on this device).
+    _list_types = ("mountains", "parks", "trails", "heritage", "other")
+    for h in [x for x in HUBS.values() if x.get("kind") == "list"]:
+        F = h["facets"]
+        assert h["slug"] not in cfg["categories"] and h["slug"] not in ("list", "scam-help", "shop", "puzzle"), f"hub {h['id']}: slug clashes with a page"
+        assert set(F["type"]) <= set(_list_types), f"hub {h['id']}: list types are {_list_types}"
+        _gsl = {g.get("slug") for g in h.get("guides") or []}
+        seen_e = set()
+        for e in h["events"]:
+            miss = [k for k in ("id", "name", "type", "continent", "country", "what", "authority", "link", "start") if not e.get(k)]
+            assert not miss, f"hub {h['id']} list {e.get('id')}: missing {miss}"
+            assert e["id"] not in seen_e and e["id"] not in _gsl and re.fullmatch(r"[a-z0-9-]+", e["id"]), f"hub {h['id']}: list id {e['id']} duplicated, malformed or clashes with a guide"
+            seen_e.add(e["id"])
+            assert e["continent"] in F["continent"] and e["type"] in F["type"], f"hub {h['id']} list {e['id']}: unknown facet value"
+            assert not e.get("activity") or e["activity"] in _chs_by, f"hub {h['id']} list {e['id']}: unknown activity {e.get('activity')}"
+            e["act"] = _chs_by.get(e.get("activity") or "")
+            _links = [e["link"]] + list(e.get("more") or []) + ([e["items_source"]] if e.get("items_source") else [])
+            for L_ in _links:
+                assert str(L_.get("url", "")).startswith("https://") and L_.get("label") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(L_.get("checked", ""))), f"hub {h['id']} list {e['id']}: link needs https url, label, checked"
+                L_["checked_human"] = dt.date.fromisoformat(str(L_["checked"])).strftime("%-d %B %Y")
+            assert all(isinstance(x, str) for x in list(e["start"]) + list(e.get("notes") or [])), f"hub {h['id']} list {e['id']}: a start step or note is not plain text (quote any line containing ': ')"
+            _txt = " ".join([e["what"], e.get("count_text", ""), e.get("time_text", ""), e.get("safety", ""), e.get("items_note", "")] + list(e["start"]) + list(e.get("notes") or []))
+            assert not re.search(r"[£$€]\s?\d", _txt), f"hub {h['id']} list {e['id']}: no prices (they change)"
+            assert bool(e.get("count")) == bool(e.get("count_text")), f"hub {h['id']} list {e['id']}: count needs count_text in the authority's terms (and the reverse)"
+            items = e.get("items") or []
+            assert bool(items) == bool(e.get("items_source")), f"hub {h['id']} list {e['id']}: items need items_source (the page they were read from), and the reverse"
+            assert items or e.get("items_note"), f"hub {h['id']} list {e['id']}: no items, so say where to find them in items_note"
+            _ids = set()
+            for n, it in enumerate(items):
+                assert it.get("name"), f"hub {h['id']} list {e['id']}: an item needs a name"
+                it["key"] = re.sub(r"[^a-z0-9]+", "-", it["name"].lower()).strip("-")
+                assert it["key"] not in _ids, f"hub {h['id']} list {e['id']}: duplicate item {it['name']}"
+                _ids.add(it["key"])
+                assert not it.get("url") or str(it["url"]).startswith("https://"), f"hub {h['id']} list {e['id']}: item url must be https"
+            # The page lists every item the authority lists, so when it states a count the two must agree
+            assert not (items and e.get("count")) or len(items) == int(e["count"]), f"hub {h['id']} list {e['id']}: {len(items)} items but the authority's count is {e['count']}"
+            _grp = []
+            for it in items:
+                if not _grp or _grp[-1][0] != it.get("group", ""):
+                    _grp.append((it.get("group", ""), []))
+                _grp[-1][1].append(it)
+            e["item_groups"] = _grp
+            e["list_items"] = items   # (Jinja reads e.items as the dict method, so templates use list_items)
+            e["url"] = f"/{h['slug']}/{e['id']}/"
+            e["search"] = " ".join([e["name"], e["country"], e["authority"], F["type"][e["type"]]] + [it["name"] for it in items]).lower()
+            e["seo_title"] = e.get("seo_title") or (f"{e['name']}: the full list to tick off" if len(e["name"]) <= 32 else e["name"])
+            e["description"] = e.get("description") or f"{e['name']}: {e['what']}"
+        h["events"] = sorted(h["events"], key=lambda e: (list(F["continent"]).index(e["continent"]), e["name"].lower()))
+        h["used"] = {"type": {e["type"] for e in h["events"]}, "continent": {e["continent"] for e in h["events"]}}
+        h["checked_human"] = max(dt.date.fromisoformat(str(e["link"]["checked"])) for e in h["events"]).strftime("%-d %B %Y")
+        h["acts"] = [_chs_by[i] for i in h.get("activities") or [] if i in _chs_by]
+        h["story_list"] = []
+        lk = Linker(terms, f"/{h['slug']}/")
+        for g in h.get("guides") or []:
+            assert re.fullmatch(r"[a-z0-9-]+", g.get("slug", "")) and g.get("title") and g.get("standfirst") and g.get("detail") and g.get("sources"), f"hub {h['id']}: a guide needs slug, title, standfirst, detail, sources"
+            assert not g.get("kit") and not g.get("picks") and not g.get("by_month"), f"hub guide {g['slug']}: kit, picks and by_month are not built for list hubs yet"
+            for sec in g["detail"]:
+                assert sec.get("h") and (sec.get("p") or sec.get("list") or sec.get("table")), f"hub guide {g['slug']}: each section needs h and p, list or table"
+                if sec.get("table"):
+                    assert all(len(r) == len(sec["table"]["head"]) for r in sec["table"]["rows"]), f"hub guide {g['slug']}: table rows must match head"
+                assert all(isinstance(x, str) for x in (sec.get("p") or []) + (sec.get("list") or [])), f"hub guide {g['slug']}: a paragraph or list item is not plain text (quote any line containing ': ')"
+                sec["p_html"] = [lk.plain(x) for x in sec.get("p") or []]
+            assert all(str(x.get("url", "")).startswith("https://") and x.get("label") and x.get("checked") for x in g["sources"]), f"hub guide {g['slug']}: sources need url, label, checked"
+            g["picks"], g["month_lists"] = [], []
+            g["sources_checked"] = max(dt.date.fromisoformat(str(x["checked"])) for x in g["sources"]).strftime("%-d %B %Y")
+            g["url"] = f"/{h['slug']}/{g['slug']}/"
+        for e in h["events"]:
+            urls.append(out(e["url"], "hub-list.html", h=h, e=e, others=[x for x in h["events"] if x is not e]))
+            pages.append({"title": e["name"], "key": "", "url": e["url"], "category": h["category"], "excerpt": e["what"],
+                          "tags": [h["id"].replace("-", " "), "list", "tick off", "bucket list"] + list(h.get("tags") or []) + re.findall(r"[a-z]+", (e["name"] + " " + e["country"]).lower()),
+                          "image": "/static/og-default.png", "art": "/static/og-default.png"})
+        for g in h.get("guides") or []:
+            urls.append(out(g["url"], "hub-guide.html", h=h, g=g, others=[x for x in h["guides"] if x is not g]))
+            pages.append({"title": g["title"], "key": g.get("seo_title") or "", "url": g["url"], "category": h["category"], "excerpt": g["standfirst"],
+                          "tags": [h["id"].replace("-", " "), "guide"] + list(h.get("tags") or []) + re.findall(r"[a-z]+", g["title"].lower()),
+                          "image": "/static/og-default.png", "art": "/static/og-default.png"})
+        item_list = [{"@type": "ListItem", "position": n, "name": e["name"], "url": f"{cfg['site']['url']}{e['url']}"} for n, e in enumerate(h["events"], 1)]
+        urls.append(out(f"/{h['slug']}/", "hub-lists.html", h=h, item_list=item_list))
+        pages.append({"title": h["h1"], "key": h.get("seo_title") or "", "url": f"/{h['slug']}/", "category": h["category"], "excerpt": h["lead"],
+                      "tags": [h["id"].replace("-", " ")] + list(h.get("tags") or []) + [w for e in h["events"] for w in re.findall(r"[a-z]+", e["name"].lower())],
+                      "image": "/static/og-default.png", "art": "/static/og-default.png"})
     for h in HUBS.values():
+        if h.get("kind") == "list":
+            continue
         F = h["facets"]
         # A hub may set its own distance bands ([id, label, min km, max km]); [] means no distance filter (e.g. marathons, all 42.2 km)
         BANDS = [tuple(b) for b in h["bands_def"]] if "bands_def" in h else BANDS_ULTRA
@@ -1207,7 +1295,7 @@ def build(make_social=True):
         # `kind: phenomenon` (Nature's spectacles, 19 Nov 2026): no km, distances, terrain, format, entry or series; instead
         # `type` (facet), `see` (list, facet: how you see it), `see_note`, optional `when` (a one-off date in words) and `more` (extra official links)
         PHEN = h.get("kind") == "phenomenon"
-        assert h.get("kind", "race") in ("race", "phenomenon"), f"hub {h['id']}: kind is race or phenomenon"
+        assert h.get("kind", "race") in ("race", "phenomenon"), f"hub {h['id']}: kind is race or phenomenon (list hubs are built above)"
         if PHEN:
             BANDS = []
         for e in h["events"]:

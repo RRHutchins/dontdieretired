@@ -1,0 +1,67 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# Lists to tick off (RUNBOOK §6u, `kind: list`, 17 Dec 2026): one card per list, each with its own page of items to tick.
+   Works without JavaScript (every list is in the page); the filters come from hub.js. No site-wide totals. #}
+{% block title %}{{ h.seo_title or h.h1 }}{% endblock %}
+{% block description %}{{ h.description | metadesc }}{% endblock %}
+{% block pagetype %}hub{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
+ {"@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":categories[h.category].label,"item":cfg.site.url ~ "/" ~ h.category ~ "/"},
+  {"@type":"ListItem","position":2,"name":h.label,"item":cfg.site.url ~ "/" ~ h.slug ~ "/"}]},
+ {"@type":"ItemList","name":h.h1,"itemListElement":item_list}]} | tojson }}</script>{% endblock %}
+{% block content %}
+<header class="page-head hub-head" data-cat="{{ h.category }}">
+  <p class="kicker"><a href="/finders/">Finders</a> · <a href="/{{ h.category }}/">{{ categories[h.category].label }}</a> · <a href="/list/">Things to do</a></p>
+  <h1>{{ h.h1 }}</h1>
+  <p class="lead">{{ h.lead }}</p>
+  {{ share_button(cfg.site.url ~ '/' ~ h.slug ~ '/', h.h1, 'hub') }}
+</header>
+
+<div class="prose narrow hub-intro">{% for p in h.intro %}<p>{{ p }}</p>{% endfor %}</div>
+
+{% if h.guides or h.acts %}
+<section class="hub-guides" aria-labelledby="hub-g-h">
+  <h2 id="hub-g-h">Guides</h2>
+  <ul class="hub-cards">
+  {% for g in h.guides %}<li><a href="{{ g.url }}"><strong>{{ g.title }}</strong><span>{{ g.standfirst }}</span></a></li>{% endfor %}
+  {% for c in h.acts %}<li><a href="/list/{{ c.id }}/"><strong>{{ c.title }}: how to start</strong><span>{{ c.why_short }}</span></a></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="hub-finder" aria-labelledby="hub-f-h" data-hub-finder>
+  <h2 id="hub-f-h">{{ h.finder_title or "Find a list" }}</h2>
+  <form class="hub-filters" data-hub-filters hidden onsubmit="return false">
+    <label>Search <input type="search" name="q" placeholder="{{ h.search_hint or 'List, place or item' }}" autocomplete="off"></label>
+    {% if h.used.continent | length > 1 %}<label>Where <select name="continent"><option value="">Anywhere</option>{% for k, v in h.facets.continent.items() if k in h.used.continent %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
+    {% if h.used.type | length > 1 %}<label>Kind <select name="type"><option value="">Any kind</option>{% for k, v in h.facets.type.items() if k in h.used.type %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
+    <button type="reset" class="btn btn-ghost btn-small">Clear</button>
+  </form>
+  <p class="hub-none" data-hub-none hidden>{{ h.none_text or "No list matches those choices yet." }}</p>
+  <ul class="hub-events">
+  {% for e in h.events %}
+    <li class="hub-event" id="{{ e.id }}" data-continent="{{ e.continent }}" data-type="{{ e.type }}" data-search="{{ e.search }}">
+      <p class="kicker">{{ h.facets.type[e.type] }} · {{ e.country }}</p>
+      <h3><a href="{{ e.url }}">{{ e.name }}</a></h3>
+      <p class="hub-e-place">{{ e.what }}</p>
+      <dl class="hub-e-facts">
+        <div><dt>Kept by</dt><dd>{{ e.authority[0] | upper }}{{ e.authority[1:] }}</dd></div>
+        {% if e.count_text %}<div><dt>How many</dt><dd>{{ e.count_text }}</dd></div>{% endif %}
+        {% if e.time_text %}<div><dt>How long</dt><dd>{{ e.time_text }}</dd></div>{% endif %}
+      </dl>
+      <p class="hub-e-link">{% if e.list_items %}<a class="hub-e-more" href="{{ e.url }}">The full list, with a box to tick for each →</a><span class="tk-sum" data-tk-sum="{{ e.id }}" data-tk-n="{{ e.list_items | length }}"></span>{% else %}<a class="hub-e-more" href="{{ e.url }}">About this list and where to find it →</a>{% endif %}<br><a href="{{ e.link.url }}" target="_blank" rel="noopener" data-fl-out>{{ e.link.label }}</a> <span class="meta">(opened {{ e.link.checked_human }})</span></p>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<div class="prose narrow fl-about">
+  <p>{{ h.about }} Most recently checked {{ h.checked_human }}.</p>
+  {% if h.safety %}<p>{{ h.safety }}</p>{% endif %}
+</div>
+<section class="more-finders" aria-labelledby="more-finders-h">
+  <div class="section-head"><h2 id="more-finders-h">More finders</h2><a href="/finders/">All finders</a></div>
+  <div class="cats finder-row">{% for hb in finders if hb.id != h.id %}<a class="cat cat-{{ hb.category }}" href="/{{ hb.slug }}/"><strong>{{ hb.label }}</strong><span>{{ hb.finder_title or "Race finder" }} and guides</span></a>{% endfor %}</div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/hub.js?v={{ asset_v }}" defer></script><script src="/static/ticks.js?v={{ asset_v }}" defer></script>{% endblock %}
