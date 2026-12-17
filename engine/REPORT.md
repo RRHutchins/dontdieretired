@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-16)
+# Guidance engine report (2026-12-17)
 
-187 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+188 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -165,6 +165,7 @@
 - Lake District National Park Authority, *Walk safely (undated page; year is the year opened)* (2026). Opened 2026-12-10.
 - British Rowing, *Safety reminder: Cold water kills (undated page; year from the address)* (2022). Opened 2026-12-13.
 - Glenmore Lodge (sportscotland's national outdoor training centre; Isla McCay), *Reading the Scottish Avalanche Forecast (23 February 2022, updated 12 December 2024)* (2024). Opened 2026-12-14.
+- PARAS' 10 (Support Our Paras; plan prepared by P Company's Physical Training Instructor, as the event's FAQ page says), *PARAS'10 TAB Training Plan (PDF, undated; file in the 2019/09 uploads folder)* (2019). Opened 2026-12-17.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -243,6 +244,7 @@
 | core | 10 | feet | Deal with a hot spot as soon as you feel it. Cover a blister with a soft or padded plaster and do not burst it; get advice if it shows signs of infection. | nhs-blisters, bmc-long-distance, apoc-what-to-expect |
 | core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness, cdc-heat-athletes |
 | core | 10 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. | afmed-rhabdo, cdc-niosh-rhabdo-signs |
+| core | 10 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage, paras10-tab-plan |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
@@ -275,7 +277,6 @@
 | core | 8 | kit | Train in the exact kit you will race in, as often as you can. If your race has a mandatory kit list, carry the pack fully loaded on your long runs to find where it rubs and how it carries, and test your shoes, layers and any poles on back-to-back weekends. | centurion-100-elements, vert-100mile, utmb-mandatory-equipment |
 | core | 7 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges, with core work for balance on rough ground. | bmc-hill-fit, nhs-strength-exercises |
 | core | 7 | recovery | If you miss a session, do not worry about it; carry on with the plan, or repeat a week if you need to. | ea-pavey-marathon, nhs-c25k |
-| core | 7 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage |
 | core | 7 | why | The long session prepares you for the length of the day itself. Its pace does not matter; covering the time or distance does, so keep it at a conversational effort. | higdon-novice1, bmc-hill-fit, ydnpa-three-peaks |
 | core | 7 | why | Easy sessions add fitness without leaving you too tired for the long session. Top endurance athletes do about four in five of their sessions at this low effort. | ea-training-pace, ijspp-2010-intensity |
 | core | 7 | why | Rest days are when your body recovers from the work and adapts to it. The NHS's beginner running plan puts a rest day between every run. | nhs-c25k, rc-down-weeks |
