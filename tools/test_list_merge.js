@@ -15,6 +15,15 @@ t('kit "Got it" ticks (17 Dec 2026) are kept as plan ticks, survive clean() and 
   assert.ok(m.ticks['kit-beekeeping-smoker'].done && m.ticks['kit-hive-tool'].done, 'both items got on two devices');
   assert.ok(L.clean(list([item('x', Object.assign({}, base, { ticks: { ['kit-' + 'a'.repeat(36)]: { done: true, at: 'x' } } }))])).items[0].ticks['kit-' + 'a'.repeat(36)], 'a 40-character key is kept');
 });
+t('done_on (§6x row 3): kept only on a done item, dropped when removed, newest wins in a merge', () => {
+  const c = L.clean(list([item('a', { status: 'done', done_on: '2026-12-17' }), item('b', { status: 'want', done_on: '2026-12-17' }), item('c', { status: 'done', done_on: '17/12/2026' }), item('d', { status: 'done', done_on: '2026-12-17', deleted: true })]));
+  assert.deepStrictEqual(c.items.map(i => i.done_on), ['2026-12-17', '', '', '']);
+  const old = item('a', { status: 'done', done_on: '2026-12-17', updated_at: '2026-12-17T10:00:00.000Z' }), neu = item('a', { status: 'planned', updated_at: '2026-12-18T10:00:00.000Z' });
+  assert.strictEqual(L.merge(list([old]), list([neu])).items[0].done_on, '');
+  assert.strictEqual(L.merge(list([neu]), list([old])).items[0].done_on, '');
+  assert.strictEqual(L.merge(list([item('a')]), list([old])).items[0].done_on, '2026-12-17');
+  assert.strictEqual(L.FIELDS, 7, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+});
 t('empty with empty', () => assert.deepStrictEqual(L.merge(L.empty(), L.empty()).items, []));
 t('empty account keeps the device list', () => assert.deepStrictEqual(ids(L.merge(list([item('parkrun'), item('wild-swim', { pos: 1 })]), L.empty())), ['parkrun', 'wild-swim']));
 t('empty device takes the other list', () => assert.deepStrictEqual(ids(L.merge(null, list([item('parkrun')]))), ['parkrun']));
@@ -151,6 +160,18 @@ t('merging ticks twice changes nothing more', () => {
   });
   t('plan() does not undo "doing" or "done"', () => {
     L.update('parkrun', { status: 'done' }); L.plan('parkrun', { date: '2027-09-04' }, '2026-11-05'); assert.strictEqual(L.get('parkrun').status, 'done');
+  });
+  t('done_on (§6x row 3): set to the reader\'s day when marked done, kept on later edits, cleared when not done', () => {
+    L.add('pottery'); L.update('pottery', { status: 'done', done_on: '2026-12-17' });
+    assert.strictEqual(L.get('pottery').done_on, '2026-12-17');
+    L.update('pottery', { note: 'loved it' }); assert.strictEqual(L.get('pottery').done_on, '2026-12-17', 'a note does not move the day');
+    L.update('pottery', { status: 'done', done_on: '2027-01-02' }); assert.strictEqual(L.get('pottery').done_on, '2026-12-17', 'done again keeps the first day');
+    L.update('pottery', { status: 'planned' }); assert.strictEqual(L.get('pottery').done_on, '', 'not done any more');
+    L.update('pottery', { status: 'done' }); assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(L.get('pottery').done_on), 'no day given: today, in this browser');
+    // an item done before done_on existed: editing it does not invent a day (checker, 17 Dec 2026)
+    const d0 = L.load(); d0.items.push({ id: 'old-done', cid: 'old-done', status: 'done', date: '2025-05-01', updated_at: '2026-01-01T00:00:00.000Z', added_at: '2026-01-01T00:00:00.000Z', pos: 99 }); localStorage.setItem('ddr_list', JSON.stringify(d0));
+    L.update('old-done', { note: 'great day' }); assert.strictEqual(L.get('old-done').done_on, '');
+    L.update('pottery', { status: 'planned' }); L.update('pottery', { status: 'done', done_on: 'yesterday' }); assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(L.get('pottery').done_on));
   });
   t('remove() then reinstate() (Undo) brings the item back with its plan and note', () => {
     L.plan('kayak', { date: '2027-06-12' }, '2026-11-20'); L.update('kayak', { note: 'with Sam' });

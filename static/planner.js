@@ -750,6 +750,65 @@
     return { now: work.filter(s => s.date === today), soon: work.filter(s => s.date > today && s.date <= end), late: work.filter(s => s.date < today).length, next };
   }
 
+  /* thisWeek(combined, { today, days, ask }) → rows   PURE. "This week" at the top of My year (RUNBOOK §6x row 3).
+     One row per plan not marked done, so each plan shows the one thing to do next:
+       kind 'due'     its first step not ticked off is dated today or in the `days` days after (default 6, a week with today);
+       kind 'waiting' that step's day has gone by and it is not ticked off (said plainly, never as a telling-off);
+       kind 'day'     every step is ticked (or there are none) and the plan's own day falls in the week;
+       kind 'next'    nothing this week: the first step not ticked off, whenever it is;
+       kind 'ready'   every step is ticked and the day is after the week;
+       kind 'later'   a date on the list with no saved plan (so no steps), after the week;
+       kind 'ask'     the plan's day (or month, or stay) ended in the last `ask` days (default 30) and it is not marked done:
+                      the page asks whether it happened. Plans that ended longer ago are left out.
+     A step is combine()'s own object (`step`), never reworded; `more` is how many more steps of that plan fall due in the
+     week. A plan with no saved steps (a date on the list only) gives 'day' in the week or 'ask' after it.
+     Order: 'due' and 'waiting' and 'day' by date, then 'ask', then 'next' and 'ready' by date. */
+  function thisWeek(c, opts) {
+    opts = opts || {};
+    const today = iso(todayUTC(opts.today)), n = opts.days == null ? 6 : Math.max(0, opts.days), end = iso(addDays(parse(today), n));
+    const back = iso(addDays(parse(today), -(opts.ask == null ? 30 : opts.ask)));
+    const plans = (c && c.plans) || [], steps = (c && c.steps) || [], rows = [];
+    plans.forEach(p => {
+      if (p.status === 'done') return;
+      const own = steps.filter(s => s.pid === p.id), day = own.find(s => s.strand === 'day');
+      // the last day of the plan: a stay's last day, a month's last day, else the day itself
+      const last = p.month && !p.date ? iso(new Date(Date.UTC(+p.month.slice(0, 4), +p.month.slice(5, 7), 0))) : p.until || p.date;
+      const first = p.date || p.month + '-01';
+      if (!last) return;
+      if (last < today) { if (last >= back) rows.push({ pid: p.id, kind: 'ask', date: last, step: day || null, more: 0 }); return; }
+      const work = own.filter(s => s.strand !== 'day' && !s.bare && !s.done);
+      const next = work[0];
+      if (next && next.date <= end) {
+        rows.push({ pid: p.id, kind: next.date < today ? 'waiting' : 'due', date: next.date, step: next, more: work.filter(s => s !== next && s.date <= end).length });
+        return;
+      }
+      if (first <= end) { rows.push({ pid: p.id, kind: 'day', date: first, at: first < today ? today : first, step: day || null, more: 0 }); return; }
+      // 'ready' only when there were steps and all are ticked; a date with no saved plan is just 'later'
+      const had = own.some(s => s.strand !== 'day' && !s.bare);
+      rows.push(next ? { pid: p.id, kind: 'next', date: next.date, step: next, more: 0 } : { pid: p.id, kind: had ? 'ready' : 'later', date: first, step: day || null, more: 0 });
+    });
+    const band = r => (r.kind === 'ask' ? 1 : r.kind === 'next' || r.kind === 'ready' || r.kind === 'later' ? 2 : 0);
+    const at = r => r.at || r.date;   // a month or stay already under way sorts as today, but keeps its own first day
+    return rows.sort((x, y) => band(x) - band(y) || (at(x) < at(y) ? -1 : at(x) > at(y) ? 1 : x.pid < y.pid ? -1 : 1));
+  }
+
+  /* doneList(items, { year }) → [{ id, on, item }]   PURE. "Done this year" on My year (RUNBOOK §6x row 3).
+     items: the list's live items (DDRList.live). An item counts when its status is 'done' and the day it was marked done
+     (`done_on`, kept by list-store.js from 17 Dec 2026) is in `year`. A done item from before that has no `done_on`; it
+     counts only when its own planned day (the last day of a stay, the month of a month plan) is in `year`, and then `on`
+     is that day and `planned` is true, so the page can say it was the day planned rather than invent when it was done.
+     Newest first. */
+  function doneList(items, opts) {
+    const y = String((opts && opts.year) || ''), out = [];
+    (items || []).forEach(it => {
+      if (!it || it.deleted || it.status !== 'done') return;
+      if (it.done_on) { if (it.done_on.slice(0, 4) === y) out.push({ id: it.id, on: it.done_on, item: it }); return; }
+      const d = it.until || it.date || (it.month ? iso(new Date(Date.UTC(+it.month.slice(0, 4), +it.month.slice(5, 7), 0))) : '');
+      if (d && d.slice(0, 4) === y) out.push({ id: it.id, on: it.month && !it.date ? it.month : d, item: it, planned: true });
+    });
+    return out.sort((a, b) => (a.on < b.on ? 1 : a.on > b.on ? -1 : a.id < b.id ? -1 : 1));
+  }
+
   /* ---------------- Add to my calendar (RUNBOOK §6s, day 5) ----------------
      ics(groups, settings, { today, stamp, site, name }) → the text of an iCalendar (.ics) file.   PURE.
      groups: [{ id, cid, title, by_month, label, steps }], one per plan (steps as build/applyMarks/combine give them).
@@ -846,5 +905,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { VERSION, LEVELS, MAX_SPAN, picksHtml, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { VERSION, LEVELS, MAX_SPAN, picksHtml, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

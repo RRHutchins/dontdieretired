@@ -36,18 +36,24 @@
      static/planner.js combine() only honours it while the date still falls inside that trip. Newest wins in a merge.
    - Accounts (Planner Plus day 13, 9 Nov 2026): no change to the data. A signed-in device sends this same shape to the
      accounts Worker, which merges it with the account's copy using this file's merge() (worker/src/accounts.js imports
-     it), so the browser and the account can never disagree about how two lists combine. See "account sync" below. */
+     it), so the browser and the account can never disagree about how two lists combine. See "account sync" below.
+   - Done this year (RUNBOOK §6x row 3, 17 Dec 2026; additive, still version 1, FIELDS 7): `done_on` (YYYY-MM-DD, the
+     reader's own day) is when the item was marked done. update() sets it only when the status becomes 'done' (an item
+     already done keeps what it has, so an edit to an older done item never invents a day) and clears it when the status leaves 'done'; clean() keeps it only on a done
+     item. Lists from before it have no `done_on` on their done items: the page shows those without inventing a day.
+     Newest wins in a merge, like the rest of the item. */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api; else root.DDRList = api;
 })(typeof self !== 'undefined' ? self : this, function () {
   const KEY = 'ddr_list', VERSION = 1;
   // FIELDS counts the additive changes made inside version 1 (My year, ticks and moves, training level, where, until,
-  // with). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
+  // with, done_on). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
   // than drop a field it does not know (day 13 review).
-  const FIELDS = 6;
+  const FIELDS = 7;
   const STATUSES = ['want', 'planned', 'doing', 'done'];
   const now = () => new Date().toISOString();
+  const localDay = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
   const empty = () => ({ version: VERSION, title: 'My list', target: 50, settings_updated_at: '', items: [] });
   const str = (v, n) => (typeof v === 'string' ? v : '').slice(0, n);
   const DAY = /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, MONTH = /^\d{4}-(0[1-9]|1[0-2])$/;
@@ -96,9 +102,10 @@
       o.where = cleanPlace(it.where);
       o.until = o.date && spanOk(o.date, it.until) ? it.until : '';
       o.with = (o.date || o.month) && o.plan_made && typeof it.with === 'string' && CID.test(it.with) && it.with !== o.id ? it.with : '';
+      o.done_on = o.status === 'done' && DAY.test(it.done_on || '') ? it.done_on : '';
       // a removed item keeps only what a merge needs (so the removal reaches other devices); its plan, notes and
       // place go, so removed things never pile up in an account (Planner Plus day 13 review)
-      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '' });
+      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', done_on: '' });
     });
     return out;
   }
@@ -151,8 +158,10 @@
   }
   function update(id, changes) {
     const d = load(), it = find(d, id); if (!it) return d;
-    const key = planKey(it);
+    const key = planKey(it), wasDone = it.status === 'done';
     ['status', 'date', 'note', 'title'].forEach(k => { if (k in changes) it[k] = changes[k]; });
+    // Done this year (§6x row 3): the reader's own day it was marked done; kept if it was done already, gone if not done now
+    if (it.status === 'done') { if (!wasDone) it.done_on = DAY.test(changes.done_on || '') ? changes.done_on : localDay(); } else it.done_on = '';
     if (changes.date) it.month = '';   // a day chosen on the list replaces a month
     if (!spanOk(it.date, it.until)) it.until = '';   // a last day must still follow the first
     if (planKey(it) !== key) { it.ticks = {}; it.moves = {}; }   // a new date is a new plan: old ticks and moves do not carry over

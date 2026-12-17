@@ -966,6 +966,61 @@ t('upcoming: today, the week ahead, steps gone by and the next day, for the app\
   const um = P.upcoming(m, { today: '2027-06-25' }); assert.ok(um.next && um.next.bare && um.next.by_month); assert.strictEqual(um.now.length + um.soon.length, 0);
   assert.deepStrictEqual(P.upcoming({}, { today: TODAY }), { now: [], soon: [], late: 0, next: null });
 });
+t('thisWeek (§6x row 3): each plan\'s next thing, due this week, waiting, next, the day, or asked about after', () => {
+  const a = byId['walk-yorkshire-three-peaks'];
+  const c = P.combine([entry(a.id, { date: '2027-06-19' })], data, { today: TODAY });
+  const work = c.steps.filter(s => s.strand !== 'day');
+  // on the day of the first step: it is due, and the others in the week are counted
+  const d0 = work[0].date, w0 = P.thisWeek(c, { today: d0 });
+  assert.strictEqual(w0.length, 1); assert.strictEqual(w0[0].kind, 'due'); assert.strictEqual(w0[0].step, work[0]);
+  assert.strictEqual(w0[0].more, work.filter(s => s !== work[0] && s.date <= plus(d0, 6)).length);
+  // a week later with nothing ticked: the first step is waiting, never reworded
+  const w1 = P.thisWeek(c, { today: plus(d0, 7) }); assert.strictEqual(w1[0].kind, 'waiting'); assert.strictEqual(w1[0].step.text, work[0].text);
+  // tick every step dated before the second's day: the next one comes up as due or next
+  const tk = {}; work.forEach(s => { if (s.date < work[work.length - 1].date) tk[s.id] = { done: true, at: '2027-01-01T00:00:00Z' }; });
+  const c2 = P.combine([entry(a.id, { date: '2027-06-19', ticks: tk })], data, { today: TODAY });
+  const lastStep = c2.steps.filter(s => s.strand !== 'day' && !s.done)[0];
+  const w2 = P.thisWeek(c2, { today: TODAY });
+  assert.strictEqual(w2[0].kind, lastStep.date <= plus(TODAY, 6) ? 'due' : 'next'); assert.strictEqual(w2[0].step.id, lastStep.id);
+  // every step ticked: 'ready' until the week of the day, then 'day'
+  const all = {}; c.steps.forEach(s => { if (s.strand !== 'day') all[s.id] = { done: true, at: '2027-01-01T00:00:00Z' }; });
+  (c.steps.find(s => s.items) || { items: [] }).items.forEach(x => { all[x.key] = { done: true, at: '2027-01-01T00:00:00Z' }; });
+  const c3 = P.combine([entry(a.id, { date: '2027-06-19', ticks: all })], data, { today: TODAY });
+  assert.strictEqual(P.thisWeek(c3, { today: TODAY })[0].kind, 'ready');
+  assert.strictEqual(P.thisWeek(c3, { today: '2027-06-15' })[0].kind, 'day');
+  assert.strictEqual(P.thisWeek(c3, { today: '2027-06-19' })[0].kind, 'day');
+  // after the day: asked about for 30 days, then left alone; marked done: never shown
+  assert.strictEqual(P.thisWeek(c, { today: '2027-06-20' })[0].kind, 'ask');
+  assert.strictEqual(P.thisWeek(c, { today: '2027-07-19' })[0].kind, 'ask');
+  assert.strictEqual(P.thisWeek(c, { today: '2027-07-20' }).length, 0);
+  const cd = P.combine([entry(a.id, { date: '2027-06-19', status: 'done' })], data, { today: TODAY });
+  assert.strictEqual(P.thisWeek(cd, { today: d0 }).length, 0); assert.strictEqual(P.thisWeek(cd, { today: '2027-06-20' }).length, 0);
+  // a month plan runs to the month's end; a bare date (no saved plan) is the day in its week, asked about after
+  const m = P.combine([entry(a.id, { month: '2027-06', plan_made: undefined })], data, { today: TODAY });
+  assert.strictEqual(P.thisWeek(m, { today: '2027-06-25' })[0].kind, 'day'); assert.strictEqual(P.thisWeek(m, { today: '2027-06-25' })[0].date, '2027-06-01', 'the month keeps its own first day');
+  assert.strictEqual(P.thisWeek(m, { today: '2027-07-01' })[0].kind, 'ask');
+  assert.strictEqual(P.thisWeek(m, { today: TODAY })[0].kind, 'later', 'no steps saved, so nothing to call ticked');
+  // order: this week first, then the asks, then later things
+  const two = P.combine([entry(a.id, { date: '2027-06-19' }), entry('x-old', { date: '2027-01-10', plan_made: undefined })], data, { today: TODAY });
+  const o = P.thisWeek(two, { today: '2027-01-12' }), band = k => (k === 'ask' ? 1 : k === 'next' || k === 'ready' || k === 'later' ? 2 : 0);
+  assert.strictEqual(o.length, 2); assert.ok(o.some(r => r.pid === 'x-old' && r.kind === 'ask'));
+  o.forEach((r, i) => { if (i) assert.ok(band(o[i - 1].kind) <= band(r.kind), 'sorted by band'); });
+  assert.deepStrictEqual(P.thisWeek({}, { today: TODAY }), []);
+});
+t('doneList (§6x row 3): done this year by the day marked done; older done items only by their planned day', () => {
+  const items = [
+    { id: 'a', status: 'done', done_on: '2027-03-02' }, { id: 'b', status: 'done', done_on: '2026-12-30' },
+    { id: 'c', status: 'planned', date: '2027-02-01' }, { id: 'd', status: 'done', date: '2027-01-10' },
+    { id: 'e', status: 'done' }, { id: 'f', status: 'done', month: '2027-04' }, { id: 'g', status: 'done', done_on: '2027-05-05', deleted: true },
+    { id: 'h', status: 'done', date: '2027-01-01', until: '2027-01-03', done_on: '2027-01-02' },
+  ];
+  const d = P.doneList(items, { year: 2027 });
+  assert.deepStrictEqual(d.map(x => x.id), ['f', 'a', 'd', 'h']);
+  assert.strictEqual(d.find(x => x.id === 'f').on, '2027-04'); assert.ok(d.find(x => x.id === 'f').planned && d.find(x => x.id === 'd').planned);
+  assert.ok(!d.find(x => x.id === 'a').planned); assert.strictEqual(d.find(x => x.id === 'h').on, '2027-01-02');
+  assert.deepStrictEqual(P.doneList(items, { year: 2026 }).map(x => x.id), ['b']);
+  assert.deepStrictEqual(P.doneList(null, { year: 2027 }), []);
+});
 t('kit_early puts the kit with the first steps; no "outside its months" note on the organiser\'s own date', () => {
   const base = acts.find(a => a.kit && a.kit.length && a.kind === 'event' && !a.event && !a.kit_early);
   const a = JSON.parse(JSON.stringify(base));

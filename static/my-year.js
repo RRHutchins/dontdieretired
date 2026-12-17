@@ -354,6 +354,7 @@
     const any = all.plans.length > 0;
     $('[data-my-empty]').hidden = any || ro; $('[data-my-main]').hidden = !any; $('[data-my-rest]').hidden = !any;
     drawIdeas();
+    drawDone();
     if (!any) return;
     if (!calSel && !location.hash) { const t = dayInfo(today); if (t.days.length || t.prep.length || t.ses.length) calSel = today; }   // today, when there is something on it
     if (!opened && !calSel && !location.hash) {   // open on the first month with something in it, not an empty one (review, 24 Nov 2026)
@@ -361,6 +362,7 @@
       if (first && !all.steps.some(x => x.date.slice(0, 7) === thisMonth)) calMonth = first;
     }
     opened = true;
+    drawWeek();
     drawCal();
     drawClashes();
     drawKit();
@@ -375,6 +377,69 @@
     const ad = $('[data-my-aff]'); ad.hidden = !(aff && view === 'month'); ad.textContent = S.notes.affiliate;
     savedLine();
     $('[data-my-calhelp]').textContent = S.notes.cal_help;
+  }
+  /* ---------- This week and Done this year (RUNBOOK §6x row 3, 17 Dec 2026) ----------
+     This week: one row per plan not marked done (DDRPlan.thisWeek): its next step with why now and a Done box; the day
+     itself when it falls this week; and, for a day gone by in the last month, "Did it happen?" with Mark it done.
+     Done this year: everything marked done this year (DDRPlan.doneList), newest first, each with "Not done after all".
+     The steps are the plans' own words; the words round them are content/planner.yaml → notes.week_* and done_*. */
+  const WEEK_SHOW = 6;
+  function weekRow(r) {
+    const p = planOf(r.pid), N = S.notes, s = r.step, tickable = s && !s.bare && s.strand !== 'day' && (r.kind === 'due' || r.kind === 'waiting' || r.kind === 'next');
+    const when = r.kind === 'due' ? (r.date === today ? N.week_today : dayText(r.date))
+      : r.kind === 'waiting' ? fill(N.week_waiting, { day: dayText(r.date) })
+      : r.kind === 'next' ? fill(N.week_next, { day: dayText(r.date) })
+      : r.kind === 'day' ? fill(p.date === today ? N.week_today_day : N.week_day, { day: p.label })
+      : r.kind === 'ready' ? fill(N.week_ready, { day: p.label })
+      : r.kind === 'later' ? fill(p.plan ? N.week_day : N.week_later, { day: p.label })
+      : fill(N.week_ask, { day: p.label });
+    let h = '<li class="my-wk my-wk-' + r.kind + '"' + (tickable ? ' data-wpid="' + esc(r.pid) + '" data-wsid="' + esc(s.id) + '"' : '') + '>'
+      + '<p class="my-wk-when">' + (tickable && s.strand ? '<span class="pl-tag">' + esc(STRAND[s.strand] || s.strand) + '</span> ' : '') + esc(when) + '</p>'
+      + '<p class="my-for"><a href="' + link(p) + '">' + esc(p.title) + '</a></p>';
+    if (tickable) {
+      h += '<p class="pl-text">' + esc(s.text) + '</p>'
+        + (s.why ? '<p class="pl-why"><span>' + (s.week ? 'Why:' : 'Why then:') + '</span> ' + esc(s.why) + '</p>' : '')
+        + (r.more ? '<p class="meta">' + esc(fill(N.week_more, { n: r.more })) + '</p>' : '')
+        + '<div class="my-acts"><label class="my-tick"><input type="checkbox" data-my-tick data-my-wtick> Done<span class="sr-only">: ' + esc(s.text) + '</span></label></div>';
+    } else if (r.kind === 'ask' || (r.kind === 'day' && (p.date || p.month + '-01') <= today)) {
+      h += '<p class="pl-acts"><button type="button" class="btn btn-small" data-my-mark="' + esc(r.pid) + '">' + esc(N.week_mark) + '<span class="sr-only">: ' + esc(p.title) + '</span></button>'
+        + (r.kind === 'ask' ? '<a class="my-idea-other" href="' + link(p) + '">' + esc(N.week_newdate) + '<span class="sr-only">: ' + esc(p.title) + '</span></a>' : '') + '</p>';
+    } else if (r.kind === 'later' && p.cid) {   // a date with no saved plan; or a saved plan whose date gave no steps
+      h += '<p class="pl-acts"><a class="my-idea-other" href="' + link(p) + '">' + esc(p.plan ? N.week_see : N.week_steps) + '<span class="sr-only">: ' + esc(p.title) + '</span></a></p>';
+    }
+    return h + '</li>';
+  }
+  function drawWeek() {
+    const box = $('[data-my-week]'); if (!box) return;
+    const rows = P.thisWeek(all, { today });
+    box.hidden = !rows.length; if (!rows.length) return;
+    $('[data-my-week-h]').textContent = S.notes.week_head;
+    $('[data-my-week-help]').textContent = S.notes.week_help;
+    $('[data-my-week-items]').innerHTML = rows.slice(0, WEEK_SHOW).map(weekRow).join('');
+    const rest = $('[data-my-week-rest]'), n = rows.length - WEEK_SHOW;
+    rest.hidden = n <= 0; rest.textContent = n > 0 ? fill(S.notes.week_rest, { n }) : '';
+  }
+  const titleOf = it => (it.cid ? (byId[it.cid] ? byId[it.cid].title : '') : it.title);
+  function doneRow(x) {
+    const it = x.item, t = titleOf(it); if (!t) return '';
+    const on = /^\d{4}-\d{2}$/.test(x.on) ? P.monthYear(x.on) : dayText(x.on);
+    return '<li class="my-done-i"><span class="my-done-on"><time datetime="' + esc(x.on) + '">' + esc(on) + '</time>' + (x.planned ? ' <span class="meta">(' + esc(S.notes.done_planned) + ')</span>' : '') + '</span> '
+      + (it.cid ? '<a href="/list/' + encodeURIComponent(it.cid) + '/">' + esc(t) + '</a>' : '<span>' + esc(t) + '</span>')
+      + ' <button type="button" class="linklike my-undo" data-my-undone="' + esc(it.id) + '">' + esc(S.notes.done_undo) + '<span class="sr-only">: ' + esc(t) + '</span></button></li>';
+  }
+  function drawDone() {
+    const box = $('[data-my-done]'); if (!box) return;
+    const live = L.live(L.load()), y = +today.slice(0, 4);
+    const now = P.doneList(live, { year: y }).map(doneRow).filter(Boolean), last = P.doneList(live, { year: y - 1 }).map(doneRow).filter(Boolean);
+    box.hidden = !now.length && !last.length; if (box.hidden) return;
+    $('[data-my-done-h]').textContent = S.notes.done_head;
+    $('[data-my-done-help]').textContent = now.length ? fill(S.notes.done_help, { year: y }) : '';
+    $('[data-my-done-help]').hidden = !now.length;
+    $('[data-my-done-items]').innerHTML = now.join('');
+    $('[data-my-done-items]').hidden = !now.length;
+    const lw = $('[data-my-done-lastwrap]'); lw.hidden = !last.length;
+    $('[data-my-done-lastsum]').textContent = fill(S.notes.done_last, { year: y - 1, n: last.length });
+    $('[data-my-done-last]').innerHTML = last.join('');
   }
   /* ---------- the kit list (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless") ----------
      Every item the plans still to come say to get (DDRPlan.kitList), once each, with the plans that need it and when by.
@@ -444,6 +509,20 @@
       const t = $$('[data-my-list-items] .my-idea-t a').find(x => x.getAttribute('href') === '/list/' + encodeURIComponent(xid) + '/'); if (t) t.focus();
       say('Saved for later: ' + (byId[xid] ? byId[xid].title : '') + '.'); return;
     }
+    const mk = e.target.closest('[data-my-mark]');
+    if (mk) {   // This week: "Yes, mark it done" (§6x row 3)
+      const pid = mk.dataset.myMark, t = (planOf(pid) || {}).title || '';
+      L.update(pid, { status: 'done', done_on: today }); draw();
+      const h = $('[data-my-done]:not([hidden]) [data-my-done-h]') || $('[data-my-week-h]'); if (h) h.focus();
+      say('Marked done: ' + t + '. It is in Done this year.'); return;
+    }
+    const un = e.target.closest('[data-my-undone]');
+    if (un) {   // Done this year: "Not done after all" puts it back as planned (or on the list if it has no date)
+      const id = un.dataset.myUndone, it = L.get(id); if (!it) return;
+      L.update(id, { status: it.date || it.month ? 'planned' : 'want' }); draw();
+      const h = $('[data-my-done]:not([hidden]) [data-my-done-h]') || $('[data-my-week]:not([hidden]) [data-my-week-h]'); if (h) h.focus();
+      say('Back in your plans: ' + titleOf(it) + '.'); return;
+    }
     if (ro) return;   // nothing below changes a plan
     const add = e.target.closest('[data-my-add]');
     if (add) {   // Add to my year (day 10): a plan of its own for that activity, on the date shown
@@ -503,6 +582,16 @@
       return;
     }
     if (ro || !e.target.matches('[data-my-tick]')) return;
+    if (e.target.matches('[data-my-wtick]')) {   // This week: the plan's next step comes up in its place
+      // focus stays with the same plan (rows re-sort by date), and the message says what comes up next for it
+      const w = e.target.closest('[data-wsid]'), pid = w.dataset.wpid, done = e.target.checked;
+      L.tick(pid, w.dataset.wsid, done); draw();
+      const r = $$('[data-my-week-items] > li').find(x => x.dataset.wpid === pid || ($('[data-my-mark]', x) || {}).dataset && $('[data-my-mark]', x).dataset.myMark === pid)
+        || $$('[data-my-week-items] > li').find(x => { const a = $('.my-for a', x); return a && a.getAttribute('href') === link(planOf(pid)); });
+      const f = r && (r.querySelector('[data-my-wtick]') || r.querySelector('[data-my-mark]') || r.querySelector('a')); if (f) f.focus(); else { const h = $('[data-my-week-h]'); if (h) h.focus(); }
+      const nx = r && r.dataset.wsid && $('.pl-text', r);
+      say((done ? 'Ticked off.' : 'Not done yet.') + (done && nx ? ' ' + fill(S.notes.week_next_for, { title: planOf(pid).title, step: nx.textContent }) : '') + (done ? ' You can untick it in the calendar below.' : '')); return;
+    }
     const li = e.target.closest('[data-sid]'), done = e.target.checked;
     L.tick(li.dataset.pid, li.dataset.sid, done);
     if (li.querySelector('[data-kit-got]')) {   // a kit step's Done ticks (or unticks) every item on it: redraw, focus back
@@ -513,7 +602,7 @@
     li.classList.toggle('is-done', done);   // no full redraw, so keyboard focus stays on the box
     // the same step can be on screen twice (the day under the calendar and the month view): keep both the same
     $$('[data-sid]').forEach(x => { if (x !== li && x.dataset.pid === li.dataset.pid && x.dataset.sid === li.dataset.sid) { x.classList.toggle('is-done', done); const c = $('[data-my-tick]', x); if (c) c.checked = done; } });
-    gather(); say(done ? 'Ticked off.' : 'Not done yet.');
+    gather(); drawWeek(); say(done ? 'Ticked off.' : 'Not done yet.');   // This week moves on to the plan's next step
   });
   // a link to a day or a month on this page (or Back to one): show it
   window.addEventListener('hashchange', () => {

@@ -1662,3 +1662,22 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .my-kit-i.is-got > a:first-child{text-decoration:line-through}
 .my-kit-by{margin:.1rem 0 .3rem}
 .my-kit-gotd summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+/* My year: This week and Done this year (RUNBOOK §6x row 3, 17 Dec 2026) */
+.my-week{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold,#c98a2b);border-radius:var(--r);padding:14px 16px;margin:0 0 22px}
+.my-week h2{margin:0 0 4px}.my-week h2:focus,.my-done h2:focus{outline:none}.my-week h2:focus-visible,.my-done h2:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.my-wk-list{list-style:none;margin:10px 0 0;padding:0}
+.my-wk{padding:10px 0;border-top:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.my-wk:first-child{border-top:0;padding-top:4px}
+.my-wk p{margin:2px 0}
+.my-wk-when{font-weight:600;color:var(--brand-ink)}
+.my-wk-ask .my-wk-when,.my-wk-ready .my-wk-when,.my-wk-later .my-wk-when{color:inherit}
+.my-wk .my-acts{margin-top:4px}
+.my-wk .pl-acts{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:6px 0 0}
+.my-wk .btn-small{min-height:44px}
+.my-done-list{list-style:none;margin:10px 0 0;padding:0}
+.my-done-i{padding:6px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.my-done-i:first-child{border-top:0}
+.my-done-on{display:inline-block;min-width:7.5em;font-weight:600}
+.my-done .my-undo{min-height:44px;display:inline-flex;align-items:center;margin-left:6px;font-size:.95rem}
+.my-done-last{margin-top:10px}.my-done-last>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--brand-ink);font-weight:600}
+.my-done-i a{display:inline-flex;align-items:center;min-height:44px}

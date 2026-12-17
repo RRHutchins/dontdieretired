@@ -20,6 +20,14 @@
   </div>
 
   <div data-my-main hidden>
+    {# This week (RUNBOOK §6x row 3, 17 Dec 2026): each plan's next thing to do, with why now (DDRPlan.thisWeek) #}
+    <section class="my-week" data-my-week hidden aria-labelledby="my-w-h">
+      <h2 id="my-w-h" class="h3" tabindex="-1" data-my-week-h>This week</h2>
+      <p class="meta" data-my-week-help></p>
+      <ol class="my-wk-list" data-my-week-items></ol>
+      <p class="meta" data-my-week-rest hidden></p>
+    </section>
+
     {# The calendar (Robin, 21 Nov 2026; RUNBOOK §6t row 24b): a month grid, Monday first, built from the same steps as the
        list below (DDRPlan.combine). Tap a day to see its plans and steps under the grid. #}
     <section class="cal" data-cal aria-labelledby="cal-h">
@@ -45,6 +53,14 @@
     </section>
 
   </div>
+
+  {# Done this year (RUNBOOK §6x row 3): what the reader has marked done, with the day (DDRPlan.doneList) #}
+  <section class="my-sec my-done" data-my-done hidden aria-labelledby="my-d-h">
+    <h2 id="my-d-h" tabindex="-1" data-my-done-h>Done this year</h2>
+    <p class="meta" data-my-done-help></p>
+    <ul class="my-done-list" data-my-done-items></ul>
+    <details class="my-done-last" data-my-done-lastwrap hidden><summary data-my-done-lastsum></summary><ul class="my-done-list" data-my-done-last></ul></details>
+  </section>
 
   {# Robin, 25 Nov 2026: the planner in three parts: what you are doing (the calendar above), what you are interested in
      (your list, each with a time it could fit), and what we suggest (goes well with your list, or in season soon). #}
