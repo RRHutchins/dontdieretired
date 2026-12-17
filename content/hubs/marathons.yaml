@@ -3926,6 +3926,290 @@ events:
     label: Brisbane Marathon Festival marathon page
     url: https://www.brisbanemarathon.com.au/marathon
     checked: '2026-12-15'
+- id: porto-alegre-marathon
+  name: Maratona Internacional de Porto Alegre
+  series: independent
+  place: Porto Alegre
+  country: Brazil
+  continent: south-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles) and 5K (3.1 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  entry_note: Register online; the organizer's site links to registration for the 2027 (42nd) edition through TicketSports.
+  note: The 2027 date is not yet posted. According to Porto Alegre's city sports office, in 2026 the half marathon was on Saturday, May 30, and the marathon on Sunday, May 31, starting at 6 a.m. on Avenida Diário de Notícias on a new route past the Guaíba waterfront and the Public Market.
+  link:
+    label: Maratona Internacional de Porto Alegre home page (Portuguese)
+    url: https://maratonadeportoalegre.com.br/
+    checked: '2026-12-17'
+  more:
+  - label: Porto Alegre city government - 2026 race schedule and route (Portuguese)
+    url: https://prefeitura.poa.br/smel/noticias/porto-alegre-recebe-edicao-historica-da-maratona-internacional-com-percurso-renovado
+    checked: '2026-12-17'
+- id: jerusalem-marathon
+  name: Jerusalem Winner Marathon
+  series: independent
+  place: Jerusalem; starts at Derech Rupin and Kaplan, on the south side of the Knesset
+  country: Israel
+  continent: asia
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  - 1.7
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles), 1.7K (1.1 miles) family race and a 0.8K community run
+  terrain:
+  - road
+  format: single
+  month:
+  - 3
+  entry:
+  - register
+  entry_note: Register online through the organizer's registration form. Marathon runners must be 18 or older. To run for a cause, you fill in a listed charity's own donation form and then return to the marathon registration form; some charities field their own running teams.
+  note: The 2027 race is on Friday, 19 March 2027. The organizer's race-day schedule lists a 6 a.m. marathon start.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours after the start time
+  link:
+    label: Jerusalem Winner Marathon running information
+    url: https://jerusalem-marathon.com/en/runinng-information-en/
+    checked: '2026-12-17'
+  more:
+  - label: Jerusalem Winner Marathon home page
+    url: https://jerusalem-marathon.com/en/home-page/
+    checked: '2026-12-17'
+  - label: Jerusalem Winner Marathon - running for a cause
+    url: https://jerusalem-marathon.com/en/running-for-a-cause-en/
+    checked: '2026-12-17'
+- id: palma-marathon
+  name: TUI Palma Marathon Mallorca
+  series: independent
+  place: Palma, Mallorca; the race hub is at Parc de la Mar, by the cathedral
+  country: Spain
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon and 10K (6.2 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online through the organizer's registration link. Marathon runners must be over 18. Entries are personal and non-transferable, but can be moved to the following year until September 30.
+  note: The 2027 race is on Sunday, 17 October 2027. The organizer's schedule lists the marathon and half marathon start at 8:05 a.m., after the 10K at 8 a.m. Runners who have not passed the 32 km point (Cuesta del Gas) by 12:45 p.m. are taken out of the race.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours
+  link:
+    label: TUI Palma Marathon Mallorca race information
+    url: https://www.palmademallorcamarathon.com/english/race-info
+    checked: '2026-12-17'
+  more:
+  - label: TUI Palma Marathon Mallorca schedule and maps
+    url: https://www.palmademallorcamarathon.com/english/race-info/schedule-and-maps
+    checked: '2026-12-17'
+  - label: TUI Palma Marathon Mallorca rules and regulations
+    url: https://www.palmademallorcamarathon.com/english/race-info/rules-and-regulations
+    checked: '2026-12-17'
+- id: munich-marathon
+  name: Marathon München
+  series: independent
+  place: Munich
+  country: Germany
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon, 10K (6.2 miles), marathon relay and children's races
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online; for the 2026 race, registration closed on 27 September.
+  note: The 2027 date is not yet posted. The 2026 race, on October 11, was a single lap through Munich, passing the Siegestor, Marienplatz, the English Garden and the Werksviertel, starting and finishing in the Olympic Park, with a three-day runners' festival there.
+  link:
+    label: Marathon München home page
+    url: https://marathonmuenchen.org/en/
+    checked: '2026-12-17'
+  more:
+  - label: City of Munich - Marathon München 2026 (German)
+    url: https://www.muenchen.de/veranstaltungen/sport/marathon-muenchen-2026
+    checked: '2026-12-17'
+- id: abu-dhabi-marathon
+  name: ADNOC Abu Dhabi Marathon
+  series: independent
+  place: Abu Dhabi
+  country: UAE
+  continent: asia
+  km:
+  - 42.2
+  - 10
+  - 5
+  - 2.5
+  distances: Marathon, marathon relay, 10K (6.2 miles), 5K (3.1 miles) and 2.5K (1.6 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 12
+  entry:
+  - register
+  entry_note: Registration for the 2027 race is open online.
+  note: The 2027 race is on 18 December 2027; the start time is not yet posted. In 2026 the marathon started at 6 a.m. on King Salman Bin Abdulaziz Al Saud Street.
+  link:
+    label: ADNOC Abu Dhabi Marathon race page
+    url: https://www.adnocabudhabimarathon.com/marathon/
+    checked: '2026-12-17'
+  more:
+  - label: ADNOC Abu Dhabi Marathon FAQs
+    url: https://www.adnocabudhabimarathon.com/marathon/faqs/
+    checked: '2026-12-17'
+- id: miami-marathon
+  name: Life Time Miami Marathon
+  series: independent
+  place: Miami, Florida; starts at the Kaseya Center on Biscayne Boulevard and finishes in Bayfront Park
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 5
+  distances: Marathon, half marathon and the Tropical 5K (3.1 miles) the day before
+  terrain:
+  - road
+  format: single
+  month:
+  - 1
+  entry:
+  - register
+  entry_note: Register online through the organizer's website. Marathon runners must be 16 or older.
+  note: The 2027 race is on Sunday, January 31, with the marathon and half marathon starting at 6 a.m. The finish line is beside the water at Bayfront Park.
+  time_limit:
+  - km: 42.2
+    hours: 7
+  time_limit_text: 7 hours (16 minutes per mile) after the last wave starts
+  link:
+    label: Life Time Miami Marathon race page
+    url: https://www.themiamimarathon.com/race/
+    checked: '2026-12-17'
+  more:
+  - label: Life Time Miami Marathon weekend schedule
+    url: https://www.themiamimarathon.com/weekend-schedule/
+    checked: '2026-12-17'
+  - label: Life Time Miami Marathon FAQs
+    url: https://www.themiamimarathon.com/faqs/
+    checked: '2026-12-17'
+- id: cowtown-marathon
+  name: The Cowtown Marathon
+  series: independent
+  place: Fort Worth, Texas; starts and finishes at Will Rogers Memorial Center
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Ultra, marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles) and a kids' 5K
+  terrain:
+  - road
+  format: single
+  month:
+  - 2
+  entry:
+  - register
+  entry_note: Register online through the organizer's Race Roster link. Marathon runners must be 18 or older.
+  note: The 2027 race (the 49th Cowtown) is on Sunday, February 28, starting at 7 a.m., with the weekend's races on February 27 and 28. The organizer says there is entertainment every 1 to 1.5 miles along the route, and sag vehicles follow the marathoners to give rides back to those who cannot finish.
+  time_limit:
+  - km: 42.2
+    hours: 7.5
+  time_limit_text: 7 hours 30 minutes (no course support after that)
+  link:
+    label: The Cowtown full marathon page
+    url: https://cowtownmarathon.org/races/full-marathon/
+    checked: '2026-12-17'
+  more:
+  - label: The Cowtown home page
+    url: https://cowtownmarathon.org/
+    checked: '2026-12-17'
+- id: bluenose-marathon
+  name: Blue Nose Marathon
+  series: independent
+  place: Halifax and Dartmouth, Nova Scotia
+  country: Canada
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  distances: Marathon, half marathon and shorter races
+  terrain:
+  - road
+  format: single
+  month:
+  - 5
+  entry:
+  - register
+  entry_note: Register online. Marathon runners must be at least 18 on race day.
+  note: The 2027 race is on Sunday, May 23, starting at 8 a.m.; the course closes at 2 p.m. The route runs through Halifax and Dartmouth, taking in the harbor, Lake Banook, Point Pleasant Park and the Halifax waterfront.
+  link:
+    label: Blue Nose Marathon - Medavie Marathon page
+    url: https://bluenosemarathon.com/bn/medavie-marathon/
+    checked: '2026-12-17'
+  more:
+  - label: Blue Nose Marathon - half marathon page
+    url: https://bluenosemarathon.com/bn/blue-nose-21-1km/
+    checked: '2026-12-17'
+- id: hartford-marathon
+  name: Eversource Hartford Marathon
+  series: independent
+  place: Hartford, Connecticut
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  distances: Marathon and half marathon
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Register online with the Hartford Marathon Foundation. Marathon runners must be at least 16 on race day.
+  note: The organizer says the race is held annually in October; the 2027 date is not yet posted. In 2026 it started at the Connecticut State Capitol and finished under the Soldiers and Sailors Memorial Arch, and the course ran west through Elizabeth Park in West Hartford, crossing the Founders Bridge to East Hartford and South Windsor and returning over the same bridge. The organizer says marathoners must keep a pace of about 13:44 minutes per mile.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours
+  link:
+    label: Eversource Hartford Marathon race information
+    url: https://www.hartfordmarathon.com/eversource-hartford-marathon/races/eversource-hartford-marathon/
+    checked: '2026-12-17'
+  more:
+  - label: Eversource Hartford Marathon additional information
+    url: https://www.hartfordmarathon.com/marathon-half-marathon-additional-info/
+    checked: '2026-12-17'
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
