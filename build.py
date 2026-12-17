@@ -859,7 +859,11 @@ def build(make_social=True):
     for a in arts:
         social_card(a, a.get("lesson") or a["title"], cfg["categories"][a["category"]]["label"],
                     DIST / "static" / "img" / f"{a['slug']}.png", (1200, 630))
-        if (dt.date.today() - a["date"]).days <= 7:   # square card for Instagram (post_social.py); recent articles only
+        # square card for Instagram (post_social.py): recent articles, and pieces whose posts are held to a later
+        # `social_date` (those were missed before 17 Dec 2026, so held guides failed on Instagram)
+        _sd = a.get("social_date")
+        _sd = dt.date.fromisoformat(str(_sd)) if _sd else a["date"]
+        if -7 <= (dt.date.today() - _sd).days <= 7:
             (DIST / "static" / "social").mkdir(parents=True, exist_ok=True)
             social_card(a, a.get("hook") or a["title"], "Don't Die Retired",
                         DIST / "static" / "social" / f"{a['slug']}.png", (1080, 1080))
