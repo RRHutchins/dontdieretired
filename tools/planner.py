@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("race_date", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
+STEP_KEYS = ("race_date", "race_month", "race_check", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -31,7 +31,7 @@ NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
-             "done_head", "done_help", "done_planned", "done_last", "done_undo")
+             "done_head", "done_help", "done_planned", "done_last", "done_undo", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org")
 # Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
 YEAR_KEYS = ("head", "intro", "q_interests", "q_interests_help", "q_country", "q_country_uk", "q_country_us", "q_country_other", "q_area", "q_area_none", "q_area_help",
              "q_pace", "pace_few", "pace_most", "pace_weekly", "q_goal", "goal_none", "goal_challenge", "goal_trip", "goal_skill",
@@ -99,21 +99,20 @@ MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "
 
 
 def race_entries(root: Path, today: dt.date) -> dict:
-    """Race entry and ballot dates for "Plan this race" (2 Dec 2026). For each activity a race hub plans with, the races whose
-    organizer's page gives the race day (in the first sentence of `note`, as build.py reads it) and that have dated
-    `entry_dates` still to come. The planner adds a race's dates as dated booking steps when a plan's day is that race day,
-    which is the day a race page passes in (?on=). Routing follows build.py: a race's own plan_activity, then the hub's
-    `plans` by distance (longest first, never for stage races), then the hub's plan_activity within plan_km."""
+    """The races a plan can be for (§6x row 6, 18 Dec 2026; first built 2 Dec 2026 for "Plan this race"). For each activity a
+    race hub plans with, every race whose page shows "Plan this race": its id, name, the hub's word for it (race, ride, swim),
+    the organiser's page, the race day when the first sentence of `note` gives it ("... is on <day> <month> <year>", as
+    build.py reads it, and only while still to come), and its `entry_dates` still to come, each with the organiser's words,
+    page and the day we checked it. The race page passes the race's id (?race=) and day (?on=); the plan keeps the id, so the
+    planner can add those dates as fixed booking steps (or, with none, a step to check entry dates on the organiser's page)
+    whatever day the reader picks. Routing follows build.py: a race's own plan_activity, then the hub's `plans` by distance
+    (longest first, never for stage races), then the hub's plan_activity within plan_km. Any race hub that sets these takes
+    part, so swims, rides and walks join as soon as they have a plan to offer."""
     out: dict = {}
     for f in sorted((root / "content" / "hubs").glob("*.yaml")):
         h = _load(f) or {}
+        if h.get("kind", "race") != "race": continue
         for e in h.get("events") or []:
-            ds = [d for d in (e.get("entry_dates") or []) if d.get("date") and dt.date.fromisoformat(str(d["date"])) >= today]
-            if not ds: continue
-            m = re.search(r"\bis on (?:[A-Z][a-z]+day )?(\d{1,2}) (" + "|".join(MONTH_NAMES) + r") (20\d\d)\b", re.split(r"(?<=\.)\s", e.get("note", ""))[0])
-            if not m: continue
-            day = dt.date(int(m.group(3)), MONTH_NAMES.index(m.group(2)) + 1, int(m.group(1)))
-            if day < today: continue
             act = e.get("plan_activity") or h.get("plan_activity")
             if act and not e.get("plan_activity") and h.get("plan_km") and not any(h["plan_km"][0] <= float(k) <= h["plan_km"][1] for k in e.get("km") or []):
                 act = None
@@ -122,10 +121,27 @@ def race_entries(root: Path, today: dt.date) -> dict:
                     if any(pl["km"][0] <= float(k) <= pl["km"][1] for k in e.get("km") or []):
                         act = pl["activity"]; break
             if not act: continue
-            ds = sorted((d for d in ds if dt.date.fromisoformat(str(d["date"])) <= day), key=lambda d: str(d["date"]))
-            if ds:
-                out.setdefault(act, []).append({"id": e["id"], "name": e["name"], "day": day.isoformat(),
-                                                "dates": [{"date": str(d["date"]), "what": d["what"], "url": d["url"]} for d in ds]})
+            m = re.search(r"\bis on (?:[A-Z][a-z]+day )?(\d{1,2}) (" + "|".join(MONTH_NAMES) + r") (20\d\d)\b", re.split(r"(?<=\.)\s", e.get("note", ""))[0])
+            day = dt.date(int(m.group(3)), MONTH_NAMES.index(m.group(2)) + 1, int(m.group(1))) if m else None
+            if day and day < today: day = None
+            ds = []
+            for d in e.get("entry_dates") or []:
+                if d.get("date"):
+                    x = dt.date.fromisoformat(str(d["date"]))
+                    if x < today or (day and x > day): continue
+                    ds.append({"date": x.isoformat(), "what": d["what"], "url": d["url"], "checked": str(d["checked"])})
+                elif d.get("month"):
+                    y, mo = map(int, str(d["month"]).split("-"))
+                    last = dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1)
+                    if last < today or (day and dt.date(y, mo, 1) > day): continue
+                    ds.append({"month": f"{y}-{mo:02d}", "what": d["what"], "url": d["url"], "checked": str(d["checked"])})
+            ds.sort(key=lambda d: d.get("date") or d["month"] + "-01")
+            link = e.get("link") or {}
+            assert re.fullmatch(r"[a-z0-9-]{1,80}", e["id"]) and str(link.get("url", "")).startswith("https://"), f"hub {h.get('id')} event {e['id']}: a race to plan for needs an id and an https organiser link"
+            rs = out.setdefault(act, [])
+            assert not any(r["id"] == e["id"] for r in rs), f"activity {act}: two races share the id {e['id']}"
+            rs.append({"id": e["id"], "name": e["name"], "word": h.get("word") or "race", "url": link["url"],
+                       "day": day.isoformat() if day else "", "dates": ds})
     return out
 
 def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
@@ -148,7 +164,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     for k in STEP_KEYS:
         v = steps.get(k) or {}
         assert v.get("why"), f"planner steps.{k}: needs why"
-        if k not in ("day_month", "day_span", "train_start", "book_window", "race_date"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
+        if k not in ("day_month", "day_span", "train_start", "book_window", "race_date", "race_month"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
         if k not in NO_TEXT + ("book_window",): assert v.get("text"), f"planner steps.{k}: needs text"
     for k in NOTE_KEYS: assert notes.get(k), f"planner notes.{k}: missing"
     # Where it is and getting there (Planner Plus day 8): the words, and the searches built from a place

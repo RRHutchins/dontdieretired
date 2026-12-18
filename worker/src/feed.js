@@ -30,7 +30,7 @@ const LIMIT_MAKE_HOUR = 10;                // new addresses made by one account 
 export const CACHE_MAX = 1500000;          // bytes: a bigger calendar is built each time rather than kept (the plan cap keeps them well under)
 export const FEED_PLANS = 120;             // plans in one feed at most, the soonest first (review, day 17: building costs CPU,
 export const FEED_MONTHS = 24;             // growing faster than the list), and none more than this far ahead
-const FEED_CODE = 'f1';                    // raise when this file or the planner changes what a feed says, so kept calendars are rebuilt
+const FEED_CODE = 'f2';                    // raise when this file or the planner changes what a feed says, so kept calendars are rebuilt
 const DATA_MS = 10 * 60 * 1000;            // the planner data is fetched again after this long (per Worker instance)
 export const STOPPED = {
   summary: "Your Don't Die Retired calendar has stopped updating",

@@ -24,7 +24,7 @@ t('done_on (§6x row 3): kept only on a done item, dropped when removed, newest 
   assert.strictEqual(L.merge(list([item('a')]), list([old])).items[0].done_on, '2026-12-17');
 });
 t('year (§6x rows 4-5): Build my year answers cleaned, kept, newest wins as a whole, never mixed with items', () => {
-  assert.strictEqual(L.FIELDS, 8, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+  assert.strictEqual(L.FIELDS, 9, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
   assert.strictEqual(L.clean(list([])).year, null, 'a list without answers has year: null');
   assert.strictEqual(L.clean(list([], { year: 'x' })).year, null);
   const y = L.clean(list([], { year: { interests: ['move', 'x y', 'move', 7], country: 'FR', area: '<script>', pace: 'loads', goal: 'skill', start: '2027-01', name: 'Robin',
@@ -315,6 +315,33 @@ t('merging ticks twice changes nothing more', () => {
     for (const m of [L.merge(a, b).items[0], L.merge(b, a).items[0]]) {
       assert.strictEqual(m.with, 'go-to-edinburgh-fringe'); assert.deepStrictEqual(Object.keys(m.ticks).sort(), ['book', 'kit']);
     }
+  });
+  /* The race a plan is for (§6x row 6, 18 Dec 2026) */
+  t('plan() keeps the race a plan is for; a new plan without it, or removing the plan, clears it; a date change on the list keeps it', () => {
+    L.plan('run-a-marathon', { date: '2027-04-25', race: 'london-marathon' }, '2026-12-18');
+    assert.strictEqual(L.get('run-a-marathon').race, 'london-marathon');
+    L.update('run-a-marathon', { date: '2027-05-02' }); assert.strictEqual(L.get('run-a-marathon').race, 'london-marathon', 'moving the day keeps the race');
+    L.plan('run-a-marathon', { date: '2027-04-25' }, '2026-12-18'); assert.strictEqual(L.get('run-a-marathon').race, '');
+    L.plan('run-a-marathon', { month: '2027-04', race: 'london-marathon' }, '2026-12-18'); assert.strictEqual(L.get('run-a-marathon').race, 'london-marathon');
+    L.plan('run-a-marathon', { date: '2027-04-25', race: '<img src=x>' }, '2026-12-18'); assert.strictEqual(L.get('run-a-marathon').race, '', 'only an id');
+    L.plan('run-a-marathon', { date: '2027-04-25', race: ['london-marathon'] }, '2026-12-18'); assert.strictEqual(L.get('run-a-marathon').race, '', 'only a string');
+    L.plan('run-a-marathon', { date: '2027-04-25', race: 'london-marathon' }, '2026-12-18'); L.plan('run-a-marathon', null);
+    assert.strictEqual(L.get('run-a-marathon').race, '');
+  });
+  t('`race` is cleaned (an id, only on a saved plan), gone with a removed item, and newest wins in a merge without clearing ticks', () => {
+    assert.strictEqual(L.clean(list([item('parkrun', { race: 'london-marathon' })])).items[0].race, '', 'no plan, no race');
+    assert.strictEqual(L.clean(list([item('parkrun', { date: '2027-01-01', plan_made: '2026-12-18', race: 'Bad Id!' })])).items[0].race, '');
+    assert.strictEqual(L.clean(list([item('parkrun', { date: '2027-01-01', plan_made: '2026-12-18', race: 7 })])).items[0].race, '');
+    assert.strictEqual(L.clean(list([item('parkrun', { date: '2027-01-01', plan_made: '2026-12-18', race: 'x'.repeat(81) })])).items[0].race, '');
+    assert.strictEqual(L.clean(list([item('parkrun', { date: '2027-01-01', plan_made: '2026-12-18', race: 'london-marathon', deleted: true })])).items[0].race, '');
+    const base = { date: '2027-04-25', plan_made: '2026-12-18' };
+    const a = list([item('run-a-marathon', { ...base, ticks: { book: { done: true, at: '2026-12-18T10:00:00.000Z' } }, updated_at: '2026-12-18T10:00:00.000Z' })]);
+    const b = list([item('run-a-marathon', { ...base, race: 'london-marathon', ticks: { kit: { done: true, at: '2026-12-18T11:00:00.000Z' } }, updated_at: '2026-12-18T11:00:00.000Z' })]);
+    for (const m of [L.merge(a, b).items[0], L.merge(b, a).items[0]]) {
+      assert.strictEqual(m.race, 'london-marathon'); assert.deepStrictEqual(Object.keys(m.ticks).sort(), ['book', 'kit']);
+    }
+    const old = list([item('run-a-marathon', { ...base, updated_at: '2026-12-01T00:00:00.000Z' })]);
+    assert.strictEqual(L.merge(old, b).items[0].race, 'london-marathon', 'an older copy without it does not wipe it');
   });
 }
 // Account sync (Planner Plus day 13) leans on merge() settling: merging again with what came back changes nothing

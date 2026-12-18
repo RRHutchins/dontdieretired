@@ -5,7 +5,7 @@
 
    Stored shape, version 1:
    { version: 1, title, target, settings_updated_at,
-     items: [ { id, cid, title, status, date, until, month, plan_made, level, ticks, moves, where, with, note, pos, added_at, updated_at, deleted } ] }
+     items: [ { id, cid, title, status, date, until, month, plan_made, level, ticks, moves, where, with, race, note, pos, added_at, updated_at, deleted } ] }
    - id: for a catalogue challenge it IS the challenge id (so two devices adding the same challenge
      merge into one); for a reader's own challenge it is "x-" + random.
    - cid: the catalogue id, or null for the reader's own. title is kept only for the reader's own.
@@ -48,16 +48,21 @@
        goal: '' | 'challenge' | 'trip' | 'skill', start: 'YYYY-MM' or '', months: { 'YYYY-MM': { where, spend, time, taster,
        off } } (only months set to something other than "anything", at most 24), at }. No name, address or free text: the
      area is one of the map's keys. A list without it has `year: null`. Newest `at` wins in a merge, as a whole. The
-     suggestions themselves are not stored: what the reader keeps becomes ordinary plans through plan(). */
+     suggestions themselves are not stored: what the reader keeps becomes ordinary plans through plan().
+   - The race a plan is for (RUNBOOK §6x row 6, 18 Dec 2026; additive, still version 1, FIELDS 9): `race` is the id of the
+     hub race whose page the plan was made from ("Plan this race", ?race=), so the planner can add that race's entry and
+     ballot dates. Only with a date or month and a saved plan; same shape as a catalogue id. It belongs to the plan, like
+     `with`: a new plan without it, or removing the plan, clears it; changing the date on the list keeps it. Not part of the
+     plan's identity. Newest wins in a merge, like the rest of the item. */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api; else root.DDRList = api;
 })(typeof self !== 'undefined' ? self : this, function () {
   const KEY = 'ddr_list', VERSION = 1;
   // FIELDS counts the additive changes made inside version 1 (My year, ticks and moves, training level, where, until,
-  // with, done_on, year). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
+  // with, done_on, year, race). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
   // than drop a field it does not know (day 13 review).
-  const FIELDS = 8;
+  const FIELDS = 9;
   const STATUSES = ['want', 'planned', 'doing', 'done'];
   const now = () => new Date().toISOString();
   const localDay = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
@@ -128,10 +133,11 @@
       o.where = cleanPlace(it.where);
       o.until = o.date && spanOk(o.date, it.until) ? it.until : '';
       o.with = (o.date || o.month) && o.plan_made && typeof it.with === 'string' && CID.test(it.with) && it.with !== o.id ? it.with : '';
+      o.race = (o.date || o.month) && o.plan_made && typeof it.race === 'string' && CID.test(it.race) ? it.race : '';
       o.done_on = o.status === 'done' && typeof it.done_on === 'string' && DAY.test(it.done_on) ? it.done_on : '';
       // a removed item keeps only what a merge needs (so the removal reaches other devices); its plan, notes and
       // place go, so removed things never pile up in an account (Planner Plus day 13 review)
-      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', done_on: '' });
+      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', race: '', done_on: '' });
     });
     return out;
   }
@@ -181,7 +187,7 @@
     const id = cid || 'x-' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
     const cur = find(d, id), pos = d.items.reduce((m, it) => Math.max(m, it.pos), -1) + 1;
     if (cur) Object.assign(cur, { deleted: false, status: cur.deleted ? 'want' : cur.status, updated_at: t, pos: cur.deleted ? pos : cur.pos });
-    else d.items.push({ id, cid: cid || null, title: cid ? '' : str(customTitle, 120), status: 'want', date: '', until: '', month: '', plan_made: '', level: '', ticks: {}, moves: {}, where: '', with: '', note: '', pos, added_at: t, updated_at: t, deleted: false });
+    else d.items.push({ id, cid: cid || null, title: cid ? '' : str(customTitle, 120), status: 'want', date: '', until: '', month: '', plan_made: '', level: '', ticks: {}, moves: {}, where: '', with: '', race: '', note: '', pos, added_at: t, updated_at: t, deleted: false });
     save(d); return d;
   }
   function update(id, changes) {
@@ -197,7 +203,7 @@
   }
   /* My year: save a plan for a catalogue activity (adding it to the list if needed), or clear it with when = null.
      when = { date: 'YYYY-MM-DD' } or { month: 'YYYY-MM' }, with an optional level for a plan with training and an optional
-     `with` (the trip it was added to, Planner Plus day 10); today = the reader's day (YYYY-MM-DD) the plan is made. */
+     `with` (the trip it was added to, Planner Plus day 10) and `race` (the race it is for, §6x row 6); today = the reader's day (YYYY-MM-DD) the plan is made. */
   function plan(cid, when, today) {
     if (!has(cid)) add(cid);
     const d = load(), it = find(d, cid);
@@ -209,9 +215,10 @@
       it.plan_made = DAY.test(today || '') ? today : now().slice(0, 10);
       it.level = LEVELS.includes(when.level) ? when.level : '';
       it.with = typeof when.with === 'string' && CID.test(when.with) && when.with !== cid ? when.with : '';
+      it.race = typeof when.race === 'string' && CID.test(when.race) ? when.race : '';
       if (it.status === 'want') it.status = 'planned';
     } else {
-      it.date = ''; it.until = ''; it.month = ''; it.plan_made = ''; it.level = ''; it.where = ''; it.with = '';
+      it.date = ''; it.until = ''; it.month = ''; it.plan_made = ''; it.level = ''; it.where = ''; it.with = ''; it.race = '';
       if (it.status === 'planned') it.status = 'want';
     }
     it.updated_at = now(); save(d); return load();

@@ -18,7 +18,7 @@ function checkSourced(a, plan) {
   const texts = new Set(a.start);
   const okText = s => texts.has(s.text) || Object.values(S).some(v => v.text && fills(v.text).test(s.text));
   const okWhy = s => Object.values(S).some(v => fills(v.why).test(s.why));
-  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : [], (a.races || []).flatMap(r => r.dates.map(d => d.url)), (a.reading || []).map(b => b.amazon), (a.inspire || []).map(x => x.url)));
+  const urls = new Set([...a.links, ...a.book, ...(a.finders || [])].map(l => l.url).concat(a.dates ? [a.dates.source.url] : [], a.dates && a.dates.book ? [a.dates.book.source.url] : [], (a.races || []).flatMap(r => r.dates.map(d => d.url).concat([r.url])), (a.reading || []).map(b => b.amazon), (a.inspire || []).map(x => x.url)));
   const kit = new Set(a.kit.map(k => k.url));
   // training sessions: every word is one of the engine's own strings, with only the day names put in
   const TR = a.event && data.training[a.event.id], DAYRX = /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/g;
@@ -34,6 +34,7 @@ function checkSourced(a, plan) {
     assert.ok(s.why && okWhy(s), `${a.id}: step reason not from settings: ${s.why}`);
     (s.links || []).forEach(l => assert.ok(urls.has(l.url), `${a.id}: link not from the activity: ${l.url}`));
     (s.items || []).forEach(k => assert.ok(kit.has(k.url), `${a.id}: kit not from the activity: ${k.url}`));
+    if (s.detail && s.id.startsWith('entry-') && fills(S.race_date.detail).test(s.detail)) continue;   // §6x row 6: when we checked an entry date
     if (s.detail) {
       const pieces = [a.safety, a.dates && a.dates.note, a.dates && a.dates.book && a.dates.book.note, a.event && a.event.prerequisite, data.trip.step_detail, (a.finders || []).length && data.trip.find_detail, ...a.start].filter(Boolean);
       let rest = s.detail; pieces.forEach(p => { rest = rest.split(p).join(''); });
@@ -1060,23 +1061,111 @@ t('kit_early activities (29 Nov 2026 sweep): the kit comes before the training o
   }
 });
 
-t('Plan this race (2 Dec 2026): on a race\'s own day, its entry and ballot dates are fixed booking steps; on any other day, none', () => {
-  const withRaces = acts.filter(a => (a.races || []).length);
-  assert.ok(withRaces.length, 'some activity should carry race entry dates');
-  for (const a of withRaces) for (const r of a.races) {
-    const today = r.dates[0].date < TODAY ? r.dates[0].date : TODAY;
+t('Plan this race (2 Dec 2026): a plan saved before §6x row 6 (no race kept) still gets a race\'s dates on its own day only', () => {
+  const withRaces = acts.filter(a => (a.races || []).some(r => r.day && r.dates.length));
+  assert.ok(withRaces.length, 'some activity should carry a race with a day and entry dates');
+  for (const a of withRaces) for (const r of a.races.filter(r => r.day && r.dates.length)) {
+    const today = r.dates[0].date && r.dates[0].date < TODAY ? r.dates[0].date : TODAY;
     const p = P.build(a, data, { date: r.day, level: 'active', today });
     if (p.status !== 'ok') continue;   // too soon to train for it from this day: no plan at all, which is right
     const got = p.steps.filter(s => s.id.startsWith('entry-'));
-    const want = a.races.filter(x => x.day === r.day).flatMap(x => x.dates.filter(d => d.date >= today && d.date <= x.day));
-    assert.strictEqual(got.length, want.length, `${a.id} ${r.id}: entry steps`);
+    const same = a.races.filter(x => x.day === r.day);
+    const want = same.length > 1 ? [] : same.flatMap(x => x.dates.filter(d => d.date ? d.date >= today && d.date <= x.day : (d.month + '-31') >= today && d.month + '-01' <= x.day));
+    assert.strictEqual(got.length, want.length, `${a.id} ${r.id}: entry steps (only when one race alone has that day)`);
     got.forEach(s => { assert.ok(!s.flexible && s.strand === 'book' && /^[a-z0-9-]{1,40}$/.test(s.id), `${a.id}: entry step shape ${s.id}`); });
+    assert.ok(!p.race, 'no race kept, none named');
     checkSourced(a, p);
     const other = P.build(a, data, { date: plus(r.day, 1), level: 'active', today });
     assert.ok(!other.steps.some(s => s.id.startsWith('entry-')), `${a.id}: entry steps on a day that is not the race day`);
   }
 });
 
+// §6x row 6 (18 Dec 2026): deadlines from every race hub into plans
+const RACEDAY = '2026-12-18';
+const raceHubs = acts.filter(a => (a.races || []).length);
+t('races: every race a plan can be for has an id, a name, the organiser\'s https page, and only sourced, checked dates still to come', () => {
+  assert.ok(raceHubs.length >= 3, 'marathons and ultras offer races to plan for');
+  for (const a of raceHubs) {
+    const ids = new Set();
+    for (const r of a.races) {
+      assert.ok(/^[a-z0-9-]{1,80}$/.test(r.id) && !ids.has(r.id), `${a.id}: race id ${r.id}`); ids.add(r.id);
+      assert.ok(r.name && /^https:\/\//.test(r.url) && r.word, `${a.id} ${r.id}: name, organiser page, word`);
+      assert.ok(r.day === '' || /^\d{4}-\d{2}-\d{2}$/.test(r.day), `${a.id} ${r.id}: day`);
+      for (const d of r.dates) {
+        assert.ok(!!d.date !== !!d.month, `${a.id} ${r.id}: a date or a month, never both`);
+        assert.ok(d.what && /^https:\/\//.test(d.url) && /^\d{4}-\d{2}-\d{2}$/.test(d.checked), `${a.id} ${r.id}: what, url and checked`);
+        assert.ok(!/[£$€]\s?\d/.test(d.what), `${a.id} ${r.id}: no prices`);
+        if (r.day && d.date) assert.ok(d.date <= r.day, `${a.id} ${r.id}: an entry date after the race day`);
+      }
+    }
+  }
+});
+t('races: a plan that keeps its race gets that race\'s dated steps (with when we checked) on any day, or one "check the entry dates" step; never another race\'s', () => {
+  let dated = 0, checks = 0, months = 0;
+  for (const a of raceHubs) for (const r of a.races) {
+    const day = r.day || '2027-10-16';   // ultras have no day in the data: the reader picks one
+    const p = P.build(a, data, { date: day, level: 'active', today: RACEDAY, race: r.id });
+    if (p.status !== 'ok') continue;
+    assert.deepStrictEqual(p.race && p.race.id, r.id, `${a.id} ${r.id}: the plan names its race`);
+    assert.ok(p.notes.some(x => x.includes(r.name)), `${a.id} ${r.id}: a note names the race`);
+    const got = p.steps.filter(s => s.id.startsWith('entry-'));
+    const want = r.dates.filter(d => d.date ? d.date >= RACEDAY && d.date <= day : (d.month + '-31') >= RACEDAY && d.month + '-01' <= day);
+    if (want.length) {
+      assert.strictEqual(got.length, want.length, `${a.id} ${r.id}: one step per entry date`);
+      got.forEach((s, i) => {
+        const d = want.find(x => (x.date || x.month).replace(/-/g, '') === s.id.split('-')[1]);
+        assert.ok(d, `${a.id} ${r.id}: step ${s.id} has no entry date`);
+        assert.ok(s.links.length === 1 && s.links[0].url === d.url, `${a.id} ${r.id}: the organiser's page for that date`);
+        assert.ok(s.detail.includes(P.longDate(d.checked)), `${a.id} ${r.id}: says when we checked it`);
+        assert.ok(!s.flexible && s.strand === 'book' && s.date >= RACEDAY && s.date <= day && /^[a-z0-9-]{1,40}$/.test(s.id), `${a.id} ${r.id}: step shape ${s.id} ${s.date}`);
+        if (d.date) { assert.strictEqual(s.date, d.date, 'on the organiser\'s own day'); dated++; }
+        else { assert.ok(s.date === (d.month + '-01' < RACEDAY ? RACEDAY : d.month + '-01') && s.text.includes('not given the day'), `${a.id} ${r.id}: a month-only date sits on the first and says so`); months++; }
+      });
+      assert.strictEqual(new Set(got.map(s => s.id)).size, got.length, `${a.id} ${r.id}: step ids unique`);
+    } else if (!a.dates) {
+      assert.strictEqual(got.length, 1, `${a.id} ${r.id}: one check step`);
+      assert.ok(got[0].id === 'entry-check' && got[0].links[0].url === r.url && got[0].text.includes(r.name) && got[0].date === RACEDAY, `${a.id} ${r.id}: check entry dates on the organiser's page, first`);
+      checks++;
+    } else assert.strictEqual(got.length, 0, `${a.id} ${r.id}: its own dates step already covers it`);
+    // never another race's dates
+    const others = new Set(a.races.filter(x => x.id !== r.id).flatMap(x => x.dates.map(d => d.url)));
+    got.forEach(s => assert.ok(!others.has(s.links[0].url) || r.dates.some(d => d.url === s.links[0].url) || s.links[0].url === r.url, `${a.id} ${r.id}: another race's date`));
+    if (r.day && day === r.day) assert.ok(!p.notes.some(x => x.includes('not the day of this plan')), 'no warning on the race day');
+    checkSourced(a, p);
+  }
+  assert.ok(dated > 0 && checks > 0, `some dated steps (${dated}) and some check steps (${checks})`);
+  console.log(`    (${dated} dated entry steps, ${months} month-only, ${checks} check steps)`);
+});
+t('races: a race kept on a plan for another day says the organiser\'s day differs; an unknown race id adds nothing', () => {
+  const a = byId['run-a-marathon'], r = a.races.find(x => x.day && x.day > '2027-04-01');
+  const p = P.build(a, data, { date: plus(r.day, 7), level: 'active', today: RACEDAY, race: r.id });
+  assert.ok(p.notes.some(x => x.includes(r.name) && x.includes('not the day of this plan')), 'differs note');
+  const q = P.build(a, data, { date: r.day, level: 'active', today: RACEDAY, race: 'no-such-race' });
+  assert.ok(!q.race && !q.steps.some(s => s.id.startsWith('entry-')), 'unknown race: no race\'s dates, nothing invented');
+  // a new plan made without a race (from the activity page itself) gets no race's dates, even on a day races share
+  for (const x of a.races.filter(x => x.day && x.dates.length)) {
+    const p2 = P.build(a, data, { date: x.day, level: 'active', today: '2026-12-19' });
+    if (p2.status === 'ok') assert.ok(!p2.steps.some(s => s.id.startsWith('entry-')), `${x.id}: a plan without a race got entry steps`);
+  }
+  // the note says what the plan actually has
+  for (const x of a.races) {
+    const p3 = P.build(a, data, { date: x.day || '2027-10-17', level: 'active', today: RACEDAY, race: x.id });
+    if (p3.status !== 'ok') continue;
+    const has = p3.steps.some(s => /^entry-\d/.test(s.id)), chk = p3.steps.some(s => s.id === 'entry-check');
+    assert.ok(p3.notes.includes(P.fillText(has ? data.notes.race_for : chk ? data.notes.race_for_check : data.notes.race_for_own, { race: x.name })), `${x.id}: note matches the steps`);
+  }
+  // a month plan with its race: dates up to the month's end
+  const m = P.build(byId['run-an-ultramarathon'], data, { month: '2027-09', level: 'active', today: RACEDAY, race: byId['run-an-ultramarathon'].races[0].id });
+  if (m.status === 'ok') assert.ok(m.race && m.steps.some(s => s.id.startsWith('entry-')), 'a month plan keeps its race too');
+});
+t('races: combine() passes the kept race to the plan, so My year and the calendar file show the same steps', () => {
+  const a = byId['run-a-marathon'], r = a.races.find(x => x.day && x.day > '2027-04-01' && !x.dates.length);
+  const item = { status: 'planned', date: r.day, plan_made: RACEDAY, level: 'active', race: r.id };
+  const all = P.combine([{ id: a.id, title: a.title, item, activity: a }], data, { today: RACEDAY });
+  assert.ok(all.steps.some(s => s.id === 'entry-check' && s.links[0].url === r.url), 'check step in My year');
+  const cal = P.calendar([Object.assign({ id: a.id, cid: a.id }, item)], data, { [a.id]: a }, { today: RACEDAY, stamp: '20261218T000000Z', site: 'https://dontdieretired.com', name: 'x' });
+  assert.ok(cal.text.includes('check the entry dates'), 'and in the calendar file');
+});
 
 // Kit on the planner (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless")
 const STEPID = /^[a-z0-9-]{1,40}$/;

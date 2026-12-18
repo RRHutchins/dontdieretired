@@ -288,6 +288,18 @@ globalThis.fetch = async (url, init) => { sent.push({ url, init }); return new R
     const r4 = await sync(e, a.cookie, lst());
     assert.strictEqual(r4.d.list.year.pace, 'few', 'a device without answers keeps the account\'s');
   });
+  await t('the race a plan is for (§6x row 6) is kept with the plan on the account, cleaned, and reaches another device', async () => {
+    const e = env(), a = await signIn(e);
+    const plan = { status: 'planned', date: '2027-04-25', plan_made: '2026-12-18' };
+    const r1 = await sync(e, a.cookie, lst(item('run-a-marathon', { ...plan, race: 'london-marathon', updated_at: '2026-12-18T10:00:00.000Z' }), item('tap', { ...plan, race: '<b>', updated_at: '2026-12-18T10:00:00.000Z' })));
+    assert.strictEqual(r1.status, 200);
+    const got = id => r1.d.list.items.find(x => x.id === id);
+    assert.strictEqual(got('run-a-marathon').race, 'london-marathon'); assert.strictEqual(got('tap').race, '', 'only an id is kept');
+    const r2 = await sync(e, a.cookie, null);
+    assert.strictEqual(r2.d.list.items.find(x => x.id === 'run-a-marathon').race, 'london-marathon', 'another device gets it back');
+    const r3 = await sync(e, a.cookie, lst(item('run-a-marathon', { ...plan, updated_at: '2026-12-01T10:00:00.000Z' })));
+    assert.strictEqual(r3.d.list.items.find(x => x.id === 'run-a-marathon').race, 'london-marathon', 'an older copy without it does not wipe it');
+  });
   await t('list: null sends back the account copy without changing it', async () => {
     const e = env(), a = await signIn(e);
     const none = await sync(e, a.cookie, null);

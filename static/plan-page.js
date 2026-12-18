@@ -307,7 +307,10 @@
 
   /* ---------- state ---------- */
   let current = null;   // the plan on screen and the choice it came from
-  function make(when, madeOn, lv) { return P.build(A, S, Object.assign({ today: madeOn, level: lv }, when)); }
+  function make(when, madeOn, lv, race) { return P.build(A, S, Object.assign({ today: madeOn, level: lv, race: race || '' }, when)); }
+  // §6x row 6: "Plan this race" on a hub race page passes the race's id (?race=); kept only if this activity plans that race
+  const urlRace = (() => { let r = ''; try { r = new URLSearchParams(location.search).get('race') || ''; } catch (e) {} return (A.races || []).some(x => x.id === r) ? r : ''; })();
+  const raceOf = id_ => (A.races || []).find(x => x.id === id_) || null;
   // the engine's training for this activity, loaded only on pages that have some (dist/planner/training/<event>.json)
   const ready = A.event ? fetch('/planner/training/' + encodeURIComponent(A.event.id) + '.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => { S.training = {}; S.training[A.event.id] = d; }).catch(() => {}) : Promise.resolve();
@@ -316,9 +319,9 @@
     if (!it || !(it.date || it.month) || !it.plan_made) return false;
     const when = it.date ? (it.until ? { date: it.date, until: it.until } : { date: it.date }) : { month: it.month };
     setWhen(when); setLevel(it.level); sug.textContent = '';
-    const plan = make(when, it.plan_made, it.level);
+    const plan = make(when, it.plan_made, it.level, it.race);
     if (plan.status === 'ok') plan.steps = P.applyMarks(plan, it, S);   // the reader's ticks and moves from My year
-    current = { when, level: it.level, plan, place: it.where || '' }; draw(current.plan, true); form.hidden = true;
+    current = { when, level: it.level, plan, place: it.where || '', race: it.race || '' }; draw(current.plan, true); form.hidden = true;
     return true;
   }
   function reset() {
@@ -326,7 +329,9 @@
     form.hidden = false; setWhen(suggestion());
     // "Plan this race" on a hub race page (RUNBOOK §6u step 6) arrives with ?on=YYYY-MM-DD: the race day from the organizer's page
     let on = ''; try { on = new URLSearchParams(location.search).get('on') || ''; } catch (e) {}
-    if (/^\d{4}-\d{2}-\d{2}$/.test(on) && P.parse(on) && on >= today) { setWhen({ date: on }); sug.textContent = 'The race day from the race page you came from: ' + dayText(on) + ' ' + on.slice(0, 4) + '. Check it on the organizer\'s page before you book.'; }
+    const R = raceOf(urlRace);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(on) && P.parse(on) && on >= today) { setWhen({ date: on }); sug.textContent = (R ? 'For ' + R.name + ': the' : 'The') + ' race day from the race page you came from: ' + dayText(on) + ' ' + on.slice(0, 4) + '. Check it on the organiser\'s page before you book.'; }
+    else if (R) sug.textContent = 'For ' + R.name + ': choose its day from the organiser\'s page. The plan adds the entry dates the organiser has posted, or a step to check them.';
   }
   function paintList() {   // the page's own Save for later / In my year line (static/list.js), drawn before the plan was saved
     if (window.DDRListPaint) window.DDRListPaint();
@@ -344,13 +349,14 @@
     }
     const lv = A.event ? level() : '';
     const place = current ? current.place : ((L.get(id) || {}).where || '');   // a place already typed stays
-    ready.then(() => { current = { when, level: lv, plan: make(when, today, lv), place }; draw(current.plan, false); focusHead(); });
+    const race = urlRace || (current ? current.race : ((L.get(id) || {}).race || '')) || '';   // the race a plan is for stays with it
+    ready.then(() => { current = { when, level: lv, plan: make(when, today, lv, race), place, race }; draw(current.plan, false); focusHead(); });
   });
   out.addEventListener('click', e => {
     const use = e.target.closest('[data-pl-use]');
     if (use) { if (!form || ro()) return; setWhen({ date: use.dataset.plUse }); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', { cancelable: true })); return; }
     if (ro() && (e.target.closest('[data-pl-save]') || e.target.closest('[data-pl-add]') || e.target.closest('[data-pl-change]') || e.target.closest('[data-pl-where-save]') || e.target.closest('[data-pl-where-change]'))) return;
-    if (e.target.closest('[data-pl-save]') && current && current.plan.status === 'ok') { L.plan(id, Object.assign({ level: current.level }, current.when), today); if (current.place) L.where(id, current.place); showSaved(); paintList(); focusHead(); return; }
+    if (e.target.closest('[data-pl-save]') && current && current.plan.status === 'ok') { L.plan(id, Object.assign({ level: current.level, race: current.race || '' }, current.when), today); if (current.place) L.where(id, current.place); showSaved(); paintList(); focusHead(); return; }
     if (e.target.closest('[data-pl-where-save]') && current) { const i = $('[data-pl-where-in]'); if (i && P.cleanPlace(i.value)) setPlace(i.value); else if (i) i.focus(); return; }
     if (e.target.closest('[data-pl-where-change]') && current) { current.editPlace = true; draw(current.plan, current.saved); const i = $('[data-pl-where-in]'); if (i) i.focus(); return; }
     if (e.target.closest('[data-pl-ics]') && current && current.plan.status === 'ok') {

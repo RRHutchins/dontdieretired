@@ -529,6 +529,7 @@
     return { finders: (a.finders || []).slice(), links: (a.links || []).slice(), trip: t, nearby, goes };
   }
 
+  const RACE_KEPT_FROM = '2026-12-19';   // §6x row 6: plans made from this day keep the race they are for
   function build(a, settings, opts) {
     opts = opts || {};
     const S = settings.steps, N = settings.notes, today = todayUTC(opts.today);
@@ -633,17 +634,48 @@
       let wk = iso(addDays(parse(d), -7)); if (wk < t0) wk = t0;
       steps.forEach(s => { const m = /^start-(\d+)$/.exec(s.id); if ((s.id === 'dates' || (m && +m[1] < BW.step)) && s.date > wk) s.date = wk; });
     }
-    // 2c. "Plan this race" (2 Dec 2026): when the plan's day is a race's day (a race page passes ?on=), that race's own entry
-    //     and ballot dates from the organizer's page become fixed booking steps, on their own dates, between today and the race.
-    //     Ids are entry-<yyyymmdd>-<n>, so a reader's ticks stay with the date. A month plan has no day, so gets none.
-    if (!byMonth && a.races && S.race_date) {
-      const t0 = iso(today);
-      a.races.filter(r => r.day === plan.date).forEach(r => r.dates.forEach((d, i) => {
-        if (d.date < t0 || d.date > plan.date) return;
-        steps.push({ id: 'entry-' + d.date.replace(/-/g, '') + '-' + i, strand: 'book', date: d.date, flexible: false,
-          text: fill(S.race_date.text, { race: r.name, what: d.what }), why: S.race_date.why,
-          links: [{ label: r.name + ': the organizer\'s page', url: d.url, region: 'any', why: '', aff: null }] });
-      }));
+    // 2c. "Plan this race" (2 Dec 2026; §6x row 6, 18 Dec 2026). A plan made from a race page keeps the race's id (opts.race,
+    //     the list item's `race`): that race's entry and ballot dates from the organiser's page become fixed booking steps on
+    //     their own dates, between today and the plan's day (or the end of its month), each saying when we checked it. A date
+    //     the organiser gives only as a month sits on the first of that month (or today, if the month has begun) and says the
+    //     day is not given yet. A race with no such dates gets one step, at the start, to check the entry dates on the
+    //     organiser's page (not when the activity has its own dates.yaml step, which already does that with its source). We
+    //     never estimate a date. Plans saved before the race was kept still match a race by its day, as they did.
+    //     Ids are entry-<yyyymmdd or yyyymm>-<n among that day's dates>, so a reader's ticks stay with the date.
+    if (a.races && S.race_date) {
+      const t0 = iso(today), R = opts.race ? a.races.find(r => r.id === opts.race) || null : null;
+      const end = byMonth ? iso(new Date(Date.UTC(anchor.getUTCFullYear(), anchor.getUTCMonth() + 1, 0))) : iso(anchor);
+      // a plan saved before 19 Dec 2026 (no race kept) still matches a race by its day, but only when one race alone has that
+      // day; a new plan without a race, or with an id we no longer list, gets no race's dates (review, 18 Dec)
+      const sameDay = byMonth || opts.race || iso(today) >= RACE_KEPT_FROM ? [] : a.races.filter(r => r.day && r.day === iso(anchor));
+      const rs = R ? [R] : sameDay.length === 1 ? sameDay : [];
+      let dated = 0, checked = false;
+      rs.forEach(r => {
+        const org = { label: fill(N.race_org, { race: r.name }), url: r.url, region: 'any', why: '', aff: null }, seen = {};
+        let n = 0;
+        (r.dates || []).forEach(d => {
+          let date, key, text;
+          if (d.date) {
+            if (d.date < t0 || d.date > end) return;
+            date = d.date; key = d.date.replace(/-/g, ''); text = fill(S.race_date.text, { race: r.name, what: d.what });
+          } else if (d.month && S.race_month) {
+            const first = d.month + '-01', last = iso(new Date(Date.UTC(+d.month.slice(0, 4), +d.month.slice(5, 7), 0)));
+            if (last < t0 || first > end) return;
+            date = first < t0 ? t0 : first; key = d.month.replace(/-/g, ''); text = fill(S.race_month.text, { race: r.name, what: d.what, month: monthYear(parse(first)) });
+          } else return;
+          seen[key] = (seen[key] || 0) + 1; n++; dated++;
+          steps.push({ id: 'entry-' + key + '-' + (seen[key] - 1), strand: 'book', date, flexible: false, text,
+            detail: S.race_date.detail ? fill(S.race_date.detail, { checked: longDate(parse(d.checked)) }) : '', why: d.date ? S.race_date.why : S.race_month.why,
+            links: [{ label: org.label, url: d.url, region: 'any', why: '', aff: null }] });
+        });
+        // today, not the start of the run-up: for a race months away, entries can close long before training begins
+        if (!n && R && !a.dates && S.race_check) checked = true, steps.push({ id: 'entry-check', strand: 'book', date: t0, flexible: false, text: fill(S.race_check.text, { race: r.name }), why: fill(S.race_check.why, { word: r.word || 'race' }), links: [org] });
+      });
+      if (R) {
+        plan.race = { id: R.id, name: R.name, word: R.word || 'race', day: R.day || '' };
+        plan.notes.push(fill(dated ? N.race_for : checked ? N.race_for_check : N.race_for_own, { race: R.name }));
+        if (R.day && (byMonth ? R.day.slice(0, 7) !== iso(anchor).slice(0, 7) : R.day !== iso(anchor))) plan.notes.push(fill(N.race_day_differs, { race: R.name, day: longDate(parse(R.day)) }));
+      }
     }
     // 2d. Books worth reading (2 Dec 2026): one early step in the learn strand, each book linked as an Amazon search
     if ((a.reading || []).length && S.reading && strands.has('learn')) {
@@ -846,7 +878,7 @@
         label: it.date ? (until ? spanLabel(parse(it.date), parse(until)) : longDate(parse(it.date))) : monthYear(parse(it.month + '-01')), plan: null,
         with: typeof it.with === 'string' ? it.with : '', away: !!until || !!(e.activity && e.activity.place_tied && e.activity.kind !== 'habit') };
       if (e.activity && it.plan_made) {
-        const b = build(e.activity, settings, Object.assign({ today: it.plan_made, level: it.level }, it.date ? { date: it.date, until } : { month: it.month }));
+        const b = build(e.activity, settings, Object.assign({ today: it.plan_made, level: it.level, race: typeof it.race === 'string' ? it.race : '' }, it.date ? { date: it.date, until } : { month: it.month }));
         if (b.status === 'ok' && !b.until) p.until = '';   // e.g. a habit: no stay
         if (b.status === 'ok') p.label = b.label;
         p.plan = b;
@@ -1115,5 +1147,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

@@ -325,7 +325,19 @@ steps:
     # "Plan this race" (2 Dec 2026): a race's own entry or ballot date from the organizer's page, added when the plan's day
     # is that race's day. {race} is the race's name, {what} the organizer's own words for the date.
     text: "{race}: {what}"
-    why: "This is the organizer's own date, from its page, so it is fixed: plans around it cannot move it. Check the organizer's page before the day, as dates can change."
+    detail: "As the organiser's page showed it when we checked on {checked}. Check before you enter: dates can change."
+    why: "This is the organiser's own date, from its page, so it is fixed: plans around it cannot move it. Check the organiser's page before the day, as dates can change."
+  race_month:
+    # §6x row 6 (18 Dec 2026): an entry date the organiser gives only as a month. It sits on the first of that month (or today,
+    # if the month has begun); we never guess the day.
+    text: "{race}: {what} (some time in {month}: the organiser has not given the day yet)"
+    why: "The organiser gives the month but not the day yet, so this sits at the start of that month: check its page from then."
+  race_check:
+    # §6x row 6 (18 Dec 2026): a plan for a race whose organiser's page gave us no entry or ballot dates still to come.
+    # Dated the day the plan is made (`at` is not used): entries can close long before the run-up begins.
+    at: "start"
+    text: "{race}: check the entry dates on the organiser's page"
+    why: "We have no entry or ballot dates from the organiser's page for this {word} that fall between now and this plan's day, and places can go early, so this comes first, on the day you make the plan: then you know how long you have to enter."
   book_window:
     why: "Dated by the entry or booking window the organiser has published for this year, not by the run-up: see the note here."
   book:
@@ -391,6 +403,11 @@ notes:
   too_soon: "{event} needs at least {weeks} weeks of training, and your date is sooner than that. The earliest date that leaves enough time is {earliest}."
   train_short: "{event} usually takes {usual} weeks of training. Your date leaves {weeks}, which is not below the engine's minimum of {min}, so the plan runs {weeks} weeks."
   past: "That date has already gone. Pick a date from today on."
+  race_for: "This plan is for {race}. Its entry and ballot dates, as the organiser's page gives them, are in the steps."
+  race_for_check: "This plan is for {race}. We have no entry or ballot dates from the organiser's page that fall before this plan's day, so the first step is to check them there."
+  race_for_own: "This plan is for {race}."
+  race_day_differs: "The organiser's page gives {race} as {day}, which is not the day of this plan. Check the day on its page, then change the plan's date if you need to."
+  race_org: "{race}: the organiser's page"
   book_closed: "The window we found for \"{step}\" ended on {by}, before today. There may be other ways in: check the organiser's own website."
   # Under the date picker on an activity page (RUNBOOK §6s, day 3): why the date we fill in was chosen.
   suggest_fixed: "We have filled in the next date we found published. Check it on the organiser's own website before you book anything."
