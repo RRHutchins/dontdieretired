@@ -26,6 +26,7 @@ social_reviewed: "2026-12-16, Claude Sonnet"
 photo_file: "File:Snow-covered bike lane, Seaforth Avenue, Toronto, February 2026.jpg"
 photo_caption: "A residential street in Toronto in February 2026: the bike lane on Seaforth Avenue at Brock Avenue, still under snow three weeks after the city's record snowfall."
 photo_alt: "A snowy residential street lined with bare trees and brick houses. Snow is banked along a bike lane beside the road, and a sign on a post marks where the bicycle contra-flow lane begins."
+photo_checked: 2026-12-18
 photo_social: false  # photo chosen 18 Dec 2026; the 16 Dec pack has already gone out and is not rewritten (§6d)
 lesson: "A map that shows what you have not yet seen can turn the streets around your home into somewhere new."
 standfirst: "Dave Laird, a 52-year-old graphic designer and photographer, spent five and a half years cycling every street, lane and trail in Toronto, often for three hours before work. He says he now sees the city differently."

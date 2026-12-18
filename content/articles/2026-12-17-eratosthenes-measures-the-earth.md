@@ -10,6 +10,7 @@ art: books
 photo_file: "File:Aswan Nile R23.jpg"
 photo_caption: "The Nile at Aswan, Egypt, the ancient Syene, in 2012."
 photo_alt: "Three sailing boats with tall masts moored among rocks on the blue Nile, with reeds, palms and a tall building on the far bank under a clear sky."
+photo_checked: 2026-12-18
 photo_social: false  # photo chosen 18 Dec 2026; the 17 Dec pack is inside the Buffer window and is not rewritten (§6d)
 social_reviewed: "2026-12-17, Claude Sonnet"
 hook: "With a noon shadow and a surveyors' estimate of distance, Eratosthenes worked out the size of the whole Earth."
