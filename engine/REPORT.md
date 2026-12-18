@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-17)
+# Guidance engine report (2026-12-18)
 
-188 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+189 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -166,6 +166,7 @@
 - British Rowing, *Safety reminder: Cold water kills (undated page; year from the address)* (2022). Opened 2026-12-13.
 - Glenmore Lodge (sportscotland's national outdoor training centre; Isla McCay), *Reading the Scottish Avalanche Forecast (23 February 2022, updated 12 December 2024)* (2024). Opened 2026-12-14.
 - PARAS' 10 (Support Our Paras; plan prepared by P Company's Physical Training Instructor, as the event's FAQ page says), *PARAS'10 TAB Training Plan (PDF, undated; file in the 2019/09 uploads folder)* (2019). Opened 2026-12-17.
+- RNLI (Royal National Lifeboat Institution), *Coastal walking – Safety advice (page last updated November 2026)* (2026). Opened 2026-12-18.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -253,6 +254,7 @@
 | core | 9 | on the day | In high mountains thunderstorms usually build in the afternoon. Check the forecast before you go and stay away if a high chance of thunderstorms is forecast; start early and plan to be down by noon; keep off hilltops and ridge tops in a storm, and at the first sign of one get below the treeline. Carry rain gear and warm layers. | nws-lightning-outdoors, usfs-elbert, nps-yose-lightning |
 | core | 9 | key session | Build your training walks from a few miles up to a full day's distance, carrying the pack you will use. | wanderlust-trek-prep, bmc-hill-fit, csj-camino-training, apoc-prepare-camino |
 | core | 9 | before you start | The Coast to Coast is a demanding trail, hardest at the western end through the Lake District, where waymarks usually stop above the fell wall. Some high sections may be difficult in winter or bad weather; know the low-level options and use them when the weather is poor. | govuk-c2c, cicerone-c2c-planning, lake-district-walk-safely, countryfile-c2c |
+| core | 9 | on the day | On cliff-top stretches keep to the path and away from the edge, especially in wind or when the grass is wet, know the tide times so you are not cut off, and on the coast call 999 or 112 and ask for the Coastguard. | swcpa-safety, wcp-safety, rnli-coastal-walking |
 | core | 9 | why | Strength and balance work is what keeps you in one piece. In trials it cut sports injuries to about a third, and it is part of the official guidance for everyone on at least two days a week. | lauersen-2014, cmo-2019 |
 | core | 9 | why | An easier week, every third week in this plan, lets the tiredness of the previous weeks clear, so your fitness can rebound before you build again. | rc-down-weeks, higdon-novice1, meeusen-2013-overtraining |
 | core | 9 | on the day | Before you get in, check the forecast, tides, currents and the water itself, and plan where you will get in and out, with a second exit in case. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, rnli-open-water-swimming, rnli-cold-water-dipping |
@@ -291,7 +293,6 @@
 | core | 6 | before you start | Plan for high summer. The Forest Service says the trail is usually snow-free from July to late September, and the National Park Service that ice axes and crampons are needed in spring and early summer but technical equipment is not usually needed from mid-July to early October. When snow or ice is on the mountain it needs winter mountaineering skills and equipment. | inyo-whitney, inyo-whitney-leaflet, nps-seki-whitney |
 | core | 6 | on the day | On a multi-day trip keep the first few days shorter while you find your rhythm, let the daily distance flex with the terrain and how you feel, and build in easier days or full rest days. | bmc-long-distance, wanderlust-trek-prep, ldwa-body-prep |
 | core | 6 | fuel and drink | On a long-distance trail, water, toilets and food are not available at every stop, and some taps, toilets and cafés close or keep shorter hours in winter. Check what will be open before you set off, carry water and food for the day, especially in summer (two bottles is a sensible start), and top up whenever you can. | mosp-katy-general, gap-how-to-prepare |
-| core | 6 | on the day | On cliff-top stretches keep to the path and away from the edge, especially in wind or when the grass is wet, know the tide times so you are not cut off, and on the coast call 999 or 112 and ask for the Coastguard. | swcpa-safety, wcp-safety |
 | core | 6 | why | Cutting back in the final weeks lets your muscles recover and your body refuel, so you arrive fresh rather than tired. In research, a two-week taper improved performance. | bosquet-2007, ea-pavey-marathon |
 | core | 6 | key session | For a first half marathon, think of the long run as time on your feet rather than miles, at an easy pace. Great Run's beginner plan builds it to about 80 minutes by two weeks before the race. | greatrun-half-plan, rphm-coopah-beginner |
 | core | 6 | warning signs | If you or someone else is in trouble in the water, call 999 or 112 and ask for the Coastguard (911 in the US). Do not go in after them; tell them to float and throw them something that floats. | rnli-cold-water-2025, swimeng-stay-safe, rnli-cold-water-dipping |

@@ -7011,17 +7011,179 @@
   company: either
   season: Spring
   regions:
-  - anywhere
-  why: Cities around the world spend the same few days photographing every wild plant and animal they can find. You will be surprised how much lives on one street once you start looking closely.
+  - uk
+  - us
+  why: Cities around the world spend the same four days photographing every wild plant and animal they can find. You will be surprised how much lives on one street once you start looking closely, and your
+    records become public biodiversity data that researchers can use.
   start:
-  - Check the City Nature Challenge site to see whether your city or region is taking part.
-  - Install the iNaturalist app and practise by photographing ten wild species near home.
-  - During the challenge, upload observations until you reach 50 different species.
+  - Check the City Nature Challenge site in early 2027, when the list of taking-part cities is due, to see whether your area is in.
+  - Install the iNaturalist app, make an account and practise by photographing ten wild species near home.
+  - Between 30 April and 3 May 2027, upload observations until you reach 50 different species, then help identify other people's finds.
   links:
-  - label: City Nature Challenge
-    url: https://www.citynaturechallenge.org/
+  - label: City Nature Challenge (official site)
+    url: https://citynaturechallenge.org/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-18'
+  - label: 'City Nature Challenge: how to participate'
+    url: https://www.citynaturechallenge.org/participate
+    region: any
+    checked: '2026-12-18'
+  - label: 'Natural History Museum, London: City Nature Challenge'
+    url: https://nhm.ac.uk/take-part/monitor-and-encourage-nature/city-nature-challenge.html
+    region: uk
+    checked: '2026-12-18'
+  - label: 'National Biodiversity Network: City Nature Challenge in the UK'
+    url: https://nbn.org.uk/news/city-nature-challenge-is-back-in-2026
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Natural History Museum of Los Angeles County: City Nature Challenge'
+    url: https://nhm.org/city-nature-challenge
+    region: us
+    checked: '2026-12-18'
+  - label: 'iNaturalist help: iNaturalist and Seek compared'
+    url: https://help.inaturalist.org/en/support/solutions/articles/151000169914-what-is-the-difference-between-inaturalist-and-seek-by-inaturalist-
+    region: any
+    checked: '2026-12-18'
+  inspire:
+  - kind: read
+    person: Lila Higgins, Natural History Museum of Los Angeles County
+    line: Co-founded the City Nature Challenge with Alison Young of the California Academy of Sciences; it began in 2016 as an eight-day contest between Los Angeles and San Francisco and went international
+      in 2018.
+    title: This global challenge invites people to document the wild side of their cities
+    outlet: PBS NewsHour
+    url: https://www.pbs.org/newshour/science/this-global-challenge-invites-people-to-document-the-wild-side-of-their-cities
+    checked: '2026-12-18'
+  seo_title: 'City Nature Challenge 2027: how to take part'
+  description: City Nature Challenge 2027 dates, how the four observing days and the identification days work, iNaturalist vs Seek, and which UK and US cities take part.
+  detail:
+  - h: What it is really like
+    p:
+    - The City Nature Challenge is a worldwide bioblitz run by the community science teams at the California Academy of Sciences and the Natural History Museum of Los Angeles County. It began in 2016 as
+      an eight-day contest between Los Angeles and San Francisco, went international in 2018, and in 2026 drew 754 cities in 61 countries. That year 106,354 people made 3,001,825 observations of more than
+      76,422 species, and 27,642 people helped identify them.
+    - You walk slowly, look under things and photograph whatever is alive and wild, or record its sound, then share it with its location. Wild means, in the organizers' words, "it wasn't put there, and
+      is not being taken care of by people." Any other evidence of life counts too. Pets, zoo animals, potted plants and city trees do not, says the Natural History Museum of Los Angeles County.
+    - It is free, and you do not need to be an expert. A participant in one city, the co-founder Alison Young told PBS, "finally looked under a log and saw salamander" in a park they had walked through
+      every day.
+  - h: How the 2027 days work
+    table:
+      head:
+      - Phase
+      - 2027 dates (official site)
+      - What you do
+      rows:
+      - - Part 1, observing
+        - 30 April to 3 May
+        - Photograph or record wild plants, animals and fungi inside your city's area
+      - - Part 2, identifying
+        - 4 to 16 May
+        - Finish uploading and help put names to everyone's observations
+      - - Results
+        - 20 May
+        - Totals for each city are announced
+    after: On iNaturalist, each city has a project with a boundary. An earlier iNaturalist forum FAQ explains that observations made inside that boundary on the observing dates are added to the project
+      automatically; you cannot add them by hand. So an observation counts for where and when it was made, not when you upload it. The list of taking-part cities is due on the official site in early 2027.
+  - h: iNaturalist or Seek?
+    p:
+    - Both apps come from iNaturalist, but they do different jobs. The challenge asks you to share observations through iNaturalist or your city's chosen platform.
+    table:
+      head:
+      - ''
+      - iNaturalist
+      - Seek by iNaturalist
+      rows:
+      - - Account
+        - Needed; users must be 13 or over
+        - None needed
+      - - What happens to your photo
+        - Shared publicly with its location and time
+        - Stays on your phone
+      - - Identification
+        - The app suggests a name and the community confirms or corrects it
+        - Instant on-screen suggestion
+      - - Use for science
+        - Records become public biodiversity data
+        - Not unless you log in and choose to post to iNaturalist
+      - - Without internet
+        - Uses its latest model when online
+        - Works offline
+    after: Seek is a gentle way to practise naming things in the weeks before. For the challenge itself, use iNaturalist, or log in from Seek and post your observations to it.
+  - h: The honest hard parts
+    list:
+    - Identification is the slow part. Only 40% of 2026 observations reached Research Grade, the level at which the community agrees on a name. Clear photos help most.
+    - Fifty species is a real stretch. Across the world in 2026 the average was 27.3 observations per person, so 50 different species puts you well above the typical haul.
+    - Phone location can be wrong by hundreds of meters, says London's records center GiGL, so check the map pin before you upload.
+    - For plants, GiGL suggests photographing the flowers, leaves, fruit, stem and the whole plant in context, and advises against clicking "agree" on other people's identifications, which doubles the weight
+      of a vote that should count once.
+    - Anything planted or taken care of by people, such as garden flowers, is not wild, and the challenge asks you to mark it captive/cultivated.
+  - h: Which UK and US cities take part
+    p:
+    - 'UK: the challenge grew from 3 UK cities in 2018 to 14 in 2021, according to BBC Wildlife. In 2022 the UK list was Bristol and Bath; Brighton and Eastern Downs; Birmingham and the Black Country; Cardiff,
+      Newport and Gwent; Coventry; Gloucestershire; Greater Edinburgh; Greater Glasgow; Greater Manchester; Lancashire; Liverpool City Region; London; North East England; and Nottingham City. The National
+      Biodiversity Network counts 26 UK urban areas taking part in 2025, up from 24 in 2024. In London in 2026, over 790 community scientists recorded 20,964 observations of 1,903 species, says the Natural
+      History Museum.'
+    - 'US: Los Angeles and San Francisco started it, and the Natural History Museum of Los Angeles County runs the challenge for L.A. County. Other US entries include the Denver-Boulder Front Range, where
+      over 600 people made more than 7,800 observations in 2026, and the Brazos Valley in Texas, which ranked in the top 8% worldwide that year.'
+    - If your area is not taking part, you can still join the Global Project, says the UK's National Biodiversity Network.
+  faq:
+  - q: When is the City Nature Challenge 2027?
+    a: The official site gives 30 April to 3 May 2027 for observing, 4 to 16 May for identifying, and 20 May for results.
+  - q: Can I use Seek for the City Nature Challenge?
+    a: The challenge uses iNaturalist or your city's chosen platform. Seek keeps observations on your phone unless you log in to iNaturalist and choose to post them, so use iNaturalist on the day.
+  - q: Do I need to know the names of plants and animals?
+    a: No. Other people help identify your observations in the days after. An iNaturalist forum FAQ suggests adding at least a broad label, such as Plants or Insects, so identifiers can find them.
+  - q: Do garden plants and pets count in the City Nature Challenge?
+    a: No. The challenge is about wild species. Pets, zoo animals, potted plants and city trees do not count, and anything planted should be marked captive or cultivated.
+  - q: What if my city is not in the City Nature Challenge?
+    a: You can join the Global Project instead. The list of taking-part cities for 2027 is due in early 2027 on the official site.
+  - q: Who runs the City Nature Challenge?
+    a: The community science teams at the California Academy of Sciences and the Natural History Museum of Los Angeles County, with local organizers in each city.
+  sources:
+  - label: City Nature Challenge, home page (2027 dates, 2026 totals, definition of wild)
+    url: https://citynaturechallenge.org/
+    checked: '2026-12-18'
+  - label: City Nature Challenge, Participate
+    url: https://www.citynaturechallenge.org/participate
+    checked: '2026-12-18'
+  - label: National Biodiversity Network, City Nature Challenge is back in 2026
+    url: https://nbn.org.uk/news/city-nature-challenge-is-back-in-2026
+    checked: '2026-12-18'
+  - label: City Nature Challenge 2026 Global Results infographic (PDF, via National Biodiversity Network)
+    url: https://nbn.org.uk/wp-content/uploads/2026/06/CNC-2026-Global-Results-Infographic-.pdf
+    checked: '2026-12-18'
+  - label: Natural History Museum, London, City Nature Challenge
+    url: https://nhm.ac.uk/take-part/monitor-and-encourage-nature/city-nature-challenge.html
+    checked: '2026-12-18'
+  - label: Natural History Museum of Los Angeles County, 2027 City Nature Challenge
+    url: https://nhm.org/city-nature-challenge
+    checked: '2026-12-18'
+  - label: 'GiGL, iNaturalist and City Nature Challenge 2026: making your observations count (16 April 2026)'
+    url: https://www.gigl.org.uk/2026/04/16/inaturalist-and-city-nature-challenge-2026-making-your-observations-count/
+    checked: '2026-12-18'
+  - label: 'BBC Wildlife (Discover Wildlife), City Nature Challenge: when it takes place and how to take part'
+    url: https://www.discoverwildlife.com/garden-advice/how-to/watch-wildlife/city-nature-challenge-when-it-takes-place-and-how-to-take-part
+    checked: '2026-12-18'
+  - label: National Biodiversity Network, City Nature Challenge past results
+    url: https://nbn.org.uk/inaturalistuk/city-nature-challenge/city-nature-challenge-past-results/
+    checked: '2026-12-18'
+  - label: iNaturalist, Seek by iNaturalist
+    url: https://www.inaturalist.org/pages/seek%5Fapp
+    checked: '2026-12-18'
+  - label: iNaturalist Help, What is the difference between iNaturalist and Seek by iNaturalist?
+    url: https://help.inaturalist.org/en/support/solutions/articles/151000169914-what-is-the-difference-between-inaturalist-and-seek-by-inaturalist-
+    checked: '2026-12-18'
+  - label: iNaturalist Forum, Frequently Asked Questions, City Nature Challenge
+    url: https://forum.inaturalist.org/t/frequently-asked-questions-city-nature-challenge/2337?page=0
+    checked: '2026-12-18'
+  - label: PBS NewsHour, This global challenge invites people to document the wild side of their cities (10 May 2023)
+    url: https://www.pbs.org/newshour/science/this-global-challenge-invites-people-to-document-the-wild-side-of-their-cities
+    checked: '2026-12-18'
+  - label: Denver Botanic Gardens, Front Range City Nature Challenge 2026 Results (4 June 2026)
+    url: https://www.botanicgardens.org/node/298367
+    checked: '2026-12-18'
+  - label: City of College Station, Brazos Valley ranks among the top 8% worldwide in 2026 City Nature Challenge
+    url: https://www.cstx.gov/news/posts/brazos-valley-ranks-among-the-top-8-worldwide-in-2026-city-nature-challenge/
+    checked: '2026-12-18'
   kit_early: true
   kit:
   - name: Clip-on phone macro lens
@@ -7033,6 +7195,11 @@
   - name: Pocket hand lens
     why: for looking closely at leaves, mosses and bugs
     url: https://www.amazon.co.uk/s?k=pocket+hand+lens+magnifier
+  related:
+  - zooniverse-project
+  - first-ebird-checklist
+  - big-butterfly-count
+  - try-nature-journaling
 - id: dark-sky-place
   hub: natures-spectacles
   photo_file: "File:Kielder Observatory - geograph.org.uk - 8377908.jpg"
@@ -7468,15 +7635,244 @@
   - anywhere
   why: A geopark is a landscape chosen because its rocks tell a remarkable story, from ancient volcanoes to vanished oceans. Walking one with a trail guide turns an ordinary hillside into a readable history.
   start:
-  - Look through UNESCO's list of Global Geoparks and choose one you can reach.
-  - Find a marked geology trail or guided walk on that geopark's own website.
+  - Look through the lists of Global Geoparks below and choose one you can reach (the US has none; Canada has five).
+  - Find a marked geology trail or guided walk on that geopark's own website, and match its length to your experience.
   - Walk it with the trail guide and photograph three features you can now explain.
   links:
-  - label: 'UNESCO: list of Global Geoparks'
-    url: https://www.unesco.org/en/iggp/geoparks
+  - label: 'UNESCO UK: Global Geoparks in the UK'
+    url: https://unesco.org.uk/geoparks/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'British Geological Survey: UNESCO Global Geoparks'
+    url: https://www.bgs.ac.uk/geology-projects/geoparks/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Geological Survey Ireland: UNESCO Global Geoparks'
+    url: https://gsi.ie/programmes-projects/geoheritage/geoheritage-activities/unesco-global-geoparks/
     region: any
-    checked: '2026-10-06'
-  safety: 'Some geopark trails cross remote or coastal ground: carry a map, check the weather and tides, and tell someone your route.'
+    checked: '2026-12-18'
+  - label: 'NatureScot: visiting Knockan Crag (North West Highlands)'
+    url: https://nature.scot/enjoying-outdoors/visit-our-nature-reserves/knockan-crag-nnr/knockan-crag-nnr-visiting-reserve
+    region: uk
+    checked: '2026-12-18'
+  - label: 'North Pennines: High Cup Nick Geotrail (PDF)'
+    url: https://northpennines.org.uk/wp-content/uploads/2021/06/North-Pennines-High-Cup-Nick-Geotrail.pdf
+    region: uk
+    checked: '2026-12-18'
+  - label: 'South West Coast Path: geology walks in South Devon'
+    url: https://www.southwestcoastpath.org.uk/about-coast-path/about-SWCP/history-nature-and-landscape/geology/geology-south-devon/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Destination BC: Tumbler Ridge UNESCO Global Geopark'
+    url: https://www.supernaturalbc.com/stories/what-is-a-unesco-global-geopark-and-why-you-should-visit-this-one/
+    region: any
+    checked: '2026-12-18'
+  safety: Some geopark trails cross remote, exposed or coastal ground. Check the weather and tide times, keep back from all edges by the sea, carry a map and a way to call for help, and tell someone your
+    route and when you expect to be back. In an emergency call 999 (911 in the US and Canada).
+  seo_title: What is a geopark? UNESCO Geoparks in the UK and US
+  description: What a UNESCO Global Geopark is, every one in the UK and Ireland and what its rocks show, why the US has none, and a marked trail to start with.
+  detail:
+  - h: What a geopark is
+    p:
+    - UNESCO describes Global Geoparks as "single, unified geographical areas where sites and landscapes of international geological significance are managed" for protection, education and sustainable development.
+      The Global Geoparks Network was founded in 2004, and after UNESCO named 12 new geoparks on 22 April 2026 there were 241 in 51 countries.
+    - A geopark is a lived-in landscape, not a fenced reserve. The Black Country, between Birmingham and Wolverhampton, has over a million residents, and its limestone, ironstone, fireclay and coal helped
+      drive the Industrial Revolution. What makes a visit work is the interpretation, from geotrails to visitor centers and guided walks, telling you what you are looking at.
+  - h: UK and Ireland Global Geoparks
+    table:
+      head:
+      - Geopark
+      - Where
+      - What its rocks show
+      - A marked trail to start with
+      rows:
+      - - North West Highlands
+        - Scotland
+        - Lewisian Gneiss, about 3 billion years old and called by the British Geological Survey the oldest rocks in Europe; 1.2-billion-year-old stromatolites; the Moine Thrust, the first thrust belt ever
+          documented by science
+        - Knockan Crag Thrust Trail, from the Rock Room to the Moine Thrust (easier Quarry Trail too)
+      - - Shetland
+        - Scotland
+        - A story spanning almost three billion years, with rocks from every period from the Precambrian to the Devonian
+        - See the geopark's own site
+      - - Isle of Arran
+        - Scotland
+        - Folded rocks from ancient Caledonian mountains, red desert sandstone, dykes and sills, and one of James Hutton's three unconformities; named a geopark on 17 April 2025
+        - See the geopark's own site
+      - - North Pennines
+        - England
+        - Nearly 500 million years; the Whin Sill, molten rock that spread between older layers about 295 million years ago; centuries of lead mining
+        - High Cup Nick Geotrail from Dufton, 7.5 miles (12 km) there and back
+      - - English Riviera
+        - England
+        - Linked to the naming of the Devonian period; fossils of tropical Devonian reefs at Meadfoot; red rocks from a hot, arid time
+        - Paignton Town Geology Trail, 2 miles (3.2 km), easy
+      - - Black Country
+        - England
+        - Limestone, ironstone, fireclay and coal of the Industrial Revolution
+        - See the geopark's own site
+      - - Fforest Fawr
+        - Wales
+        - 480 million years; the Llandovery and Silurian names come from a local town and the Silures tribe
+        - See the geopark's own site
+      - - GeoMôn (Anglesey)
+        - Wales
+        - 1.8 billion years across four eras and 12 geological periods
+        - See the geopark's own site
+      - - Mourne Gullion Strangford
+        - Northern Ireland
+        - Landscapes shaped by volcanic activity and glacial ice
+        - See the geopark's own site
+      - - Cuilcagh Lakelands
+        - Fermanagh and Cavan, cross-border
+        - Show caves in Carboniferous limestone, the oldest Dalradian rocks in Northern Ireland, large glacial erratics; the first cross-border geopark, from 2008
+        - See the geopark's own site
+      - - Copper Coast
+        - Waterford, Ireland
+        - Volcanic coastal rocks, red desert-type rocks and 19th-century copper mining; the smallest in the global network
+        - See the geopark's own site
+      - - Burren and Cliffs of Moher
+        - Clare, Ireland
+        - Karst limestone, caves and cliffs
+        - See the geopark's own site
+      - - Joyce Country and Western Lakes
+        - Galway and Mayo, Ireland
+        - Rocks recording the opening and closing of the Iapetus Ocean; Ireland's only fjord; named a geopark on 22 April 2026
+        - See the geopark's own site
+    after: That is ten in the UK, counting the cross-border Cuilcagh Lakelands, and five on the island of Ireland, counting Cuilcagh and Mourne Gullion Strangford.
+  - h: The US and Canada
+    p:
+    - The United States has no UNESCO Global Geoparks. A 2021 National Academies workshop report says four US areas had begun applications but became ineligible with the 2018 US withdrawal from UNESCO.
+      The US rejoined UNESCO on 10 July 2023, but none of the new geoparks UNESCO named in March 2024, April 2025 or April 2026 was in the US. On 22 July 2025 the US announced it would leave UNESCO again,
+      and UNESCO says that withdrawal takes effect at the end of December 2026. Wikipedia lists Appalachian (West Virginia), Gold Belt (Colorado) and Keweenaw (Michigan) as aspiring US geoparks. Places
+      such as the Grand Canyon and Yellowstone are World Heritage Sites, not geoparks.
+    - Canada has five. The Canadian Press reports that Cabox, in western Newfoundland, got a green light from reviewers at UNESCO's Global Geoparks Council on 4 November 2026, that Niagara is set to be
+      approved at the same time, and that final sign-off from UNESCO's executive board is expected in spring 2027.
+    table:
+      head:
+      - Geopark
+      - Province
+      - What its rocks show
+      - A marked trail to start with
+      rows:
+      - - Tumbler Ridge
+        - British Columbia
+        - Cretaceous dinosaur tracks and a dinosaur bonebed, Triassic fish and marine reptile fossils; a fossil record spanning 60 to 600 million years ago
+        - Flatbed Valley Geosites, a 1.87-mile (3 km) site with the area's accessible dinosaur tracks
+      - - Stonehammer
+        - New Brunswick
+        - Almost a billion years, from the Late Precambrian to the Quaternary; the closing of the ancient Iapetus Ocean and the opening of the Atlantic
+        - See the geopark's own site
+      - - Percé
+        - Quebec
+        - 500 million years of Earth's history
+        - 23 geosites on 11 miles (18 km) of hiking trails
+      - - Cliffs of Fundy
+        - Nova Scotia
+        - How the supercontinent Pangea formed and broke apart; one of the world's leading exposures of the Central Atlantic Magmatic Province; Canada's oldest dinosaur bones
+        - See the geopark's own site
+      - - Discovery
+        - Newfoundland and Labrador
+        - A coast of caves, arches and sea stacks, with rocks over half a billion years old and exceptionally preserved Ediacaran fossils
+        - See the geopark's own site
+  - h: Choosing your first trail
+    p:
+    - Trails range from a town stroll to a hard mountain day, so read the trail guide before you go. The Paignton Town Geology Trail is 2 miles (3.2 km) and rated easy. At Knockan Crag a short ramp avoids
+      the steps up to the open-sided Rock Room, the toilets are open around the clock, and stone seats sit at intervals along every trail. High Cup Nick is different. Its own guide calls it a "long, challenging
+      walk" with some paths "less visible on the ground"; high winds make the exposed paths harder, cloud can descend quickly even in summer, and the path down from the Nick is very steep, so it suggests
+      returning the way you came. It recommends an Ordnance Survey map and compass.
+    - At Tumbler Ridge, late spring to early fall are popular times to visit, most guided tours run from late June to mid-September, and some tracks are hidden under snow in winter. On the coast, the RNLI
+      warns that getting cut off by the tide is a common cause of lifeboat launches, and that it is not just high cliff edges that are a risk.
+  - h: Fossils and hammers
+    p:
+    - If you hope to take a fossil home, learn the local code first. The Scottish Fossil Code says access rights do not include the right to remove fossils, so you should have permission to extract, collect
+      and keep them; collecting from bedrock in a Site of Special Scientific Interest needs consent from NatureScot; do not hammer bedrock in a protected site; note exactly where each find came from; and
+      report unusual finds rather than trying to dig them out. It also says it does not cover safety, so take that advice separately.
+  faq:
+  - q: What is a geopark?
+    a: A UNESCO Global Geopark is a single area with rocks and landscapes of international geological importance, managed for protection, education and sustainable development. People live and work in them.
+  - q: How many UNESCO Global Geoparks are there in the UK?
+    a: Ten, according to UNESCO UK, including Cuilcagh Lakelands, which crosses the border between Northern Ireland and the Republic of Ireland.
+  - q: Are there any UNESCO Global Geoparks in the United States?
+    a: No. A 2021 National Academies report says four US areas began applications but became ineligible when the US withdrew from UNESCO in 2018. The US rejoined UNESCO in July 2023, but no US geopark has
+      been named since, and in July 2025 the US announced it would leave again, effective at the end of December 2026. Canada has five.
+  - q: Which UK geopark has the oldest rocks?
+    a: The North West Highlands, where the Lewisian Gneiss is about 3 billion years old; the British Geological Survey calls it the oldest rock in Europe.
+  - q: Can I collect fossils in a geopark?
+    a: It depends on the place and the landowner. In Scotland the Scottish Fossil Code says you should have permission, need NatureScot consent to collect from bedrock in protected sites, and should not
+      hammer bedrock there.
+  - q: What is the newest geopark in Ireland?
+    a: Joyce Country and Western Lakes, in Galway and Mayo, which UNESCO named a Global Geopark on 22 April 2026.
+  sources:
+  - label: UNESCO UK, UNESCO Global Geoparks in the UK
+    url: https://unesco.org.uk/geoparks/
+    checked: '2026-12-18'
+  - label: British Geological Survey, UNESCO Global Geoparks
+    url: https://www.bgs.ac.uk/geology-projects/geoparks/
+    checked: '2026-12-18'
+  - label: Geological Survey Ireland, UNESCO Global Geoparks
+    url: https://gsi.ie/programmes-projects/geoheritage/geoheritage-activities/unesco-global-geoparks/
+    checked: '2026-12-18'
+  - label: 'National Academies, America''s Geoheritage II (2021), chapter 3: The U.S. Role in Global Geoheritage'
+    url: https://www.nationalacademies.org/read/26316/chapter/4
+    checked: '2026-12-18'
+  - label: Global Geoparks Network, About us
+    url: https://globalgeoparksnetwork.org/about/about-us
+    checked: '2026-12-18'
+  - label: UNESCO, UNESCO names 12 new Global Geoparks (22 April 2026)
+    url: https://www.unesco.org/en/articles/unesco-names-12-new-global-geoparks
+    checked: '2026-12-18'
+  - label: UNESCO, UNESCO names 16 new Global Geoparks (17 April 2025)
+    url: https://www.unesco.org/en/articles/unesco-names-16-new-global-geoparks
+    checked: '2026-12-18'
+  - label: UNESCO, UNESCO names 18 new Geoparks (27 March 2024)
+    url: https://www.unesco.org/en/articles/unesco-names-18-new-geoparks
+    checked: '2026-12-18'
+  - label: UNESCO, The United States becomes the 194th Member State of UNESCO (11 July 2023)
+    url: https://www.unesco.org/en/articles/united-states-becomes-194th-member-state-unesco
+    checked: '2026-12-18'
+  - label: 'UNESCO, Withdrawal of the United States of America from UNESCO: statement by Audrey Azoulay, Director-General (22 July 2025)'
+    url: https://www.unesco.org/en/articles/withdrawal-united-states-america-unesco-statement-audrey-azoulay-director-general
+    checked: '2026-12-18'
+  - label: Wikipedia, List of UNESCO Global Geoparks in North America (aspiring US geoparks only)
+    url: https://en.wikipedia.org/wiki/List_of_UNESCO_Global_Geoparks_in_North_America
+    checked: '2026-12-18'
+  - label: Stonehammer UNESCO Global Geopark, Geological context
+    url: https://stonehammergeopark.com/explore/geological-context/
+    checked: '2026-12-18'
+  - label: Tourisme Gaspésie, Géoparc mondial UNESCO de Percé
+    url: https://www.tourisme-gaspesie.com/en/visiter/geoparc-mondial-unesco-de-perce/7825112.html
+    checked: '2026-12-18'
+  - label: Cliffs of Fundy UNESCO Global Geopark, About
+    url: https://www.fundygeopark.ca/about-cliffs-of-fundy
+    checked: '2026-12-18'
+  - label: Discovery UNESCO Global Geopark, Geopark geology
+    url: https://discoverygeopark.com/learn/geopark-geology/
+    checked: '2026-12-18'
+  - label: CP24, Why UNESCO just voted to put these two Canadian landmarks on the global map (Garrett Barry, 14 November 2026)
+    url: https://www.cp24.com/news/canada/2026/11/14/why-unesco-just-voted-to-put-these-two-canadian-landmarks-on-the-global-map/
+    checked: '2026-12-18'
+  - label: Atlantic Canada Opportunities Agency, UNESCO sites in Atlantic Canada
+    url: https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/02/unesco-sites-in-atlantic-canada.html
+    checked: '2026-12-18'
+  - label: Destination BC, What is a UNESCO Global Geopark and why you should visit this one
+    url: https://www.supernaturalbc.com/stories/what-is-a-unesco-global-geopark-and-why-you-should-visit-this-one/
+    checked: '2026-12-18'
+  - label: NatureScot, Knockan Crag NNR, Visiting the reserve
+    url: https://nature.scot/enjoying-outdoors/visit-our-nature-reserves/knockan-crag-nnr/knockan-crag-nnr-visiting-reserve
+    checked: '2026-12-18'
+  - label: North Pennines AONB Partnership, High Cup Nick Geotrail (PDF)
+    url: https://northpennines.org.uk/wp-content/uploads/2021/06/North-Pennines-High-Cup-Nick-Geotrail.pdf
+    checked: '2026-12-18'
+  - label: South West Coast Path Association, Geology walks along the South Devon coast
+    url: https://www.southwestcoastpath.org.uk/about-coast-path/about-SWCP/history-nature-and-landscape/geology/geology-south-devon/
+    checked: '2026-12-18'
+  - label: NatureScot, Scottish Fossil Code and Guidance (August 2023)
+    url: https://www.nature.scot/doc/scottish-fossil-code-1
+    checked: '2026-12-18'
+  - label: RNLI, Coastal walking
+    url: https://rnli.org/safety/choose-your-activity/coastal-walking
+    checked: '2026-12-18'
   kit:
   - name: Hand lens (10x)
     why: for looking closely at fossils, rocks, insects and plants
@@ -7484,6 +7880,11 @@
   - name: Walking boots
     why: try them on in the afternoon with your walking socks, and break them in before a long day
     url: https://www.amazon.co.uk/s?k=walking+boots+waterproof
+  related:
+  - jurassic-coast-fossil-hunt
+  - take-a-geology-course
+  - walk-south-west-coast-path
+  - visit-national-parks
 - id: wild-swim
   hub: open-water-swims
   title: Go for your first wild swim
@@ -7700,7 +8101,7 @@
   photo_alt: "Clear water runs over rocks into a green pool in a rocky creek, with wooded hills and blue sky beyond."
   photo_checked: '2026-11-09'
 - id: wildlife-trust-volunteer
-  title: Volunteer for your local Wildlife Trust
+  title: Volunteer with your local Wildlife Trust or wildlife refuge
   category: explore
   kind: habit
   effort: moderate
@@ -7710,16 +8111,162 @@
   company: others
   regions:
   - uk
+  - us
   why: You get behind the scenes of a nature reserve, doing the work that keeps it rich in wildlife, from clearing scrub to surveying otters. You pick up field skills from people who know the site intimately.
   start:
-  - Use the Wildlife Trusts' postcode search to find volunteering near you.
-  - Contact your local Trust and sign up for a work party or survey.
+  - Search the Wildlife Trusts' volunteer page by postcode (or, in the US, contact your local wildlife refuge, Audubon center or land trust).
+  - Register with your local Trust's volunteer system and sign up for a work party or survey.
   - Attend six sessions and note what you learned at each.
   links:
-  - label: 'The Wildlife Trusts: volunteer'
-    url: https://www.wildlifetrusts.org/closer-to-nature/volunteer
+  - label: 'The Wildlife Trusts: find volunteering opportunities near you'
+    url: https://www.wildlifetrusts.org/volunteer
     region: uk
-    checked: '2026-10-06'
+    checked: '2026-12-18'
+  - label: 'Gloucestershire Wildlife Trust: volunteer roles and work party days'
+    url: https://gloucestershirewildlifetrust.co.uk/volunteer
+    region: uk
+    checked: '2026-12-18'
+  - label: 'U.S. Fish and Wildlife Service: ways to get involved'
+    url: https://www.fws.gov/node/115/get-involved
+    region: us
+    checked: '2026-12-18'
+  - label: 'Audubon: chapters, centers and ways to get involved'
+    url: https://audubon.org/network
+    region: us
+    checked: '2026-12-18'
+  - label: 'Land Trust Alliance: find a land trust'
+    url: https://landtrustalliance.org/take-action
+    region: us
+    checked: '2026-12-18'
+  safety: Practical work can be physically demanding, on steep ground and sometimes near chainsaws. Wear the protective equipment the Trust provides and follow the session leader.
+  inspire:
+  - kind: read
+    person: Tony Chandler, Warburg Nature Reserve
+    line: Volunteered at Warburg Nature Reserve near Henley every Tuesday since 2002, helped develop charcoal production there and taught coppicing, hedge laying and scything, earning a Lifetime Achievement
+      Award.
+    title: Volunteers given Lifetime Achievement Awards for six decades' combined work for wildlife
+    outlet: Berks, Bucks & Oxon Wildlife Trust (BBOWT)
+    url: https://www.bbowt.org.uk/node/7930
+    checked: '2026-12-18'
+  seo_title: 'Wildlife Trust volunteering: roles, training, how to join'
+  description: What Wildlife Trust volunteers really do, from work parties to surveys, the hard parts, how to join, and the closest US options at refuges and Audubon.
+  detail:
+  - h: What it's really like
+    p:
+    - The Wildlife Trusts is a movement of 47 independent charities, with more than 38,000 volunteers across the UK between them. The national site lists community gardening, species surveys (such as looking
+      for otters) and caring for nature reserves, and adds that volunteering "doesn't have to be outdoors"; Trusts also need organizational, IT, administrative and financial skills.
+    - Each Trust runs its own volunteers, so what is on offer depends on where you live. Shropshire Wildlife Trust has around 400 volunteers, who gave more than 21,000 hours last year. Gloucestershire Wildlife
+      Trust has over 500 and runs practical groups on set weekdays in different parts of the county, from the Stroud Valleys to the Forest of Dean.
+    - You are not left to work it out alone. At Dorset Wildlife Trust every session is led by Reserve Wardens or experienced volunteers, and the Trust provides all the tools.
+  - h: The kinds of role, as real Trusts describe them
+    table:
+      head:
+      - Role
+      - What a session involves
+      - Described by
+      rows:
+      - - Practical work party
+        - Scrub clearance, coppicing, hedge laying, path work and fence building. Tools and protective equipment provided, training given, no experience needed. Dorset's run mainly in winter, some year-round.
+        - Gloucestershire, Dorset
+      - - Surveys and monitoring
+        - Recording wildlife and habitats. Gloucestershire's reserve condition monitoring runs spring to autumn, usually Tuesday to Thursday, about 9:30am to 4:30pm, with site training; basic identification
+          skills are ideal.
+        - Gloucestershire, Dorset
+      - - Livestock checking
+        - Checking cattle, ponies and sheep for water, injuries and a headcount, on a weekly or fortnightly rota; about 1 to 2 hours a week.
+        - Gloucestershire
+      - - Visitor center and office
+        - Welcoming visitors, reception, data entry, research and membership packs; regular sessions of perhaps one day a week.
+        - Dorset, Shropshire
+      - - Education
+        - Helping with primary school sessions and toddler groups. A teaching background is preferred and a DBS check (the UK criminal record check) is required.
+        - Gloucestershire
+      - - Volunteer warden
+        - The eyes and ears of a reserve; monitoring its condition and talking to visitors.
+        - Gloucestershire
+  - h: The honest hard parts
+    list:
+    - Gloucestershire calls practical work "physically demanding". Some reserves are on steep slopes with a walk in, public transport to them is limited, and some sessions use loud equipment such as chainsaws
+      (ear protection is supplied).
+    - Places are limited. Work parties have a maximum size for safety and supervision and some are full, and Gloucestershire's habitat-mapping places are in high demand.
+    - Some Trusts recruit for roles, not general helpers. Shropshire says it recruits "for specific roles and opportunities", asks that you are 18 or over and a UK resident, and some roles need references
+      and a DBS check.
+    - Much of the practical work happens in the cold months, as Dorset's work parties run mainly in winter. That is why the kit below leans to waterproofs and a flask.
+  - h: The US equivalents, side by side
+    p:
+    - The Wildlife Trusts are UK charities. In the US, the nearest match is hands-on work for a wildlife refuge, an Audubon center or a local land trust.
+    table:
+      head:
+      - Option
+      - What volunteers do
+      - How to find a place
+      rows:
+      - - National Wildlife Refuges (U.S. Fish and Wildlife Service)
+        - Lead tours, restore habitat, rescue turtles, survey plants and animals, remove invasive plants, teach schoolchildren
+        - Sign up at volunteer.gov, contact your local refuge or fish hatchery, or join a refuge Friends group
+      - - Audubon centers and chapters
+        - At the Greenwich Audubon Center in Connecticut, trail crew meets for three hours on set Wednesdays, Saturdays and Sundays, rain or shine, and may lift up to 50 lb (23 kg); teacher naturalists
+          train two mornings a week for four weeks
+        - Audubon has 18 state programs, 41 centers and sanctuaries and 500+ local chapters; its network page links to a chapter finder
+      - - Land trusts
+        - Varies by trust; the Land Trust Alliance says land trusts run programs to get people outside, volunteer and learn about the land
+        - The Land Trust Alliance finder can filter for land trusts with volunteer opportunities
+    after: The Greenwich trail crew is the closest thing to a Wildlife Trust work party; no experience is needed and Audubon provides tools, protective equipment, water and snacks. If you want structured
+      training in natural history first, see our Master Naturalist page.
+  - h: How to start and build up
+    list:
+    - Search the Wildlife Trusts' volunteer page by postcode, town or place, or fill in its form and your local Trust will contact you.
+    - Register on your Trust's volunteer portal or booking system and look at the open roles; Shropshire and Gloucestershire both work this way.
+    - Start with a practical work party, which needs no experience.
+    - Watch for survey training. Dorset shares occasional training for specific surveys through its volunteer email newsletter.
+    - Over time, take on more. Tony Chandler of Berks, Bucks & Oxon Wildlife Trust (below) went from a weekly volunteer to teaching coppicing, hedge laying and scything.
+  faq:
+  - q: Do I need experience to volunteer with the Wildlife Trust?
+    a: Not for practical work. Gloucestershire Wildlife Trust says no prior experience is needed for its work parties, training is given and tools and protective equipment are provided.
+  - q: How old do you have to be to volunteer with the Wildlife Trust?
+    a: Most roles are for 18 and over; Shropshire also asks that you are a UK resident. Gloucestershire lets 16 to 18 year olds join with a parent or guardian present, subject to space.
+  - q: How much time do I need to give?
+    a: It depends on the role. Livestock checking in Gloucestershire averages 1 to 2 hours a week, Dorset's visitor center and office roles can be about one day a week, and Gloucestershire's monitoring
+      days run about 9:30am to 4:30pm.
+  - q: Can I volunteer for the Wildlife Trust indoors?
+    a: Yes. Trusts need help in visitor centers and offices with reception, data entry, research and membership mailings, and the national site asks for IT, administrative and financial skills too.
+  - q: Do I need a DBS check to volunteer?
+    a: Only for some roles. Shropshire asks for reference and DBS checks where a role needs them, and Gloucestershire requires one for its schools and education work.
+  - q: Is there a Wildlife Trust in the US?
+    a: The Wildlife Trusts are UK charities. In the US, look at National Wildlife Refuges (through volunteer.gov or your local refuge), Audubon centers and chapters, or a local land trust.
+  sources:
+  - label: The Wildlife Trusts, Find volunteering opportunities near you
+    url: https://www.wildlifetrusts.org/volunteer
+    checked: '2026-12-18'
+  - label: Shropshire Wildlife Trust, Volunteer with us
+    url: https://www.shropshirewildlifetrust.org.uk/volunteer
+    checked: '2026-12-18'
+  - label: Dorset Wildlife Trust, Volunteer
+    url: https://www.dorsetwildlifetrust.org.uk/volunteer
+    checked: '2026-12-18'
+  - label: Gloucestershire Wildlife Trust, Volunteer
+    url: https://gloucestershirewildlifetrust.co.uk/volunteer
+    checked: '2026-12-18'
+  - label: U.S. Fish and Wildlife Service, Ways to get involved
+    url: https://www.fws.gov/node/115/get-involved
+    checked: '2026-12-18'
+  - label: National Audubon Society, Ways to get involved (network)
+    url: https://audubon.org/network
+    checked: '2026-12-18'
+  - label: Greenwich Audubon Center, Volunteer
+    url: https://www.audubon.org/greenwich/get-involved/volunteer-greenwich-audubon-center
+    checked: '2026-12-18'
+  - label: Land Trust Alliance, Find a land trust
+    url: https://landtrustalliance.org/take-action
+    checked: '2026-12-18'
+  - label: Berks, Bucks & Oxon Wildlife Trust, Lifetime Achievement Awards 2025
+    url: https://www.bbowt.org.uk/node/7930
+    checked: '2026-12-18'
+  related:
+  - master-naturalist
+  - volunteer-national-trust
+  - volunteer-us-national-park
+  - city-nature-challenge
   guide: volunteering-after-50-where-to-start
   kit:
   - name: Work gloves
@@ -8980,7 +9527,145 @@
   - label: UNESCO World Heritage List
     url: https://whc.unesco.org/en/list/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-18'
+  - label: 'UNESCO: World Heritage properties in the United Kingdom'
+    url: https://whc.unesco.org/en/statesparties/gb
+    region: uk
+    checked: '2026-12-18'
+  - label: 'National Park Service: World Heritage in the United States'
+    url: https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm
+    region: us
+    checked: '2026-12-18'
+  inspire:
+  - kind: read
+    person: Bill Altaffer, retired teacher and tour organizer
+    line: A retired high school teacher and movie extra who taught skiing for three decades and now creates his own tours. A 2018 profile by USC Dornsife, where he studied history, says he holds the world
+      record for visiting the most UNESCO World Heritage Sites, without saying who recognizes that record.
+    title: The Man Who's Been Everywhere
+    outlet: USC Dornsife College of Letters, Arts and Sciences
+    url: https://dornsife.usc.edu/news/?p=4175
+    checked: '2026-12-18'
+  seo_title: 'UNESCO World Heritage Sites in the UK and US: how to visit'
+  description: How places become UNESCO World Heritage Sites, how many the UK and US have, which are free to visit, and four sites to start your own tick-off list.
+  detail:
+  - h: How a place gets on the list
+    p:
+    - UNESCO says a site must be of "outstanding universal value" and meet at least one of ten selection criteria. Since 2005 they have been one combined set. Criteria (i) to (vi) are the former cultural
+      ones, such as a masterpiece of human creative genius or an outstanding example of a type of building or landscape. Criteria (vii) to (x) are the former natural ones, such as superlative natural beauty,
+      major stages of the earth's history or important habitats for conserving biodiversity. The World Heritage Committee revises the criteria from time to time.
+    - In the US, the National Park Service explains the process. A place must first be on the US Tentative List, which was last revised in 2017 and holds 19 sites or groups of properties. The owner prepares
+      the nomination with help from the NPS Office of International Affairs, which takes one to three years, and formal review takes about 18 more months. Experts from ICOMOS (for cultural sites) or IUCN
+      (for natural sites) evaluate it, and the World Heritage Committee, which meets once a year, decides.
+  - h: How many there are
+    p:
+    - When we checked on 18 December 2026, UNESCO's list showed 1,273 properties (991 cultural, 240 natural and 42 mixed) in 173 of the 196 States Parties (the countries that have joined the World Heritage
+      Convention). The page gives no date for these figures.
+    - On the same date, UNESCO's own page for the United Kingdom listed 35 properties, 29 cultural, 5 natural and 1 mixed (St Kilda). They include places beyond Great Britain, such as the Historic Town
+      of St George in Bermuda. The most recent year on the list is 2024, when The Flow Country was inscribed and the Moravian Church Settlements entry (first listed in 2015) was extended.
+    - For the US, the National Park Service, which nominates US sites on behalf of the Secretary of the Interior and administers most of them, said on its World Heritage page (last updated 23 January 2026)
+      that there are currently 26, from Yellowstone and Mesa Verde (both inscribed in 1978) to Hopewell Ceremonial Earthworks. One entry, the Moravian Church Settlements, appears on both the UK and the
+      US lists. It is a single transnational listing; in 2024 Bethlehem in Pennsylvania, Herrnhut in Germany and Gracehill in Northern Ireland joined the Moravian settlement of Christiansfeld in Denmark,
+      which was first listed in 2015.
+  - h: Four sites to start with, two UK and two US
+    table:
+      head:
+      - Site
+      - Why it matters (official page)
+      - Visiting and cost, as last listed
+      rows:
+      - - Stonehenge, Avebury and Associated Sites, England (1986)
+        - A "unique and dense concentration of outstanding prehistoric monuments"; Stonehenge is the most sophisticated prehistoric stone circle and Avebury the largest
+        - Stonehenge tickets are sold by English Heritage. Book online by midnight the day before for the discount; walk-up tickets cost full price. Free for English Heritage members.
+      - - Giant's Causeway and Causeway Coast, Northern Ireland (1986)
+        - Over 40,000 basalt columns formed some 60 million years ago; Northern Ireland's first World Heritage Site
+        - The National Trust lists the coastline as open dawn to dusk. Its Visitor Experience ticket (adult £15, about $19) covers reserved parking, hourly guided tours, audio guides and the exhibition.
+          Free for National Trust members.
+      - - Independence Hall, Philadelphia (1979)
+        - Inscribed for its importance in drafting the Declaration of Independence and the U.S. Constitution
+        - Free, with a $1 (about 80p) fee per timed ticket on Recreation.gov, up to 30 days ahead. National Geographic says anyone can enter from 9 to 9:50am without one.
+      - - Great Smoky Mountains National Park
+        - Over 17,000 species documented and nearly 100 native tree species, more than any other North American national park
+        - No entrance fee, but any car parked over 15 minutes needs a parking tag, $5 a day, $15 a week or $40 a year (about £4, £12 or £31). The America the Beautiful pass does not cover it.
+    after: The Smokies' fees page lists five days in 2027 when no parking tag is needed (February 15, June 14, August 25, October 27 and November 11). At Independence Hall everyone walks through a metal
+      detector, and the National Park Service asks you to arrive 30 minutes before your tour time for screening. National Geographic says weekday mornings before May, when school trips begin, are the least
+      crowded.
+  - h: Making it a tick-off list
+    list:
+    - Decide what counts as a visit. Some entries are whole landscapes or cities, such as The English Lake District, the City of Bath or the Frontiers of the Roman Empire, so you may want a rule such as
+      "one real outing inside the site".
+    - Read why each place was inscribed before you go, then look for those features on the day. It turns a pleasant trip into a small piece of detective work.
+    - Check memberships. Stonehenge tickets are free for English Heritage members and the Giant's Causeway Visitor Experience for National Trust members; in the US, Independence Hall is free bar the ticket
+      fee and the Smokies charge only for parking.
+    - Start near home. Search the UNESCO list by country, then keep going through our tick-off lists hub for more lists to work through.
+  faq:
+  - q: How many UNESCO World Heritage Sites are in the UK?
+    a: UNESCO's page for the United Kingdom listed 35 when we checked on 18 December 2026 (29 cultural, 5 natural and 1 mixed), including sites in UK overseas territories such as Bermuda.
+  - q: How many World Heritage Sites are in the US?
+    a: The National Park Service's World Heritage page, last updated 23 January 2026, says there are currently 26 World Heritage Sites in the United States, including Yellowstone, the Grand Canyon, Independence
+      Hall and the Statue of Liberty.
+  - q: How does a place become a World Heritage Site?
+    a: It must be of outstanding universal value and meet at least one of UNESCO's ten criteria. A country nominates it, ICOMOS or IUCN evaluates it, and the World Heritage Committee decides.
+  - q: Are UNESCO World Heritage Sites free to visit?
+    a: Some are and some are not. Independence Hall is free apart from a $1 ticket fee and Great Smoky Mountains has no entrance fee (only parking), while Stonehenge and the Giant's Causeway Visitor Experience
+      charge unless you are a member.
+  - q: How many World Heritage Sites are there in the world?
+    a: UNESCO's World Heritage List showed 1,273 properties when we checked on 18 December 2026, in 173 countries.
+  - q: What was the first World Heritage Site in the US?
+    a: Mesa Verde and Yellowstone were inscribed in 1978, the first year any sites were added to the list. The National Park Service says they were among the first set of 12 World Heritage Sites.
+  sources:
+  - label: UNESCO World Heritage Centre, The criteria for selection
+    url: https://whc.unesco.org/en/criteria/
+    checked: '2026-12-18'
+  - label: UNESCO World Heritage Centre, World Heritage List
+    url: https://whc.unesco.org/en/list/
+    checked: '2026-12-18'
+  - label: UNESCO World Heritage Centre, United Kingdom of Great Britain and Northern Ireland
+    url: https://whc.unesco.org/en/statesparties/gb
+    checked: '2026-12-18'
+  - label: UK National Commission for UNESCO, Stonehenge, Avebury and Associated Sites
+    url: https://unesco.org.uk/our-sites/world-heritage-sites/stonehenge-avebury-and-associated-sites
+    checked: '2026-12-18'
+  - label: National Park Service, World Heritage in the United States
+    url: https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm
+    checked: '2026-12-18'
+  - label: National Park Service, A Quick Guide to the World Heritage Program in the United States
+    url: https://www.nps.gov/subjects/internationalcooperation/a-quick-guide-to-the-world-heritage-program-in-the-united-states.htm
+    checked: '2026-12-18'
+  - label: National Park Service, World Heritage Sites in the US (first inscriptions, 1978)
+    url: https://www.nps.gov/articles/world-heritage-sites-in-the-us.htm
+    checked: '2026-12-18'
+  - label: English Heritage, Stonehenge prices and opening times
+    url: https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/
+    checked: '2026-12-18'
+  - label: National Trust, Giant's Causeway
+    url: https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway
+    checked: '2026-12-18'
+  - label: National Park Service, Independence Hall tickets
+    url: https://www.nps.gov/inde/planyourvisit/independencehalltickets.htm
+    checked: '2026-12-18'
+  - label: National Geographic, How to visit Independence Hall
+    url: https://www.nationalgeographic.com/travel/article/everything-to-know-about-independence-hall-world-heritage
+    checked: '2026-12-18'
+  - label: National Park Service, Why No Entrance Fee? (Great Smoky Mountains)
+    url: https://www.nps.gov/grsm/planyourvisit/whynoentrancefee.htm
+    checked: '2026-12-18'
+  - label: National Park Service, Great Smoky Mountains fees and parking tags
+    url: https://www.nps.gov/grsm/planyourvisit/fees.htm
+    checked: '2026-12-18'
+  - label: National Park Service, Great Smoky Mountains National Park World Heritage Site
+    url: https://www.nps.gov/articles/000/great-smoky-mountains-national-park-world-heritage-site.htm
+    checked: '2026-12-18'
+  - label: National Park Service, Interior Department celebrates selection of Pennsylvania's historic Moravian Bethlehem district to UNESCO World Heritage List
+    url: https://www.nps.gov/orgs/1207/interior-department-celebrates-selection-of-pennsylvania-s-historic-moravian-bethlehem-district-to-unesco-world-heritage-list.htm
+    checked: '2026-12-18'
+  - label: USC Dornsife, The Man Who's Been Everywhere
+    url: https://dornsife.usc.edu/news/?p=4175
+    checked: '2026-12-18'
+  related:
+  - visit-a-stone-circle-at-solstice
+  - walk-giants-causeway-clifftop
+  - walk-hadrians-wall-path
+  - climb-into-the-cliff-dwellings-of-mesa-verde
   kit:
   - name: World Heritage Sites book
     why: descriptions of every site on the list to plan your visit
@@ -212583,3 +213268,977 @@
   - learn-enamelling
   safety: 'Some classes heat the metal in a flame or a wood fire. Follow the tutor''s safety briefing and wear what the class asks for: Morley College sets rules on shoes and aprons, and Driftless asks
     for close-fitting work gloves.'
+- id: make-a-tintype
+  title: Make a tintype on a wet-plate collodion workshop
+  category: think
+  hub: courses-and-creative-holidays
+  kind: skill
+  effort: gentle
+  cost: high
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A tintype is a one-off photograph made the 19th-century way. You pour collodion onto a metal plate, expose it in an old-style camera while it is still wet and watch the image come up as you develop
+    it. Short workshops supply the cameras or materials and chemicals, and at some, such as West Dean, you keep everything you make.
+  start:
+  - 'Choose a workshop that says beginners are welcome: a weekend course at an art school, a day class at a college or a two-day class at a photography center.'
+  - Check what the fee covers (cameras, chemicals and plates are usually supplied) and whether you keep everything you make.
+  - Bring an apron and wear suitable clothes with covered, non-slip shoes, as West Dean asks; costumes or props for portraits are optional there.
+  links:
+  - label: 'Central Saint Martins (UAL): wet plate collodion photography short course (London)'
+    url: https://www.arts.ac.uk/subjects/photography/short-courses/experimental-photography/wet-plate-collodion-photography-short-course-csm
+    region: uk
+    checked: '2026-12-18'
+  - label: 'West Dean College: wet-plate collodion photography with Peter Renn (West Sussex)'
+    url: https://www.westdean.ac.uk/short-courses/slw40317-wet-plate-collodion-photography
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Penumbra Foundation: Intro to Wet Plate (New York)'
+    url: https://pf2016.squarespace.com/workshops/intro-to-wet-plate-with-sam-dole
+    region: us
+    checked: '2026-12-18'
+  - label: 'The Halide Project: Introduction to Tintypes (Philadelphia)'
+    url: https://www.thehalideproject.org/wet-plate-123
+    region: us
+    checked: '2026-12-18'
+  safety: Wet-plate chemicals are hazardous. At West Dean students wear a dust mask, eye protection and disposable gloves, tutor supervision is required at all times and some steps are done by the tutor
+    alone, so follow your tutor's rules and wear what you are given.
+  seo_title: 'Tintype workshops: learn wet-plate collodion photography'
+  description: What happens on a beginners' tintype workshop, what is supplied, what it costs in the UK and US, and how to handle the wet-plate chemicals safely.
+  detail:
+  - h: What a workshop is like
+    p:
+    - Despite the name, there is no tin. The George Eastman Museum explains that "tintype" came to mean any collodion image on a thin sheet of metal; its own workshop used aluminum, as do the courses below.
+      You pour collodion onto the plate, expose it, apply developer, then fix and varnish it, and the museum says the process makes a unique image in about the time it takes to make a cup of coffee.
+    - On Central Saint Martins' weekend course you prepare aluminum for tintypes and glass for ambrotypes, flow and develop the plates in the darkroom and make portraits and still lifes. The course covers
+      how to work with and store the chemicals safely. Penumbra Foundation's two-day class also covers chemical mixing and safety, fixing and varnishing.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Central Saint Martins, London
+        - One weekend; specialist materials supplied, own camera welcome
+        - From £400 (about $512)
+      - - West Dean College, West Sussex
+        - Two teaching days, optional residential; negatives, ambrotypes and tintypes on 19th-century equipment; listed as intermediate/advanced, some film photography knowledge desirable
+        - Price not shown on the course page; materials, lunches and arrival dinner included
+      - - Coleg Gwent, Crosskeys, Wales
+        - Four-hour masterclass; tintypes on anodized aluminum, no formal entry requirements
+        - £90 (about $115) in its 2024 listing
+      - - Penumbra Foundation, New York
+        - Two days, up to six students; tintypes and ambrotypes; cameras, chemicals and materials supplied
+        - From $592 (about £462), including a $50 materials fee
+    after: The Halide Project in Philadelphia ran a one-day Introduction to Tintypes with all equipment and materials supplied; its page did not show a price.
+  faq:
+  - q: Do I need photography experience for a tintype workshop?
+    a: Not usually. The Halide Project says large-format experience is helpful but not necessary, and Central Saint Martins says its course suits anyone interested. West Dean's course is listed as intermediate/advanced,
+      so read the level first.
+  - q: Do I keep the tintypes I make?
+    a: At West Dean you keep everything you make. Elsewhere, ask when you book.
+  - q: What is the difference between a tintype and an ambrotype?
+    a: Both are wet-collodion images. A tintype is made on a thin metal plate; an ambrotype is made on glass, which is what Central Saint Martins' course uses for them.
+  - q: Do I need my own camera?
+    a: Not usually. Penumbra Foundation supplies cameras, The Halide Project provides all the equipment, and Central Saint Martins supplies all materials while encouraging students to bring their own camera.
+      West Dean lets you bring your own large-format camera.
+  sources:
+  - label: George Eastman Museum, Why are they called tintypes? There isn't any tin!
+    url: https://www.eastman.org/blog/why-are-they-called-tintypes-there-isnt-any-tin
+    checked: '2026-12-18'
+  - label: Central Saint Martins (UAL), Wet plate collodion photography short course
+    url: https://www.arts.ac.uk/subjects/photography/short-courses/experimental-photography/wet-plate-collodion-photography-short-course-csm
+    checked: '2026-12-18'
+  - label: West Dean College, Wet-plate collodion photography with Peter Renn
+    url: https://www.westdean.ac.uk/short-courses/slw40317-wet-plate-collodion-photography
+    checked: '2026-12-18'
+  - label: Coleg Gwent, Wet Plate Collodion Photography Masterclass
+    url: https://www.coleggwent.ac.uk/course/CE3415
+    checked: '2026-12-18'
+  - label: Penumbra Foundation, Intro to Wet Plate with Sam Dole
+    url: https://pf2016.squarespace.com/workshops/intro-to-wet-plate-with-sam-dole
+    checked: '2026-12-18'
+  - label: The Halide Project, Introduction to Tintypes
+    url: https://www.thehalideproject.org/wet-plate-123
+    checked: '2026-12-18'
+  kit:
+  - name: Work apron
+    why: West Dean asks students to bring an apron
+    url: https://www.amazon.co.uk/s?k=waterproof+work+apron
+  - name: Book on wet plate collodion
+    why: background reading on the process and its history
+    url: https://www.amazon.co.uk/s?k=wet+plate+collodion+book
+  related:
+  - learn-film-photography
+  - try-cyanotype
+  - try-pinhole-photography
+  - take-a-photography-course
+- id: try-horse-vaulting
+  title: Try horse vaulting, gymnastics on a moving horse
+  category: move
+  kind: skill
+  effort: demanding
+  cost: low
+  time: weeks
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  why: Vaulting is gymnastics on horseback. Someone on the ground controls the horse on a long line while you kneel, stand and move on its back, first at a walk and then at canter. You do not need to be
+    able to ride, and you start on a stationary barrel before you get on the horse.
+  start:
+  - Find a club through British Equestrian Vaulting in the UK or Equestrian Vaulting USA in the US, and ask whether it runs adult sessions; British Equestrian says only some centers do.
+  - Book a taster. In the UK, BEV's free temporary membership covers one trial session.
+  - Wear close-fitting sports clothes and closed shoes; loose clothing can catch.
+  links:
+  - label: 'British Equestrian Vaulting: find a club (England, Scotland and Wales)'
+    url: https://britishvaulting.org/clubs
+    region: uk
+    checked: '2026-12-18'
+  - label: 'British Equestrian Vaulting: join as a vaulter, including a free trial membership'
+    url: https://www.britishvaulting.org/join-vaulter/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Equestrian Vaulting USA: membership and club finder'
+    url: https://equestrianvaulting.org/home-rev-1/
+    region: us
+    checked: '2026-12-18'
+  - label: 'Ivey Ranch: vaulting for ages 7 to adult (Oceanside, California)'
+    url: https://iveyranch.com/vaulting/
+    region: us
+    checked: '2026-12-18'
+  safety: You are working on a moving horse, so only vault at a registered, insured club under a coach. Ivey Ranch requires closed-toe shoes and recommends form-fitting clothes because loose clothing can
+    be a safety hazard, and Horse & Hound says novices and beginners are welcome to wear a hat if they feel happier.
+  seo_title: 'Horse vaulting for adults: how to start'
+  description: What equestrian vaulting is, what a first session involves, whether adults can join, what to wear and what it costs to try in the UK and the US.
+  detail:
+  - h: What a first session is like
+    p:
+    - British Equestrian describes vaulting as gymnastics on horseback, often to music, done alone, in pairs or in trios. The horse moves on a circle of about 49 feet (15 m) controlled by a lunger, and
+      the exercises come first at walk and then at canter. Vaulters with a background in dance, martial arts or gymnastics generally do well, but it is not needed.
+    - US Equestrian says lessons begin on stationary barrels shaped like horses, starting with simply sitting and moving around, and that no gymnastics or horse experience is needed. Horse & Hound quotes
+      a coach saying the aim at first is to gain confidence on and around a horse without having to control it, and another saying you need only be averagely fit to learn the basics.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - British Equestrian Vaulting (UK)
+        - Registered, insured clubs across England, Scotland and Wales; training courses, demos and have-a-go days
+        - Trial session covered by free temporary membership; adult (16 and over) membership £50 (about $64) a year, or £30 (about $38) associate for non-competing members and helpers
+      - - Ivey Ranch, Oceanside, California
+        - Saturday practices of about 90 minutes, ages 7 to adult; grooming and tacking up, warm-up, barrel work, then work on the horse from walk to trot
+        - $25 (about £20) a class, billed monthly
+      - - Equestrian Vaulting USA
+        - National body with a find-a-club page, medal tests and competitions
+        - Membership price not shown on its home page
+    after: British Equestrian says most groups start children from age 5, with adult sessions at some centers, so ask before you go.
+  faq:
+  - q: Do I need to ride to try vaulting?
+    a: No. British Equestrian says you don't need to be able to ride, because the horse is controlled from the ground by the lunger.
+  - q: Can adults do horse vaulting?
+    a: Yes, at some centers. Ivey Ranch in California takes ages 7 to adult, and British Equestrian Vaulting has an adult membership category for those 16 and over.
+  - q: Is horse vaulting dangerous?
+    a: You are working on a moving horse, but US Equestrian quotes a coach saying vaulting has statistically one of the safer track records among the FEI disciplines, and lessons start on a barrel before
+      the horse.
+  - q: What do you wear for vaulting?
+    a: Tight-fitting sports clothing and closed-toe shoes. Vaulters generally don't wear hats, but Horse & Hound says novices are welcome to.
+  sources:
+  - label: British Equestrian, Vaulting
+    url: https://britishequestrian.org.uk/getinvolved/equestrian-sports/vaulting
+    checked: '2026-12-18'
+  - label: British Equestrian Vaulting, Find a club
+    url: https://britishvaulting.org/clubs
+    checked: '2026-12-18'
+  - label: British Equestrian Vaulting, Join as a vaulter
+    url: https://www.britishvaulting.org/join-vaulter/
+    checked: '2026-12-18'
+  - label: Horse & Hound, How to start equestrian vaulting as a beginner (3 May 2019)
+    url: https://www.horseandhound.co.uk/features/try-vaulting-on-horseback-686199
+    checked: '2026-12-18'
+  - label: US Equestrian, Five Things to Know About Your First Vaulting Lesson
+    url: https://usef.org/media/equestrian-weekly/five-things-to-know-about-your-first-vaulting
+    checked: '2026-12-18'
+  - label: Equestrian Vaulting USA, home page
+    url: https://equestrianvaulting.org/home-rev-1/
+    checked: '2026-12-18'
+  - label: Ivey Ranch, Vaulting
+    url: https://iveyranch.com/vaulting/
+    checked: '2026-12-18'
+  inspire:
+  - kind: read
+    person: Pippa Roome, Horse & Hound's eventing editor
+    line: Tried vaulting at a Warwickshire yard in 2014, planning a routine with coach Julie Newell and helped by two teenagers from her elite squad.
+    title: Horse & Hound gives vaulting a go [VIDEO]
+    outlet: Horse & Hound
+    url: https://www.horseandhound.co.uk/features/hhgoesvaulting-468272
+    checked: '2026-12-18'
+  kit:
+  - name: Fitted sports leggings
+    why: close-fitting clothes that will not catch on the horse's roller
+    url: https://www.amazon.co.uk/s?k=fitted+sports+leggings
+  - name: Gymnastics shoes
+    why: light, closed shoes for barrel and horse work
+    url: https://www.amazon.co.uk/s?k=gymnastics+shoes+adult
+  related:
+  - horse-riding-lesson
+  - try-adult-gymnastics
+  - try-circus-skills
+  - try-aerial-silks
+- id: learn-to-ride-side-saddle
+  title: Learn to ride side saddle
+  category: move
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: outdoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Riding side saddle, with both legs on one side and a stick in place of your right leg, is an old art kept alive by enthusiasts and still shown and hunted today. You sit straight and square, and clamping
+    both legs around the pommels gives an emergency grip that the Side Saddle Association says makes it very difficult to fall off.
+  start:
+  - Find an instructor with an official Side Saddle Association qualification and full insurance in the UK, or use the International Side Saddle Organization's instructor pages in the US.
+  - Look for a have-a-go evening, a clinic or a riding center with trained horses and saddles, so you do not need your own.
+  - Start in ordinary riding clothes and a riding hat; a habit is needed only to compete or hunt.
+  links:
+  - label: 'Side Saddle Association: an introduction to side saddle riding (UK)'
+    url: https://sidesaddleassociation.co.uk/introsidesaddle.asp
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Side Saddle Association: frequently asked questions (UK)'
+    url: https://www.sidesaddleassociation.co.uk/faq.asp
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Knights of Middle England: side saddle lessons'
+    url: https://www.knightsofmiddleengland.com/tuition-and-courses/side-saddle
+    region: uk
+    checked: '2026-12-18'
+  - label: 'International Side Saddle Organization: find an instructor (US)'
+    url: https://www.sidesaddle.com/sidesaddleinstructors
+    region: us
+    checked: '2026-12-18'
+  - label: 'All Heart Equestrian Services: give-it-a-go and beginner sidesaddle lessons (Arizona)'
+    url: https://sites.google.com/view/allheartequestrianservices/ahes-sidesaddle
+    region: us
+    checked: '2026-12-18'
+  safety: Learn with a qualified, fully insured instructor, as the Side Saddle Association advises, and ride only in a saddle fitted to you and the horse; it says discomfort usually means the saddle does
+    not fit.
+  seo_title: 'How to learn to ride side saddle: lessons and clinics'
+  description: How side saddle riding works, how to find a qualified instructor and a horse and saddle to learn on, and what a taster costs in the UK and the US.
+  detail:
+  - h: What it feels like
+    p:
+    - The Side Saddle Association explains that your right leg goes round the upper pommel and hangs down, your left leg sits over the lower pommel (the leaping head) without touching it, and you carry
+      a stick on the right to replace the right leg aid. It feels strange at first, you sit higher and you use different muscles.
+    - Most horses can be ridden side saddle if they are reasonably well schooled and well mannered, the association says. Saddles are the hard part. The association says new ones are rare and can be costly,
+      most riders use saddles made before 1950, and second-hand saddles can be hired or bought. SmartPak stresses that a sidesaddle must fit both rider and horse, and that professional instruction matters
+      even for experienced riders.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Have a go with Sally Hall BHSI, Congresbury, near Bristol
+        - Two-hour evening on school horses with a talk on history, saddles and dress; 14 st (196 lb, 89 kg) rider weight limit
+        - 35 (currency not shown) in its 2025 listing
+      - - Fedw Equestrian Centre, Brecon (British Horse Society event)
+        - One-hour individual lesson on your own horse, side saddle fitted and provided
+        - £55 (about $70) in its 2022 listing
+      - - Knights of Middle England
+        - Lessons for all levels on your own horse or a school horse, with habit hire
+        - Price on request
+      - - All Heart Equestrian Services, Arizona
+        - Give-it-a-go and beginner lessons with an American Sidesaddle Association accredited instructor
+        - Fees on a separate page
+    after: The Side Saddle Association is split into 16 areas, each with an Area Chairman who has details of local classes, clinics and demonstrations.
+  faq:
+  - q: Is it hard to learn to ride side saddle?
+    a: It feels strange at first and uses different muscles. The Side Saddle Association says experienced riders on a well-schooled horse can learn quickly, while less experienced riders should expect to
+      take longer with the basics.
+  - q: Do I need my own side saddle?
+    a: No. The Side Saddle Association says some riding schools and specialist centers have trained horses and ponies for learners, and second-hand saddles can be hired.
+  - q: What do you wear to ride side saddle?
+    a: Normal riding clothes to start. A habit (jacket, apron and correct hat) is needed only to compete or hunt, and can be bought second-hand or hired.
+  - q: Is side saddle safe?
+    a: The Side Saddle Association says clamping both legs around the pommels gives an emergency grip that makes it very difficult to fall off, but learn with a qualified, insured instructor and a well-fitted
+      saddle.
+  sources:
+  - label: Side Saddle Association, An introduction to side saddle riding
+    url: https://sidesaddleassociation.co.uk/introsidesaddle.asp
+    checked: '2026-12-18'
+  - label: Side Saddle Association, FAQ
+    url: https://www.sidesaddleassociation.co.uk/faq.asp
+    checked: '2026-12-18'
+  - label: British Horse Society, Have a go at side saddle with Sally Hall BHSI
+    url: https://bhs.org.uk/events/local-events/have-a-go-at-side-saddle-with-sally-hall-bhsi-march
+    checked: '2026-12-18'
+  - label: British Horse Society, Have a go side saddle (Fedw Equestrian Centre)
+    url: https://www.bhs.org.uk/events/local-events/have-a-go-side-saddle/
+    checked: '2026-12-18'
+  - label: Knights of Middle England, Side saddle
+    url: https://www.knightsofmiddleengland.com/tuition-and-courses/side-saddle
+    checked: '2026-12-18'
+  - label: International Side Saddle Organization, About
+    url: https://www.sidesaddle.com/about
+    checked: '2026-12-18'
+  - label: International Side Saddle Organization, Side saddle instructors
+    url: https://www.sidesaddle.com/sidesaddleinstructors
+    checked: '2026-12-18'
+  - label: All Heart Equestrian Services, AHES Sidesaddle
+    url: https://sites.google.com/view/allheartequestrianservices/ahes-sidesaddle
+    checked: '2026-12-18'
+  - label: SmartPak, How to Succeed Riding Sidesaddle
+    url: https://www.smartpakequine.com/learn-products/seven-steps-to-sidesaddle-success
+    checked: '2026-12-18'
+  kit:
+  - name: Riding hat
+    why: needed for any riding lesson
+    url: https://www.amazon.co.uk/s?k=riding+hat
+  - name: Plain jodhpur boots
+    why: plain boots without buckles, as one have-a-go day asked for
+    url: https://www.amazon.co.uk/s?k=plain+jodhpur+boots
+  - name: Riding whip
+    why: side saddle riders carry a stick on the right side
+    url: https://www.amazon.co.uk/s?k=riding+whip
+  related:
+  - horse-riding-lesson
+  - learn-dressage
+  - take-carriage-driving-lessons
+  - watch-a-three-day-event
+- id: learn-to-sight-sing
+  title: Learn to sight-sing with sol-fa
+  category: think
+  kind: skill
+  effort: moderate
+  cost: low
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Sight-singing means looking at a line of music you have never seen and singing it in tune. Classes train your ear with sol-fa syllables (do, re, mi), intervals and rhythm, which is the skill that
+    makes choir rehearsals and auditions far less daunting.
+  start:
+  - Check you can already read basic notation; if not, start with a reading-music course first.
+  - Take a short taster, such as City Lit's four-week sol-fa introduction in London, or a term-long sight-singing class at a US community music school.
+  - Bring manuscript paper and a pencil, as City Lit asks, and if you join a graded series, carry on to the next level when the term ends.
+  links:
+  - label: 'City Lit: Aural training (solfa), an introduction (London)'
+    url: https://www.citylit.ac.uk/courses/aural-training-solfa-an-introduction
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Kaufman Music Center: adult sight-singing classes (New York)'
+    url: https://www.kaufmanmusiccenter.org/lms/program/sight-singing
+    region: us
+    checked: '2026-12-18'
+  - label: 'Ohio State Community Music School: Sight Singing (Columbus)'
+    url: https://music.osu.edu/cms/classes/sight-singing-aaas-cec
+    region: us
+    checked: '2026-12-18'
+  seo_title: 'Sight-singing classes for adults: how to learn'
+  description: What sight-singing and sol-fa classes teach, what you need to know before you start, and what beginners' courses cost in London, New York and Ohio.
+  detail:
+  - h: What you learn
+    p:
+    - City Lit's introduction is based on the Kodály method and teaches pitch patterns through relative sol-fa (moveable doh) and rhythm syllables for reading and transcription, aiming at greater confidence
+      in recognizing pitch and rhythm relationships by ear. It asks that you can pitch notes with your voice and know theory to about ABRSM Grade 3, but no sol-fa experience is needed.
+    - Kaufman Music Center's ten-week classes are for adults who want to sing in a choir, do solo work or build musicianship; the beginner class covers basic reading, ear-training, eye-training, dictation
+      and theory, and the intermediate levels add interval work and chromaticism. Ohio State's class covers reading and singing rhythms, identifying and singing intervals, singing melodies in scales and
+      modes, and recognizing chord progressions by ear.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Aural training (solfa), an introduction; four weekly 90-minute sessions, leading on to level 1A
+        - £79 (about $101)
+      - - Kaufman Music Center, New York
+        - Ten-week adult classes from beginner to lab choir, with a placement session
+        - Not shown on the program page
+      - - Ohio State Community Music School, Columbus
+        - Sixteen weekly 50-minute classes for grades 7 to 12 and adults
+        - $320 (about £250) plus a $30 administrative fee
+  faq:
+  - q: Do I need to read music before learning to sight-sing?
+    a: Usually some. City Lit asks for theory to about Grade 3, while Kaufman's beginner class covers basic reading.
+  - q: What is sol-fa?
+    a: A system of syllables (do, re, mi and so on) for the notes of a scale. City Lit teaches relative sol-fa, based on the Kodály method.
+  - q: How long does it take to learn to sight-sing?
+    a: Courses are graded. City Lit's introduction leads on to its level 1A course, and Kaufman runs beginner, two intermediate and three lab-choir levels.
+  - q: Will sight-singing help in a choir?
+    a: Kaufman's classes are aimed partly at adults who want to sing in a choir.
+  sources:
+  - label: City Lit, Aural training (solfa) - an introduction
+    url: https://www.citylit.ac.uk/courses/aural-training-solfa-an-introduction
+    checked: '2026-12-18'
+  - label: Kaufman Music Center, Sight-Singing with Liz Fleischer
+    url: https://www.kaufmanmusiccenter.org/lms/program/sight-singing
+    checked: '2026-12-18'
+  - label: Ohio State University School of Music, CMS Sight Singing at AAAS CEC
+    url: https://music.osu.edu/cms/classes/sight-singing-aaas-cec
+    checked: '2026-12-18'
+  kit:
+  - name: Manuscript paper
+    why: City Lit asks students to bring it, with a pencil
+    url: https://www.amazon.co.uk/s?k=manuscript+paper+pad
+  - name: Sight-singing book
+    why: graded melodies to practise between classes
+    url: https://www.amazon.co.uk/s?k=sight+singing+book
+  - name: Tuning fork
+    why: gives you a starting pitch
+    url: https://www.amazon.co.uk/s?k=tuning+fork+a440
+  related:
+  - learn-to-read-music
+  - take-singing-lessons
+  - join-a-choral-society
+  - learn-music-theory
+- id: volunteer-with-a-hospital-chaplaincy
+  title: Volunteer with a hospital chaplaincy team
+  category: connect
+  kind: project
+  effort: gentle
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Chaplaincy volunteers visit patients on the wards and listen, offering spiritual and emotional support to people of any faith or none, alongside the hospital's chaplains. In England, NHS guidance
+    treats chaplaincy as covering all religions and beliefs, including non-religious beliefs, and Humanists UK trains non-religious pastoral carers for hospital teams.
+  start:
+  - Contact the chaplaincy or spiritual care team at your nearest hospital and ask whether it takes volunteers; many NHS trusts and US hospitals publish a role description.
+  - Check what the role asks of you, such as standing in your own faith or belief community, at least half a day a week, a background check and health screening.
+  - Expect an induction and mandatory training before you visit on your own, then regular supervision or reflective practice with a chaplain.
+  links:
+  - label: 'South Tees Hospitals NHS Foundation Trust: chaplaincy volunteer role description'
+    url: https://www.southtees.nhs.uk/patients-visitors/volunteer/chaplaincy/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Somerset NHS Foundation Trust: volunteering for the chaplaincy team'
+    url: https://www.somersetft.nhs.uk/chaplaincy-and-spiritual/chaplaincy-and-spiritual-care/community-chaplaincy-and-spiritual-care/volunteering-for-the-chaplaincy-team/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Humanists UK: train as a non-religious pastoral support practitioner'
+    url: https://opportunities.humanists.uk/jobs/5025737-train-as-a-non-religious-pastoral-support-practitioner
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Houston Methodist: spiritual care volunteer and training program (Texas)'
+    url: https://houstonmethodist.org/for-patients/patient-resources/spiritual-care/lay-ministry-and-education
+    region: us
+    checked: '2026-12-18'
+  - label: 'OHSU: spiritual care volunteer position description (Oregon, PDF)'
+    url: https://www.ohsu.edu/sites/default/files/2024-05/Spiritual%20Care%20Volunteer%20Position%20Description%20-%202024.pdf
+    region: us
+    checked: '2026-12-18'
+  seo_title: 'Hospital chaplaincy volunteer: what the role involves'
+  description: What hospital chaplaincy and spiritual care volunteers do, the training and checks involved, who can apply, and how to find a role in the UK or US.
+  detail:
+  - h: What the role is like
+    p:
+    - Chaplaincy volunteers work under the hospital's chaplains. At James Cook University Hospital in Middlesbrough they visit individual patients and wards, comfort patients and families and talk with
+      staff, to "listen and offer spiritual and emotional support to all people." In Somerset, volunteers visit or phone patients on referral and report to the chaplain for their ward.
+    - It is support, not preaching. OHSU in Oregon says its volunteers must not proselytize or hand out religious literature the chaplains have not approved, and that they refer deeper needs to a chaplain.
+      NHS England's guidance says volunteers should complement paid chaplains, not replace them, and that it is good practice to recruit volunteers of all religions and beliefs.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - What it involves
+      - Commitment or cost (as last listed)
+      rows:
+      - - Somerset NHS Foundation Trust
+        - Induction, confidentiality training, possible shadowing, reflective practice four times a year
+        - At least half a day a week for six months
+      - - Humanists UK (Non-Religious Pastoral Support Network)
+        - Training course with role plays; accredited non-religious pastoral carers placed in hospitals, prisons and other settings
+        - £175 (about $224) for members, £275 (about $352) for non-members, plus £25 (about $32) a year; at least half a day a week
+      - - Houston Methodist, Texas
+        - Five-module hybrid training offered in spring, summer and fall; background check and health screening
+        - Cost and hours not stated
+      - - OHSU, Oregon
+        - Compliance, role and protective-equipment training; weekday shifts between 10am and 5pm
+        - At least 40 hours of service in total
+    after: NHS England's guidance says volunteers are often taken on for a trial, reviewed after three months, and supervised by a chaplain.
+  faq:
+  - q: Do I have to be religious to be a hospital chaplaincy volunteer?
+    a: Not always. Somerset asks volunteers to support people of all faiths and beliefs, and Humanists UK trains people with a non-religious worldview for chaplaincy teams. Some trusts, such as South Tees,
+      ask volunteers to be in good standing within their own faith or belief tradition.
+  - q: How much time does chaplaincy volunteering take?
+    a: Somerset asks for at least half a day a week for six months, and Humanists UK asks for at least half a day a week. OHSU asks for at least 40 hours in total.
+  - q: What training do chaplaincy volunteers get?
+    a: NHS England's guidance says volunteers must have an induction and mandatory training covering equality, safeguarding and information governance, plus at least one training event a year on safe chaplaincy
+      practice.
+  sources:
+  - label: NHS England, NHS Chaplaincy guidelines for NHS managers on pastoral, spiritual and religious care
+    url: https://www.england.nhs.uk/long-read/nhs-chaplaincy-guidelines-for-nhs-managers-on-pastoral-spiritual-and-religious-care
+    checked: '2026-12-18'
+  - label: South Tees Hospitals NHS Foundation Trust, Chaplaincy volunteer role description
+    url: https://www.southtees.nhs.uk/patients-visitors/volunteer/chaplaincy/
+    checked: '2026-12-18'
+  - label: Somerset NHS Foundation Trust, Volunteering for the chaplaincy team
+    url: https://www.somersetft.nhs.uk/chaplaincy-and-spiritual/chaplaincy-and-spiritual-care/community-chaplaincy-and-spiritual-care/volunteering-for-the-chaplaincy-team/
+    checked: '2026-12-18'
+  - label: Humanists UK, Train as a Non-Religious Pastoral Support Practitioner
+    url: https://opportunities.humanists.uk/jobs/5025737-train-as-a-non-religious-pastoral-support-practitioner
+    checked: '2026-12-18'
+  - label: Houston Methodist, Spiritual Care Volunteer and Training Program
+    url: https://houstonmethodist.org/for-patients/patient-resources/spiritual-care/lay-ministry-and-education
+    checked: '2026-12-18'
+  - label: OHSU, Spiritual Care Volunteer position description (2024)
+    url: https://www.ohsu.edu/sites/default/files/2024-05/Spiritual%20Care%20Volunteer%20Position%20Description%20-%202024.pdf
+    checked: '2026-12-18'
+  inspire:
+  - kind: read
+    person: Charlie Barnes
+    line: Took a weekend non-religious pastoral support course as he neared retirement, joined the chaplaincy team at Manchester Royal Infirmary and was named his hospital trust's Volunteer of the Year
+      in 2020.
+    title: 'Charlie Barnes, pastoral carer and Manchester hospitals'' Volunteer of the Year: an interview'
+    outlet: Humanists UK
+    url: https://humanists.uk/2020/09/30/charlie-barnes-pastoral-carer-and-manchester-hospitals-volunteer-of-the-year-an-interview/
+    checked: '2026-12-18'
+  kit:
+  - name: Comfortable closed-toe shoes
+    why: OHSU requires closed-toe shoes and says volunteers must be able to stand or be on the move for an extended period
+    url: https://www.amazon.co.uk/s?k=comfortable+closed+toe+work+shoes
+  - name: Book on pastoral care
+    why: background reading on listening and spiritual care before you start
+    url: https://www.amazon.co.uk/s?k=pastoral+care+book
+  related:
+  - volunteer-at-a-hospital
+  - volunteer-at-a-hospice
+  - become-a-bereavement-volunteer
+  - volunteer-with-samaritans
+- id: sit-with-patients-at-the-end-of-life
+  title: Sit with hospital patients at the end of life
+  category: connect
+  kind: project
+  effort: moderate
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Some hospital patients near the end of life have no family who can be there. End-of-life companion volunteers sit with them so that no one dies alone, often just keeping quiet company or making a
+    cup of tea. In the US, hospitals such as University of Utah Health run branches of the national No One Dies Alone (NODA) program; in the UK, NHS trusts and Marie Curie train companion volunteers.
+  start:
+  - Ask your local hospital's volunteer office whether it runs an end-of-life companion service (it may be called No One Dies Alone, Butterfly volunteers or companions), or look at Marie Curie's Companion
+    roles.
+  - Be ready for an application, a background check and the hospital's own training before your first shift.
+  - Think honestly about whether you are comfortable around dying and bereavement; role descriptions ask for compassion and patience, and a Marie Curie listing asked volunteers to be comfortable with death,
+    dying and bereavement.
+  links:
+  - label: 'Marie Curie: in-person volunteering, including Companion roles'
+    url: https://www.mariecurie.org.uk/get-involved/volunteer/in-person-volunteering
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Northampton General Hospital: end-of-life volunteers'
+    url: https://northamptongeneral.nhs.uk/Volunteering/Volunteering-placements/End-of-life-volunteers.aspx
+    region: uk
+    checked: '2026-12-18'
+  - label: 'University of Utah Health: volunteer to make sure No One Dies Alone'
+    url: https://healthcare.utah.edu/volunteer/no-one-dies-alone
+    region: us
+    checked: '2026-12-18'
+  - label: 'Strong Memorial Hospital, Rochester: No One Dies Alone volunteers (New York)'
+    url: https://www.urmc.rochester.edu/strong-memorial/friends-of-strong/volunteering/no-one-dies-alone
+    region: us
+    checked: '2026-12-18'
+  seo_title: 'No One Dies Alone volunteering: what companions do'
+  description: What end-of-life companion volunteers do in hospitals, how No One Dies Alone shifts and training work, and how to find a role in the UK or US.
+  detail:
+  - h: What it's really like
+    p:
+    - The work is mostly presence. Strong Memorial Hospital in New York says its volunteers "offer quiet presence, compassion, and connection to remind patients that they matter." A 2026 Marie Curie listing
+      for Antrim Area Hospital described sharing a cup of tea and a chat, giving families a break and sitting with patients when family could not be there, including outside visiting hours.
+    - It is on call rather than a fixed rota at some US hospitals. At University of Utah Health, volunteers sign up for a three-hour shift when a vigil starts and a slot is free. The same listing asked
+      Marie Curie volunteers to be comfortable talking about death and bereavement, and Northampton General's training covers health and safety, infection prevention and safeguarding.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Commitment (as last listed)
+      rows:
+      - - University of Utah Health, NODA
+        - On-call vigil shifts of up to three hours; three-hour training; quarterly debriefs
+        - One vigil a month for a year
+      - - Strong Memorial Hospital, Rochester, NODA
+        - Training from the palliative care department; background check; annual in-service training
+        - Not stated
+      - - Marie Curie Companion, Antrim Area Hospital (2026 listing)
+        - Visits to patients in hospital; training and ongoing support; expenses covered
+        - Up to 3 hours a week, flexible
+      - - Northampton General Hospital
+        - Companionship for patients receiving end-of-life care; training package
+        - Ask the volunteer team
+    after: Marie Curie's in-person Companion roles are also offered in people's own homes, for up to three hours a week.
+  faq:
+  - q: What does a No One Dies Alone volunteer do?
+    a: Sits with a patient near the end of life who would otherwise have no one there. At University of Utah Health this is a shift of up to three hours during a vigil.
+  - q: Do I need medical training to be an end-of-life companion?
+    a: None of the roles listed here asks for it. Hospitals train you themselves; Utah requires a three-hour training session and Strong Memorial's volunteers are trained by its palliative care department.
+  - q: How often would I volunteer?
+    a: It varies. Utah asks for one vigil a month for a year, and a Marie Curie hospital role asked for up to three hours a week.
+  sources:
+  - label: University of Utah Health, Volunteer to Make Sure No One Dies Alone
+    url: https://healthcare.utah.edu/volunteer/no-one-dies-alone
+    checked: '2026-12-18'
+  - label: University of Rochester Medical Center, No One Dies Alone
+    url: https://www.urmc.rochester.edu/strong-memorial/friends-of-strong/volunteering/no-one-dies-alone
+    checked: '2026-12-18'
+  - label: Marie Curie, Volunteer in your local area (in-person volunteering)
+    url: https://www.mariecurie.org.uk/get-involved/volunteer/in-person-volunteering
+    checked: '2026-12-18'
+  - label: CharityJob, Marie Curie Companion Volunteer, Antrim Area Hospital (closed listing, 2026)
+    url: https://www.charityjob.co.uk/volunteer-jobs/marie-curie-/companion-volunteer-antrim-area-hospital/1069489
+    checked: '2026-12-18'
+  - label: Northampton General Hospital NHS Trust, End of life volunteers
+    url: https://northamptongeneral.nhs.uk/Volunteering/Volunteering-placements/End-of-life-volunteers.aspx
+    checked: '2026-12-18'
+  - label: Mersey and West Lancashire Teaching Hospitals NHS Trust, Butterfly Volunteers
+    url: https://sthk.merseywestlancs.nhs.uk/butterfly-volunteers
+    checked: '2026-12-18'
+  kit:
+  - name: Book on end-of-life care
+    why: background reading on what to expect at the bedside
+    url: https://www.amazon.co.uk/s?k=book+being+with+the+dying
+  related:
+  - volunteer-at-a-hospice
+  - become-a-bereavement-volunteer
+  - go-to-a-death-cafe
+  - volunteer-with-a-hospital-chaplaincy
+- id: take-a-permaculture-design-course
+  title: Take a permaculture design course
+  category: think
+  hub: courses-and-creative-holidays
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  why: Permaculture is a way of designing gardens, homes and communities around the patterns of nature, and the 72-hour Permaculture Design Course (PDC) is the course at its heart. It includes a significant
+    design exercise, and in the UK the certificate is the step before the Permaculture Association's Diploma.
+  start:
+  - Try a one-day introduction first if you are unsure; Brighton Permaculture Trust runs one with no prior knowledge needed.
+  - Choose a format that suits you, residential, weekends over several months, or online.
+  - Think about a site for your design project, such as your own garden or an allotment; Oregon State, for example, asks for access to an actual site of your choice.
+  links:
+  - label: 'Permaculture Association: what is a Permaculture Design Course?'
+    url: https://www.permaculture.org.uk/what-course/pdc
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Brighton Permaculture Trust: permaculture design course (Lewes, Sussex)'
+    url: https://brightonpermaculture.org.uk/permaculture-design-course
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Brighton Permaculture Trust: Discover Permaculture one-day introduction'
+    url: https://brightonpermaculture.org.uk/course/discover-permaculture/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Oregon State University: Permaculture Design Certificate online'
+    url: https://workspace.oregonstate.edu/certificate/permaculture-design-certificate-online?hsLang=en
+    region: us
+    checked: '2026-12-18'
+  - label: 'Permaculture Institute of North America: the PDC and finding a course'
+    url: https://pina.in/pdc/
+    region: us
+    checked: '2026-12-18'
+  seo_title: 'Permaculture design course (PDC): formats and costs'
+  description: What a 72-hour Permaculture Design Certificate course covers, the residential, weekend and online formats, and what courses cost in the UK and US.
+  detail:
+  - h: What the course covers
+    p:
+    - The Permaculture Association calls the PDC "the heart of permaculture education." Courses have at least 72 hours of contact time with a teacher and cover ethics, principles, design processes and themes
+      such as water, energy and buildings, with a significant design exercise. Many add extras such as fermentation, seed saving or natural building.
+    - Formats vary a lot. Residential courses usually run 10 to 14 days; others spread the hours over six months to a year. Brighton Permaculture Trust's course runs over 13 weekend days with home study,
+      including at least 12 hours on a design project. Oregon State University's online course takes 10 weeks at about 10 to 15 hours a week.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Brighton Permaculture Trust, Brighton
+        - Discover Permaculture, one-day introduction, no prior knowledge needed
+        - £170 (about $218); supported rate £95 (about $122)
+      - - Brighton Permaculture Trust, Lewes
+        - Full PDC over 13 weekend days, two online tutorials and home study
+        - £905 (about $1,158); supported rate £560 (about $717)
+      - - Oregon State University
+        - Online, self-paced within set deadlines, 10 weeks; non-credit; certificate issued by the Permaculture Institute of North America
+        - $925 (about £723) plus a $70 registration fee
+    after: The Permaculture Association says most teachers include its membership in the PDC fee. Oregon State says its course is certified by the Permaculture Institute of North America (PINA), whose PDC
+      page links to a course finder.
+  faq:
+  - q: How long is a permaculture design course?
+    a: The Permaculture Association says at least 72 hours of contact time with a teacher. That can be a 10 to 14 day residential course, or spread over six months to a year in weekends or online.
+  - q: Do I need gardening experience for a PDC?
+    a: Not at Oregon State, which lists no prerequisites, or at Brighton, which is open to anyone 16 or over. Brighton's PDC builds on its one-day introduction, so ask whether you should take that first.
+  - q: Can I take a permaculture design course online?
+    a: Yes. The Permaculture Association lists online among the formats, and Oregon State runs a fully online PDC; it asks for access to a site to design, though you do not have to be able to build it.
+  sources:
+  - label: Permaculture Association, What's a Permaculture Design Course (PDC)?
+    url: https://www.permaculture.org.uk/what-course/pdc
+    checked: '2026-12-18'
+  - label: Brighton Permaculture Trust, Permaculture design course
+    url: https://brightonpermaculture.org.uk/permaculture-design-course
+    checked: '2026-12-18'
+  - label: Brighton Permaculture Trust, Discover permaculture
+    url: https://brightonpermaculture.org.uk/course/discover-permaculture/
+    checked: '2026-12-18'
+  - label: Oregon State University, Permaculture Design Certificate online
+    url: https://workspace.oregonstate.edu/certificate/permaculture-design-certificate-online?hsLang=en
+    checked: '2026-12-18'
+  - label: Permaculture Institute of North America, Permaculture Design Course
+    url: https://pina.in/pdc/
+    checked: '2026-12-18'
+  kit:
+  - name: Permaculture design book
+    why: background reading alongside the course
+    url: https://www.amazon.co.uk/s?k=permaculture+design+book
+  - name: A3 graph paper pad
+    why: for drawing up the site plan for your design project
+    url: https://www.amazon.co.uk/s?k=a3+graph+paper+pad
+  related:
+  - take-on-an-allotment
+  - start-composting
+  - save-your-own-seed
+  - take-rhs-level-2
+- id: learn-how-annuities-work
+  title: Learn how annuities work before you buy one
+  category: money
+  kind: skill
+  effort: gentle
+  cost: free
+  time: weeks
+  setting: indoors
+  company: solo
+  regions:
+  - uk
+  - us
+  why: An annuity turns some of your savings into a guaranteed income, and in the UK it cannot be cancelled once the cooling-off period ends, so the choices you make on the form matter. Free official guides
+    from MoneyHelper in the UK and the SEC's Investor.gov in the US explain the options, the costs and the risks.
+  start:
+  - Read the MoneyHelper or Investor.gov guide and note which types of annuity apply where you live.
+  - Note questions to take to Pension Wise or a regulated financial adviser (in the US, a financial professional and tax adviser, as Investor.gov suggests), such as whether you want income for a partner
+    after you die or income that rises each year, since each option changes the income you get.
+  - MoneyHelper says to compare offers, including your existing provider's; its free tool shows quotes from all annuity providers on the market.
+  links:
+  - label: 'MoneyHelper: buy an annuity for a guaranteed pension income'
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/guaranteed-retirement-income-annuities-explained
+    region: uk
+    checked: '2026-12-18'
+  - label: 'MoneyHelper: compare annuities'
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/compare-annuities
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Investor.gov (SEC): annuities'
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities
+    region: us
+    checked: '2026-12-18'
+  - label: 'Texas Department of Insurance: annuities consumer guide'
+    url: https://tdi.texas.gov/pubs/consumer/cb078.html
+    region: us
+    checked: '2026-12-18'
+  seo_title: 'How annuities work: types, costs and checks'
+  description: How annuities work in the UK and US, the main types and options, fees and surrender charges, cooling-off periods, and where to get free impartial help.
+  detail:
+  - h: The choices that change your income
+    p:
+    - In the UK, MoneyHelper explains that an annuity converts some or all of a defined contribution pension into guaranteed taxable income, for life or for a fixed term. You choose between single and joint
+      life, level or rising income, and options such as a guarantee period or value protection, and MoneyHelper says these protections usually lower your starting income. MoneyHelper says an enhanced annuity
+      may pay more if, for example, you have a medical condition, smoke or have done certain manual jobs.
+    - In the US, Investor.gov describes immediate annuities, which usually start paying within a year, and deferred ones, which grow first. Deferred types range from fixed, through fixed indexed and registered
+      index-linked (RILA), to variable, in rising order of risk, and you can lose money in a RILA or a variable annuity. Investor.gov says fees, and surrender charges for early withdrawals, reduce the value
+      of and return on your investment.
+  - h: Where to get help
+    table:
+      head:
+      - Where
+      - What it offers
+      - Cost (as last listed)
+      rows:
+      - - MoneyHelper annuity comparison (UK)
+        - Quotes from all annuity providers on the market; MoneyHelper says it takes no commission
+        - Free
+      - - Pension Wise (UK)
+        - Free, impartial guidance on your pension options, for people 50 or over (and some younger people)
+        - Free
+      - - Regulated financial adviser or annuity broker (UK)
+        - Personal recommendation for your circumstances
+        - Adviser's fee
+      - - Investor.gov (US)
+        - Plain-English guide to annuity types, fees and risks
+        - Free
+      - - Your state insurance department (US)
+        - Texas, for example, says agents must hold a state license, publishes a company complaint index and runs a help line
+        - Free
+    after: MoneyHelper warns never to buy an annuity because of a cold call, visit, email or text, and not to sign if you feel pressured or unsure.
+  faq:
+  - q: Can I cancel an annuity?
+    a: Only briefly. MoneyHelper says most UK annuities have a 30-day cooling-off period, after which they cannot be cancelled. In the US, Investor.gov says state law usually gives 10 to 30 days; Texas
+      sets 20 days, or 30 for a replacement annuity.
+  - q: Should I buy an annuity from my own pension provider?
+    a: That is a question for Pension Wise or a regulated financial adviser. As general information, MoneyHelper says to compare offers, including your existing provider's, and to check whether your current
+      provider offers guaranteed annuity rates, which might pay more than you could buy elsewhere.
+  - q: Is annuity income taxed?
+    a: In the UK it counts toward Income Tax, and MoneyHelper says the provider usually takes tax off using your tax code before you are paid. In the US, Investor.gov says growth is tax-deferred but withdrawals
+      may be taxed, and you may have to pay tax penalties before 59½. Ask a tax adviser how this applies to you.
+  - q: What is an enhanced annuity?
+    a: MoneyHelper says it is an annuity that may pay more if, for example, you have a medical condition, smoke or have done certain manual jobs; you will be asked medical questions, and the provider may
+      ask your doctor for information or ask for a medical exam.
+  sources:
+  - label: MoneyHelper, Buy an annuity for a guaranteed pension income
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/guaranteed-retirement-income-annuities-explained
+    checked: '2026-12-18'
+  - label: MoneyHelper, Compare annuities
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/compare-annuities
+    checked: '2026-12-18'
+  - label: Investor.gov, Annuities
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities
+    checked: '2026-12-18'
+  - label: Texas Department of Insurance, Annuities guide
+    url: https://tdi.texas.gov/pubs/consumer/cb078.html
+    checked: '2026-12-18'
+  kit:
+  - name: Document wallet or organizer
+    why: keeps pension statements and annuity quotes together while you compare
+    url: https://www.amazon.co.uk/s?k=document+organiser+wallet
+  related:
+  - book-a-pension-wise-appointment
+  - learn-how-investing-works
+  - make-a-retirement-budget
+  - find-your-lost-pensions
+- id: write-an-advance-decision-or-living-will
+  title: Write down your wishes for medical treatment (a living will)
+  category: money
+  kind: project
+  effort: gentle
+  cost: free
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: A living will lets you say now which treatments you would refuse (and, in the US, what care you want) if you could not speak for yourself later, so your family and doctors are not left guessing.
+    Free forms come from Compassion in Dying (England, Wales and Northern Ireland) and from CaringInfo for every US state.
+  start:
+  - Read the NHS page on advance decisions (UK) or the National Cancer Institute's page on advance directives (US) to see what each document can and cannot do.
+  - Talk it through with the people close to you and, if you can, your doctor; The Conversation Project has free guides to starting the conversation.
+  - Fill in a form that fits where you live and sign it as the form instructs. In the UK a refusal of life-sustaining treatment must be signed by you and a witness; US states vary in their rules on witnesses
+    and notarization. Then let your family and doctor know about it and where to find it.
+  links:
+  - label: 'NHS: advance decision (living will)'
+    url: https://www.nhs.uk/conditions/end-of-life-care/advance-decision-to-refuse-treatment/
+    region: uk
+    checked: '2026-12-18'
+  - label: 'Compassion in Dying: free advance decision (living will) form'
+    url: https://compassionindying.org.uk/library/advance-decision-form
+    region: uk
+    checked: '2026-12-18'
+  - label: 'CaringInfo: free advance directive forms by state'
+    url: https://caringinfo.org/planning/advance-directives/by-state/
+    region: us
+    checked: '2026-12-18'
+  - label: 'The Conversation Project: advance care planning resources'
+    url: https://theconversationproject.org/nhdd/advance-care-planning/
+    region: us
+    checked: '2026-12-18'
+  seo_title: How to write a living will (advance decision) for free
+  description: What a living will or advance decision does in the UK and US, how it differs from an advance statement or health care proxy, and free forms to use.
+  detail:
+  - h: Which document does what
+    p:
+    - The NHS describes an advance decision (also called a living will) as a decision you make now to refuse a specific type of treatment in the future, if you cannot make or communicate the choice yourself.
+      It says that if it is binding (it complies with the Mental Capacity Act, is valid and applies to the situation), it takes precedence over decisions others make in your best interest. To refuse life-sustaining
+      treatment, such as ventilation, CPR or antibiotics, it must be written down, signed by you and a witness, and say it applies even if your life is at risk. Age UK adds that it cannot be used to request
+      certain treatment or to ask for your life to be ended. Compassion in Dying says living wills are legally binding in England, Wales and Northern Ireland.
+    - An advance statement is different. Age UK says it records wishes for your care, such as diet, music or who visits, and is not legally binding but should be considered. In the US, the National Cancer
+      Institute describes two documents, a living will and a durable power of attorney for health care (a health care proxy), and warns that each state has its own rules.
+  - h: Ways to do it compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Compassion in Dying (England, Wales, Northern Ireland)
+        - Online living will form you print and sign, or a paper template; helpline 0800 999 2434
+        - Free
+      - - CaringInfo (US)
+        - State-specific fillable PDF forms with instructions for all 50 states, DC and Puerto Rico
+        - Free
+      - - Five Wishes (US)
+        - Paper document in several languages; the National Cancer Institute says the digital version is legal in all 50 states and DC
+        - Nominal fee
+      - - The Conversation Project (US)
+        - Free guides to talking about wishes and choosing a health care proxy
+        - Free
+    after: Compassion in Dying says living wills are not legally binding in Scotland but should be taken into account by doctors.
+  faq:
+  - q: Is a living will legally binding in the UK?
+    a: Compassion in Dying says a valid and applicable living will is legally binding in England, Wales and Northern Ireland, and that in Scotland it is not legally binding but should be taken into account
+      by doctors. The NHS says an advance decision is binding only if it complies with the Mental Capacity Act, is valid and applies to the situation. For your own case, ask a solicitor or Compassion in
+      Dying's helpline.
+  - q: Do I need a lawyer to make a living will?
+    a: Compassion in Dying and CaringInfo both provide free forms. CaringInfo suggests asking your state attorney general's office or an attorney if you have legal questions.
+  - q: Does a living will need to be witnessed?
+    a: The NHS and Age UK say a refusal of life-sustaining treatment must be in writing and signed by you and a witness; Age UK says other advance decisions do not need a witness. The National Cancer Institute
+      says most US states require a witness, and CaringInfo says states vary in their requirements for witnesses and notarization.
+  - q: Can I change my living will?
+    a: Yes. The National Cancer Institute says you can change your mind at any time and that old advance directives should be destroyed when new ones are signed. The NHS says an advance decision is only
+      valid if you have not since said or done anything that contradicts it.
+  sources:
+  - label: NHS, Advance decision (living will)
+    url: https://www.nhs.uk/conditions/end-of-life-care/advance-decision-to-refuse-treatment/
+    checked: '2026-12-18'
+  - label: Age UK, Advance decisions (living wills)
+    url: https://www.ageuk.org.uk/money-matters/legal-issues/living-wills/about
+    checked: '2026-12-18'
+  - label: Compassion in Dying, Advance decision form
+    url: https://compassionindying.org.uk/library/advance-decision-form
+    checked: '2026-12-18'
+  - label: 'National Cancer Institute, Managing Cancer Care: Advance Directives'
+    url: https://www.cancer.gov/about-cancer/managing-care/advance-directives?cid=eb_govdel
+    checked: '2026-12-18'
+  - label: CaringInfo, Download and complete your state or territory's advance directive form
+    url: https://caringinfo.org/planning/advance-directives/by-state/
+    checked: '2026-12-18'
+  - label: The Conversation Project, Advance care planning
+    url: https://theconversationproject.org/nhdd/advance-care-planning/
+    checked: '2026-12-18'
+  kit:
+  - name: Fireproof document box
+    why: the National Cancer Institute suggests storing copies in a safe place that is easy to access
+    url: https://www.amazon.co.uk/s?k=fireproof+document+box
+  related:
+  - set-up-a-lasting-power-of-attorney
+  - make-or-update-your-will
+  - go-to-a-death-cafe
