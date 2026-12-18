@@ -16,8 +16,62 @@
 
   <div class="my-empty" data-my-empty hidden>
     <h2>Nothing planned yet</h2>
-    <p>Open anything in <a href="/list/">Things to do</a>, press <strong>Add to my year</strong> and choose a day or a month. It appears here on your calendar with your other plans, and you can tick off each step as you go.</p>
+    <p>Open anything in <a href="/list/">Things to do</a>, press <strong>Add to my year</strong> and choose a day or a month. It appears here on your calendar with your other plans, and you can tick off each step as you go. Or let us suggest a whole year with <a href="#build">{{ yw.head }}</a>, below.</p>
   </div>
+
+  {# Build my year for me (RUNBOOK §6x rows 4-5, Robin 17 Dec 2026): a short form, a month strip and DDRPlan.suggestYear().
+     Words: content/planner.yaml → year. Open by default when nothing is planned yet, or from a link to #build. #}
+  <section class="yb" id="build" data-yb hidden aria-labelledby="yb-h">
+    <details class="yb-wrap" data-yb-wrap>
+      <summary class="yb-sum"><span id="yb-h" class="yb-h">{{ yw.head }}</span> <span class="pl-tag pl-tag-free">Free</span></summary>
+      <p class="yb-intro">{{ yw.intro }}</p>
+      <form class="yb-form" data-yb-form novalidate>
+        <fieldset class="yb-f"><legend>{{ yw.q_interests }}</legend>
+          <p class="meta">{{ yw.q_interests_help }}</p>
+          <div class="yb-opts">{% for cid, c in cfg.categories.items() if cid != 'stories' %}<label class="yb-o"><input type="checkbox" name="yb-int" value="{{ cid }}" data-label="{{ c.label }}"> {{ c.label }}</label>{% endfor %}</div>
+        </fieldset>
+        <fieldset class="yb-f"><legend>{{ yw.q_country }}</legend>
+          <div class="yb-opts"><label class="yb-o"><input type="radio" name="yb-c" value="GB"> {{ yw.q_country_uk }}</label><label class="yb-o"><input type="radio" name="yb-c" value="US"> {{ yw.q_country_us }}</label><label class="yb-o"><input type="radio" name="yb-c" value=""> {{ yw.q_country_other }}</label></div>
+          <p class="yb-area" data-yb-areawrap><label for="yb-area">{{ yw.q_area }}</label>
+            <select id="yb-area" data-yb-area aria-describedby="yb-area-h"><option value="">{{ yw.q_area_none }}</option>
+              {% for cc, lbl in (('GB', 'UK'), ('US', 'US')) %}<optgroup label="{{ lbl }}" data-c="{{ cc }}">{% for a in yb_areas[cc] %}<option value="{{ a.id }}">{{ a.name }}</option>{% endfor %}</optgroup>{% endfor %}
+            </select></p>
+          <p class="meta" id="yb-area-h">{{ yw.q_area_help }}</p>
+        </fieldset>
+        <fieldset class="yb-f"><legend>{{ yw.q_pace }}</legend>
+          <div class="yb-opts yb-col">{% for k in ('few', 'most', 'weekly') %}<label class="yb-o"><input type="radio" name="yb-pace" value="{{ k }}"{% if k == 'most' %} checked{% endif %}> {{ yw['pace_' ~ k] }}</label>{% endfor %}</div>
+        </fieldset>
+        <fieldset class="yb-f"><legend>{{ yw.q_goal }}</legend>
+          <div class="yb-opts yb-col">{% for k in ('', 'challenge', 'trip', 'skill') %}<label class="yb-o"><input type="radio" name="yb-goal" value="{{ k }}"{% if not k %} checked{% endif %}> {{ yw['goal_' ~ (k or 'none')] }}</label>{% endfor %}</div>
+        </fieldset>
+        <fieldset class="yb-f yb-strip"><legend>{{ yw.strip_head }}</legend>
+          <p class="meta">{{ yw.strip_help }}</p>
+          <ol class="yb-months" data-yb-months></ol>
+          <div class="yb-set">
+            <p class="yb-range"><label>{{ yw.strip_from }} <select data-yb-from></select></label> <label>{{ yw.strip_to }} <select data-yb-to></select></label></p>
+            <fieldset class="yb-sub"><legend>{{ yw.q_where }}</legend><div class="yb-opts">{% for k in ('any', 'home', 'daytrip', 'away', 'abroad') %}<label class="yb-o"><input type="radio" name="yb-where" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['where_' ~ k] }}</label>{% endfor %}</div></fieldset>
+            <fieldset class="yb-sub"><legend>{{ yw.q_spend }}</legend><div class="yb-opts">{% for k in ('any', 'free', 'u20', 'low', 'mid') %}<label class="yb-o"><input type="radio" name="yb-spend" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['spend_' ~ k] }}</label>{% endfor %}</div>
+              <p class="meta">{{ yw.spend_u20_help }}</p></fieldset>
+            <fieldset class="yb-sub"><legend>{{ yw.q_time }}</legend><div class="yb-opts">{% for k in ('any', 'afternoon', 'weekend') %}<label class="yb-o"><input type="radio" name="yb-time" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['time_' ~ k] }}</label>{% endfor %}</div></fieldset>
+            <div class="yb-opts yb-col"><label class="yb-o"><input type="checkbox" data-yb-taster aria-describedby="yb-taster-h"> {{ yw.q_taster }}</label><label class="yb-o"><input type="checkbox" data-yb-off> {{ yw.q_off }}</label></div>
+            <p class="meta" id="yb-taster-h">{{ yw.taster_help }}</p>
+            <p class="pl-acts"><button type="button" class="btn btn-small" data-yb-set>{{ yw.set }}</button> <button type="button" class="btn btn-small btn-ghost" data-yb-clear>{{ yw.clear_set }}</button></p>
+            <p class="meta" data-yb-setmsg role="status" aria-live="polite"></p>
+          </div>
+        </fieldset>
+        <p class="pl-acts"><button type="submit" class="btn" data-yb-go>{{ yw.build }}</button></p>
+      </form>
+      <div class="yb-out" data-yb-out hidden>
+        <h3 class="h4" tabindex="-1" data-yb-out-h>{{ yw.result_head }}</h3>
+        <p class="meta">{{ yw.result_help }}</p>
+        <p class="yb-mix" data-yb-mix></p>
+        <ol class="yb-list" data-yb-list></ol>
+        <p class="pl-acts"><button type="button" class="btn" data-yb-keepall>{{ yw.keep_all }}</button> <button type="button" class="btn btn-ghost" data-yb-again>{{ yw.again }}</button></p>
+        <p class="meta">{{ yw.saved }}</p>
+      </div>
+      <p class="my-msg" data-yb-msg role="status" aria-live="polite"></p>
+    </details>
+  </section>
 
   <div data-my-main hidden>
     {# This week (RUNBOOK §6x row 3, 17 Dec 2026): each plan's next thing to do, with why now (DDRPlan.thisWeek) #}
@@ -123,4 +177,4 @@
   </div>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script>{% endblock %}

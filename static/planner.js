@@ -183,6 +183,216 @@
     return pick;
   }
 
+  /* ---------- Build my year for me (RUNBOOK §6x rows 4-5; Robin, 17 Dec 2026) ----------
+     PURE. suggestYear(activities, answers, { today, seed, items }) proposes a year, month by month: one real activity per
+     month (or fewer for "a few big things"), each with the reason it was picked; nothing is invented, and where nothing
+     fits a month's settings honestly the month says so and offers the nearest fit (never a padded pick).
+     answers (yearAnswers() cleans any input): { interests: [category], country: 'GB' | 'US' | '', area: a `places` key or '',
+       pace: 'few' | 'most' | 'weekly', goal: '' | 'challenge' | 'trip' | 'skill', start: 'YYYY-MM',
+       months: { 'YYYY-MM': { where, spend, time, taster, off } } }
+       where: any (in my country) | home (close to home: not tied to a place, or tied to one in my area) | daytrip (tied to
+         my area, an afternoon or a few days) | away (tied to a place elsewhere in my country, a few days or weeks) | abroad
+       spend: any | free (cost: free) | u20 (cost: free, or a `try:` price read on the provider's page in the last six
+         months, at most £20 for the UK / $25 for the US, both for elsewhere) | low (cost free or low: under £100 / $130) |
+         mid (anything up to £500 / $650)
+       time: any | afternoon | weekend (an afternoon or a few days);  taster: one-off, an afternoon or a day, a first try
+       (an experience or skill with a `try:` price or cost free or low);  off: nothing that month.
+     Every pick has a season that includes its month (or none), a run-up that fits before it (an engine event never below its
+     minimum training), and is not already planned or done on the list. Month picks are gentle or moderate, never a habit,
+     a year-long thing or an engine event: those come only as the big goal (challenge: an engine event, else a demanding
+     event or experience; trip: a few days or weeks somewhere; skill: learning over months) or, for "every week", one weekly
+     habit from the first open month. Variety: a topic repeats only after the others (sport no more than a third of the
+     picks unless it is the only interest); money, tech, work and AI only when picked as interests.
+     → { start, months: [{ month, set, off, rest, pick, none, nearest, relaxed, seen }], goal, habit }
+       pick = { id, when: { date } | { month }, why: [codes] } with codes list | interest | fixed | season | any | near | asked
+       | goal | habit | try. Same input, same output: ties are broken by a hash of seed, id and month. */
+  const YW = { where: ['any', 'home', 'daytrip', 'away', 'abroad'], spend: ['any', 'free', 'u20', 'low', 'mid'], time: ['any', 'afternoon', 'weekend'] };
+  const YPACE = ['few', 'most', 'weekly'], YGOAL = ['', 'challenge', 'trip', 'skill'];
+  const YNICHE = ['money', 'tech', 'earn', 'ai'];   // useful, but not "things to look forward to" unless asked for
+  const BAND = { free: 0, low: 1, mid: 2, high: 3 };
+  const YM = /^\d{4}-(0[1-9]|1[0-2])$/, YAREA = /^([a-z][a-z-]{1,29}|[A-Z]{2,3}|CA-[A-Z]{2})$/;
+  const addMonth = (m, n) => { const y = +m.slice(0, 4), mo = +m.slice(5, 7) - 1 + n; return (y + Math.floor(mo / 12)) + '-' + String(((mo % 12) + 12) % 12 + 1).padStart(2, '0'); };
+  const hashOf = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967296; };
+  function monthSet(v) {
+    const o = v && typeof v === 'object' ? v : {};
+    return { where: YW.where.includes(o.where) ? o.where : 'any', spend: YW.spend.includes(o.spend) ? o.spend : 'any', time: YW.time.includes(o.time) ? o.time : 'any', taster: o.taster === true, off: o.off === true };
+  }
+  const isDefault = s => s.where === 'any' && s.spend === 'any' && s.time === 'any' && !s.taster && !s.off;
+  function yearAnswers(raw, opts) {
+    const r = raw && typeof raw === 'object' ? raw : {}, t = todayUTC(opts && opts.today), now = iso(t).slice(0, 7);
+    const dflt = t.getUTCDate() > 15 ? addMonth(now, 1) : now;
+    const start = typeof r.start === 'string' && YM.test(r.start) && r.start >= now && r.start <= addMonth(now, 12) ? r.start : dflt;
+    const months = {};
+    if (r.months && typeof r.months === 'object' && !Array.isArray(r.months)) Object.keys(r.months).filter(k => YM.test(k)).sort().slice(0, 24).forEach(k => { const s = monthSet(r.months[k]); if (!isDefault(s)) months[k] = s; });
+    return {
+      interests: [...new Set((Array.isArray(r.interests) ? r.interests : []).filter(x => typeof x === 'string' && /^[a-z]{2,12}$/.test(x)))].slice(0, 12),
+      country: r.country === 'GB' || r.country === 'US' ? r.country : '', area: typeof r.area === 'string' && YAREA.test(r.area) ? r.area : '',
+      pace: YPACE.includes(r.pace) ? r.pace : 'most', goal: YGOAL.includes(r.goal) ? r.goal : '', start, months,
+    };
+  }
+  const tied = a => (a.places || []).length > 0 || !!a.where;
+  const inArea = (a, A) => !!A.area && (a.places || []).includes(A.area);
+  const homeRegion = (a, C) => !C || (a.regions || []).some(r => r === 'anywhere' || r === (C === 'GB' ? 'uk' : 'us'));
+  function whereOk(a, w, A) {
+    const C = A.country, pcs = a.pcs || [];
+    if (w === 'home') return inArea(a, A) || (!tied(a) && homeRegion(a, C));
+    if (w === 'daytrip') return inArea(a, A) && (a.time === 'afternoon' || a.time === 'days');
+    if (w === 'away') return tied(a) && !inArea(a, A) && (!C || pcs.includes(C)) && (a.time === 'days' || a.time === 'weeks');
+    if (w === 'abroad') return tied(a) && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US'));
+    return tied(a) ? (!C || pcs.includes(C)) : homeRegion(a, C);
+  }
+  function tryUnder(a, C, t) {   // a taster price read on the provider's page in the last six months, at most £20 / $25
+    const x = a.try; if (!x || !parse(x.checked) || diffDays(parse(x.checked), t) > 183) return false;
+    const g = typeof x.gbp === 'number' && x.gbp <= 20, u = typeof x.usd === 'number' && x.usd <= 25;
+    return C === 'GB' ? g : C === 'US' ? u : g && u;
+  }
+  function spendOk(a, sp, A, t) {
+    if (sp === 'free') return a.cost === 'free';
+    if (sp === 'u20') return a.cost === 'free' || tryUnder(a, A.country, t);
+    if (sp === 'low') return (BAND[a.cost] ?? 3) <= 1;
+    if (sp === 'mid') return (BAND[a.cost] ?? 3) <= 2;
+    return true;
+  }
+  const timeOk = (a, tm) => tm === 'afternoon' ? a.time === 'afternoon' : tm === 'weekend' ? (a.time === 'afternoon' || a.time === 'days') : true;
+  const tasterOk = a => (a.time === 'afternoon' || a.time === 'days') && (a.kind === 'experience' || a.kind === 'skill') && (!!a.try || a.cost === 'free' || a.cost === 'low');
+  // when it could happen in month M: its published date if that falls in M, else "some time in" M when M is one of its
+  // months (or it has none); null if M is out of season or the run-up does not fit before it
+  function inMonth(a, M, t) {
+    const ms = (a.dates && a.dates.months) || a.when || [], lead = (a.lead_weeks || 0) * 7, first = parse(M + '-01'), last = addDays(parse(addMonth(M, 1) + '-01'), -1);
+    if (a.dates && a.dates.next && a.dates.next.slice(0, 7) === M) {
+      const n = diffDays(t, parse(a.dates.next));
+      return n >= lead || (n >= SOON_MIN && (!a.event || n >= a.event.min_weeks * 7)) ? { when: { date: a.dates.next }, why: 'fixed' } : null;
+    }
+    if (ms.length && !ms.includes(+M.slice(5))) return null;
+    const ok = a.event ? diffDays(t, first) >= a.event.min_weeks * 7 : diffDays(t, first) >= lead || (lead <= SOON_LEAD && diffDays(t, last) >= Math.max(lead, SOON_MIN));
+    return ok ? { when: { month: M }, why: ms.length ? 'season' : 'any' } : null;
+  }
+  function goalOk(a, g) {
+    if (g === 'challenge') return !!a.event || (a.effort === 'demanding' && a.kind === 'event');
+    if (g === 'trip') return tied(a) && (a.time === 'days' || a.time === 'weeks') && a.kind !== 'habit' && a.effort !== 'demanding';
+    if (g === 'skill') return a.kind === 'skill' && (a.time === 'months' || a.time === 'year');
+    return false;
+  }
+  function yearCtx(acts, answers, opts) {
+    const o = opts || {}, t = todayUTC(o.today), A = yearAnswers(answers, { today: t });
+    const items = (o.items || []).filter(it => it && !it.deleted && it.cid);
+    const taken = new Set(items.filter(it => it.date || it.month || it.status === 'done').map(it => it.cid));
+    const want = new Set(items.filter(it => !it.date && !it.month && it.status !== 'done').map(it => it.cid));
+    return { t, A, acts: acts.filter(a => a && a.id && !taken.has(a.id)), want, seed: String(o.seed == null ? '' : o.seed), byId: Object.fromEntries(acts.map(a => [a.id, a])) };
+  }
+  // the best activity for month M under settings s (ctx.used and exclude left out), or null
+  function pickMonth(ctx, M, s, mode, cats, exclude, keepScore) {
+    const { A, t } = ctx, only = A.interests.length === 1, nInt = A.interests.length;
+    let best = null;
+    for (const a of ctx.acts) {
+      if (exclude.has(a.id)) continue;
+      if (mode === 'month') {
+        if (a.kind === 'habit' || a.time === 'year' || a.effort === 'demanding' || a.event) continue;
+        if (YNICHE.includes(a.category) && !A.interests.includes(a.category)) continue;
+        if (a.category === 'move' && !(only && A.interests[0] === 'move') && (cats.move || 0) + 1 > Math.ceil(Math.max(cats._n + 1, 3) / 3)) continue;
+      } else if (mode === 'habit') {
+        if (a.kind !== 'habit' || a.effort === 'demanding' || (YNICHE.includes(a.category) && !A.interests.includes(a.category))) continue;
+      } else if (!goalOk(a, mode)) continue;
+      if (!whereOk(a, s.where, A) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
+      const w = inMonth(a, M, t); if (!w) continue;
+      const why = [], liked = A.interests.includes(a.category);
+      let sc = 0;
+      if (ctx.want.has(a.id)) { sc += 4; why.push('list'); }
+      if (liked) { sc += 5; why.push('interest'); }
+      why.push(w.why);
+      if (w.why === 'fixed') sc += 3; else if (w.why === 'season' && ((a.dates && a.dates.months) || a.when).length <= 6) sc += 2;
+      if (inArea(a, A)) { sc += 2; why.push('near'); }
+      if (A.pace === 'few' && mode === 'month' && (a.time === 'days' || a.time === 'weeks')) sc += 2;
+      if (s.taster && a.try) { sc += 1; why.push('try'); }
+      if (mode === 'challenge' && a.event) sc += diffDays(t, parse(M + '-01')) >= a.event.weeks * 7 ? 8 : 6;   // a training plan from the engine, ideally its full length
+      if (mode === 'month') sc -= (liked ? (only ? 0 : nInt > 1 ? 3 : 0) : 4) * (cats[a.category] || 0);
+      sc += hashOf(ctx.seed + '|' + a.id + '|' + M) * 1.5;
+      if (!isDefault(s)) why.push('asked');
+      if (!best || sc > best.sc || (sc === best.sc && a.id < best.id)) best = { id: a.id, when: w.when, why, sc };
+    }
+    if (best && !keepScore) delete best.sc;
+    return best;
+  }
+  const RELAX = ['spend', 'taster', 'time', 'where'];
+  function fillMonth(ctx, M, s, cats, exclude) {
+    const pick = pickMonth(ctx, M, s, 'month', cats, exclude);
+    if (pick) return { pick, none: false, nearest: null, relaxed: '' };
+    // nothing fits honestly: say so, and offer the nearest fit, loosening one setting at a time (never kept by itself)
+    for (const k of RELAX) {
+      if (k === 'taster' ? !s.taster : s[k] === 'any') continue;
+      const s2 = Object.assign({}, s, k === 'taster' ? { taster: false } : { [k]: k === 'where' && s.where === 'daytrip' ? 'home' : 'any' });
+      const n = pickMonth(ctx, M, s2, 'month', cats, exclude);
+      if (n) return { pick: null, none: true, nearest: n, relaxed: k };
+    }
+    return { pick: null, none: true, nearest: null, relaxed: '' };
+  }
+  function suggestYear(acts, answers, opts) {
+    const ctx = yearCtx(acts || [], answers, opts), A = ctx.A;
+    const list = Array.from({ length: 12 }, (_, i) => addMonth(A.start, i));
+    const sets = Object.fromEntries(list.map(M => [M, monthSet(A.months[M])]));
+    const open = list.filter(M => !sets[M].off), used = new Set(), cats = { _n: 0 };
+    const take = (p, count) => { used.add(p.id); if (count) { const c = ctx.byId[p.id].category; cats[c] = (cats[c] || 0) + 1; cats._n++; } };
+    let goal = null, goalM = '';
+    if (A.goal) {
+      // the best goal over the whole year (each month's own settings apply), not just the first month with one
+      let bestSc = -Infinity;
+      for (const M of open) { const g = pickMonth(ctx, M, sets[M], A.goal, cats, used, true); if (g && g.sc > bestSc) { bestSc = g.sc; goal = g; goalM = M; } }
+      if (goal) { delete goal.sc; goal.why = ['goal'].concat(goal.why.filter(x => x !== 'asked')); take(goal, true); }
+    }
+    let habit = null;
+    if (A.pace === 'weekly' && open.length) {
+      const M = open[0], h = pickMonth(ctx, M, Object.assign({}, sets[M], { time: 'any', taster: false }), 'habit', cats, used);
+      if (h) { habit = Object.assign(h, { when: { month: M }, why: ['habit'].concat(h.why.filter(x => x !== 'fixed' && x !== 'season' && x !== 'any' && x !== 'asked')) }); take(h, false); }
+    }
+    let targets = new Set(open);
+    if (A.pace === 'few') {   // a few big things: four months, about a season apart (the big goal counts as one)
+      const idx = list.map((M, i) => i).filter(i => i % 3 === 1 && !sets[list[i]].off);
+      let pick = idx.map(i => list[i]);
+      if (goalM) { const gi = list.indexOf(goalM); const near = pick.slice().sort((x, y) => Math.abs(list.indexOf(x) - gi) - Math.abs(list.indexOf(y) - gi))[0]; pick = pick.filter(M => M !== near); }
+      targets = new Set(pick);
+    }
+    const months = list.map(M => {
+      const s = sets[M], row = { month: M, set: s, off: s.off, rest: false, pick: null, none: false, nearest: null, relaxed: '', seen: [] };
+      if (s.off) return row;
+      if (M === goalM) { row.pick = goal; row.seen = [goal.id]; return row; }
+      if (!targets.has(M)) { row.rest = true; return row; }
+      const f = fillMonth(ctx, M, s, cats, used);
+      Object.assign(row, f);
+      if (f.pick) { take(f.pick, true); row.seen = [f.pick.id]; }
+      if (f.nearest) used.add(f.nearest.id);   // offered for this month only, so not picked again for another
+      return row;
+    });
+    return { start: A.start, answers: A, months, goal: goal ? goalM : '', habit };
+  }
+  /* Swap one month's pick for the next best that fits the same month and settings, never one already in the year or
+     already shown for that month. PURE: returns a new result (the other months unchanged); swapNone when nothing else fits. */
+  function swapYear(acts, answers, result, month, opts) {
+    const ctx = yearCtx(acts || [], answers, opts), i = result.months.findIndex(r => r.month === month);
+    if (i < 0 || result.months[i].off || result.months[i].rest) return result;
+    const row = result.months[i], cats = { _n: 0 }, used = new Set(row.seen);
+    result.months.forEach((r, j) => { const p = r.pick; if (p) { used.add(p.id); if (j !== i && ctx.byId[p.id]) { const c = ctx.byId[p.id].category; cats[c] = (cats[c] || 0) + 1; cats._n++; } } if (r.nearest) used.add(r.nearest.id); });
+    if (result.habit) used.add(result.habit.id);
+    const isGoal = result.goal === month && row.pick && (row.pick.why || []).includes('goal');
+    let next;
+    if (isGoal) { const g = pickMonth(ctx, month, row.set, ctx.A.goal, cats, used); next = g ? { pick: Object.assign(g, { why: ['goal'].concat(g.why.filter(x => x !== 'asked')) }), none: false, nearest: null, relaxed: '' } : null; }
+    else { const p = pickMonth(ctx, month, row.set, 'month', cats, used); next = p ? { pick: p, none: false, nearest: null, relaxed: '' } : null; }
+    const months = result.months.slice();
+    months[i] = next ? Object.assign({}, row, next, { seen: row.seen.concat(next.pick.id), swapNone: false }) : Object.assign({}, row, { swapNone: true });
+    return Object.assign({}, result, { months });
+  }
+  /* The year's mix, in bands only (never a money total): how many picks in each cost band, and how many away or abroad. */
+  function yearMix(result, acts, kept) {
+    const byId = {}; (acts || []).forEach(a => { byId[a.id] = a; });
+    const A = result.answers || {}, out = { free: 0, low: 0, mid: 0, high: 0, away: 0, abroad: 0, n: 0 };
+    const picks = result.months.map(r => r.pick).filter(Boolean).concat(result.habit ? [result.habit] : []).filter(p => !kept || kept(p));
+    picks.forEach(p => {
+      const a = byId[p.id]; if (!a) return;
+      out.n++; if (a.cost in out) out[a.cost]++;
+      if (tied(a)) { const pcs = a.pcs || []; if (A.country && !pcs.includes(A.country)) out.abroad++; else if (!inArea(a, A)) out.away++; }
+    });
+    return out;
+  }
+
   /* Where it is and getting there (RUNBOOK §6t, Planner Plus day 8). PURE. The same links serve the free "plan it
      yourself" box and the paid plan. The place is the activity's own sourced `where`, else what the member typed
      (opts.place); with neither, `needs` is true and the page asks. Every link is one of content/planner.yaml → trip.links,
@@ -905,5 +1115,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { VERSION, LEVELS, MAX_SPAN, picksHtml, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

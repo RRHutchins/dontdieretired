@@ -624,7 +624,10 @@
     S.training = {};
     return Promise.all(evs.map(e => fetch('/planner/training/' + encodeURIComponent(e) + '.json').then(r => (r.ok ? r.json() : null)).then(x => { if (x) S.training[e] = x; }).catch(() => {})))
       .then(() => {
-        gated = true; draw();   // the plans first; the membership answer (it may need the network) only changes the foot
+        gated = true; draw();
+        // Build my year for me (§6x rows 4-5): open by itself when nothing is planned yet
+        if (window.DDRYearBuild) DDRYearBuild.init(S, byId, { today, draw: () => draw(), country: country(), empty: !all.plans.length });
+        // the plans first; the membership answer (it may need the network) only changes the foot
         return (window.DDRPlus ? DDRPlus.access() : Promise.resolve('open')).then(m => { plus = m === 'guest' || m === 'member' ? m : 'open'; savedLine(); });
       });
   }).catch(() => { root.removeAttribute('aria-busy'); $('[data-my-loading]').hidden = true; $('[data-my-fail]').hidden = false; });

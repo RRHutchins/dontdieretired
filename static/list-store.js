@@ -41,20 +41,27 @@
      reader's own day) is when the item was marked done. update() sets it only when the status becomes 'done' (an item
      already done keeps what it has, so an edit to an older done item never invents a day) and clears it when the status leaves 'done'; clean() keeps it only on a done
      item. Lists from before it have no `done_on` on their done items: the page shows those without inventing a day.
-     Newest wins in a merge, like the rest of the item. */
+     Newest wins in a merge, like the rest of the item.
+   - Build my year for me (RUNBOOK §6x rows 4-5, 18 Dec 2026; additive, still version 1, FIELDS 8): the list gains `year`,
+     the reader's answers to the year builder, so they come back on the next visit and on every signed-in device:
+     { interests: [topic ids], country: 'GB' | 'US' | '', area: a map area key or '', pace: 'few' | 'most' | 'weekly',
+       goal: '' | 'challenge' | 'trip' | 'skill', start: 'YYYY-MM' or '', months: { 'YYYY-MM': { where, spend, time, taster,
+       off } } (only months set to something other than "anything", at most 24), at }. No name, address or free text: the
+     area is one of the map's keys. A list without it has `year: null`. Newest `at` wins in a merge, as a whole. The
+     suggestions themselves are not stored: what the reader keeps becomes ordinary plans through plan(). */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api; else root.DDRList = api;
 })(typeof self !== 'undefined' ? self : this, function () {
   const KEY = 'ddr_list', VERSION = 1;
   // FIELDS counts the additive changes made inside version 1 (My year, ticks and moves, training level, where, until,
-  // with, done_on). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
+  // with, done_on, year). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
   // than drop a field it does not know (day 13 review).
-  const FIELDS = 7;
+  const FIELDS = 8;
   const STATUSES = ['want', 'planned', 'doing', 'done'];
   const now = () => new Date().toISOString();
   const localDay = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
-  const empty = () => ({ version: VERSION, title: 'My list', target: 50, settings_updated_at: '', items: [] });
+  const empty = () => ({ version: VERSION, title: 'My list', target: 50, settings_updated_at: '', year: null, items: [] });
   const str = (v, n) => (typeof v === 'string' ? v : '').slice(0, n);
   const DAY = /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, MONTH = /^\d{4}-(0[1-9]|1[0-2])$/;
   const CID = /^[a-z0-9-]{1,80}$/;
@@ -73,8 +80,26 @@
   }
   const cleanPlace = t => (typeof t === 'string' ? t : '').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
   const MAX_SPAN = 30;
-  const spanOk = (date, until) => { if (!DAY.test(date || '') || !DAY.test(until || '')) return false; const n = Math.round((Date.parse(until + 'T00:00:00Z') - Date.parse(date + 'T00:00:00Z')) / 86400000); return n >= 1 && n <= MAX_SPAN; };
+  const spanOk = (date, until) => { if (typeof date !== 'string' || typeof until !== 'string' || !DAY.test(date) || !DAY.test(until)) return false; const n = Math.round((Date.parse(until + 'T00:00:00Z') - Date.parse(date + 'T00:00:00Z')) / 86400000); return n >= 1 && n <= MAX_SPAN; };
   const planKey = it => (it.date || '') + '|' + (it.month || '') + '|' + (it.plan_made || '') + '|' + (it.level || '');
+
+  // Build my year for me: the reader's answers (see the header). Anything not recognised is dropped; null if nothing is left.
+  const Y_WHERE = ['any', 'home', 'daytrip', 'away', 'abroad'], Y_SPEND = ['any', 'free', 'u20', 'low', 'mid'], Y_TIME = ['any', 'afternoon', 'weekend'];
+  const Y_AREA = /^([a-z][a-z-]{1,29}|[A-Z]{2,3}|CA-[A-Z]{2})$/, ISO = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?Z$/;
+  function cleanYear(y) {
+    if (!y || typeof y !== 'object' || Array.isArray(y)) return null;
+    const months = {};
+    if (y.months && typeof y.months === 'object' && !Array.isArray(y.months)) Object.keys(y.months).filter(k => MONTH.test(k)).sort().slice(0, 24).forEach(k => {
+      const v = y.months[k] || {}, m = { where: Y_WHERE.includes(v.where) ? v.where : 'any', spend: Y_SPEND.includes(v.spend) ? v.spend : 'any', time: Y_TIME.includes(v.time) ? v.time : 'any', taster: v.taster === true, off: v.off === true };
+      if (m.where !== 'any' || m.spend !== 'any' || m.time !== 'any' || m.taster || m.off) months[k] = m;
+    });
+    return {
+      interests: [...new Set((Array.isArray(y.interests) ? y.interests : []).filter(x => typeof x === 'string' && /^[a-z]{2,12}$/.test(x)))].slice(0, 12),
+      country: y.country === 'GB' || y.country === 'US' ? y.country : '', area: typeof y.area === 'string' && Y_AREA.test(y.area) ? y.area : '',
+      pace: ['few', 'most', 'weekly'].includes(y.pace) ? y.pace : 'most', goal: ['challenge', 'trip', 'skill'].includes(y.goal) ? y.goal : '',
+      start: typeof y.start === 'string' && MONTH.test(y.start) ? y.start : '', months, at: typeof y.at === 'string' && ISO.test(y.at) ? y.at : '',
+    };
+  }
 
   // Make anything (old data, a backup file, a hand-edited file) into a well-formed list. Never throws.
   function clean(d) {
@@ -83,6 +108,7 @@
     if (typeof d.title === 'string' && d.title.trim()) out.title = d.title.trim().slice(0, 60);
     const t = parseInt(d.target, 10); if (t >= 1 && t <= 500) out.target = t;
     out.settings_updated_at = str(d.settings_updated_at, 30);
+    out.year = cleanYear(d.year);
     const seen = new Set();
     (Array.isArray(d.items) ? d.items : []).forEach((it, i) => {
       if (!it || typeof it !== 'object' || typeof it.id !== 'string' || !it.id || seen.has(it.id)) return;
@@ -90,19 +116,19 @@
       out.items.push({
         id: it.id.slice(0, 80), cid: typeof it.cid === 'string' ? it.cid.slice(0, 80) : null,
         title: str(it.title, 120), status: STATUSES.includes(it.status) ? it.status : 'want',
-        date: DAY.test(it.date || '') ? it.date : '', month: '', plan_made: DAY.test(it.plan_made || '') ? it.plan_made : '', level: '', note: str(it.note, 500),
+        date: typeof it.date === 'string' && DAY.test(it.date) ? it.date : '', month: '', plan_made: typeof it.plan_made === 'string' && DAY.test(it.plan_made) ? it.plan_made : '', level: '', note: str(it.note, 500),
         pos: typeof it.pos === 'number' && isFinite(it.pos) ? it.pos : i,
         added_at: str(it.added_at, 30) || str(it.updated_at, 30), updated_at: str(it.updated_at, 30), deleted: !!it.deleted,
       });
       const o = out.items[out.items.length - 1];
-      if (!o.date && MONTH.test(it.month || '')) o.month = it.month;   // a date wins over a month: never both
+      if (!o.date && typeof it.month === 'string' && MONTH.test(it.month)) o.month = it.month;   // a date wins over a month: never both
       if (o.plan_made && LEVELS.includes(it.level)) o.level = it.level;
       o.ticks = o.plan_made ? cleanMarks(it.ticks, 'done') : {};
       o.moves = o.plan_made ? cleanMarks(it.moves, 'date') : {};
       o.where = cleanPlace(it.where);
       o.until = o.date && spanOk(o.date, it.until) ? it.until : '';
       o.with = (o.date || o.month) && o.plan_made && typeof it.with === 'string' && CID.test(it.with) && it.with !== o.id ? it.with : '';
-      o.done_on = o.status === 'done' && DAY.test(it.done_on || '') ? it.done_on : '';
+      o.done_on = o.status === 'done' && typeof it.done_on === 'string' && DAY.test(it.done_on) ? it.done_on : '';
       // a removed item keeps only what a merge needs (so the removal reaches other devices); its plan, notes and
       // place go, so removed things never pile up in an account (Planner Plus day 13 review)
       if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', done_on: '' });
@@ -134,6 +160,8 @@
     out.items.forEach((it, i) => { it.pos = i; });
     const s = (b.settings_updated_at || '') > (a.settings_updated_at || '') ? b : a;
     out.title = s.title; out.target = s.target; out.settings_updated_at = s.settings_updated_at;
+    // Build my year's answers: the newer copy as a whole (a list without any keeps the other's)
+    out.year = !b.year ? a.year : !a.year ? b.year : (b.year.at || '') > (a.year.at || '') ? b.year : a.year;
     return out;
   }
 
@@ -222,6 +250,8 @@
     const t = now(), p = l[i].pos; l[i].pos = l[j].pos; l[j].pos = p; l[i].updated_at = t; l[j].updated_at = t;
     save(d); return load();
   }
+  /* Build my year for me: keep the reader's answers (null clears them on this device only: a merge keeps any copy elsewhere) */
+  function year(answers) { const d = load(); d.year = answers ? cleanYear(Object.assign({}, answers, { at: now() })) : null; save(d); return load(); }
   function settings(changes) { const d = load(); Object.assign(d, changes, { settings_updated_at: now() }); save(d); return load(); }
   function restore(incoming) { const d = merge(load(), incoming); save(d); return d; }   // "Restore from backup" = merge, never overwrite
   // small per-device notes about the list (last backup, reminder closed, month counted): not list data, never synced
@@ -322,5 +352,5 @@
   // "Sign out and remove my list from this browser": the copy on the account is untouched
   function forget() { try { localStorage.removeItem(KEY); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
 
-  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, empty, clean, merge, load, save, live, add, update, remove, reinstate, move, settings, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, FIELDS };
+  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, empty, clean, merge, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, FIELDS };
 });

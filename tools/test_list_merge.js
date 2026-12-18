@@ -22,7 +22,28 @@ t('done_on (§6x row 3): kept only on a done item, dropped when removed, newest 
   assert.strictEqual(L.merge(list([old]), list([neu])).items[0].done_on, '');
   assert.strictEqual(L.merge(list([neu]), list([old])).items[0].done_on, '');
   assert.strictEqual(L.merge(list([item('a')]), list([old])).items[0].done_on, '2026-12-17');
-  assert.strictEqual(L.FIELDS, 7, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+});
+t('year (§6x rows 4-5): Build my year answers cleaned, kept, newest wins as a whole, never mixed with items', () => {
+  assert.strictEqual(L.FIELDS, 8, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+  assert.strictEqual(L.clean(list([])).year, null, 'a list without answers has year: null');
+  assert.strictEqual(L.clean(list([], { year: 'x' })).year, null);
+  const y = L.clean(list([], { year: { interests: ['move', 'x y', 'move', 7], country: 'FR', area: '<script>', pace: 'loads', goal: 'skill', start: '2027-01', name: 'Robin',
+    months: { '2027-02': { where: 'abroad', spend: 'u20', time: 'nope', taster: 'yes', off: true, extra: 1 }, '2027-03': { where: 'any' }, junk: { off: true } }, at: '2026-12-18T10:00:00.000Z' } })).year;
+  assert.deepStrictEqual(y, { interests: ['move'], country: '', area: '', pace: 'most', goal: 'skill', start: '2027-01', months: { '2027-02': { where: 'abroad', spend: 'u20', time: 'any', taster: false, off: true } }, at: '2026-12-18T10:00:00.000Z' }, 'nothing unrecognised kept, no free text');
+  assert.strictEqual(L.clean(list([], { year: { area: 'yorkshire' } })).year.area, 'yorkshire');
+  // checker, 18 Dec 2026: a regex test turns an array into a string, so ["2027-01"] passed; only strings now
+  const odd = L.clean(list([item('a', { date: ['2027-01-01'], month: ['2027-01'], plan_made: ['2026-12-01'], until: ['2027-01-02'], status: 'done', done_on: ['2026-12-01'] })], { year: { start: ['2027-01'], at: '<img src=x>' } }));
+  assert.deepStrictEqual([odd.year.start, odd.year.at, odd.items[0].date, odd.items[0].month, odd.items[0].plan_made, odd.items[0].until, odd.items[0].done_on], ['', '', '', '', '', '', '']);
+  assert.strictEqual(L.clean(list([], { year: { area: 'CA-BC' } })).year.area, 'CA-BC');
+  const many = {}; for (let i = 0; i < 40; i++) many[(2027 + Math.floor(i / 12)) + '-' + String(i % 12 + 1).padStart(2, '0')] = { off: true };
+  assert.strictEqual(Object.keys(L.clean(list([], { year: { months: many } })).year.months).length, 24, 'at most 24 months');
+  const older = { pace: 'few', at: '2026-12-18T10:00:00.000Z' }, newer = { pace: 'weekly', interests: ['eat'], at: '2026-12-18T11:00:00.000Z' };
+  assert.strictEqual(L.merge(list([], { year: older }), list([], { year: newer })).year.pace, 'weekly');
+  assert.strictEqual(L.merge(list([], { year: newer }), list([], { year: older })).year.pace, 'weekly');
+  assert.strictEqual(L.merge(list([], { year: older }), list([])).year.pace, 'few', 'a list without answers keeps the other side\'s');
+  assert.strictEqual(L.merge(list([]), list([], { year: older })).year.pace, 'few');
+  const m = L.merge(list([item('a')], { year: older }), list([item('b')], { year: newer }));
+  assert.deepStrictEqual(ids(m), ['a', 'b'], 'items merge as before');
 });
 t('empty with empty', () => assert.deepStrictEqual(L.merge(L.empty(), L.empty()).items, []));
 t('empty account keeps the device list', () => assert.deepStrictEqual(ids(L.merge(list([item('parkrun'), item('wild-swim', { pos: 1 })]), L.empty())), ['parkrun', 'wild-swim']));
@@ -157,6 +178,13 @@ t('merging ticks twice changes nothing more', () => {
   });
   t('a date chosen on the list replaces the month', () => {
     L.update('parkrun', { date: '2027-05-15' }); const it = L.get('parkrun'); assert.strictEqual(it.month, ''); assert.strictEqual(it.date, '2027-05-15');
+  });
+  t('year() keeps Build my year answers with a time, null clears them, items untouched', () => {
+    const before = L.live(L.load()).length;
+    L.year({ pace: 'few', interests: ['think'], months: { '2027-04': { where: 'home' } } });
+    const y = L.load().year; assert.strictEqual(y.pace, 'few'); assert.deepStrictEqual(y.months['2027-04'].where, 'home'); assert.ok(/^\d{4}-/.test(y.at));
+    assert.strictEqual(L.live(L.load()).length, before);
+    L.year(null); assert.strictEqual(L.load().year, null);
   });
   t('plan() does not undo "doing" or "done"', () => {
     L.update('parkrun', { status: 'done' }); L.plan('parkrun', { date: '2027-09-04' }, '2026-11-05'); assert.strictEqual(L.get('parkrun').status, 'done');

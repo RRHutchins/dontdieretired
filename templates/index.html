@@ -23,7 +23,7 @@
     <p class="finder-total">{{ list_total_text }} things to do{% if groups %}, in {{ groups|length }} groups{% endif %}.</p>
     <div class="finder-row"><label class="sr-only" for="finder-q">Search things to do</label><input id="finder-q" type="search" name="q" maxlength="80" placeholder="Swim, paint, fly fish, volunteer…" autocomplete="off"><button class="btn" type="submit">Find things to do</button></div>
     <p class="finder-chips"><span class="finder-or">Or browse a group</span>{% if groups %}{% for g in groups %}<a class="chip" href="/list/{{ g.slug }}/">{{ g.label }} <span class="gx-c">{{ g.n }}</span></a>{% endfor %}{% else %}{% for t in home.topics %}<a class="chip" href="/list/?topic={{ t.id }}">{{ t.label }}</a>{% endfor %}{% endif %}<a class="chip" href="/list/">Everything</a><a class="chip" href="/list/#mine">My list <span data-fl-n></span></a></p>
-    <p class="finder-help">Not sure? <button type="button" class="linklike" data-open-segments>Tell us what interests you</button> and we'll pick some out for you.</p>
+    <p class="finder-help">Not sure? <button type="button" class="linklike" data-open-segments>Tell us what interests you</button> and we'll pick some out for you, or <a href="/my-year/#build">build my year for me</a>: a suggestion for each month, free.</p>
   </form>{% endif %}
   <a href="{{ featured.url }}" class="lead-story" data-hero-card data-cat="{{ featured.category }}">
     <span class="lead-img{% if featured.photo %} has-photo{% endif %}"><img src="{{ featured.art }}" alt="" {% if featured.photo %}width="{{ featured.photo.w }}" height="{{ featured.photo.h }}"{% else %}width="1200" height="630"{% endif %} fetchpriority="high"></span>

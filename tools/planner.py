@@ -32,6 +32,14 @@ NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
              "done_head", "done_help", "done_planned", "done_last", "done_undo")
+# Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
+YEAR_KEYS = ("head", "intro", "q_interests", "q_interests_help", "q_country", "q_country_uk", "q_country_us", "q_country_other", "q_area", "q_area_none", "q_area_help",
+             "q_pace", "pace_few", "pace_most", "pace_weekly", "q_goal", "goal_none", "goal_challenge", "goal_trip", "goal_skill",
+             "strip_head", "strip_help", "strip_from", "strip_to", "q_where", "where_any", "where_home", "where_daytrip", "where_away", "where_abroad",
+             "q_spend", "spend_any", "spend_free", "spend_u20", "spend_low", "spend_mid", "spend_u20_help", "q_time", "time_any", "time_afternoon", "time_weekend",
+             "q_taster", "taster_help", "q_off", "set", "clear_set", "month_default", "build", "result_head", "result_help",
+             "why_asked", "why_fixed", "why_season", "why_any", "why_list", "why_interest", "why_near", "why_goal", "why_habit", "why_try", "first_step", "carry_on",
+             "month_off", "rest", "none_fit", "none_area", "nearest", "use_nearest", "keep", "kept", "swap", "swap_none", "remove", "removed", "keep_all", "kept_all", "mix", "mix_free", "mix_low", "mix_mid", "mix_high", "sum_taster", "mix_away", "mix_abroad", "saved", "again")
 PLUS_KEYS = ("intro", "diy_head", "diy_tag", "diy_help", "diy_open", "diy_book", "diy_place_help", "diy_nearby", "diy_goes", "head", "head_open", "free_tag", "free_line",
              "what", "adds", "adds_link", "price", "sample", "join", "signin", "sample_title", "sample_intro")
 
@@ -169,6 +177,8 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         a_ = l.get("areas")
         assert a_ is None or (isinstance(a_, list) and a_ and all(x in AREA_IDS for x in a_)), f"planner trip link {l['id']}: areas is a list of area ids from content/map_shapes.json (uk, us)"
     assert any(l["section"] == "where" for l in trip.get("links") or []), "planner trip: needs a map link (section: where)"
+    yw = cfg.get("year") or {}   # Build my year for me (§6x rows 4-5)
+    for k in YEAR_KEYS: assert isinstance(yw.get(k), str) and yw[k].strip(), f"planner year.{k}: missing"
     plus = cfg.get("plus") or {}   # Planner Plus day 15: the two ways to plan, the paywall and the sample plan
     for k in PLUS_KEYS: assert isinstance(plus.get(k), str) and plus[k].strip(), f"planner plus.{k}: missing"
     sp = plus.get("sample_plan") or {}
@@ -303,8 +313,27 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         if c.get("book") and "book" not in strands: strands.insert(0, "book")
         if c.get("kit") and "kit" not in strands: strands.append("kit")
         assert isinstance(c.get("safety", ""), str), f"{cid}: safety must be one line of text, not a list"
+        # The cheapest way to try it once (RUNBOOK §6x, Robin 17 Dec 2026: "under £20 etc. One off tasters"): the price exactly
+        # as the provider's own page shows it, with that page and the day it was read. Never estimated. "Under £20 / $25" in
+        # Build my year uses only these prices and cost: free; an activity without one is never shown there.
+        tr = None
+        if "try" in c:
+            t_ = c["try"]
+            assert isinstance(t_, dict) and set(t_) <= {"what", "gbp", "usd", "from", "url", "label", "checked"}, f"challenge {cid}: try takes what, gbp, usd, from, url, label, checked"
+            assert isinstance(t_.get("what"), str) and t_["what"].strip(), f"challenge {cid}: try needs what (e.g. one taster session)"
+            assert "gbp" in t_ or "usd" in t_, f"challenge {cid}: try needs gbp or usd, as the provider's page gives it"
+            for cur in ("gbp", "usd"):
+                assert cur not in t_ or (isinstance(t_[cur], (int, float)) and not isinstance(t_[cur], bool) and 0 <= t_[cur] <= 10000), f"challenge {cid}: try.{cur} must be a price in {cur.upper()}"
+            assert str(t_.get("url", "")).startswith("https://") and t_.get("label"), f"challenge {cid}: try needs the provider's page (url, label)"
+            ck = dt.date.fromisoformat(str(t_.get("checked")))
+            if (today - ck).days > 183: warn.append(f"challenge {cid}: try price last checked over six months ago; re-check it on the provider's page")
+            tr = {"what": t_["what"], "url": t_["url"], "label": t_["label"], "checked": ck.isoformat(), "from": bool(t_.get("from")),
+                  **({"gbp": t_["gbp"]} if "gbp" in t_ else {}), **({"usd": t_["usd"]} if "usd" in t_ else {})}
+        # the countries an activity's place is in, for Build my year's "abroad" and "away" (UK area keys are lower case,
+        # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
+        pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"],
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),
@@ -353,8 +382,17 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         else: warn.append(f"race entry dates point at activity {act}, which is not in the catalogue")
     data = {"version": 1, "built": today.isoformat(),
             "kinds": {k: {"label": v["label"], "why": v["why"], "why_train": v.get("why_train", ""), "lead_weeks": v["lead_weeks"], "strands": v["strands"]} for k, v in kinds.items()},
-            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "events": events, "activities": out}
+            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "year": {k: yw[k] for k in YEAR_KEYS}, "events": events, "activities": out}
     return data, warn
+
+
+def _place_country(pl: str) -> str:
+    """The country of a `places` key: UK area keys are lower case (GB), US states two capitals (US), Canadian provinces
+    CA-xx and CAN (CA), and any other country its three-letter code as on the World map (GBR and USA folded in)."""
+    if pl.islower(): return "GB"
+    if re.fullmatch(r"[A-Z]{2}", pl): return "US"
+    if pl.startswith("CA-") or pl == "CAN": return "CA"
+    return {"GBR": "GB", "USA": "US"}.get(pl, pl)
 
 
 def _areas(root: Path = ROOT) -> dict:

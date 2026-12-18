@@ -276,6 +276,18 @@ globalThis.fetch = async (url, init) => { sent.push({ url, init }); return new R
     assert.strictEqual(r.status, 409);
     assert.strictEqual((await post(e, '/list/sync', { list: lst(), fields: L.FIELDS }, { cookie: a.cookie })).status, 200);
   });
+  await t('Build my year answers (§6x rows 4-5) are kept with the list on the account, cleaned, newest wins', async () => {
+    const e = env(), a = await signIn(e);
+    const y1 = { pace: 'few', interests: ['explore'], country: 'GB', area: 'yorkshire', months: { '2027-03': { where: 'home', spend: 'free' } }, at: '2026-12-18T10:00:00.000Z', name: 'not kept' };
+    const r1 = await sync(e, a.cookie, Object.assign(lst(item('tap')), { year: y1 }));
+    assert.strictEqual(r1.status, 200); assert.strictEqual(r1.d.list.year.area, 'yorkshire'); assert.ok(!('name' in r1.d.list.year));
+    const r2 = await sync(e, a.cookie, null);
+    assert.strictEqual(r2.d.list.year.months['2027-03'].spend, 'free', 'another device gets the answers back');
+    const r3 = await sync(e, a.cookie, Object.assign(lst(), { year: Object.assign({}, y1, { pace: 'weekly', at: '2026-12-18T09:00:00.000Z' }) }));
+    assert.strictEqual(r3.d.list.year.pace, 'few', 'an older copy does not win');
+    const r4 = await sync(e, a.cookie, lst());
+    assert.strictEqual(r4.d.list.year.pace, 'few', 'a device without answers keeps the account\'s');
+  });
   await t('list: null sends back the account copy without changing it', async () => {
     const e = env(), a = await signIn(e);
     const none = await sync(e, a.cookie, null);

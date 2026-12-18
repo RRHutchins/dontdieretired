@@ -1085,7 +1085,11 @@ def build(make_social=True):
             for pl in c.get("places") or []: area_n[pl] = area_n.get(pl, 0) + 1
         out("/account/", "account.html", pset={"plus": _pdata["plus"]})   # sign-in for Planner Plus (RUNBOOK §6t day 12): noindex, not in the sitemap, linked from nowhere yet
         out("/redeem/", "account.html", redeem=True, pset={"plus": _pdata["plus"]})   # the address on the gift card (day 16): the account page with "Use a gift code" first
-        out("/my-year/", "my-year.html")   # My year (RUNBOOK §6s): not in the sitemap until the planner launches (day 14)
+        # Build my year for me (§6x rows 4-5): the areas a reader can pick are the map's UK and US areas with at least one
+        # activity tied to them (the only thing "your area" is used for), by name
+        _anames = _pl._areas(ROOT)
+        yb_areas = {cc: sorted(({"id": k, "name": _anames.get(k, k)} for k in area_n if _pl._place_country(k) == cc and k in _anames), key=lambda x: x["name"]) for cc in ("GB", "US")}
+        out("/my-year/", "my-year.html", yb_areas=yb_areas, yw=_pdata["year"])   # My year (RUNBOOK §6s): not in the sitemap until the planner launches (day 14)
         # the Planner Plus sales, gift and terms pages (RUNBOOK §6t day 19): noindex and out of the sitemap until launch (plus.paywall)
         for _pu, _pt in (("/planner-plus/", "plus.html"), ("/planner-plus/gift/", "plus-gift.html"), ("/planner-plus/terms/", "plus-terms.html")):
             _u = out(_pu, _pt)

@@ -1164,4 +1164,108 @@ t('kit review fixes: a done plan leaves the list; the old step Done counts for i
   const h = P.kitItemsHtml([{ key: 'kit-a', name: 'A', url: 'https://x', whys: ['P: <one>', 'Q: two'] }], data.notes, { esc, under: () => '<p>U</p>' });
   assert.ok(h.indexOf('<p>U</p>') > h.indexOf('</a>') && h.includes('P: &lt;one&gt;') && h.includes('Q: two'));
 });
+// Build my year for me (RUNBOOK §6x rows 4-5): every pick is real, in season, fits its month's settings, and never repeats
+t('suggestYear: real picks that fit each month, in season, with the run-up, never repeated', () => {
+  const T = '2026-12-18', cats = [...new Set(acts.map(a => a.category))];
+  const W = P.YW, rnd = (() => { let x = 7; return () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648; })();
+  const pickOf = arr => arr[Math.floor(rnd() * arr.length)];
+  const first = M => new Date(M + '-01T00:00:00Z'), days = (a, b) => Math.round((b - a) / 864e5), t0 = new Date(T + 'T00:00:00Z');
+  const areas = [...new Set(acts.flatMap(a => a.places))];
+  for (let k = 0; k < 160; k++) {
+    const months = {};
+    for (let i = 0; i < 12; i++) if (rnd() < 0.4) months['2027-' + String(i + 1).padStart(2, '0')] = { where: pickOf(W.where), spend: pickOf(W.spend), time: pickOf(W.time), taster: rnd() < 0.2, off: rnd() < 0.1 };
+    const ans = { interests: cats.filter(() => rnd() < 0.2), country: pickOf(['GB', 'US', '']), area: rnd() < 0.5 ? pickOf(areas) : '', pace: pickOf(['few', 'most', 'weekly']), goal: pickOf(['', 'challenge', 'trip', 'skill']), months };
+    const items = acts.slice(k * 3, k * 3 + 3).map((a, j) => ({ cid: a.id, id: a.id, status: j === 0 ? 'done' : 'want', date: j === 1 ? '2027-05-01' : '', month: '' }));
+    const r = P.suggestYear(acts, ans, { today: T, seed: 's' + k, items });
+    assert.strictEqual(r.start, '2027-01', 'after the 15th the year starts next month');
+    assert.strictEqual(r.months.length, 12);
+    assert.deepStrictEqual(JSON.stringify(r), JSON.stringify(P.suggestYear(acts, ans, { today: T, seed: 's' + k, items })), 'same input, same output');
+    const A = r.answers, ids = [], n = r.months.filter(m => m.pick).length;
+    let move = 0;
+    r.months.forEach(m => {
+      const s = m.set;
+      if (s.off) assert.ok(!m.pick && !m.nearest, 'nothing in a month set to nothing');
+      if (m.pick && m.nearest) assert.fail('a pick and a nearest fit together');
+      [[m.pick, false], [m.nearest, true]].filter(x => x[0]).forEach(([p, isNear]) => {
+        const a = byId[p.id]; assert.ok(a, 'a real activity');
+        assert.ok(!items.some(it => it.cid === a.id && (it.status === 'done' || it.date)), 'never something already planned or done');
+        ids.push(a.id);
+        const ms = (a.dates && a.dates.months) || a.when;
+        if (p.when.date) assert.ok(p.when.date.slice(0, 7) === m.month && a.dates.next === p.when.date, 'a date only when it is the published one, in that month');
+        else { assert.strictEqual(p.when.month, m.month); assert.ok(!ms.length || ms.includes(+m.month.slice(5)), `${a.id}: in season in ${m.month}`); }
+        const lead = days(t0, p.when.date ? new Date(p.when.date + 'T00:00:00Z') : first(m.month));
+        if (a.event) assert.ok(lead >= a.event.min_weeks * 7, `${a.id}: never below the engine's minimum training`);
+        const isGoal = p.why.includes('goal');
+        if (isGoal) {
+          assert.strictEqual(r.goal, m.month);
+          if (A.goal === 'challenge') assert.ok(a.event || (a.effort === 'demanding' && a.kind === 'event'));
+          if (A.goal === 'skill') assert.ok(a.kind === 'skill' && ['months', 'year'].includes(a.time));
+          if (A.goal === 'trip') assert.ok((a.places.length || a.where) && ['days', 'weeks'].includes(a.time));
+        } else {
+          assert.ok(a.kind !== 'habit' && a.time !== 'year' && a.effort !== 'demanding' && !a.event, `${a.id}: month picks are gentle or moderate, not a habit, year-long or engine event`);
+          assert.ok(!['money', 'tech', 'earn', 'ai'].includes(a.category) || A.interests.includes(a.category), 'money, tech, work and AI only when asked for');
+          if (!isNear && a.category === 'move') move++;
+        }
+        if (isNear) return;   // the nearest fit is offered because it does NOT fit every setting
+        const C = A.country, pcs = a.pcs, tiedA = a.places.length > 0 || !!a.where, near = !!A.area && a.places.includes(A.area);
+        if (s.spend === 'free') assert.strictEqual(a.cost, 'free');
+        if (s.spend === 'u20') assert.ok(a.cost === 'free' || a.try, `${a.id}: under £20 only free or with a checked taster price`);
+        if (s.spend === 'low') assert.ok(['free', 'low'].includes(a.cost));
+        if (s.spend === 'mid') assert.ok(a.cost !== 'high');
+        if (s.time === 'afternoon' && !isGoal) assert.strictEqual(a.time, 'afternoon');
+        if (s.time === 'weekend' && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time));
+        if (s.taster && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && ['experience', 'skill'].includes(a.kind));
+        if (s.where === 'home') assert.ok(near || !tiedA, `${a.id}: close to home`);
+        if (s.where === 'daytrip') assert.ok(near && ['afternoon', 'days'].includes(a.time), `${a.id}: a day trip in the area`);
+        if (s.where === 'away') assert.ok(tiedA && !near && (!C || pcs.includes(C)), `${a.id}: away in the country`);
+        if (s.where === 'abroad') assert.ok(tiedA && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US')), `${a.id}: abroad`);
+        if (s.where === 'any' && C && tiedA) assert.ok(pcs.includes(C), `${a.id}: anywhere means in my country`);
+        if (!isGoal) assert.strictEqual(p.why.includes('asked'), !(s.where === 'any' && s.spend === 'any' && s.time === 'any' && !s.taster), 'says "as you asked" only for a set month');
+      });
+      if (m.none) assert.ok(!m.pick);
+    });
+    if (r.habit) { const h = byId[r.habit.id]; ids.push(h.id); assert.ok(A.pace === 'weekly' && h.kind === 'habit' && h.effort !== 'demanding'); }
+    assert.strictEqual(new Set(ids).size, ids.length, 'nothing twice in one year');
+    if (A.pace === 'few') assert.ok(n <= 4, 'a few big things: four at most');
+    if (!(A.interests.length === 1 && A.interests[0] === 'move')) assert.ok(move <= Math.ceil(Math.max(n, 3) / 3), 'sport no more than a third');
+    // swap: another that fits the same month, the rest of the year unchanged
+    const m = r.months.find(x => x.pick && !x.pick.why.includes('goal'));
+    if (m) {
+      const r2 = P.swapYear(acts, ans, r, m.month, { today: T, seed: 's' + k, items }), m2 = r2.months.find(x => x.month === m.month);
+      r2.months.forEach(x => { if (x.month !== m.month) assert.deepStrictEqual(x, r.months.find(y => y.month === x.month)); });
+      if (m2.swapNone) assert.strictEqual(m2.pick.id, m.pick.id); else {
+        assert.notStrictEqual(m2.pick.id, m.pick.id); assert.ok(!r.months.some(x => x.pick && x.pick.id === m2.pick.id), 'never one already in the year');
+        assert.deepStrictEqual(m2.seen, [m.pick.id, m2.pick.id]);
+      }
+    }
+    const mix = P.yearMix(r, acts);
+    assert.strictEqual(mix.free + mix.low + mix.mid + mix.high, mix.n);
+    assert.strictEqual(mix.n, n + (r.habit ? 1 : 0));
+  }
+});
+t('suggestYear: under £20 / $25 only from checked taster prices; the answers are cleaned; honest gaps', () => {
+  const T = '2026-12-18', base = acts.find(a => a.cost === 'mid' && a.time === 'afternoon' && a.kind === 'experience' && !a.when.length && !a.places.length && !a.where && !a.dates && a.regions.includes('uk') && a.regions.includes('us'));
+  const mk = (id, tr) => Object.assign({}, base, { id, title: id, try: tr });
+  const fresh = { what: 'one taster session', url: 'https://example.org', label: 'Example', checked: '2026-12-01', from: false };
+  const pool = [mk('a-15', Object.assign({ gbp: 15, usd: 30 }, fresh)), mk('a-25', Object.assign({ gbp: 25, usd: 20 }, fresh)), mk('a-old', Object.assign({ gbp: 5, usd: 5 }, fresh, { checked: '2026-01-01' })), mk('a-none', undefined)];
+  const offs = Object.fromEntries(Array.from({ length: 12 }, (_, i) => ['2027-' + String(i + 1).padStart(2, '0'), { off: true }]));
+  const ans = c => ({ country: c, pace: 'most', months: Object.assign({}, offs, { '2027-03': { spend: 'u20' } }) });
+  const got = c => { const m = P.suggestYear(pool, ans(c), { today: T }).months.find(x => x.month === '2027-03'); return m.pick ? m.pick.id : null; };
+  assert.strictEqual(got('GB'), 'a-15', 'UK: £15 fits, £25 does not');
+  assert.strictEqual(got('US'), 'a-25', 'US: $20 fits, $30 does not');
+  assert.strictEqual(got(''), null, 'elsewhere: both prices must fit');
+  const m = P.suggestYear(pool.filter(a => a.id === 'a-old' || a.id === 'a-none'), ans('GB'), { today: T }).months.find(x => x.month === '2027-03');
+  assert.ok(m.none && !m.pick, 'a price read more than six months ago, or none, is never shown under £20');
+  assert.ok(m.nearest && m.relaxed === 'spend', 'the nearest fit is offered, saying which setting it loosens');
+  // cleaning: junk in, sensible answers out
+  const A = P.yearAnswers({ interests: ['move', 'x y', 3, 'move'], country: 'FR', area: '<b>', pace: 'loads', goal: 'fame', start: '2020-01', months: { '2027-01': { where: 'moon', spend: 'free', off: 'yes' }, nope: {}, '2027-02': {} } }, { today: '2026-12-02' });
+  assert.deepStrictEqual(A, { interests: ['move'], country: '', area: '', pace: 'most', goal: '', start: '2026-12', months: { '2027-01': { where: 'any', spend: 'free', time: 'any', taster: false, off: false } } });
+  // a day trip with no area: nothing fits, and the nearest fit is close to home
+  const d = P.suggestYear(acts, { country: 'GB', months: { '2027-04': { where: 'daytrip' } } }, { today: T }).months.find(x => x.month === '2027-04');
+  assert.ok(d.none && d.nearest && d.relaxed === 'where');
+  // something saved for later comes first when it fits
+  const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
+  const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });
+  assert.ok(r.months.some(x => x.pick && x.pick.id === want.id && x.pick.why.includes('list')), 'on your list is picked');
+});
 console.log(n + ' tests passed');
