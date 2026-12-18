@@ -9,10 +9,10 @@ category: explore
 label: Lists to tick off
 h1: 'Lists to tick off: national parks, high points, trails and more'
 seo_title: 'Lists to tick off: national parks, high points and more'
-description: 'Every US national park, the 50 state high points, the 15 UK national parks and the National Trails: each list in full from the body that keeps it, with a box to tick for each.'
+description: 'US, UK and Canadian national parks, the 50 state high points, National Trails, Scotland''s Great Trails and the UK''s World Heritage Sites: each list in full from the body that keeps it, with a box to tick for each.'
 lead: Some of the best plans come with a list. Here are the famous ones in full, taken from the bodies that keep them, with a box to tick for each one you have done.
 intro:
-- 'People keep lists like these for years: every national park, every state''s highest point, every long-distance trail. Each list here comes from the organization that keeps it, with a link to its own page and the date we opened it.'
+- 'People keep lists like these for years: every national park, every state''s highest point, every long-distance trail, every World Heritage Site in a country. Each list here comes from the organization that keeps it, with a link to its own page and the date we opened it.'
 - Open a list to see every entry and tick the ones you have done. Your ticks stay in your browser on that device; nothing is sent to us. More lists are on the way, including Scotland's Munros once we can read the Scottish Mountaineering Club's own list in full.
 activities:
 - visit-every-us-national-park
@@ -20,6 +20,7 @@ activities:
 - visit-all-15-uk-national-parks
 - walk-a-national-trail
 - collect-national-park-passport-stamps
+- unesco-world-heritage-site
 tags:
 - tick off
 - bucket list
@@ -32,6 +33,11 @@ tags:
 - peak bagging
 - munros
 - wainwrights
+- canada
+- parks canada
+- great trails
+- world heritage
+- unesco
 finder_title: Find a list
 search_hint: List, place or item
 noun_one: a list
@@ -564,6 +570,327 @@ events:
     url: https://www.nationaltrail.co.uk/en_GB/trails/the-ridgeway/
   - name: Yorkshire Wolds Way
     url: https://www.nationaltrail.co.uk/en_GB/trails/yorkshire-wolds-way/
+- id: canada-national-parks
+  name: Canada's national parks and park reserves
+  type: parks
+  continent: canada
+  country: Canada
+  what: The national parks and national park reserves in Parks Canada's park finder, from Banff and Jasper to Gros Morne, Wood Buffalo and Point Pelee.
+  authority: Parks Canada
+  count: 48
+  count_text: 48 in Parks Canada's national park finder
+  notes:
+  - 'Parks Canada says: "There are 37 national parks and 11 national park reserves in Canada." Its park finder lists 48 places, including Rouge National Urban Park and Kluane National Park and Reserve, and the list below follows the finder.'
+  - Parks Canada also looks after national historic sites and national marine conservation areas. They are not on this list.
+  start:
+  - 'Tick the ones you have already been to, then pick one you have never seen.'
+  - 'Look the park up in Parks Canada''s park finder, then read the park''s own page before you go.'
+  - 'Decide what counts as a visit for you (a night, a walk, or simply getting there) and keep to it, so the list means something to you.'
+  safety: Some of these parks are remote mountain, coastal or Arctic country. Check the park's own page and the local advice before you go, and in an emergency in Canada call 911.
+  link:
+    label: 'Parks Canada: National parks'
+    url: https://parks.canada.ca/pn-np
+    checked: '2026-12-18'
+  more:
+  - label: 'Parks Canada: Find a national park'
+    url: https://parks.canada.ca/pn-np/recherche-parcs-parks-search
+    checked: '2026-12-18'
+  items_source:
+    label: 'Parks Canada''s national park finder'
+    url: https://parks.canada.ca/pn-np/recherche-parcs-parks-search
+    checked: '2026-12-18'
+  items:
+  - name: 'Akami-Uapishkᵁ-KakKasuak-Mealy Mountains National Park Reserve'
+  - name: 'Aulavik National Park'
+  - name: 'Auyuittuq National Park'
+  - name: 'Banff National Park'
+  - name: 'Bruce Peninsula National Park'
+  - name: 'Cape Breton Highlands National Park'
+  - name: 'Elk Island National Park'
+  - name: 'Forillon National Park'
+  - name: 'Fundy National Park'
+  - name: 'Georgian Bay Islands National Park'
+  - name: 'Glacier National Park'
+  - name: 'Grasslands National Park'
+  - name: 'Gros Morne National Park'
+  - name: 'Gulf Islands National Park Reserve'
+  - name: 'Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site'
+  - name: 'Ivvavik National Park'
+  - name: 'Jasper National Park'
+  - name: 'Kejimkujik National Park and National Historic Site'
+  - name: 'Kluane National Park and Reserve'
+  - name: 'Kootenay National Park'
+  - name: 'Kouchibouguac National Park'
+  - name: 'La Mauricie National Park'
+  - name: 'Mingan Archipelago National Park Reserve'
+  - name: 'Mount Revelstoke National Park'
+  - name: 'Nahanni National Park Reserve'
+  - name: 'Nááts''įhch''oh National Park Reserve'
+  - name: 'Pacific Rim National Park Reserve'
+  - name: 'Point Pelee National Park'
+  - name: 'Prince Albert National Park'
+  - name: 'Prince Edward Island National Park'
+  - name: 'Pukaskwa National Park'
+  - name: 'Qausuittuq National Park'
+  - name: 'Quttinirpaaq National Park'
+  - name: 'Riding Mountain National Park'
+  - name: 'Rouge National Urban Park'
+  - name: 'Sable Island National Park Reserve'
+  - name: 'Sirmilik National Park'
+  - name: 'Terra Nova National Park'
+  - name: 'Thaidene Nëné National Park Reserve'
+  - name: 'Thousand Islands National Park'
+  - name: 'Torngat Mountains National Park'
+  - name: 'Tuktut Nogait National Park'
+  - name: 'Ukkusiksalik National Park'
+  - name: 'Vuntut National Park'
+  - name: 'Wapusk National Park'
+  - name: 'Waterton Lakes National Park'
+  - name: 'Wood Buffalo National Park'
+  - name: 'Yoho National Park'
+- id: scotlands-great-trails
+  name: Scotland's Great Trails
+  type: trails
+  continent: uk
+  country: Scotland
+  activity: walk-west-highland-way
+  what: Scotland's nationally promoted trails, from the West Highland Way and the Great Glen Way to coastal paths in Fife, Ayrshire and Berwickshire.
+  authority: NatureScot
+  count: 29
+  count_text: 29 routes
+  notes:
+  - 'NatureScot says each of the routes is distinctively waymarked, largely off road and has a range of visitor services, and each is at least 25 miles (40 km) long, so they suit day trips as well as multi-day walks. Together they give over 1,900 miles (about 3,000 km) of path from the Borders to the Highlands.'
+  - 'Not every route is a footpath across the hills: the list includes the Great Glen Canoe Trail and the Forth and Clyde Canal and Union Canal towpaths.'
+  - NatureScot groups the routes by theme (source to sea, coastal, historical, transport and travel, and mountain and loch), and the list below keeps its groups.
+  start:
+  - 'Tick any you have walked, even in part, then choose a whole one as your next goal.'
+  - 'For a first long walk, choose a route you can walk in day sections from home or one base, coming back each evening.'
+  - 'Open the route''s own page from the list below where we link it, or from NatureScot''s page, to plan the walk.'
+  safety: Check the route's own advice and the forecast before you set off, and in an emergency in the UK call 999 (911 in the US).
+  link:
+    label: 'NatureScot: Scotland''s Great Trails'
+    url: https://www.nature.scot/enjoying-outdoors/routes-explore/scotlands-great-trails
+    checked: '2026-12-18'
+  items_source:
+    label: 'NatureScot''s list of Scotland''s Great Trails'
+    url: https://www.nature.scot/enjoying-outdoors/routes-explore/scotlands-great-trails
+    checked: '2026-12-18'
+  items:
+  - name: 'Annandale Way'
+    group: Source to sea routes
+  - name: 'Clyde Walkway'
+    group: Source to sea routes
+    url: https://visitlanarkshire.com/plan-your-trip/routes-guides/clyde-walkway/
+  - name: 'River Ayr Way'
+    group: Source to sea routes
+    url: https://eastayrshireleisure.com/countryside-outdoor/the-river-ayr-way/
+  - name: 'Speyside Way'
+    group: Source to sea routes
+    url: https://www.speysideway.co.uk/
+  - name: 'Arran Coastal Way'
+    group: Coastal trails
+  - name: 'Ayrshire Coastal Path'
+    group: Coastal trails
+    url: https://www.ayrshirecoastalpath.org/
+  - name: 'Berwickshire Coastal Path'
+    group: Coastal trails
+    url: https://www.scotborders.gov.uk/directory_record/7469/berwickshire_coastal_path
+  - name: 'Fife Coastal Path'
+    group: Coastal trails
+    url: https://fifecoastandcountrysidetrust.co.uk/walks/fife-coastal-path/
+  - name: 'John Muir Way'
+    group: Coastal trails
+    url: https://www.johnmuirtrust.org/john-muir-way
+  - name: 'Kintyre Way'
+    group: Coastal trails
+    url: https://thekintyreway.com/
+  - name: 'Moray Coast Trail'
+    group: Coastal trails
+    url: https://www.morayways.org.uk/routes/the-moray-coast-trail/?routeid=116
+  - name: 'Mull of Galloway Trail'
+    group: Coastal trails
+    url: https://www.scotlandsgreattrails.com/trail/mull-galloway-trail/
+  - name: 'West Island Way'
+    group: Coastal trails
+  - name: 'Borders Abbeys Way'
+    group: Historical trails
+    url: https://www.scotborders.gov.uk/bordersabbeysway/
+  - name: 'Cateran Trail'
+    group: Historical trails
+    url: https://www.pkct.org/cateran-trail
+  - name: 'Cross Borders Drove Road'
+    group: Historical trails
+    url: https://www.scotlandsgreattrails.com/trail/cross-borders-drove-road/
+  - name: 'Rob Roy Way'
+    group: Historical trails
+    url: https://www.robroyway.com/
+  - name: 'Romans and Reivers Route'
+    group: Historical trails
+  - name: 'St Cuthbert''s Way'
+    group: Historical trails
+  - name: 'Dava Way'
+    group: Transport and travel routes
+    url: https://davaway.org.uk/
+  - name: 'Formartine and Buchan Way'
+    group: Transport and travel routes
+    url: https://www.aberdeenshire.gov.uk/paths-and-outdoor-access/long-distance-routes/formartine-and-buchan-way/
+  - name: 'Forth and Clyde Canal and Union Canal towpaths'
+    group: Transport and travel routes
+    url: https://www.scottishcanals.co.uk/visit/things-to-do/running-walking-hiking/forth-clyde-and-union-canals-walk
+  - name: 'Great Glen Canoe Trail'
+    group: Mountain and loch trails
+  - name: 'Great Glen Way'
+    group: Mountain and loch trails
+    url: https://www.highland.gov.uk/greatglenway/
+  - name: 'Loch Lomond & Cowal Way'
+    group: Mountain and loch trails
+    url: https://www.lochlomondandcowalway.org/
+  - name: 'Southern Upland Way'
+    group: Mountain and loch trails
+    url: https://dgtrails.org/southern-upland-way/
+  - name: 'The Great Trossachs Path'
+    group: Mountain and loch trails
+    url: https://www.thegreattrossachsforest.co.uk/the-great-trossachs-path
+  - name: 'Three Lochs Way'
+    group: Mountain and loch trails
+  - name: 'West Highland Way'
+    group: Mountain and loch trails
+    url: https://www.westhighlandway.org/
+- id: uk-world-heritage-sites
+  name: The UK's World Heritage Sites
+  type: heritage
+  continent: uk
+  country: United Kingdom
+  activity: unesco-world-heritage-site
+  what: The places UNESCO lists for the United Kingdom on the World Heritage List, from Stonehenge and the City of Bath to the Giant's Causeway and St Kilda, with a few far from Britain such as the historic town of St George in Bermuda.
+  authority: UNESCO
+  count: 35
+  count_text: 35 properties (29 cultural, 5 natural, 1 mixed)
+  notes:
+  - UNESCO's page for the United Kingdom of Great Britain and Northern Ireland lists 35 properties inscribed on the World Heritage List. The list below keeps its groups (cultural, natural and mixed) and its names.
+  - 'A few are far from Britain. UNESCO describes Henderson Island as a remote, uninhabited coral atoll in the Pitcairn Island group of the eastern South Pacific, where a visit needs a licence from the Governor.'
+  start:
+  - 'Tick the ones you have already been to: many people find they have seen more than they thought.'
+  - 'Open a site''s UNESCO page from the list below and read why it was inscribed, then go and look for those features.'
+  - Start with the sites nearest home, then plan a trip around one further away.
+  link:
+    label: 'UNESCO World Heritage Convention: United Kingdom of Great Britain and Northern Ireland'
+    url: https://whc.unesco.org/en/statesparties/gb/
+    checked: '2026-12-18'
+  more:
+  - label: 'UNESCO World Heritage Centre: Henderson Island'
+    url: https://whc.unesco.org/en/list/487/
+    checked: '2026-12-18'
+  items_source:
+    label: 'UNESCO''s list of the United Kingdom''s World Heritage properties'
+    url: https://whc.unesco.org/en/statesparties/gb/
+    checked: '2026-12-18'
+  items:
+  - name: 'Blaenavon Industrial Landscape'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/984/
+  - name: 'Blenheim Palace'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/425/
+  - name: 'Canterbury Cathedral, St Augustine''s Abbey, and St Martin''s Church'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/496/
+  - name: 'Castles and Town Walls of King Edward in Gwynedd'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/374/
+  - name: 'City of Bath'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/428/
+  - name: 'Cornwall and West Devon Mining Landscape'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1215/
+  - name: 'Derwent Valley Mills'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1030/
+  - name: 'Durham Castle and Cathedral'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/370/
+  - name: 'Frontiers of the Roman Empire'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/430/
+  - name: 'Gorham''s Cave Complex'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1500/
+  - name: 'Heart of Neolithic Orkney'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/514/
+  - name: 'Historic Town of St George and Related Fortifications, Bermuda'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/983/
+  - name: 'Ironbridge Gorge'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/371/
+  - name: 'Jodrell Bank Observatory'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1594/
+  - name: 'Maritime Greenwich'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/795/
+  - name: 'Moravian Church Settlements'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1468/
+  - name: 'New Lanark'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/429/
+  - name: 'Old and New Towns of Edinburgh'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/728/
+  - name: 'Palace of Westminster and Westminster Abbey including Saint Margaret''s Church'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/426/
+  - name: 'Pontcysyllte Aqueduct and Canal'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1303/
+  - name: 'Royal Botanic Gardens, Kew'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1084/
+  - name: 'Saltaire'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1028/
+  - name: 'Stonehenge, Avebury and Associated Sites'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/373/
+  - name: 'Studley Royal Park including the Ruins of Fountains Abbey'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/372/
+  - name: 'The English Lake District'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/422/
+  - name: 'The Forth Bridge'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1485/
+  - name: 'The Great Spa Towns of Europe'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1613/
+  - name: 'The Slate Landscape of Northwest Wales'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1633/
+  - name: 'Tower of London'
+    group: Cultural
+    url: https://whc.unesco.org/en/list/488/
+  - name: 'Dorset and East Devon Coast'
+    group: Natural
+    url: https://whc.unesco.org/en/list/1029/
+  - name: 'Giant''s Causeway and Causeway Coast'
+    group: Natural
+    url: https://whc.unesco.org/en/list/369/
+  - name: 'Gough and Inaccessible Islands'
+    group: Natural
+    url: https://whc.unesco.org/en/list/740/
+  - name: 'Henderson Island'
+    group: Natural
+    url: https://whc.unesco.org/en/list/487/
+  - name: 'The Flow Country'
+    group: Natural
+    url: https://whc.unesco.org/en/list/1722/
+  - name: 'St Kilda'
+    group: Mixed
+    url: https://whc.unesco.org/en/list/387/
 guides:
 - slug: how-to-choose-a-list
   title: How to choose a list and start ticking it off
