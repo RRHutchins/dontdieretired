@@ -334,11 +334,11 @@ events:
   format: single
   month: [6]
   entry: [ballot, charity, qualifier]
-  entry_note: Places are by lottery (entries 1 to 15 November, results 21 November; one entry per person); the site does not print the year beside these dates. Guaranteed but limited charity entries are first come, first served. Volunteers with 10+ hours skip the lottery, and coins won at qualifier races can be redeemed for the 200 or 100 mile events.
-  note: The 2027 event runs 3 to 6 June 2027 in Emporia. 2027 routes are still being planned.
-  link: {label: 'UNBOUND Gravel: Registration & Ways To Race', url: 'https://www.unboundgravel.com/registration/', checked: '2026-11-20'}
+  entry_note: 'Most places are by lottery: entries for the XL, 200, 100, 50 and 25 mile ran 1 to 15 November 2026, with results on 21 November. When we checked on 18 December the 25 mile, Juniors and Kids Crit were still open. Other ways in: limited charity spots (first come, first served), qualifier races such as Big Sugar Gravel, coaching or training-camp packages with guaranteed entry, and volunteering 10+ hours.'
+  note: The 2027 event runs 3 to 6 June 2027 in Emporia.
+  link: {label: 'UNBOUND Gravel: Registration & Ways To Race', url: 'https://www.unboundgravel.com/registration/', checked: '2026-12-18'}
   more:
-  - {label: 'UNBOUND Gravel: Home', url: 'https://www.unboundgravel.com/', checked: '2026-11-20'}
+  - {label: 'UNBOUND Gravel: Home', url: 'https://www.unboundgravel.com/', checked: '2026-12-18'}
 - id: cape-town-cycle-tour
   name: Cape Town Cycle Tour
   series: sportive
@@ -368,8 +368,10 @@ events:
   month: [11]
   entry: [register]
   entry_note: Enter online and pick a start group by expected finish time. Children from 12 can ride with an adult (one to one); riding alone needs age 15 or over.
-  note: The next ride is on 28 November 2026. Riders must be past Tūrangi by 3.15pm, and anyone unlikely to finish by 7pm may be taken off the course. E-bikes are timed separately.
+  note: The 2027 ride is on 27 November 2027 (the organizer's save-the-date); the 2026 ride was its 48th. Riders must be past Tūrangi by 3.15pm, and anyone unlikely to finish by 7pm may be taken off the course. E-bikes are timed separately.
   link: {label: 'Lake Taupo Cycle Challenge: Shimano Round the Lake', url: 'https://www.cyclechallenge.com/round-the-lake', checked: '2026-11-20'}
+  more:
+  - {label: 'Lake Taupo Cycle Challenge: Home', url: 'https://www.cyclechallenge.com/', checked: '2026-12-18'}
 - id: paris-brest-paris
   name: Paris-Brest-Paris Randonneur
   series: audax
@@ -643,6 +645,267 @@ events:
   entry_note: Register online. Only long-course finishers are ranked; the top 10% of each age group earn a Qualifier Corral spot at GFNY World events.
   note: The 2027 event is March 14, 2027, finishing at Parador Pedro Figari on Playa Mansa. The organizer notes the Punta Ballena climb, about 10 km from the finish, and says road works on the route are expected to be finished in time.
   link: {label: 'GFNY Punta del Este: Course', url: 'https://puntadeleste.gfny.com/course/?lang=en', checked: '2026-12-12'}
+- id: cyclotour-du-leman
+  name: Cyclotour du Léman
+  series: sportive
+  place: Round Lake Geneva from Lausanne
+  country: Switzerland
+  continent: europe
+  km: [176, 112, 64]
+  distances: 176 km (about 109 miles) round the lake from Lausanne, 112 km (about 70 miles) from Evian to Lausanne, 64 km (about 40 miles) from Lausanne to Evian
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register online. The 2026 rules let anyone aged 16 or over take part, with or without a racing licence, and cap the field at 4,000 riders.
+  note: The 2027 ride is on Sunday 3 October 2027. It is not a race, with no timing or ranking ("No race. Just pace."), and the roads stay open to normal traffic, with time checks at Evian and Versoix on the full lap.
+  link: {label: 'Cyclotour du Léman: Tour du lac Léman à vélo', url: 'https://cyclotour.ch/?lang=en', checked: '2026-12-18'}
+  more:
+  - {label: 'Cyclotour du Léman: Règlement 2026 (PDF, in French)', url: 'https://cyclotour.ch/assets/documents/reglement_fr_26_v04.pdf', checked: '2026-12-18'}
+  - {label: 'Lausanne Tourisme: Cyclotour du Léman', url: 'https://www.lausanne-tourisme.ch/en/event/cyclotour-du-leman/', checked: '2026-12-18'}
+- id: etape-loch-ness
+  name: Etape Loch Ness
+  series: sportive
+  place: Inverness and round Loch Ness
+  country: Scotland
+  continent: europe
+  km: [106]
+  distances: 66 miles (about 106 km) on closed roads round Loch Ness
+  climb: 900 m (about 2,950 ft) of ascent, including the 4.8-mile (7.7 km) climb past Glendoe, which gains 380 m (about 1,250 ft)
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [charity]
+  entry_note: General entry for 2027 has sold out, but places are still available through charities. Riders must be 17 or over on the day, entries cannot be transferred, and there are no entries on the event weekend.
+  note: The 2027 ride is on Sunday 25 April 2027 on roads closed to traffic. Riders are chip-timed, with a timed King and Queen of the Mountain section, and must hold an average of 13 mph (about 21 km/h); the roads reopen 5 hours 38 minutes after the last wave starts.
+  link: {label: 'Caledonian Group Events: Etape Loch Ness', url: 'https://www.caledoniangroupevents.co.uk/etape-loch-ness/event/etape-loch-ness', checked: '2026-12-18'}
+  more:
+  - {label: 'Caledonian Group Events: Etape Loch Ness FAQ', url: 'https://caledoniangroupevents.co.uk/etape-loch-ness/event-info/faqs', checked: '2026-12-18'}
+- id: stelvio-santini
+  name: The Stelvio Santini
+  series: sportive
+  place: Bormio to the Stelvio Pass
+  country: Italy
+  continent: europe
+  km: [130, 108, 64]
+  distances: 'Long route 130 km (about 81 miles), medium 108 km (about 67 miles), short 64 km (about 40 miles); every route finishes at the top of the Stelvio Pass'
+  climb: 4,270 m (about 14,010 ft) on the long route, 3,050 m (about 10,010 ft) on the medium and 2,280 m (about 7,480 ft) on the short
+  terrain: [road, mountain]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: Register with the organizer, and check its rules for any licence or medical certificate requirements before booking (the Bormio tourist board pages we checked do not list them).
+  note: The 2027 ride is on 6 June 2027. Only the long route also climbs the Mortirolo. For the 2026 edition, the timing chip was for safety only and no ranking was made, and the short route was also open to e-bikes, with no charging on the way.
+  link: {label: 'Bormio: The Stelvio Santini Road', url: 'https://www.bormio.eu/en/eventi/experience/la-stelvio-santini-road', checked: '2026-12-18'}
+  more:
+  - {label: 'Bormio: The Stelvio Santini, 14th edition', url: 'https://www.bormio.eu/en/eventi/the-stelvio-santini-14th-edition', checked: '2026-12-18'}
+- id: liege-bastogne-liege-challenge
+  name: Liège-Bastogne-Liège Challenge
+  series: sportive
+  place: Banneux, near Liège
+  country: Belgium
+  continent: europe
+  km: [250, 163, 80]
+  distances: 250 km (about 155 miles), 163 km (about 101 miles) and 80 km (about 50 miles), all starting from Banneux
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Pre-register online until 23:59 on Friday 23 April 2027 or until all places are filled; the ride is limited to 8,000 riders. Entry includes accident insurance, which does not cover you without a helmet.
+  note: The 2027 ride is on Saturday 24 April 2027, with three routes starting from Banneux.
+  link: {label: 'Liège-Bastogne-Liège Challenge: Homepage', url: 'https://lblchallenge.be/en/homepage/', checked: '2026-12-18'}
+  more:
+  - {label: 'Liège-Bastogne-Liège Challenge: Register', url: 'https://lblchallenge.be/en/register', checked: '2026-12-18'}
+- id: tour-des-stations
+  name: Tour des Stations
+  series: independent
+  place: Le Châble to Verbier, Valais
+  country: Switzerland
+  continent: europe
+  km: [241, 185, 132, 77]
+  distances: 'Ultrafondo "The Everest" 241 km (about 150 miles), Superfondo 185 km (about 115 miles), Granfondo 132 km (about 82 miles) and Mediofondo 77 km (about 48 miles)'
+  climb: 8,848 m (about 29,030 ft) on the Ultrafondo, 7,000 m (about 22,970 ft) on the Superfondo, 4,700 m (about 15,420 ft) on the Granfondo, 3,000 m (about 9,840 ft) on the Mediofondo
+  terrain: [road, mountain]
+  format: single
+  month: [8]
+  entry: [register]
+  entry_note: Register with the organizer and check its rules and roadbook, which sets the intermediate time limits.
+  note: The 2027 edition is on 27 and 28 August 2027, with the Superfondo, Granfondo and Mediofondo on Saturday 28 August. On those three, riders are timed to a finish at the Col de la Croix-de-Cœur, which closes at 8.30pm, then descend untimed to Verbier. The Ultrafondo is 241 km with 8,848 m of climbing in a single day.
+  link: {label: 'Tour des Stations: Infos', url: 'https://tourdesstations.ch/en/infos/', checked: '2026-12-18'}
+  more:
+  - {label: 'Tour des Stations: Granfondo', url: 'https://tourdesstations.ch/en/granfondo/', checked: '2026-12-18'}
+  - {label: 'Tour des Stations: Superfondo', url: 'https://tourdesstations.ch/en/superfondo/', checked: '2026-12-18'}
+  - {label: 'Tour des Stations: Mediofondo', url: 'https://tourdesstations.ch/en/mediofondo/', checked: '2026-12-18'}
+- id: amashova
+  name: Amashova
+  series: independent
+  place: Pietermaritzburg to Durban
+  country: South Africa
+  continent: africa
+  km: [106, 70, 40]
+  distances: 106 km (about 66 miles) from Pietermaritzburg City Hall, 70 km (about 43 miles) from Camperdown and 40 km (about 25 miles) from Westown, Shongweni; all finish in Durban
+  terrain: [road]
+  format: single
+  month: [8]
+  entry: [register]
+  entry_note: Register online. The organizer says every cyclist in a road event over 20 km needs a licence, and a day licence can be added to your entry; riders on the 106 km must be at least 14.
+  note: The 2027 ride is on Sunday 8 August 2027, with the 106 km starting at 7.30am under the Comrades Marathon gantry. The 106 km is on fully closed roads and is timed. The first event, in 1986, followed most of the Comrades Marathon route and was limited to 150 riders.
+  link: {label: 'Amashova: Route Description', url: 'https://www.shova.co.za/route-description/', checked: '2026-12-18'}
+  more:
+  - {label: 'Amashova: 106km Interesting Stuff', url: 'https://www.shova.co.za/106km-interesting-stuff/', checked: '2026-12-18'}
+  - {label: 'Amashova: History', url: 'https://www.shova.co.za/history/', checked: '2026-12-18'}
+- id: gfny-villavicencio
+  name: GFNY Villavicencio
+  series: gran-fondo
+  place: Villavicencio, Meta
+  country: Colombia
+  continent: south-america
+  km: [109, 76]
+  distances: Long course 109 km (about 68 miles); recreational medium course 76 km (about 47 miles)
+  climb: 1,308 m (about 4,290 ft) on the long course, 506 m (about 1,660 ft) on the medium
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: Register with GFNY; the announcement does not set out entry rules, so check the event's registration page.
+  note: The 2027 event is on 25 April 2027, starting and finishing at Parque Las Malocas. The long course climbs to Puerto de Buenavista, and GFNY says its events are fully timed with age-group competition.
+  link: {label: 'GFNY World: GFNY is back in Colombia', url: 'https://gfny.com/gfny-is-back-in-colombia/', checked: '2026-12-18'}
+- id: el-tour-de-tucson
+  name: El Tour de Tucson
+  series: gran-fondo
+  place: Tucson, Arizona
+  country: USA
+  continent: north-america
+  km: [164, 100, 50]
+  distances: 102 miles (about 164 km), 62 miles (100 km) and 32 miles (50 km), plus short fun rides
+  terrain: [road]
+  format: single
+  month: [11]
+  entry: [register]
+  entry_note: Register with Perimeter Bicycling; the site had not posted 2027 registration dates when we checked. Experienced riders on the longest routes can qualify for Platinum start corrals.
+  note: The 2027 ride is on November 20, 2027. Riders are chip-timed, results are posted, and there are placement awards (not for e-bikes); every finisher gets a medallion. Aid stations are about every 12 miles, and routes close at 4.30pm.
+  link: {label: 'El Tour de Tucson: El Tour Route', url: 'https://eltourdetucson.org/el-tour-de-tucson/route/', checked: '2026-12-18'}
+  more:
+  - {label: 'El Tour de Tucson: FAQs', url: 'https://eltourdetucson.org/faqs/', checked: '2026-12-18'}
+- id: triple-bypass
+  name: Triple Bypass
+  series: sportive
+  place: Evergreen to Avon, Colorado Rockies
+  country: USA
+  continent: north-america
+  km: [193, 129]
+  distances: 'Triple: 120 miles (about 193 km) on the organizer''s home page (its 2026 info page says 110 miles), from Evergreen to Avon; Double: 80 miles (about 129 km) from Empire to Avon'
+  climb: 'Over 10,000 ft (about 3,050 m) on the Triple (the organizer''s pages give 10,000+, 10,450 and 10,800 ft); 6,500 ft (about 1,980 m) on the Double'
+  terrain: [road, mountain]
+  format: single
+  month: [7]
+  entry: [register]
+  entry_note: Register with the organizer; the home page says registration opens January 1, and the 2026 ride sold out.
+  note: The 2027 ride is on July 10, 2027, over Juniper, Loveland and Vail Passes without cars. Cut-off times are enforced at aid stations. It is run by a nonprofit that donates to the communities the ride passes through.
+  link: {label: 'Triple Bypass: Home', url: 'https://www.triplebypass.org/', checked: '2026-12-18'}
+  more:
+  - {label: 'Triple Bypass: Triple Info 2026', url: 'https://www.triplebypass.org/triple-info-2026', checked: '2026-12-18'}
+- id: tour-de-lile-de-montreal
+  name: Tour de l'Île de Montréal
+  series: sportive
+  place: Montréal, Quebec
+  country: Canada
+  continent: north-america
+  km: [50, 30]
+  distances: 50 km (about 31 miles), or a shorter route the page gives as 30 km in its text and 25 km in its summary (about 16 to 19 miles)
+  terrain: [road]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: Registration is open. Children under 14 must ride with an adult, and children 12 and under ride free.
+  note: The page gives the next ride as Sunday, June 6, under its 2027 registration, on streets fully closed to traffic, at your own pace ("No clock here"). Part of Vélo Québec's Go vélo Montréal festival, the Tour has run for more than 40 years.
+  link: {label: 'Go vélo Montréal Festival: Tour de l''Île de Montréal', url: 'https://festivalgovelo.velo.qc.ca/en/evenement/tour-de-lile-de-montreal/', checked: '2026-12-18'}
+- id: princess-margaret-ride
+  name: The Princess Margaret Cancer Foundation Ride (Ride to Conquer Cancer)
+  series: charity
+  place: Toronto to Niagara via Hamilton, Ontario
+  country: Canada
+  continent: north-america
+  km: [200]
+  distances: Over 200 km (about 124 miles) over two days on the Classic Route, with two one-day routes (Toronto to Hamilton, or Niagara to Hamilton)
+  terrain: [road]
+  format: stage
+  month: [6]
+  entry: [charity]
+  entry_note: Every route has a fundraising minimum, and riders must be 16 to register and take part.
+  note: The 2027 ride is June 12 to 13, 2027, its 20th anniversary, with an overnight stop at McMaster University in Hamilton, where every rider is given a sleeping tent. The foundation calls it Canada's largest cycling fundraiser.
+  link: {label: 'The Princess Margaret Cancer Foundation: Ride to Conquer Cancer', url: 'https://thepmcf.ca/our-events/ride-to-conquer-cancer/', checked: '2026-12-18'}
+  more:
+  - {label: 'PMCF Ride: FAQ', url: 'https://pmcfride.ca/faq', checked: '2026-12-18'}
+  - {label: 'PMCF Ride: Choose your route', url: 'https://pmcfride.ca/choose-your-route', checked: '2026-12-18'}
+- id: sea-gull-century
+  name: Sea Gull Century
+  series: sportive
+  place: Salisbury University, Salisbury, Maryland
+  country: USA
+  continent: north-america
+  km: [161, 101, 64]
+  distances: 100 miles (about 161 km), 63 miles (about 101 km) and 40 miles (about 64 km)
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register online; the 2027 date had not been announced when we checked.
+  note: The 2026 ride was on Saturday, October 3. Rides start and finish on the Salisbury University campus, and the 100-mile tour stops at Assateague State Park at mile 69.3.
+  link: {label: 'Sea Gull Century: Home', url: 'https://seagullcentury.org/', checked: '2026-12-18'}
+  more:
+  - {label: 'Sea Gull Century: 2026 Rider Info', url: 'https://seagullcentury.org/rider-info/', checked: '2026-12-18'}
+- id: hilly-hundred
+  name: Hilly Hundred
+  series: sportive
+  place: Edgewood High School, Ellettsville, Indiana
+  country: USA
+  continent: north-america
+  km: [80, 48]
+  distances: Two days of riding, with a 30-mile (about 48 km) or 50-mile (about 80 km) route each day
+  terrain: [road]
+  format: stage
+  month: [10]
+  entry: [register]
+  entry_note: Register with the organizer; the 2027 date had not been announced when we checked.
+  note: The 2026 weekend ran October 2 to 4, its 58th, on back roads of Owen and Monroe County, with over 2,000 cyclists.
+  link: {label: 'Hilly Hundred: Home', url: 'https://hillyhundred.org/', checked: '2026-12-18'}
+  more:
+  - {label: 'Hilly Hundred: Event Info', url: 'https://hillyhundred.org/information', checked: '2026-12-18'}
+- id: ms-gong-ride
+  name: MS Gong Ride
+  series: charity
+  place: Sydney to Wollongong, New South Wales
+  country: Australia
+  continent: oceania
+  km: [80, 53]
+  distances: 80 km (about 50 miles) from Tempe or 53 km (about 33 miles) from Engadine, both finishing at Thomas Dalton Park, Wollongong
+  terrain: [road]
+  format: single
+  month: [11]
+  entry: [register]
+  entry_note: Register online; riders must be 12 or over on the day. It is a fundraising event, so check the fundraising details when you sign up.
+  note: The most recent ride was on Sunday 1 November 2026; no 2027 date was posted when we checked. The route goes through the Royal National Park and over the Sea Cliff Bridge.
+  link: {label: 'MS Gong Ride: Course', url: 'https://www.msgongride.org.au/the-event/course', checked: '2026-12-18'}
+  more:
+  - {label: 'MS Gong Ride: Home', url: 'https://www.msgongride.org.au/', checked: '2026-12-18'}
+- id: spring-cycle
+  name: Spring Cycle
+  series: sportive
+  place: North Sydney over the Harbour Bridge, New South Wales
+  country: Australia
+  continent: oceania
+  km: [50, 10]
+  distances: 50 km (about 31 miles) Classic Ride to Parramatta Park; 10 km (about 6 miles) City Ride to Pyrmont; both start at St Leonards Park, North Sydney
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register]
+  entry_note: Register online. Children riding their own bike must be 8 or older for the 10 km and 12 or older for the 50 km, and every child (15 or younger) rides with the parent or guardian nominated at registration.
+  note: The 2026 ride was on Sunday 11 October; a 2027 date was not posted when we checked. The organizers call it a community ride, not a race. The 10 km is on closed roads throughout and the 50 km for its first 10 km; finish cut-offs are 10.15am (10 km) and 1pm (50 km).
+  link: {label: 'Spring Cycle: Home', url: 'https://www.springcycle.com.au/', checked: '2026-12-18'}
+  more:
+  - {label: 'Spring Cycle: FAQs', url: 'https://www.springcycle.com.au/faqs', checked: '2026-12-18'}
 guides:
 - slug: your-first-sportive
   title: 'Your first sportive: how big organised bike rides work'
@@ -741,3 +1004,49 @@ guides:
   - {label: 'Quebrantahuesos: Quebrantahuesos', url: 'https://www.quebrantahuesos.com/en/quebrantahuesos-en/', checked: '2026-12-12'}
   - {label: 'GOV.UK: The Highway Code, Rules for cyclists (59 to 82)', url: 'https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82', checked: '2026-12-12'}
   - {label: 'NHTSA: Seven Smart Routes to Bicycle Safety (adults, September 2012)', url: 'https://www.nhtsa.gov/sites/nhtsa.gov/files/bikesafetyforadults.pdf', checked: '2026-12-12'}
+- slug: training-and-pacing-for-a-long-ride
+  title: 'Training and pacing for a long ride: getting to the finish of a big day'
+  short: Training and pacing for a long ride
+  seo_title: 'Training for a sportive or century ride: building up, pacing and cut-offs'
+  description: How to build up to a long organized ride, how far to ride in training, how to pace climbs and a 100-mile day, what cut-off times mean, and what to do in the last two weeks.
+  standfirst: British Cycling's advice for a long sportive comes down to riding most of the distance in training and not starting too hard. Here is that advice, set beside the weekly activity guidelines in the UK and US and the cut-off times of some rides in our finder.
+  detail:
+  - h: Start from the weekly guidelines
+    p: ['The NHS says adults should do at least 150 minutes of moderate intensity activity a week or 75 minutes of vigorous intensity activity, and strengthening activities that work all the major muscle groups on at least 2 days a week. It counts riding a bike as moderate activity and riding a bike fast or on hills as vigorous. In the US, the CDC sets the same weekly targets: 150 minutes of moderate-intensity activity, or 75 minutes of vigorous-intensity activity or an equivalent mix, and at least 2 days of muscle-strengthening activity.', 'Training for a big ride sits on top of that base. The NHS says to speak to your GP (family doctor) first if you have not exercised for some time, or if you have medical conditions or concerns.']
+  - h: How far to ride in training
+    p: ['British Cycling suggests following a structured training plan and says you do not need to ride the full event distance in training: aim for about 75 to 80% of it. It also suggests practising your fuelling and pacing on those training rides, so you know on the day what food, drink and effort you need.', 'Its advice for a first sportive is to pick an event that suits your ability, such as a low-key, possibly local event. Get used to riding in a group, ideally by joining a local club ride, and learn how a group rides together.']
+  - h: Pacing on the day
+    p: ['British Cycling''s pacing advice starts before the ride: know the route, and use the route card most organizers provide, which shows the elevation, to plan where the hard sections are and where you will need food and water. Check the forecast, the route card and road conditions the night before.', 'Hard climbs push you to your limit, and British Cycling points out you can only do that so many times, so a series of climbs calls for sensible pacing even when it feels too easy. On a 100-mile sportive, it warns, chasing other riders early can leave you with nothing after halfway. Wind, the group you ride with on the hardest sections and the type of road all change your time; it says B and C roads will often cut your average speed by 1 mph.', 'On the day, British Cycling''s first-sportive tips are not to go off too hard, to keep to the pacing you used in training, and to stick to the food you tested in training rather than trying new snacks at the feed stations.']
+  - h: Cut-off times and minimum speeds
+    p: ['Many big rides set cut-off times so roads can reopen and support can finish. Look them up before you enter and check your training rides against them. Some examples from our finder, from each organizer''s own page:']
+    table:
+      head: [Ride, What the organizer sets]
+      rows:
+      - ['Etape Loch Ness, Scotland', 'A minimum average of 13 mph (about 21 km/h); the roads reopen 5 hours 38 minutes after the last wave starts']
+      - ['El Tour de Tucson, Arizona', 'Routes close at 4.30pm, and route support ends then']
+      - ['Spring Cycle, Sydney', 'Finish cut-offs of 10.15am for the 10 km and 1pm for the 50 km']
+      - ['Cyclotour du Léman, Switzerland', 'Time checks at Evian and Versoix on the 176 km lap (2026 rules)']
+      - ['Tour des Stations, Switzerland', 'The timed finish at the Col de la Croix-de-Cœur closes at 8.30pm, with intermediate limits in the roadbook']
+  - h: The last two weeks
+    p: ['British Cycling says to expect less training in the weeks before the event, then a taper week and the event week. It suggests booking a bike service about two weeks out, so any new parts can arrive in time; not changing your diet in the final week, because a sudden change can upset your stomach on the day; and giving any new kit, including shorts and jerseys, a test run rather than saving it for the day.', 'Read all the pre-event information, including start times, the start location, any ID you need and parking. Pack from a kit checklist the night before, arrive early (expect queues for the toilets), go to the pre-ride briefing, and on open roads follow the rules of the road (the Highway Code in the UK).']
+  faq:
+  - {q: 'Do I need to ride the full distance before the event?', a: 'British Cycling says no: aim to ride about 75 to 80% of the event distance in training, and use those rides to practise your pacing and fuelling.'}
+  - {q: 'How fast do I need to ride?', a: 'It depends on the event''s cut-offs. Etape Loch Ness, for example, asks for a minimum average of 13 mph (about 21 km/h). Check the organizer''s page for your ride before you enter.'}
+  - {q: 'What pacing mistake should I avoid?', a: 'Starting too hard. British Cycling warns that chasing other riders early on a 100-mile sportive can leave you with nothing after halfway, and advises keeping to the pacing you used in training.'}
+  - {q: 'When should I get my bike serviced?', a: 'British Cycling suggests about two weeks before the event, so any new parts can be ordered and fitted in time.'}
+  kit:
+  - {name: Bike computer or GPS, why: 'Check it shows speed, distance and climbing, and that the battery lasts longer than your longest ride.', url: 'https://www.amazon.co.uk/s?k=gps+bike+computer'}
+  - {name: Padded cycling shorts, why: 'Check the sizing chart and the pad shape for your saddle, and test them on long training rides before the day.', url: 'https://www.amazon.co.uk/s?k=padded+cycling+bib+shorts'}
+  - {name: Top tube or frame bag, why: 'Check it fits your frame and holds the food you have tested in training within reach.', url: 'https://www.amazon.co.uk/s?k=bike+top+tube+bag'}
+  - {name: Indoor bike trainer, why: 'Check it fits your bike''s axle and wheel size and how loud it is, if you plan to train indoors in winter.', url: 'https://www.amazon.co.uk/s?k=indoor+bike+turbo+trainer'}
+  sources:
+  - {label: 'British Cycling: Riding your first sportive, top 10 tips', url: 'https://www.britishcycling.org.uk/knowledge/skills/get-started/article/izn20180503-Riding-your-first-sportive---Top-10-tips-0', checked: '2026-12-18'}
+  - {label: 'British Cycling: Pacing your ride', url: 'https://www.britishcycling.org.uk/sportives/article/sp-Sportive-Tips---Pacing-your-ride-0', checked: '2026-12-18'}
+  - {label: 'British Cycling: The final build up to a sportive', url: 'https://www.britishcycling.org.uk/knowledge/article/izn20130424-The-final-countdown-0', checked: '2026-12-18'}
+  - {label: 'NHS: Physical activity guidelines for adults aged 19 to 64 (reviewed 22 May 2024)', url: 'https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/', checked: '2026-12-18'}
+  - {label: 'CDC: Adult Activity: An Overview', url: 'https://www.cdc.gov/physical-activity-basics/guidelines/adults.html', checked: '2026-12-18'}
+  - {label: 'Caledonian Group Events: Etape Loch Ness', url: 'https://www.caledoniangroupevents.co.uk/etape-loch-ness/event/etape-loch-ness', checked: '2026-12-18'}
+  - {label: 'El Tour de Tucson: El Tour Route', url: 'https://eltourdetucson.org/el-tour-de-tucson/route/', checked: '2026-12-18'}
+  - {label: 'Spring Cycle: FAQs', url: 'https://www.springcycle.com.au/faqs', checked: '2026-12-18'}
+  - {label: 'Cyclotour du Léman: Règlement 2026 (PDF, in French)', url: 'https://cyclotour.ch/assets/documents/reglement_fr_26_v04.pdf', checked: '2026-12-18'}
+  - {label: 'Tour des Stations: Infos', url: 'https://tourdesstations.ch/en/infos/', checked: '2026-12-18'}
