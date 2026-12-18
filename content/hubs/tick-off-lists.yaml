@@ -9,7 +9,7 @@ category: explore
 label: Lists to tick off
 h1: 'Lists to tick off: national parks, high points, trails and more'
 seo_title: 'Lists to tick off: national parks, high points and more'
-description: 'US, UK and Canadian national parks, the 50 state high points, National Trails, Scotland''s Great Trails and the UK''s World Heritage Sites: each list in full from the body that keeps it, with a box to tick for each.'
+description: 'US, UK and Canadian national parks, the 50 state high points, National Trails, Scotland''s Great Trails and the UK and US World Heritage Sites: each list in full from the body that keeps it, with a box to tick for each.'
 lead: Some of the best plans come with a list. Here are the famous ones in full, taken from the bodies that keep them, with a box to tick for each one you have done.
 intro:
 - 'People keep lists like these for years: every national park, every state''s highest point, every long-distance trail, every World Heritage Site in a country. Each list here comes from the organization that keeps it, with a link to its own page and the date we opened it.'
@@ -662,14 +662,28 @@ events:
   - 'NatureScot says each of the routes is distinctively waymarked, largely off road and has a range of visitor services, and each is at least 25 miles (40 km) long, so they suit day trips as well as multi-day walks. Together they give over 1,900 miles (about 3,000 km) of path from the Borders to the Highlands.'
   - 'Not every route is a footpath across the hills: the list includes the Great Glen Canoe Trail and the Forth and Clyde Canal and Union Canal towpaths.'
   - NatureScot groups the routes by theme (source to sea, coastal, historical, transport and travel, and mountain and loch), and the list below keeps its groups.
+  - 'The official Scotland''s Great Trails site says NatureScot (formerly Scottish Natural Heritage) is the custodian of the name and defines the rules, and that only 29 routes currently meet them. NatureScot is not planning any changes to the list until it has finished a review of the brand. The site gives the trails'' lengths as 24 to 210 miles (40 to 340 km), while NatureScot''s own page says each is at least 25 miles.'
   start:
   - 'Tick any you have walked, even in part, then choose a whole one as your next goal.'
   - 'For a first long walk, choose a route you can walk in day sections from home or one base, coming back each evening.'
   - 'Open the route''s own page from the list below where we link it, or from NatureScot''s page, to plan the walk.'
-  safety: Check the route's own advice and the forecast before you set off, and in an emergency in the UK call 999 (911 in the US).
+  - 'Plan your days around a steady pace: the official trails site''s advice is that you are unlikely to keep up more than 2 to 2.5 mph (3.2 to 4 km/h) for hours on end.'
+  - 'NatureScot suggests booking accommodation or tent pitches in advance, or having a tour company do it, and sending bags ahead with a baggage transfer service on the longer routes.'
+  - 'Read the Scottish Outdoor Access Code before you go and use your access rights responsibly. If you walk with a dog, the trails site asks for extra care during lambing and the bird breeding season, roughly early March to the end of June.'
+  safety: 'Check the route''s own advice and the forecast before you set off. The official trails site advises carrying a map and compass and knowing how to use them, carrying a headtorch and an emergency whistle, planning conservatively, and not choosing a difficult trail or going alone in winter. In an emergency in the UK call 999 (911 in the US).'
   link:
     label: 'NatureScot: Scotland''s Great Trails'
     url: https://www.nature.scot/enjoying-outdoors/routes-explore/scotlands-great-trails
+    checked: '2026-12-18'
+  more:
+  - label: 'Scotland''s Great Trails: the trails'
+    url: https://www.scotlandsgreattrails.com/trails
+    checked: '2026-12-18'
+  - label: 'Scotland''s Great Trails: FAQs'
+    url: https://www.scotlandsgreattrails.com/faqs/
+    checked: '2026-12-18'
+  - label: 'National Trails: the trails'
+    url: https://www.nationaltrail.co.uk/en_GB/trails/
     checked: '2026-12-18'
   items_source:
     label: 'NatureScot''s list of Scotland''s Great Trails'
@@ -678,6 +692,7 @@ events:
   items:
   - name: 'Annandale Way'
     group: Source to sea routes
+    url: https://www.scotlandsgreattrails.com/trail/annandale-way/
   - name: 'Clyde Walkway'
     group: Source to sea routes
     url: https://visitlanarkshire.com/plan-your-trip/routes-guides/clyde-walkway/
@@ -689,6 +704,7 @@ events:
     url: https://www.speysideway.co.uk/
   - name: 'Arran Coastal Way'
     group: Coastal trails
+    url: https://www.scotlandsgreattrails.com/trail/arran-coastal-way/
   - name: 'Ayrshire Coastal Path'
     group: Coastal trails
     url: https://www.ayrshirecoastalpath.org/
@@ -712,6 +728,7 @@ events:
     url: https://www.scotlandsgreattrails.com/trail/mull-galloway-trail/
   - name: 'West Island Way'
     group: Coastal trails
+    url: https://www.scotlandsgreattrails.com/trail/west-island-way/
   - name: 'Borders Abbeys Way'
     group: Historical trails
     url: https://www.scotborders.gov.uk/bordersabbeysway/
@@ -726,6 +743,7 @@ events:
     url: https://www.robroyway.com/
   - name: 'Romans and Reivers Route'
     group: Historical trails
+    url: https://www.scotlandsgreattrails.com/trail/romans-reivers-route/
   - name: 'St Cuthbert''s Way'
     group: Historical trails
   - name: 'Dava Way'
@@ -739,6 +757,7 @@ events:
     url: https://www.scottishcanals.co.uk/visit/things-to-do/running-walking-hiking/forth-clyde-and-union-canals-walk
   - name: 'Great Glen Canoe Trail'
     group: Mountain and loch trails
+    url: https://www.scotlandsgreattrails.com/trail/great-glen-canoe-trail/
   - name: 'Great Glen Way'
     group: Mountain and loch trails
     url: https://www.highland.gov.uk/greatglenway/
@@ -753,6 +772,7 @@ events:
     url: https://www.thegreattrossachsforest.co.uk/the-great-trossachs-path
   - name: 'Three Lochs Way'
     group: Mountain and loch trails
+    url: https://www.scotlandsgreattrails.com/trail/three-lochs-way/
   - name: 'West Highland Way'
     group: Mountain and loch trails
     url: https://www.westhighlandway.org/
@@ -891,6 +911,150 @@ events:
   - name: 'St Kilda'
     group: Mixed
     url: https://whc.unesco.org/en/list/387/
+- id: us-world-heritage-sites
+  name: The US World Heritage Sites
+  type: heritage
+  continent: us
+  country: United States
+  activity: unesco-world-heritage-site
+  what: 'The places in the United States that UNESCO has inscribed on its World Heritage List, from Independence Hall and the Statue of Liberty to the Grand Canyon, Yellowstone and the Okefenokee Swamp.'
+  authority: UNESCO's World Heritage Centre
+  count: 27
+  count_text: 27 properties inscribed on the World Heritage List (13 cultural, 13 natural, 1 mixed)
+  notes:
+  - 'The newest is Okefenokee National Wildlife Refuge, in southeastern Georgia and northeastern Florida, inscribed in 2026. The National Park Service''s World Heritage page, last updated in January 2026, still says 26.'
+  - 'Two entries are shared with Canada and appear on both countries'' lists: the Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek parks and Waterton Glacier International Peace Park.'
+  - 'The National Park Service says most US World Heritage Sites are administered by the Park Service.'
+  start:
+  - 'Tick the ones you have seen. Several are also on the US national parks list, so a park trip can tick two lists at once.'
+  - 'Pick one near you to start. The list runs from Puerto Rico to Hawaii and from Philadelphia to New Mexico, and some are single buildings you can see in an afternoon.'
+  - 'Open the site''s own UNESCO page from the list below, then the page of whoever runs it on the ground (usually the National Park Service) for opening times, tours and bookings.'
+  - 'Decide what counts as a visit for you, so the list means something to you.'
+  safety: 'Several are big wild places. Check the park''s own page for conditions and closures before you go, and in an emergency call 911 (999 in the UK).'
+  link:
+    label: 'UNESCO World Heritage Centre: United States of America'
+    url: https://whc.unesco.org/en/statesparties/us
+    checked: '2026-12-18'
+  more:
+  - label: 'NPS: World Heritage in the United States'
+    url: https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm
+    checked: '2026-12-18'
+  - label: 'UNESCO: Okefenokee National Wildlife Refuge'
+    url: https://whc.unesco.org/en/list/1751/
+    checked: '2026-12-18'
+  items_source:
+    label: UNESCO's list of properties in the United States
+    url: https://whc.unesco.org/en/statesparties/us
+    checked: '2026-12-18'
+  items:
+  - name: "Cahokia Mounds State Historic Site"
+    where: inscribed 1982
+    group: Cultural
+    url: https://whc.unesco.org/en/list/198/
+  - name: "Chaco Culture"
+    where: inscribed 1987
+    group: Cultural
+    url: https://whc.unesco.org/en/list/353/
+  - name: "Hopewell Ceremonial Earthworks"
+    where: inscribed 2023
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1689/
+  - name: "Independence Hall"
+    where: inscribed 1979
+    group: Cultural
+    url: https://whc.unesco.org/en/list/78/
+  - name: "La Fortaleza and San Juan National Historic Site in Puerto Rico"
+    where: inscribed 1983
+    group: Cultural
+    url: https://whc.unesco.org/en/list/266/
+  - name: "Mesa Verde National Park"
+    where: inscribed 1978
+    group: Cultural
+    url: https://whc.unesco.org/en/list/27/
+  - name: "Monticello and the University of Virginia in Charlottesville"
+    where: inscribed 1987
+    group: Cultural
+    url: https://whc.unesco.org/en/list/442/
+  - name: "Monumental Earthworks of Poverty Point"
+    where: inscribed 2014
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1435/
+  - name: "Moravian Church Settlements"
+    where: inscribed 2015, 2024
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1468/
+  - name: "San Antonio Missions"
+    where: inscribed 2015
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1466/
+  - name: "Statue of Liberty"
+    where: inscribed 1984
+    group: Cultural
+    url: https://whc.unesco.org/en/list/307/
+  - name: "Taos Pueblo"
+    where: inscribed 1992
+    group: Cultural
+    url: https://whc.unesco.org/en/list/492/
+  - name: "The 20th-Century Architecture of Frank Lloyd Wright"
+    where: inscribed 2019
+    group: Cultural
+    url: https://whc.unesco.org/en/list/1496/
+  - name: "Carlsbad Caverns National Park"
+    where: inscribed 1995
+    group: Natural
+    url: https://whc.unesco.org/en/list/721/
+  - name: "Everglades National Park"
+    where: inscribed 1979
+    group: Natural
+    url: https://whc.unesco.org/en/list/76/
+  - name: "Grand Canyon National Park"
+    where: inscribed 1979
+    group: Natural
+    url: https://whc.unesco.org/en/list/75/
+  - name: "Great Smoky Mountains National Park"
+    where: inscribed 1983
+    group: Natural
+    url: https://whc.unesco.org/en/list/259/
+  - name: "Hawaii Volcanoes National Park"
+    where: inscribed 1987
+    group: Natural
+    url: https://whc.unesco.org/en/list/409/
+  - name: "Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek"
+    where: inscribed 1979, 1992, 1994
+    group: Natural
+    url: https://whc.unesco.org/en/list/72/
+  - name: "Mammoth Cave National Park"
+    where: inscribed 1981
+    group: Natural
+    url: https://whc.unesco.org/en/list/150/
+  - name: "Okefenokee National Wildlife Refuge"
+    where: inscribed 2026
+    group: Natural
+    url: https://whc.unesco.org/en/list/1751/
+  - name: "Olympic National Park"
+    where: inscribed 1981
+    group: Natural
+    url: https://whc.unesco.org/en/list/151/
+  - name: "Redwood National and State Parks"
+    where: inscribed 1980
+    group: Natural
+    url: https://whc.unesco.org/en/list/134/
+  - name: "Waterton Glacier International Peace Park"
+    where: inscribed 1995
+    group: Natural
+    url: https://whc.unesco.org/en/list/354/
+  - name: "Yellowstone National Park"
+    where: inscribed 1978
+    group: Natural
+    url: https://whc.unesco.org/en/list/28/
+  - name: "Yosemite National Park"
+    where: inscribed 1984
+    group: Natural
+    url: https://whc.unesco.org/en/list/308/
+  - name: "Papahānaumokuākea"
+    where: inscribed 2010
+    group: Mixed
+    url: https://whc.unesco.org/en/list/1326/
 guides:
 - slug: how-to-choose-a-list
   title: How to choose a list and start ticking it off
@@ -921,6 +1085,12 @@ guides:
       - - The National Trails of England and Wales
         - National Trails
         - Walking a whole long-distance route, in one go or in sections
+      - - Scotland's Great Trails
+        - NatureScot
+        - Walking, cycling, riding or paddling a long waymarked route, in one go or in sections
+      - - The US World Heritage Sites
+        - UNESCO's World Heritage Centre
+        - 'Visiting each place: some are single buildings, others are huge wild parks'
     after: 'Our own summary of each list''s page. Distances, rules and access change: the authority''s page is the one to trust.'
   - h: Start with the ticks you already have
     p:
@@ -974,3 +1144,9 @@ guides:
   - label: 'AdventureSmart UK: business toolkit'
     url: https://www.adventuresmart.uk/toolkit/
     checked: '2026-12-17'
+  - label: 'Scotland''s Great Trails: the trails'
+    url: https://www.scotlandsgreattrails.com/trails
+    checked: '2026-12-18'
+  - label: 'UNESCO World Heritage Centre: United States of America'
+    url: https://whc.unesco.org/en/statesparties/us
+    checked: '2026-12-18'
