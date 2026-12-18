@@ -1,0 +1,677 @@
+# Deep hub (RUNBOOK §6u, "Courses and creative holidays hub"): built 17 Dec 2026. Robin chose it so Things to do leans less
+# toward sport (more arts, crafts and group learning), because people spend real money on residential and weekend courses,
+# and because course providers are the businesses DDR may later approach. `kind: course`: each entry is a course or course
+# provider. Every fact comes from the provider's own page linked on the row (or a `more` link), opened on its `checked` date.
+# Prices only in `price`, exactly as last listed, with `price_checked`; never present a past course date as upcoming; no
+# reviews, no "popular"; `beginners` only where the page says so; ids are permanent; the site never states a total.
+id: courses-and-creative-holidays
+slug: courses-and-creative-holidays
+kind: course
+category: think
+label: Courses and creative holidays
+h1: "Courses and creative holidays: learn a craft, an art or a skill"
+seo_title: 'Craft courses and creative holidays: course finder'
+description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling and cookery, in the UK and US, from providers' own pages.
+lead: A day at the wheel, a weekend of letter carving or a week in a craft school's studios with your meals cooked for you. Here is what each provider runs, who it is for and, where they list it, what it costs, from their own pages.
+gift_text: A place on a course is a present that lasts. Several providers here sell gift vouchers or gift cards on their own sites; the finder says what each runs and what the fee covers.
+intro:
+- Short courses come in three broad shapes. Evening and weekly classes fit around the rest of your life. Day and weekend workshops give you a taste of a craft. Residential courses, at a craft school, a writing house or a country hotel, give you several days with nothing to do but make things, with a room and meals on site.
+- Filter the list below by subject, length, region, whether you stay over and whether the provider says beginners are welcome. Every entry links to the provider's own page, opened on the date shown. Fees, dates and terms change, so check the provider's page before you book.
+tags: [course, courses, craft, crafts, 'craft course', 'creative holiday', 'art holiday', 'painting holiday', 'writing course', 'writing retreat', pottery, ceramics, workshop, workshops, residential, 'folk school', 'craft school', 'cookery school', calligraphy, 'dry stone walling', 'fly fishing']
+word: course
+words: courses
+noun_one: a course
+noun_many: courses
+finder_title: Course finder
+search_hint: Course, provider, place or subject
+button_text: Open the course finder
+chip_text: course finder and guides
+none_text: No courses match those choices yet. Try any subject or any length.
+review_text: not reviewed by a tutor or the providers.
+about: We list a course only after opening the provider's own page, and every fact here comes from that page or another page on the provider's site linked beside it. Prices are shown exactly as the provider last listed them, on the date given; fees, dates and terms change, so the provider's page is the one to trust. We have not taken these courses, and being listed does not mean any provider endorses this site.
+safety: Many crafts use heat, sharp tools, chemicals or machinery. Follow the tutor's safety briefing, wear what the kit list asks for (some courses require safety footwear), and tell the provider before you book if you have a health condition or access need that affects how you work.
+facets:
+  continent: {uk: UK and Ireland, us: United States, canada: Canada, europe: Europe, oceania: 'Australia and New Zealand', world: Rest of the world}
+  subject: {pottery: Pottery and ceramics, painting: Painting and drawing, writing: Writing, textiles: Textiles, wood-metal: Wood and metal, jewellery: Jewelry, glass: Glass, music: Music, food: Food and drink, photography: Photography, heritage: 'Heritage, rural and lettering crafts', outdoor: Outdoor skills}
+  length: {day: A day or less, weekend: A weekend (2 to 3 days), week: Up to a week (4 to 7 days), longer: Longer or weekly classes}
+  stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
+activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
+events:
+- id: west-dean-college-short-courses
+  name: West Dean College short courses
+  provider: West Dean College of Arts and Conservation
+  place: West Dean, near Chichester, West Sussex
+  country: England
+  continent: uk
+  subject:
+  - pottery
+  - photography
+  - wood-metal
+  - heritage
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Subject pages say courses run from beginners to advanced, and the bookbinding and calligraphy page welcomes both beginners and advanced artists.
+  offer: Hands-on short courses at the college at West Dean, including pottery and ceramics (wheel throwing, slab building, glazing), photography, woodworking and furniture making, bookbinding, calligraphy, paper marbling and lettercutting.
+  price: Course fees were not shown on the pages we opened. Bed-and-breakfast rooms at the college start from £95 per room, per night, booked with your course.
+  note: The college is on the A286, six miles north of Chichester; the nearest train station is Chichester, with trains from London Victoria. Rooms are single, twin or double on a bed-and-breakfast basis, with lunch and dinner sold separately in the college dining room. A short course bursary scheme is available.
+  link:
+    label: 'West Dean: Pottery & Ceramics'
+    url: https://www.westdean.ac.uk/short-courses/pottery-ceramics
+    checked: '2026-12-17'
+  more:
+  - label: 'West Dean: Photography'
+    url: https://www.westdean.ac.uk/short-courses/photography
+    checked: '2026-12-17'
+  - label: 'West Dean: Bookbinding, Calligraphy & Paper'
+    url: https://www.westdean.ac.uk/short-courses/bookbinding-calligraphy-paper
+    checked: '2026-12-17'
+  - label: 'West Dean: Woodworking & Furniture Making'
+    url: https://www.westdean.ac.uk/short-courses/woodworking-furniture-making
+    checked: '2026-12-17'
+  - label: 'West Dean: Bed & Breakfast'
+    url: https://www.westdean.ac.uk/bed-and-breakfast
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: city-lit-beginners-contemporary-crafts
+  name: Beginners Contemporary Crafts Courses
+  provider: City Lit
+  place: Keeley Street, London
+  country: England
+  continent: uk
+  subject:
+  - heritage
+  length:
+  - weekend
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: These are listed as beginners courses. The bookbinding course is for beginners and returners, the willow basket course is for beginners and people refreshing their skills, and the mosaics course welcomes all levels.
+  offer: Adult classes in basketry, bookbinding, calligraphy and mosaics, run as weekly evening or daytime classes and as weekend workshops. Lessons cover basic tools and techniques and include individual feedback from the tutor.
+  price: 'Calligraphy after work (evening, from 7 Jan 2027): £299 full fee, £239 senior fee, £194 concession. Make a willow basket in two evenings: £129. Mosaics introductory (weekend): £549 full, £439 senior, £357 concession.'
+  note: City Lit lists 38 beginner craft courses in this category. The mosaics course provides basic materials. On the book conservation course you bring a suitable book of your own, and some calligraphy courses ask you to bring items listed in the course outline.
+  link:
+    label: 'City Lit: Beginners Contemporary Crafts Courses'
+    url: https://www.citylit.ac.uk/courses/art-and-design/contemporary-crafts/beginners
+    checked: '2026-12-17'
+  activity: learn-calligraphy
+  price_checked: '2026-12-17'
+- id: arvon-residential-writing-courses
+  name: Residential Writing Courses
+  provider: Arvon
+  place: Totleigh Barton (Devon), The Hurst (Shropshire) and Lumb Bank (Hebden Bridge, West Yorkshire)
+  country: England
+  continent: uk
+  subject:
+  - writing
+  length:
+  - week
+  stay:
+  - residential
+  offer: Five-day residential writing weeks (Monday to Saturday) in rural writing houses, led by two tutors, in fiction, poetry, non-fiction and other genres. Each week has workshops, one-to-one tutorials, evening readings and time to write. Arvon also runs untutored retreats and online courses.
+  price: A five-day residential course costs £995 for an en-suite room at The Hurst (concession £696.50), £915 to £980 at Totleigh Barton, and £930 to £995 at Lumb Bank. The fee covers tuition, accommodation and all meals.
+  note: Groups have up to 16 writers. The fee covers four morning group workshops, two one-to-one tutorials, evening readings and all meals. You can pay in full or pay a deposit and the rest in installments before the course. A limited number of concession places are 30% off, and grants are available. The Hurst is the only Arvon house that is fully accessible to wheelchair users.
+  link:
+    label: 'Arvon: Prices & Concessions'
+    url: https://www.arvon.org/writing-courses/prices-booking-information/
+    checked: '2026-12-17'
+  more:
+  - label: 'Arvon: Courses & Retreats'
+    url: https://www.arvon.org/writing-courses/course-types/
+    checked: '2026-12-17'
+  - label: 'Arvon: Residential Writing Course: Starting to Write Fiction and Non-Fiction (3-8 May 2027, The Hurst)'
+    url: https://www.arvon.org/writing-courses/courses-retreats/residential-writing-course-starting-to-write-fiction-and-non-fiction-3/
+    checked: '2026-12-17'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-17'
+- id: hf-holidays-art-painting-holidays
+  name: Art Holidays & Painting Breaks
+  provider: HF Holidays
+  place: Harrington House, Bourton-on-the-Water, Gloucestershire (Cotswolds), and other HF country houses
+  country: England
+  continent: uk
+  subject:
+  - painting
+  length:
+  - weekend
+  - week
+  stay:
+  - residential
+  beginners: true
+  beginners_note: The 4 Night Introduction to Watercolours says it suits all ability levels, from absolute beginners to more experienced artists. The Next Step holidays are for people with some experience.
+  offer: Full-board painting holidays of three or four nights at HF country houses, with tutor-led painting sessions in watercolor or acrylics. Most sessions are indoors, with time outdoors in good weather.
+  price: 'Example: 3 Night Next Step Acrylics in the Cotswolds (19-22 Mar 2027) costs from £539 per person for non-members or £509 for members, sharing a twin or double room. Single rooms are £599 (£569 for members). The price includes full board and tuition.'
+  note: Groups have no more than 15 people. The price includes tuition, an en-suite room, a cream tea on arrival, breakfast, packed lunches and three-course dinners. A3 boards are lent to you, but you buy your own paints, paper and brushes from the kit list before you go.
+  link:
+    label: 'HF Holidays: 4 Night Introduction to Watercolours in The Cotswolds'
+    url: https://www.hfholidays.co.uk/holidays-and-tours/4-night-introduction-to-watercolours-in-the-cotswolds
+    checked: '2026-12-17'
+  more:
+  - label: 'HF Holidays: 3 Night Next Step Acrylics in the Cotswolds'
+    url: https://www.hfholidays.co.uk/holidays-and-tours/3-night-next-step-acrylics-in-the-cotswolds
+    checked: '2026-12-17'
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-17'
+- id: royal-drawing-school-short-courses
+  name: Short courses (public programme)
+  provider: Royal Drawing School
+  place: Shoreditch, London
+  country: England
+  continent: uk
+  subject:
+  - painting
+  length:
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Courses are open to all levels unless the description says otherwise. You can mark yourself as a beginner when you sign up, and the tutors are told.
+  offer: Five- and ten-week drawing courses for adults, meeting weekly, held at the Shoreditch studios, at other London venues and online. Subjects include life drawing, etching, drawing in color, and drawing outdoors in parks and urban spaces.
+  price: 'Spring 2027 Monday courses (10 sessions, 11 Jan to 15 Mar 2027, 10am-5pm): £498 each (Monday Etching £508). The five-session online Drawing from Music is £298. Concessions are available.'
+  note: Short courses are for ages 18 and over, with no upper age limit. In the studio, easels, drawing boards, charcoal, newsprint and masking tape are free, and a paper fee is added at booking. On courses away from the studio you bring your own materials. Term-time short courses offer a 10% concession for people over 60.
+  link:
+    label: 'Royal Drawing School: Courses'
+    url: https://royaldrawingschool.org/courses
+    checked: '2026-12-17'
+  more:
+  - label: 'Royal Drawing School: FAQs Short courses'
+    url: https://royaldrawingschool.org/courses/online-programme/online-short-course-faqs/
+    checked: '2026-12-17'
+  activity: learn-to-draw
+  price_checked: '2026-12-17'
+- id: dswa-beginner-dry-stone-walling-courses
+  name: Beginner Training Courses
+  provider: Dry Stone Walling Association of Great Britain (DSWA)
+  place: Local DSWA branches across the UK (head office at Crooklands, Cumbria)
+  country: UK
+  continent: uk
+  subject:
+  - heritage
+  length:
+  - weekend
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: These are short courses for beginners who want to learn the basic skills of the craft.
+  offer: Short courses, usually two days, run by local branches and taught by recognized DSWA instructors. You get information and hands-on practice in the basics of building a dry stone wall.
+  note: You book through your nearest branch. DSWA members can also attend branch practice days to improve their skills or work toward certificates.
+  link:
+    label: 'DSWA: Beginner Training Courses'
+    url: https://www.dswa.org.uk/training-education/beginner-training-courses/
+    checked: '2026-12-17'
+  more:
+  - label: 'DSWA: Training & Education'
+    url: https://www.dswa.org.uk/training-education/
+    checked: '2026-12-17'
+  activity: learn-dry-stone-walling
+- id: dswa-4-day-intensive-training-course
+  name: 4-day Intensive Training Course
+  provider: Dry Stone Walling Association of Great Britain (DSWA)
+  place: National Training Site, Crooklands, Cumbria
+  country: England
+  continent: uk
+  subject:
+  - heritage
+  length:
+  - week
+  stay:
+  - non-residential
+  offer: A four-day course (Monday to Thursday) led by a Master Craftsman Instructor. You learn the whole process of building a dry stone wall, from stripping out and setting frames to foundations, through stones and copestones. It is aimed at people learning for their own use, such as volunteering or garden projects.
+  price: £400 for the four-day course.
+  note: Courses are limited to 10 people. DSWA strongly advises some walling experience first, such as a beginner course. Gloves and tools are provided, and safety footwear or steel toe caps are required. The page is headed "training only", and DSWA links to a list of local options from campsites to hotels. Booking is online.
+  link:
+    label: 'DSWA: 4-day Intensive Training Course'
+    url: https://www.dswa.org.uk/training-education/4-day-courses-training-only/
+    checked: '2026-12-17'
+  activity: learn-dry-stone-walling
+  price_checked: '2026-12-17'
+- id: leiths-culinary-masterclasses
+  name: Culinary Masterclasses
+  provider: Leiths School of Food and Wine
+  place: Shepherd's Bush, London
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The Knife Skills page says you don't need any previous experience and that the class suits home cooks without formal training as well as people just starting out.
+  offer: 'One-day, hands-on cooking classes, each focused on one skill: knife skills, pasta, fish, bakery or pastry. They are taught by the chef tutors who teach the Leiths Culinary Diploma. Leiths also runs two-day food business courses and guest evenings with chefs, producers and food writers.'
+  note: Classes run from 10am to 2:30pm in small groups. The price covers refreshments on arrival, a recipe booklet, pre-weighed ingredients, equipment and lunch of the dishes you cook. Bring containers to take food home. The school is at 16-20 Wendell Road, London W12 9RT. Leiths gift vouchers for a masterclass are valid for 12 months.
+  link:
+    label: 'Leiths: Culinary Masterclasses'
+    url: https://leiths.com/culinary-masterclasses/
+    checked: '2026-12-17'
+  more:
+  - label: 'Leiths: Culinary Masterclass - Knife Skills'
+    url: https://leiths.com/culinary-masterclasses/culinary-masterclass-knife-skills/
+    checked: '2026-12-17'
+  - label: 'Leiths: The best culinary school short courses in London for upskilling'
+    url: https://leiths.com/courses/the-best-culinary-school-short-courses-in-london-for-upskilling/
+    checked: '2026-12-17'
+  activity: go-to-cookery-school
+- id: lettering-arts-trust-workshop-listings
+  name: Workshops (letter carving, lettering and calligraphy listings)
+  provider: The Lettering Arts Trust (Lettering and Commemorative Arts Trust)
+  place: Venues across the UK, plus online
+  country: England
+  continent: uk
+  subject:
+  - heritage
+  length:
+  - day
+  - weekend
+  - week
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The Trust says listed workshops are for all abilities, from beginners to more proficient carvers. Some listings require prior experience; John Neilson's five-day course, for example, asks for some lettering or carving experience.
+  offer: The Trust lists workshops in carving letters in stone, slate and wood, plus lettering design and calligraphy. Courses are run by independent tutors and venues, and range from three-hour tasters to five-day courses, multi-week classes and online sessions.
+  price: 'Example listings: MayaStone one-day stone carving workshops (April-May 2027) at £100 per day, including stone and refreshments. John Neilson''s five-day Letter Carving in Stone & Lettering Design (14-18 Jun 2027, Llansilin, Powys, Wales) at £420, including lunch and drinks.'
+  note: The Trust says it does not vet or endorse the courses listed, so you book directly with each tutor or venue. Group sizes vary by listing, for example 2-6 people at MayaStone and a maximum of 10 on the John Neilson course. On the John Neilson course, stone is charged at cost and accommodation is not included.
+  link:
+    label: 'The Lettering Arts Trust: Workshops'
+    url: https://www.letteringartstrust.org.uk/workshops
+    checked: '2026-12-17'
+  activity: learn-letter-cutting-in-stone
+  price_checked: '2026-12-17'
+- id: john-c-campbell-folk-school
+  name: Weekend, Weeklong and Long Session classes
+  provider: John C. Campbell Folk School
+  place: Brasstown, North Carolina
+  country: USA
+  continent: us
+  subject:
+  - heritage
+  - wood-metal
+  - textiles
+  - pottery
+  - glass
+  - jewellery
+  - painting
+  - music
+  - food
+  length:
+  - weekend
+  - week
+  - longer
+  stay:
+  - residential
+  - non-residential
+  offer: Weekend, weeklong and long-session classes in traditional and contemporary craft, music and dance, across more than 40 subject areas including blacksmithing, woodworking, fiber arts, clay, cooking, glass, book and paper arts, painting and jewelry, with on-campus housing that includes meals.
+  price: '2027 tuition: weekend (Thursday-Sunday) $650, weeklong (Sunday-Friday) $950, long session (Sunday-Sunday) $1,350. Housing with all meals from $310 (dormitory, weekend) or $520 (dormitory, weeklong) up to $610 / $1,010 for a single room with in-room bath. Tent sites $75 weekend / $135 weeklong, no meals. Materials fees extra.'
+  note: Materials fees are not included in tuition; they vary by class and are paid on the last day of class. Full payment of tuition, room and board is due 30 days before class. Classes are described as small, students must be at least 18 (21 for some cooking classes), and there is a paid airport shuttle.
+  link:
+    label: 'John C. Campbell Folk School: Tuition, Housing, and Meals'
+    url: https://www.folkschool.org/folk-school-experience/tuition-housing-meals/
+    checked: '2026-12-17'
+  more:
+  - label: 'John C. Campbell Folk School: Our Programs'
+    url: https://www.folkschool.org/programs/
+    checked: '2026-12-17'
+  - label: 'John C. Campbell Folk School: Registration and Cancellation Information'
+    url: https://www.folkschool.org/programs/registration-policies/
+    checked: '2026-12-17'
+  - label: 'John C. Campbell Folk School: A Typical Week or Weekend'
+    url: https://www.folkschool.org/folk-school-experience/a-typical-week-or-weekend/
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: gotham-writers-fiction-writing-1
+  name: Fiction Writing I (10-week workshop)
+  provider: Gotham Writers Workshop
+  place: New York, New York
+  country: USA
+  continent: us
+  subject:
+  - writing
+  length:
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The course is for beginners or anyone who wants to brush up on the fundamentals.
+  offer: A 10-week fiction workshop with lectures, writing exercises and critiques of student work, taught in person in New York City, live on Zoom, or online in week-long sessions.
+  price: '10-week workshop: NYC in person $490 (returning students $460); Zoom or online $464 (returning students $434); plus a $25 registration fee once per term.'
+  note: NYC and Zoom classes meet weekly in the evening. You can hold a place with a deposit plus a registration fee, with the balance due 10 business days before class. Withdraw two or more business days before the start for a one-year credit or a refund less fees.
+  link:
+    label: 'Gotham Writers Workshop: Fiction Writing I'
+    url: https://wp.writingclasses.com/courses/fiction-writing-i/
+    checked: '2026-12-17'
+  more:
+  - label: 'Gotham Writers Workshop: Credits and Refunds'
+    url: https://www.writingclasses.com/classes/credits-refunds
+    checked: '2026-12-17'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-17'
+- id: orvis-manchester-fly-fishing-school
+  name: Manchester, VT Fly Fishing School (1-Day and 2-Day)
+  provider: Orvis
+  place: Manchester, Vermont
+  country: USA
+  continent: us
+  subject:
+  - outdoor
+  length:
+  - day
+  - weekend
+  stay:
+  - non-residential
+  offer: One- and two-day fly fishing schools at the Orvis flagship in Manchester, covering casting, tackle, knots and fly selection, with gear supplied. Orvis runs similar schools in other states.
+  price: 1-Day School $339 per person; 2-Day School $589 per person. Includes instruction, lunch and use of Orvis gear; lodging not included.
+  note: Classes have 12 to 16 students with a 4:1 student-to-instructor ratio and run 9 AM to 4 PM; minimum age 12. Instruction is adjusted to each student's level. 2-Day students need a Vermont fishing license; cancel 60+ days ahead for a full refund or transfer, 30-60 days for 50%, and 29 days or less for no refund.
+  link:
+    label: 'Orvis: Manchester, VT Fly Fishing School'
+    url: https://www.orvis.com/product/manchester-vt-fly-fishing-school/10RA-Family.html
+    checked: '2026-12-17'
+  more:
+  - label: 'Orvis: Fly Fishing Schools'
+    url: https://www.orvis.com/fly-fishing-schools
+    checked: '2026-12-17'
+  activity: learn-to-fly-fish
+  price_checked: '2026-12-17'
+- id: penland-school-of-craft
+  name: Summer, spring and fall workshops
+  provider: Penland School of Craft
+  place: North Carolina
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - glass
+  - wood-metal
+  - jewellery
+  - textiles
+  - painting
+  - photography
+  length:
+  - week
+  - longer
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Most workshops are marked "all levels," which means they welcome serious students of all skill levels, including beginners.
+  offer: Intensive craft workshops in books, clay, drawing and painting, glass, iron, letterpress, metals, papermaking, photography, printmaking, textiles and wood, with on-campus rooms and meals.
+  price: '2027 tuition (room and meals not included): 4-studio-day sessions $1,219 (hot glass $1,640); summer 11-studio-day sessions $2,117 (hot glass $2,763); 8-week spring concentration $6,311. Summer room and meals from $635 (hostel, 4-day session) or $1,229 (hostel, 11-day session) up to $2,017 / $3,689 for a single with private bath.'
+  note: Each workshop has a studio fee for shared supplies that is not included in tuition. Non-scholarship students pay a non-refundable deposit; summer balances are due April 15. Cancel more than 60 days before for a refund minus the deposit; within 60 days there is no refund.
+  link:
+    label: 'Penland School of Craft: Workshop Tuition & Fees'
+    url: https://penland.org/learn-with-us/workshop-fees/
+    checked: '2026-12-17'
+  more:
+  - label: 'Penland School of Craft: Workshop Search'
+    url: https://penland.org/workshop-search/
+    checked: '2026-12-17'
+  - label: 'Penland School of Craft: Cancellations, Refunds, & Transfers'
+    url: https://penland.org/learn-with-us/cancellations-refunds/
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: haystack-square-one
+  name: Square ONE (beginners session)
+  provider: Haystack Mountain School of Crafts
+  place: Deer Isle, Maine
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - textiles
+  - glass
+  - jewellery
+  - wood-metal
+  - writing
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: A session developed for beginners, open to anyone interested in learning something new regardless of background; people new to a medium are also welcome.
+  offer: A week of beginner workshops across the Haystack studios, including clay, fabric printing, glass, ring making, wood and writing, held July 4-9, 2027.
+  price: 'Tuition $885 (glass $1,430). Room and board with meals: dorm $450, cabin near central bath $680, cabin with private bath $1,265; day students $380 for meals. Shop fees extra ($50-$175 by workshop; none for writing).'
+  note: Applicants must be 18 or older. Applications open January 5, 2027 and close February 3, 2027; places are given by lottery and accepted applicants pay in full within about two weeks. Cancel 60+ days before the start for a refund minus a set fee; within 60 days there is no refund.
+  link:
+    label: 'Haystack Mountain School of Crafts: Square ONE'
+    url: https://www.haystack-mtn.org/square-one
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: arrowmont-national-workshops
+  name: National Workshops (weekend and one-week)
+  provider: Arrowmont School of Arts and Crafts
+  place: Gatlinburg, Tennessee
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - painting
+  - wood-metal
+  - jewellery
+  - textiles
+  - glass
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Most listed 2027 metals, glass and jewelry workshops are labeled "Open to all skill levels."
+  offer: Weekend and one-week workshops in wood, metals, fibers and textiles, ceramics, 2-D arts and mixed media, with campus rooms that include meals.
+  price: One-week tuition $852 (woodworking, woodturning, enamels and glass) or $760 (all others); weekend (3-4 days) $572 or $506. One-week housing with meals $495 to $1,160 per person. Plus a $50 annual registration fee and material fees.
+  note: A deposit reserves a place and full payment is due 30 days before the workshop. Material fees are extra and collected on the last day. Cancel more than 45 days out and you pay a cancellation fee; within 45 days you forfeit the deposit.
+  link:
+    label: 'Arrowmont: Tuition & Fees'
+    url: https://arrowmont.org/about-workshops/tuition-fees/
+    checked: '2026-12-17'
+  more:
+  - label: 'Arrowmont: Housing & Meals'
+    url: https://arrowmont.org/about-workshops/housing-meals/
+    checked: '2026-12-17'
+  - label: 'Arrowmont: Metal, Glass, & Jewelry'
+    url: https://arrowmont.org/find-a-workshop/jewelry-metals-glass-workshops/
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: peters-valley-school-of-craft
+  name: Craft workshops
+  provider: Peters Valley School of Craft
+  place: Layton, New Jersey
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - wood-metal
+  - glass
+  length:
+  - weekend
+  - week
+  - longer
+  stay:
+  - residential
+  - non-residential
+  offer: Workshops of two to 13 days in clay, blacksmithing, woodworking, fine metals, glass and other media, with optional on-campus rooms and meals.
+  price: 'Example: Your Voice in Clay (3 days, June 4-6, 2027) tuition $620 plus $75 material fee. Room and board packages: 2-day $130 shared / $155 single; 5-day $475 / $575; 13-day $1,395 / $1,695.'
+  note: Workshops run 9 AM to 5 PM and lunch is included in tuition for everyone. There is an annual registration fee. Cancel up to 30 days before for a refund minus a cancellation fee and the registration fee; inside 30 days you get a credit instead (less the materials fee under 14 days), and nothing once the workshop starts.
+  link:
+    label: 'Peters Valley School of Craft: Lodging & Meals'
+    url: https://petersvalley.org/learn-with-us/lodging-meals/
+    checked: '2026-12-17'
+  more:
+  - label: 'Peters Valley School of Craft: Information & Policies'
+    url: https://petersvalley.org/learn-with-us/information-policies/
+    checked: '2026-12-17'
+  - label: 'Peters Valley School of Craft: Your Voice in Clay'
+    url: https://petersvalley.org/workshops/your-voice-in-clay/
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: anderson-ranch-workshops
+  name: Summer and January workshops
+  provider: Anderson Ranch Arts Center
+  place: Snowmass Village, Colorado
+  country: USA
+  continent: us
+  subject:
+  - photography
+  - wood-metal
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Some workshops are marked open to all experience levels; for example, Steel and Mixed Media Explorations teaches beginners the basics of cutting, shaping and joining steel.
+  offer: Week-long studio workshops near Aspen; examples include portrait photography in summer and steel and mixed media in January. Campus lodging is limited.
+  price: 'Example: The Intimate Portrait (June 7 to 11, 2027), tuition $1,150 plus $325 course fees. January 2027 room and board $1,264.91 to $1,628.27 per week.'
+  note: Course fees include the welcome dinner, daily lunch and studio supplies; lodging is extra and limited. Summer workshops need a deposit, with the balance due 60 days ahead. Cancel with at least 60 days' notice for a refund less a fee per workshop; within 60 days the full amount is forfeited.
+  link:
+    label: 'Anderson Ranch Arts Center: The Intimate Portrait'
+    url: https://www.andersonranch.org/workshops/workshop/the-intimate-portrait-p0207-27/
+    checked: '2026-12-17'
+  more:
+  - label: 'Anderson Ranch Arts Center: Lodging and Meals'
+    url: https://www.andersonranch.org/workshops/lodging-meals/
+    checked: '2026-12-17'
+  - label: 'Anderson Ranch Arts Center: Steel and Mixed Media Explorations'
+    url: https://www.andersonranch.org/workshops/workshop/steel-and-mixed-media-explorations-janstu2027s/
+    checked: '2026-12-17'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-17'
+- id: ice-recreational-cooking-classes
+  name: Recreational cooking classes
+  provider: Institute of Culinary Education
+  place: New York, New York
+  country: USA
+  continent: us
+  subject:
+  - food
+  length:
+  - day
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Classes run from beginning through advanced levels; Level 1 is designed to give beginner home cooks foundational skills.
+  offer: Hands-on cooking, baking and wine classes for home cooks at Brookfield Place in Manhattan, from single three-hour classes to multi-session intensives.
+  price: 'Examples: Paella Dinner Party $150; Introduction to Culinary Arts Intensive $2,650.'
+  note: Classes last 3 to 6 hours with one chef and up to 16 students. Classes are graded Level 1 (basic) to Level 4 (professional).
+  link:
+    label: 'Institute of Culinary Education: Cooking Classes'
+    url: https://recreational.ice.edu/cooking-classes
+    checked: '2026-12-17'
+  activity: go-to-cookery-school
+  price_checked: '2026-12-17'
+guides:
+- slug: how-to-choose-a-craft-course
+  title: How to choose a craft course or creative holiday
+  short: How to choose a course
+  seo_title: 'How to choose a craft course or creative holiday'
+  description: What to ask before you book a craft course, art holiday or writing week, covering level, group size, materials, accommodation and cancellation terms, with real examples from UK and US providers.
+  standfirst: Level, group size, what the fee covers, where you sleep and what happens if you have to cancel. Five questions to settle before you pay, with what real providers say about each.
+  detail:
+  - h: Is it the right level for you?
+    p:
+    - Most providers say plainly who a course is for, and the words matter. Penland School of Craft marks most workshops "all levels", which it says means serious students of every skill level, including beginners. Haystack Mountain School of Crafts runs a whole week, Square ONE, built for beginners. Peters Valley School of Craft gives its workshops level labels, such as "Advanced Beginner and Beyond" on a three-day clay workshop.
+    - Some courses expect you to have tried the craft first. The Dry Stone Walling Association strongly advises some walling experience, such as one of its beginner courses, before its four-day intensive. HF Holidays' "Next Step" painting holidays are for people with some experience, while its introduction to watercolors suits absolute beginners. If a page does not say, ask the provider before you book.
+  - h: How big is the group, and how many tutors?
+    p:
+    - Where providers give a group size, it is on their own pages.
+    table:
+      head: [Provider, Group size it states]
+      rows:
+      - [Arvon (residential writing weeks), Up to 16 writers]
+      - [HF Holidays (painting holidays), No more than 15 people]
+      - [DSWA four-day intensive, Limited to 10 people]
+      - ['Orvis fly fishing school (Manchester, Vermont)', '12 to 16 students, 4 students to each instructor']
+      - [Institute of Culinary Education (New York), One chef and up to 16 students]
+      - [John C. Campbell Folk School, '"Small", with no number given']
+    after: As stated on each provider's page, opened 17 December 2026.
+  - h: What does the fee cover?
+    p:
+    - Course fees rarely tell the whole story. Many craft schools charge tuition, then a separate studio, shop or materials fee, then room and meals. Others bundle everything. Read the small print on the course page, and ask what you need to bring.
+    table:
+      head: [Provider, Included in the fee, Extra]
+      rows:
+      - [Arvon, 'Tuition, accommodation, all meals', '—']
+      - [HF Holidays, 'Tuition, en-suite room, full board; A3 boards lent', 'Your own paints, paper and brushes from the kit list']
+      - [Leiths (one-day masterclasses), 'Recipe booklet, ingredients, equipment, lunch', 'Bring containers to take food home']
+      - [Royal Drawing School (studio courses), 'Easels, drawing boards, charcoal, newsprint, masking tape', 'A paper fee added at booking']
+      - [John C. Campbell Folk School, Tuition, 'Housing and meals; materials fees from nothing to over $300, paid on the last day']
+      - [Penland School of Craft, Tuition, Room and meals; a studio fee for shared supplies]
+      - [Arrowmont, Tuition, 'Housing and meals; material fees collected on the last day; a yearly registration fee']
+      - [Anderson Ranch, 'Course fees cover the welcome dinner, daily lunch and studio supplies', Lodging (limited)]
+    after: From each provider's page, opened 17 December 2026. Fees and terms change; the provider's page is the one to trust.
+  - h: Where will you sleep and eat?
+    p:
+    - A residential course means the provider offers rooms, either on site or booked with the course. At Arvon's writing houses and on HF Holidays' painting breaks, rooms and meals come with the fee. At the US craft schools (the Folk School, Penland, Haystack, Arrowmont, Peters Valley), you book housing and meals on top of tuition, usually with a choice from a shared dorm to a single room with its own bathroom, and some offer tent sites or a meals-only rate for day students. West Dean College sells bed-and-breakfast rooms that you book with your course, with lunch and dinner extra. The DSWA's four-day intensive is billed as training only, and its page links to a list of local places to stay.
+    - If you have access needs, ask before you book. Arvon, for example, says The Hurst is the only one of its houses that is fully accessible to wheelchair users.
+  - h: What happens if you have to cancel?
+    p:
+    - Most craft schools take a deposit and keep some or all of it if you cancel late. The deadline is often 60 days, much earlier than many people expect. Travel insurance that covers cancellation is worth checking; Haystack recommends it.
+    table:
+      head: [Provider, What its page says]
+      rows:
+      - [John C. Campbell Folk School, 'More than 60 days out you lose half the deposit; within 60 days, all of it. No refunds once the class starts.']
+      - [Penland School of Craft, 'More than 60 days out, a refund less the non-refundable deposit; within 60 days, no refund.']
+      - [Haystack (Square ONE), '60 days or more before, a refund less a set fee; within 60 days, no refund.']
+      - [Arrowmont, 'More than 45 days out, a cancellation fee; within 45 days you forfeit the deposit.']
+      - [Peters Valley, 'Up to 30 days before, a refund less fees; after that, a credit instead; nothing once the workshop starts.']
+      - [Anderson Ranch, 'At least 60 days notice, a refund less a fee; within 60 days, the full amount is forfeited.']
+      - [Orvis fly fishing school, '60 days or more, full refund or transfer; 30 to 60 days, half; 29 days or less, none.']
+      - [Royal Drawing School, 'Drop-in classes are non-refundable, missed classes are not made up, and places cannot be passed to a friend.']
+    after: Summarized from each provider's page, opened 17 December 2026; read the full terms before you pay.
+  - h: Questions to ask before you book
+    list:
+    - Who is it for? Look for "beginners", "all levels" or a stated level, and ask if it is not there.
+    - How many people, and how many tutors?
+    - What is included, and what will you pay on the day (materials, studio or shop fees, paper)?
+    - Where will you sleep, what are the meals, and can you get there without a car?
+    - Is there a deposit, when is the balance due, and what happens if you cancel or miss a session?
+    - Are there concessions or bursaries? Arvon offers concession places and grants, West Dean has a short course bursary scheme, City Lit lists senior and concession fees, and the Royal Drawing School gives a concession to people over 60 on term-time short courses.
+  faq:
+  - q: Do I need any experience to go on a craft course?
+    a: Not for many of them. Look for courses marked for beginners or all levels, such as Haystack's Square ONE week or HF Holidays' introduction to watercolors. Some courses, like the DSWA's four-day intensive, advise some experience first.
+  - q: What is a residential craft course?
+    a: A course where the provider offers rooms, so you stay on site or nearby for the length of the course, usually with meals. At some providers the room is in the fee; at most US craft schools you book housing and meals on top of tuition.
+  - q: Are materials included in the course fee?
+    a: It depends on the provider. Some include them (Leiths' one-day masterclasses include ingredients and equipment); many craft schools charge a separate materials or studio fee, sometimes collected on the last day. Check the course page.
+  - q: Can I give a craft course as a present?
+    a: Yes. Several providers sell gift vouchers or gift cards on their own sites, including Arvon (any amount), Leiths (valid for 12 months) and Orvis (a fly fishing school gift card).
+  - q: How far ahead should I book?
+    a: Earlier than you might think for the residential craft schools. Haystack's Square ONE week takes applications in January and February and allocates places by lottery, and many schools' cancellation deadlines fall 45 to 60 days before the course.
+  sources:
+  - {label: 'Penland School of Craft: Workshop Search', url: 'https://penland.org/workshop-search/', checked: '2026-12-17'}
+  - {label: 'Penland School of Craft: Workshop Tuition & Fees', url: 'https://penland.org/learn-with-us/workshop-fees/', checked: '2026-12-17'}
+  - {label: 'Penland School of Craft: Cancellations, Refunds, & Transfers', url: 'https://penland.org/learn-with-us/cancellations-refunds/', checked: '2026-12-17'}
+  - {label: 'Haystack Mountain School of Crafts: Square ONE', url: 'https://www.haystack-mtn.org/square-one', checked: '2026-12-17'}
+  - {label: 'Peters Valley School of Craft: Information & Policies', url: 'https://petersvalley.org/learn-with-us/information-policies/', checked: '2026-12-17'}
+  - {label: 'Peters Valley School of Craft: Your Voice in Clay', url: 'https://petersvalley.org/workshops/your-voice-in-clay/', checked: '2026-12-17'}
+  - {label: 'Peters Valley School of Craft: Lodging & Meals', url: 'https://petersvalley.org/learn-with-us/lodging-meals/', checked: '2026-12-17'}
+  - {label: 'DSWA: 4-day Intensive Training Course', url: 'https://www.dswa.org.uk/training-education/4-day-courses-training-only/', checked: '2026-12-17'}
+  - {label: 'HF Holidays: 4 Night Introduction to Watercolours in The Cotswolds', url: 'https://www.hfholidays.co.uk/holidays-and-tours/4-night-introduction-to-watercolours-in-the-cotswolds', checked: '2026-12-17'}
+  - {label: 'HF Holidays: 3 Night Next Step Acrylics in the Cotswolds', url: 'https://www.hfholidays.co.uk/holidays-and-tours/3-night-next-step-acrylics-in-the-cotswolds', checked: '2026-12-17'}
+  - {label: 'Arvon: Prices & Concessions', url: 'https://www.arvon.org/writing-courses/prices-booking-information/', checked: '2026-12-17'}
+  - {label: 'Arvon: Courses & Retreats', url: 'https://www.arvon.org/writing-courses/course-types/', checked: '2026-12-17'}
+  - {label: 'Orvis: Manchester, VT Fly Fishing School', url: 'https://www.orvis.com/product/manchester-vt-fly-fishing-school/10RA-Family.html', checked: '2026-12-17'}
+  - {label: 'Orvis: Fly Fishing Schools', url: 'https://www.orvis.com/fly-fishing-schools', checked: '2026-12-17'}
+  - {label: 'Institute of Culinary Education: Cooking Classes', url: 'https://recreational.ice.edu/cooking-classes', checked: '2026-12-17'}
+  - {label: 'John C. Campbell Folk School: Tuition, Housing, and Meals', url: 'https://www.folkschool.org/folk-school-experience/tuition-housing-meals/', checked: '2026-12-17'}
+  - {label: 'John C. Campbell Folk School: Registration and Cancellation Information', url: 'https://www.folkschool.org/programs/registration-policies/', checked: '2026-12-17'}
+  - {label: 'Leiths: Culinary Masterclass - Knife Skills', url: 'https://leiths.com/culinary-masterclasses/culinary-masterclass-knife-skills/', checked: '2026-12-17'}
+  - {label: 'Leiths: Culinary Masterclasses', url: 'https://leiths.com/culinary-masterclasses/', checked: '2026-12-17'}
+  - {label: 'Royal Drawing School: FAQs Short courses', url: 'https://royaldrawingschool.org/courses/online-programme/online-short-course-faqs/', checked: '2026-12-17'}
+  - {label: 'Arrowmont: Tuition & Fees', url: 'https://arrowmont.org/about-workshops/tuition-fees/', checked: '2026-12-17'}
+  - {label: 'Anderson Ranch Arts Center: The Intimate Portrait', url: 'https://www.andersonranch.org/workshops/workshop/the-intimate-portrait-p0207-27/', checked: '2026-12-17'}
+  - {label: 'Anderson Ranch Arts Center: Lodging and Meals', url: 'https://www.andersonranch.org/workshops/lodging-meals/', checked: '2026-12-17'}
+  - {label: 'West Dean: Bed & Breakfast', url: 'https://www.westdean.ac.uk/bed-and-breakfast', checked: '2026-12-17'}
+  - {label: 'City Lit: Beginners Contemporary Crafts Courses', url: 'https://www.citylit.ac.uk/courses/art-and-design/contemporary-crafts/beginners', checked: '2026-12-17'}

@@ -18,6 +18,7 @@
 </header>
 {% if p.intro %}<div class="prose narrow">{% for t in p.intro %}<p>{{ t }}</p>{% endfor %}</div>{% endif %}
 {{ sf_link(sf, p.id) }}
+{% if p.hub_obj %}<aside class="hub-promo" data-cat="{{ p.hub_obj.category }}"><h2 class="h4">Give a course or a creative holiday</h2><p>{{ p.hub_obj.gift_text or p.hub_obj.lead }}</p><p><a class="btn btn-small" href="/{{ p.hub_obj.slug }}/">{{ p.hub_obj.button_text or "Open the finder" }}</a>{% for g in p.hub_obj.guides or [] %} <a href="/{{ p.hub_obj.slug }}/{{ g.slug }}/">{{ g.short or g.title }}</a>{% endfor %}</p></aside>{% endif %}
 <p class="gift-tip">Open <em>Ways to give it</em> on any idea for bookings, reviewers' picks and where to start. Save the ones you like, then share your shortlist or drop a hint.</p>
 
 <ul class="gift-list">

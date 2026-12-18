@@ -59,7 +59,12 @@
   <form class="hub-filters" data-hub-filters hidden onsubmit="return false">
     <label>Search <input type="search" name="q" placeholder="{{ h.search_hint or 'Name, place or country' }}" autocomplete="off"></label>
     <label>Region <select name="continent"><option value="">Anywhere</option>{% for k, v in h.facets.continent.items() %}{% if h.events | selectattr('continent', 'equalto', k) | list %}<option value="{{ k }}">{{ v }}</option>{% endif %}{% endfor %}</select></label>
-    {% if h.kind == 'phenomenon' %}
+    {% if h.kind == 'course' %}
+    {% if h.used.subject | length > 1 %}<label>Subject <select name="subject"><option value="">Any subject</option>{% for k, v in h.facets.subject.items() if k in h.used.subject %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
+    {% if h.used.length | length > 1 %}<label>Length <select name="dur"><option value="">Any length</option>{% for k, v in h.facets.length.items() if k in h.used.length %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
+    {% if h.used.stay | length > 1 %}<label>Staying over <select name="stay"><option value="">Either</option>{% for k, v in h.facets.stay.items() if k in h.used.stay %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
+    {% if h.used.level %}<label>Level <select name="level"><option value="">Any level</option><option value="beginners">{{ h.beginners_option or "Says beginners are welcome" }}</option></select></label>{% endif %}
+    {% elif h.kind == 'phenomenon' %}
     {% if h.used.type | length > 1 %}<label>Kind <select name="type"><option value="">Any kind</option>{% for k, v in h.facets.type.items() if k in h.used.type %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
     {% if h.months %}<label>Usual month <select name="month"><option value="">Any month</option>{% for n, m in h.months %}<option value="{{ n }}">{{ m }}</option>{% endfor %}</select></label>{% endif %}
     {% if h.used.see | length > 1 %}<label>How you see it <select name="see"><option value="">Any way</option>{% for k, v in h.facets.see.items() if k in h.used.see %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>{% endif %}
@@ -77,7 +82,21 @@
   <p class="hub-none" data-hub-none hidden>{{ h.none_text or "No races match those choices yet. Try a wider distance or any month." }}</p>
   <ul class="hub-events">
   {% for e in h.events %}
-    {% if h.kind == 'phenomenon' %}
+    {% if h.kind == 'course' %}
+    <li class="hub-event" id="{{ e.id }}" data-continent="{{ e.continent }}" data-subject="{{ e.subject | join(' ') }}" data-dur="{{ e.length | join(' ') }}" data-stay="{{ e.stay | join(' ') }}" data-level="{{ e.level | join(' ') }}" data-search="{{ e.search }}">
+      <p class="kicker">{% for x in e.subject %}{{ h.facets.subject[x] }}{{ ", " if not loop.last }}{% endfor %} · {{ e.country }}</p>
+      <h3>{{ e.name }}</h3>
+      <p class="hub-e-place">{{ e.provider }} · {{ e.place }}</p>
+      <dl class="hub-e-facts">
+        <div><dt>What they run</dt><dd>{{ e.offer }}</dd></div>
+        {% if e.length %}<div><dt>Length</dt><dd>{% for x in e.length %}{{ h.facets.length[x] }}{{ ", " if not loop.last }}{% endfor %}</dd></div>{% endif %}
+        <div><dt>Staying over</dt><dd>{% for x in e.stay %}{{ h.facets.stay[x] }}{{ "; " if not loop.last }}{% endfor %}</dd></div>
+        {% if e.beginners %}<div><dt>Beginners</dt><dd>{{ e.beginners_note }}</dd></div>{% endif %}
+        {% if e.price %}<div><dt>Price as last listed ({{ e.price_checked_human }})</dt><dd>{{ e.price }}</dd></div>{% endif %}
+      </dl>
+      <p class="hub-e-note">{{ e.note }}</p>
+      <p class="hub-e-link"><a href="{{ e.link.url }}" target="_blank" rel="noopener" data-fl-out>{{ e.link.label }}</a> <span class="meta">(provider's page, opened {{ e.link.checked_human }})</span>{% for m in e.more or [] %}<br><a href="{{ m.url }}" target="_blank" rel="noopener" data-fl-out>{{ m.label }}</a> <span class="meta">(opened {{ m.checked_human }})</span>{% endfor %}{% if e.act %}<br><a href="/list/{{ e.act.id }}/">How to start: {{ e.act.title }}</a>{% endif %}</p>
+    {% elif h.kind == 'phenomenon' %}
     <li class="hub-event" id="{{ e.id }}" data-continent="{{ e.continent }}" data-type="{{ e.type }}" data-month="{{ (e.month or []) | join(' ') }}" data-see="{{ e.see | join(' ') }}" data-search="{{ e.search }}">
       <p class="kicker">{{ h.facets.type[e.type] }} · {{ h.facets.continent[e.continent] }} · {{ e.country }}</p>
       <h3>{{ e.name }}</h3>

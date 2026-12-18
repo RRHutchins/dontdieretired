@@ -797,7 +797,7 @@ def build(make_social=True):
             HUBS[_h["id"]] = _h
     env.globals.update(hubs=HUBS)
     # The order finders are shown in (menus, home, /finders/): the broadest first; hubs not named here follow in file order
-    _f_order = ["marathons", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles", "tick-off-lists"]
+    _f_order = ["marathons", "courses-and-creative-holidays", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles", "tick-off-lists"]
     FINDERS = sorted(HUBS.values(), key=lambda h: (_f_order.index(h["id"]) if h["id"] in _f_order else 99))
     env.globals.update(finders=FINDERS)
     # Gift ideas (RUNBOOK §6v, Robin 19 Nov 2026): content/gifts.yaml. Loaded here so activity pages can link to their gift page;
@@ -1295,11 +1295,16 @@ def build(make_social=True):
         # `kind: phenomenon` (Nature's spectacles, 19 Nov 2026): no km, distances, terrain, format, entry or series; instead
         # `type` (facet), `see` (list, facet: how you see it), `see_note`, optional `when` (a one-off date in words) and `more` (extra official links)
         PHEN = h.get("kind") == "phenomenon"
-        assert h.get("kind", "race") in ("race", "phenomenon"), f"hub {h['id']}: kind is race or phenomenon (list hubs are built above)"
-        if PHEN:
+        # `kind: course` (Courses and creative holidays, 17 Dec 2026): each entry is a course or course provider, with facets
+        # `subject` (list), optional `length` (list), `stay` (list: residential, non-residential), `beginners: true` + `beginners_note`
+        # (only where the provider's page says so), `provider`, `offer`, `note`, and optional `price` (the only field that may hold
+        # a price, always "as last listed" with `price_checked`). No km, terrain, entry, series or format.
+        COURSE = h.get("kind") == "course"
+        assert h.get("kind", "race") in ("race", "phenomenon", "course"), f"hub {h['id']}: kind is race, phenomenon or course (list hubs are built above)"
+        if PHEN or COURSE:
             BANDS = []
         for e in h["events"]:
-            need = ("id", "name", "type", "place", "country", "continent", "see", "see_note", "note", "link") if PHEN else ("id", "name", "series", "place", "country", "continent", "km", "distances", "terrain", "format", "entry", "entry_note", "note", "link")
+            need = ("id", "name", "provider", "subject", "stay", "place", "country", "continent", "offer", "note", "link") if COURSE else ("id", "name", "type", "place", "country", "continent", "see", "see_note", "note", "link") if PHEN else ("id", "name", "series", "place", "country", "continent", "km", "distances", "terrain", "format", "entry", "entry_note", "note", "link")
             miss = [k for k in need if not e.get(k)]
             assert not miss, f"hub {h['id']} event {e.get('id')}: missing {miss}"
             assert e["id"] not in seen_e and re.fullmatch(r"[a-z0-9-]+", e["id"]), f"hub {h['id']}: event id {e['id']} duplicated or malformed"
@@ -1331,7 +1336,17 @@ def build(make_social=True):
                     _rd = dt.date(int(_m1.group(3)), MONTHS.index(_m1.group(2)) + 1, int(_m1.group(1)))
                     if _rd >= dt.date.today():
                         e["race_day"] = {"iso": _rd.isoformat(), "human": _rd.strftime("%A %-d %B %Y"), "year": _rd.year}
-            if PHEN:
+            if COURSE:
+                assert e["continent"] in F["continent"] and all(x in F["subject"] for x in e["subject"]) and all(x in F["length"] for x in e.get("length") or []) and all(x in F["stay"] for x in e["stay"]), f"hub {h['id']} event {e['id']}: unknown facet value"
+                assert bool(e.get("beginners")) == bool(e.get("beginners_note")), f"hub {h['id']} event {e['id']}: beginners needs beginners_note (and the reverse)"
+                assert not e.get("price") or re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("price_checked", ""))), f"hub {h['id']} event {e['id']}: a price needs price_checked"
+                assert not re.search(r"[£$€]\s?\d", e["offer"] + e.get("beginners_note", "")), f"hub {h['id']} event {e['id']}: prices go only in price"
+                if e.get("price"):
+                    e["price_checked_human"] = dt.date.fromisoformat(str(e["price_checked"])).strftime("%-d %B %Y")
+                e["level"] = ["beginners"] if e.get("beginners") else []
+                e.setdefault("length", [])
+                e.setdefault("km", []); e.setdefault("terrain", []); e.setdefault("entry", []); e.setdefault("series", ""); e.setdefault("format", ""); e.setdefault("distances", ""); e.setdefault("entry_note", "")
+            elif PHEN:
                 assert e["continent"] in F["continent"] and e["type"] in F["type"] and all(x in F["see"] for x in e["see"]), f"hub {h['id']} event {e['id']}: unknown facet value"
                 e.setdefault("km", []); e.setdefault("terrain", []); e.setdefault("entry", []); e.setdefault("series", ""); e.setdefault("format", ""); e.setdefault("distances", ""); e.setdefault("entry_note", "")
             else:
@@ -1381,11 +1396,13 @@ def build(make_social=True):
                 e["month_label"] = " and ".join(f"{MONTHS[r[0] - 1]} to {MONTHS[r[-1] - 1]}" if len(r) > 2 else " and ".join(MONTHS[m - 1] for m in r) for r in _runs)
             else:
                 e["month_label"] = " or ".join(MONTHS[m - 1] for m in e.get("month") or [])
-            e["search"] = " ".join(x for x in [e["name"], e["place"], e["country"], e["distances"], F.get("type", {}).get(e.get("type"), "")] if x).lower()
+            e["search"] = " ".join(x for x in [e["name"], e.get("provider", ""), e["place"], e["country"], e["distances"], F.get("type", {}).get(e.get("type"), "")] + [F.get("subject", {}).get(x, "") for x in e.get("subject") or []] if x).lower()
         h["events"] = sorted(h["events"], key=lambda e: (list(F["continent"]).index(e["continent"]), e["name"].lower()))
         h["bands"] = [b[:2] for b in BANDS if any(b[0] in e["bands"] for e in h["events"])]
         h["used"] = {"terrain": {t for e in h["events"] for t in e["terrain"]}, "entry": {x for e in h["events"] for x in e["entry"]}, "series": {e["series"] for e in h["events"]},
-                     "type": {e.get("type") for e in h["events"] if e.get("type")}, "see": {x for e in h["events"] for x in e.get("see") or []}, "pace": {x for e in h["events"] for x in e.get("pace") or []}}
+                     "type": {e.get("type") for e in h["events"] if e.get("type")}, "see": {x for e in h["events"] for x in e.get("see") or []}, "pace": {x for e in h["events"] for x in e.get("pace") or []},
+                     "subject": {x for e in h["events"] for x in e.get("subject") or []}, "length": {x for e in h["events"] for x in e.get("length") or []},
+                     "stay": {x for e in h["events"] for x in e.get("stay") or []}, "level": {x for e in h["events"] for x in e.get("level") or []}}
         h["months"] = [(i + 1, MONTHS[i]) for i in range(12) if any(i + 1 in (e.get("month") or []) for e in h["events"])]
         # Entry calendar (RUNBOOK §6u priority step 4, 23 Nov 2026): optional `entry_dates` on a race, each {date: YYYY-MM-DD or
         # month: YYYY-MM, what (the organizer's terms), url, checked}, only as the official page shows them, with the year.
@@ -1493,7 +1510,7 @@ def build(make_social=True):
         # (a page per usual month with enough races). Intro facts are computed from the rows; a page needs at least 4 races.
         h["landing_pages"] = []
         if h.get("landings") or h.get("landing_months"):
-            assert not PHEN and h.get("event_pages"), f"hub {h['id']}: landings need a race hub with event_pages"
+            assert not PHEN and not COURSE and h.get("event_pages"), f"hub {h['id']}: landings need a race hub with event_pages"
             for e in h["events"]:
                 e["url"] = f"/{h['slug']}/{e['id']}/"
             _taken = {g["slug"] for g in h.get("guides") or []} | {e["id"] for e in h["events"]}
@@ -1553,7 +1570,7 @@ def build(make_social=True):
         # A page per race (RUNBOOK §6u priority step 1, 20 Nov 2026): /<slug>/<event id>/, opt in with `event_pages: true` on a race hub.
         # Event ids are permanent, so these addresses are too. No Event markup (rows have only a usual month).
         if h.get("event_pages"):
-            assert not PHEN, f"hub {h['id']}: event_pages is for race hubs"
+            assert not PHEN and not COURSE, f"hub {h['id']}: event_pages is for race hubs"
             _gslugs = {g["slug"] for g in h.get("guides") or []}
             for e in h["events"]:
                 assert e["id"] not in _gslugs, f"hub {h['id']}: event id {e['id']} clashes with a guide slug"
@@ -1646,6 +1663,9 @@ def build(make_social=True):
                                   "where": {"label": where["label"], "url": where["url"]}, "groups": [g["id"]], "season": c.get("season", "")}
             g["items"] = [IDEAS[i["id"]] for i in g["ideas"]]
             g["url"] = f"/gifts/{g['id']}/"
+            # `hub: <id>` (17 Dec 2026): a deep hub worth giving from, e.g. a course from Courses and creative holidays
+            assert not g.get("hub") or g["hub"] in HUBS, f"gift group {g['id']}: unknown hub {g.get('hub')}"
+            g["hub_obj"] = HUBS.get(g.get("hub") or "")
         for o in GIFTS["occasions"]:
             assert re.fullmatch(r"[a-z0-9-]+", o["id"]) and o["id"] not in {g["id"] for g in GIFTS["groups"]} | {"shared"}, f"gift occasion {o['id']}: id clashes"
             if o["ideas"] == "auto":
@@ -1654,6 +1674,8 @@ def build(make_social=True):
                 assert all(x in IDEAS for x in o["ideas"]), f"gift occasion {o['id']}: every idea must be in a group first"
                 o["items"] = [IDEAS[x] for x in o["ideas"]]
             o["url"] = f"/gifts/{o['id']}/"
+            assert not o.get("hub") or o["hub"] in HUBS, f"gift occasion {o['id']}: unknown hub {o.get('hub')}"
+            o["hub_obj"] = HUBS.get(o.get("hub") or "")
         GH = GIFTS["hub"]
         _season = GIFTS["in_season"]
         _gs_until = dt.date.fromisoformat(str(GIFTS["season"]["until"]))
