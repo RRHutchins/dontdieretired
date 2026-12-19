@@ -9,7 +9,7 @@ category: explore
 label: Lists to tick off
 h1: 'Lists to tick off: national parks, high points, trails and more'
 seo_title: 'Lists to tick off: national parks, high points and more'
-description: 'US, UK and Canadian national parks, the 50 state high points, National Trails, Scotland''s Great Trails and the UK and US World Heritage Sites: each list in full from the body that keeps it, with a box to tick for each.'
+description: 'US, UK and Canadian national parks, the 50 state high points, Colorado''s fourteeners, National Trails, Scotland''s Great Trails, New Zealand''s Great Walks and World Heritage Sites: each list from the body that keeps it, with boxes to tick.'
 lead: Some of the best plans come with a list. Here are the famous ones in full, taken from the bodies that keep them, with a box to tick for each one you have done.
 intro:
 - 'People keep lists like these for years: every national park, every state''s highest point, every long-distance trail, every World Heritage Site in a country. Each list here comes from the organization that keeps it, with a link to its own page and the date we opened it.'
@@ -21,6 +21,7 @@ activities:
 - walk-a-national-trail
 - collect-national-park-passport-stamps
 - unesco-world-heritage-site
+- hike-a-fourteener
 tags:
 - tick off
 - bucket list
@@ -38,6 +39,11 @@ tags:
 - great trails
 - world heritage
 - unesco
+- fourteeners
+- 14ers
+- colorado
+- great walks
+- new zealand
 finder_title: Find a list
 search_hint: List, place or item
 noun_one: a list
@@ -1055,6 +1061,109 @@ events:
     where: inscribed 2010
     group: Mixed
     url: https://whc.unesco.org/en/list/1326/
+- id: new-zealand-great-walks
+  name: New Zealand's Great Walks
+  type: trails
+  continent: world
+  country: New Zealand
+  what: 'The multi-day tracks New Zealand''s Department of Conservation (DOC) lists as its Great Walks, from the Milford and Routeburn tracks in Fiordland to Lake Waikaremoana and the Tongariro Northern Circuit in the North Island.'
+  authority: New Zealand's Department of Conservation (DOC)
+  count: 11
+  count_text: 11 Great Walks
+  notes:
+  - 'DOC''s comparison page gives each walk''s length and usual number of days: for example 2 to 3 days on the Paparoa Track, 2 to 6 on the Heaphy Track and 4 on the Milford Track. The lengths and days on each entry below are DOC''s.'
+  - 'Not every Great Walk is on foot. DOC lists the Whanganui Journey, a river trip through Whanganui National Park, as one of them; the Paparoa Track can be walked or mountain biked, and mountain bikes are allowed on the Heaphy Track from 1 May to 30 November.'
+  - 'The Hump Ridge Track is managed separately from DOC''s booking system. DOC says it can be booked up to two years in advance on its own website.'
+  start:
+  - 'Tick any you have done, then pick the next one by island and season. Eight are in the South Island or on Stewart Island/Rakiura; three, including the Whanganui Journey, are in the North Island.'
+  - 'Book early. DOC opened bookings for the 1 July 2026 to 30 June 2027 season on staggered days from 12 May 2026, each at 9:30 a.m., with an online virtual queue to help manage peak demand. Check DOC''s news page for the next season''s dates.'
+  - 'Read the walk''s own DOC page before you book. On the Milford Track, for example, you walk in one direction only, over 3 nights and 4 days, and in the 2026-27 Great Walks season (1 November 2026 to 30 April 2027) you need a hut booking: without one you may be charged a penalty, or turned away if the hut is full.'
+  - 'Decide what counts for you: the whole track or circuit, and on the Whanganui Journey, the river trip by canoe or kayak.'
+  safety: 'These are remote tracks with fast-changing weather. DOC''s Milford Track page warns that heavy rain can make its valleys impassable, that avalanche risk can last into December, and that there is no cellphone coverage; it says to carry a distress beacon. Outside the Great Walks season it says the track should be tried only by fit, experienced and well-equipped people. Check the track''s DOC page and the forecast before you go. DOC says to dial 111 first in any emergency that threatens someone''s life.'
+  link:
+    label: 'DOC: Compare Great Walks'
+    url: https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/
+    checked: '2026-12-19'
+  more:
+  - label: 'DOC: Great Walk, hut and campsite bookings open from 12 May (media release, 26 March 2026)'
+    url: https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/
+    checked: '2026-12-19'
+  - label: 'DOC: Milford Track'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/
+    checked: '2026-12-19'
+  - label: 'DOC: Contact us (emergencies: dial 111)'
+    url: https://www.doc.govt.nz/footer-links/contact-us
+    checked: '2026-12-19'
+  items_source:
+    label: 'DOC: Compare Great Walks'
+    url: https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/
+    checked: '2026-12-19'
+  items:
+  - name: Lake Waikaremoana
+    where: 'Te Urewera, east North Island · 3 to 4 days, 29 miles (46 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/east-coast/places/te-urewera/things-to-do/tracks/lake-waikaremoana-great-walk/
+  - name: Tongariro Northern Circuit
+    where: 'Tongariro National Park, central North Island · 3 to 4 days, 27 miles (43 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-northern-circuit/
+  - name: Whanganui Journey
+    where: 'Whanganui National Park, south-west North Island · 3 to 5 days, 54 or 90 miles (87 or 145 km) by river'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/manawatu-whanganui/places/whanganui-national-park/things-to-do/tracks/whanganui-journey/
+  - name: Abel Tasman Coast Track
+    where: 'Abel Tasman National Park, north-west South Island · 3 to 5 days, 37 miles (60 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/
+  - name: Heaphy Track
+    where: 'Kahurangi National Park, north-west South Island · 2 to 6 days, 49 miles (78.4 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/kahurangi-national-park/things-to-do/tracks/heaphy-track/
+  - name: Paparoa Track
+    where: 'Paparoa Range, West Coast, South Island · 2 to 3 days, 34 miles (55 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/paparoa-track/
+  - name: Routeburn Track
+    where: 'Mount Aspiring and Fiordland national parks, south-west South Island · 2 to 4 days, 20 miles (32 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/
+  - name: Kepler Track
+    where: 'Fiordland National Park, south-west South Island · 3 to 4 days, 37 miles (60 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/kepler-track/
+  - name: Milford Track
+    where: 'Fiordland National Park, south-west South Island · 4 days, 33 miles (53.5 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/
+  - name: Hump Ridge Track
+    where: 'Southern Fiordland · 3 days, 37 miles (60 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/hump-ridge-track/
+  - name: Rakiura Track
+    where: 'Stewart Island/Rakiura · 3 days, 20 miles (32 km)'
+    url: https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/things-to-do/rakiura-track/
+- id: colorado-14ers
+  name: Colorado's fourteeners
+  type: mountains
+  continent: us
+  country: United States (Colorado)
+  activity: hike-a-fourteener
+  what: 'The Colorado peaks above 14,000 feet (4,267 m), from Mount Elbert and Pikes Peak to Longs Peak and Maroon Peak.'
+  authority: the Colorado Mountain Club
+  count: 54
+  count_text: 54 peaks the Colorado Mountain Club counts for a completion
+  notes:
+  - 'The Colorado Mountain Club calls itself the state''s foremost authority on summit completions for more than a century. Its records begin in 1911, when Carl Blaurock and Bill Ervin became the first to finish the fourteeners.'
+  - 'Its 54 are the 52 named peaks over 14,000 feet with more than 300 feet of prominence, plus North Maroon Peak and El Diente Peak. It does not count Challenger Point, which it treats as a subsummit of Kit Carson Peak. Climbers who follow a longer list, such as 55 or 58 peaks, are recognized as long as they climb at least the 54.'
+  - 'Lists differ: 14ers.com, a hiking website, says Colorado has 58 named peaks above 14,000 feet and ranks a peak only if it has at least 300 feet of prominence (it ranks 53, where the club counts 52 named peaks with more than 300 feet).'
+  items_note: 'The Colorado Mountain Club''s Summit Completers page sets out its rules for the 54 but does not list the peaks by name, so we have not copied a list here. For a full list with routes, see 14ers.com''s Colorado 14ers list (a hiking website, not the club''s own list), and check it against the club''s rules above.'
+  start:
+  - 'Start with an easy one. Our fourteener guide compares five first peaks with trails to the top.'
+  - 'Before going high, spend a few days at a moderate altitude: a University of Colorado emergency medicine doctor says people who have not been at altitude are the ones most often seen with altitude illness, usually acute mountain sickness.'
+  - 'Start before sunrise so you can reach the top before the early-afternoon storms that build over the Rockies, and carry a headlamp, layers, gloves and a hat; even in mid-August the article puts summit temperatures at around 30 to 40 degrees.'
+  - 'Keep your own record of each summit. When you finish, you can register with the Colorado Mountain Club''s Summit Completer form so your completion is in its records.'
+  safety: 'Altitude sickness and lightning are real dangers on these peaks. Start early so you are off the top before the afternoon storms. A University of Colorado doctor notes that rescue teams may take time to arrive, and advises carrying a device that can reach emergency services and checking that its network covers where you will hike. If you will be at high altitude for several days, she suggests asking your doctor about medication. In an emergency call 911 (999 in the UK).'
+  link:
+    label: 'Colorado Mountain Club: Summit Completers'
+    url: https://www.cmc.org/about/summit-completers-1
+    checked: '2026-12-19'
+  more:
+  - label: '14ers.com: Colorado 14ers list (a hiking website)'
+    url: https://14ers.com/14ers
+    checked: '2026-12-19'
+  - label: 'CU Anschutz: How to prioritize safety during peak fourteener season (7 August 2024)'
+    url: https://news.cuanschutz.edu/emergency-medicine/how-to-prioritize-safety-during-peak-fourteener-season
+    checked: '2026-12-19'
 guides:
 - slug: how-to-choose-a-list
   title: How to choose a list and start ticking it off
@@ -1091,6 +1200,18 @@ guides:
       - - The US World Heritage Sites
         - UNESCO's World Heritage Centre
         - 'Visiting each place: some are single buildings, others are huge wild parks'
+      - - The UK's World Heritage Sites
+        - UNESCO's World Heritage Centre
+        - 'Visiting each place: from single buildings to whole cities and coastlines, plus one remote island in the Pacific'
+      - - Canada's national parks and park reserves
+        - Parks Canada
+        - 'Getting to each one: the list runs from Point Pelee to Arctic parks such as Quttinirpaaq and Sirmilik'
+      - - Colorado's fourteeners
+        - Colorado Mountain Club
+        - 'Climbing the 54 peaks above 14,000 feet that the club counts, at high altitude'
+      - - New Zealand's Great Walks
+        - New Zealand's Department of Conservation
+        - 'Walking a multi-day track or circuit (one, the Whanganui Journey, is a river trip), with huts booked ahead in season'
     after: 'Our own summary of each list''s page. Distances, rules and access change: the authority''s page is the one to trust.'
   - h: Start with the ticks you already have
     p:
@@ -1150,3 +1271,15 @@ guides:
   - label: 'UNESCO World Heritage Centre: United States of America'
     url: https://whc.unesco.org/en/statesparties/us
     checked: '2026-12-18'
+  - label: 'UNESCO World Heritage Centre: United Kingdom of Great Britain and Northern Ireland'
+    url: https://whc.unesco.org/en/statesparties/gb
+    checked: '2026-12-18'
+  - label: 'Parks Canada: Find a national park'
+    url: https://parks.canada.ca/pn-np/recherche-parcs-parks-search
+    checked: '2026-12-18'
+  - label: 'Colorado Mountain Club: Summit Completers'
+    url: https://www.cmc.org/about/summit-completers-1
+    checked: '2026-12-19'
+  - label: 'DOC: Compare Great Walks'
+    url: https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/
+    checked: '2026-12-19'
