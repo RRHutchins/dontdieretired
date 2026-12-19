@@ -340,6 +340,49 @@ globalThis.fetch = async (url, init) => { sent.push({ url, init }); return new R
     assert.strictEqual((await post(e, '/auth/delete', { confirm: true }, { cookie: a.cookie })).status, 200);
     assert.strictEqual(e.DB.raw.prepare('SELECT COUNT(*) n FROM lists').get().n, 0);
   });
+  // §6x row 7: the anonymous planner counter
+  const counts = e => e.DB.raw.prepare('SELECT day, event, n FROM counts ORDER BY event').all().map(r => ({ ...r }));
+  await t('count: a known event adds one to today; the table holds only day, event and total', async () => {
+    const e = env(), day = new Date().toISOString().slice(0, 10);
+    for (const ev of ['plan_add', 'plan_add', 'ics']) { const r = await post(e, '/count', { e: ev }); assert.strictEqual(r.status, 200); assert.deepStrictEqual(await r.json(), { ok: true }); }
+    assert.deepStrictEqual(counts(e), [{ day, event: 'ics', n: 1 }, { day, event: 'plan_add', n: 2 }]);
+    assert.deepStrictEqual(e.DB.raw.prepare('PRAGMA table_info(counts)').all().map(c => c.name), ['day', 'event', 'n'], 'no column that could hold who');
+    for (const ev of ['year_built', 'step_done', 'item_done', 'return_7d']) assert.strictEqual((await post(e, '/count', { e: ev })).status, 200, ev);
+  });
+  await t('count: unknown names, extra fields, plus_start from a page, other sites and non-JSON are refused and count nothing', async () => {
+    const e = env();
+    for (const b of [{ e: 'nope' }, { e: 'plus_start' }, { e: 'plan_add', id: 'learn-to-sail' }, { e: ['plan_add'] }, {}, { e: '' }]) assert.strictEqual((await post(e, '/count', b)).status, 400, JSON.stringify(b));
+    assert.strictEqual((await post(e, '/count', { e: 'plan_add' }, { origin: 'https://evil.example' })).status, 403);
+    assert.strictEqual((await post(e, '/count', { e: 'plan_add' }, { 'content-type': 'text/plain' })).status, 415);
+    assert.strictEqual((await get(e, '/count')).status, 404, 'no address shows the totals');
+    assert.deepStrictEqual(counts(e), []);
+  });
+  await t('count: never looks at the sign-in cookie, and no session or account is touched', async () => {
+    const e = env(), a = await signIn(e);
+    const before = JSON.stringify(e.DB.raw.prepare('SELECT * FROM sessions').all());
+    assert.strictEqual((await post(e, '/count', { e: 'step_done' }, { cookie: a.cookie })).status, 200);
+    assert.strictEqual(JSON.stringify(e.DB.raw.prepare('SELECT * FROM sessions').all()), before);
+    assert.strictEqual(counts(e)[0].n, 1);
+  });
+  await t('count: one network is limited per hour (keyed hash, no address kept)', async () => {
+    const e = env(), C = await import('../worker/src/count.js');
+    for (let i = 0; i < C.LIMIT_NET_HOUR; i++) await post(e, '/count', { e: 'step_done' });
+    assert.strictEqual((await post(e, '/count', { e: 'step_done' })).status, 429);
+    assert.strictEqual((await post(e, '/count', { e: 'step_done' }, { 'cf-connecting-ip': '198.51.100.7' })).status, 200, 'another network still counts');
+    assert.strictEqual(counts(e)[0].n, C.LIMIT_NET_HOUR + 1);
+    assert.ok(!JSON.stringify(e.DB.raw.prepare('SELECT * FROM throttle').all()).includes('192.0.2'), 'no address in the throttle table');
+  });
+  await t('count: a browser with Global Privacy Control or Do Not Track is not counted', async () => {
+    const e = env();
+    for (const h of [{ 'sec-gpc': '1' }, { dnt: '1' }]) assert.strictEqual((await post(e, '/count', { e: 'ics' }, h)).status, 200);
+    assert.deepStrictEqual(counts(e), []);
+  });
+  await t('count: the hourly tidy keeps about 400 days', async () => {
+    const e = env();
+    e.DB.raw.exec(`INSERT INTO counts (day, event, n) VALUES ('2020-01-01', 'ics', 5), ('${new Date().toISOString().slice(0, 10)}', 'ics', 2)`);
+    await W.tidy(e);
+    assert.deepStrictEqual(counts(e).map(r => r.n), [2]);
+  });
   await t('not configured: refuses everything', async () => {
     assert.strictEqual((await get({ DB: d1(), SITE_ORIGIN: SITE }, '/auth/me')).status, 503);
   });

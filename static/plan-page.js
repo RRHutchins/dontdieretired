@@ -364,6 +364,7 @@
       const f = P.ics([{ id, cid: id, title: A.title, by_month: p.by_month, label: p.label, steps: p.steps }], S, { today, site: location.origin, name: 'My year: ' + A.title });
       if (!f.count) { msg.textContent = 'Nothing left to add: every step is done or has gone by.'; return; }
       saveFile(f.text, 'my-year-' + id + '.ics');
+      if (L.count) L.count('ics');   // §6x row 7: an anonymous count, the name only
       msg.textContent = 'Calendar file saved, with ' + f.count + (f.count === 1 ? ' entry.' : ' entries.') + ' Open it to add them to your calendar.';
       return;
     }

@@ -144,6 +144,7 @@
     L.year(A);
     res = P.suggestYear(S.activities, A, { today, seed: today + '#' + tries, items: items() });
     state = {};
+    if (L.count) L.count('year_built');   // §6x row 7: an anonymous count, the name only
     drawOut(); $('[data-yb-out-h]').focus();
   }
   function keep(key) {

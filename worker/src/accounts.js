@@ -15,6 +15,7 @@ import DDRList from '../../static/list-store.js';   // the browser's own merge()
 import * as Plus from './plus.js';                     // day 14: Stripe Checkout, the Customer Portal and the webhook
 import * as Gifts from './gifts.js';                   // day 16: gift codes (buy, list, redeem)
 import * as Feed from './feed.js';                     // day 17: the member's live calendar feed
+import * as Count from './count.js';                   // §6x row 7: the anonymous planner counter (no account, no address)
 
 export const LINK_MINUTES = 30;            // a sign-in link works once, for this long
 export const SESSION_DAYS = 90;            // then the member signs in again
@@ -103,6 +104,7 @@ export async function tidy(env) {
     env.DB.prepare(`UPDATE gifts SET buyer_id = NULL, code_box = NULL WHERE buyer_id IS NOT NULL AND buyer_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by IS NOT NULL AND redeemed_by NOT IN (SELECT id FROM users)`),
   ]);
+  await Count.tidy(env);   // §6x row 7: on its own, so it can never hold up the clean-up above
 }
 
 export function mailText(link) {
@@ -255,6 +257,9 @@ export async function handle(req, env) {
   let body; try { body = JSON.parse(raw); } catch { return json(env, { error: 'bad json' }, 400); }
   if (!body || typeof body !== 'object') return json(env, { error: 'bad json' }, 400);
 
+  // §6x row 7: an anonymous count. Answered before any session is looked at, so it can never be tied to an account.
+  if (route === '/count') return Count.count(env, req, body, { json, over, netKey });
+
   if (route === '/auth/start') return start(env, req, body);
   if (route === '/auth/verify') return verify(env, req, body);
 
@@ -266,7 +271,10 @@ export async function handle(req, env) {
   if (route === '/plus/checkout' || route === '/plus/portal') {
     const s = await session(env, req);
     if (!s) return json(env, { error: 'signed out' }, 401);
-    return route === '/plus/checkout' ? Plus.checkout(env, s, body, { json, over }) : Plus.portal(env, s, body, { json, over });
+    if (route === '/plus/portal') return Plus.portal(env, s, body, { json, over });
+    const r = await Plus.checkout(env, s, body, { json, over });
+    if (r.status === 200 && !Count.optedOut(req)) await Count.bump(env, 'plus_start');   // §6x row 7: a checkout opened (the total only, nothing about who)
+    return r;
   }
   if (route === '/gift/checkout' || route === '/gift/mine' || route === '/gift/redeem') {
     const s = await session(env, req);

@@ -486,6 +486,7 @@
     const u = URL.createObjectURL(new Blob([f.text], { type: 'text/calendar;charset=utf-8' })), a = document.createElement('a');
     a.href = u; a.download = 'my-year.ics'; a.hidden = true; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(u), 10000);
+    if (L.count) L.count('ics');   // §6x row 7: an anonymous count, the name only (the file itself never leaves the browser)
     msg.textContent = 'Calendar file saved, with ' + f.count + (f.count === 1 ? ' entry' : ' entries') + ' from ' + f.plans + (f.plans === 1 ? ' plan.' : ' plans.') + ' Open it to add them to your calendar.';
   }
   function setHash() { try { history.replaceState(null, '', view === 'month' ? '#' + month : '#year'); } catch (e) {} }

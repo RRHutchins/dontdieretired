@@ -359,7 +359,9 @@ t('merge settles: merging the result again with either side changes nothing', ()
 (async () => {
   const API = 'https://api.example.test';
   let account = null, calls = 0, status = 200, who = 'acct-1', readonly = false, plusOn = false;
+  const counted = [];   // §6x row 7: the anonymous counts, kept apart from the sync calls
   global.fetch = async (url, init) => {
+    if (url === API + '/count') { counted.push({ init, body: JSON.parse(init.body) }); return { status: 200, ok: true, json: async () => ({ ok: true }) }; }
     calls++;
     assert.strictEqual(url, API + '/list/sync'); assert.strictEqual(init.credentials, 'include'); assert.strictEqual(init.method, 'POST');
     if (status !== 200) return { status, ok: false, json: async () => ({}) };
@@ -488,6 +490,49 @@ t('merge settles: merging the result again with either side changes nothing', ()
     laptop.use(); await laptop.D.account(false); const c = calls;
     laptop.D.add('pickleball'); await new Promise(r => setTimeout(r, 1700));
     assert.strictEqual(calls, c);
+  });
+  await at('counts (§6x row 7): a bare event name, no cookie, nothing from the list; only new plans, real steps, done once', async () => {
+    const c = device(); c.use(); counted.length = 0;
+    const names = () => counted.map(x => x.body.e);
+    c.D.add('learn-to-sail'); assert.deepStrictEqual(names(), [], 'saving for later is not counted');
+    c.D.plan('learn-to-sail', { date: '2027-06-12', race: 'x' }, '2026-12-19');
+    assert.deepStrictEqual(names(), ['plan_add']);
+    for (const x of counted) {
+      assert.deepStrictEqual(Object.keys(x.body), ['e']); assert.strictEqual(x.init.credentials, 'omit'); assert.strictEqual(x.init.method, 'POST');
+      assert.ok(!/sail|2027|2026|acct/.test(x.init.body), 'nothing about the plan is sent');
+    }
+    assert.match(c.D.flag('c_made'), /^\d{4}-\d\d-\d\d$/, 'the first counted plan starts the 7-day window (a day only)');
+    c.D.plan('learn-to-sail', { date: '2027-07-01' }, '2026-12-19'); assert.deepStrictEqual(names(), ['plan_add'], 'a new day for a plan is not a new plan');
+    c.D.tick('learn-to-sail', 'book', true); c.D.tick('learn-to-sail', 'book', true); c.D.tick('learn-to-sail', 'book', false);
+    c.D.tick('learn-to-sail', 'kit-life-jacket', true);
+    assert.deepStrictEqual(names(), ['plan_add', 'step_done'], 'a step counts once when ticked; unticking, re-ticking a ticked step and kit ticks do not');
+    c.D.update('learn-to-sail', { status: 'done' }); c.D.update('learn-to-sail', { status: 'done' });
+    assert.deepStrictEqual(names(), ['plan_add', 'step_done', 'item_done']);
+    assert.strictEqual(c.D.count('nonsense'), false); assert.strictEqual(c.D.count('plus_start'), false, 'plus_start is counted by the Worker only');
+    assert.strictEqual(counted.length, 3);
+  });
+  await at('counts: never when the browser asks not to be tracked, and nothing without an accounts address', async () => {
+    const c = device(); c.use(); counted.length = 0;
+    const nav = Object.getOwnPropertyDescriptor(globalThis, 'navigator');   // Node has its own navigator: swap it for a moment
+    const asNav = v => Object.defineProperty(globalThis, 'navigator', { value: v, configurable: true, writable: true });
+    asNav({ globalPrivacyControl: true }); c.D.plan('kayak', { month: '2027-05' }, '2026-12-19');
+    asNav({ doNotTrack: '1' }); c.D.plan('canoe', { month: '2027-05' }, '2026-12-19');
+    if (nav) Object.defineProperty(globalThis, 'navigator', nav); else delete globalThis.navigator;
+    assert.strictEqual(counted.length, 0); assert.strictEqual(c.D.flag('c_made'), null, 'no window started when nothing was sent');
+    const d = device(); global.document.querySelector = () => null; delete require.cache[require.resolve('../static/list-store.js')];
+    const D2 = require('../static/list-store.js'); D2.plan('pottery', { month: '2027-05' }, '2026-12-19'); assert.strictEqual(counted.length, 0); d.use();
+  });
+  await at('counts: "came back within 7 days" is sent once, on a later day up to 7 days after the first counted plan', async () => {
+    const day = n => { const d = new Date(Date.now() - n * 86400000), p = x => String(x).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
+    const visit = (store) => { const c = device(); for (const [k, v] of store) c.store.set(k, v); c.use(); delete require.cache[require.resolve('../static/list-store.js')]; require('../static/list-store.js'); return c; };
+    const wait = () => new Promise(r => setTimeout(r, 5));
+    counted.length = 0;
+    let v = visit([['ddr_list_c_made', day(0)]]); await wait(); assert.strictEqual(counted.length, 0, 'the same day is not a return');
+    v = visit([['ddr_list_c_made', day(3)]]); await wait(); assert.deepStrictEqual(counted.map(x => x.body.e), ['return_7d']); assert.strictEqual(v.store.get('ddr_list_c_ret'), '1');
+    const again = visit([...v.store]); await wait(); assert.strictEqual(counted.length, 1, 'once only');
+    counted.length = 0; v = visit([['ddr_list_c_made', day(9)]]); await wait(); assert.strictEqual(counted.length, 0); assert.strictEqual(v.store.get('ddr_list_c_ret'), '0', 'too late: never sent');
+    v = visit([]); await wait(); assert.strictEqual(counted.length, 0, 'a browser with no counted plan sends nothing');
+    laptop.use();
   });
   console.log(n + m2 + ' tests passed');
 })().catch(e => { console.error(e); process.exit(1); });

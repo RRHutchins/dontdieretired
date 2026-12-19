@@ -195,6 +195,7 @@
     const key = planKey(it), wasDone = it.status === 'done';
     ['status', 'date', 'note', 'title'].forEach(k => { if (k in changes) it[k] = changes[k]; });
     // Done this year (§6x row 3): the reader's own day it was marked done; kept if it was done already, gone if not done now
+    if (it.status === 'done' && !wasDone) count('item_done');
     if (it.status === 'done') { if (!wasDone) it.done_on = DAY.test(changes.done_on || '') ? changes.done_on : localDay(); } else it.done_on = '';
     if (changes.date) it.month = '';   // a day chosen on the list replaces a month
     if (!spanOk(it.date, it.until)) it.until = '';   // a last day must still follow the first
@@ -206,7 +207,7 @@
      `with` (the trip it was added to, Planner Plus day 10) and `race` (the race it is for, §6x row 6); today = the reader's day (YYYY-MM-DD) the plan is made. */
   function plan(cid, when, today) {
     if (!has(cid)) add(cid);
-    const d = load(), it = find(d, cid);
+    const d = load(), it = find(d, cid), fresh = !it.plan_made;
     it.ticks = {}; it.moves = {};   // a new or removed plan starts clean
     if (when && (DAY.test(when.date || '') || MONTH.test(when.month || ''))) {
       it.date = when.date && DAY.test(when.date) ? when.date : '';
@@ -217,6 +218,9 @@
       it.with = typeof when.with === 'string' && CID.test(when.with) && when.with !== cid ? when.with : '';
       it.race = typeof when.race === 'string' && CID.test(when.race) ? when.race : '';
       if (it.status === 'want') it.status = 'planned';
+      // §6x row 7: count a new dated plan (not a new day for one already planned); the first one counted in this browser
+      // starts the 7-day "came back" window (a day only, kept on this device, never sent)
+      if (fresh && count('plan_add') && !flag('c_made')) flag('c_made', localDay());
     } else {
       it.date = ''; it.until = ''; it.month = ''; it.plan_made = ''; it.level = ''; it.where = ''; it.with = ''; it.race = '';
       if (it.status === 'planned') it.status = 'want';
@@ -229,7 +233,10 @@
     const d = load(), it = find(d, id);
     if (!it || it.deleted || !it.plan_made || !STEP.test(stepId || '')) return d;
     const t = now();
-    if (field === 'done') it.ticks[stepId] = { done: !!value, at: t };
+    if (field === 'done') {
+      if (value && !(it.ticks[stepId] && it.ticks[stepId].done) && !/^kit-/.test(stepId)) count('step_done');   // §6x row 7 (kit "Got it" ticks are not steps)
+      it.ticks[stepId] = { done: !!value, at: t };
+    }
     else if (value === '' || DAY.test(value || '')) it.moves[stepId] = { date: value, at: t };
     else return d;
     it.updated_at = t; save(d); return load();
@@ -264,6 +271,29 @@
   // small per-device notes about the list (last backup, reminder closed, month counted): not list data, never synced
   const flag = (name, value) => { try { if (value === undefined) return localStorage.getItem(KEY + '_' + name); localStorage.setItem(KEY + '_' + name, value); } catch (e) {} return null; };
   const has = id => { const it = find(load(), id); return !!(it && !it.deleted); };
+
+  /* ---- anonymous counts (§6x row 7, 19 Dec 2026) ----
+     So Robin can see in early February whether the free planner is used, a page posts a bare event name (one of the
+     names in worker/src/count.js) to the accounts Worker, which adds one to that day's total. Nothing else is sent:
+     no cookie (credentials 'omit'), no list, no activity, no date, no id. Only in a browser, only when the site has an
+     accounts address, and never when the browser asks not to be tracked (Global Privacy Control or Do Not Track).
+     Best effort: a failure is ignored and never touches the list. Returns true if a count was sent. */
+  const COUNTED = ['plan_add', 'year_built', 'step_done', 'item_done', 'ics', 'return_7d'];
+  function count(name) {
+    if (typeof window === 'undefined' || typeof fetch !== 'function' || !api || !COUNTED.includes(name)) return false;
+    try { if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1') return false; } catch (e) {}
+    try { fetch(api + '/count', { method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ e: name }) }).catch(() => {}); }
+    catch (e) { return false; }
+    return true;
+  }
+  // "came back within 7 days": once per browser, on a later day up to 7 days after the first counted plan; after that, never
+  function returned() {
+    const made = flag('c_made');
+    if (!made || flag('c_ret') || !DAY.test(made)) return;
+    const days = Math.round((Date.parse(localDay() + 'T00:00:00Z') - Date.parse(made + 'T00:00:00Z')) / 86400000);
+    if (days > 7) flag('c_ret', '0');
+    else if (days >= 1 && count('return_7d')) flag('c_ret', '1');
+  }
 
   /* ---- account sync (Planner Plus day 13, 9 Nov 2026; RUNBOOK §6t) ----
      Only in a browser, only when the site has an accounts address (<meta name="ddr-accounts">) and this device has
@@ -333,6 +363,7 @@
     const m = document.querySelector('meta[name="ddr-accounts"]');
     api = m ? (m.getAttribute('content') || '').replace(/\/$/, '') : '';
     if (api) {
+      setTimeout(returned, 0);
       const kick = () => { if (signedIn()) { follow = 0; sync(); } };
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kick); else setTimeout(kick, 0);
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') kick(); else if (timer) sync({ keepalive: true }); });
@@ -357,7 +388,7 @@
     return sync({ replace: how === 'replace' });
   }
   // "Sign out and remove my list from this browser": the copy on the account is untouched
-  function forget() { try { localStorage.removeItem(KEY); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
+  function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_c_made'); localStorage.removeItem(KEY + '_c_ret'); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
 
-  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, empty, clean, merge, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, FIELDS };
+  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, empty, clean, merge, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
 });

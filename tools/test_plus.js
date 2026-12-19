@@ -156,6 +156,7 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     assert.strictEqual(c.headers.authorization, 'Bearer sk_test_abc'); assert.strictEqual(c.headers['stripe-version'], P.STRIPE_VERSION);
     assert.strictEqual(c.body.mode, 'subscription'); assert.strictEqual(c.body['line_items[0][price]'], 'price_year');
     assert.strictEqual((await post(e, '/plus/checkout', { plan: 'week' }, { cookie: a.cookie })).status, 400, 'only the offered plans');
+    assert.deepStrictEqual(e.DB.raw.prepare('SELECT event, n FROM counts').all().map(r => ({ ...r })), [{ event: 'plus_start', n: 1 }], '§6x row 7: an opened checkout is counted once (a refused one is not), with nothing about who');
     assert.strictEqual(c.body.client_reference_id, a.id); assert.strictEqual(c.body['subscription_data[metadata][user_id]'], a.id);
     const cus = stripeCalls().find(x => x.url.endsWith('/customers'));
     assert.strictEqual(cus.body.email, 'robin@example.com'); assert.strictEqual(cus.body['metadata[user_id]'], a.id);

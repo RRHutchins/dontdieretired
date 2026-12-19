@@ -6,8 +6,8 @@
 //        DDR_ACCOUNTS_API=http://localhost:8787 DDR_PLUS_PAYWALL=1 python3 build.py --no-social && cp -r dist /some/dir/site
 //   2. node tools/e2e_plus.js /some/dir/site [/some/dir/shots]      (then rebuild normally: python3 build.py)
 //
-// The journey: a reader who never signs in plans, ticks and saves a calendar file for free in the browser and is never
-// sent to the Worker (RUNBOOK §6x row 2, 17 Dec 2026); a reader signs in on a phone and buys yearly; plans two things;
+// The journey: a reader who never signs in plans, ticks and saves a calendar file for free in the browser and sends the
+// Worker nothing but anonymous counts (§6x row 7) (RUNBOOK §6x row 2, 17 Dec 2026); a reader signs in on a phone and buys yearly; plans two things;
 // signs in on a laptop and sees them (and a plan made there reaches the phone); cancels in the portal (keeps Plus to the
 // end of the paid time); the time runs out (the free planner still works in the browser, the account stores nothing new);
 // a friend buys a gift, prints the card; the first person redeems it (Plus again: what they planned meanwhile reaches the
@@ -187,7 +187,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
       route.fulfill({ contentType: 'text/html', body: `<!doctype html><title>Stand-in Stripe portal</title><h1>Stand-in customer portal (test)</h1><p><a id="cancel" href="${CTL}/portal-cancel/${cus}${after}">Cancel plan</a> <a id="back" href="${SITE}/account/">Return</a></p>` });
     });
     const page = await ctx.newPage();
-    page.on('request', q => seen.push({ who: name, url: q.url() }));
+    page.on('request', q => seen.push({ who: name, url: q.url(), method: q.method(), body: q.postData() || '', cookie: q.headers().cookie || '' }));
     page.on('console', msg => { if (msg.type() === 'error' && !/Failed to load resource|net::ERR_FAILED|ERR_BLOCKED/.test(msg.text())) problems.push(name + ' console: ' + msg.text() + ' @ ' + page.url()); });
     page.on('pageerror', e => problems.push(name + ' page error: ' + e.message + ' @ ' + page.url()));
     page.width = width; page.who = name;
@@ -255,7 +255,12 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     assert.ok(await guest.evaluate(() => window.DDRList.live(window.DDRList.load()).some(it => it.ticks && Object.keys(it.ticks).length)), 'the tick is kept in the browser');
     assert.match(await guest.textContent('[data-my-saved]'), /Planner Plus/, 'My year says what Plus adds');
     await look(guest, 'guest-my-year');
-    assert.ok(!seen.some(s => s.url.startsWith(API)), 'a reader who never signed in is never sent to the Worker');
+    // §6x row 7: the only thing a guest's browser sends the Worker is an anonymous count: a bare event name, no cookie
+    const toApi = seen.filter(s => s.who === 'guest' && s.url.startsWith(API) && s.method !== 'OPTIONS');
+    assert.ok(toApi.every(s => s.url === API + '/count' && s.method === 'POST' && !s.cookie && /^\{"e":"[a-z_0-9]+"\}$/.test(s.body)), 'a reader who never signed in sends the Worker nothing but anonymous counts: ' + JSON.stringify(toApi.filter(s => !s.url.endsWith('/count'))));
+    const counted = Object.fromEntries(env.DB.raw.prepare('SELECT event, n FROM counts').all().map(r => [r.event, r.n]));
+    for (const ev of ['plan_add', 'ics', 'step_done']) assert.ok(counted[ev] >= 1, 'counted: ' + ev + ' ' + JSON.stringify(counted));
+    assert.strictEqual(env.DB.raw.prepare('SELECT COUNT(*) n FROM users').get().n, 0, 'counting made no account');
     await guest.goto(SITE + '/planner-plus/sample/'); await guest.waitForLoadState('networkidle'); await look(guest, 'sample');
     await guest.context().close();
   });
