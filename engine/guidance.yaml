@@ -88,16 +88,16 @@ guidance:
     applies: [all]
     use: rule
     text: Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third.
-    for: [cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults, acsm-2009-older-adults]
+    for: [cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults, acsm-2009-older-adults, hhs-pag-top10, cdc-older-what-counts]
     against: [higdon-novice1]
-    note: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight. The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends muscle-strengthening activity using the major muscle groups on at least two days a week; it backs the first sentence, not the injury figure (Lauersen).
+    note: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight. The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends muscle-strengthening activity using the major muscle groups on at least two days a week; it backs the first sentence, not the injury figure (Lauersen). The US Physical Activity Guidelines (ODPHP's top 10, updated 19 Nov 2025, opened 19 Dec 2026) say adults need muscle-strengthening activity at least 2 days each week, and CDC's What Counts page for older adults (4 Dec 2025) says at least 2 days a week, working all major muscle groups; both back the first sentence only.
   - id: balance-work
     topic: body maintenance
     applies: [all]
     use: advice
     text: Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials.
-    for: [cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines, acsm-2009-older-adults]
-    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends balance exercise (progressively harder postures that gradually reduce the base of support, such as standing on one leg) for people who fall often or have mobility problems, and says it has no specific frequency for balance work; it backs including balance work, not the twice-a-week figure.
+    for: [cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines, acsm-2009-older-adults, cdc-older-what-counts]
+    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends balance exercise (progressively harder postures that gradually reduce the base of support, such as standing on one leg) for people who fall often or have mobility problems, and says it has no specific frequency for balance work; it backs including balance work, not the twice-a-week figure. CDC's What Counts page for older adults (4 Dec 2025, opened 19 Dec 2026) says balance activities such as walking backward or standing on one leg help prevent falling, and gives no separate frequency; it backs including balance work.
   - id: legs-and-core
     topic: body maintenance
     applies: [hill, walking]
@@ -134,8 +134,8 @@ guidance:
     applies: [all]
     use: advice
     text: Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third.
-    for: [sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention, acsm-2009-older-adults]
-    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) says multimodal programmes, usually including strength and balance exercise, and tai chi have been shown to reduce the risk of falls (its evidence category C); it gives no percentage, so the figures rest on the Cochrane review.
+    for: [sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention, acsm-2009-older-adults, hhs-pag-top10]
+    note: The ACSM position stand on older adults (2009, opened 11 Dec 2026) says multimodal programmes, usually including strength and balance exercise, and tai chi have been shown to reduce the risk of falls (its evidence category C); it gives no percentage, so the figures rest on the Cochrane review. The US Physical Activity Guidelines summary (ODPHP, opened 19 Dec 2026) says physical activity lowers older adults' risk of falls and fall-related injuries; it backs the general point only.
   - id: sleep-routine
     topic: recovery
     applies: [endurance]
@@ -650,6 +650,7 @@ guidance:
     use: rule
     text: With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones.
     for: [tri-ireland-first]
+    note: Still one voice. British Triathlon Coaches' 8-week beginner sprint plan for World Triathlon Leeds (TrainingPeaks listing, undated, opened 19 Dec 2026) builds from 3 to about 6 hours a week with usually two swims, two rides and two runs, a different mix, so it is not added.
   - id: tri-brick
     events: [sprint-triathlon]
     topic: key session

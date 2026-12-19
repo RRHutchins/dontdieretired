@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-18)
+# Guidance engine report (2026-12-19)
 
-189 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+191 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -35,6 +35,8 @@
 - HPRC (Human Performance Resources by CHAMP), *Load carriage strategies to improve military fitness (8 September 2021)* (2021). Opened 2026-11-29.
 - National Institute on Aging (National Institutes of Health), *Exercising Outdoors: Safety Tips for Older Adults (content reviewed 14 January 2025)* (2025). Opened 2026-11-30.
 - NHS, *Physical activity guidelines for older adults (last reviewed 15 August 2024)* (2024). Opened 2026-12-06.
+- Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services, *Top 10 Things to Know About the Second Edition of the Physical Activity Guidelines for Americans (content last updated 19 November 2025)* (2025). Opened 2026-12-19.
+- Centers for Disease Control and Prevention (CDC), *What Counts as Physical Activity for Older Adults (4 December 2025)* (2025). Opened 2026-12-19.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -207,11 +209,11 @@
 
 | Status | Weight | Topic | Statement | Sources |
 |---|---|---|---|---|
-| core | 30 | body maintenance | Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third. | cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults, acsm-2009-older-adults (against: higdon-novice1) |
+| core | 35 | body maintenance | Do strength exercises for the whole body on at least two days a week. In trials, strength training cut sports injuries to about a third. | cmo-2019, lauersen-2014, bmc-hill-fit, who-2011-older, nhs-bones-65, cdc-older-adults, acsm-2009-older-adults, hhs-pag-top10, cdc-older-what-counts (against: higdon-novice1) |
 | core | 30 | on the day | Check the forecast and conditions, walk in daylight, leave your route and return time with someone, and turn back if conditions get beyond you; the mountain will be there another day. Summits are colder than valleys. | ydnpa-three-peaks, nhfg-hiking-safety, mwo-higher-summits, usfs-msh-climbing-safety, dnt-mountain-code, nps-hale-safety, sanparks-safe-hiking, safetravel-hiking, brecon-mrt-os-hill-safety, glenmore-avalanche-forecast |
 | core | 29 | kit | Carry a map and compass and know how to use them; do not rely on signs or a phone, whose signal and battery can fail. | ydnpa-three-peaks, bmc-hill-fit, mrew-safety, pcta-safety-tips, nps-ten-essentials, dnt-mountain-code, ramblers-hill-tips, bmc-hill-weather, os-using-a-compass, mountaineering-scotland-phone-nav, brecon-mrt-os-hill-safety |
-| core | 28 | body maintenance | Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials. | cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines, acsm-2009-older-adults |
-| core | 23 | body maintenance | Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third. | sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention, acsm-2009-older-adults |
+| core | 28 | body maintenance | Include balance work; for older adults the official guidance pairs it with strength on two days a week, the NHS says balance and flexibility work twice a week can reduce the risk of falling, and balance (proprioception) training also reduced injuries in trials. | cmo-2019, lauersen-2014, who-2011-older, nhs-bones-65, cdc-older-adults, nhs-older-adults-guidelines, acsm-2009-older-adults, cdc-older-what-counts |
+| core | 28 | body maintenance | Exercise that challenges your balance and builds functional strength, progressed regularly and kept up over time, helps prevent falls as you get older; tai chi is another option. A review of 108 trials found exercise cut the rate of falls by about a quarter, and balance and functional exercises combined with strength work probably cut it by about a third. | sherrington-2019, who-falls, nhs-falls, cdc-falls-prevention, acsm-2009-older-adults, hhs-pag-top10 |
 | core | 21 | on the day | Start slower than you think you need to; early miles feel easy and are where most people overdo it. | ea-pavey-marathon, ea-training-pace, knechtle-nyc-2026, mcm-first-timer-tips, bc-first-sportive-top10, cyclinguk-first-sportive, atc-peachtree-eas-2026 |
 | core | 21 | altitude | Headache with nausea, dizziness or tiredness can be altitude sickness. Stop climbing and rest; if it gets worse or has not improved after a day, go down. Confusion, poor balance, breathlessness at rest or a wet cough are emergencies; descend at once and get help. | nhs-altitude, nathnac-altitude, cdc-altitude, inyo-whitney-leaflet, nps-hale-hiking |
 | core | 20 | on the day | In hot, humid weather start walking early to avoid the midday heat, carry water and refill it before you set off each day, and take breaks when you need them, in the shade where you can, rather than treating the walk as a race. | tanabe-kumano-tips, nps-heat-illness, nhs-heat, fourdaagse-medical, mosp-katy-general, xunta-keeping-fit |
@@ -329,5 +331,5 @@
 
 ## Disagreements and how they were resolved
 
-- **strength-twice-weekly**: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight. The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends muscle-strengthening activity using the major muscle groups on at least two days a week; it backs the first sentence, not the injury figure (Lauersen).
+- **strength-twice-weekly**: Higdon's beginner marathon plan suggests people new to weights wait. The official guidance and the injury evidence carry more weight, so plans include strength work, starting light with body weight. The ACSM position stand on older adults (2009, opened 11 Dec 2026) recommends muscle-strengthening activity using the major muscle groups on at least two days a week; it backs the first sentence, not the injury figure (Lauersen). The US Physical Activity Guidelines (ODPHP's top 10, updated 19 Nov 2025, opened 19 Dec 2026) say adults need muscle-strengthening activity at least 2 days each week, and CDC's What Counts page for older adults (4 Dec 2025) says at least 2 days a week, working all major muscle groups; both back the first sentence only.
 - **drink-to-thirst**: British Cycling's beginner plan suggests sipping every 10 to 15 minutes on a ride, and Rails to Trails Conservancy's first long-distance ride guide (opened 25 Nov 2026) says to drink before and during training rides "even when you don't feel thirsty". The international consensus statement outranks them, so plans say drink to thirst and the cycling statement on fuel does not set a drinking schedule.
