@@ -7,6 +7,10 @@ tags: [spine-race, ultrarunning, pennine-way, ultramarathon, winter, trail-runni
 segments: [mover, restarter]
 level: advanced
 subject_age: 55  # her age in Marathon Handbook's and Run247's reports of her Summer Spine win, June 2025; no source gives her age at the January 2026 race
+photo_file: "File:The Pennine Way at Millstone Edge - geograph.org.uk - 2791242.jpg"
+photo_caption: "The Pennine Way at Millstone Edge under snow in January 2012."
+photo_alt: "A wooden gate in a wire fence on snow-covered moorland, with a half-frozen puddle in the foreground and a pale pink and gray sky above."
+photo_social: false  # photo chosen 19 Dec 2026; the 18 Dec pack is inside the Buffer window and is not rewritten (§6d)
 art: mountains
 hook: "Anna Troup crossed 268 miles of frozen Pennine Way in 106 hours to win the women's winter Spine Race."
 social_card: "Anna Troup ran 268 miles of the snowy Pennine Way to win the women's winter Spine Race."
@@ -23,7 +27,6 @@ social_text: |-
 
   Which hill would be your first big challenge?
 social_reviewed: "2026-12-18, Claude Sonnet"
-photo_social: false  # no photo yet; queued for the Photos workflow on 18 Dec 2026, and today's pack goes out before one can be checked (§6l)
 lesson: "A race that frightens you can still be finished one checkpoint at a time, with the right kit, the right preparation and people who send you back out."
 standfirst: "Anna Troup, three times the summer champion, went back to the Pennine Way in January 2026 and won the women's race at the Montane Winter Spine Race: 268 miles of snow, ice and slush in 106 hours. She took up ultrarunning in her 40s, and came back from a foot injury that kept her out for about two and a half years."
 summary: "How Anna Troup, who started ultrarunning in her 40s and was 55 when she won the 2025 Summer Spine Race outright, won the women's Montane Winter Spine Race in January 2026 in 106 hours, becoming one of only three people to win both races; and how to try the Pennine Way yourself, from a day walk to a winter race."
