@@ -4210,6 +4210,220 @@ events:
   - label: Eversource Hartford Marathon additional information
     url: https://www.hartfordmarathon.com/marathon-half-marathon-additional-info/
     checked: '2026-12-17'
+- id: duesseldorf-marathon
+  name: Uniper Düsseldorf Marathon
+  series: independent
+  place: Düsseldorf
+  country: Germany
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  distances: Marathon, half marathon, marathon relay and children's races
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Register online; the organizer takes entries only through its own website. The 2027 deadline is April 4, 2027, and late registration reopens on April 7, 2027, at 10 a.m.
+  note: The 2027 race is on Sunday, April 18, starting at 9:45 a.m. on the Joseph-Beuys-Ufer and finishing at the Untere Rheinwerft, with the finisher area on the Burgplatz. The organizer describes the route as "once through the whole city." The half marathon
+    starts in waves from 8 a.m. and the marathon relay at 10:15 a.m.; children's races are on Saturday, April 17.
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: The marathon finish closes at 3:45 p.m., six hours after the 9:45 a.m. start
+  entry_dates:
+  - date: '2027-04-04'
+    what: Registration deadline
+    url: https://www.uniper-duesseldorfmarathon.de/en/competitions/marathon
+    checked: '2026-12-19'
+  - date: '2027-04-07'
+    what: Registration reopens at 10 a.m. for late entries
+    url: https://www.uniper-duesseldorfmarathon.de/en/competitions/marathon
+    checked: '2026-12-19'
+  link:
+    label: Uniper Düsseldorf Marathon - marathon page
+    url: https://www.uniper-duesseldorfmarathon.de/en/competitions/marathon
+    checked: '2026-12-19'
+- id: aarhus-marathon
+  name: Royal Aarhus City Marathon
+  series: independent
+  place: Aarhus
+  country: Denmark
+  continent: europe
+  km:
+  - 42.2
+  distances: Marathon only
+  terrain:
+  - road
+  format: single
+  month:
+  - 10
+  entry:
+  - register
+  entry_note: Registration is open online. Runners must be at least 18 on race day.
+  note: The 2027 race is on Sunday, October 10, with the first wave starting at 9 a.m. It starts and finishes on Vester Allé by ARoS, next to City Hall. The route takes in Marselisborg Palace and forest, the Infinite Bridge, the bay, Aarhus Ø, Lake Brabrand,
+    the Cathedral and Strøget, with one gentle climb past Marselisborg Palace to the course's high point of 60 meters (about 200 feet). The organizer says its applications to Aarhus Municipality and East Jutland Police "are being processed."
+  time_limit:
+  - km: 42.2
+    hours: 6
+  time_limit_text: 6 hours
+  link:
+    label: Royal Aarhus City Marathon 2027 - organizer's race page
+    url: https://strataseries.com/royal-aarhus-city-marathon-2027/
+    checked: '2026-12-19'
+- id: linz-marathon
+  name: Oberbank Linz Donau Marathon
+  series: independent
+  place: Linz
+  country: Austria
+  continent: europe
+  km:
+  - 42.2
+  - 21.1
+  - 5
+  distances: Marathon, half marathon, relay marathon, quarter marathon and 5K (3.1 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Register online; places are released in allotments, and the first two for 2027 are sold out. Runners under 18 upload a consent form signed by a parent or guardian when they register.
+  note: The 2027 race, the 25th, is on Sunday, April 11, with a 9:30 a.m. marathon start (the organizer says this may change). The organizer lists the voest freeway bridge and Linz's main square as start and finish.
+  link:
+    label: Oberbank Linz Donau Marathon - marathon page
+    url: https://www.linzmarathon.at/en/competitions/oberbank-marathon
+    checked: '2026-12-19'
+- id: air-force-marathon
+  name: Air Force Marathon
+  series: independent
+  place: Wright-Patterson Air Force Base, Ohio
+  country: USA
+  continent: north-america
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  - 5
+  distances: Marathon, half marathon, 10K (6.2 miles), 5K (3.1 miles), a 1K kids' run and a ruck division
+  terrain:
+  - road
+  format: single
+  month:
+  - 9
+  entry:
+  - register
+  entry_note: Register online through the organizer's site, which links to RaceRoster for 2027. Marathon runners must be 16 or older on race day.
+  note: The 2027 race is on Saturday, September 18, starting at 6:30 a.m. at the National Museum of the United States Air Force, where it also finishes. The course opens with a hill, drops into Historic Huffman Flying Field in mile 3, laps the flight line
+    where the 445th Airlift Wing flies the C-17, passes the Fairborn Fly Zone at mile 15 and Wright State University's athletic facilities, and ends on part of the old flight line.
+  time_limit:
+  - km: 42.2
+    hours: 8
+  time_limit_text: 8 hours (gun time); marathoners must keep an 18:18-minute-mile pace and reach Mile 21 by 1:05 p.m.
+  link:
+    label: Air Force Marathon - marathon page
+    url: https://www.usafmarathon.com/marathon/
+    checked: '2026-12-19'
+- id: kumamoto-castle-marathon
+  name: Kumamoto Castle Marathon
+  series: independent
+  place: Kumamoto
+  country: Japan
+  continent: asia
+  km:
+  - 42.2
+  - 30
+  - 3.5
+  distances: Marathon (the "History Tour Full Marathon"), the Kanakuri Memorial 30K (18.6 miles) road race for runners registered with the Japan Association of Athletics Federations who can finish within 2 hours, and a castle-town fun run of about 3.5K
+    (2.2 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 2
+  entry:
+  - ballot
+  - register
+  entry_note: Places are drawn by lottery when entries exceed the field limit; overseas residents could instead take one of 300 first-come marathon places through Run Japan. Entry for 2027 ran from July 28 to September 24, 2026, and is now closed. Marathon
+    runners must be born on or before April 1, 2008 (no high school students) and able to finish within 6 hours 40 minutes.
+  note: The 2027 race is on Sunday, February 21, starting at 9 a.m., rain or shine. Bib pickup is on February 19 and 20 at Hanabatake Plaza (Kumamoto Machinaka Plaza), with no race-day check-in. The marathon course is certified by the Japan Association
+    of Athletics Federations.
+  time_limit:
+  - km: 42.2
+    hours: 7
+  time_limit_text: 7 hours
+  link:
+    label: Kumamoto Castle Marathon - race outline (Japanese)
+    url: https://kumamotojyo-marathon.jp/outline.php
+    checked: '2026-12-19'
+  more:
+  - label: Kumamoto Castle Marathon - entry page (Japanese)
+    url: https://kumamotojyo-marathon.jp/entry.php
+    checked: '2026-12-19'
+- id: ladakh-marathon
+  name: Ladakh Marathon
+  series: independent
+  place: Leh, Ladakh
+  country: India
+  continent: asia
+  km:
+  - 42.2
+  - 21.1
+  - 11.2
+  - 5
+  distances: Marathon, half marathon, 11.2K (7 miles) run and 5K (3.1 miles) fun run, plus 72K (44.7 miles) and 122K (75.8 miles) ultras and an invitation-only 180K (111.8 miles) ultra
+  terrain:
+  - road
+  format: single
+  month:
+  - 9
+  entry:
+  - qualifier
+  - register
+  entry_note: Registration for 2027 is listed as opening soon. Marathon runners must be 18 by September 12, 2027, and must qualify, for example by finishing the 2026 Ladakh half or full marathon, a marathon in under 6 hours run after January 1, 2026, or
+    two half marathons in under 3 hours (at least one after January 1, 2026); qualifying races must fall between September 10, 2025, and January 28, 2027.
+  note: The 2027 race, the 14th edition, is on Sunday, September 12, in Leh, with the half marathon the same day. The organizer says the event's races reach elevations of up to 17,618 feet, where oxygen is nearly 50% of sea-level levels, and asks runners
+    to arrive well in advance to acclimatize. The marathon start time and route are not yet posted.
+  link:
+    label: Ladakh Marathon race information
+    url: https://ladakhmarathon.com/race-information/
+    checked: '2026-12-19'
+  more:
+  - label: Ladakh Marathon eligibility criteria
+    url: https://ladakhmarathon.com/eligibility-criteria/
+    checked: '2026-12-19'
+- id: rabat-marathon
+  name: Marathon International de Rabat
+  series: independent
+  place: Rabat
+  country: Morocco
+  continent: africa
+  km:
+  - 42.2
+  - 21.1
+  - 10
+  distances: Marathon, half marathon and 10K (6.2 miles)
+  terrain:
+  - road
+  format: single
+  month:
+  - 4
+  entry:
+  - register
+  entry_note: Register online through the organizer's website.
+  note: The 2027 race, the 10th edition, is on Sunday, April 11. The marathon and half marathon start at 8 a.m. and the 10K at 8:15 a.m.; the organizer's program lists the last finishers and the close of the race at 2 p.m.
+  link:
+    label: Marathon International de Rabat home page (French)
+    url: https://mirabat.ma/
+    checked: '2026-12-19'
+  more:
+  - label: Marathon International de Rabat - race program (French)
+    url: https://mirabat.ma/programme-marathon-rabat-2026/
+    checked: '2026-12-19'
 guides:
 - slug: how-to-get-a-place
   title: How to get a place in a big marathon
