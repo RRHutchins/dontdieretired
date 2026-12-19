@@ -82,7 +82,8 @@ globalThis.fetch = async (url, init = {}) => {
   if ((m = /^subscriptions\/(sub_\w+)$/.exec(p))) {
     const x = S.subs[m[1]]; if (!x) return reply({}, 404);
     if (method === 'DELETE') x.status = 'canceled';
-    if (method === 'POST') { if (b.trial_end) { x.status = 'trialing'; x.items.data[0].current_period_end = +b.trial_end; } }
+    if (method === 'POST') { if (b.trial_end) { x.status = 'trialing'; x.items.data[0].current_period_end = +b.trial_end; }
+      if (b.cancel_at_period_end) { x.cancel_at_period_end = b.cancel_at_period_end === 'true'; x.cancel_at = x.cancel_at_period_end ? x.items.data[0].current_period_end : null; } }   // §6x row 7b: the renew switch
     return reply(x);
   }
   if (p === 'checkout/sessions' && method === 'POST') {
@@ -305,6 +306,31 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await planOn(laptop, 'big-garden-birdwatch', '2027-01-30');
     await laptop.waitForTimeout(2500);
     await myYearHas(phone, 'Birdwatch');
+  });
+  await step('§6x row 7b: the Renew automatically switch turns renewing off and back on (keyboard too); checkout said so', async () => {
+    const cs = Object.values(S.sessions).find(x => x.mode === 'subscription' && x.customer === alexCus);
+    assert.match(cs.form['custom_text[submit][message]'] || '', /^Renews automatically every year until you turn renewing off/, 'the line beside the pay button');
+    const sub = Object.values(S.subs).find(x => x.customer === alexCus && x.status === 'active');
+    await laptop.goto(SITE + '/account/');
+    await vis(laptop, '[data-acct-renew-btn]');
+    assert.strictEqual(await laptop.getAttribute('[data-acct-renew-btn]', 'aria-checked'), 'true');
+    assert.match(await laptop.textContent('[data-acct-renew-help]'), /^On: it renews on /);
+    await laptop.click('[data-acct-renew-btn]');
+    await laptop.waitForFunction(() => /renewing is off/.test(document.querySelector('[data-acct-renew-state]').textContent), null, { timeout: 15000 });
+    assert.strictEqual(sub.cancel_at_period_end, true, 'set in Stripe');
+    assert.strictEqual(await laptop.getAttribute('[data-acct-renew-btn]', 'aria-checked'), 'false');
+    assert.ok(/will not renew/.test(await laptop.textContent('[data-acct-plus-state]')), 'the membership line agrees');
+    await laptop.locator('[data-acct-renew]').scrollIntoViewIfNeeded(); await look(laptop, 'account-renew-off');
+    await phone.goto(SITE + '/account/'); await vis(phone, '[data-acct-renew-btn]');
+    assert.strictEqual(await phone.getAttribute('[data-acct-renew-btn]', 'aria-checked'), 'false', 'the phone shows the same');
+    await phone.locator('[data-acct-renew]').scrollIntoViewIfNeeded(); await look(phone, 'account-renew-off');
+    await laptop.focus('[data-acct-renew-btn]'); await laptop.keyboard.press('Space');
+    await laptop.waitForFunction(() => /renewing is on/.test(document.querySelector('[data-acct-renew-state]').textContent), null, { timeout: 15000 });
+    assert.strictEqual(sub.cancel_at_period_end, false, 'renewing again in Stripe');
+    assert.strictEqual(await laptop.evaluate(() => document.activeElement && document.activeElement.hasAttribute('data-acct-renew-btn')), true, 'focus stays on the switch');
+    assert.ok(/renews on/.test(await laptop.textContent('[data-acct-plus-state]')));
+    await phone.reload(); await vis(phone, '[data-acct-renew-btn][aria-checked="true"]');
+    await phone.locator('[data-acct-renew]').scrollIntoViewIfNeeded(); await look(phone, 'account-renew-on');
   });
   await step('laptop: cancel in the portal keeps Plus to the end of the paid year and says it will not renew', async () => {
     await laptop.goto(SITE + '/account/');

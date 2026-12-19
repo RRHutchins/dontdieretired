@@ -53,6 +53,11 @@ globalThis.fetch = async (url, init = {}) => {
     const sub = S.subs[m[1]];
     if (!sub) return reply({ error: { type: 'invalid_request_error' } }, 404);
     if (method === 'DELETE') { sub.status = 'canceled'; return reply(sub); }
+    if (method === 'POST') {   // §6x row 7b: the renew switch sets cancel_at_period_end, as Stripe does (cancel_at follows it)
+      const f = parseForm(init.body);
+      if (f.cancel_at_period_end === 'true') { sub.cancel_at_period_end = true; sub.cancel_at = sub.items.data[0].current_period_end; }
+      if (f.cancel_at_period_end === 'false') { sub.cancel_at_period_end = false; sub.cancel_at = null; }
+    }
     return reply(sub);
   }
   return reply({ error: { message: 'no route ' + p } }, 404);
@@ -545,6 +550,97 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
     assert.strictEqual((await hook(e, live, {}, WHSEC_LIVE)).status, 200);
     assert.strictEqual((await me(e, a.cookie)).plus.member, true, 'the live membership counts');
     assert.strictEqual(e.DB.raw.prepare("SELECT mode FROM memberships WHERE subscription = 'sub_livemode'").get().mode, 'live');
+  });
+  await t('§6x row 7b: checkout shows the plain renewing line by the pay button', async () => {
+    const e = env(), a = await login(e, 'line@example.com');
+    for (const plan of ['year', 'month']) {
+      calls.length = 0;
+      await post(e, '/plus/checkout', { plan }, { cookie: a.cookie });
+      const c = stripeCalls().filter(x => x.url.endsWith('/checkout/sessions') && x.method === 'POST').pop();
+      assert.strictEqual(c.body['custom_text[submit][message]'], P.RENEW_LINE[plan]);
+      assert.ok(P.RENEW_LINE[plan].length <= 1200, 'Stripe allows 1,200 characters');
+      assert.match(P.RENEW_LINE[plan], /Renews automatically every (year|month) until you turn renewing off/);
+    }
+  });
+  await t('§6x row 7b: the Renew automatically switch turns renewing off and on for the member\'s own subscription only', async () => {
+    const e = env(), a = await login(e, 'switch1@example.com'), b = await login(e, 'switch2@example.com');
+    makeSub('sub_r1', 'cus_r1', { end: 1900000000 }); await hook(e, completed('sub_r1', a.id, 'cus_r1'));
+    makeSub('sub_r2', 'cus_r2', { end: 1900000000 }); await hook(e, completed('sub_r2', b.id, 'cus_r2'));
+    // bad requests
+    assert.strictEqual((await post(e, '/plus/renew', { on: false })).status, 401, 'signed out');
+    for (const on of [undefined, 'false', 0, null]) assert.strictEqual((await post(e, '/plus/renew', { on }, { cookie: a.cookie })).status, 400, String(on));
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: a.cookie, origin: 'https://evil.example' })).status, 403, 'only from our pages');
+    // off
+    calls.length = 0;
+    let r = await post(e, '/plus/renew', { on: false, subscription: 'sub_r2' }, { cookie: a.cookie });
+    assert.strictEqual(r.status, 200); let d = await r.json();
+    assert.deepStrictEqual(d, { ok: true, renew: false, until: 1900000000 });
+    assert.strictEqual(S.subs.sub_r1.cancel_at_period_end, true, 'set in Stripe');
+    assert.strictEqual(S.subs.sub_r2.cancel_at_period_end, false, 'a subscription named in the body is ignored: never another member\'s');
+    const posts = stripeCalls().filter(c => c.method === 'POST');
+    assert.deepStrictEqual(posts.map(c => [c.url.split('/v1/')[1], c.body]), [['subscriptions/sub_r1', { cancel_at_period_end: 'true' }]], 'one change, nothing else');
+    assert.strictEqual(posts[0].headers['idempotency-key'], undefined, 'no idempotency key: a cached reply must never hide a later change');
+    let m = await me(e, a.cookie); assert.strictEqual(m.plus.member, true, 'Plus carries on'); assert.strictEqual(m.plus.ending, true);
+    assert.strictEqual(m.plus.until, 1900000000);
+    // off again: nothing to change, nothing sent
+    calls.length = 0;
+    r = await post(e, '/plus/renew', { on: false }, { cookie: a.cookie }); assert.strictEqual(r.status, 200);
+    assert.strictEqual((await r.json()).renew, false);
+    assert.strictEqual(stripeCalls().filter(c => c.method === 'POST').length, 0);
+    // on
+    r = await post(e, '/plus/renew', { on: true }, { cookie: a.cookie }); d = await r.json();
+    assert.deepStrictEqual(d, { ok: true, renew: true, until: 1900000000 });
+    assert.strictEqual(S.subs.sub_r1.cancel_at_period_end, false); assert.strictEqual(S.subs.sub_r1.cancel_at, null);
+    m = await me(e, a.cookie); assert.strictEqual(m.plus.ending, false);
+    assert.strictEqual((await me(e, b.cookie)).plus.ending, false, 'the other member is untouched throughout');
+    // no subscription: a signed-in reader who never paid
+    const c = await login(e, 'switch3@example.com');
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: c.cookie })).status, 404);
+    // a subscription that has ended cannot be switched back on
+    S.subs.sub_r1.status = 'canceled';
+    assert.strictEqual((await post(e, '/plus/renew', { on: true }, { cookie: a.cookie })).status, 409);
+    assert.strictEqual((await me(e, a.cookie)).plus.member, false, 'and the ending is recorded');
+  });
+  await t('§6x row 7b: the switch refuses what it cannot honestly do (payments closed, a hand-set end date, Stripe down, a customer mismatch)', async () => {
+    const e = env(), a = await login(e, 'switch4@example.com');
+    makeSub('sub_r4', 'cus_r4', { end: 1900000000 }); await hook(e, completed('sub_r4', a.id, 'cus_r4'));
+    assert.strictEqual((await post({ ...e, STRIPE_WEBHOOK_SECRET: '' }, '/plus/renew', { on: false }, { cookie: a.cookie })).status, 503);
+    S.subs.sub_r4.cancel_at = 1850000000;   // someone set an end date by hand in Stripe's dashboard
+    assert.strictEqual((await post(e, '/plus/renew', { on: true }, { cookie: a.cookie })).status, 409);
+    assert.strictEqual(S.subs.sub_r4.cancel_at, 1850000000, 'left alone');
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: a.cookie })).status, 409, 'off is refused too: the switch would misdescribe a hand-set date');
+    S.subs.sub_r4.cancel_at = null;
+    S.subs.sub_r4.status = 'past_due';
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: a.cookie })).status, 409, 'overdue: Stripe retries the card whatever the switch says');
+    assert.strictEqual(S.subs.sub_r4.cancel_at_period_end, false);
+    S.subs.sub_r4.status = 'active';
+    stripeDown = true;
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: a.cookie })).status, 502);
+    stripeDown = false;
+    S.subs.sub_r4.customer = 'cus_someone_else';
+    assert.strictEqual((await post(e, '/plus/renew', { on: false }, { cookie: a.cookie })).status, 404, 'Stripe says it is another customer\'s: refused');
+    assert.strictEqual(S.subs.sub_r4.cancel_at_period_end, false);
+  });
+  await t('§6x row 7b: renewing again with a gift running past the paid time puts the next payment off to the gift\'s end in the same request', async () => {
+    const e = env(), a = await login(e, 'switch6@example.com'), t0 = Math.floor(Date.now() / 1000);
+    makeSub('sub_r6', 'cus_r6', { end: t0 + 30 * 86400 }); await hook(e, completed('sub_r6', a.id, 'cus_r6'));
+    await post(e, '/plus/renew', { on: false }, { cookie: a.cookie });
+    const gEnd = t0 + 200 * 86400;
+    e.DB.raw.prepare(`INSERT INTO memberships (subscription, user_id, status, plan, period_end, cancel_at_end, updated, mode) VALUES ('gift_near', ?, 'active', 'gift', ?, 1, 0, 'test')`).run(a.id, gEnd);
+    calls.length = 0;
+    assert.strictEqual((await post(e, '/plus/renew', { on: true }, { cookie: a.cookie })).status, 200);
+    const first = stripeCalls().find(c => c.method === 'POST' && c.url.endsWith('/subscriptions/sub_r6'));
+    assert.deepStrictEqual(first.body, { cancel_at_period_end: 'false', trial_end: String(gEnd), proration_behavior: 'none' });
+  });
+  await t('§6x row 7b: gifts stacked beyond two years: turning renewing on is refused rather than pretending it renews', async () => {
+    const e = env(), a = await login(e, 'switch5@example.com');
+    makeSub('sub_r5', 'cus_r5', { end: Math.floor(Date.now() / 1000) + 30 * 86400 }); await hook(e, completed('sub_r5', a.id, 'cus_r5'));
+    await post(e, '/plus/renew', { on: false }, { cookie: a.cookie });
+    e.DB.raw.prepare(`INSERT INTO memberships (subscription, user_id, status, plan, period_end, cancel_at_end, updated, mode) VALUES ('gift_far', ?, 'active', 'gift', ?, 1, 0, 'test')`).run(a.id, Math.floor(Date.now() / 1000) + 800 * 86400);
+    calls.length = 0;
+    assert.strictEqual((await post(e, '/plus/renew', { on: true }, { cookie: a.cookie })).status, 409);
+    assert.strictEqual(stripeCalls().filter(c => c.method === 'POST').length, 0, 'nothing changed in Stripe');
+    assert.strictEqual(S.subs.sub_r5.cancel_at_period_end, true);
   });
   await t('review day 20: deleting an account forgets its Stripe customer as soon as Stripe has deleted it', async () => {
     const e = env(), a = await login(e, 'gone@example.com');

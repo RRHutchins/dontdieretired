@@ -268,10 +268,11 @@ export async function handle(req, env) {
     if (!s) return json(env, { error: 'signed out' }, 401);
     return syncList(env, s, body);
   }
-  if (route === '/plus/checkout' || route === '/plus/portal') {
+  if (route === '/plus/checkout' || route === '/plus/portal' || route === '/plus/renew') {
     const s = await session(env, req);
     if (!s) return json(env, { error: 'signed out' }, 401);
     if (route === '/plus/portal') return Plus.portal(env, s, body, { json, over });
+    if (route === '/plus/renew') return Plus.renew(env, s, body, { json, over });   // §6x row 7b: the "Renew automatically" switch
     const r = await Plus.checkout(env, s, body, { json, over });
     if (r.status === 200 && !Count.optedOut(req)) await Count.bump(env, 'plus_start');   // §6x row 7: a checkout opened (the total only, nothing about who)
     return r;

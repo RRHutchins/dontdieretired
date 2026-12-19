@@ -90,6 +90,7 @@
       ? 'To carry on after your gift, you can choose a plan now: nothing is taken until ' + day(p.until) + ', when the gift ends, and you can cancel before then.'
       : 'To carry on after your gift, you can choose a plan now. Your gift ends on ' + day(p.until) + ', so the first payment is taken straight away.';
     $('[data-acct-plus-manage]').hidden = $('[data-acct-plus-note]').hidden = !(me.payments && sub && (p.member || p.status));
+    renewShow(me.payments && sub && p.member && p.status !== 'past_due' ? p : null);   // overdue: Stripe retries the card whatever the switch says, so the portal is the way then
     const kind = PLAN[p.plan] ? ' (' + PLAN[p.plan] + ')' : '';
     if (p.member && p.gift_until && sub) state.textContent = 'You have Planner Plus as a gift until ' + day(p.gift_until) + '. ' + (p.ending ? 'You cancelled the plan that was to follow it, so you will not be charged.' : 'Your ' + PLAN[p.plan] + ' plan follows it: the first payment is taken on ' + day(p.until) + '.');
     // 16 Nov: a paid plan runs in front of the gifts and is set to end (cancelled, or stopped because the gifts already cover the time after it)
@@ -204,6 +205,46 @@
   }
   box.querySelectorAll('[data-acct-buy]').forEach(b => b.addEventListener('click', () => toStripe('/plus/checkout', { plan: b.dataset.acctBuy }, b)));
   $('[data-acct-portal]').addEventListener('click', ev => toStripe('/plus/portal', {}, ev.currentTarget));
+
+  // §6x row 7b (Robin, 17 Dec 2026): the "Renew automatically" switch. Off: the member's own plan is set to end at the
+  // end of the time paid for (Plus carries on until then, nothing more is charged); on: it renews again. The Worker asks
+  // Stripe and answers with what Stripe now says, which is what this shows.
+  const renewBtn = $('[data-acct-renew-btn]');
+  function renewHelp(p) {
+    const len = p.plan === 'month' ? 'month' : 'year', on = !p.ending, d = p.until ? day(p.until) : '';
+    if (p.gift_until && p.status === 'trialing') return on
+      ? 'On: your ' + PLAN[p.plan] + ' plan starts when your gift ends' + (d ? ', on ' + d + ', and the first payment is taken then' : '') + '. Turn it off and nothing is charged: Planner Plus ends with the gift.'
+      : 'Off: nothing will be charged, and Planner Plus ends with your gift' + (d ? ' on ' + d : '') + '. Turn it on to carry on after the gift.';
+    return on
+      ? 'On: it renews' + (d ? ' on ' + d : '') + ' and the next payment is taken then. Turn it off at any time: Planner Plus carries on to the end of the ' + len + ' you have paid for, then stops, and you are not charged again.'
+      : 'Off: Planner Plus carries on until ' + (d || 'the end of the time you have paid for') + ', then stops, and you are not charged again. You can turn renewing back on until then.';
+  }
+  function renewShow(p) {
+    const box = $('[data-acct-renew]');
+    box.hidden = !p; if (!p) return;
+    renewBtn.setAttribute('aria-checked', p.ending ? 'false' : 'true');
+    $('[data-acct-renew-word]').textContent = p.ending ? 'Off' : 'On';
+    $('[data-acct-renew-help]').textContent = renewHelp(p);
+  }
+  renewBtn.addEventListener('click', async () => {
+    const want = renewBtn.getAttribute('aria-checked') !== 'true', state = $('[data-acct-renew-state]');
+    renewBtn.disabled = true; state.textContent = want ? 'Turning renewing on…' : 'Turning renewing off…';
+    try {
+      const r = await call('/plus/renew', { on: want });
+      if (r.status === 401) { show('out'); return; }
+      const p = await refreshPlus();   // redraws the switch and the words above from what Stripe now says
+      if (r.status === 200) state.textContent = r.d.renew ? 'Done: renewing is on.' : 'Done: renewing is off. Nothing more will be charged.';
+      else if (r.status === 409 && r.d.error === 'gift') state.textContent = 'Your gifts already cover more than two years ahead, so the plan cannot renew yet: you would be paying for time a gift already gives. Nothing has changed.';
+      else if (r.status === 409 && r.d.error === 'past_due') state.textContent = 'Your last payment did not go through, so renewing cannot be changed here until it does. Use the button below to change your card or cancel. Nothing has changed.';
+      else if (r.status === 502 && r.d.changed) state.textContent = 'Stripe has the change, but we could not read it back just now. Refresh this page in a minute to see where it stands.';
+      else if (r.status === 409 && r.d.error === 'fixed') state.textContent = 'Your membership has a set end date, so it cannot be switched here. Please contact us and we will sort it out. Nothing has changed.';
+      else if (r.status === 409) state.textContent = 'Your membership has already ended, so there is nothing to renew. You can join again above.';
+      else if (r.status === 429) state.textContent = 'Too many tries in the last hour. Please wait a little and try again. Nothing has changed.';
+      else state.textContent = 'We could not reach the payment service just now, so nothing has changed. Please try again in a few minutes.';
+    } catch (e) { state.textContent = 'We could not reach your account. Check your connection and try again. Nothing has changed.'; }
+    renewBtn.disabled = false;
+    if (!$('[data-acct-renew]').hidden) renewBtn.focus();
+  });
 
   // Gifts (day 16): buy on Stripe's page; the code then shows here with a card to print. Use a code: twelve months of Plus.
   let giftsOpen = false, giftsLoaded = false;

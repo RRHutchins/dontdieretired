@@ -20,6 +20,11 @@ export const STRIPE_VERSION = '2025-03-31.basil';   // pinned, so Stripe's answe
 export const LOOKUP = { month: 'ddr_plus_month', year: 'ddr_plus_year', gift: 'ddr_plus_gift' };
 const PLAN_OF = { [LOOKUP.month]: 'month', [LOOKUP.year]: 'year' };
 export const OFFERED = ['month', 'year'];   // plans a new checkout may start (Robin, 17 Dec 2026: keep £2 a month and £20 a year)
+// §6x row 7b: shown by Stripe beside the pay button (custom_text.submit, at most 1,200 characters)
+export const RENEW_LINE = {
+  year: 'Renews automatically every year until you turn renewing off. You can turn it off on your account page (Renew automatically); Planner Plus then carries on to the end of the time already paid for or given, and you are not charged again.',
+  month: 'Renews automatically every month until you turn renewing off. You can turn it off on your account page (Renew automatically); Planner Plus then carries on to the end of the time already paid for or given, and you are not charged again.',
+};
 // past_due: a renewal failed and Stripe is retrying; the member keeps Plus while it does (Stripe ends it if all fail)
 export const MEMBER = new Set(['active', 'trialing', 'past_due']);
 const DONE = new Set(['canceled', 'incomplete_expired']);   // final in Stripe: such a subscription never starts again
@@ -320,6 +325,8 @@ export async function checkout(env, s, body, h) {
     subscription_data: { metadata: { user_id: s.id, site }, ...(trialEnd ? { trial_end: trialEnd } : {}) },
     customer,
     billing_address_collection: 'required',              // the buyer's country, for Norifico's VAT records
+    // §6x row 7b: the plain line by the pay button. Renewing is on unless the member turns it off (Robin, 17 Dec 2026).
+    custom_text: { submit: { message: RENEW_LINE[plan] } },
     success_url: `${site}/account/?plus=welcome`,
     cancel_url: `${site}/account/?plus=cancelled`,
   });
@@ -354,6 +361,60 @@ export async function portal(env, s, body, h) {
   const url = r.ok && r.data && r.data.url;
   if (typeof url !== 'string' || !url.startsWith('https://billing.stripe.com/')) return h.json(env, { error: 'stripe' }, 502);
   return h.json(env, { ok: true, url });
+}
+
+// POST /plus/renew {on: true | false} (§6x row 7b, Robin 17 Dec 2026): the "Renew automatically" switch on the account
+// page. Off sets the member's own subscription to end at the end of the time paid for (Stripe cancel_at_period_end), so
+// Plus carries on to that day and nothing more is charged; on undoes that. Only the signed-in member's own subscription,
+// found in our table for this account and checked against the account's own Stripe customer; never another's, never a
+// gift (gifts never renew). Stripe is asked fresh before and after, and the answer is what Stripe says now, not what we
+// asked for. Nothing personal in any URL; the subscription id never leaves the Worker.
+export async function renew(env, s, body, h) {
+  if (!payReady(env)) return h.json(env, { error: 'payments closed' }, 503);
+  if (!body || typeof body.on !== 'boolean') return h.json(env, { error: 'on' }, 400);
+  if (await h.over(env, 'pay', s.id, LIMIT_PAY_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+  const mode = modeNow(env);
+  const u = await env.DB.prepare(`SELECT stripe_customer, stripe_mode FROM users WHERE id = ?`).bind(s.id).first();
+  if (!u || !u.stripe_customer || (u.stripe_mode || 'test') !== mode) return h.json(env, { error: 'no subscription' }, 404);
+  const row = await env.DB.prepare(`SELECT subscription FROM memberships WHERE user_id = ? AND mode = ? AND substr(subscription, 1, 4) = 'sub_'
+    AND plan IN ('month', 'year') AND status IN ('active', 'trialing', 'past_due') ORDER BY period_end DESC LIMIT 1`).bind(s.id, mode).first();
+  if (!row) return h.json(env, { error: 'no subscription' }, 404);
+  const r = await stripe(env, 'GET', 'subscriptions/' + row.subscription);
+  if (!r.ok || !r.data || r.data.object !== 'subscription') return h.json(env, { error: 'stripe' }, 502);
+  const sub = r.data, customer = typeof sub.customer === 'string' ? sub.customer : (sub.customer && sub.customer.id);
+  if (customer !== u.stripe_customer) return h.json(env, { error: 'no subscription' }, 404);   // never anyone else's
+  if (!MEMBER.has(sub.status)) { await syncSubscription(env, sub.id, s.id); return h.json(env, { error: 'ended' }, 409); }
+  // review: while a payment is overdue Stripe keeps retrying the unpaid invoice whatever the switch says, so the switch
+  // would tell the member something untrue; the portal (change card, cancel) is the way then
+  if (sub.status === 'past_due') return h.json(env, { error: 'past_due' }, 409);
+  // an end date set by hand in Stripe (cancel_at without cancel_at_period_end): either way the switch would misdescribe
+  // it (a later date still charges a renewal before it; an earlier one ends before the paid-up day), so a person sorts it
+  if (sub.cancel_at && !sub.cancel_at_period_end) return h.json(env, { error: 'fixed' }, 409);
+  const ending = !!sub.cancel_at_period_end;
+  const item = sub.items && Array.isArray(sub.items.data) ? sub.items.data[0] : null;
+  const end = (item && item.current_period_end) || sub.current_period_end || 0;
+  let giftUntil = 0;
+  if (body.on && ending) {
+    // gifts stacked beyond what Stripe lets a payment be put off (two years): syncSubscription would set it to end again at
+    // once (never two payments for one stretch of time), so say so instead of pretending it renews
+    const g = await env.DB.prepare(`SELECT MAX(period_end) AS until FROM memberships WHERE user_id = ? AND plan = 'gift' AND status = 'active' AND period_end > ? AND mode = ?`).bind(s.id, now(), mode).first();
+    if (g && g.until && g.until - now() > TRIAL_MAX) return h.json(env, { error: 'gift' }, 409);
+    giftUntil = (g && g.until) || 0;
+  }
+  if (body.on === ending) {   // a change to make (no idempotency key: setting it twice is harmless, and a cached reply must never hide a later change)
+    const change = { cancel_at_period_end: body.on ? 'false' : 'true' };
+    // review: renewing again while a gift runs past the paid period: put the next payment off to the gift's end in the
+    // same request, so there is never a moment when a payment is due inside time a gift already gives
+    if (body.on && giftUntil && giftUntil > end + 86400 && giftUntil - now() >= TRIAL_MIN) Object.assign(change, { trial_end: giftUntil, proration_behavior: 'none' });
+    const x = await stripe(env, 'POST', 'subscriptions/' + sub.id, change);
+    if (!x.ok) return h.json(env, { error: 'stripe' }, 502);
+    // Stripe has the change; if reading it back fails, say so (the webhook brings our copy up to date shortly)
+    if (!(await syncSubscription(env, sub.id, s.id))) return h.json(env, { error: 'stripe', changed: true }, 502);
+  } else if (!(await syncSubscription(env, sub.id, s.id))) return h.json(env, { error: 'stripe' }, 502);
+  const now2 = await env.DB.prepare(`SELECT cancel_at_end, period_end FROM memberships WHERE subscription = ?`).bind(sub.id).first();
+  const renews = !!now2 && !now2.cancel_at_end;
+  if (body.on && !renews) return h.json(env, { error: 'gift' }, 409);
+  return h.json(env, { ok: true, renew: renews, until: (now2 && now2.period_end) || null });
 }
 
 // Deleting an account first deletes its Stripe customer, which ends every subscription it has at once (Stripe's rule),

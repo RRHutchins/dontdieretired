@@ -74,14 +74,19 @@
       <div data-acct-plus-buy hidden>
         <p data-acct-plus-giftnote hidden></p>
         <p>{{ pset.plus.adds }} The planner itself stays free in your browser. <a href="/planner-plus/">{{ pset.plus.adds_link }}</a></p>
-        <p>£2 a month or £20 a year, including VAT. Both renew automatically until you cancel. You pay on Stripe's secure page; we never see your card. You can cancel from this page at any time, and Plus then runs to the end of the time you have paid for. If you change your mind within 14 days of a payment, ask us ({{ contact() }}) and we refund it in full, and your membership ends. <a href="/planner-plus/terms/">Planner Plus terms</a>.</p>
+        <p>£2 a month or £20 a year, including VAT. Both renew automatically until you turn renewing off. You pay on Stripe's secure page; we never see your card. Once you have joined, this page has a <strong>Renew automatically</strong> switch: turn it off at any time and Plus runs to the end of the time you have paid for, with nothing more charged. If you change your mind within 14 days of a payment, ask us ({{ contact() }}) and we refund it in full, and your membership ends. <a href="/planner-plus/terms/">Planner Plus terms</a>.</p>
         <div class="acct-buy">
           <button type="button" class="btn" data-acct-buy="month">£2 a month</button>
           <button type="button" class="btn" data-acct-buy="year">£20 a year</button>
         </div>
       </div>
-      <p data-acct-plus-manage hidden><button type="button" class="btn btn-ghost btn-small" data-acct-portal>Cancel, switch plan or change card</button></p>
-      <p class="meta" data-acct-plus-note hidden>This opens Stripe's page for your membership, then brings you back here. Cancelling never stops Planner Plus straight away: it carries on to the end of the time you have paid for, your plans stay, and until then you can renew on that same page.</p>
+      <div class="acct-renew" data-acct-renew hidden>
+        <button type="button" class="acct-switch" role="switch" aria-checked="true" data-acct-renew-btn aria-describedby="acct-renew-help"><span class="acct-switch-track" aria-hidden="true"><span class="acct-switch-knob"></span></span><span class="acct-switch-label">Renew automatically</span><span class="acct-switch-word" data-acct-renew-word aria-hidden="true">On</span></button>
+        <p class="meta" id="acct-renew-help" data-acct-renew-help></p>
+        <p data-acct-renew-state role="status" aria-live="polite"></p>
+      </div>
+      <p data-acct-plus-manage hidden><button type="button" class="btn btn-ghost btn-small" data-acct-portal>Switch plan, change card or cancel</button></p>
+      <p class="meta" data-acct-plus-note hidden>This opens Stripe's page for your membership, then brings you back here. Cancelling there is the same as turning renewing off: Planner Plus carries on to the end of the time you have paid for, your plans stay, and until then you can turn renewing back on.</p>
     </section>
     <section class="acct-plus acct-feed" data-acct-feed hidden aria-labelledby="acct-feed-h">
       <h3 id="acct-feed-h" class="h4" tabindex="-1">My year in your own calendar</h3>
