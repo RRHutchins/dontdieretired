@@ -61,6 +61,10 @@ plus:
   # Set true only on launch day, once accounts.api is set, Stripe is live and Robin has bought and refunded once.
   # DDR_PLUS_PAYWALL=1 turns it on for a local test build.
   paywall: true
+  # Plan reminders by email (RUNBOOK §6x rows 8-9). false while only Robin's trial address can have them (the Worker's
+  # REMINDERS_LIVE is "0"); true in the same commit as Robin sets the repository variable PLUS_REMINDERS to live: it shows
+  # the reminders paragraph on /privacy/ (and the Plus page, terms and gift page wording listed in the RUNBOOK then).
+  reminders: false
 
 newsletter:
   provider: "buttondown"                     # buttondown | beehiiv | mailerlite | kit

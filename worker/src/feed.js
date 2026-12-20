@@ -92,6 +92,14 @@ async function training(env, D, items, byId) {
   }));
   return { training: out, complete };
 }
+// §6x rows 8-9: the planner data and the engine's training for some list items, for the email reminders (remind.js).
+// Throws if the site cannot be reached or sends something unreadable; the caller then sends nothing that day.
+export async function plannerFor(env, items) {
+  const D = await plannerData(env);
+  let P; try { P = parsed(D); } catch (e) { forgetData(); throw e; }
+  const tr = await training(env, D, items, P.byId);
+  return { settings: Object.assign({}, P.S, { training: tr.training }), byId: P.byId };
+}
 // the plans a feed covers: undone things with a day or month up to FEED_MONTHS ahead, the soonest FEED_PLANS of them
 export function feedItems(items, today) {
   const end = new Date(Date.parse(today + 'T00:00:00Z')); end.setUTCMonth(end.getUTCMonth() + FEED_MONTHS);

@@ -16,6 +16,7 @@ import * as Plus from './plus.js';                     // day 14: Stripe Checkou
 import * as Gifts from './gifts.js';                   // day 16: gift codes (buy, list, redeem)
 import * as Feed from './feed.js';                     // day 17: the member's live calendar feed
 import * as Count from './count.js';                   // §6x row 7: the anonymous planner counter (no account, no address)
+import * as Remind from './remind.js';                 // §6x rows 8-9: email reminders (opt-in, Plus)
 
 export const LINK_MINUTES = 30;            // a sign-in link works once, for this long
 export const SESSION_DAYS = 90;            // then the member signs in again
@@ -100,6 +101,7 @@ export async function tidy(env) {
     env.DB.prepare(`DELETE FROM throttle WHERE expires < ?`).bind(t),
     env.DB.prepare(`DELETE FROM lists WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`DELETE FROM feeds WHERE user_id NOT IN (SELECT id FROM users)`),
+    env.DB.prepare(`DELETE FROM reminders WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`DELETE FROM memberships WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET buyer_id = NULL, code_box = NULL WHERE buyer_id IS NOT NULL AND buyer_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by IS NOT NULL AND redeemed_by NOT IN (SELECT id FROM users)`),
@@ -237,12 +239,17 @@ export async function handle(req, env) {
     }
     const m = await Plus.membership(env, s.id);
     const plus = { member: m.member, plan: m.plan || null, until: m.until || null, ending: !!m.ending, status: m.status || null, gift_until: m.gift_until || null, then: m.then || null, paid_plan: m.paid_plan || null, paid_until: m.paid_until || null, gifts: m.gifts || 0 };
-    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env), gifts: Gifts.giftReady(env), feed: await Feed.state(env, s.id) }, 200, extra);
+    const feed = await Feed.state(env, s.id);
+    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env), gifts: Gifts.giftReady(env), feed, remind: await Remind.state(env, s, feed.ok) }, 200, extra);
   }
 
   // Day 17: a calendar app fetching the member's feed (no cookie, no origin: the secret address is the key)
   const fm = /^\/feed\/([^/]+)\.ics$/.exec(route);
   if (fm && (method === 'GET' || method === 'HEAD')) return Feed.serve(env, req, fm[1], { over, netKey });
+  // §6x rows 8-9: the stop link in a reminder email (GET: a page with one button; POST: that button, or a mail app's
+  // one-click unsubscribe, which comes from the mail provider with no origin). The token is the key; no cookie is read.
+  const rm = /^\/remind\/stop\/([^/]+)$/.exec(route);
+  if (rm && (method === 'GET' || method === 'POST')) return Remind.stop(env, req, rm[1], { over, netKey });
 
   if (method !== 'POST') return json(env, { error: 'not found' }, 404);
   // Stripe's webhook comes from Stripe, not from our pages: its signature is checked instead of the origin
@@ -290,6 +297,11 @@ export async function handle(req, env) {
     if (!s) return json(env, { error: 'signed out' }, 401);
     return route === '/feed/make' ? Feed.make(env, req, s, { json, over, randomToken }) : Feed.stop(env, s, { json });
   }
+  if (route === '/remind/set' || route === '/remind/try') {
+    const s = await session(env, req);
+    if (!s) return json(env, { error: 'signed out' }, 401);
+    return route === '/remind/set' ? Remind.set(env, s, body, { json, over }) : Remind.trial(env, s, { json, over });
+  }
   if (route === '/auth/signout') {
     const s = await session(env, req);
     if (s) await env.DB.prepare(`DELETE FROM sessions WHERE hash = ?`).bind(s.hash).run();
@@ -306,6 +318,7 @@ export async function handle(req, env) {
       ...Gifts.forget(env, s.id),
       env.DB.prepare(`DELETE FROM lists WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM feeds WHERE user_id = ?`).bind(s.id),
+      env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM sessions WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM signin WHERE email = ?`).bind(s.email),
       env.DB.prepare(`DELETE FROM users WHERE id = ?`).bind(s.id),

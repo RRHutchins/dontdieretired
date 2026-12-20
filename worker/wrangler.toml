@@ -8,7 +8,7 @@ workers_dev = false
 routes = [{ pattern = "api.dontdieretired.com", custom_domain = true }]
 
 [triggers]
-crons = ["17 * * * *"]   # hourly clean-up of spent links, ended sessions and old throttle counts
+crons = ["17 * * * *"]   # hourly clean-up of spent links, ended sessions and old throttle counts; plan reminders 07:00-11:59 UK (§6x rows 8-9)
 
 [vars]
 SITE_ORIGIN = "https://dontdieretired.com"
@@ -19,6 +19,13 @@ PLUS_PAYWALL = "1"
 # Stripe live switch (RUNBOOK §6t launch step 11): always "0" here. The workflow makes it "1" for one deploy only when Robin
 # has set the repository variable PLUS_STRIPE_MODE to live and added STRIPE_LIVE_SECRET_KEY. Never edit it by hand.
 STRIPE_LIVE = "0"
+# Plan reminders by email (RUNBOOK §6x rows 8-9): always "0" here. With "0" they go only to the addresses in the Worker
+# secret REMINDERS_TRY_TO (Robin's trial). The workflow makes it "1" only when Robin sets the repository variable
+# PLUS_REMINDERS to live. Never edit it by hand.
+REMINDERS_LIVE = "0"
+REMIND_FROM = "Don't Die Retired <plans@dontdieretired.com>"
+REMIND_REPLY = "hello@dontdieretired.com"
+API_ORIGIN = "https://api.dontdieretired.com"
 
 [[d1_databases]]
 binding = "DB"

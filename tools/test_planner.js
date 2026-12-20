@@ -1357,4 +1357,68 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });
   assert.ok(r.months.some(x => x.pick && x.pick.id === want.id && x.pick.why.includes('list')), 'on your list is picked');
 });
+
+// §6x rows 8-9 (20 Dec 2026): what an email reminder may say on a given day
+const S8 = Object.assign({}, data, { training: data.training });
+const itemFor = (a, o) => Object.assign({ id: a.id, cid: a.id, status: 'planned', added: o.plan_made, pos: 0 }, o);
+t('reminders: an organiser\'s entry date 14 and 3 days ahead, with the day we checked it; never on other days, once ticked, or for a done plan', () => {
+  let a = null, r = null, d = null;
+  for (const x of raceHubs) for (const y of x.races) { const z = (y.dates || []).find(q => q.date && y.day && q.date < y.day && q.date > plus(y.day, -280)); if (!a && z) { a = x; r = y; d = z; } }
+  assert.ok(a, 'some race has a dated entry step');
+  const made = plus(r.day, -300), it = itemFor(a, { date: r.day, plan_made: made, race: r.id, level: 'active' });
+  const at = n => P.reminders([it], S8, byId, { today: plus(d.date, -n), steps: true, fresh: 100000 });
+  for (const n of [14, 3]) {
+    const got = at(n).deadlines.filter(x => x.on === d.date);
+    assert.strictEqual(got.length, 1, `${n} days before`);
+    assert.ok(got[0].step.id.startsWith('entry-') && got[0].days === n && got[0].checked === d.checked && got[0].url === d.url && got[0].title === a.title && !got[0].stale);
+  }
+  for (const n of [15, 13, 4, 2, 0]) assert.ok(!at(n).deadlines.some(x => x.on === d.date), `not ${n} days before`);
+  const step = at(14).deadlines.find(x => x.on === d.date).step;
+  const ticked = Object.assign({}, it, { ticks: { [step.id]: { done: true, at: plus(d.date, -20) + 'T09:00:00Z' } } });
+  assert.ok(!P.reminders([ticked], S8, byId, { today: plus(d.date, -14), steps: true, fresh: 100000 }).deadlines.some(x => x.on === d.date), 'ticked off: no reminder');
+  assert.ok(!P.reminders([Object.assign({}, it, { status: 'done' })], S8, byId, { today: plus(d.date, -14), steps: true, fresh: 100000 }).deadlines.length, 'done plan: none');
+  assert.ok(!P.reminders([it], S8, byId, { today: plus(d.date, -14), steps: false, weekly: true }).deadlines.length, 'steps off: none');
+  // checked more than 60 days before the email: no date is given, only the organiser's page
+  const late = P.reminders([it], S8, byId, { today: plus(d.date, -14), steps: true }).deadlines.find(x => x.on === d.date);
+  const age = Math.round((Date.parse(plus(d.date, -14)) - Date.parse(d.checked)) / 86400000);
+  assert.strictEqual(late.stale, age > 60, 'stale exactly when checked over 60 days before');
+  assert.ok(P.reminders([it], S8, byId, { today: plus(d.date, -14), steps: true, fresh: Math.max(0, age - 1) }).deadlines.find(x => x.on === d.date).stale);
+});
+t('reminders: a booking window from dates.yaml reminds about the organiser\'s own date (opening, else last day), with its source', () => {
+  const a = acts.find(x => x.dates && x.dates.book && x.dates.book.from && x.dates.book.source.checked);
+  assert.ok(a, 'an activity with a booking window');
+  const B = a.dates.book, it = itemFor(a, { date: B.for, plan_made: plus(B.from, -60) });
+  const on = B.from, got = P.reminders([it], S8, byId, { today: plus(on, -14), steps: true, fresh: 100000 }).deadlines;
+  assert.strictEqual(got.length, 1);
+  assert.ok(got[0].on === on && got[0].url === B.source.url && got[0].checked === B.source.checked && got[0].month === (B.from_month ? on.slice(0, 7) : ''));
+  assert.strictEqual(got[0].step.id, 'start-' + B.step);
+});
+t('reminders: a plan\'s first step on its own day, once; training sessions never; nothing when both are off', () => {
+  const a = byId['take-up-beekeeping'], made = '2026-11-02', it = itemFor(a, { month: '2027-04', plan_made: made });
+  const steps = P.combine([{ id: a.id, title: a.title, item: it, activity: a }], S8, { today: made }).steps.filter(s => s.strand !== 'day' && !s.week);
+  const day = steps[0].date;
+  const got = P.reminders([it], S8, byId, { today: day, steps: true });
+  assert.strictEqual(got.first.length, 1); assert.strictEqual(got.first[0].step.id, steps[0].id); assert.strictEqual(got.first[0].title, a.title);
+  assert.ok(!P.reminders([it], S8, byId, { today: plus(day, 1), steps: true }).first.length, 'the day after: nothing');
+  assert.ok(!P.reminders([Object.assign({}, it, { ticks: { [steps[0].id]: { done: true, at: day + 'T09:00:00Z' } } })], S8, byId, { today: day, steps: true }).first.length, 'ticked: nothing');
+  const off = P.reminders([it], S8, byId, { today: day });
+  assert.deepStrictEqual(off, { deadlines: [], first: [], week: [] });
+  // a race with the engine's training: a session is never the "first step"
+  const m = byId['run-a-marathon'], mi = itemFor(m, { date: '2027-10-03', plan_made: '2027-01-04', level: 'active' });
+  for (let i = 0; i < 280; i += 1) P.reminders([mi], S8, byId, { today: plus('2027-01-04', i), steps: true }).first.forEach(f => assert.ok(!f.step.week, 'never a training session'));
+});
+t('reminders: the Monday note is This week (due steps and plans on in the week, nothing waiting from before), only on Mondays', () => {
+  const a = byId['take-up-beekeeping'], it = itemFor(a, { month: '2026-11', plan_made: '2026-10-01' });
+  const own = { id: 'own-1', title: 'Paint the shed', status: 'planned', added: '2026-10-01', date: '2026-11-05', pos: 1 };
+  const mon = '2026-11-02';
+  assert.strictEqual(new Date(mon + 'T00:00:00Z').getUTCDay(), 1);
+  const got = P.reminders([it, own], S8, byId, { today: mon, weekly: true });
+  const entries = [{ id: a.id, title: a.title, item: it, activity: a }, { id: 'own-1', title: own.title, item: own, activity: null }];
+  const want = P.thisWeek(P.combine(entries, S8, { today: mon }), { today: mon }).filter(r => r.kind === 'due' || r.kind === 'day');
+  assert.deepStrictEqual(got.week.map(r => r.pid + ':' + r.kind), want.map(r => r.pid + ':' + r.kind));
+  assert.ok(got.week.some(r => r.pid === 'own-1' && r.kind === 'day'), 'your own thing on its day');
+  assert.ok(!got.week.some(r => r.kind === 'waiting'));
+  for (let i = 1; i < 7; i++) assert.ok(!P.reminders([it, own], S8, byId, { today: plus(mon, i), weekly: true }).week.length, 'not on other days');
+  assert.ok(!P.reminders([it, own], S8, byId, { today: mon, steps: true }).week.length, 'weekly off: no note');
+});
 console.log(n + ' tests passed');

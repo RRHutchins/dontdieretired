@@ -631,6 +631,9 @@
       if (d < t0) { d = t0; plan.notes.push(fill(N.book_closed, { step: ws.text, by: longDate(parse(BW.by)) })); }
       Object.assign(ws, { date: d, flexible: false, why: S.book_window.why, detail: [ws.detail, BW.note].filter(Boolean).join(' '),
         links: ws.links.concat([{ label: BW.source.label, url: BW.source.url, region: 'any', why: '', aff: null }]) });
+      // §6x rows 8-9: the organiser's own date this step is about (the window opening, or else its last day), for email reminders
+      const dl = BW.from && BW.from >= t0 ? { on: BW.from, month: BW.from_month ? BW.from.slice(0, 7) : '' } : BW.by && BW.by >= t0 ? { on: BW.by, month: '' } : null;
+      if (dl) ws.deadline = Object.assign(dl, { checked: BW.source.checked || '', url: BW.source.url });
       let wk = iso(addDays(parse(d), -7)); if (wk < t0) wk = t0;
       steps.forEach(s => { const m = /^start-(\d+)$/.exec(s.id); if ((s.id === 'dates' || (m && +m[1] < BW.step)) && s.date > wk) s.date = wk; });
     }
@@ -666,7 +669,9 @@
           seen[key] = (seen[key] || 0) + 1; n++; dated++;
           steps.push({ id: 'entry-' + key + '-' + (seen[key] - 1), strand: 'book', date, flexible: false, text,
             detail: S.race_date.detail ? fill(S.race_date.detail, { checked: longDate(parse(d.checked)) }) : '', why: d.date ? S.race_date.why : S.race_month.why,
-            links: [{ label: org.label, url: d.url, region: 'any', why: '', aff: null }] });
+            links: [{ label: org.label, url: d.url, region: 'any', why: '', aff: null }],
+            // §6x rows 8-9: the organiser's date, with the day we checked it, for email reminders
+            deadline: { on: d.date || d.month + '-01', month: d.date ? '' : d.month, checked: d.checked || '', url: d.url } });
         });
         // today, not the start of the run-up: for a race months away, entries can close long before training begins
         if (!n && R && !a.dates && S.race_check) checked = true, steps.push({ id: 'entry-check', strand: 'book', date: t0, flexible: false, text: fill(S.race_check.text, { race: r.name }), why: fill(S.race_check.why, { word: r.word || 'race' }), links: [org] });
@@ -1122,6 +1127,59 @@
     return { text: f.text, count: f.count, plans: groups.length };
   }
 
+  /* ---------------- Email reminders (Planner Plus, RUNBOOK §6x rows 8-9, 20 Dec 2026) ----------------
+     reminders(items, settings, byId, { today, steps, weekly, fresh }) → { deadlines, first, week }   PURE.
+     items, settings and byId as calendar() takes them; the plans are combined exactly as My year shows them (moves, ticks).
+     Nothing is reworded: each row carries combine()'s own step, and the worker's email only lays them out.
+     - deadlines (steps on): a step with an organiser's date (step.deadline: a race's entry or ballot date, or a booking
+       window from dates.yaml) whose date is exactly 14 or 3 days after today and which is not ticked off.
+       { pid, title, step, days, on, month, checked, url, stale }: `stale` when the day we checked it is more than `fresh`
+       days ago (default 60) or unknown, and then the email gives no date, only "check the dates on the organiser's page".
+     - first (steps on): a plan's first step (the earliest that is not the day itself), on its own day, not ticked off.
+       Training sessions never count (the engine's plan has its own rhythm), so a plan gives at most one such email.
+     - week (weekly on, and only on a Monday, or any day with anyDay: the account page's "send me today's email now"): "This week" as My year shows it (thisWeek()), the rows due this week
+       ('due') and plans whose day falls in it ('day'). Steps waiting from earlier weeks are left out: a reminder
+       invites, it does not tell anyone off.
+     Plans marked done, and the reader's own things with no plan, give no reminders except their day in the weekly note. */
+  function reminders(items, settings, byId, opts) {
+    opts = opts || {};
+    const today = iso(todayUTC(opts.today)), fresh = opts.fresh == null ? 60 : opts.fresh;
+    const out = { deadlines: [], first: [], week: [] };
+    if (!opts.steps && !opts.weekly) return out;
+    const entries = (items || []).filter(it => it && (it.date || it.month)).map(it => {
+      const a = it.cid ? (byId[it.cid] || null) : null;
+      return { id: it.id, title: it.cid ? (a ? a.title : null) : it.title, item: it, activity: a };
+    }).filter(e => e.title);
+    const c = combine(entries, settings, { today });
+    const live = c.plans.filter(p => p.status !== 'done'), byPid = Object.fromEntries(live.map(p => [p.id, p]));
+    if (opts.steps) {
+      c.steps.forEach(st => {
+        const p = byPid[st.pid], d = st.deadline;
+        if (!p || st.done || !d || !parse(d.on)) return;
+        const days = diffDays(parse(today), parse(d.on));
+        if (days !== 14 && days !== 3) return;
+        const ck = parse(d.checked), stale = !ck || diffDays(ck, parse(today)) > fresh;
+        out.deadlines.push({ pid: p.id, title: p.title, step: st, days, on: d.on, month: d.month || '', checked: d.checked || '', url: d.url || '', stale });
+      });
+      live.forEach(p => {
+        const own = c.steps.filter(s => s.pid === p.id && s.strand !== 'day' && !s.bare && !s.week);
+        const first = own[0];   // steps come sorted by date
+        if (first && first.date === today && !first.done) out.first.push({ pid: p.id, title: p.title, step: first });
+      });
+    }
+    if (opts.weekly && (opts.anyDay || parse(today).getUTCDay() === 1)) {
+      thisWeek(c, { today }).forEach(r => {
+        if (r.kind !== 'due' && r.kind !== 'day') return;
+        const p = byPid[r.pid]; if (!p) return;
+        // an organiser's date (step.deadline) last checked over `fresh` days ago: the email names no date for it (review)
+        const d = r.kind === 'due' && r.step && r.step.deadline, ck = d && parse(d.checked);
+        const stale = !!d && (!ck || diffDays(ck, parse(today)) > fresh);
+        out.week.push({ pid: p.id, title: p.title, kind: r.kind, date: r.at || r.date, label: p.label, by_month: !p.date, step: r.step, more: r.more, stale, url: d ? d.url || '' : '' });
+      });
+    }
+    return out;
+  }
+
   /* A long plan on the page (Planner Plus day 21, checkpoint item 8): the next n training weeks that still have a session
      on or after today are drawn in full; later ones as one line each. Weeks wholly gone by are not "later". */
   function openWeeks(plan, today, n) {
@@ -1147,5 +1205,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

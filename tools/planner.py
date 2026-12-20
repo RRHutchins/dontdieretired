@@ -259,7 +259,9 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             assert b.get("note"), f"dates.yaml {a}: book.note says what the page says about the window"
             bs = b.get("source") or {}
             assert str(bs.get("url", "")).startswith("https://") and bs.get("label") and bs.get("checked"), f"dates.yaml {a}: book.source needs url, label, checked"
-            if nxt: bk = {"step": b["step"], "from": fr, "by": by, "for": fo, "note": b["note"], "source": {"label": bs["label"], "url": bs["url"]}}
+            # §6x rows 8-9 (20 Dec 2026): `checked` and whether `from` is only a month, for email reminders (planner.js → reminders())
+            if nxt: bk = {"step": b["step"], "from": fr, "by": by, "for": fo, "note": b["note"], "from_month": bool(b.get("from")) and len(str(b["from"])) == 7,
+                          "source": {"label": bs["label"], "url": bs["url"], "checked": str(bs["checked"])}}
         dates[a] = {"months": d["months"], "note": d.get("note", ""), "next": nxt, "source": {"label": s["label"], "url": s["url"]}, "book": bk}
 
     out = []

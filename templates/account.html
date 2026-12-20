@@ -113,6 +113,25 @@
       </p>
       <p class="meta" data-acct-feed-warn hidden>Making a new address, or stopping this one, stops the calendar you already added: it gets no more changes, and you would add the new address to your calendar again.</p>
     </section>
+    {# §6x rows 8-9 (20 Dec 2026): email reminders. Shown only when the Worker says this account may have them (Plus, and
+       until Robin switches them on for everyone, only his trial address). Raise worker/src/remind.js → CONSENT when this
+       wording changes. #}
+    <section class="acct-plus acct-remind" data-acct-remind hidden aria-labelledby="acct-remind-h">
+      <h3 id="acct-remind-h" class="h4">Reminders by email</h3>
+      <p>Choose what we email you about from the plans in My year. You can change this here at any time, and every email has a link to stop them.</p>
+      <form class="acct-remind-form" data-acct-remind-form novalidate>
+        <fieldset>
+          <legend class="sr-only">Which reminders to send</legend>
+          <label class="acct-check"><input type="checkbox" data-acct-remind-steps> <span><strong>Dates and first steps:</strong> an organiser's entry, ballot or booking date in your plans, 14 days and again 3 days before it; and each plan's first step, on its day.</span></label>
+          <label class="acct-check"><input type="checkbox" data-acct-remind-weekly> <span><strong>Your week ahead:</strong> on Monday mornings, what is coming up in My year that week.</span></label>
+        </fieldset>
+        <p class="meta">Sent to <strong data-acct-remind-to></strong> in the morning, UK time, only on days when something is due, and only while you have Planner Plus. A date is given only if we checked it on the organiser's page in the two months before; otherwise the email asks you to check it there. We use these choices to send the emails and for nothing else (<a href="/privacy/">privacy</a>).</p>
+        <p><button type="submit" class="btn">Save my choices</button></p>
+        <p data-acct-remind-state role="status" aria-live="polite"></p>
+      </form>
+      <p data-acct-remind-trywrap hidden><button type="button" class="btn btn-ghost btn-small" data-acct-remind-try>Send me today's email now</button></p>
+      <p class="meta" data-acct-remind-trynote hidden>To see what you will get: it sends today's reminders, with the week ahead whatever the day, to your own address. If nothing in your plans is due, nothing is sent.</p>
+    </section>
     <section class="acct-plus acct-redeem" data-acct-redeem hidden aria-labelledby="acct-redeem-h">
       <h3 id="acct-redeem-h" class="h4">Use a gift code</h3>
       <form class="acct-form" data-acct-redeem-form novalidate>

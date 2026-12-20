@@ -60,10 +60,11 @@
     else if (r && SAY[r.reason]) line.textContent = SAY[r.reason];
     else line.textContent = 'We could not reach your account to bring your list up to date. It is still saved in this browser and will be sent next time.';
   }
-  function signedOut() { if (L) L.account(false); feedClear(); }
+  function signedOut() { if (L) L.account(false); feedClear(); remindClear(); }
   function signedIn(email, focus, account, me) {
     who = typeof account === 'string' ? account : '';
     feedClear();   // never leave another account's calendar address on show (a shared computer)
+    remindClear();   // nor their reminder choices or address (review, §6x rows 8-9)
     $('[data-acct-email]').textContent = email;
     show('in'); if (focus) focusOn('in');
     syncNow();
@@ -104,6 +105,7 @@
     else state.textContent = me.payments ? 'The planner is free in your browser. Planner Plus keeps your plans on your account, on every device where you sign in, with a calendar address that keeps itself up to date.' : '';
     giftsShow(me);
     feedShow(me);
+    remindShow(me);
     return p;
   }
 
@@ -127,6 +129,66 @@
     if (!f.on) state.textContent = '';
     else if (!f.ok) state.textContent = 'Your calendar address has stopped updating because Planner Plus has ended on this account. It starts again by itself if you join again.';
     else state.textContent = 'Your calendar address is on. ' + (f.read ? 'A calendar last looked at it on ' + new Date(f.read + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.' : 'No calendar has used it yet.');
+  }
+  // §6x rows 8-9: email reminders (opt-in). The Worker says whether this account may have them (`ready`: Plus, and until
+  // Robin switches them on for everyone, only his trial address) and what is on. Nothing is turned on without "Save".
+  let remindKeep = false;   // keep the section on show after turning reminders off, so its message has somewhere to be
+  function remindClear() {
+    const sec = $('[data-acct-remind]'); if (!sec) return;
+    remindKeep = false; sec.hidden = true;
+    $('[data-acct-remind-to]').textContent = ''; $('[data-acct-remind-state]').textContent = '';
+    $('[data-acct-remind-steps]').checked = false; $('[data-acct-remind-weekly]').checked = false;
+  }
+  function remindShow(me) {
+    const r = me.remind, sec = $('[data-acct-remind]'); if (!sec) return;
+    sec.hidden = !r || !(r.ready || r.steps || r.weekly || remindKeep);
+    if (sec.hidden) return;
+    $('[data-acct-remind-to]').textContent = me.email || '';
+    $('[data-acct-remind-steps]').checked = !!r.steps; $('[data-acct-remind-weekly]').checked = !!r.weekly;
+    const on = !!(r.steps || r.weekly);
+    $('[data-acct-remind-trywrap]').hidden = $('[data-acct-remind-trynote]').hidden = !(on && r.ready);
+    const state = $('[data-acct-remind-state]');
+    if (on && !r.plus) state.textContent = 'Reminders are paused because Planner Plus has ended on this account. They start again if you join again, or untick both and save to turn them off.';
+    else if (on && !r.open) state.textContent = 'Reminders are not being sent just now. Your choices are kept; untick both and save to turn them off.';
+    else state.textContent = on && r.sent ? 'The last reminder was sent on ' + new Date(r.sent + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.' : '';
+  }
+  const remindForm = $('[data-acct-remind-form]');
+  if (remindForm) {
+    remindForm.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      const btn = remindForm.querySelector('button[type=submit]'), state = $('[data-acct-remind-state]');
+      const want = { steps: $('[data-acct-remind-steps]').checked, weekly: $('[data-acct-remind-weekly]').checked };
+      btn.disabled = true; state.textContent = 'Saving…';
+      try {
+        const r = await call('/remind/set', want);
+        if (r.status === 200) {
+          remindKeep = true;
+          state.textContent = r.d.steps || r.d.weekly ? 'Saved: ' + [r.d.steps ? 'dates and first steps' : '', r.d.weekly ? 'your week ahead on Mondays' : ''].filter(Boolean).join(', and ') + '. The first email comes on a morning when something is due.' : 'Saved: no reminders. We will not email you about your plans.';
+          const on = !!(r.d.steps || r.d.weekly);
+          $('[data-acct-remind-trywrap]').hidden = $('[data-acct-remind-trynote]').hidden = !on;
+        } else if (r.status === 401) { state.textContent = 'You have been signed out. Sign in again to change your reminders.'; }
+        else if (r.status === 403 && r.d.error === 'plus') state.textContent = 'Reminders need Planner Plus on this account, so nothing has changed.';
+        else if (r.status === 403) state.textContent = 'Reminders are not open on this account yet, so nothing has changed.';
+        else if (r.status === 429) state.textContent = 'Too many changes in the last hour. Please try again later; nothing has changed.';
+        else state.textContent = 'Something went wrong, so nothing has changed. Please try again.';
+      } catch (e) { state.textContent = 'We could not reach your account just now, so nothing has changed. Please try again.'; }
+      btn.disabled = false;
+    });
+    $('[data-acct-remind-try]').addEventListener('click', async ev => {
+      const btn = ev.currentTarget, state = $('[data-acct-remind-state]');
+      btn.disabled = true; state.textContent = 'Sending…';
+      try {
+        const r = await call('/remind/try', {});
+        if (r.status === 200 && r.d.empty) state.textContent = 'Nothing in your plans is due today, so no email was sent. Add a plan whose first step is today, or one with an entry date coming up, to see one.';
+        else if (r.status === 200 && r.d.dev_mail) state.textContent = 'Local test: the email was not sent. Subject: ' + r.d.dev_mail.subject;
+        else if (r.status === 200) state.textContent = 'Sent to ' + $('[data-acct-remind-to]').textContent + '. If it does not arrive in a few minutes, look in your junk or spam folder.';
+        else if (r.status === 409) state.textContent = 'Save some reminders first, then try again.';
+        else if (r.status === 403) state.textContent = 'Reminders are not being sent to this account just now.';
+        else if (r.status === 429) state.textContent = 'You can send yourself three of these an hour. Please try again later.';
+        else state.textContent = 'The email could not be sent just now. Please try again later.';
+      } catch (e) { state.textContent = 'We could not reach your account just now. Please try again.'; }
+      btn.disabled = false; btn.focus();
+    });
   }
   const feedMk = $('[data-acct-feed-make]');
   if (feedMk) {

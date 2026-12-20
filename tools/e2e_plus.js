@@ -37,7 +37,8 @@ if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 const SITE = 'http://localhost:8000', API = 'http://localhost:8787', CTL = 'http://localhost:8789';
 const WHSEC = 'whsec_e2e_' + crypto.randomBytes(12).toString('hex');
 const env = { DB: d1(), SALT: 'e2e-salt-' + crypto.randomBytes(8).toString('hex'), SITE_ORIGIN: SITE, MAIL_FROM: 'x', DEV_MAIL: '1', PLUS_PAYWALL: '1',
-  STRIPE_SECRET_KEY: 'sk_test_e2e', STRIPE_WEBHOOK_SECRET: WHSEC, GIFT_KEY: crypto.randomBytes(32).toString('hex') };
+  STRIPE_SECRET_KEY: 'sk_test_e2e', STRIPE_WEBHOOK_SECRET: WHSEC, GIFT_KEY: crypto.randomBytes(32).toString('hex'),
+  REMINDERS_LIVE: '0', REMINDERS_TRY_TO: 'alex.e2e@example.com' };   // §6x rows 8-9: reminders for the trial address only (as for Robin's trial)
 const now = () => Math.floor(Date.now() / 1000);
 const CODE = /^[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{4}(-[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{4}){3}$/;
 
@@ -332,6 +333,24 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await phone.reload(); await vis(phone, '[data-acct-renew-btn][aria-checked="true"]');
     await phone.locator('[data-acct-renew]').scrollIntoViewIfNeeded(); await look(phone, 'account-renew-on');
   });
+  await step('§6x rows 8-9: reminders by email, for the trial address only: off until chosen, saved (keyboard too), today\'s email shown, never sent', async () => {
+    await laptop.goto(SITE + '/account/');
+    await vis(laptop, '[data-acct-remind]');
+    assert.strictEqual(await laptop.textContent('[data-acct-remind-to]'), ALEX);
+    assert.ok(!(await laptop.isChecked('[data-acct-remind-steps]')) && !(await laptop.isChecked('[data-acct-remind-weekly]')), 'off until chosen');
+    assert.ok(await laptop.locator('[data-acct-remind-trywrap]').isHidden(), 'nothing to send yet');
+    await laptop.check('[data-acct-remind-steps]'); await laptop.focus('[data-acct-remind-weekly]'); await laptop.keyboard.press('Space');
+    await laptop.click('[data-acct-remind-form] button[type=submit]');
+    await laptop.waitForFunction(() => /^Saved: dates and first steps, and your week ahead on Mondays/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 15000 });
+    const row = env.DB.raw.prepare('SELECT steps, weekly, consent FROM reminders').get();
+    assert.deepStrictEqual({ ...row }, { steps: 1, weekly: 1, consent: 'r1' });
+    await laptop.locator('[data-acct-remind]').scrollIntoViewIfNeeded(); await look(laptop, 'account-reminders');
+    await laptop.click('[data-acct-remind-try]');
+    await laptop.waitForFunction(() => /Local test: the email was not sent|Nothing in your plans is due today/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 20000 });
+    await phone.goto(SITE + '/account/'); await vis(phone, '[data-acct-remind]');
+    assert.ok(await phone.isChecked('[data-acct-remind-steps]') && await phone.isChecked('[data-acct-remind-weekly]'), 'the phone shows the same choices');
+    await phone.locator('[data-acct-remind]').scrollIntoViewIfNeeded(); await look(phone, 'account-reminders');
+  });
   await step('laptop: cancel in the portal keeps Plus to the end of the paid year and says it will not renew', async () => {
     await laptop.goto(SITE + '/account/');
     await vis(laptop, '[data-acct-portal]'); await laptop.click('[data-acct-portal]');
@@ -445,6 +464,11 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await friend.click('[data-acct-redeem-form] button[type=submit]');
     await friend.waitForFunction(() => /starts on/.test((document.querySelector('[data-acct-code-ok]') || {}).textContent || ''), null, { timeout: 15000 });
     assert.strictEqual(await friend.evaluate(() => { try { return sessionStorage.length; } catch (e) { return 0; } }), 0, 'nothing left in the tab');
+  });
+  await step('§6x rows 8-9: an address that is not on the trial list never sees reminders', async () => {
+    await friend.goto(SITE + '/account/'); await vis(friend, '[data-acct-in]');
+    await friend.waitForFunction(() => /Planner Plus/.test(document.querySelector('[data-acct-plus-state]').textContent), null, { timeout: 15000 });
+    assert.ok(await friend.locator('[data-acct-remind]').isHidden());
   });
   await step('friend deletes their account: the gift they gave keeps working, their Stripe customer goes', async () => {
     const friendCus = env.DB.raw.prepare("SELECT stripe_customer c FROM users WHERE stripe_customer IS NOT NULL AND stripe_customer != ?").get(alexCus).c;
