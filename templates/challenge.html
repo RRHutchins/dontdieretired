@@ -17,6 +17,7 @@
   <div class="fl-invited" data-fl-invited hidden><p>A friend has invited you to do this with them.</p><button type="button" class="btn btn-small" data-fl-add="{{ c.id }}">Save for later</button><button type="button" class="fl-x" aria-label="Close this message" data-fl-invited-close>×</button></div>
   <p class="lead">{{ c.why }}</p>
   <p class="fl-facts"><span>{{ L.effort[c.effort] }}</span><span>{{ L.cost[c.cost] }}</span><span>{{ L.time[c.time] }}</span><span>{{ L.setting[c.setting] }}</span><span>{{ L.company[c.company] }}</span>{% if c.place_label %}<span>{{ c.place_label }}</span>{% elif c.region_label %}<span>{{ c.region_label }}</span>{% endif %}{% if c.season %}<span>{{ c.season }}</span>{% endif %}</p>
+  {% if c.try_show %}<p class="fl-try"><strong>Price we checked:</strong> {{ c.try_show.what }}, {{ c.try_show.price }}, as <a href="{{ c.try_show.url }}" target="_blank" rel="noopener">{{ c.try_show.label }}</a> showed it on {{ c.try_show.checked }}. Prices change, so check before you book.</p>{% endif %}
 
   {# Two choices (Robin, 21 Nov 2026; RUNBOOK §6t row 24a), each with one line saying what it does. Once the activity has a
      date or a month, static/list.js shows the "In my year" line instead. #}

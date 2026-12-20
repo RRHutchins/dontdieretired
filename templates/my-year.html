@@ -54,7 +54,7 @@
               <p class="meta">{{ yw.spend_u20_help }}</p></fieldset>
             <fieldset class="yb-sub"><legend>{{ yw.q_time }}</legend><div class="yb-opts">{% for k in ('any', 'afternoon', 'weekend') %}<label class="yb-o"><input type="radio" name="yb-time" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['time_' ~ k] }}</label>{% endfor %}</div></fieldset>
             <div class="yb-opts yb-col"><label class="yb-o"><input type="checkbox" data-yb-taster aria-describedby="yb-taster-h"> {{ yw.q_taster }}</label><label class="yb-o"><input type="checkbox" data-yb-off> {{ yw.q_off }}</label></div>
-            <p class="meta" id="yb-taster-h">{{ yw.taster_help }}</p>
+            <p class="meta" id="yb-taster-h">{{ yw.taster_help }} <a href="/list/?try=1">{{ yw.taster_list }}</a></p>
             <p class="pl-acts"><button type="button" class="btn btn-small" data-yb-set>{{ yw.set }}</button> <button type="button" class="btn btn-small btn-ghost" data-yb-clear>{{ yw.clear_set }}</button></p>
             <p class="meta" data-yb-setmsg role="status" aria-live="polite"></p>
           </div>

@@ -1003,6 +1003,17 @@ def build(make_social=True):
             for b in c.get("reading") or []:
                 assert b.get("title") and b.get("author") and b.get("what") and str(b.get("url", "")).startswith("https://") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(b.get("checked", ""))) and str(b.get("amazon", "")).startswith("https://www.amazon.co.uk/s?k="), f"challenge {c['id']}: reading items need title, author, what, url, checked and an amazon.co.uk search"
             if c.get("reading"): c["reading_checked"] = min(dt.date.fromisoformat(str(b["checked"])) for b in c["reading"]).strftime("%-d %B %Y")
+            # The price to try it once (RUNBOOK §6x rows 4-5, 20 Dec 2026): only a `try:` price read on the provider's own page
+            # in the last six months (tools/planner.py checks the shape and warns when it is older). Shown on the activity page,
+            # and on Things to do as data-u20 ("gb", "us": which currency's price is at most £20 / $25) for the Under £20 filter.
+            # Free activities count as under £20 without one. Older prices are not shown at all.
+            c["try_show"], c["u20"] = None, ("gb us" if c.get("cost") == "free" else "")
+            _t = c.get("try")
+            if _t and (dt.date.today() - dt.date.fromisoformat(str(_t["checked"]))).days <= 183:
+                _m = lambda n: f"{n:.2f}" if n % 1 else str(int(n))
+                c["try_show"] = {"what": _t["what"], "url": _t["url"], "label": _t["label"], "checked": dt.date.fromisoformat(str(_t["checked"])).strftime("%-d %B %Y"),
+                                 "price": " / ".join(([("from " if _t.get("from") else "") + "£" + _m(_t["gbp"])] if "gbp" in _t else []) + ([("from " if _t.get("from") else "") + "$" + _m(_t["usd"])] if "usd" in _t else []))}
+                if c["cost"] != "free": c["u20"] = " ".join(([ "gb"] if _t.get("gbp", 99) <= 20 else []) + (["us"] if _t.get("usd", 99) <= 25 else []))
             # Photograph (extra job 28 Oct 2026): same rules, licences and checks as a story's (RUNBOOK §6l), keyed list-<id>
             c["photo"] = story_photo(c, f"list-{c['id']}", credits)
             for k in c.get("kit") or []:

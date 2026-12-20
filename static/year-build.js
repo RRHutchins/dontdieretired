@@ -78,7 +78,7 @@
   const actOf = p => (p ? byId[p.id] : null);
   function price(t) {
     const c = res.answers.country, f = t.from ? 'from ' : '';
-    const g = typeof t.gbp === 'number' ? '£' + t.gbp : '', u = typeof t.usd === 'number' ? '$' + t.usd : '';
+    const m = n => (n % 1 ? n.toFixed(2) : String(n)), g = typeof t.gbp === 'number' ? '£' + m(t.gbp) : '', u = typeof t.usd === 'number' ? '$' + m(t.usd) : '';
     return f + (c === 'GB' ? g || u : c === 'US' ? u || g : [g, u].filter(Boolean).join(' / '));
   }
   function whyWords(row, p) {

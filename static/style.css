@@ -496,6 +496,7 @@ body{background:var(--paper)}
 .fl-small{max-width:720px}.fl-print{display:none}.fl-about{margin-top:28px}
 .fl-invited{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:#fff6e8;border:1px solid #f0dfc2;border-radius:12px;padding:10px 14px;margin:0 0 16px}.fl-invited p{margin:0;flex:1 1 200px}
 .fl-invited[hidden]{display:none}
+.fl-try{margin:-6px 0 18px;font-size:.95rem}
 .fl-facts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.fl-facts span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 12px;font-size:.88rem}
 .fl-cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 8px}.fl-cta .share-wrap{margin:0}
 .fl-page h2{margin-top:1.5em}.fl-start li,.fl-links li,.fl-more li{margin-bottom:.5em}.fl-links a{font-weight:600}

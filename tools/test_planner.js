@@ -1421,4 +1421,19 @@ t('reminders: the Monday note is This week (due steps and plans on in the week, 
   for (let i = 1; i < 7; i++) assert.ok(!P.reminders([it, own], S8, byId, { today: plus(mon, i), weekly: true }).week.length, 'not on other days');
   assert.ok(!P.reminders([it, own], S8, byId, { today: mon, steps: true }).week.length, 'weekly off: no note');
 });
+t('try: prices in the real catalogue are sourced and dated, and the real ones reach Under £20 / $25 (20 Dec 2026)', () => {
+  const tried = acts.filter(a => a.try);
+  assert.ok(tried.length >= 8, 'the checked taster prices are exported');
+  for (const a of tried) {
+    assert.ok(/^https:\/\//.test(a.try.url) && a.try.label && a.try.what && /^\d{4}-\d{2}-\d{2}$/.test(a.try.checked), a.id + ': try has its page, words and day');
+    assert.ok(typeof a.try.gbp === 'number' || typeof a.try.usd === 'number', a.id + ': a price as the page gave it');
+  }
+  const T = '2026-12-21', offs = Object.fromEntries(Array.from({ length: 12 }, (_, i) => ['2027-' + String(i + 1).padStart(2, '0'), { off: true }]));
+  const jb = acts.find(a => a.id === 'visit-jodrell-bank'), mc = acts.find(a => a.id === 'tour-mammoth-cave');
+  assert.ok(jb && jb.try && jb.try.gbp <= 20 && mc && mc.try && mc.try.usd <= 25);
+  const pickIn = (c, a) => { const r = P.suggestYear([a], { country: c, pace: 'most', months: Object.assign({}, offs, { '2027-05': { spend: 'u20' } }) }, { today: T }).months.find(x => x.month === '2027-05'); return r.pick ? r.pick.id : null; };
+  assert.strictEqual(pickIn('GB', jb), jb.id, 'Jodrell Bank at £17.10 fits a UK under-£20 month');
+  assert.strictEqual(pickIn('US', mc), mc.id, 'the Mammoth Cave Discovery Tour at $12 fits a US under-$25 month');
+  assert.strictEqual(pickIn('US', jb), null, 'a price in pounds only does not fit a US month');
+});
 console.log(n + ' tests passed');

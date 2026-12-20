@@ -153,6 +153,9 @@
   /* ---------- search and filters ---------- */
   const q = $('[data-fl-q]', root), sels = $$('[data-fl-f]', root), countEl = $('[data-fl-count]', root), none = $('[data-fl-none]', root), clear = $('[data-fl-clear]', root);
   const regSel = sels.find(s => s.dataset.flF === 'region');
+  try { const sp = new URLSearchParams(location.search), ts = sels.find(s => s.dataset.flF === 'taster'), cs = sels.find(s => s.dataset.flF === 'cost');
+    if (sp.get('try') === '1' && ts) ts.value = '1';   // /list/?try=1 arrives with Tasters chosen (§6x)
+    if (sp.get('cost') === 'u20' && cs) cs.value = 'u20'; } catch (e) {}
   try { const tp = new URLSearchParams(location.search).get('topic'), cs = sels.find(s => s.dataset.flF === 'category'); if (tp && cs && [...cs.options].some(o => o.value === tp)) cs.value = tp; } catch (e) {}   // /list/?topic=move arrives with that topic chosen
   if (region) regSel.value = region;   // start with what can be done from where the reader is; one tap shows everything
   // The map (27 Oct 2026, Robin): tap a UK area or a US state to see the activities tied to that place.
@@ -167,6 +170,10 @@
     return sels.every(s => {
       const k = s.dataset.flF, v = s.value; if (!v) return true;
       if (k === 'region') return inRegion(li, v);
+      // Under £20 / $25 (§6x, 20 Dec 2026): free, or a taster price we checked; in the reader's own currency when the
+      // Country filter says UK or US, either currency otherwise
+      if (k === 'cost' && v === 'u20') { const u = ' ' + (li.dataset.u20 || '') + ' ', r = regSel.value; return r === 'uk' ? u.includes(' gb ') : r === 'us' ? u.includes(' us ') : u.trim() !== ''; }
+      if (k === 'taster') return li.dataset.taster === '1';
       if (k === 'insp') return v === 'film' ? li.dataset.insp.includes('film') : !!li.dataset.insp.trim();
       if (k === 'setting' || k === 'company') return li.dataset[k] === v || li.dataset[k] === 'either';
       return li.dataset[k] === v;
@@ -433,7 +440,7 @@
   const qp = (new URLSearchParams(location.search).get('q') || '').trim().slice(0, 80);
   if (qp) { q.value = qp; track('home_find', {}); }   // the words themselves never leave the browser
   filter(); renderSuggest(); renderMine();
-  if ((qp || topic) && location.hash !== '#mine') requestAnimationFrame(() => countEl.scrollIntoView({ block: 'start' }));
+  if ((qp || topic || /[?&](try=1|cost=u20)/.test(location.search)) && location.hash !== '#mine') requestAnimationFrame(() => countEl.scrollIntoView({ block: 'start' }));
   // the list changed in another tab, or arrived from the reader's account (day 13): show it
   window.addEventListener('storage', ev => { if (ev.key === L.KEY) { paintAdds(); renderSuggest(); renderMine(); } });
   if (location.hash === '#mine') showView('mine'); else if (count().n >= 3) active();
