@@ -12689,18 +12689,160 @@
   company: solo
   regions:
   - anywhere
-  why: The Open University gives away hundreds of short courses written by its own academics, from astronomy to law. You can start one this evening and study at whatever pace suits you.
+  why: The Open University gives away hundreds of short courses on OpenLearn, many of them based on its own course materials, and some end with a free digital badge you earn by passing quizzes. You can
+    start one this evening with a free account and study at whatever pace suits you.
   start:
-  - Browse the OpenLearn catalogue and shortlist three courses that catch your eye.
-  - Create a free account so your progress is tracked.
-  - Block out two study sessions a week until the final section is done.
+  - Create a free OpenLearn account, then pick an introductory-level course or one of the 24-hour badged courses.
+  - Read the course's Introduction and Guidance page so you know which quizzes count and what score you need.
+  - Block out two study sessions a week, read every page, submit every quiz, and download your statement of participation at the end.
   links:
-  - label: 'OpenLearn (Open University): free courses catalogue'
-    url: https://www.open.edu/openlearn/free-courses/full-catalogue
+  - label: 'OpenLearn: frequently asked questions'
+    url: https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-20'
+  - label: 'OpenLearn: badged courses and how badges work'
+    url: https://www.open.edu/openlearn/get-started/badges-come-openlearn-0
+    region: any
+    checked: '2026-12-20'
+  - label: 'Open University: Access modules, the first step into OU study'
+    url: https://www.open.ac.uk/courses/do-it/access
+    region: uk
+    checked: '2026-12-20'
+  - label: 'MIT OpenCourseWare: frequently asked questions'
+    url: https://support.learn.mit.edu/hc/en-us/articles/47188148283803-Most-Frequently-Asked-Questions-about-MIT-OpenCourseWare-OCW
+    region: us
+    checked: '2026-12-20'
+  - label: 'Open Yale Courses: help'
+    url: https://oyc.yale.edu/help
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'OpenLearn free courses: certificates, badges and next steps'
+  description: How free OpenLearn courses from the Open University work, how to earn a statement of participation or digital badge, and what OU study costs next.
+  detail:
+  - h: What OpenLearn really is
+    p:
+    - OpenLearn is the Open University's free learning site. Its own FAQ describes nearly 1,000 free courses across the subjects the OU teaches; many are based on OU course materials and others were written
+      for OpenLearn. You need a free account (13 or over) to track progress, and an OU news story from October 2026, marking OpenLearn's 20th year, says more than 4 million statements of participation and
+      500,000 digital badges have been issued since badges arrived in 2015.
+    - Each course is set at one of three levels, introductory, intermediate or advanced, which shows how much prior education you would want before starting. OpenLearn suggests starting at introductory
+      level if you are new to higher education. There is no tutor, and comments are no longer offered on free course pages, so you are studying on your own.
+  - h: Statement of participation or digital badge?
+    p:
+    - Every course gives a statement of participation, a PDF you download once the tracking bar reaches 100%. To get there you read every page of the course and submit any quizzes in it. OpenLearn says
+      it can take up to 24 hours to appear.
+    - Some courses, generally 24 hours in length, also award a digital badge. For these you must read every page and pass compulsory online quizzes. In the badged course Succeed with learning, for example,
+      the course runs over 8 weeks and you need 50% or more in two badge quizzes, in Week 4 and Week 8. If you miss 50%, you can retake the whole quiz after 24 hours, as often as you like. You can show
+      the badge on your OpenLearn profile or link it to LinkedIn.
+    - Neither the statement nor the badge carries formal credit, and OpenLearn is clear that it is not possible to gain a qualification through it. Enrolling also does not make you an OU student.
+  - h: Free study options compared
+    table:
+      head:
+      - Provider
+      - What you get
+      - Certificate?
+      - Cost (as last listed)
+      rows:
+      - - OpenLearn (Open University, UK)
+        - Short courses at three levels, with quizzes; no tutor
+        - Statement of participation on every course; digital badge on badged courses; no credit
+        - Free
+      - - MIT OpenCourseWare (US)
+        - MIT course pages, videos and downloadable files; no registration or enrolment
+        - No degree, credit or certification
+        - Open to all, no sign-up
+      - - Open Yale Courses (US)
+        - Lecture videos, transcripts, syllabi and reading lists; no contact with Yale faculty; no new courses being added
+        - No credit, degree or certificate
+        - Open to anyone with an internet connection, no sign-up
+      - - edX audit track
+        - Readings, videos and forums for a limited time; no graded work
+        - No certificate unless you pay to upgrade
+        - Free to audit; verified certificates from about $50 (about £39)
+      - - Open University Access module (UK)
+        - Usually 30 weeks at about 8 to 10 hours a week, with four short written assignments
+        - A step into OU study rather than a free course
+        - May be free, depending on eligibility and places
+    after: Prices and terms change, so check each provider's own page before you enrol.
+  - h: Moving on to an Open University module
+    p:
+    - If you want a tutor, assessment and credit, OpenLearn points you to registering for an OU course, starting with an Access module or a module called Making your learning count. Access modules are usually
+      30 weeks long, start in February, May and October, and are open to people based on their potential rather than prior qualifications. The OU says you may be able to study one free, depending on eligibility
+      and places, and its advisers on +44 (0)300 303 0069 can tell you if you qualify.
+    - Fees depend on where you live. For 2026/27 the OU lists £4,088 (about $5,230) a year for part-time study in England, or £24,528 (about $31,400) for a 360-credit honours degree over six years, with
+      the OU saying over 85% of its students in England pay nothing upfront through a Tuition Fee Loan. In Wales the listed figure is £1,436 (about $1,840) a year part-time. Fees and funding differ
+      again in Scotland and Northern Ireland, so check yours before you plan.
+  - h: The honest hard parts
+    list:
+    - Nobody chases you. With no tutor and no enrolment or completion emails at present, finishing is down to your own timetable.
+    - The statement needs every page viewed. If the tracking bar stalls below 100%, go back for a page you skipped or a quiz you did not submit.
+    - It is not a qualification. A badge looks good on LinkedIn but carries no credit toward a degree.
+  faq:
+  - q: Are OpenLearn courses really free?
+    a: Yes. OpenLearn's FAQ says its courses are free to study, and the statement of participation and digital badges are free too.
+  - q: Does OpenLearn give a certificate?
+    a: Every course gives a statement of participation, a downloadable PDF, once you have viewed every page and submitted any quizzes. Some 24-hour badged courses also award a digital badge. Neither carries
+      formal credit.
+  - q: How do you get an OpenLearn digital badge?
+    a: Choose a badged course, read every page and pass the compulsory quizzes. In Succeed with learning, that means 50% or more in quizzes in Week 4 and Week 8, with a retake allowed after 24 hours.
+  - q: Do OpenLearn courses count toward an Open University degree?
+    a: No. OpenLearn says it is not possible to gain any qualification through it. To earn credit you register for an OU module, such as an Access module.
+  - q: How long does an OpenLearn course take?
+    a: Badged courses are generally 24 hours of study. Succeed with learning, for example, is spread over 8 weeks, but you can go at your own pace.
+  - q: Is there a free US equivalent of OpenLearn?
+    a: MIT OpenCourseWare and Open Yale Courses are open to use with no registration, but neither offers a certificate or credit. edX lets you audit courses free for a limited time, with a paid certificate.
+  sources:
+  - label: OpenLearn, Frequently asked questions on OpenLearn
+    url: https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn
+    checked: '2026-12-20'
+  - label: OpenLearn, How to start a course
+    url: https://www.open.edu/openlearn/get-started/frequently-asked-questions/how-start-course
+    checked: '2026-12-20'
+  - label: OpenLearn, Understanding statements of participation
+    url: https://www.open.edu/openlearn/get-started/frequently-asked-questions/understanding-statements-participation
+    checked: '2026-12-20'
+  - label: OpenLearn, Badges come to OpenLearn
+    url: https://www.open.edu/openlearn/get-started/badges-come-openlearn-0
+    checked: '2026-12-20'
+  - label: OpenLearn, Succeed with learning, How to get a badge
+    url: https://www.open.edu/openlearn/mod/oucontent/view.php?id=19345&section=1.2
+    checked: '2026-12-20'
+  - label: Open University, OpenLearn celebrates two decades of trailblazing free learning
+    url: https://www.open.ac.uk/blogs/news/around-ou/university-news/openlearn-celebrates-two-decades-of-trailblazing-free-learning/
+    checked: '2026-12-20'
+  - label: Open University, Fees and funding
+    url: https://www.open.ac.uk/courses/fees-and-funding
+    checked: '2026-12-20'
+  - label: Open University, Access modules
+    url: https://www.open.ac.uk/courses/do-it/access
+    checked: '2026-12-20'
+  - label: MIT Learn, Most frequently asked questions about MIT OpenCourseWare
+    url: https://support.learn.mit.edu/hc/en-us/articles/47188148283803-Most-Frequently-Asked-Questions-about-MIT-OpenCourseWare-OCW
+    checked: '2026-12-20'
+  - label: Open Yale Courses, General information FAQ
+    url: https://oyc.yale.edu/help
+    checked: '2026-12-20'
+  - label: edX Help Center, Differences between audit and verified courses
+    url: https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses
+    checked: '2026-12-20'
+  - label: edX, Verified certificate
+    url: https://www.edx.org/verified-certificate?external_link=true
+    checked: '2026-12-20'
+  inspire:
+  - kind: read
+    person: David Torr, Open University graduate
+    line: Pointed to an OpenLearn course by his local U3A, which he joined through an interest in astronomy, he kept going into OU science, maths and earth sciences modules and earned a BSc Honours Open degree, with a Part-Time Fee Grant
+      in Scotland covering his fees.
+    title: David Torr
+    outlet: The Open University in Scotland
+    url: https://university.open.ac.uk/scotland/study/meet-our-students-and-alumni/david-torr
+    checked: '2026-12-20'
   guide: going-back-to-study-after-50
   story: marie-fowler-doctorate-at-83
+  related:
+  - take-an-astronomy-course
+  - take-a-philosophy-course
+  - finish-a-university-mooc
+  - learn-latin
   kit:
   - name: Study planner
     why: to block out study time each week
@@ -12719,22 +12861,140 @@
   company: solo
   regions:
   - anywhere
-  why: Universities around the world put real courses online, with lectures, assignments and fellow learners to argue with in the forums. Most people who enrol never reach the last week, so finishing is
-    the challenge.
+  why: Universities around the world put real courses online, with lectures, assignments and fellow learners to argue with in the forums. A study of HarvardX and MITx courses found that only about 3% of
+    participants in 2017-18 completed, so reaching the last week is the real challenge.
   start:
-  - Search FutureLearn or edX for a subject you have always been curious about.
-  - Enrol in one course only and note how many weeks it runs.
-  - Do each week's work on a fixed day and post once in the discussion.
+  - Pick one course on edX, Coursera or FutureLearn and check how many weeks it runs and what is free before you enrol.
+  - Decide at the start whether you want the certificate, because free access is time-limited on edX and FutureLearn and Coursera's free preview covers only the first module.
+  - Do each week's work on a fixed day, post once in the discussion, and put the end date in your calendar.
   links:
-  - label: 'FutureLearn: online courses'
-    url: https://www.futurelearn.com/courses
-    region: any
-    checked: '2026-10-06'
-  - label: 'edX: online courses from universities'
-    url: https://www.edx.org/
-    region: any
-    checked: '2026-10-06'
+  - label: 'edX: audit versus verified courses'
+    url: https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses
+    region: us
+    checked: '2026-12-20'
+  - label: 'Coursera: course preview and financial aid'
+    url: https://blog.coursera.org/introducing-courseras-new-course-preview-experience
+    region: us
+    checked: '2026-12-20'
+  - label: 'FutureLearn: how it works'
+    url: https://www.futurelearn.com/about/how-it-works
+    region: uk
+    checked: '2026-12-20'
+  - label: 'OpenLearn: free Open University courses'
+    url: https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn
+    region: uk
+    checked: '2026-12-20'
+  seo_title: edX vs Coursera vs FutureLearn free courses with certificate
+  description: What is free and what costs on edX, Coursera and FutureLearn, how many people really finish a MOOC, and what tends to help you reach the last week.
+  detail:
+  - h: The honest hard part
+    p:
+    - Most people who sign up for a MOOC never finish. In a 2019 paper in Science, Justin Reich and José Ruipérez-Valiente looked at HarvardX and MITx courses on edX and found that 52% of people who registered
+      never entered the course at all. Only 3.13% of all participants completed in 2017-18, and in other years the figure was between about 4% and 6%.
+    - Intent and money changed the picture. In 2017-18, among learners who said they intended to complete, 15.42% did. Among those on the paid verified track, 46.02% completed. That does not prove paying makes you
+      finish, but it shows what commitment at the start looks like.
+  - h: Free versus paid, platform by platform
+    table:
+      head:
+      - Platform
+      - What is free
+      - What you pay for
+      - Price (as last listed)
+      rows:
+      - - edX
+        - Audit track with readings, videos, ungraded practice and forums, for a limited time
+        - Graded assignments and exams, a verified certificate and continued access
+        - Verified certificates from about $50 (about £39) for a single course; professional certificates from about $500 (about £390)
+      - - Coursera
+        - The first module of nearly every course, with assessments; audit has been replaced by this preview
+        - Full course access and certificates; financial aid can reduce or waive the cost
+        - Coursera Plus $59 (about £46) a month after a 7-day free trial, or $199 (about £155) for 12 months on offer, regularly $399 (about £312)
+      - - FutureLearn
+        - Limited access to a course for its duration
+        - Tests, a certificate and access for as long as the course exists
+        - Unlimited $49.99 (about £39) a month, or $244.99 (about £191) a year on a 30% offer, regularly $349.99 (about £273)
+      - - OpenLearn (Open University, UK)
+        - Whole course, quizzes and a statement of participation
+        - Nothing; badges are free on badged courses
+        - Free
+    after: Prices are in US dollars as shown to us; Coursera and FutureLearn may show local currency. Coursera's annual offer is listed as ending on 2 February 2027, and some courses are excluded from Coursera
+      Plus.
+  - h: How long courses take
+    p:
+    - FutureLearn says most of its courses are six to ten weeks long, with some shorter two and three week courses. OpenLearn's badged courses are generally 24 hours of study, spread over 8 weeks in an
+      example such as Succeed with learning.
+    - Watch the clock on free access. edX audit access is temporary and counts from when you enrolled or from the course start date; once it ends you lose access unless you upgrade before the upgrade deadline.
+      FutureLearn's free access lasts for the course's duration, and Coursera's free preview stops after the first module.
+  - h: What helps you finish
+    list:
+    - Decide early. In the HarvardX and MITx data, learners who said they meant to complete did so far more often than everyone else.
+    - Check the free window on day one, so a deadline does not end the course for you halfway through.
+    - If you want the certificate, upgrade before the edX upgrade deadline; verified learners in the Science study completed at 46% in 2017-18.
+    - Expect a slump. Cheryl Troell, who earned an edX verified certificate, wrote that she hit a huge slump in her next course and planned to re-enroll when it ran again.
+  faq:
+  - q: Can you take university courses online for free with a certificate?
+    a: Usually the course is free but the certificate costs money. edX's audit track and Coursera's preview are free without a certificate. OpenLearn, from the Open University, gives a free statement of
+      participation and, on some courses, a free digital badge.
+  - q: Is edX free?
+    a: You can audit most courses free, with readings, videos and forums for a limited time. Graded assignments, exams and the verified certificate are paid, from about $50 (about £39) for a single course
+      as last listed.
+  - q: Can you still audit Coursera courses for free?
+    a: Coursera says its course preview, which gives the first module of nearly every course free, replaces the audit experience. Financial aid can unlock full access for eligible learners.
+  - q: What percentage of people finish a MOOC?
+    a: In HarvardX and MITx courses, 3.13% of all participants completed in 2017-18, according to a 2019 study in Science. Among those on the paid verified track, 46.02% completed.
+  - q: Which is better, edX, Coursera or FutureLearn?
+    a: It depends on the course you want. Compare what each gives free, how long free access lasts and the certificate price for that course.
+  - q: How long does a FutureLearn course last?
+    a: FutureLearn says most courses are six to ten weeks long, with some shorter two and three week courses.
+  sources:
+  - label: Reich and Ruipérez-Valiente, The MOOC Pivot, Science 363(6423), 2019 (postprint)
+    url: https://webs.um.es/jruiperez/papers/journals/2019_Science_MOOCPivot_postprint.pdf
+    checked: '2026-12-20'
+  - label: edX Help Center, Differences between audit and verified courses
+    url: https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses
+    checked: '2026-12-20'
+  - label: edX Help Center, What is the audit track?
+    url: https://support.edx.org/hc/en-us/articles/1500003964681-What-is-the-audit-track
+    checked: '2026-12-20'
+  - label: edX, Verified certificate
+    url: https://www.edx.org/verified-certificate?external_link=true
+    checked: '2026-12-20'
+  - label: Coursera Blog, Introducing Coursera's new course preview experience
+    url: https://blog.coursera.org/introducing-courseras-new-course-preview-experience
+    checked: '2026-12-20'
+  - label: Coursera, Coursera Plus
+    url: https://www.coursera.org/courseraplus
+    checked: '2026-12-20'
+  - label: FutureLearn, Learning on FutureLearn
+    url: https://www.futurelearn.com/about/how-it-works
+    checked: '2026-12-20'
+  - label: FutureLearn, Unlimited
+    url: https://futurelearn.com/unlimited
+    checked: '2026-12-20'
+  - label: OpenLearn, Frequently asked questions on OpenLearn
+    url: https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn
+    checked: '2026-12-20'
+  - label: OpenLearn, Succeed with learning, How to get a badge
+    url: https://www.open.edu/openlearn/mod/oucontent/view.php?id=19345&section=1.2
+    checked: '2026-12-20'
+  - label: edX, Cheryl Troell, embarking on a brand new career path
+    url: https://www.edx.org/resources/cheryl-troell-embarking-brand-new-career-path
+    checked: '2026-12-20'
+  inspire:
+  - kind: read
+    person: Cheryl Troell, web designer
+    line: Finished an edX HTML5 course with a verified certificate after being laid off, stalled in the next course and planned to retake it, and was told by the hiring manager for a web designer job she
+      went on to be offered that her HTML5 experience made her stand out.
+    title: Cheryl Troell, embarking on a brand new career path
+    outlet: edX
+    url: https://www.edx.org/resources/cheryl-troell-embarking-brand-new-career-path
+    checked: '2026-12-20'
   guide: going-back-to-study-after-50
+  related:
+  - finish-an-openlearn-course
+  - finish-the-course-you-started
+  - take-a-psychology-course
+  - take-an-art-history-course
   kit:
   - name: Noise-cancelling headphones
     why: for listening to lectures without distraction
@@ -13578,22 +13838,185 @@
   company: solo
   regions:
   - uk
-  why: Most of us picked up computers and phones by trial and error, and it leaves gaps. A short structured course fills them in, from staying safe online to doing more with the device you already own.
+  - us
+  why: Most of us picked up computers and phones by trial and error, and it leaves gaps that a short structured course fills in, from email and online forms to staying safe online. In the UK and the US
+    the best-known beginners' courses are free, and many come with a real person at a library or a live class to ask.
   start:
-  - Open Learn My Way and choose the subject you are least sure about.
-  - Do one lesson at a sitting, with your own phone or computer beside you.
-  - Use what you learned on something real the same day.
+  - Take a free Northstar assessment from home to see where your gaps are, or simply pick the subject you feel least sure about.
+  - Work through one short lesson at a sitting on Learn My Way (UK), GCFLearnFree or DigitalLearn (US), with your own phone or computer beside you.
+  - Use what you learned on something real the same day, and book a library session or a free live class when you get stuck.
   links:
-  - label: 'Learn My Way: free online lessons for beginners'
-    url: https://www.learnmyway.com/
+  - label: 'Good Things Foundation: Learn My Way, free online courses'
+    url: https://www.goodthingsfoundation.org/learn-my-way
     region: uk
-    checked: '2026-10-06'
+    checked: '2026-12-20'
+  - label: 'Good Things Foundation: find local digital help on the map'
+    url: https://www.goodthingsfoundation.org/find-support/map
+    region: uk
+    checked: '2026-12-20'
+  - label: 'AbilityNet: request free IT support at home'
+    url: https://abilitynet.org.uk/free-tech-support-and-info/request-free-it-support-home
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Brooklyn Public Library: GCFLearnFree tutorials'
+    url: https://www.bklynlibrary.org/online-resources/gcflearnfreeorg
+    region: us
+    checked: '2026-12-20'
+  - label: 'Public Library Association: DigitalLearn'
+    url: https://www.ala.org/pla/initiatives/digitalliteracy
+    region: us
+    checked: '2026-12-20'
+  - label: 'AARP: Senior Planet free technology classes'
+    url: https://www.aarp.org/membership/benefits/tech/senior-planet
+    region: us
+    checked: '2026-12-20'
+  - label: 'Northstar Digital Literacy: assessment FAQ'
+    url: https://www.digitalliteracyassessment.org/faq
+    region: us
+    checked: '2026-12-20'
+  inspire:
+  - kind: read
+    person: Debbie Troche and Yuko Yamamoto, Senior Planet learners
+    line: Met in an online Senior Planet from AARP class about Instagram, learned graphic design and video editing tools there, and a few months later launched a YouTube podcast together, New York State
+      of Minds.
+    title: These Tech Courses Could Help Make Your Life Easier and More Fun
+    outlet: AARP
+    url: https://www.aarp.org/advocacy/technology-tools-classes/
+    checked: '2026-12-20'
+  seo_title: 'Free computer courses for beginners: UK and US'
+  description: Free digital skills courses for beginners in the UK and US compared, from Learn My Way to GCFLearnFree and DigitalLearn, plus free help in person.
+  detail:
+  - h: What a beginners' course actually covers
+    p:
+    - Learn My Way, from the UK charity Good Things Foundation, has over 30 free courses. They start with the basics, such as using a mouse and keyboard, setting up email and using search engines, then
+      move on to managing money online, finding a job and looking after your health online. The courses were updated in 2019 to line up with the UK Government's Essential Digital Skills Framework.
+    - Somerset Libraries, which runs sessions using Learn My Way, lists beginner courses called Getting Started and Online Basics, plus email, online searches, online banking, online forms, job applications,
+      NHS information and touchscreen basics for tablets and iPads.
+    - US courses cover the same ground. GCFLearnFree offers video tutorials and self-paced courses on computer basics, the internet, email, Microsoft Office and Google Workspace. DigitalLearn, from the
+      Public Library Association, covers email, navigating websites and apps, search engines and cybersecurity. Senior Planet from AARP runs live classes on everyday smartphone apps such as messaging, maps,
+      mobile payments, video calls and telehealth, and its wider courses run from cloud storage to artificial intelligence.
+  - h: Free courses compared
+    table:
+      head:
+      - Course
+      - Format
+      - Certificate?
+      - Cost (as last listed)
+      rows:
+      - - Learn My Way, Good Things Foundation (UK)
+        - Over 30 short online courses, from first steps to money, health and jobs online
+        - Not stated on the pages we checked
+        - Free for everyone
+      - - Library sessions using Learn My Way (UK, for example Somerset Libraries)
+        - Library staff on hand to support beginners on library computers; advanced courses are not part of the supported sessions
+        - Not stated
+        - Free to library members
+      - - GCFLearnFree (US, listed by Brooklyn Public Library)
+        - Video tutorials and self-paced courses, in English and Spanish
+        - Not mentioned
+        - Free, from anywhere
+      - - DigitalLearn, Public Library Association (US)
+        - Self-directed video modules, in English and Spanish
+        - Certificates on the customized DigitalLearn sites some libraries run
+        - Completely free
+      - - Senior Planet from AARP (US)
+        - Live classes online or in person, often as few as 12 to 15 people, most about an hour; some in Spanish and Chinese
+        - Not mentioned
+        - Free
+      - - Northstar Digital Literacy (US)
+        - Online assessments in areas such as Basic Computer Skills, Internet Basics, Using Email and Microsoft Word, plus Northstar Online Learning with videos and practice
+        - Certificate only when you pass at an approved Northstar location with a proctor; a digital badge for either kind
+        - No cost for assessments from the Northstar homepage
+    after: Nothing here costs money, so it is worth trying two before settling on one.
+  - h: How to build up
+    p:
+    - Start by finding your gaps. Northstar lets anyone take its assessments from home at no cost, one attempt per assessment per day, and the results are not saved with your name. The topics you struggle
+      with tell you which lessons to do first.
+    - Then work through one short lesson at a time on Learn My Way, GCFLearnFree or DigitalLearn, trying each step on your own device as you go. Once the basics feel steady, a live class adds something
+      self-paced lessons cannot, a person to ask. Senior Planet's free classes run online or at four Senior Planet centers and hundreds of licensed partner sites.
+    - If you want something to show for it in the US, pass a proctored Northstar assessment through an approved location, which is the only way to get a printed certificate.
+  - h: The honest hard parts
+    list:
+    - Self-paced lessons are only as good as your discipline; nothing reminds you to come back. A weekly library session or live class gives you a fixed time.
+    - Northstar certificates cannot be printed for unproctored assessments taken at home; you need to pass a proctored assessment through an approved Northstar location.
+    - Northstar's modules emulate Windows 7 and 10, Mac OS X, Word, Excel and PowerPoint, so the screens may not look exactly like your own device, and there is no keyboarding module.
+    - Library help has limits. Somerset Libraries, for example, supports beginners through the courses, but its advanced courses are not part of the supported sessions.
+  - h: Where to get help in person
+    p:
+    - In the UK, Good Things Foundation's map shows local Digital Inclusion Hubs and says there are thousands of places to go for digital inclusion support, but it cannot guarantee a hub will have data or devices, and asks you to contact one before visiting. Its
+      National Databank gives free mobile data, texts and calls, for up to 12 months, to adults from low-income households who, for example, lack enough internet access at home, shared through local organizations in its Online
+      Centres Network.
+    - AbilityNet sends volunteers to help older people and disabled people of any age, anywhere in the UK, with setting up equipment, fixing problems, keeping in touch with family and using online services.
+      It is free; call 0300 180 0028, 9am to 5pm Monday to Friday, or use its online form.
+    - In the US, start with your public library. The Public Library Association gives libraries ready-made DigitalLearn workshop materials, and libraries such as Brooklyn and Oakland list GCFLearnFree and
+      DigitalLearn among their free resources. Senior Planet from AARP runs free in-person classes at its centers and partner sites as well as online.
+  faq:
+  - q: Where can I learn basic computer skills for free?
+    a: In the UK, Learn My Way from Good Things Foundation has over 30 free online courses, and many libraries run supported sessions with it. In the US, GCFLearnFree and the Public Library Association's
+      DigitalLearn are free and self-paced, and Senior Planet from AARP runs free live classes.
+  - q: Is Learn My Way really free?
+    a: Yes. Good Things Foundation says it is free for everyone, and libraries such as Somerset's let members use it free on library computers.
+  - q: Do free computer courses give you a certificate?
+    a: Some do. DigitalLearn gives certificates on the customized sites some libraries run, and Northstar gives a certificate when you pass an assessment with a proctor at an approved location. Assessments
+      taken at home earn a digital badge instead.
+  - q: Can someone come to my home to help with my computer for free?
+    a: In the UK, AbilityNet volunteers give free IT support at home to older people and disabled people of any age. Call 0300 180 0028 on weekdays, 9am to 5pm, or use the online form.
+  - q: How can I get free mobile data in the UK?
+    a: Good Things Foundation's National Databank gives free data, texts and calls for up to 12 months to adults from low-income households who, for example, lack enough internet access at home or cannot afford their contract. You get it through a local organization
+      in its Online Centres Network.
+  - q: Are Senior Planet classes free?
+    a: Yes. AARP says the live Senior Planet classes, online and in person, are free, and they often have as few as 12 to 15 people and most last about an hour.
+  sources:
+  - label: Good Things Foundation, Learn My Way
+    url: https://www.goodthingsfoundation.org/learn-my-way
+    checked: '2026-12-20'
+  - label: Somerset Council, Learn My Way basic computing skills
+    url: https://www.somerset.gov.uk/libraries/learn-my-way-basic-computing-skills/
+    checked: '2026-12-20'
+  - label: Good Things Foundation, National Databank
+    url: https://www.goodthingsfoundation.org/databank
+    checked: '2026-12-20'
+  - label: Good Things Foundation, Find local digital inclusion support
+    url: https://www.goodthingsfoundation.org/find-support/map
+    checked: '2026-12-20'
+  - label: AbilityNet, Request Free IT Support at Home
+    url: https://abilitynet.org.uk/free-tech-support-and-info/request-free-it-support-home
+    checked: '2026-12-20'
+  - label: Brooklyn Public Library, GCFLearnFree.org
+    url: https://www.bklynlibrary.org/online-resources/gcflearnfreeorg
+    checked: '2026-12-20'
+  - label: Public Library Association, Digital Literacy
+    url: https://www.ala.org/pla/initiatives/digitalliteracy
+    checked: '2026-12-20'
+  - label: Oakland Public Library, DigitalLearn
+    url: https://oaklandlibrary.org/resource/digitallearn
+    checked: '2026-12-20'
+  - label: AARP, Senior Planet
+    url: https://www.aarp.org/membership/benefits/tech/senior-planet
+    checked: '2026-12-20'
+  - label: AARP, Senior Planet and AARP online classes
+    url: https://www.aarp.org/personal-technology/senior-planet-and-aarp-online-classes/
+    checked: '2026-12-20'
+  - label: AARP, These Tech Courses Could Help Make Your Life Easier and More Fun
+    url: https://www.aarp.org/advocacy/technology-tools-classes/
+    checked: '2026-12-20'
+  - label: Northstar Digital Literacy, FAQ
+    url: https://www.digitalliteracyassessment.org/faq
+    checked: '2026-12-20'
+  - label: Northstar Digital Literacy, About
+    url: https://www.digitalliteracyassessment.org/about
+    checked: '2026-12-20'
+  related:
+  - learn-touch-typing
+  - learn-to-spot-a-scam
+  - two-factor-on-main-accounts
+  - learn-spreadsheets
   kit:
   - name: Computer guide for beginners
-    why: plain explanations of everyday computer tasks
+    why: plain explanations of everyday computer tasks to keep beside you
     url: https://www.amazon.co.uk/s?k=computers+for+beginners+book
   - name: Wireless keyboard and mouse
-    why: makes typing practice more comfortable
+    why: for typing and clicking practice at a comfortable desk
     url: https://www.amazon.co.uk/s?k=wireless+keyboard+and+mouse
 - id: two-factor-on-main-accounts
   title: Put two-step sign-in on your three most important accounts
@@ -13606,17 +14029,178 @@
   company: solo
   regions:
   - anywhere
-  why: 'An hour''s work closes the door that most account break-ins come through. Email first: whoever holds your email can reset everything else.'
+  why: 'A stolen password is far less use to a thief when your account also asks for a second step that only you can access. Start with email: the UK''s National Cyber Security Centre points out that whoever
+    gets into your inbox can reset the passwords on your other accounts.'
   start:
-  - Read our plain guide to passwords and two-step sign-in.
-  - Turn it on for your main email account, then your bank, then your phone account.
-  - Write the backup codes on paper and keep them somewhere safe at home.
+  - Read our plain guide to passwords and two-step sign-in, then decide which three accounts matter most.
+  - Turn it on for your main email account first, then your bank, then your Apple, Google or Microsoft account, using an authenticator app or passkey where offered.
+  - Set up a backup method too, and write or print your backup codes and keep them somewhere safe at home.
   links:
   - label: 'Our guide: passwords and two-factor made simple'
     url: https://dontdieretired.com/tech/passwords-and-two-factor-made-simple/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-20'
+  - label: 'NCSC: Setting up 2-Step Verification (2SV)'
+    url: https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv
+    region: uk
+    checked: '2026-12-20'
+  - label: 'CISA: More than a Password'
+    url: https://www.cisa.gov/MFA
+    region: us
+    checked: '2026-12-20'
+  - label: 'FTC: Use Two-Factor Authentication To Protect Your Accounts'
+    url: https://www.consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts
+    region: us
+    checked: '2026-12-20'
+  - label: 'Google: Turn on 2-Step Verification'
+    url: https://support.google.com/accounts/answer/185839?hl=en
+    region: any
+    checked: '2026-12-20'
+  - label: 'Apple: Two-factor authentication for Apple Account'
+    url: https://support.apple.com/102660
+    region: any
+    checked: '2026-12-20'
+  - label: 'Microsoft: How to use two-step verification with your Microsoft account'
+    url: https://support.microsoft.com/en-us/help/12408
+    region: any
+    checked: '2026-12-20'
   guide: passwords-and-two-factor-made-simple
+  safety: Never read out or forward a sign-in code to someone who calls, texts or emails you; the FTC says not to share it with anyone you did not contact first, and Google says it will never call you to
+    verify a code.
+  seo_title: How to set up two-factor authentication (2-step)
+  description: How to set up two-factor authentication on email, bank, Apple, Google or Microsoft accounts, which kind is strongest, and what if you lose your phone.
+  detail:
+  - h: What two-step sign-in is
+    p:
+    - Two-step verification (2SV), two-factor authentication (2FA) and multi-factor authentication (MFA) are names for the same idea. After your password, the service asks for a second step that only you
+      can access, such as a code on your phone, a tap on an app, a fingerprint or a security key. The FTC puts it simply, even if a hacker has your password, they still need the second credential.
+    - Most services do not switch it on for you; the NCSC and the FTC both say you usually have to turn it on yourself in the security settings. There are exceptions. Apple says two-factor authentication
+      is the default for most Apple Accounts, and the UK's Stop! Think Fraud campaign says online banking often has it on already, so it is worth checking.
+    - It is less of a nuisance than people expect. The NCSC says that once it is set up you are usually only asked for the second step for higher-risk actions, such as logging in from a new device, adding
+      a new payee or changing your password.
+  - h: The kinds of second step compared
+    table:
+      head:
+      - Kind
+      - How it works
+      - What official sources say in its favor
+      - What they say against it
+      rows:
+      - - Text or voice code
+        - A six-digit code sent to your phone number
+        - The NCSC says any 2-step verification is better than not having it at all
+        - The NCSC says it is not the most secure type; the FTC warns of SIM card swap attacks; Google says these codes can be vulnerable to phone-number-based hacks; Microsoft says it will start phasing
+          out SMS for personal accounts
+      - - Authenticator app (such as Google Authenticator or Microsoft Authenticator)
+        - An app on your phone makes the codes
+        - The NCSC says one app covers many accounts and needs no mobile signal; the FTC says its codes are not susceptible to a SIM card swap attack
+        - It lives on your phone, so set up a backup way in too; the NCSC notes many services let you set up more than one option
+      - - Tap-to-approve prompt
+        - A notification asks you to approve the sign-in
+        - Google says its prompts are easier than typing a code and can help protect against SIM swap
+        - CISA suggests considering number matching to block mobile push bombardment
+      - - Passkey or security key
+        - A passkey on your phone or computer, or a small physical key
+        - The FTC calls security keys the strongest method; CISA says FIDO/WebAuthn is the only widely available phishing-resistant authentication; Google says passkeys and hardware keys protect against
+          phishing
+        - A physical key is something you buy, as the NCSC notes
+      - - Backup codes
+        - One-time codes you print or write down
+        - The NCSC says they are really useful and can be used even if you lose your phone
+        - Each works only once, and they must be stored somewhere safe
+      - - Security questions or memorable information
+        - Answers you set in advance
+        - None given
+        - The NCSC says they do not offer the same protection as 2SV
+    after: CISA calls phishing-resistant MFA the standard industry leaders should strive for, but adds that any MFA is better than no MFA.
+  - h: Which accounts first
+    p:
+    - 'Email comes first. The NCSC says to include it because someone with access to your inbox can reset the passwords on your other accounts. After that, the sources agree on the high-value accounts:
+      the FTC suggests starting with your most sensitive accounts, like your bank, credit cards and email; CISA lists email, financial services, social media, online stores, and gaming and streaming services;
+      Stop! Think Fraud adds any account holding lots of personal or sensitive information.'
+    - A sensible three for one afternoon is your main email, your bank, and the Apple, Google or Microsoft account that runs your phone or computer. If a service does not offer two-step sign-in at all,
+      the NCSC says to use a strong, unique password for it and consider switching to a service that does.
+  - h: Where to switch it on
+    table:
+      head:
+      - Account
+      - Where to find it, as last listed
+      - Worth knowing
+      rows:
+      - - Google (Gmail)
+        - myaccount.google.com, then Security & sign-in, then Turn on 2-Step Verification under How you sign in to Google
+        - Offers prompts, passkeys, security keys, authenticator apps, text or voice codes and 8-digit backup codes; work or school accounts may need an administrator
+      - - Apple Account (iPhone)
+        - Settings, then your name, then Sign-In & Security, then turn on two-factor authentication
+        - Codes appear on your trusted devices or go to your trusted phone number; for accounts created with it, it cannot be removed
+      - - Microsoft account (Outlook, Windows)
+        - account.microsoft.com/security, then Manage how I sign in, then Two-step verification under Additional security
+        - Second step by email, phone number or an authenticator app; Microsoft recommends having three pieces of security info
+      - - Your bank
+        - Security settings in its app or online banking
+        - Online banking often has it on by default, so check before changing anything
+  - h: Backup codes, a lost phone, and the code scam
+    p:
+    - Plan for the day your phone dies or goes missing. The NCSC notes that many services let you set up more than one way in and says backup codes can be used even if you lose your phone, and Google says that if you lose your phone you can use a backup code
+      for the second step. Microsoft is blunt about the alternative, if you lose your contact method your password alone will not get you back in, and it can take 30 days to regain access.
+    - Only tick "Don't ask again on this device" on devices you use regularly and do not share, as Google advises; the FTC says to have accounts remember only your own devices.
+    - Scammers know about these codes and try to talk people into handing them over. The FTC says that no matter what the story is, do not share your verification code with someone if you did not contact
+      them first. Google says it will never call you to verify a code and that you should never share your verification or backup codes. In the UK, Crimestoppers says your bank or the police will never
+      phone and ask for your PIN or full banking password, even by tapping it into your phone keypad; report fraud to Report Fraud on 0300 123 2040.
+  faq:
+  - q: What is two-factor authentication and how does it work?
+    a: After your password, the service asks for a second step that only you can access, such as a code on your phone, an app prompt or a security key. The NCSC says it is also called 2-step verification
+      or multi-factor authentication.
+  - q: How do I turn on 2-step verification on Gmail?
+    a: Go to myaccount.google.com, choose Security & sign-in, then Turn on 2-Step Verification under How you sign in to Google, and follow the on-screen steps.
+  - q: Is text message two-factor authentication safe?
+    a: It is better than nothing. The NCSC says text is not the most secure type but any 2-step verification is better than none, while the FTC warns that hackers can take over your number through a SIM
+      card swap. An authenticator app, passkey or security key is stronger.
+  - q: What happens if I lose my phone with two-factor authentication on?
+    a: Use a backup code or another backup method you set up in advance. Google says a backup code works for the second step if you lose your phone, and Microsoft warns that without your security info it
+      can take 30 days to regain access.
+  - q: Will my bank ever ask for my verification code?
+    a: Treat any such request as a scam. The FTC says not to share a verification code with anyone you did not contact first, and Crimestoppers says your bank or the police will never phone and ask for
+      your PIN or full banking password.
+  - q: Which accounts should I put two-factor authentication on first?
+    a: Email first, because the NCSC says whoever gets into your inbox can reset your other passwords. Then your bank and credit cards, which the FTC names among your most sensitive accounts.
+  sources:
+  - label: National Cyber Security Centre, Setting up 2-Step Verification (2SV)
+    url: https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv
+    checked: '2026-12-20'
+  - label: CISA, More than a Password
+    url: https://www.cisa.gov/MFA
+    checked: '2026-12-20'
+  - label: Federal Trade Commission, Use Two-Factor Authentication To Protect Your Accounts
+    url: https://www.consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts
+    checked: '2026-12-20'
+  - label: Stop! Think Fraud (GOV.UK), Turn on 2-Step Verification (2SV)
+    url: https://stopthinkfraud.campaign.gov.uk/protect-yourself/protecting-against-online-fraud/turn-on-2-step-verification-2sv
+    checked: '2026-12-20'
+  - label: Google Account Help, Turn on 2-Step Verification
+    url: https://support.google.com/accounts/answer/185839?hl=en
+    checked: '2026-12-20'
+  - label: Apple Support, Two-factor authentication for Apple Account
+    url: https://support.apple.com/102660
+    checked: '2026-12-20'
+  - label: Microsoft Support, How to use two-step verification with your Microsoft account
+    url: https://support.microsoft.com/en-us/help/12408
+    checked: '2026-12-20'
+  - label: Crimestoppers, Protecting yourself against financial fraud
+    url: https://crimestoppers-uk.org/keeping-safe/fraud/protecting-yourself-against-financial-fraud
+    checked: '2026-12-20'
+  related:
+  - set-up-passkeys
+  - set-up-a-password-manager
+  - learn-to-spot-a-scam
+  - back-up-your-photos
+  kit:
+  - name: FIDO2 security key
+    why: a physical key to use as your second step on accounts that accept one
+    url: https://www.amazon.co.uk/s?k=fido2+security+key
+  - name: Password and code notebook
+    why: somewhere at home to write down backup codes
+    url: https://www.amazon.co.uk/s?k=password+notebook
 - id: elements-of-ai
   title: Complete the Elements of AI course
   category: ai
@@ -217307,3 +217891,942 @@
   - join-masters-athletics
   - become-a-cricket-umpire
   - volunteer-at-parkrun
+- id: join-a-klezmer-band
+  title: Play in a klezmer band
+  category: connect
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Klezmer is music that grew and changed as Jews migrated from Eastern Europe to North America, as the Brooklyn Conservatory puts it, and courses teach it to clarinets, fiddles, accordions, brass, bass and percussion playing together, by ear as well as from the dots.
+    Residential weekends, summer schools and community bands welcome players who are new to the style, as long as they can already find their way around their instrument.
+  start:
+  - 'Check the level a course asks for: Halsway Manor wants "a good grasp of your instrument", Benslow Music asks for Grade 4 and the ability to read music, and the Brooklyn Conservatory band asks for two
+    major scales.'
+  - Try a weekend or summer school first, such as Halsway Manor in Somerset, the Jewish Music Institute's Klezfest in London or KlezKanada in Quebec.
+  - Bring a recording device to a course, as Benslow Music asks, and look for a weekly ensemble to keep playing.
+  links:
+  - label: 'Halsway Manor: Klezmer Weekend (Somerset)'
+    url: https://www.halswaymanor.org.uk/event/klezmer-weekend-2026
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Jewish Music Institute: summer schools, including Klezfest (London)'
+    url: https://jmi.org.uk/summer-schools/
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Brooklyn Conservatory of Music: Community Klezmer Band (New York)'
+    url: https://bkcm.org/class-ensemble/klezmer/
+    region: us
+    checked: '2026-12-20'
+  - label: 'KlezKanada Summer Retreat: pricing and registration (Quebec)'
+    url: https://retreat.klezkanada.org/?p=50
+    region: any
+    checked: '2026-12-20'
+  seo_title: 'Klezmer band for beginners: courses and camps, UK and US'
+  description: Where to learn klezmer in a band, from a Somerset weekend and London's Klezfest to a Brooklyn community band and KlezKanada, with levels and costs.
+  detail:
+  - h: What playing klezmer is like
+    p:
+    - Courses mix two ways of learning. Halsway Manor's weekend was taught "by ear as well as using the dots", with tutors on clarinet, accordion and piano, double bass and violin. Benslow Music's Klezmer
+      Kapelye is taught mainly from written music but includes chances to try improvising and playing by ear, with tunes and a modes sheet sent as PDFs in advance.
+    - Klezmer modes can be awkward on diatonic instruments, so Halsway suggests whistle and diatonic accordion players get in touch if unsure. The Brooklyn Conservatory band, by contrast, says no klezmer
+      background or music reading is needed and encourages learning by ear.
+    - The klezmer revival owes a lot to the Klezmer Conservatory Band, which grew out of jam sessions Hankus Netsky advertised in 1979 and held at New England Conservatory, and gave a concert there in 1980,
+      according to NEC.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Halsway Manor, near Crowcombe, Somerset
+        - Klezmer Weekend, Friday to Monday, last held January 2026 (sold out); full board or course only
+        - £240 (about $307) non-resident to £390 (about $499) single ensuite
+      - - Jewish Music Institute, SOAS, London
+        - Klezfest, part of week-long summer schools held each August; open to adults of all levels
+        - Not listed; contact JMI
+      - - Benslow Music
+        - Klezmer Kapelye course for instrumentalists, Grade 4 or above, reading music essential
+        - Not listed on the course page
+      - - Brooklyn Conservatory of Music, New York
+        - Community Klezmer Band for adults, Mondays 8 to 9:30pm for 16 weeks, fall or spring
+        - $776 (about £606) a term, or $388 (about £303) with private lessons
+      - - KlezKanada, Laurentian mountains, Quebec
+        - Week-long summer retreat with beginners' classes and a Beginners' Ensemble; 2027 retreat August 16 to 22
+        - C$1,700 to C$1,900 standard in 2026 (about US$1,275 to US$1,425 by KlezKanada's figures; about £996 to £1,113), meals and lodging included
+      - - Yiddish New York, Hebrew Union College, Manhattan, and online
+        - December festival with klezmer workshops, concerts and Yiddish classes; last listed for December 23 to 28, 2023 (Time Out)
+        - From $10 (about £8) in Time Out's 2023 listing
+    after: KlezKanada says 2027 prices will be set in the winter before registration opens, and offers offsite and scholarship rates. Halsway offers bursaries to people aged 35 and under.
+  faq:
+  - q: Do you need to read music to play klezmer?
+    a: It depends on the course. Benslow Music says reading music is essential for its Klezmer Kapelye, while the Brooklyn Conservatory's community band says it is not required and encourages learning by
+      ear.
+  - q: Can a beginner join a klezmer band?
+    a: Beginners to the style are welcome on several courses, but you need to play your instrument already. KlezKanada runs beginners' classes and a Beginners' Ensemble for people new to their instrument
+      or to klezmer.
+  - q: What instruments are used in klezmer?
+    a: Course tutors and bands cover clarinet, violin, accordion, piano, double bass, winds, brass, strings and percussion. Halsway Manor says diatonic instruments may find the modes challenging.
+  - q: How much does a klezmer course cost?
+    a: As last listed, Halsway Manor's weekend cost £240 to £390 (about $307 to $499), and the Brooklyn Conservatory band $776 (about £606) a term.
+  sources:
+  - label: Halsway Manor, Klezmer Weekend
+    url: https://www.halswaymanor.org.uk/event/klezmer-weekend-2026
+    checked: '2026-12-20'
+  - label: Jewish Music Institute, Summer schools
+    url: https://jmi.org.uk/summer-schools/
+    checked: '2026-12-20'
+  - label: Benslow Music, Klezmer Kapelye
+    url: https://www.benslowmusic.org/courses/klezmer-kapelye/
+    checked: '2026-12-20'
+  - label: Brooklyn Conservatory of Music, About the BKCM Community Klezmer Band
+    url: https://bkcm.org/class-ensemble/klezmer/
+    checked: '2026-12-20'
+  - label: KlezKanada, Pricing and Registration
+    url: https://retreat.klezkanada.org/?p=50
+    checked: '2026-12-20'
+  - label: KlezKanada, Summer Retreat FAQs
+    url: https://retreat.klezkanada.org/?p=38
+    checked: '2026-12-20'
+  - label: Museum of Jewish Heritage, Yiddish New York
+    url: https://mjhnyc.org/events/yiddish-new-york/
+    checked: '2026-12-20'
+  - label: Time Out New York, Yiddish New York Festival
+    url: https://timeout.com/newyork/things-to-do/yiddish-new-york-festival
+    checked: '2026-12-20'
+  - label: New England Conservatory, The klezmer movement that began at NEC
+    url: https://necmusic.edu/about/news/the-klezmer-movement-that-began-at-nec/
+    checked: '2026-12-20'
+  kit:
+  - name: Klezmer tune book
+    why: written tunes to learn before a course or session
+    url: https://www.amazon.co.uk/s?k=klezmer+tune+book
+  - name: Folding music stand
+    why: for practicing the dots at home
+    url: https://www.amazon.co.uk/s?k=folding+music+stand
+  - name: Handheld audio recorder
+    why: for recording tunes taught by ear
+    url: https://www.amazon.co.uk/s?k=handheld+audio+recorder+music
+  related:
+  - learn-the-clarinet
+  - learn-the-accordion
+  - play-in-a-folk-session
+  - join-a-samba-band
+- id: write-flash-fiction
+  title: Write and finish a piece of flash fiction
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Flash fiction is a whole story in very few words, 300 at most for the Bath Flash Fiction Award and 500 to 1,000 in a Stanford course. There are prizes, festivals, one-day classes and online workshops
+    built around the form on both sides of the Atlantic.
+  start:
+  - Pick a word limit and stick to it; the Bath Flash Fiction Award caps entries at 300 words, while a Stanford course describes flash as 500 to 1,000 words.
+  - Write a draft, then cut it, since compressing writing for impact is one of the skills City Lit's one-day course teaches.
+  - Share it in a class or workshop for feedback, or send it to a competition that reads entries anonymously.
+  links:
+  - label: 'Bath Flash Fiction Award: rules'
+    url: https://bathflashfictionaward.com/rules
+    region: uk
+    checked: '2026-12-20'
+  - label: 'City Lit: Writing flash fiction, getting started (online)'
+    url: https://www.citylit.ac.uk/courses/writing-flash-fiction-getting-started/hw372-2526
+    region: uk
+    checked: '2026-12-20'
+  - label: 'SmokeLong Quarterly: SmokeLong Fitness community workshop'
+    url: https://www.smokelong.com/smokelong-fitness-the-community-workshop
+    region: us
+    checked: '2026-12-20'
+  - label: 'Stanford Continuing Studies: Flash Fiction Workshop, Five Stories in Five Weeks'
+    url: https://continuingstudies.stanford.edu/courses/creative-writing/flash-fiction-workshop-five-stories-in-five-weeks/20261_FICT-99-W
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'How to write flash fiction: courses, prizes and workshops'
+  description: What flash fiction is, how long it is, and where to learn and share it, from the Bath Flash Fiction Award and City Lit to SmokeLong and Stanford.
+  detail:
+  - h: How short is flash fiction?
+    p:
+    - Definitions vary. Stanford Continuing Studies describes flash fiction as very short stories of 500 to 1,000 words that invite playfulness and experimentation. The Bath Flash Fiction Award sets a maximum
+      of 300 words, title excluded, and SmokeLong's March Micro Marathon focuses on pieces under 300 words.
+    - The form also comes in longer shapes. Bath runs a separate novella-in-flash award for collections of 6,000 to 18,000 words, with no single piece over 1,000.
+    - In the UK, National Flash Fiction Day was held on Saturday 13 June 2026 with the Flash Flood and a Write-In during the day, according to the Bath Flash Fiction Award's news page. New Zealand has its
+      own National Flash Fiction Day, with a 300-word competition.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Bath Flash Fiction Award
+        - International competition, 300 words maximum, judged anonymously; open to entrants 16 and over
+        - £9 (about $12) an entry; first prize £1,000 (about $1,280)
+      - - Flash Fiction Festival (Bath Flash Fiction Award)
+        - Online festival days of workshops, readings and a mini contest, last listed for October 2024 to January 2025; a weekend festival in Bristol was held in July 2024
+        - £30 (about $38) a day
+      - - City Lit, London (online)
+        - Writing flash fiction, getting started; one Saturday, last listed for 31 January 2026; for those with some writing experience
+        - £79 (about $101), concession £40 (about $51)
+      - - SmokeLong Quarterly (online)
+        - SmokeLong Fitness, a weekly written task with feedback in groups of about 15 to 20, plus a monthly Zoom webinar
+        - $44 (about £34) a month or $420 (about £328) a year
+      - - Stanford Continuing Studies (online)
+        - Five-week workshop on Zoom, Mondays, last listed for September 28 to October 26; limit of 19
+        - $590 (about £461)
+    after: Bath says stories must be original, in English and not wholly or partly AI-generated, with no name or contact details on the page.
+  faq:
+  - q: How many words is flash fiction?
+    a: There is no single rule. The Bath Flash Fiction Award caps entries at 300 words, while Stanford Continuing Studies describes flash as 500 to 1,000 words.
+  - q: When is National Flash Fiction Day UK?
+    a: In 2026 it was Saturday 13 June, with the Flash Flood and a Write-In, according to the Bath Flash Fiction Award's news page.
+  - q: How much does it cost to enter a flash fiction competition?
+    a: The Bath Flash Fiction Award charges £9 (about $12) an entry as last listed, with reductions for multiple and early entries.
+  - q: Are there online flash fiction workshops?
+    a: Yes. City Lit, SmokeLong Quarterly and Stanford Continuing Studies have all run online flash fiction classes or workshops.
+  sources:
+  - label: Bath Flash Fiction Award, Rules
+    url: https://bathflashfictionaward.com/rules
+    checked: '2026-12-20'
+  - label: Bath Flash Fiction Award, Fly high with flash this June
+    url: https://www.bathflashfictionaward.com/2026/06/fly-high-with-flash-this-june/
+    checked: '2026-12-20'
+  - label: Bath Flash Fiction Award, Flash Fiction Festival weekend 12-14 July in Bristol UK, booking open
+    url: https://www.bathflashfictionaward.com/2024/01/flash-fiction-festival-weekend-12-14-july-in-bristol-uk-booking-open/
+    checked: '2026-12-20'
+  - label: Bath Flash Fiction Award, Book Great Festival Flash Off Days, Oct, Nov, Jan
+    url: https://bathflashfictionaward.com/2024/09/book-great-festival-flash-off-days-oct-nov-jan
+    checked: '2026-12-20'
+  - label: National Flash Fiction Day (New Zealand), Competition
+    url: https://nationalflash.org/competition/
+    checked: '2026-12-20'
+  - label: City Lit, Writing flash fiction, getting started
+    url: https://www.citylit.ac.uk/courses/writing-flash-fiction-getting-started/hw372-2526
+    checked: '2026-12-20'
+  - label: SmokeLong Quarterly, SmokeLong Fitness, the community workshop
+    url: https://www.smokelong.com/smokelong-fitness-the-community-workshop
+    checked: '2026-12-20'
+  - label: Stanford Continuing Studies, Flash Fiction Workshop, Five Stories in Five Weeks
+    url: https://continuingstudies.stanford.edu/courses/creative-writing/flash-fiction-workshop-five-stories-in-five-weeks/20261_FICT-99-W
+    checked: '2026-12-20'
+  kit:
+  - name: Pocket notebook
+    why: for catching ideas and first lines when they arrive
+    url: https://www.amazon.co.uk/s?k=pocket+notebook
+  - name: Flash fiction anthology
+    why: reading short pieces to see how others compress a story
+    url: https://www.amazon.co.uk/s?k=flash+fiction+anthology
+  related:
+  - enter-a-short-story-competition
+  - join-a-writers-group
+  - write-haiku
+  - take-a-creative-writing-course
+- id: study-egyptology
+  title: Study Egyptology
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: months
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Egyptology covers more than three thousand years of history, from about 3100 BCE to the Arab conquest, along with religion, art, burial customs and the writing system. You can study it online from
+    anywhere, from a ten-week Oxford course to a three-year Manchester certificate that ends with translating simple hieroglyphic texts.
+  start:
+  - Try a short course first, such as Oxford's ten-week Ancient Egypt, an Introduction, which needs no prior knowledge.
+  - Join a society for talks and discounts, such as the Egypt Exploration Society in the UK or a local chapter of the American Research Center in Egypt.
+  - If you want a qualification, look at the University of Manchester's online undergraduate certificate, which takes three years.
+  links:
+  - label: 'University of Oxford: Ancient Egypt, an Introduction (online)'
+    url: https://lifelong-learning.ox.ac.uk/courses/ancient-egypt-an-introduction-online
+    region: uk
+    checked: '2026-12-20'
+  - label: 'University of Manchester: UGCert Egyptology (online)'
+    url: https://www.manchester.ac.uk/study/undergraduate/courses/2026/07735/ugcert-egyptology/
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Egypt Exploration Society: membership'
+    url: https://ees.ac.uk/membership
+    region: uk
+    checked: '2026-12-20'
+  - label: 'American Research Center in Egypt: events and local chapter lectures'
+    url: https://arce.org/events
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'Study Egyptology online: courses in the UK and US'
+  description: Ways to study Egyptology, from Oxford's ten-week online course and Manchester's certificate to Egypt Exploration Society classes and ARCE chapters.
+  detail:
+  - h: What studying Egyptology involves
+    p:
+    - Oxford's online introduction runs ten units over ten weeks, each needing about ten hours of study, and covers geography, history, gods and religion, burial and mummification, art, government, palaces and cities,
+      daily life, language and writing, and warfare and trade. It is at first-year undergraduate level, with a 500-word practice assignment that does not count and a final 1,500-word assignment marked pass or fail.
+    - Manchester's three-year certificate is delivered entirely online and covers the history and civilization of ancient Egypt from about 3100 BCE to the Arab conquest, including translating simple hieroglyphic
+      texts. Applicants write two short answers, including why Egyptology interests them. Home students cannot get Student Finance England funding for it.
+    - In the US, the American Research Center in Egypt has more than a dozen chapters; the Northern California chapter lists monthly lectures and cultural events for members, and the Washington, DC chapter
+      says it holds lectures at the Embassy of Egypt.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - University of Oxford, Lifelong Learning
+        - Ancient Egypt, an Introduction; ten weeks online, flexible, 13 January to 26 March 2027
+        - £430 (about $550)
+      - - University of Manchester
+        - UGCert Egyptology; three years online; applications for 2026 closed 11 September 2026
+        - £2,700 (about $3,456) home or £3,000 (about $3,840) international for 2026/27
+      - - Egypt Exploration Society
+        - Beginners Ancient Egyptian Hieroglyphs, five live Zoom evenings with recordings, last held April to May 2026
+        - £60 (about $77) members, £120 (about $154) non-members; membership from £5 (about $6) a month
+      - - Penn Museum and University of Pennsylvania on Coursera
+        - Wonders of Ancient Egypt, five lecture modules including hieroglyphs and Tutankhamun, launched October 2017
+        - Free; $49 (about £38) for a certificate, as listed in 2017
+      - - American Research Center in Egypt
+        - Local chapter lectures, an annual meeting and member tours to Egypt
+        - Not listed; chapter members join through ARCE
+    after: EES members get up to 50% off ticketed EES events and free online access to Egyptian Archaeology magazine. ARCE-DC lists lectures, special events and tours, and the magazine Scribe, among member
+      benefits.
+  faq:
+  - q: Can I study Egyptology online?
+    a: Yes. Oxford's ten-week introduction and Manchester's three-year undergraduate certificate are both taught online, and Manchester says you can study from anywhere in the world.
+  - q: Do I need qualifications to study Egyptology?
+    a: Not for Oxford's introduction, which says it is open to all with no prior knowledge required. Manchester's certificate asks for a short personal statement.
+  - q: How much does an Egyptology course cost?
+    a: As last listed, Oxford's online introduction was £430 (about $550) and Manchester's certificate £2,700 (about $3,456) for home students in 2026/27.
+  - q: Is there an Egyptology society in the US?
+    a: The American Research Center in Egypt has more than a dozen chapters across the US, with local lectures and events.
+  sources:
+  - label: University of Oxford Lifelong Learning, Ancient Egypt, An Introduction (Online)
+    url: https://lifelong-learning.ox.ac.uk/courses/ancient-egypt-an-introduction-online
+    checked: '2026-12-20'
+  - label: University of Manchester, UGCert Egyptology
+    url: https://www.manchester.ac.uk/study/undergraduate/courses/2026/07735/ugcert-egyptology/
+    checked: '2026-12-20'
+  - label: Egypt Exploration Society, Beginners Ancient Egyptian Hieroglyphs
+    url: https://www.ees.ac.uk/whats-on/events/beginners-ancient-egyptian-hieroglyphs-26.html
+    checked: '2026-12-20'
+  - label: Egypt Exploration Society, Membership
+    url: https://ees.ac.uk/membership
+    checked: '2026-12-20'
+  - label: Penn Museum, Wonders of Ancient Egypt, new free online course
+    url: https://penn.museum/about/press-room/press-releases/wonders-of-the-ancient-egypt-new-free-online-course
+    checked: '2026-12-20'
+  - label: American Research Center in Egypt, About us
+    url: https://www.arce.org/about-us
+    checked: '2026-12-20'
+  - label: American Research Center in Egypt, Events
+    url: https://arce.org/events
+    checked: '2026-12-20'
+  - label: ARCE Northern California, Local organization
+    url: https://arce-nc.org/local.htm
+    checked: '2026-12-20'
+  - label: ARCE-DC, Membership
+    url: https://sites.google.com/site/arcedc01/membership
+    checked: '2026-12-20'
+  kit:
+  - name: Ancient Egypt history book
+    why: background reading alongside a course
+    url: https://www.amazon.co.uk/s?k=ancient+egypt+history+book
+  - name: Hieroglyphs workbook
+    why: practice for the language and writing units
+    url: https://www.amazon.co.uk/s?k=egyptian+hieroglyphs+workbook
+  related:
+  - learn-to-read-hieroglyphs
+  - see-the-pyramids-of-giza
+  - join-an-archaeology-dig
+  - learn-latin
+- id: learn-wing-chun
+  title: Learn Wing Chun kung fu
+  category: move
+  kind: skill
+  effort: moderate
+  cost: low
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Wing Chun is a close-quarters kung fu built on hand drills, stepping and chi sau practice, with beginners' courses working on structure, stepping and the drills that
+    lead into chi sau. One US school network says it needs no exceptional flexibility, athleticism or strength to begin.
+  start:
+  - Look for a short beginners' course at a local Wing Chun school or a parks and recreation program, rather than signing up for months at once.
+  - Ask what the first weeks cover, what a membership costs afterward and what to wear (schools suggest loose or athletic clothes and indoor trainers or flat-soled shoes).
+  - Go to every session of the beginners' course; Wing Chun Huddersfield asks you to pay for it in full at the first lesson to help you commit.
+  links:
+  - label: 'Wing Chun Huddersfield: three-week beginners course'
+    url: https://www.wingchunhuddersfield.co.uk/beginners-courses
+    region: uk
+    checked: '2026-12-20'
+  - label: 'London Ip Man Wing Chun: four-week beginners course (Cademy)'
+    url: https://cademy.co.uk/london-ip-man-wing-chun/wing-chun-beginners-course
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Plano Parks & Recreation: Intro to Wing Chun, 16 and up (Texas)'
+    url: https://www.active.com/plano-tx/classes/intro-to-wing-chun-16-yrs-and-up-2027-110989755
+    region: us
+    checked: '2026-12-20'
+  - label: 'West Coast Wing Chun: FAQ and school finder'
+    url: https://westcoastwingchun.com/?p=6290
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'Wing Chun classes for beginners: what to expect'
+  description: What a beginners' Wing Chun class covers, what to wear, what courses cost in the UK and US, and how to find a school or community class near you.
+  detail:
+  - h: What a first course is like
+    p:
+    - Beginners' courses start with fundamentals. Wing Chun Huddersfield's three-week course gives an overview of the system and covers basic hand drills and stepping, which teach the principles needed
+      for chi sau practice. West Coast Wing Chun's adult starting point covers handwork, footwork, body mechanics, conditioning, coordination and principles, before students move on to partner work, sensitivity,
+      power and application.
+    - The Plano Parks & Recreation class describes Wing Chun as a close-quarters martial art and covers basic techniques, structure and practical self-defense applications, with some meditation. West Coast
+      Wing Chun says it is not built around random techniques or disconnected drills, and that students learn both what to do and why it works.
+    - Expect to be assessed as well as taught. The Huddersfield school trains by invitation only, and its instructors look at character and attitude to learning before inviting a beginner to join.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Wing Chun Huddersfield
+        - Three Monday evenings, 7.30 to 9.30pm; from 16; last listed for November and December, with no year shown
+        - £30 (about $38) for the course, then £50 (about $64) a month if invited to join
+      - - London Ip Man Wing Chun (WSL / Gary Lam lineage), via Cademy
+        - Four weeks, twice a week, up to 12 classes; contact the school for the next start
+        - £40 (about $51)
+      - - Plano Parks & Recreation, Liberty Recreation Center, Texas
+        - Intro to Wing Chun, twice weekly, ages 16 to 99; listed for March 18 to May 8, 2027
+        - $145 (about £113)
+      - - West Coast Wing Chun schools (US network)
+        - Wing Chun Boot Camp, Phase 1 of the adult program
+        - Varies by school; not listed in the FAQ
+    after: The Huddersfield monthly fee covers class fees, grading fees, insurance and school membership, and the school says there are no contracts.
+  faq:
+  - q: Do you need to be fit to start Wing Chun?
+    a: Not especially. West Coast Wing Chun says it does not need exceptional flexibility, athleticism or strength to begin, and Wing Chun Huddersfield asks only for a basic level of health.
+  - q: What do you wear to a Wing Chun class?
+    a: Loose, comfortable clothes. Wing Chun Huddersfield suggests black tracksuit bottoms, a plain T-shirt, socks and indoor trainers; a West Coast Wing Chun trial student typically wears a plain white
+      T-shirt, athletic pants or shorts and flat-soled shoes.
+  - q: How much do Wing Chun lessons cost?
+    a: As last listed, £30 (about $38) for a three-week beginners course in Huddersfield and then £50 (about $64) a month, £40 (about $51) for a four-week course in London, and $145 (about £113) for a spring
+      parks and recreation course in Plano, Texas.
+  - q: Is Wing Chun different from other kung fu?
+    a: Schools describe it as a close-quarters style. Wing Chun Huddersfield's beginners course builds toward chi sau, and West Coast Wing Chun says it teaches Ip Man Wing Chun with an emphasis on principles
+      rather than random techniques.
+  sources:
+  - label: Wing Chun Huddersfield, Wing Chun Beginners Courses
+    url: https://www.wingchunhuddersfield.co.uk/beginners-courses
+    checked: '2026-12-20'
+  - label: Cademy, Wing Chun beginners course (London Ip Man Wing Chun)
+    url: https://cademy.co.uk/london-ip-man-wing-chun/wing-chun-beginners-course
+    checked: '2026-12-20'
+  - label: ACTIVE.com (Plano Parks & Recreation), Intro to Wing Chun (16 Yrs & Up)
+    url: https://www.active.com/plano-tx/classes/intro-to-wing-chun-16-yrs-and-up-2027-110989755
+    checked: '2026-12-20'
+  - label: West Coast Wing Chun, FAQ General Information
+    url: https://westcoastwingchun.com/?p=6290
+    checked: '2026-12-20'
+  kit:
+  - name: Indoor training shoes
+    why: flat-soled shoes for stepping drills on a hall floor
+    url: https://www.amazon.co.uk/s?k=martial+arts+training+shoes+flat+sole
+  - name: Black tracksuit bottoms
+    why: loose trousers of the kind some schools ask beginners to wear
+    url: https://www.amazon.co.uk/s?k=black+tracksuit+bottoms+loose
+  related:
+  - learn-kung-fu
+  - learn-tai-chi-form
+  - learn-judo
+  - learn-karate
+- id: learn-telemark-skiing
+  title: Learn to telemark ski
+  category: move
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: days
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  season: Winter
+  why: Telemark is free-heel skiing, where the boot's heel is not fixed to the ski and you turn with one leg forward and knees bent, a style that began in Norway's Telemark region about two centuries ago.
+    The Appalachian Mountain Club says telemarkers ski up and across the mountain as well as down, on the same boots and skis with only wax or skins added.
+  start:
+  - Make sure you can already make ordinary turns on a slope; one UK club asks telemark novices to do that from the top of the main slope and sends complete beginners to Alpine lessons first.
+  - Book a beginner telemark lesson or clinic, at an indoor snow center club session in the UK or a ski area that teaches telemark in the US.
+  - Ask about hire kit when you book; The Snow Centre Manchester, for example, has only a limited number of telemark boots and skis, allocated first come, first served.
+  links:
+  - label: 'GB Telemark: learn to telemark (UK clubs and trips)'
+    url: https://gbtelemark.co.uk/get-involved-2/learn-to-telemark
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Manchester Cross Country Ski Club: telemark coaching sessions, The Snow Centre Manchester'
+    url: https://www.tickettailor.com/events/manchestercrosscountryskiclin/2516142
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Mad River Glen: telemark lessons and clinics (Vermont)'
+    url: https://madriverglen.com/telemark/
+    region: us
+    checked: '2026-12-20'
+  - label: 'Bridger Bowl: Core Tele workshop (Montana)'
+    url: https://bridgerbowl.com/lessons/core-tele
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'Telemark skiing for beginners: lessons and costs'
+  description: What telemark (free-heel) skiing is, how to start, and what lessons and clinics cost at indoor snow centers in the UK and at US ski areas.
+  detail:
+  - h: What it's really like
+    p:
+    - Telemark boots clip into toe bindings, with the heel attached to the front of the binding by a hinged cable, so you bend your knees to turn; Olympics.com says telemarkers are called free-heelers.
+      The Appalachian Mountain Club describes skiing with one leg forward, knees bent and weight evenly spread, sinking into the turn, and warns that staying in a deep crouch reduces your ability to weight
+      the skis through the turn.
+    - The AMC's writer calls his own early attempts a failure, advises against a big mountain for your first telemark turns, and says real instruction made all the difference. It says telemark is a great way to start
+      if you do not already ski, while Alpine skiers have some useful skills and others to unlearn. It calls tele, done correctly, easier on your knees and no harder on your quads than aggressive Alpine skiing.
+    - Telemark is also a World Cup racing sport, recognized by the International Ski Federation (FIS) since 1995, and PSIA-AASI in the US certifies telemark instructors at three levels.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Manchester Cross Country Ski Club, The Snow Centre Manchester
+        - Two-hour telemark coaching session for novice, intermediate and advanced; last held November 2026; a limited number of adult NTN boots and skis to hire
+        - Lift pass £28 (about $36) per two-hour session for members, plus Snowsport England and club membership
+      - - Scottish Telemark Club, Xscape Glasgow
+        - Sessions every two weeks, with a large stock of kit to use
+        - £10 (about $13) a year membership
+      - - Mad River Glen, Vermont
+        - Beginner Package (two-hour semi-private lesson, one-day rental, lift ticket at the instructor's discretion); Free Heel Fridays two-hour clinics in season
+        - $169 (about £132); clinics $109 (about £85), or $149 (about £116) with a lift ticket
+      - - Bridger Bowl, Montana
+        - Core Tele one-day workshop, 9am to 3.30pm, for beginners and intermediates aged 14 and up; listed for March 6, 2027
+        - $170 (about £133)
+    after: GB Telemark also points to the Hemel Telemark Club at The Snow Centre, Hemel Hempstead, and to a Snowsport England nordic and telemark week in Norway in March or April.
+  faq:
+  - q: Is telemark skiing hard to learn?
+    a: It takes practice. The Appalachian Mountain Club's writer calls his first attempts a failure and recommends lessons and a small hill to start.
+  - q: Do you need to know how to ski before telemark?
+    a: It depends where you learn. Mad River Glen sells a Beginner Package for new skiers, while the Manchester club asks novices to make ordinary turns from the top of the main slope and sends complete
+      beginners to Alpine lessons first.
+  - q: Can you learn telemark skiing in the UK?
+    a: Yes. GB Telemark lists clubs at The Snow Centre in Hemel Hempstead and at Xscape in Glasgow, and the Manchester Cross Country Ski Club runs telemark coaching at The Snow Centre Manchester.
+  - q: What does free heel mean in skiing?
+    a: The heel of the boot is not fixed to the ski. In telemark, the boot clips in at the toe and the heel is held by a hinged cable, so you can lift it as you bend your knees to turn.
+  sources:
+  - label: Olympics.com, What is Telemark?
+    url: https://olympics.com/en/news/what-is-telemark
+    checked: '2026-12-20'
+  - label: Appalachian Mountain Club, The Ups and Downs of Telemark Skiing
+    url: https://outdoors.org/?p=899
+    checked: '2026-12-20'
+  - label: PSIA-AASI, Telemark Skiing certification
+    url: https://thesnowpros.org/get-certified/telemark/
+    checked: '2026-12-20'
+  - label: GB Telemark, Learn to telemark
+    url: https://gbtelemark.co.uk/get-involved-2/learn-to-telemark
+    checked: '2026-12-20'
+  - label: Manchester Cross Country Ski Club (Ticket Tailor), MCCSC Telemark Coaching Sessions 22/11/2026
+    url: https://www.tickettailor.com/events/manchestercrosscountryskiclin/2516142
+    checked: '2026-12-20'
+  - label: Mad River Glen, Telemark
+    url: https://madriverglen.com/telemark/
+    checked: '2026-12-20'
+  - label: Bridger Bowl, Core Tele
+    url: https://bridgerbowl.com/lessons/core-tele
+    checked: '2026-12-20'
+  kit:
+  - name: Ski helmet
+    why: for lessons and sessions on the slope
+    url: https://www.amazon.co.uk/s?k=ski+helmet+adult
+  - name: Ski socks
+    why: long socks that sit under ski boots
+    url: https://www.amazon.co.uk/s?k=ski+socks+adult
+  related:
+  - learn-cross-country-skiing
+  - try-ski-touring
+  - learn-to-ski
+  - become-a-ski-instructor
+- id: try-recreational-tree-climbing
+  title: Climb a big tree on a rope
+  category: move
+  kind: experience
+  effort: moderate
+  cost: low
+  time: afternoon
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Recreational tree climbing means sitting in a saddle on a rope and inching yourself up into the canopy of a big tree with a sliding friction knot, then lowering yourself back down the same way. A
+    guided taster lasts a few hours with the climbing gear provided, while longer courses teach you to set the ropes yourself.
+  start:
+  - Book a guided taster with a tree-climbing company, for example at a National Trust estate or a tree-climbing center, and check the minimum age and any fitness note.
+  - Wear trousers and sturdy shoes, and warm layers if the day is chilly.
+  - If you want to climb on your own later, take a longer course that teaches tree assessment, setting lines and the knots.
+  links:
+  - label: 'National Trust, Wimpole Estate: Big Tree Climbing (Cambridgeshire)'
+    url: https://www.nationaltrust.org.uk/visit/cambridgeshire/wimpole-estate/events/0965b38a-4184-4355-8221-e53d17922a58
+    region: uk
+    checked: '2026-12-20'
+  - label: Goodleaf Tree Climbing, Ryde, Isle of Wight (Day Out With The Kids listing)
+    url: https://www.dayoutwiththekids.co.uk/goodleaf-tree-climbing
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Tree Climbers International: Basic Tree Climbing Course (Atlanta)'
+    url: https://treeclimbing.com/classes/rec-climbers/basic-tree-climbing
+    region: us
+    checked: '2026-12-20'
+  - label: 'Cornell Outdoor Education: recreational tree climbing (Ithaca, New York)'
+    url: https://scl.cornell.edu/coe/tree-climbing/tree-climbing-courses/recreational-tree-climbing
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'Recreational tree climbing: where to try it'
+  description: What rope-and-harness tree climbing is like, what to wear, minimum ages, and what taster sessions and courses cost in the UK and the US.
+  detail:
+  - h: What it's really like
+    p:
+    - In a lesson described by American Forests, the instructor threw a weighted line over a fork about seven stories up and pulled a climbing rope over a leather sheath that protects the branch. The climber
+      sat in a saddle, stood in rope stirrups and pushed a Blake's hitch, a friction knot, up the rope to rise, then slid it down to descend. Helmets and gloves guard against branches or debris dislodged by the ropes above.
+    - It is not a ride. The Big Tree Climbing Company's sessions at Wimpole say you need reasonable strength in your upper and lower body, and that instructors cannot pull up adults who are unable to do
+      the technique, though children who struggle can get help. Once up, you can hang out in the canopy or move out along the branches.
+    - Longer courses teach you to climb independently. Tree Climbers International's two-day course covers choosing and assessing a tree, the moving rope system (formerly doubled-rope technique), the knots,
+      personal safety rules and how to protect the tree.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Big Tree Climbing Company, National Trust Wimpole Estate, Cambridgeshire
+        - Guided climb into one of the estate's largest trees; ages 6 to 100; booking essential
+        - £25 (about $32), including estate admission for you and one companion
+      - - Goodleaf Tree Climbing, Appley Park, Ryde, Isle of Wight
+        - Two-hour have-a-go session in oak trees with qualified instructors; from age 8 or 9
+        - From £28.50 (about $36)
+      - - Cornell Outdoor Education, Stewart Park, Ithaca, New York
+        - Four-hour introduction (set ropes and anchors, then climb); 12- and 16-hour courses also run
+        - $160 (about £125) for one; $100 (about £78) listed for two to four people
+      - - Tree Climbers International, Atlanta, Georgia
+        - Two-day Basic Tree Climbing Course, up to three students; over 13, with ages 13 to 16 taking it with a parent and 17 to 18 accompanied by one
+        - $550 (about £430)
+    after: Tree Climbers International asks that climbers be in good health, with weight appropriate to height, and gives no numeric weight limit; Cornell says all equipment is included and no experience
+      is needed.
+  safety: Climb only with a trained instructor on their ropes and helmets until you have done a full course, Tree Climbers International asks that climbers be in good health, and the Wimpole sessions say
+    you need reasonable upper- and lower-body strength.
+  faq:
+  - q: Do you need experience to go tree climbing?
+    a: No. Cornell Outdoor Education says no experience is necessary and all equipment is included, and Tree Climbers International's basic course is for people new to tree climbing.
+  - q: What is the minimum age for tree climbing?
+    a: It varies. The Wimpole sessions take ages 6 to 100, Goodleaf lists climbers from 8 or 9, and Tree Climbers International's two-day course is for over-13s, with a parent for younger teens.
+  - q: What should I wear for tree climbing?
+    a: The Wimpole sessions require trousers and sturdy shoes, plus warm clothes if it is chilly.
+  - q: How much does tree climbing cost?
+    a: As last listed, £25 (about $32) for a guided climb at Wimpole, from £28.50 (about $36) at Goodleaf, $160 (about £125) for a four-hour Cornell introduction, and $550 (about £430) for Tree Climbers
+      International's two-day course.
+  sources:
+  - label: National Trust, Big Tree Climbing at Wimpole Estate
+    url: https://www.nationaltrust.org.uk/visit/cambridgeshire/wimpole-estate/events/0965b38a-4184-4355-8221-e53d17922a58
+    checked: '2026-12-20'
+  - label: Day Out With The Kids, Goodleaf Tree Climbing
+    url: https://www.dayoutwiththekids.co.uk/goodleaf-tree-climbing
+    checked: '2026-12-20'
+  - label: Tree Climbers International, TCI Basic Tree Climbing Course (BTCC)
+    url: https://treeclimbing.com/classes/rec-climbers/basic-tree-climbing
+    checked: '2026-12-20'
+  - label: Cornell University Outdoor Education, Recreational Tree Climbing
+    url: https://scl.cornell.edu/coe/tree-climbing/tree-climbing-courses/recreational-tree-climbing
+    checked: '2026-12-20'
+  - label: American Forests, Up Close and Personal with Tree Climbing
+    url: https://www.americanforests.org/blog/up-close-and-personal-tree-climbing/
+    checked: '2026-12-20'
+  inspire:
+  - kind: read
+    person: Peter Jenkins, Tree Climbers International
+    line: Started Tree Climbers International in Atlanta in 1983, after tree-care customers remarked that he seemed to be having fun, and adapted some of his knots from rock climbing.
+    title: Up Close and Personal with Tree Climbing
+    outlet: American Forests
+    url: https://www.americanforests.org/blog/up-close-and-personal-tree-climbing/
+    checked: '2026-12-20'
+  kit:
+  - name: Climbing gloves
+    why: for handling rope
+    url: https://www.amazon.co.uk/s?k=rope+climbing+gloves
+  - name: Tree identification guide
+    why: to name the tree you climbed
+    url: https://www.amazon.co.uk/s?k=tree+identification+guide+book
+  related:
+  - try-a-high-ropes-course
+  - learn-ropework-and-knots
+  - identify-twenty-trees
+  - record-an-ancient-or-champion-tree
+- id: brew-kombucha
+  title: Brew a batch of kombucha
+  category: eat
+  kind: project
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Kombucha is sweetened tea fermented by a SCOBY, a rubbery culture of bacteria and yeasts that turns the sugar first into alcohol and then into acid, so the tea grows tarter the longer you leave it.
+    One batch takes about a week to ten days, and some short classes send you home with a culture and starter tea of your own.
+  start:
+  - 'Take a short class or follow a tested recipe: UGA Extension''s advice is to start from a validated, tested recipe rather than improvise.'
+  - Clean and sanitize a large glass jar and your utensils, then add cooled sweet tea, the SCOBY and starter liquid from a previous batch, and cover it with a coffee filter or cheesecloth held by a rubber
+    band.
+  - Leave it somewhere at 68 to 77°F (20 to 25°C) for 7 to 10 days, tasting for tartness, then keep it in the fridge; once flavors are added, the National Center for Home Food Preservation says to refrigerate it and drink it within 2 days.
+  links:
+  - label: 'The School of Artisan Food: The Fermentation Larder, kombucha, kefir and kraut (Nottinghamshire)'
+    url: https://www.schoolofartisanfood.org/courses/short-courses/preserving-fermentation/the-fermentation-larder
+    region: uk
+    checked: '2026-12-20'
+  - label: 'The Fermentarium on ClassBento: Intro to Kombucha Workshop (London)'
+    url: https://classbento.co.uk/intro-to-kombucha-workshop-london
+    region: uk
+    checked: '2026-12-20'
+  - label: 'UC Master Food Preservers of Sacramento County: Crafting Kombucha at Home (California)'
+    url: https://ucanr.edu/site/uc-master-food-preservers-sacramento-county/event/2026-crafting-kombucha-home-flavoring-your
+    region: us
+    checked: '2026-12-20'
+  - label: 'UGA Extension: What''s the Word on Homemade Kombucha?'
+    url: https://fieldreport.caes.uga.edu/publications/C1312/whats-the-word-on-homemade-kombucha/
+    region: any
+    checked: '2026-12-20'
+  seo_title: 'How to brew kombucha at home safely: a beginner''s guide'
+  description: How a kombucha batch goes, from sweet tea and SCOBY to bottling, the food safety rules extension services give and where to take a class in the UK or US.
+  safety: Brew and store kombucha in glass, never in ceramic or lead crystal, because the CDC warns its acidity can leach toxic elements from those materials, and throw out both tea and SCOBY if you see dry, fuzzy
+    mold patches. UGA Extension advises against drinking it if you are susceptible to acidosis, have a weakened immune system, or are pregnant or breastfeeding.
+  detail:
+  - h: How a batch goes
+    p:
+    - Kombucha is made by fermenting sweetened tea with a SCOBY, a symbiotic culture of bacteria and yeast. University of Georgia Extension explains that the yeasts turn sugar into alcohol and acetic acid
+      bacteria turn that into acetic acid, so the drink becomes steadily more acidic as it ferments. UGA's National Center for Home Food Preservation adds starter liquid (previously brewed kombucha that comes with the SCOBY)
+      and says to check that it has a pH of 4.0 or below. It uses a food-grade container of at least 1.5 gallons (about 5.7 liters), covered with a clean coffee filter or cheesecloth, and says fermentation
+      takes 7 to 10 days, depending on how tart you want it, and goes best at 68 to 77°F (20 to 25°C). Finished kombucha goes in the fridge at 40°F (4°C) or below to slow fermentation.
+    - Hygiene matters. UGA Extension says to wash your hands with soap and warm water for at least 20 seconds, clean equipment with warm water and dish soap, and sanitize it by submerging it in
+      water of at least 171°F (77°C) for at least 30 seconds. Michigan State University Extension recommends glass containers marked food grade, boiled water for the tea, a pH meter or test strips through
+      the brew (throwing it out if it has not reached a pH of about 2.5 by day 10), and checking the SCOBY for mold or odd coloring. A 1995 CDC report on two cases of illness in Iowa did not establish that the tea caused them, but it warned that home brews can be contaminated
+      and that kombucha should not be made or stored in ceramic or lead crystal containers, because its acidity can leach toxic elements from them.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - The School of Artisan Food, Welbeck, Nottinghamshire
+        - 'The Fermentation Larder: one day, 9am to 4.30pm; kombucha tea is among the possible topics listed for the April date; ingredients, equipment and lunch included; listed for 24 April and 27 June 2027, with the selected date shown
+          as sold out'
+        - £220 (about $282)
+      - - The Fermentarium, Canada Water, London (booked through ClassBento)
+        - 1.5-hour beginners' workshop; take home your own first ferment with a SCOBY and starter tea, plus notes
+        - £35 (about $45)
+      - - UC Master Food Preservers of Sacramento County, California
+        - 'Crafting Kombucha at Home: 90-minute hands-on class on flavoring, SCOBY care and fermentation safety; starter kit with SCOBY, tea and half-gallon jar included; last held October 2026 (sold out)'
+        - $45 (about £35) for you and a guest
+      - - Alabama Cooperative Extension, Mobile County
+        - 'Introduction to Kombucha Crafting at Home: one-hour demonstration with a tested recipe and tasting; last held June 2026'
+        - Optional starter kit $25 (about £20)
+    after: Extension services in other US states run similar food-preservation classes, so it is worth checking your own county extension office's calendar.
+  faq:
+  - q: How long does kombucha take to ferment?
+    a: UGA Extension's home guide says 7 to 10 days, depending on how tart you want it, at 68 to 77°F (20 to 25°C).
+  - q: Is homemade kombucha safe?
+    a: Extension services say safety depends on hygiene, acidity and the right containers. UGA advises a tested recipe, sanitized equipment and discarding any batch with fuzzy mold, and the CDC warns against
+      ceramic or lead crystal containers.
+  - q: Can you brew kombucha in a ceramic crock?
+    a: No. A CDC report says that because of its acidity kombucha should not be prepared or stored in ceramic or lead crystal, and UGA Extension warns against glazed earthenware. Use glass.
+  - q: Does homemade kombucha contain alcohol?
+    a: It can. Yeasts make alcohol during fermentation, and UGA Extension notes that kombucha can go over the 0.5% limit for nonalcoholic drinks, so people advised to avoid alcohol should bear that in mind.
+  sources:
+  - label: UGA Cooperative Extension, What's the Word on Homemade Kombucha?
+    url: https://fieldreport.caes.uga.edu/publications/C1312/whats-the-word-on-homemade-kombucha/
+    checked: '2026-12-20'
+  - label: UGA Cooperative Extension, C1312 Kombucha (PDF)
+    url: https://fieldreport.caes.uga.edu/wp-content/uploads/2026/04/C1312-Kombucha.pdf
+    checked: '2026-12-20'
+  - label: National Center for Home Food Preservation (UGA Extension), Crafting Kombucha at Home FAQs
+    url: https://nchfp.uga.edu/images/uploads/FAQs_Consumer_version_Kombucha.pdf
+    checked: '2026-12-20'
+  - label: Michigan State University Extension, Food safety aspects of kombucha
+    url: https://www.canr.msu.edu/news/food-safety-aspects-of-kombucha
+    checked: '2026-12-20'
+  - label: CDC MMWR, Unexplained Severe Illness Possibly Associated with Consumption of Kombucha Tea, Iowa, 1995
+    url: https://www.cdc.gov/MMWR/preview/mmwrhtml/00039742.htm
+    checked: '2026-12-20'
+  - label: The School of Artisan Food, The Fermentation Larder
+    url: https://www.schoolofartisanfood.org/courses/short-courses/preserving-fermentation/the-fermentation-larder
+    checked: '2026-12-20'
+  - label: ClassBento, Intro to Kombucha Workshop (London)
+    url: https://classbento.co.uk/intro-to-kombucha-workshop-london
+    checked: '2026-12-20'
+  - label: UC Master Food Preservers of Sacramento County, 2026 Crafting Kombucha at Home
+    url: https://ucanr.edu/site/uc-master-food-preservers-sacramento-county/event/2026-crafting-kombucha-home-flavoring-your
+    checked: '2026-12-20'
+  - label: Alabama Cooperative Extension System, Introduction to Kombucha Crafting at Home, Mobile
+    url: https://www.aces.edu/?p=176067
+    checked: '2026-12-20'
+  kit:
+  - name: Large glass fermenting jar
+    why: a glass vessel for the first ferment, as extension guides recommend
+    url: https://www.amazon.co.uk/s?k=large+glass+fermenting+jar+kombucha
+  - name: pH test strips
+    why: for checking the acidity of the starter liquid and the brew
+    url: https://www.amazon.co.uk/s?k=ph+test+strips+kombucha
+  - name: Swing-top glass bottles
+    why: for bottling and flavoring the finished kombucha
+    url: https://www.amazon.co.uk/s?k=swing+top+glass+bottles
+  related:
+  - learn-to-ferment-vegetables
+  - make-mead
+  - brew-your-own-beer
+  - visit-a-tea-garden
+- id: learn-to-identify-spiders
+  title: Learn to identify spiders
+  category: explore
+  kind: skill
+  effort: gentle
+  cost: low
+  time: months
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  why: Britain alone has more than 650 kinds of spider, and learning to sort jumping spiders from crab, wolf and orbweb spiders turns every shed, hedge and bathroom corner into something to look at closely.
+    Only a small proportion can be named with a hand lens, which is part of the challenge, and your sightings can feed national recording schemes.
+  start:
+  - Start with families rather than species, using eye arrangement and body shape, through a beginners' course or a field guide.
+  - Get a 10x hand lens and look at spiders in the garden, house and nearby hedges, noting the date, place and habitat.
+  - Share photos and records with the Spider Recording Scheme in Britain or a local survey or museum in the US, and join a society for field meetings.
+  links:
+  - label: 'British Arachnological Society: Spider Recording Scheme, get involved'
+    url: https://srs.britishspiders.org.uk/portal.php/p/Join%20us
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Field Studies Council: Field identification of spiders (online)'
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/field-identification-of-spiders-online/
+    region: uk
+    checked: '2026-12-20'
+  - label: 'Butterfly Pavilion: Spider Biology Course with Paula Cushing (Colorado)'
+    url: https://butterflies.org/spider-biology-course-with-paula-cushing
+    region: us
+    checked: '2026-12-20'
+  - label: 'American Arachnological Society: membership'
+    url: https://www.americanarachnology.org/society/membership
+    region: us
+    checked: '2026-12-20'
+  seo_title: 'How to identify spiders: courses, guides and recording'
+  description: How beginners learn to identify spiders, what you can and cannot name in the field, and the courses, societies and recording schemes in the UK and US.
+  safety: In the US, the CDC names the black widow and brown recluse as venomous spiders, advises shaking out clothing, shoes and equipment before use and wearing gloves, long sleeves and long trousers when
+    handling stacked or undisturbed piles, and says that after a bite you should stay calm, wash the bite with soap and water, apply a cold, damp cloth or ice, not try to remove venom, and seek professional
+    medical attention.
+  detail:
+  - h: What you can and can't name
+    p:
+    - Be ready for a humbling truth. The British Arachnological Society's Spider Recording Scheme says only a small proportion of Britain's 650-plus species can be identified in the field with a good hand
+      lens; most need the adult's genitalia examined under a microscope. Photographs help with some species, but the scheme warns not to expect more than they can show. A good record gives the date, site,
+      habitat, a grid reference and, if you can tell, whether the spider is male or female.
+    - That is why beginners' courses start with families. The Field Studies Council's online course works through eye arrangement, body shape and collection methods, then distinctive families such as jumping,
+      comb-footed, crab, orbweb, wolf and long-jawed orbweb spiders, then 10 distinctive species. Its companion course, Discovering Spiders, covers biology, silk and webs and behavior, and recommends a
+      10x hand lens.
+    - In the US, the CDC describes the black widow by the red pattern on the underside of its abdomen and its webs strung between objects, and the brown recluse as brown with a dark violin-shaped mark on
+      its head and six eyes rather than the usual eight.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Field Studies Council, Discovering Spiders (online)
+        - Three weeks, about 3 to 5 hours a week, with weekly Zoom webinars; for complete beginners, and not a species ID course; new dates not yet announced
+        - Not listed
+      - - Field Studies Council, Field identification of spiders (online)
+        - Four weeks, about 3 to 5 hours a week; 8 families, 8 genera and 10 species, plus how to record; new dates not yet announced
+        - Not listed
+      - - British Arachnological Society with the Field Studies Council, Bushy Park, London
+        - 'Field identification of spiders: one day, classroom and outdoors, adults only; last held April 2022'
+        - £10 (about $13)
+      - - Butterfly Pavilion and Denver Museum of Nature and Science, Colorado
+        - Five evening sessions, a collection day and lab identification to family, genus and species, with certification to take part in the Colorado Spider Survey; last held autumn 2025
+        - $250 (about £195), or $230 for members
+      - - American Arachnological Society
+        - Membership, with a newsletter, the Journal of Arachnology and a discount on Spiders of North America, an identification manual
+        - $80 (about £63), or $32 (about £25) for students and retired members; renews automatically
+    after: Taking part in the Spider Recording Scheme costs nothing beyond postage if you send spiders for checking, and the scheme says anyone can post photos for help with identification, though many species cannot be named from images alone.
+  faq:
+  - q: Can you identify a spider from a photo?
+    a: Sometimes. The Spider Recording Scheme says photos help with some species, but most British spiders need a microscope to identify for certain.
+  - q: How many species of spider are there in the UK?
+    a: The British Arachnological Society's Spider Recording Scheme puts it at more than 650, and says at least 680 species have now been recorded in Britain.
+  - q: How do you identify a brown recluse spider?
+    a: The CDC describes it as brown, with a dark violin-shaped marking on its head and six eyes, where most spiders have eight. It lives in the midwestern and southern US.
+  - q: Is there a course to learn spider identification?
+    a: Yes. The Field Studies Council runs online beginners' courses in the UK, and in the US museums and nature centers such as Colorado's Butterfly Pavilion have run spider courses.
+  sources:
+  - label: British Arachnological Society, About the Spider Recording Scheme
+    url: https://srs.britishspiders.org.uk/portal.php/p/About+the+Spider+Recording+Scheme
+    checked: '2026-12-20'
+  - label: British Arachnological Society, Recording spiders
+    url: https://srs.britishspiders.org.uk/portal.php/p/Recording+spiders
+    checked: '2026-12-20'
+  - label: British Arachnological Society, Join us
+    url: https://srs.britishspiders.org.uk/portal.php/p/Join%20us
+    checked: '2026-12-20'
+  - label: British Arachnological Society, Field identification of spiders
+    url: https://britishspiders.org.uk/node/27234
+    checked: '2026-12-20'
+  - label: Field Studies Council, Discovering Spiders, Online
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/discovering-spiders-online/
+    checked: '2026-12-20'
+  - label: Field Studies Council, Field identification of spiders, Online
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/field-identification-of-spiders-online/
+    checked: '2026-12-20'
+  - label: Butterfly Pavilion, Spider Biology Course with Paula Cushing
+    url: https://butterflies.org/spider-biology-course-with-paula-cushing
+    checked: '2026-12-20'
+  - label: American Arachnological Society, Become an AAS member
+    url: https://www.americanarachnology.org/society/membership
+    checked: '2026-12-20'
+  - label: CDC NIOSH, Venomous Spiders
+    url: https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html
+    checked: '2026-12-20'
+  kit:
+  - name: 10x hand lens
+    why: for seeing eye arrangement and other features in the field
+    url: https://www.amazon.co.uk/s?k=10x+hand+lens
+  - name: Britain's Spiders field guide
+    why: one of the field guides discussed on the Field Studies Council's course
+    url: https://www.amazon.co.uk/s?k=Britain%27s+Spiders+field+guide
+  related:
+  - learn-to-identify-dragonflies
+  - run-a-moth-trap
+  - make-a-bug-hotel
+  - try-nature-journaling
