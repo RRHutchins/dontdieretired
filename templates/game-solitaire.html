@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Solitaire: Klondike and FreeCell, free to play — {{ cfg.site.name }}{% endblock %}
+{% block description %}Play Klondike solitaire (turn one or three) and FreeCell free in your browser. A deal of the day, unlimited undo and new deals, on a phone or a computer.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}game{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/games/">Games</a></p><h1>Solitaire</h1>
+<p class="lead">Klondike or FreeCell. Today's deal is the same for everyone; deal again as often as you like.</p></header>
+<div class="gm" data-sol>
+  <div class="gm-bar">
+    <div class="chips" role="group" aria-label="Which game"><button type="button" class="chip" data-sol-mode="k" aria-pressed="false">Klondike</button><button type="button" class="chip" data-sol-mode="f" aria-pressed="false">FreeCell</button></div>
+    <div class="chips" role="group" aria-label="Cards to turn" data-sol-drawbox><button type="button" class="chip" data-sol-draw="1" aria-pressed="false">Turn one</button><button type="button" class="chip" data-sol-draw="3" aria-pressed="false">Turn three</button></div>
+  </div>
+  <noscript><p>The game needs JavaScript switched on.</p></noscript>
+  <div class="sol-board gm-wide" data-sol-board></div>
+  <p class="gm-msg" data-sol-msg role="status" aria-live="polite">&nbsp;</p>
+  <div class="gm-acts">
+    <button type="button" class="chip" data-sol-act="undo">Undo</button>
+    <button type="button" class="btn" data-sol-act="home">Send cards home</button>
+    <button type="button" class="chip" data-sol-act="new">New deal</button>
+    <button type="button" class="chip" data-sol-act="daily">Today's deal</button>
+  </div>
+  <p class="meta gm-info" data-sol-info></p>
+</div>
+<div class="prose narrow">
+<h2>How to play</h2>
+<p><strong>The aim</strong> in both games is to build all four suits up from ace to king on the four home piles at the top right.</p>
+<p><strong>Klondike.</strong> Seven columns are dealt with the top card of each face up. In the columns, put a card on one a rank higher in the other color: a red 6 on a black 7. You can move a run of cards that is already in order. An empty column takes only a king. Tap the pile at the top left to turn cards over, one or three at a time, and play the top card of those turned. When the pile runs out, tap it to turn it over and go through again.</p>
+<p><strong>FreeCell.</strong> All 52 cards are dealt face up into eight columns. The four spaces at the top left each hold one card while you make room. Build down in alternating colors as in Klondike, but any card can go in an empty column. You move one card at a time, so how long a run you can move at once depends on how many free cells and empty columns you have; the game works that out for you. Almost every FreeCell deal can be won.</p>
+<p><strong>Moving cards.</strong> Tap a card. If it has only one place to go, it goes. If it has more than one, those places are outlined and you tap the one you want. "Send cards home" moves every card that can go to the home piles. Undo as often as you like.</p>
+<p class="meta">Your game and your wins are kept in this browser only.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/cards.js?v={{ asset_v }}" defer></script><script src="/static/solitaire.js?v={{ asset_v }}" defer></script>{% endblock %}

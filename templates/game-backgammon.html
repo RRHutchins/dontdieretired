@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Backgammon: play against the computer, free — {{ cfg.site.name }}{% endblock %}
+{% block description %}Play backgammon against the computer, free in your browser. Tap a checker and the points it can reach light up. Undo within your turn, on a phone or a computer.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}game{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/games/">Games</a></p><h1>Backgammon</h1>
+<p class="lead">You play the light checkers against the computer. Bring all fifteen home and bear them off first.</p></header>
+<div class="gm" data-bg>
+  <noscript><p>The game needs JavaScript switched on.</p></noscript>
+  <svg class="bg-board gm-wide" data-bg-board viewBox="0 0 330 300" role="group" aria-label="Backgammon board"></svg>
+  <div class="bg-under"><div class="bg-dice" data-bg-dice></div><div class="gm-acts" data-bg-acts></div></div>
+  <div class="bg-choices" data-bg-choices></div>
+  <p class="gm-msg" data-bg-msg role="status" aria-live="polite">&nbsp;</p>
+  <p class="meta gm-info" data-bg-info></p>
+  <p class="gm-more"><button type="button" class="linklike" data-bg-restart>Start a new game</button></p>
+</div>
+<div class="prose narrow">
+<h2>How to play</h2>
+<p><strong>The aim.</strong> Move all fifteen of your light checkers round the board into your home board (points 1 to 6, bottom right), then bear them off. The first to bear off all fifteen wins.</p>
+<p><strong>Moving.</strong> Roll the two dice and move one checker by each number, or one checker by both. A double is played four times. You move from higher-numbered points to lower ones. You can land on any point that is empty, holds your own checkers, or holds just one of the computer's.</p>
+<p><strong>Hitting.</strong> Landing on a point with a single opposing checker sends it to the bar in the middle. A checker on the bar has to come back in, on the far side of the board, before any other checker can move. Two or more checkers on a point make it safe.</p>
+<p><strong>Bearing off.</strong> Once all fifteen of your checkers are in your home board, you can take them off with the exact number, or with a higher number from your furthest-back point.</p>
+<p><strong>Using the dice.</strong> You must play both numbers if you can. If you can play only one, you must play the higher one if possible. The game only lets you make legal moves, so if a checker won't move, that is why.</p>
+<p><strong>Gammons.</strong> Winning before the computer has borne off any checker is a gammon; if it also still has a checker on the bar or in your home board, a backgammon. This version has no doubling cube.</p>
+<p class="meta">Tap a checker: if it has only one move it makes it, otherwise the points it can reach light up. Undo takes back your whole turn until you tap Done. The computer plays a fair game, not an expert one. Your game and your wins are kept in this browser only.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/cards.js?v={{ asset_v }}" defer></script><script src="/static/backgammon.js?v={{ asset_v }}" defer></script>{% endblock %}

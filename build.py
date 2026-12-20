@@ -1915,6 +1915,34 @@ def build(make_social=True):
                       "excerpt": "Four new puzzles every day, each at three levels: gentle, steady or hard. Gone at midnight.",
                       "tags": ["puzzle", "puzzles", "word", "wheel", "ladder", "sudoku", "numbers", "game", "daily", "streak"],
                       "image": "/static/og-default.png", "art": "/static/og-default.png"})
+    # Games (RUNBOOK §6y): the hub, four games that run in the browser, and the daily quiz from our own stories.
+    _games = [("/games/", "games.html", "Puzzles and games: free to play in your browser", "Today's puzzles, a daily quiz, Solitaire, Mahjong tiles, Cribbage and Backgammon. Free, no sign-up.", ["games", "game", "play", "free", "puzzles", "quiz", "solitaire", "mahjong", "cribbage", "backgammon", "cards"]),
+              ("/games/quiz/", "game-quiz.html", "Daily quiz: five questions from our stories", "Five new questions every day, each with the story behind the answer. Gone at midnight.", ["quiz", "trivia", "daily", "questions", "game", "general knowledge"]),
+              ("/games/solitaire/", "game-solitaire.html", "Solitaire: Klondike and FreeCell", "Free solitaire in your browser: Klondike (turn one or three) and FreeCell, with a deal of the day.", ["solitaire", "patience", "klondike", "freecell", "cards", "card game", "game"]),
+              ("/games/mahjong/", "game-mahjong.html", "Mahjong tiles: a free tile-matching game", "Match pairs of free tiles until the table is clear. Three sizes, and every table can be finished.", ["mahjong", "mahjongg", "tiles", "tile matching", "solitaire", "game"]),
+              ("/games/cribbage/", "game-cribbage.html", "Cribbage against the computer", "Two-player cribbage, first to 121, with every hand counted and the working shown.", ["cribbage", "crib", "cards", "card game", "game", "121"]),
+              ("/games/backgammon/", "game-backgammon.html", "Backgammon against the computer", "Free backgammon in your browser: tap a checker and the points it can reach light up.", ["backgammon", "board game", "dice", "game"])]
+    for _u, _t, _ti, _ex, _tags in _games:
+        urls.append(out(_u, _t))
+        pages.append({"title": _ti, "url": _u, "category": "think", "excerpt": _ex, "tags": _tags,
+                      "image": "/static/og-default.png", "art": "/static/og-default.png"})
+    _qd = CONTENT / "quiz_days.json"
+    if _qd.exists():
+        import sys as _s2
+        _s2.path.insert(0, str(ROOT / "tools"))
+        import build_quiz as _bq
+        _bank = {q["id"]: q for q in _bq.load_bank()}
+        _sched = json.loads(_qd.read_text())
+        _by_slug = {a["slug"]: a for a in arts}
+        (DIST / "games" / "quiz" / "d").mkdir(parents=True, exist_ok=True)
+        _t0 = dt.date.today()
+        for _k in range(-2, 15):
+            _d = (_t0 + dt.timedelta(days=_k)).isoformat()
+            if _d in _sched:
+                (DIST / "games" / "quiz" / "d" / f"{_d}.json").write_text(json.dumps(_bq.day_payload(_d, _sched[_d], _bank, _by_slug), separators=(",", ":")), encoding="utf-8")
+        _left = (dt.date.fromisoformat(max(_sched)) - _t0).days if _sched else -1
+        if _left < 21:
+            print(f"QUIZ WARNING: the daily quiz is scheduled only {_left} days ahead. Add questions to content/quiz.yaml, then run python tools/build_quiz.py --extend 30 (RUNBOOK §6y).")
     (DIST / "pages.json").write_text(json.dumps(pages), encoding="utf-8")
 
     write_rss(arts, cfg)

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Daily quiz: five questions, new every day — {{ cfg.site.name }}{% endblock %}
+{% block description %}Five multiple-choice questions a day from our stories of people doing interesting things, inventions and discoveries. Each answer comes with the story behind it.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}game{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/games/">Games</a></p><h1>Daily quiz</h1>
+<p class="lead">Five questions from our stories. Every answer comes with the story it came from. A new quiz every day, the same for everyone.</p></header>
+<div class="qz" data-qz>
+  <div class="pz-streak" data-qz-streak aria-live="polite" hidden></div>
+  <noscript><p>The quiz needs JavaScript switched on.</p></noscript>
+  <div data-qz-list></div>
+  <div class="qz-score" data-qz-score hidden></div>
+  <p class="pz-empty" data-qz-empty hidden>There's no quiz to show right now. Please check your connection and try again; if it still isn't here, we'll have it fixed by tomorrow.</p>
+  <p class="meta">Your answers and the days you have played are kept on this device, in this browser only.</p>
+</div>
+<p class="gm-more"><a href="/games/">More puzzles and games →</a></p>
+{% endblock %}
+{% block scripts %}<script src="/static/cards.js?v={{ asset_v }}" defer></script><script src="/static/quiz.js?v={{ asset_v }}" defer></script>{% endblock %}

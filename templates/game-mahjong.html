@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Mahjong tiles: free tile-matching game — {{ cfg.site.name }}{% endblock %}
+{% block description %}A free tile-matching game in your browser: clear the table by matching pairs of free tiles. Three sizes, hints, shuffles and undo, and every table can be finished.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}game{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/games/">Games</a></p><h1>Mahjong tiles</h1>
+<p class="lead">Match pairs of free tiles until the table is clear. Today's table is the same for everyone.</p></header>
+<div class="gm" data-mj>
+  <div class="gm-bar">
+    <div class="chips" role="group" aria-label="Table size"><button type="button" class="chip" data-mj-layout="small" aria-pressed="false">Small</button><button type="button" class="chip" data-mj-layout="medium" aria-pressed="false">Medium</button><button type="button" class="chip" data-mj-layout="turtle" aria-pressed="false">Turtle</button></div>
+    <button type="button" class="chip" data-mj-free aria-pressed="true">Shade held tiles</button>
+  </div>
+  <noscript><p>The game needs JavaScript switched on.</p></noscript>
+  <div class="mj-wrap gm-wide"><div class="mj-table" data-mj-table></div></div>
+  <p class="gm-msg" data-mj-msg role="status" aria-live="polite">&nbsp;</p>
+  <div class="gm-acts">
+    <button type="button" class="chip" data-mj-act="undo">Undo</button>
+    <button type="button" class="chip" data-mj-act="hint">Hint</button>
+    <button type="button" class="chip" data-mj-act="shuffle">Shuffle</button>
+    <button type="button" class="chip" data-mj-act="new">New table</button>
+    <button type="button" class="chip" data-mj-act="daily">Today's table</button>
+  </div>
+  <p class="meta gm-info" data-mj-info></p>
+</div>
+<div class="prose narrow">
+<h2>How to play</h2>
+<p><strong>Take away the tiles in matching pairs.</strong> You can only take a tile that is free: nothing is resting on it, and it has an open side to its left or its right. With "Shade held tiles" on, the tiles you can't take yet are darker.</p>
+<p><strong>Which tiles match.</strong> Identical tiles match: the 5 of circles with the 5 of circles, the East wind with the East wind. The four flowers are the exception: any flower matches any other flower. The four seasons work the same way.</p>
+<p><strong>The tiles.</strong> Three suits numbered 1 to 9 (circles in blue, bamboo in green and characters in red), four winds marked E, S, W and N, three dragons (red, green and white) and the flowers and seasons. Each tile is marked plainly, with a number in its suit's color or a word (East, Red, Flower, Season and so on), so you don't need to know the traditional faces. Tap a tile and its full name shows under the table.</p>
+<p><strong>Every table can be finished.</strong> Each table is built by taking it apart from the top down, so there is always a way to clear it. You can still get stuck by choosing a pair that blocks the rest: then use Undo, or Shuffle, which rearranges the tiles left so that they can still all be cleared.</p>
+<p><strong>Sizes.</strong> Small (36 tiles) suits a phone. Turtle is the classic 144-tile layout and is best on a bigger screen; on a phone you can scroll sideways.</p>
+<p class="meta">This is the solitaire tile-matching game, not the four-player game of mahjong. Your game and your wins are kept in this browser only.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/cards.js?v={{ asset_v }}" defer></script><script src="/static/mahjong.js?v={{ asset_v }}" defer></script>{% endblock %}

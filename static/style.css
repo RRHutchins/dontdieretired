@@ -947,6 +947,7 @@ h1{line-height:1.04}
 
 /* Puzzle books (RUNBOOK §6s, 29 Oct 2026): the book page, the shop panel, the home tile and the line on /puzzle/ */
 .tile-book{background:#8E1F2F}
+.tile-games{background:var(--curious)}
 .book{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:start;margin:24px 0 40px}
 .book-cover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(30,20,10,.18)}
 .book-text h2{margin:.2em 0 .4em}

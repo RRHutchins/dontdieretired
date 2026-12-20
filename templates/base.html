@@ -55,7 +55,7 @@
       {% if finders %}<a href="/finders/" class="hide-sm nav-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}>Finders</a>{% endif %}
       {% if gifts_season %}<a href="/gifts/" class="nav-gifts" {% if path.startswith('/gifts/') %}aria-current="page"{% endif %}>Gifts</a>{% endif %}
       {% if kit_live %}<a href="/kit/" class="nav-kit" {% if path.startswith('/kit/') %}aria-current="page"{% endif %}>Kit</a>{% endif %}
-      <a href="/puzzle/" {% if path.startswith('/puzzle/') %}aria-current="page"{% endif %}>Puzzles</a>
+      <a href="/games/" {% if path.startswith('/games/') or path.startswith('/puzzle/') %}aria-current="page"{% endif %}>Puzzles &amp; games</a>
       <a href="/start-here/" class="hide-sm nav-start" {% if path.startswith('/start-here/') %}aria-current="page"{% endif %}>Start here</a>
       <a href="/videos/" class="hide-sm nav-videos" {% if path.startswith('/videos/') %}aria-current="page"{% endif %}>Videos</a>
       {% if cfg.feedback.live %}<a href="/your-say/" class="hide-sm" {% if path.startswith('/your-say/') %}aria-current="page"{% endif %}>Your say</a>{% endif %}
@@ -100,7 +100,7 @@
     <div>
       <h2 class="foot-h">Explore</h2>
       {% for cid, c in categories.items() %}<a href="/{{ cid }}/">{{ c.label }}</a>{% endfor %}
-      <a href="/start-here/">Start here</a><a href="/videos/">Videos</a><a href="/list/">Things to do</a><a href="/finders/">Finders</a><a href="/gifts/">Gift ideas</a><a href="/puzzle/">Daily puzzles</a><a href="/scam-help/">Scam checker</a><a href="/follow/">Follow in a feed reader</a>
+      <a href="/start-here/">Start here</a><a href="/videos/">Videos</a><a href="/list/">Things to do</a><a href="/finders/">Finders</a><a href="/gifts/">Gift ideas</a><a href="/puzzle/">Daily puzzles</a><a href="/games/">Games</a><a href="/scam-help/">Scam checker</a><a href="/follow/">Follow in a feed reader</a>
     </div>
     <div>
       <h2 class="foot-h">Support us</h2>

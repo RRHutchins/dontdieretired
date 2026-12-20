@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Cribbage: play against the computer, free — {{ cfg.site.name }}{% endblock %}
+{% block description %}Play two-player cribbage against the computer, free in your browser. Six-card deal, first to 121, and every hand counted with its working shown.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}game{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/games/">Games</a></p><h1>Cribbage</h1>
+<p class="lead">You against the computer, six cards each, first to 121. Every hand is counted for you, with the working shown.</p></header>
+<div class="gm cr" data-crib>
+  <div class="cr-score" data-crib-score></div>
+  <noscript><p>The game needs JavaScript switched on.</p></noscript>
+  <div class="cr-table" data-crib-table>
+    <div class="cr-tablerow"><div data-crib-cpu></div><div data-crib-starter></div></div>
+    <div data-crib-mid></div>
+  </div>
+  <p class="gm-msg" data-crib-msg role="status" aria-live="polite">&nbsp;</p>
+  <p class="cr-turn" data-crib-turn aria-live="polite"></p>
+  <div class="cr-hand" data-crib-hand role="group" aria-label="Your cards"></div>
+  <div class="gm-acts" data-crib-acts></div>
+  <h2 class="h4">What just happened</h2>
+  <ol class="cr-log" data-crib-log aria-live="off"></ol>
+  <p class="gm-more"><button type="button" class="linklike" data-crib-restart>Start a new game</button></p>
+</div>
+<div class="prose narrow">
+<h2>How to play</h2>
+<p><strong>The deal.</strong> Each player gets six cards and puts two of them face down in the crib, a spare hand that belongs to the dealer. The deal changes hands every round. A card is then turned up from the pack as the starter; if it's a jack, the dealer pegs two ("two for his heels").</p>
+<p><strong>The play.</strong> Taking turns, you each lay a card and call the running total, which can't go over 31. You score 2 for making the total 15 or 31, 2 for a pair with the card just played (6 for three of a kind, 12 for four), and a point per card for a run of three or more in the last cards played, in any order. If you can't play without going over 31, you say "go" and the other player carries on; whoever played the last card scores 1, and the count starts again from zero.</p>
+<p><strong>The show.</strong> Each hand is counted with the starter: 2 for every combination that adds to 15, 2 for every pair, a point per card for runs, 4 for four cards of one suit in the hand (5 if the starter matches; in the crib only a five-card flush counts), and 1 "for his nob" for the jack of the starter's suit. The player who didn't deal counts first, then the dealer counts their hand and the crib.</p>
+<p><strong>Card values.</strong> Aces count 1, picture cards 10, and the rest their number. The first player to reach 121 wins, even part-way through a hand.</p>
+<p class="meta">This is two-player cribbage with no "muggins": every point is counted for you. Your game and your wins are kept in this browser only.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/cards.js?v={{ asset_v }}" defer></script><script src="/static/cribbage.js?v={{ asset_v }}" defer></script>{% endblock %}

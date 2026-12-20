@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Games and puzzles to play free in your browser — {{ cfg.site.name }}{% endblock %}
+{% block description %}Free games in your browser: today's four puzzles, a daily quiz, Solitaire, Mahjong tiles, Cribbage and Backgammon. No sign-up, no adverts in the games.{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/games.css?v={{ asset_v }}">{% endblock %}
+{% block pagetype %}games{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker">Games</p><h1>Puzzles and games</h1>
+<p class="lead">Free to play here in your browser, on a phone or a computer. Nothing to sign up for or download.</p></header>
+<div class="gm-hub">
+  <a class="tile tile-puzzle" href="/puzzle/"><span class="tile-k">New every day</span><strong>Today's puzzles</strong><span>Wheel, Ladder, Sudoku and Numbers, at three levels. Keep your streak going.</span><span class="pz-badge" data-pz-badge hidden></span></a>
+  <a class="tile tile-quiz" href="/games/quiz/"><span class="tile-k">New every day</span><strong>Daily quiz</strong><span>Five questions from our stories. Each answer comes with the story behind it.</span></a>
+  <a class="tile tile-sol" href="/games/solitaire/"><span class="tile-k">Cards, on your own</span><strong>Solitaire</strong><span>Klondike and FreeCell, with a deal of the day and as many new deals as you like.</span></a>
+  <a class="tile tile-mj" href="/games/mahjong/"><span class="tile-k">Tiles, on your own</span><strong>Mahjong tiles</strong><span>Match pairs of free tiles until the table is clear. Three sizes, and every table can be finished.</span></a>
+  <a class="tile tile-crib" href="/games/cribbage/"><span class="tile-k">Cards, against the computer</span><strong>Cribbage</strong><span>First to 121. The computer counts every hand and shows its working.</span></a>
+  <a class="tile tile-bg" href="/games/backgammon/"><span class="tile-k">Dice, against the computer</span><strong>Backgammon</strong><span>Race your fifteen checkers home and off the board before the computer does.</span></a>
+</div>
+{% for b in books_now[:1] %}<p class="pz-book"><a href="/puzzle-books/"><strong>Prefer paper?</strong> {{ b.title }}: puzzles in large print →</a></p>{% endfor %}
+<div class="prose narrow">
+<h2>About the games</h2>
+<ul>
+  <li><strong>Free, with no account.</strong> Your games in progress and your wins are kept in this browser on this device only.</li>
+  <li><strong>Work on phones.</strong> Tap a card, tile or checker and the places it can go light up. Everything also works with a keyboard.</li>
+  <li><strong>Made by us.</strong> The games are written for this site with AI and checked by us. If something doesn't work as it should, please {{ contact("tell us") }}.</li>
+</ul>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/puzzle.js?v={{ asset_v }}" defer></script>{% endblock %}

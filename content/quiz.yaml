@@ -1,0 +1,1184 @@
+# Daily quiz question bank (RUNBOOK §6y). Every question comes from one of our own stories (kind: story, Curious
+# included): the answer must be stated in that story's standfirst, summary or body, and the "why" line says it in our
+# own words. Wrong options must be clearly wrong by the story's own facts, never another true answer.
+# Add 3 or 4 questions from each new story (daily job, RUNBOOK §2 step 2e). New ids only; never edit a question that
+# has already been scheduled in content/quiz_days.json (fix a mistake by retiring it: set `retired: <date> <reason>`).
+#
+# Fields: id (unique), slug (the article), q, a (the right answer), wrong (three), why (one or two plain sentences).
+
+- id: gene-edwards-1
+  slug: gene-edwards-tap-dancing-83
+  q: In which city does Gene Edwards take his weekly tap class?
+  a: Dallas
+  wrong: [Houston, Memphis, Nashville]
+  why: Gene Edwards takes a weekly class at the Dallas Conservatory and has danced in a talent competition.
+- id: gene-edwards-2
+  slug: gene-edwards-tap-dancing-83
+  q: What kind of dancing did Gene Edwards take up in his eighties?
+  a: Tap
+  wrong: [Ballroom, Salsa, Line dancing]
+  why: He started tap lessons at around 81 and told CBS Texas it gives him a reason to get up in the morning.
+- id: katie-pahlow-1
+  slug: katie-pahlow-surfing-at-60
+  q: How long did Katie Pahlow's surfboard sit unused before she learned to ride it?
+  a: 43 years
+  wrong: [3 years, 13 years, 23 years]
+  why: She bought a second-hand board from the classifieds four decades earlier and booked her first lessons on turning 60.
+- id: katie-pahlow-2
+  slug: katie-pahlow-surfing-at-60
+  q: On which country's coast did Katie Pahlow learn to surf?
+  a: Australia
+  wrong: [Portugal, Hawaii, Cornwall in England]
+  why: ABC News reported her story as part of a rising number of women taking up surfing on Australia's coast.
+- id: maurice-newman-1
+  slug: maurice-newman-skating-at-80
+  q: How many times has Maurice Newman skated the Berlin Marathon?
+  a: '16'
+  wrong: ['3', '8', '25']
+  why: He began inline skating on his 60th birthday and has since skated Berlin 16 times.
+- id: maurice-newman-2
+  slug: maurice-newman-skating-at-80
+  q: Where did Maurice Newman take part in two 24-hour skates?
+  a: Le Mans
+  wrong: [Monaco, Silverstone, Daytona]
+  why: His story lists two 24-hour skates at Le Mans as well as the London-to-Brighton.
+- id: ravi-sood-1
+  slug: ravi-sood-powerlifting-record-82
+  q: Why did Ravi Sood start lifting weights at 70?
+  a: To prepare for knee replacement surgery
+  wrong: [To win a bet with his grandson, To get a job as a removals man, To play rugby again]
+  why: His surgeon told him strong muscles would make his double knee replacement easier, and he took the advice further than anyone expected.
+- id: ravi-sood-2
+  slug: ravi-sood-powerlifting-record-82
+  q: Ravi Sood holds an Australian age-group record in which lift?
+  a: The deadlift
+  wrong: [The snatch, The clean and jerk, The overhead press]
+  why: At 82 he holds the Australian age-group deadlift record, 115 kg.
+- id: marie-fowler-1
+  slug: marie-fowler-doctorate-at-83
+  q: Which university made Marie Fowler a Doctor of Ministry?
+  a: Howard University
+  wrong: [Harvard University, Yale University, Georgetown University]
+  why: She enrolled at Howard's School of Divinity meaning to try one semester and graduated three years later.
+- id: marie-fowler-2
+  slug: marie-fowler-doctorate-at-83
+  q: How long did Marie Fowler originally plan to study when she enrolled?
+  a: One semester
+  wrong: [One week, Ten years, One summer school]
+  why: She meant to try a single semester. Three years later she walked across the stage as Howard's oldest doctoral graduate.
+- id: natalie-grabow-1
+  slug: natalie-grabow-oldest-woman-ironman-80
+  q: Why did Natalie Grabow learn to swim at 59?
+  a: So she could try triathlon
+  wrong: [To rescue her grandchildren, For a cruise holiday, To join the coastguard]
+  why: She learned to swim at 59 so she could take up triathlon, and 21 years later finished the Ironman World Championship.
+- id: natalie-grabow-2
+  slug: natalie-grabow-oldest-woman-ironman-80
+  q: Where is the Ironman World Championship that Natalie Grabow finished at 80 held?
+  a: Kailua-Kona, Hawaii
+  wrong: ['Nice, France', 'Lake Placid, New York', 'Roth, Germany']
+  why: In October 2025 she became the oldest woman to finish the race in Kailua-Kona, in 16 hours 45 minutes.
+- id: betty-brussel-1
+  slug: betty-brussel-99-three-world-records
+  q: How many swimming world records did Betty Brussel break at a single meet at 99?
+  a: Three
+  wrong: [One, Five, Ten]
+  why: On 20 January 2024 she broke three world records in one meet.
+- id: betty-brussel-2
+  slug: betty-brussel-99-three-world-records
+  q: Asked why she swims, what does Betty Brussel say matters more than the medals?
+  a: The company of other people
+  wrong: [Beating her own times, The travel, The prize money]
+  why: She told the CBC the medals matter less than the people she swims with.
+- id: mike-barnes-1
+  slug: mike-barnes-three-marathons-74
+  q: What did Mike Barnes do for a living before he retired?
+  a: He was a primary school headteacher
+  wrong: [He was a fire officer, He was a long-distance lorry driver, He was a vicar]
+  why: Mike Barnes is a retired primary headteacher from Goosnargh, near Preston.
+- id: mike-barnes-2
+  slug: mike-barnes-three-marathons-74
+  q: Which charity has Mike Barnes raised around £45,000 for?
+  a: Bowel Cancer UK
+  wrong: [The RNLI, Age UK, The Samaritans]
+  why: He took up running at 70 after his daughter Laura died of bowel cancer, and has run four marathons for the charity.
+- id: martine-barons-1
+  slug: martine-barons-world-champion-deadlift-65
+  q: When did Martine Barons lift her first barbell?
+  a: During the UK lockdown in 2020
+  wrong: [As a teenager in the 1970s, At university in the 1980s, After retiring in 2025]
+  why: Until 2020 she had never lifted a weight. She took up deadlifting in lockdown, at 62.
+- id: martine-barons-2
+  slug: martine-barons-world-champion-deadlift-65
+  q: Where does Martine Barons work?
+  a: The University of Warwick
+  wrong: [The University of Oxford, A London bank, A Birmingham hospital]
+  why: She is an academic at the University of Warwick, and has won three world powerlifting titles.
+- id: natalie-brock-1
+  slug: natalie-brock-flower-farm-at-51
+  q: What did Natalie Brock grow to start her new business at 51?
+  a: Flowers
+  wrong: [Truffles, Strawberries, Lavender for oil]
+  why: She turned a quarter-acre of neglected land into the Coco and Honey flower farm.
+- id: natalie-brock-2
+  slug: natalie-brock-flower-farm-at-51
+  q: What turned Natalie Brock's flower farm from a sideline into the family's main income?
+  a: A frost that damaged the region's grape crop
+  wrong: [A flood that closed the local school, A TV appearance, A wedding fair contract]
+  why: When frost hit the Riverland vineyards, the flowers became the business that kept the family going.
+- id: jeremy-lockwood-1
+  slug: jeremy-lockwood-three-new-dinosaurs-68
+  q: What did Jeremy Lockwood do before he retired and took up a PhD?
+  a: He was a family doctor
+  wrong: [He was a museum curator, He was a geography teacher, He was a quarry manager]
+  why: Dr Jeremy Lockwood is a retired GP from the Isle of Wight.
+- id: jeremy-lockwood-2
+  slug: jeremy-lockwood-three-new-dinosaurs-68
+  q: Where did Jeremy Lockwood find the bones of three new dinosaur species?
+  a: In museum collections
+  wrong: [On a beach in Morocco, Under his own garden, In a quarry in Texas]
+  why: He studied bones that had sat for decades at Dinosaur Isle and the Natural History Museum, and three were species nobody had described.
+- id: amy-gubser-1
+  slug: amy-gubser-golden-gate-farallon-swim-55
+  q: Amy Appelhans Gubser was the first person to swim from the Golden Gate Bridge to where?
+  a: The Farallon Islands
+  wrong: [Alcatraz, Catalina Island, Hawaii]
+  why: In May 2024 she swam 29.7 miles from the Golden Gate Bridge out to the Farallon Islands, the first to do it in that direction.
+- id: amy-gubser-2
+  slug: amy-gubser-golden-gate-farallon-swim-55
+  q: Roughly how long did Amy Appelhans Gubser's Farallon swim take?
+  a: 17 hours
+  wrong: [4 hours, 9 hours, 36 hours]
+  why: She swam for about 17 hours, without a wetsuit, through fog and jellyfish.
+- id: margaret-colling-1
+  slug: margaret-colling-lets-talk-ai-bus-stops
+  q: Where was Margaret Colling's idea for showing the Let's Talk AI campaign?
+  a: On bus stops
+  wrong: [On beer mats, On church noticeboards, On milk cartons]
+  why: It was her idea to put the University of Sheffield campaign on bus stops; it launched there in April 2026.
+- id: margaret-colling-2
+  slug: margaret-colling-lets-talk-ai-bus-stops
+  q: What was Margaret Colling's job before she retired?
+  a: Librarian
+  wrong: [Bus driver, Software engineer, Head teacher]
+  why: She is a retired librarian from Morecambe who joined the People's Panel on AI in 2023.
+- id: sandra-riley-1
+  slug: sandra-riley-walking-football-northampton-56
+  q: Where did Sandra Riley first see walking football?
+  a: On television
+  wrong: [On holiday in Spain, At her grandson's school, In a newspaper advert]
+  why: She saw it on television in 2018, rang round the clubs and helped start a women's team in Northampton.
+- id: sandra-riley-2
+  slug: sandra-riley-walking-football-northampton-56
+  q: How many members did the Northampton Town Ladies walking football team grow to?
+  a: '30'
+  wrong: ['8', '100', '250']
+  why: The team she helped start grew to 30 members, two of them England players.
+- id: carl-allamby-1
+  slug: carl-allamby-mechanic-to-emergency-doctor
+  q: What business did Carl Allamby run for 25 years before becoming a doctor?
+  a: A car repair shop
+  wrong: [A barbershop, A restaurant, A taxi firm]
+  why: He opened a car repair shop in East Cleveland at 19, and now works as an emergency physician.
+- id: carl-allamby-2
+  slug: carl-allamby-mechanic-to-emergency-doctor
+  q: What sent Carl Allamby toward medical school?
+  a: A biology course he had to take for a business degree
+  wrong: [A TV medical drama, A car crash he witnessed, Advice from a customer]
+  why: A required biology module revived his childhood wish to be a doctor.
+- id: karl-bushby-1
+  slug: karl-bushby-walk-home-channel
+  q: Where did Karl Bushby set off from on his walk home in 1998?
+  a: Punta Arenas, Chile
+  wrong: ['Cape Town, South Africa', 'Anchorage, Alaska', 'Sydney, Australia']
+  why: He left Punta Arenas on 1 November 1998 to walk an unbroken path home to Hull.
+- id: karl-bushby-2
+  slug: karl-bushby-walk-home-channel
+  q: When the Channel Tunnel's operator said no, how did Karl Bushby plan to cross to England?
+  a: By swimming
+  wrong: [By rowing boat, By hot-air balloon, On the car ferry]
+  why: Refused the tunnel's service tunnel, he waited for permission to swim the Channel, so as not to use transport.
+- id: craig-johnston-1
+  slug: craig-johnston-record-ride-across-australia
+  q: Craig Johnston rode across Australia from Byron Bay to which point?
+  a: Steep Point, the most westerly point of the mainland
+  wrong: [Uluru, Darwin, Cape York]
+  why: He rode from the most easterly point to the most westerly, Steep Point in Western Australia.
+- id: craig-johnston-2
+  slug: craig-johnston-record-ride-across-australia
+  q: How long did Craig Johnston's unsupported ride across Australia take?
+  a: 44 days and 10 hours
+  wrong: [9 days, 61 days, 100 days]
+  why: He took more than 16 days off the previous best of 61 days.
+- id: cath-bowie-1
+  slug: cath-bowie-fortnite-streamer-aberdeen
+  q: Which video game does Cath Bowie stream to thousands of followers?
+  a: Fortnite
+  wrong: [Minecraft, Candy Crush, Tetris]
+  why: Guinness World Records named her the oldest female Fortnite streamer.
+- id: cath-bowie-2
+  slug: cath-bowie-fortnite-streamer-aberdeen
+  q: Who got Cath Bowie into gaming?
+  a: Her grandson
+  wrong: [Her doctor, Her neighbor, A library class]
+  why: She watched her teenage grandson play in 2017 and wanted a go. He told her nobody would watch her stream.
+- id: peter-kaestner-1
+  slug: peter-kaestner-10000-birds
+  q: Peter Kaestner was the first person known to see how many species of bird?
+  a: 10,000
+  wrong: ['1,000', '5,000', '25,000']
+  why: In February 2024 he became the first birder to record 10,000 species, about nine in ten of all there are.
+- id: peter-kaestner-2
+  slug: peter-kaestner-10000-birds
+  q: What was Peter Kaestner's career?
+  a: He was a diplomat
+  wrong: [He was an airline pilot, He was a zookeeper, He was a war photographer]
+  why: A boyhood hobby in Baltimore shaped his 36-year career as an American diplomat.
+- id: diane-morrisey-1
+  slug: diane-morrisey-you-got-this-home-cook
+  q: What did Diane Morrisey post in 2017 that started her large following?
+  a: A photograph of a birthday cake
+  wrong: [A video of her dog, A recipe for lasagne, A photo of her garden]
+  why: She joined Instagram to keep an eye on her six children; a birthday cake photo found an audience that grew to 1.4 million.
+- id: diane-morrisey-2
+  slug: diane-morrisey-you-got-this-home-cook
+  q: What could Diane Morrisey not do when she married, by her own account?
+  a: Cook
+  wrong: [Drive, Swim, Sew]
+  why: She says she could not cook when she married, taught herself and fed six children.
+- id: nigel-beecroft-1
+  slug: nigel-beecroft-every-street-birmingham
+  q: Nigel Beecroft ran every street in which city?
+  a: Birmingham
+  wrong: [Manchester, Leeds, Bristol]
+  why: Bored of his usual loop from Harborne, he spent about two years running all of Birmingham's streets.
+- id: nigel-beecroft-2
+  slug: nigel-beecroft-every-street-birmingham
+  q: About how many streets did Nigel Beecroft run?
+  a: About 8,000
+  wrong: [About 800, 'About 2,500', 'About 50,000']
+  why: He ran roughly 8,000 streets, about 2,500 miles, finishing in October 2025 and going for a pint.
+- id: barbara-odonnell-1
+  slug: barbara-odonnell-mountain-leader
+  q: What did Barbara O'Donnell leave to become a mountain leader?
+  a: A job managing engineers in IT
+  wrong: [A career as a nurse, A job as a bank manager, Teaching at a school]
+  why: The job, the commute and the pandemic wore her out, so she took a summer off and trained.
+- id: barbara-odonnell-2
+  slug: barbara-odonnell-mountain-leader
+  q: In which Irish county does Barbara O'Donnell live?
+  a: Cork
+  wrong: [Kerry, Donegal, Galway]
+  why: She is from Castlemartyr, County Cork, and leads walkers in the Comeragh Mountains.
+- id: lhakpa-sherpa-1
+  slug: lhakpa-sherpa-eleventh-everest
+  q: How many times has Lhakpa Sherpa climbed Everest, more than any other woman?
+  a: Eleven
+  wrong: [Three, Seven, Twenty]
+  why: She reached the summit for the eleventh time on 17 May 2026, working as a guide.
+- id: lhakpa-sherpa-2
+  slug: lhakpa-sherpa-eleventh-everest
+  q: How did Lhakpa Sherpa keep fit for Everest while working ordinary jobs?
+  a: Walking to work and hiking the hills near home
+  wrong: [Training in an altitude chamber, Climbing indoor walls every night, Living in the Alps each winter]
+  why: For years she prepared by walking to work and hiking near West Hartford, Connecticut.
+- id: david-smith-1
+  slug: david-smith-hat-einstein-tile
+  q: What was special about "the hat", the shape David Smith found?
+  a: It covers a flat surface only in patterns that never repeat
+  wrong: [It is the only shape with ten equal sides, It folds into a perfect sphere, It can only be drawn with one line]
+  why: It was the first single shape known to tile a flat surface only in non-repeating patterns.
+- id: david-smith-2
+  slug: david-smith-hat-einstein-tile
+  q: How did David Smith first test the shape he had found?
+  a: He cut it out of card sixty times
+  wrong: [He 3D-printed it in metal, He tiled his bathroom with it, He asked his grandchildren to draw it]
+  why: He cut sixty paper hats on a table in Bridlington, then emailed someone who could test it properly.
+- id: fiona-govan-1
+  slug: fiona-govan-greek-swimming-holiday
+  q: How did Fiona Govan mark her 50th birthday?
+  a: A swimming holiday in Greece
+  wrong: [A cycling tour of France, A trek in Nepal, A cruise to Norway]
+  why: She and two friends swam among the coves of the Ionian Sea from Sivota, in western Greece.
+- id: fiona-govan-2
+  slug: fiona-govan-greek-swimming-holiday
+  q: What was the guide's motto on Fiona Govan's swimming holiday?
+  a: Enjoying, not enduring
+  wrong: ['No pain, no gain', Faster every day, Last one in buys lunch]
+  why: She swam in the slowest group, with flippers, and booked another holiday when she got home.
+- id: jose-graca-1
+  slug: jose-graca-kona-ironman-podium
+  q: By how much did José Graca hold on to third place in his Ironman age group?
+  a: 19 seconds
+  wrong: [19 minutes, 2 hours, One lap of the track]
+  why: After 140.6 miles he finished third of 246, 19 seconds ahead of fourth, after a sprint over the last mile.
+- id: jose-graca-2
+  slug: jose-graca-kona-ironman-podium
+  q: Where does José Graca live?
+  a: Kailua-Kona, where the Ironman World Championship is held
+  wrong: ['Nice, in the south of France', 'Boulder, Colorado', 'Lisbon, Portugal']
+  why: The world championship starts and finishes in his home town in Hawaii.
+- id: trevor-barry-1
+  slug: trevor-barry-saturn-decagon
+  q: What did Trevor Barry's homemade telescope help find around Saturn's south pole?
+  a: A ten-sided wave in its atmosphere
+  wrong: [A new moon, A ring made of ice volcanoes, A comet heading for Earth]
+  why: Science Advances described the decagon in September 2026, and he is one of the paper's authors.
+- id: trevor-barry-2
+  slug: trevor-barry-saturn-decagon
+  q: What did Trevor Barry do for 30 years in Broken Hill?
+  a: He worked in the mines
+  wrong: [He taught physics, He ran the observatory, He flew for the flying doctors]
+  why: He left school after Year 10 and spent 30 years in Broken Hill's mines before his astronomy made it into a scientific paper.
+- id: gary-mckee-1
+  slug: gary-mckee-jogle-pub-run
+  q: Who was Gary McKee raising money for on his John o'Groats to Land's End run?
+  a: Pub and bar workers, through the Licensed Trade Charity
+  wrong: [Lifeboat crews, Retired miners, Mountain rescue teams]
+  why: He ran about 900 miles in 30 days for the charity that supports hospitality workers, pub to pub.
+- id: gary-mckee-2
+  slug: gary-mckee-jogle-pub-run
+  q: What had Gary McKee finished four months before his run the length of Britain?
+  a: 100 marathons in 100 days
+  wrong: [A swim of the English Channel, A climb of Everest, A walk across Spain]
+  why: The run came four months after he completed 100 marathons in 100 days.
+- id: donnajean-wilde-1
+  slug: donnajean-wilde-five-hour-plank
+  q: How long did DonnaJean Wilde hold a plank at the Huntsman World Senior Games?
+  a: Five hours
+  wrong: [Five minutes, Fifty minutes, Twelve hours]
+  why: She held a forearm plank for five hours in St. George, Utah, half an hour longer than her 2024 record.
+- id: donnajean-wilde-2
+  slug: donnajean-wilde-five-hour-plank
+  q: What is DonnaJean Wilde's job?
+  a: Teacher
+  wrong: [Physiotherapist, Fitness instructor, Firefighter]
+  why: She is a teacher from Magrath, Alberta, who started planking about 15 years ago with her arm in a cast.
+- id: ron-wallace-1
+  slug: ron-wallace-heaviest-pumpkin
+  q: What did Ron Wallace grow that set a world record?
+  a: A pumpkin
+  wrong: [A cucumber, A sunflower, A marrow]
+  why: His 3,156lb (1,431.5kg) pumpkin took the record a week after Ian Paton's.
+- id: ron-wallace-2
+  slug: ron-wallace-heaviest-pumpkin
+  q: What was new about Ron Wallace's record-breaking season?
+  a: It was his first year growing in a greenhouse
+  wrong: [It was his first year growing anything, He grew it on a balcony, He grew it from a supermarket seed]
+  why: The record came in his first season growing under glass.
+- id: chieko-asakawa-1
+  slug: chieko-asakawa-ai-suitcase
+  q: What did Chieko Asakawa design to guide blind travelers?
+  a: A robot suitcase
+  wrong: [A talking walking stick, A guide-dog harness with GPS, A pair of smart shoes]
+  why: She began building the AI suitcase in 2017; visitors to the Tokyo museum she runs can walk with it.
+- id: chieko-asakawa-2
+  slug: chieko-asakawa-ai-suitcase
+  q: Where was Chieko Asakawa's suitcase trialed for six months?
+  a: Expo 2025 in Osaka
+  wrong: [Heathrow Airport, The Olympic Village in Paris, The Louvre]
+  why: After the six-month Expo trial, visitors to Miraikan, the Tokyo museum she runs, can walk with it three times a day.
+- id: clipper-race-1
+  slug: clipper-race-atlantic-oban
+  q: In which race did Joanne Currie and Sue Smith cross the Atlantic?
+  a: The Clipper Round the World Yacht Race
+  wrong: [The America's Cup, The Fastnet Race, The Oxford and Cambridge Boat Race]
+  why: They crewed in the 2025-26 Clipper Race, which is sailed by non-professionals.
+- id: clipper-race-2
+  slug: clipper-race-atlantic-oban
+  q: Where did their Atlantic leg finish, with bagpipes, horns and dolphins?
+  a: Oban
+  wrong: [Liverpool, Southampton, Galway]
+  why: They sailed about 16 days from Washington DC to Oban on Scotland's west coast.
+- id: darren-miles-1
+  slug: darren-miles-slalom-skateboarding
+  q: What kind of skateboarding did Darren Miles switch to when his tricks began to slip?
+  a: Slalom, racing between cones
+  wrong: [Downhill racing, Ramp jumping, Skateboard polo]
+  why: He switched to slalom in 2020 and was picked to skate for Great Britain.
+- id: darren-miles-2
+  slug: darren-miles-slalom-skateboarding
+  q: What is Darren Miles's day job?
+  a: Council flood-risk manager
+  wrong: [Lifeguard, Postman, Surf instructor]
+  why: He manages flood risk for the council in Plymouth and has skated since 1977.
+- id: tinker-team-1
+  slug: cincinnati-tinker-team-repairs
+  q: What does Cincinnati's Tinker Team do?
+  a: Repairs thrown-away household electronics
+  wrong: [Builds furniture for schools, Restores old cars, Knits blankets for shelters]
+  why: The volunteers have mended nearly 1,400 cast-offs, such as toasters and fans.
+- id: tinker-team-2
+  slug: cincinnati-tinker-team-repairs
+  q: Who receives the items the Tinker Team mends?
+  a: People moving out of homelessness into homes of their own
+  wrong: [Charity shops in other cities, Local schools, Families affected by floods]
+  why: The repaired items help people setting up a first home after homelessness.
+- id: alex-worsick-1
+  slug: alex-worsick-train-driver
+  q: What did Alex Worsick train to become after 22 years at the BBC?
+  a: A train driver
+  wrong: [A pilot, A paramedic, A bus driver]
+  why: She edited an interview with a Northern train driver, applied in her mid-40s and is learning five routes.
+- id: alex-worsick-2
+  slug: alex-worsick-train-driver
+  q: How many hours in the cab are part of Alex Worsick's training?
+  a: '230'
+  wrong: ['20', '2,000', '10']
+  why: The training is 20 weeks in the classroom and 230 hours in the cab.
+- id: frank-worsley-1
+  slug: frank-worsley-james-caird
+  q: In 1916, the James Caird sailed from Elephant Island to fetch help from where?
+  a: South Georgia
+  wrong: [The Falkland Islands, Cape Horn, New Zealand]
+  why: Six men set out in the open boat to reach South Georgia, about 800 miles away.
+- id: frank-worsley-2
+  slug: frank-worsley-james-caird
+  q: How many sightings of the sun did Frank Worsley have to navigate by on the way?
+  a: Four
+  wrong: [None, Forty, One every day]
+  why: The captain of Endurance steered the 800 miles with only four sightings.
+- id: percy-shaw-1
+  slug: percy-shaw-cats-eyes
+  q: In what year did Percy Shaw patent the reflecting road stud, the cat's eye?
+  a: '1934'
+  wrong: ['1904', '1954', '1974']
+  why: The Halifax road contractor patented it in 1934.
+- id: percy-shaw-2
+  slug: percy-shaw-cats-eyes
+  q: What gave Percy Shaw the idea for the cat's eye, on a foggy night?
+  a: Tram lines that showed him the road
+  wrong: [A lighthouse beam, A bicycle reflector, A frozen puddle]
+  why: 'Driving home in fog, he noticed what kept him on the road: two tram lines, and, in the story, a cat on a fence.'
+- id: percy-spencer-1
+  slug: percy-spencer-microwave-oven
+  q: What famous story is told about how Percy Spencer discovered microwave cooking?
+  a: A bar in his pocket melted near radar equipment
+  wrong: [His lunch exploded in a furnace, He dropped popcorn on a television, His coffee boiled in a freezer]
+  why: In the famous telling, a bar in his pocket melted near a working magnetron, the heart of radar; his colleagues remembered it differently.
+- id: percy-spencer-2
+  slug: percy-spencer-microwave-oven
+  q: How many patents did Percy Spencer end up holding?
+  a: About 150
+  wrong: [None, Three, 'About 2,000']
+  why: He never graduated from grammar school, yet he held about 150 patents and sat on Raytheon's board.
+- id: virginia-ordaz-1
+  slug: virginia-ordaz-delta-college-degree
+  q: Who graduated in the same class as Virginia Ordaz?
+  a: Her mother
+  wrong: [Her granddaughter, Her husband, Her old boss]
+  why: She graduated from San Joaquin Delta College in the same class as her mother, Veronica Smith, 80.
+- id: virginia-ordaz-2
+  slug: virginia-ordaz-delta-college-degree
+  q: What did Virginia Ordaz work as after leaving college in 1989?
+  a: A fire dispatcher
+  wrong: [A paramedic, A teacher, A police officer]
+  why: She left to work as a fire dispatcher and raise a family, then went back after she retired.
+- id: lascaux-1
+  slug: lascaux-cave-discovery
+  q: In what year was the Lascaux cave found?
+  a: '1940'
+  wrong: ['1840', '1900', '1975']
+  why: In September 1940 four friends squeezed into a hole above Montignac and found walls of Ice Age animals.
+- id: lascaux-2
+  slug: lascaux-cave-discovery
+  q: Since when has the original Lascaux cave been closed to visitors?
+  a: '1963'
+  wrong: ['1941', '1999', '2020']
+  why: The cave closed in 1963; visitors today see copies.
+- id: dave-bell-1
+  slug: dave-bell-peru-to-kenya-row
+  q: Dave Bell rowed alone from Peru to which country?
+  a: Kenya
+  wrong: [Australia, Japan, South Africa]
+  why: He rowed unsupported from Lima across the Pacific and Indian Oceans to Kilifi in Kenya.
+- id: dave-bell-2
+  slug: dave-bell-peru-to-kenya-row
+  q: How long was Dave Bell at sea without setting foot on land?
+  a: 327 days
+  wrong: [32 days, 100 days, Two years]
+  why: He waited out a cyclone season, lost two oars and was followed by sharks for weeks.
+- id: sola-alegbe-1
+  slug: sola-alegbe-swimming-teacher
+  q: What did Sola Alegbe become after learning to swim at 48?
+  a: A swimming teacher
+  wrong: [A lifeguard at the Olympics, A diving instructor, A Channel swimmer]
+  why: She left her job at Transport for London and now teaches children, adults and families.
+- id: sola-alegbe-2
+  slug: sola-alegbe-swimming-teacher
+  q: What was Sola Alegbe doing when she decided to book a swimming lesson?
+  a: Riding an exercise bike, watching a swimmer
+  wrong: [Watching the Olympics on TV, Sitting on a beach on holiday, Taking her children to a lesson]
+  why: From an exercise bike at her leisure center she watched a swimmer and booked a lesson.
+- id: david-warren-1
+  slug: david-warren-black-box-flight-recorder
+  q: What did Australian chemist David Warren propose in 1954?
+  a: Recording the last minutes inside an aircraft's cockpit
+  wrong: [A parachute for every passenger, A jet engine that runs on water, Radar for small planes]
+  why: His cockpit recorder became the flight recorder, or "black box", carried on major airliners.
+- id: david-warren-2
+  slug: david-warren-black-box-flight-recorder
+  q: Who first took up David Warren's flight recorder after Australian officials turned it down?
+  a: A visitor from Britain who saw it over lunch
+  wrong: [The US Air Force, A Japanese carmaker, The Australian navy]
+  why: Officials and pilots at home rejected it; a British visitor saw it and changed its fortunes.
+- id: satoshi-tomokiyo-1
+  slug: satoshi-tomokiyo-ai-ciphers
+  q: What does Satoshi Tomokiyo keep a well-known list of?
+  a: Unsolved historical ciphers
+  wrong: [Lost shipwrecks, Rare postage stamps, Missing paintings]
+  why: AI has begun working through his list of unbroken ciphers.
+- id: satoshi-tomokiyo-2
+  slug: satoshi-tomokiyo-ai-ciphers
+  q: The first cipher AI cracked from Satoshi Tomokiyo's list was a letter written on whose orders?
+  a: Napoleon's
+  wrong: [Queen Elizabeth I's, Abraham Lincoln's, Julius Caesar's]
+  why: It was a letter written on Napoleon's orders in 1809. He checked the answer himself.
+- id: lucy-1
+  slug: lucy-fossil-hadar-discovery
+  q: In which country was the fossil skeleton known as Lucy found?
+  a: Ethiopia
+  wrong: [Kenya, Egypt, South Africa]
+  why: Donald Johanson spotted the first bone at Hadar, in the Afar region of Ethiopia, in 1974.
+- id: lucy-2
+  slug: lucy-fossil-hadar-discovery
+  q: What did Lucy's bones show about our ancestors?
+  a: They walked upright before their brains grew large
+  wrong: [They used fire to cook, They lived in Europe first, They could swim long distances]
+  why: The 3.2-million-year-old skeleton showed upright walking came before big brains.
+- id: nancy-zelick-1
+  slug: nancy-zelick-pacific-crest-trail
+  q: Nancy Zelick walked the Pacific Crest Trail from Mexico to which country?
+  a: Canada
+  wrong: [Panama, Alaska in the US, Guatemala]
+  why: She touched the monument at the Canadian border on 12 October, about seven months after setting off.
+- id: nancy-zelick-2
+  slug: nancy-zelick-pacific-crest-trail
+  q: Where did Nancy Zelick work for 25 years before her long walk?
+  a: Intel, in semiconductor research
+  wrong: [The US Forest Service, A national park, An outdoor clothing shop]
+  why: She retired from Intel in September 2025 and set off six months later; it was her first long-distance trail.
+- id: girls-outside-1
+  slug: girls-outside-mountain-bike-rides
+  q: What does the Colorado group Girls Outside do together on Tuesdays?
+  a: Mountain biking
+  wrong: [Rock climbing, Kayaking, Fly fishing]
+  why: The group has been riding the trails above Snowmass Village for the better part of 15 years.
+- id: girls-outside-2
+  slug: girls-outside-mountain-bike-rides
+  q: What is the idea behind Girls Outside's rides, in its own phrase?
+  a: No one left behind
+  wrong: [First to the top wins, 'Ride alone, ride free', Faster every week]
+  why: The group's rides make sure nobody is left behind on the trail.
+- id: terracotta-1
+  slug: terracotta-army-discovery
+  q: How was the Terracotta Army found in 1974?
+  a: Farmers digging a well struck fragments of clay
+  wrong: [An earthquake opened a cave, A satellite photo showed it, Builders laying a railway hit it]
+  why: Farmers digging a well in Shaanxi province struck clay, and a local curator pieced the first figures together.
+- id: terracotta-2
+  slug: terracotta-army-discovery
+  q: The Terracotta Army was made for which ruler?
+  a: China's first emperor
+  wrong: [Genghis Khan, The last emperor of China, Kublai Khan]
+  why: The life-size soldiers had stood underground since about 210 BC, guarding China's first emperor.
+- id: geoff-collis-1
+  slug: geoff-collis-pilot-to-baker
+  q: What did Geoff Collis do for about 40 years before he became a baker?
+  a: He flew airliners
+  wrong: [He drove trains, He was a ship's cook, He was a dentist]
+  why: He was a Jetstar pilot, and now bakes pastries in Eltham, in Melbourne's north-east.
+- id: geoff-collis-2
+  slug: geoff-collis-pilot-to-baker
+  q: What gave Geoff Collis the chance to start baking?
+  a: Being partly stood down during the pandemic
+  wrong: [A cooking show win, Losing his eyesight, A bakery he inherited]
+  why: Partly stood down at 55, he asked a Melbourne bakery about an apprenticeship.
+- id: machu-picchu-1
+  slug: machu-picchu-lizarraga-bingham
+  q: What did Hiram Bingham find on a wall at Machu Picchu in 1911?
+  a: A name written in charcoal, dated 1902
+  wrong: [A carved Inca map, A Spanish coin, A message from Yale]
+  why: Agustín Lizárraga had left his name there nine years before Bingham arrived.
+- id: machu-picchu-2
+  slug: machu-picchu-lizarraga-bingham
+  q: What did a 2022 study suggest the Incas may have called Machu Picchu?
+  a: Huayna Picchu
+  wrong: [Cusco, Vilcabamba, Ollantaytambo]
+  why: The study suggested the site may not originally have been called Machu Picchu at all.
+- id: steve-james-1
+  slug: steve-james-200-marathons-coastline
+  q: How did Steve James run around the coast of mainland Britain?
+  a: A marathon a day for 200 days
+  wrong: [Ten miles a week for ten years, One ultramarathon without stopping, In a relay with 200 friends]
+  why: He set off from Topsham Quay in April 2025 and finished back on the quay 200 days later.
+- id: steve-james-2
+  slug: steve-james-200-marathons-coastline
+  q: Who measured Steve James's body throughout his coastal run?
+  a: University of Exeter scientists
+  wrong: [NASA, The British Army, His local GP]
+  why: Researchers from the University of Exeter tracked what 5,240 miles did to his body.
+- id: stephanie-kwolek-1
+  slug: stephanie-kwolek-kevlar
+  q: Which strong fiber came from Stephanie Kwolek's work at DuPont?
+  a: Kevlar
+  wrong: [Nylon, Lycra, Teflon]
+  why: She made a cloudy solution colleagues doubted, persuaded them to spin it, and found the fiber DuPont sold as Kevlar.
+- id: stephanie-kwolek-2
+  slug: stephanie-kwolek-kevlar
+  q: What was Stephanie Kwolek looking for when she made the solution that became Kevlar?
+  a: A light, strong fiber for car tires
+  wrong: [A cure for burns, A waterproof paint, A cheaper fabric for socks]
+  why: In the mid-1960s she was working on tire fibers in Wilmington, Delaware.
+- id: todd-fisher-1
+  slug: todd-fisher-asteroid-leilani
+  q: Where did Todd Fisher find his new asteroid?
+  a: In old archive images from the Subaru Telescope
+  wrong: [Through a telescope in his backyard, On a NASA space walk, In a meteorite he found]
+  why: He searched eight-year-old images from the telescope on Maunakea and found a small body nobody had recorded.
+- id: todd-fisher-2
+  slug: todd-fisher-asteroid-leilani
+  q: What is the asteroid Leilani named after?
+  a: A Hawaiian neighborhood lost to lava in 2018
+  wrong: [His granddaughter, A famous surfer, A Hawaiian queen]
+  why: It is named after Leilani Estates, which the 2018 Kīlauea eruption swept away.
+- id: john-harrison-1
+  slug: john-harrison-h4-longitude
+  q: What problem did John Harrison's sea clocks solve?
+  a: Finding longitude, how far east or west a ship is
+  wrong: ['Finding latitude, how far north a ship is', Telling the depth of the sea, Forecasting storms]
+  why: Sailors could find how far north they were but not how far east or west; his clocks made it possible.
+- id: john-harrison-2
+  slug: john-harrison-h4-longitude
+  q: What was John Harrison's trade before he made clocks?
+  a: Carpenter
+  wrong: [Sailor, Astronomer, Blacksmith]
+  why: The Lincolnshire carpenter spent most of his life building the timekeepers H1 to H4.
+- id: angi-mariani-1
+  slug: angi-mariani-biomedical-science
+  q: What did Angi Mariani run in Brighton for 17 years?
+  a: A music bar
+  wrong: [A fish and chip shop, A hairdresser's, A bookshop]
+  why: She ran the Latest Music Bar and helped start a local TV channel.
+- id: angi-mariani-2
+  slug: angi-mariani-biomedical-science
+  q: What degree did Angi Mariani earn with a first, studying part-time?
+  a: Biomedical science
+  wrong: [Music production, Law, Marine biology]
+  why: She studied over six years at the University of Suffolk while working in a hospital laboratory.
+- id: ted-lomicka-1
+  slug: ted-lomicka-triple-maui-nui-swim
+  q: How many Hawaiian channels did Ted Lomicka swim without stopping?
+  a: Three
+  wrong: [One, Five, Eight]
+  why: He swam the three channels between Lanai, Maui and Molokai in about 23 hours.
+- id: ted-lomicka-2
+  slug: ted-lomicka-triple-maui-nui-swim
+  q: How did Ted Lomicka come to open-water swimming?
+  a: Through triathlon
+  wrong: [As a Navy diver, As a lifeguard, Through surfing]
+  why: The Tennessee healthcare executive came to the sea through triathlon.
+- id: bombardier-1
+  slug: bombardier-snowmobile-valcourt
+  q: Which small snow machine did Joseph-Armand Bombardier introduce in 1959?
+  a: The Ski-Doo
+  wrong: [The Sno-Cat, The Jet Ski, The Zamboni]
+  why: His work ran from a propeller sledge in 1922, through the B7, to the Ski-Doo.
+- id: bombardier-2
+  slug: bombardier-snowmobile-valcourt
+  q: In which Canadian province did Bombardier build his machines for winter travel?
+  a: Quebec
+  wrong: [Ontario, Alberta, Nova Scotia]
+  why: Snow cut off the farms and villages of rural Quebec each winter, and he worked in a garage in Valcourt.
+- id: sarvjeet-kaur-1
+  slug: sarvjeet-kaur-archery-masters-games
+  q: Who coached Sarvjeet Kaur in archery?
+  a: Her son
+  wrong: [Her husband, An Olympic champion, A YouTube channel]
+  why: Her son Jai Singh, a professional archer, coached her; she won gold and bronze in Abu Dhabi.
+- id: sarvjeet-kaur-2
+  slug: sarvjeet-kaur-archery-masters-games
+  q: Where did Sarvjeet Kaur win gold and bronze in compound archery?
+  a: The Open Masters Games in Abu Dhabi
+  wrong: [The Commonwealth Games in Glasgow, The Asian Games in Tokyo, The World Masters in Perth]
+  why: She had been shooting for about three years when she won in February 2026.
+- id: nellie-bly-1
+  slug: nellie-bly-around-the-world-72-days
+  q: Whose fictional record was Nellie Bly trying to beat on her trip around the world?
+  a: Phileas Fogg's
+  wrong: [Robinson Crusoe's, Captain Nemo's, Sherlock Holmes's]
+  why: She set out in November 1889 to beat the 80 days of Jules Verne's hero, and took 72.
+- id: nellie-bly-2
+  slug: nellie-bly-around-the-world-72-days
+  q: What did Nellie Bly not know when she set out?
+  a: A rival magazine had sent another woman the other way
+  wrong: [Her ship had been sold, Jules Verne had died, Her newspaper had closed]
+  why: Elizabeth Bisland left for Cosmopolitan the same afternoon, going the other way, and nobody told Bly.
+- id: brenda-willison-1
+  slug: brenda-willison-town-crier-loudest-shout
+  q: What did Brenda Willison's daughter write about to help her mother become a town crier?
+  a: How far her mother could shout "chips"
+  wrong: [Her singing in the church choir, Her work as a football referee, Her loud laugh]
+  why: She got the Newmarket job in 1987 after her daughter wrote that letter.
+- id: brenda-willison-2
+  slug: brenda-willison-town-crier-loudest-shout
+  q: How loud was Brenda Willison's record-setting "oyez"?
+  a: 105.9 decibels
+  wrong: [55 decibels, 75 decibels, 150 decibels]
+  why: One shout at 105.9 decibels earned her two Guinness World Records.
+- id: george-de-mestral-1
+  slug: george-de-mestral-velcro-burdock-burr
+  q: What gave George de Mestral the idea for hook-and-loop fastening?
+  a: Burdock burrs stuck to his trousers and his dog
+  wrong: [A bird's nest, A spider's web, A pine cone]
+  why: He looked at a burr under a microscope after a walk in the countryside.
+- id: george-de-mestral-2
+  slug: george-de-mestral-velcro-burdock-burr
+  q: Velcro flopped with fashion at first. Who were its first big fans?
+  a: NASA and the aerospace industry
+  wrong: [Racing drivers, Deep-sea divers, Army bootmakers]
+  why: Its first enthusiasts were in aerospace; NASA took an interest in the early 1960s.
+- id: mark-herbst-1
+  slug: mark-herbst-round-the-world-bike-ride
+  q: Mark Herbst cycled around the world starting and finishing in which city?
+  a: Bangkok
+  wrong: [Toronto, London, Sydney]
+  why: He left Bangkok in January 2025 and rode back into it 324 days later.
+- id: mark-herbst-2
+  slug: mark-herbst-round-the-world-bike-ride
+  q: In whose memory did Mark Herbst ride around the world?
+  a: His late wife, Jackie
+  wrong: [His father, A cycling teammate, His childhood dog]
+  why: He rode 30,000 km for Jackie and raised money for cancer research.
+- id: melanie-harris-1
+  slug: melanie-harris-mom-a-vibez-dj
+  q: What name does Melanie Harris use as a DJ?
+  a: Mom-A-Vibez
+  wrong: [DJ Nan, Walsall Wanda, Grandmaster Mel]
+  why: She moved behind the decks at 55 as Mom-A-Vibez.
+- id: melanie-harris-2
+  slug: melanie-harris-mom-a-vibez-dj
+  q: What did Melanie Harris achieve in her first year as a DJ?
+  a: Two mixes on UK radio and a paid festival booking
+  wrong: [A number one single, A residency in Ibiza, A world DJ title]
+  why: The Express & Star reported she had two radio mixes and her first paid festival slot within a year.
+- id: masahiro-hara-1
+  slug: masahiro-hara-qr-code
+  q: What did Masahiro Hara's team design the QR code to replace?
+  a: Strings of barcodes on car-parts boxes
+  wrong: [Paper train tickets, Coins in vending machines, Handwritten restaurant menus]
+  why: The Denso engineer set out in 1992 to replace the barcodes on Japanese car-parts boxes.
+- id: masahiro-hara-2
+  slug: masahiro-hara-qr-code
+  q: What let a QR code be read from any angle?
+  a: The three squares in its corners
+  wrong: [Its bright colors, A tiny magnet inside it, Its round shape]
+  why: The corner squares tell a reader which way up the code is.
+- id: debra-kennard-1
+  slug: debra-kennard-gold-shoe-books
+  q: What kind of shop did Debra Kennard open at 57?
+  a: A bookshop
+  wrong: [A shoe shop, A bakery, A record shop]
+  why: Gold Shoe Books opened in a 300-square-foot shop in University City, Missouri.
+- id: debra-kennard-2
+  slug: debra-kennard-gold-shoe-books
+  q: Where does the name Gold Shoe Books come from?
+  a: A children's book about a bunny
+  wrong: [Her grandmother's dancing shoes, A street sign, A famous fairy tale]
+  why: The name comes from a children's book about a bunny.
+- id: mpemba-1
+  slug: erasto-mpemba-hot-water-freezes-first
+  q: What did Erasto Mpemba notice as a school student in Tanzania in 1963?
+  a: A hot ice-cream mix froze before a cooler one
+  wrong: [Salt water boiled faster, Ice sank in warm milk, Sugar stopped water freezing]
+  why: His teacher waved it away, but a visiting physicist tested it and published with him in 1969.
+- id: mpemba-2
+  slug: erasto-mpemba-hot-water-freezes-first
+  q: Is it settled that hot water freezes faster than cold?
+  a: No, scientists still disagree
+  wrong: ['Yes, it was proved in 1969', 'Yes, it always happens in a home freezer', 'No, it was shown to be a hoax']
+  why: Sixty years on nobody agrees; a 2016 study blamed the thermometers.
+- id: dave-judy-fox-1
+  slug: dave-judy-fox-camino-routes
+  q: Which country do Dave and Judy Fox keep returning to for Camino walks?
+  a: Spain
+  wrong: [Italy, Ireland, Greece]
+  why: They walked the Camino Francés in 2022 and have gone back for the Primitivo, the Portugués and the Winter Way.
+- id: dave-judy-fox-2
+  slug: dave-judy-fox-camino-routes
+  q: Where do the Camino routes Dave and Judy Fox walk lead?
+  a: Santiago de Compostela
+  wrong: [Rome, Lourdes, Madrid]
+  why: Their first walk ran from the Pyrenees to Santiago de Compostela.
+- id: mary-anning-1
+  slug: mary-anning-lyme-regis-sea-dragons
+  q: In which town did Mary Anning find her fossils?
+  a: Lyme Regis
+  wrong: [Whitby, Brighton, Tenby]
+  why: She dug sea reptiles and a flying reptile out of the Dorset cliffs.
+- id: mary-anning-2
+  slug: mary-anning-lyme-regis-sea-dragons
+  q: Which learned society would not admit Mary Anning?
+  a: The Geological Society
+  wrong: [The Royal Horticultural Society, The Women's Institute, The National Trust]
+  why: The scientists who bought her finds seldom named her, and the Geological Society would not let her join.
+- id: hyrox-1
+  slug: kevin-marshall-danny-wood-hyrox-world-title
+  q: What does a Hyrox race involve?
+  a: Eight 1 km runs, each followed by a gym station
+  wrong: ['A swim, a bike ride and a run', Rowing across a lake, Climbing indoor walls against the clock]
+  why: Kevin Marshall and Danny Wood won the men's 60 to 64 pairs title at the 2026 world championships.
+- id: hyrox-2
+  slug: kevin-marshall-danny-wood-hyrox-world-title
+  q: Which county are Kevin Marshall and Danny Wood from?
+  a: Cornwall
+  wrong: [Yorkshire, Kent, Cumbria]
+  why: They are from Launceston and Truro, and trained at a center in Lifton.
+- id: judy-dobles-1
+  slug: judy-dobles-water-bear-new-species
+  q: What did Judy Dobles find new to science in moss at a New York nature center?
+  a: A species of water bear, or tardigrade
+  wrong: [A species of frog, A kind of fern, A type of beetle]
+  why: Her survey raised New York's count of known tardigrade species from 12 to 27.
+- id: judy-dobles-2
+  slug: judy-dobles-water-bear-new-species
+  q: Where did Judy Dobles work before she retired?
+  a: Kodak's finance department
+  wrong: [A university biology lab, A pharmacy, The New York state parks service]
+  why: The retiree volunteers at Cumming Nature Center in Naples, New York.
+- id: clyde-tombaugh-1
+  slug: clyde-tombaugh-pluto-blink-comparator
+  q: How did Clyde Tombaugh find Pluto?
+  a: By flipping between two photographs until a dot moved
+  wrong: [By hearing it on a radio telescope, By working it out with pencil and paper alone, Through a telescope on a moonless night by eye]
+  why: He used a blink comparator to switch between two plates until a faint moving dot gave itself away.
+- id: clyde-tombaugh-2
+  slug: clyde-tombaugh-pluto-blink-comparator
+  q: Who named Pluto?
+  a: An 11-year-old schoolgirl in Oxford
+  wrong: [The President of the United States, Clyde Tombaugh's mother, A Lowell Observatory vote by mail]
+  why: Venetia Burney, 11, suggested the name.
+- id: karen-kennedy-1
+  slug: karen-kennedy-quadruple-robben-island-swim
+  q: Karen Kennedy swam four crossings between Cape Town and which island?
+  a: Robben Island
+  wrong: [Seal Island, Madagascar, Tristan da Cunha]
+  why: She swam to Robben Island and back twice, in a row, in cold Atlantic water.
+- id: karen-kennedy-2
+  slug: karen-kennedy-quadruple-robben-island-swim
+  q: What did Karen Kennedy not wear for her quadruple Robben Island swim?
+  a: A wetsuit
+  wrong: [A swimming cap, Goggles, A swimsuit]
+  why: She swam just over 10 hours without a wetsuit, after more than twenty years out of the water.
+- id: henry-cole-1
+  slug: henry-cole-first-christmas-card
+  q: Why did Henry Cole have the first Christmas card printed in 1843?
+  a: He was behind with his letters
+  wrong: [To raise money for the poor, The Queen asked him to, To advertise his shop]
+  why: With too many letters to answer, he asked an artist friend to design a greeting he could print.
+- id: henry-cole-2
+  slug: henry-cole-first-christmas-card
+  q: Which museum did Henry Cole later found?
+  a: The Victoria and Albert Museum
+  wrong: [The British Museum, The National Gallery, The Science Museum]
+  why: The man behind the first commercial Christmas card went on to found the V&A.
+- id: indy-library-1
+  slug: indianapolis-library-ai-class-pam-parks-mike-biro
+  q: Where did Pam Parks and Mike Biro take a free class on AI?
+  a: The Indianapolis Public Library
+  wrong: [A Microsoft store, Their church hall, A community college in Ohio]
+  why: The library teaches the basics on its laptops and how to check what comes back.
+- id: indy-library-2
+  slug: indianapolis-library-ai-class-pam-parks-mike-biro
+  q: Which habit did the Indianapolis library's AI class stress?
+  a: Checking that the sources an AI gives you actually exist
+  wrong: [Never asking AI personal questions, Only using AI after dark, Typing in capital letters]
+  why: The teachers stressed checking every answer, and being wary of very short videos.
+- id: wilson-bentley-1
+  slug: wilson-bentley-snowflake-photographs
+  q: What did Wilson Bentley photograph more than 5,000 of?
+  a: Snowflakes
+  wrong: [Butterflies, Clouds, Raindrops]
+  why: On his family's Vermont farm in 1885 he took the first known photograph of a single snowflake.
+- id: wilson-bentley-2
+  slug: wilson-bentley-snowflake-photographs
+  q: How did Wilson Bentley photograph a single snow crystal?
+  a: He joined a microscope to a camera
+  wrong: [He froze them in glass, He used an X-ray machine, He photographed them from a balloon]
+  why: His pictures helped make "no two alike" one of the best-known ideas in science.
+- id: mariusz-stepien-1
+  slug: mariusz-stepien-bronze-age-hoards
+  q: What is special about Mariusz Stepien's second Bronze Age hoard?
+  a: It held clay molds that may have cast parts of his first hoard
+  wrong: [It was found under a supermarket, It contained the first Roman coin found in Scotland, It was found by his dog]
+  why: About seven miles from the Peebles Hoard, he found molds that may have made some of its fittings.
+- id: mariusz-stepien-2
+  slug: mariusz-stepien-bronze-age-hoards
+  q: How did Mariusz Stepien find his Bronze Age hoards?
+  a: Metal detecting
+  wrong: [Digging a pond, Ploughing a field, Diving in a loch]
+  why: The detectorist from Loanhead reported the finds at once to Treasure Trove.
+- id: kelly-clements-1
+  slug: kelly-clements-gingerbread-cash-register
+  q: What did Kelly Clements build out of gingerbread that took first place?
+  a: A near life-size cash register
+  wrong: [A model of the White House, A grandfather clock, A full-size piano]
+  why: It took nearly 200 hours and won first place in December 2025.
+- id: kelly-clements-2
+  slug: kelly-clements-gingerbread-cash-register
+  q: Since when has Kelly Clements entered gingerbread competitions?
+  a: '2010'
+  wrong: ['1985', '2000', '2024']
+  why: The Bluffton, South Carolina, baker has competed since 2010 alongside her office job.
+- id: julian-glasspole-1
+  slug: julian-glasspole-devizes-to-westminster
+  q: What kind of race is the Devizes to Westminster?
+  a: A canoe race of 125 miles
+  wrong: [A road cycle race, A walking race along the M4, A horse race]
+  why: Julian Glasspole paddled it non-stop through the night with Laurence Plant.
+- id: julian-glasspole-2
+  slug: julian-glasspole-devizes-to-westminster
+  q: On which attempt did Julian Glasspole finish the Devizes to Westminster?
+  a: His third
+  wrong: [His first, His fifth, His tenth]
+  why: He had twice pulled out near his home stretch of river before finishing at Easter 2024.
+- id: rontgen-1
+  slug: wilhelm-rontgen-x-rays-wurzburg
+  q: Whose hand appears in Wilhelm Röntgen's famous early X-ray picture?
+  a: His wife's
+  wrong: [His own, The King of Bavaria's, A student's]
+  why: Within seven weeks he had a paper and a picture of the bones in Anna Bertha Röntgen's hand.
+- id: rontgen-2
+  slug: wilhelm-rontgen-x-rays-wurzburg
+  q: What first made Wilhelm Röntgen notice X-rays in 1895?
+  a: A screen glowing where no light could reach it
+  wrong: [A photograph that came out black, His watch stopping, A burn on his finger]
+  why: In a darkened laboratory in Würzburg he saw a screen glowing and set out to find why.
+- id: anna-hudick-1
+  slug: anna-hudick-engineer-silver-jewelry
+  q: What does Anna Hudick make in her business, Inside My Locket?
+  a: Silver jewelry
+  wrong: [Leather bags, Pottery, Wooden toys]
+  why: The former lighting engineer retired in 2024 to make silver jewelry full time.
+- id: anna-hudick-2
+  slug: anna-hudick-engineer-silver-jewelry
+  q: What did Anna Hudick study at college?
+  a: Mechanical engineering
+  wrong: [Fine art, Fashion design, Chemistry]
+  why: She studied mechanical engineering and worked as a lighting designer before turning a hobby into a business.
+- id: arthur-wynne-1
+  slug: arthur-wynne-word-cross-first-crossword
+  q: What shape was Arthur Wynne's first Word-Cross puzzle in 1913?
+  a: A diamond
+  wrong: [A square, A circle, A star]
+  why: The New York World printed a diamond of numbered squares with clues beside it.
+- id: arthur-wynne-2
+  slug: arthur-wynne-word-cross-first-crossword
+  q: Where was Arthur Wynne, the maker of the first crossword, born?
+  a: Liverpool
+  wrong: [New York, Dublin, Glasgow]
+  why: The Liverpool-born journalist called his 1913 puzzle a Word-Cross.
+- id: vasanthi-1
+  slug: vasanthi-cheruveettil-everest-base-camp
+  q: How did Vasanthi Cheruveettil learn the basics of trekking for Everest Base Camp?
+  a: From YouTube videos
+  wrong: [At an army training camp, From a mountain guide in Kerala, On a course in Switzerland]
+  why: She had no mountain training, learned from YouTube and walked three hours every morning for four months.
+- id: vasanthi-2
+  slug: vasanthi-cheruveettil-everest-base-camp
+  q: What is Vasanthi Cheruveettil's trade?
+  a: Tailor
+  wrong: [Teacher, Nurse, Tea picker]
+  why: The tailor from Kannur in Kerala reached Everest Base Camp in February 2025.
+- id: amundsen-1
+  slug: roald-amundsen-south-pole-fram
+  q: How much earlier than Scott's party did Roald Amundsen reach the South Pole?
+  a: About five weeks
+  wrong: [Two days, A year, Five months]
+  why: Amundsen's five men reached the Pole on 14 December 1911, five weeks before Scott's British party.
+- id: amundsen-2
+  slug: roald-amundsen-south-pole-fram
+  q: Whose methods of polar travel did Roald Amundsen learn?
+  a: The Netsilik Inuit's
+  wrong: [The Royal Navy's, The Sami reindeer herders', Captain Cook's]
+  why: He learned from the Netsilik Inuit, kept his goal secret until at sea, and brought all five men home.
+- id: charles-graves-1
+  slug: charles-graves-deaf-santa-sign-language
+  q: How do children talk to Charles Graves when he is Santa?
+  a: In American Sign Language
+  wrong: [By writing letters, Through an interpreter, By texting]
+  why: Graves, a Deaf educator at the Texas School for the Deaf, answers children in ASL.
+- id: charles-graves-2
+  slug: charles-graves-deaf-santa-sign-language
+  q: Who plays Mrs. Claus beside Charles Graves's Santa?
+  a: His wife, Kari
+  wrong: [His sister, A former pupil, His mother]
+  why: He grew a white beard in 2019 and became Santa, with Kari as Mrs. Claus.
+- id: bill-horne-1
+  slug: bill-horne-first-birkie-cross-country-ski-race
+  q: Where did Bill Horne's first ski race, at the American Birkebeiner, finish?
+  a: On Main Street in Hayward, Wisconsin
+  wrong: [On a frozen lake in Minnesota, At the top of a mountain in Colorado, 'In Central Park, New York']
+  why: He trained before dawn through the winter and finished the 15K Prince Haakon race.
+- id: bill-horne-2
+  slug: bill-horne-first-birkie-cross-country-ski-race
+  q: Who invited Bill Horne to the American Birkebeiner?
+  a: A friend of nearly 50 years
+  wrong: [His doctor, His grandson, His boss at work]
+  why: He had never raced on skis before, and afterward said yes to the full 50K.
+- id: maria-reiche-1
+  slug: maria-reiche-nazca-lines
+  q: In which country are the Nazca Lines that Maria Reiche protected?
+  a: Peru
+  wrong: [Mexico, Chile, Bolivia]
+  why: She spent from the 1940s until 1998 measuring, cleaning and guarding the lines in the southern Peruvian desert.
+- id: maria-reiche-2
+  slug: maria-reiche-nazca-lines
+  q: Which part of Maria Reiche's work has held up best?
+  a: Her protection of the lines
+  wrong: [Her theory that they were a calendar, Her claim that aliens made them, Her map of buried gold]
+  why: Her astronomical theory has not held up; her protection of the lines has.
+- id: clair-harris-1
+  slug: clair-harris-13-lakes-swim
+  q: What did Clair Harris become the first woman to finish?
+  a: The 13, swimming all 13 public lakes of the Lake District
+  wrong: [A swim of the English Channel both ways, The Thames from source to sea, A swim round the Isle of Wight]
+  why: She started in Windermere on her 60th birthday and finished 84 hours later, without a wetsuit.
+- id: clair-harris-2
+  slug: clair-harris-13-lakes-swim
+  q: How did Clair Harris travel between the Lake District lakes?
+  a: By bike
+  wrong: [By boat, By car, By running]
+  why: She swam about 44 miles and cycled about 115 between the lakes.
+- id: james-dewar-1
+  slug: james-dewar-vacuum-flask
+  q: What was James Dewar trying to keep cold when he invented the vacuum flask?
+  a: Liquid gases
+  wrong: [Ice cream, Medicines, Beer for the Royal Institution]
+  why: In 1892 he needed to stop liquefied gases boiling away.
+- id: james-dewar-2
+  slug: james-dewar-vacuum-flask
+  q: Which brand made James Dewar's flask into an everyday product?
+  a: Thermos
+  wrong: [Tupperware, Pyrex, Kilner]
+  why: A Berlin glassmaker turned it into the Thermos. Dewar never patented it.
+- id: diane-howe-1
+  slug: diane-howe-mastermind-tie-break
+  q: What was Diane Howe's specialist subject when she won Mastermind?
+  a: Apollo 13 commander Jim Lovell
+  wrong: [The Roman Empire, The Beatles, Lancaster Castle]
+  why: She won the 2026 final by one point in a tie-break.
+- id: diane-howe-2
+  slug: diane-howe-mastermind-tie-break
+  q: How did Diane Howe win the 2026 Mastermind final?
+  a: In a tie-break, by one point
+  wrong: [With a perfect score, By ten points, After the other finalists withdrew]
+  why: The former personal assistant from Lancaster won six years after her first time on the show.
+- id: wright-flyer-1
+  slug: wright-flyer-kitty-hawk-london
+  q: Where did the Wright brothers' 1903 Flyer hang for 20 years?
+  a: London's Science Museum
+  wrong: [The Louvre in Paris, The White House, A barn in Ohio]
+  why: A quarrel over a Smithsonian label sent it to London from 1928 to 1948.
+- id: wright-flyer-2
+  slug: wright-flyer-kitty-hawk-london
+  q: How long did the 1903 Wright Flyer spend in the air, in all its flights?
+  a: Less than two minutes
+  wrong: [About an hour, A whole day, Ten minutes exactly]
+  why: The first powered airplane flew for less than two minutes in total.
+- id: jeff-narvil-1
+  slug: jeff-narvil-welsh-exam-cardiff
+  q: Which language did Jeff Narvil teach himself in Mississippi?
+  a: Welsh
+  wrong: [Irish, Icelandic, Basque]
+  why: He learned for about 14 months, often before work, then went to Cardiff to sit the beginners' exam.
+- id: jeff-narvil-2
+  slug: jeff-narvil-welsh-exam-cardiff
+  q: What is Jeff Narvil's job?
+  a: Administrative law judge
+  wrong: [Language teacher, Airline pilot, Church minister]
+  why: He is a judge in Jackson, Mississippi, who traveled about 4,000 miles to sit the exam.
+- id: susan-edwards-1
+  slug: susan-edwards-skating-gold-world-masters
+  q: Which sport did Susan Edwards return to at 50, winning gold at the Winter World Masters Games?
+  a: Figure skating
+  wrong: [Curling, Speed skating, Skiing]
+  why: She won gold and silver in the Italian Alps in February 2024, training two or three hours a week.
+- id: susan-edwards-2
+  slug: susan-edwards-skating-gold-world-masters
+  q: Where does Susan Edwards work?
+  a: As a receptionist at a DIY shop
+  wrong: [At an ice rink café, At a hospital, At a bank]
+  why: The receptionist from Nottinghamshire went back to competitive skating at 50.
+- id: mary-anderson-1
+  slug: mary-anderson-windshield-wiper
+  q: What did Mary Anderson patent in 1903?
+  a: A windshield wiper
+  wrong: [A car horn, A traffic light, A seat belt]
+  why: She saw a New York streetcar driver struggle to see through snow and patented a wiper blade worked from inside.
+- id: mary-anderson-2
+  slug: mary-anderson-windshield-wiper
+  q: What happened when Mary Anderson offered her wiper to a company?
+  a: It said no
+  wrong: [It paid her a fortune, It stole the idea in court, It made her a director]
+  why: No company would buy it.
+- id: dave-laird-1
+  slug: dave-laird-every-street-toronto
+  q: How did Dave Laird cover every street in Toronto?
+  a: By bike
+  wrong: [On foot, By streetcar, On roller skates]
+  why: He cycled every street, lane and trail over five and a half years, often before work.
+- id: dave-laird-2
+  slug: dave-laird-every-street-toronto
+  q: How far did Dave Laird ride to cover all of Toronto's streets?
+  a: About 4,215 miles
+  wrong: [About 400 miles, 'About 1,000 miles', 'About 40,000 miles']
+  why: He rode 4,215 miles (6,784 km), tracked with a free website called Wandrer.
+- id: eratosthenes-1
+  slug: eratosthenes-measures-the-earth
+  q: What did Eratosthenes use to estimate the size of the Earth around 240 BC?
+  a: The noon sun in two Egyptian towns
+  wrong: [The height of the pyramids, The time a ship took to vanish, The shape of the Moon in an eclipse]
+  why: The chief librarian of Alexandria compared the noon sun at Syene and Alexandria.
+- id: eratosthenes-2
+  slug: eratosthenes-measures-the-earth
+  q: Why can't we say exactly how accurate Eratosthenes was?
+  a: Nobody can pin down the length of the stadion he used
+  wrong: [His notes were written in code, He measured in the wrong month, The Earth has grown since then]
+  why: His figure was about 250,000 stadia, and the length of that unit is uncertain.
+- id: anna-troup-1
+  slug: anna-troup-winter-spine-race
+  q: The Spine Race follows which long trail?
+  a: The Pennine Way
+  wrong: [The South Downs Way, The Appalachian Trail, The West Highland Way]
+  why: Anna Troup won the women's winter race over 268 miles of snow, ice and slush.
+- id: anna-troup-2
+  slug: anna-troup-winter-spine-race
+  q: How long did Anna Troup take to win the women's Winter Spine Race?
+  a: 106 hours
+  wrong: [26 hours, 60 hours, 206 hours]
+  why: She became one of only three people to win both the summer and winter races.
+- id: erno-rubik-1
+  slug: erno-rubik-magic-cube-budapest
+  q: What was Ernő Rubik's job when he built the first Magic Cube in 1974?
+  a: Design teacher
+  wrong: [Toy shop owner, Mathematics professor, Engineer at a car factory]
+  why: He was teaching design in Budapest when he built a cube whose pieces turned without falling apart.
+- id: erno-rubik-2
+  slug: erno-rubik-magic-cube-budapest
+  q: Which company renamed the Magic Cube "Rubik's Cube" in 1980?
+  a: Ideal Toy
+  wrong: [Hasbro, Lego, Mattel]
+  why: Rubik patented it in Hungary, and Ideal Toy gave it his name for the West.
+- id: stephanie-singleton-1
+  slug: stephanie-singleton-ai-picture-book-akron
+  q: What did Stephanie Singleton make with old albums and ChatGPT?
+  a: An illustrated book of her mother's life
+  wrong: [A cookbook of family recipes, A family tree website, A song for her mother's birthday]
+  why: She spent two weeks on it, and her mother keeps the book in her walker.
+- id: stephanie-singleton-2
+  slug: stephanie-singleton-ai-picture-book-akron
+  q: In which city does Stephanie Singleton live?
+  a: Akron, Ohio
+  wrong: ['Austin, Texas', 'Albany, New York', 'Atlanta, Georgia']
+  why: The wedding officiant from Akron made the book of her mother's life from 1948 to now.
