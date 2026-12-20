@@ -10,6 +10,7 @@ subject_age: 55  # her age in Marathon Handbook's and Run247's reports of her Su
 photo_file: "File:The Pennine Way at Millstone Edge - geograph.org.uk - 2791242.jpg"
 photo_caption: "The Pennine Way at Millstone Edge under snow in January 2012."
 photo_alt: "A wooden gate in a wire fence on snow-covered moorland, with a half-frozen puddle in the foreground and a pale pink and gray sky above."
+photo_checked: 2026-12-20
 photo_social: false  # photo chosen 19 Dec 2026; the 18 Dec pack is inside the Buffer window and is not rewritten (§6d)
 art: mountains
 hook: "Anna Troup crossed 268 miles of frozen Pennine Way in 106 hours to win the women's winter Spine Race."

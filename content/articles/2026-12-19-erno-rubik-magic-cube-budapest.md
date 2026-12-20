@@ -7,6 +7,10 @@ tags: [rubiks-cube, erno-rubik, puzzles, inventions, hungary, budapest, design, 
 segments: [learner]
 level: any
 art: grid
+photo_file: "File:2021-01-14 18 19 36 A solved Rubik's Cube in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg"
+photo_caption: "A solved Rubik's Cube, photographed in Oak Hill, Virginia, in January 2021."
+photo_alt: "A solved Rubik's Cube on a white background, showing its white, red and blue faces, with a small Rubik's logo on the center white square."
+photo_social: false  # photo chosen 20 Dec 2026; the 19 Dec pack is inside the Buffer window and is not rewritten (§6d); the cube also carries the maker's logo
 hook: "In 1974 Ernő Rubik built a twisting cube in Budapest, scrambled it and did not know if it could be put back."
 social_card: "In 1974 a teacher in Budapest scrambled his own invention and had no idea if it could be fixed."
 social_text: |-
