@@ -1402,7 +1402,7 @@ t('reminders: a plan\'s first step on its own day, once; training sessions never
   assert.ok(!P.reminders([it], S8, byId, { today: plus(day, 1), steps: true }).first.length, 'the day after: nothing');
   assert.ok(!P.reminders([Object.assign({}, it, { ticks: { [steps[0].id]: { done: true, at: day + 'T09:00:00Z' } } })], S8, byId, { today: day, steps: true }).first.length, 'ticked: nothing');
   const off = P.reminders([it], S8, byId, { today: day });
-  assert.deepStrictEqual(off, { deadlines: [], first: [], week: [] });
+  assert.deepStrictEqual(off, { deadlines: [], first: [], week: [], after: [] });
   // a race with the engine's training: a session is never the "first step"
   const m = byId['run-a-marathon'], mi = itemFor(m, { date: '2027-10-03', plan_made: '2027-01-04', level: 'active' });
   for (let i = 0; i < 280; i += 1) P.reminders([mi], S8, byId, { today: plus('2027-01-04', i), steps: true }).first.forEach(f => assert.ok(!f.step.week, 'never a training session'));
@@ -1457,5 +1457,78 @@ t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the grou
   assert.ok(m.status === 'ok' && m.steps.length && !m.past && m.label);
   // every activity: a shared plan a few months off builds, and its words are the plan's own
   acts.slice(0, 400).forEach(x => { const r = P.shared(x, { cid: x.id, date: '2027-09-14', month: '', until: '', plan_made: TODAY, level: '', race: '' }, {}, data, { today: TODAY }); assert.ok(['ok', 'too_soon'].includes(r.status), x.id + ' ' + r.status); });
+});
+t('Your year on one page (§6x row 15): review() counts only what was marked done that year, by topic, newest first', () => {
+  const a = acts.find(x => x.category === 'move'), b = acts.find(x => x.category === 'explore'), c2 = acts.filter(x => x.category === 'move')[1];
+  const items = [
+    { id: a.id, cid: a.id, status: 'done', done_on: '2026-03-04' },
+    { id: b.id, cid: b.id, status: 'done', done_on: '2026-07-01' },
+    { id: c2.id, cid: c2.id, status: 'done', date: '2026-07-20', done_on: '' },
+    { id: 'x-own', cid: null, title: 'Paint the shed', status: 'done', done_on: '2026-07-09' },
+    { id: 'gone-activity', cid: 'gone-activity', status: 'done', done_on: '2026-05-01' },
+    { id: 'planned-only', cid: a.id + '-p', status: 'planned', date: '2026-02-01' },
+    { id: 'last-year', cid: b.id, status: 'done', done_on: '2025-12-31' },
+  ];
+  const r = P.review(items, byId, { year: 2026 });
+  assert.strictEqual(r.n, 4, 'done this year only; an activity no longer listed is left out');
+  assert.deepStrictEqual(r.list.map(x => x.title), [c2.title, 'Paint the shed', b.title, a.title]);
+  assert.ok(r.list[0].planned && !r.list[1].planned, 'an older done item counts by its planned day and says so');
+  assert.deepStrictEqual(r.cats, [{ id: 'move', n: 2 }, { id: 'explore', n: 1 }]);
+  assert.strictEqual(r.months, 2, 'March and July');
+  assert.strictEqual(P.review([], byId, { year: 2026 }).n, 0);
+});
+t('Life happened (§6x row 16): catchUp() spreads missed get-ready steps from today inside the run-up, never bookings or training', () => {
+  const L = require('../static/list-store.js');
+  // a plan made in the past whose early steps were never ticked
+  const cands = acts.filter(x => !x.event && (x.start || []).length >= 2).slice(0, 300);
+  let tried = 0;
+  cands.forEach(a => {
+    const made = '2026-09-01', day = '2027-02-20', today = '2026-11-20';
+    const item = { status: 'planned', date: day, plan_made: made, ticks: {}, moves: {} };
+    const c = P.combine([{ id: a.id, title: a.title, activity: a, item }], data, { today });
+    const r = P.catchUp(c, a.id, { today });
+    const plan = c.plans[0].plan; if (!plan || plan.status !== 'ok') return;
+    tried++;
+    const orig = Object.fromEntries(plan.steps.map(s => [s.id, s]));
+    r.moves.forEach((m, i) => {
+      assert.ok(m.to >= today && m.to < day, a.id + ': moved inside the run-up');
+      assert.ok(orig[m.id].flexible && orig[m.id].strand !== 'day', a.id + ': only flexible steps move');
+      assert.ok(P.window && orig[m.id].date < today, a.id + ': only steps gone by');
+      if (i) assert.ok(m.to > r.moves[i - 1].to, a.id + ': spread out, in order');
+    });
+    r.fixed.forEach(f => assert.ok(!orig[f.id].flexible || orig[f.id].date >= day, a.id + ': fixed means it cannot move'));
+    // saved as moves, they hold: the steps are now on their new days and nothing is gone by
+    const moved = Object.fromEntries(r.moves.map(m => [m.id, { date: m.to, at: 'x' }]));
+    const c2 = P.combine([{ id: a.id, title: a.title, activity: a, item: Object.assign({}, item, { moves: moved }) }], data, { today });
+    r.moves.forEach(m => assert.strictEqual(c2.steps.find(s => s.id === m.id && s.pid === a.id).date, m.to, a.id + ' ' + m.id));
+    assert.strictEqual(P.catchUp(c2, a.id, { today }).moves.length, 0, a.id + ': nothing left to catch up after');
+  });
+  assert.ok(tried > 100);
+  // a training plan: sessions gone by are counted, never moved
+  const ev = byId['walk-yorkshire-three-peaks'];
+  const ce = P.combine([{ id: ev.id, title: 'Y', activity: ev, item: { status: 'planned', date: '2027-06-19', plan_made: '2027-01-02', level: 'starter', ticks: {}, moves: {} } }], data, { today: '2027-05-01' });
+  const re = P.catchUp(ce, ev.id, { today: '2027-05-01' });
+  assert.ok(re.sessions > 0 && !re.moves.some(m => /^w/.test(m.id) && ce.steps.find(s => s.id === m.id && s.week)));
+  // no room: the day is tomorrow
+  const a = cands[0], ct = P.combine([{ id: a.id, title: a.title, activity: a, item: { status: 'planned', date: '2026-11-21', plan_made: '2026-09-01', ticks: {}, moves: {} } }], data, { today: '2026-11-20' });
+  const rt = P.catchUp(ct, a.id, { today: '2026-11-20' });
+  assert.ok(rt.moves.every(m => m.to === '2026-11-20'));
+  // done plans and plans whose day has gone: nothing
+  assert.strictEqual(P.catchUp(ct, a.id, { today: '2026-11-22' }).moves.length, 0);
+  assert.strictEqual(P.catchUp({ plans: [], steps: [] }, 'x', { today: '2026-11-20' }).moves.length, 0);
+});
+t('§6x row 17: reminders() asks "Did it happen?" only the morning after a plan\'s last day, and not once it is done', () => {
+  const a = byId['take-up-beekeeping'];
+  const it = { id: a.id, cid: a.id, status: 'planned', date: '2027-03-13', plan_made: TODAY };
+  const S8 = data;
+  assert.deepStrictEqual(P.reminders([it], S8, byId, { today: '2027-03-14', after: true }).after.map(x => x.pid), [a.id]);
+  assert.strictEqual(P.reminders([it], S8, byId, { today: '2027-03-13', after: true }).after.length, 0, 'not on the day');
+  assert.strictEqual(P.reminders([it], S8, byId, { today: '2027-03-15', after: true }).after.length, 0, 'once only');
+  assert.strictEqual(P.reminders([it], S8, byId, { today: '2027-03-14', steps: true }).after.length, 0, 'only when asked for');
+  assert.strictEqual(P.reminders([Object.assign({}, it, { status: 'done' })], S8, byId, { today: '2027-03-14', after: true }).after.length, 0);
+  const st = Object.assign({}, it, { date: '2027-03-13', until: '2027-03-16' });
+  assert.strictEqual(P.reminders([st], S8, byId, { today: '2027-03-17', after: true }).after.length, 1, 'a stay: after its last day');
+  const mo = Object.assign({}, it, { date: '', month: '2027-03' });
+  assert.strictEqual(P.reminders([mo], S8, byId, { today: '2027-04-01', after: true }).after.length, 1, 'a month: on the 1st of the next');
 });
 console.log(n + ' tests passed');

@@ -1055,6 +1055,44 @@
     return rows.sort((x, y) => band(x) - band(y) || (at(x) < at(y) ? -1 : at(x) > at(y) ? 1 : x.pid < y.pid ? -1 : 1));
   }
 
+  /* catchUp(c, pid, { today }) → { moves, fixed, sessions, left, room }   PURE. "Life happened" (RUNBOOK §6x row 16,
+     21 Dec 2026). c is combine()'s answer. For one plan not marked done whose day has not gone: the get-ready steps whose
+     day has gone by and that are not ticked off. Those that may move (flexible: never a booking or organiser's date,
+     safety or the day itself) are spread from today, a day or two apart, inside the plan's own run-up (allowed(): never on
+     or after the day); `moves` [{ id, from, to }] are saved by the page through DDRList.shift, so nothing new is stored.
+     `fixed`: gone-by steps that cannot move (an organiser's date, a booking): named, so the reader can check them.
+     `sessions`: training sessions gone by (never moved: the engine's plan goes on from today). `left`: flexible steps that
+     did not fit before the day (room is false then: the page offers a later day instead). Never a step already moved by
+     the reader. Nothing about lateness is said: the page says what is now when. */
+  function catchUp(c, pid, opts) {
+    const today = iso(todayUTC(opts && opts.today));
+    const p = ((c && c.plans) || []).find(x => x.id === pid), out = { moves: [], fixed: [], sessions: 0, left: [], room: true };
+    if (!p || p.status === 'done' || !p.plan || p.plan.status !== 'ok') return out;
+    const day = p.plan.date;
+    if (day <= today) return out;
+    const own = c.steps.filter(s => s.pid === pid && s.strand !== 'day' && !s.bare && !s.done && s.date < today);
+    out.sessions = own.filter(s => s.week).length;
+    const orig = Object.fromEntries(p.plan.steps.map(s => [s.id, s]));
+    const can = own.filter(s => !s.week && s.flexible && orig[s.id] && orig[s.id].date < day && !(s.moved && s.moved.by === 'you'));
+    // fixed: only what cannot move by its nature (review: a step the reader moved themselves is neither fixed nor moved)
+    out.fixed = own.filter(s => !s.week && !can.includes(s) && !(s.flexible && s.moved && s.moved.by === 'you')).map(s => ({ id: s.id, text: s.text, date: s.date }));
+    if (!can.length) return out;
+    const avail = diffDays(parse(today), parse(day));   // days from today up to (not including) the day
+    const gap = Math.max(1, Math.min(2, Math.floor(avail / can.length)));
+    // review: catching up on several plans must not pile everything onto today; a day with `busy` steps already is skipped
+    const BUSY = (opts && opts.busy) || 3, load = {};
+    c.steps.forEach(s => { if (!s.done && s.date >= today) load[s.date] = (load[s.date] || 0) + 1; });
+    let next = today;
+    can.forEach(s => {
+      let to = next;
+      while (to < day && (load[to] || 0) >= BUSY) to = iso(addDays(parse(to), 1));
+      if (to < day && allowed(p.plan, orig[s.id], to)) { out.moves.push({ id: s.id, from: s.date, to, text: s.text }); load[to] = (load[to] || 0) + 1; next = iso(addDays(parse(to), gap)); }
+      else out.left.push({ id: s.id, text: s.text, date: s.date });
+    });
+    out.room = !out.left.length;
+    return out;
+  }
+
   /* doneList(items, { year }) → [{ id, on, item }]   PURE. "Done this year" on My year (RUNBOOK §6x row 3).
      items: the list's live items (DDRList.live). An item counts when its status is 'done' and the day it was marked done
      (`done_on`, kept by list-store.js from 17 Dec 2026) is in `year`. A done item from before that has no `done_on`; it
@@ -1070,6 +1108,24 @@
       if (d && d.slice(0, 4) === y) out.push({ id: it.id, on: it.month && !it.date ? it.month : d, item: it, planned: true });
     });
     return out.sort((a, b) => (a.on < b.on ? 1 : a.on > b.on ? -1 : a.id < b.id ? -1 : 1));
+  }
+
+  /* review(items, byId, { year }) → { year, n, list, cats, months }   PURE. "Your year on one page" (RUNBOOK §6x row 15,
+     21 Dec 2026): only what the reader marked done in that year (doneList()'s rule: the day they marked it, or for older
+     done items the day they planned), newest first. cats: the activities' topics with how many of each, most first (ties
+     by topic id); months: how many different months had something done. The reader's own things count, without a topic.
+     Nothing is estimated and nothing is compared with anyone else. */
+  function review(items, byId, opts) {
+    const y = (opts && opts.year) || '', list = [], cats = {}, months = new Set();
+    doneList(items, { year: y }).forEach(x => {
+      const it = x.item, a = it.cid ? (byId || {})[it.cid] : null;
+      const title = it.cid ? (a ? a.title : null) : it.title;
+      if (!title) return;
+      list.push({ id: it.id, cid: it.cid || '', title, on: x.on, planned: !!x.planned });
+      if (a && a.category) cats[a.category] = (cats[a.category] || 0) + 1;
+      months.add(x.on.slice(0, 7));
+    });
+    return { year: String(y), n: list.length, list, cats: Object.keys(cats).map(id => ({ id, n: cats[id] })).sort((p, q) => q.n - p.n || (p.id < q.id ? -1 : 1)), months: months.size };
   }
 
   /* ---------------- Add to my calendar (RUNBOOK §6s, day 5) ----------------
@@ -1160,8 +1216,8 @@
   function reminders(items, settings, byId, opts) {
     opts = opts || {};
     const today = iso(todayUTC(opts.today)), fresh = opts.fresh == null ? 60 : opts.fresh;
-    const out = { deadlines: [], first: [], week: [] };
-    if (!opts.steps && !opts.weekly) return out;
+    const out = { deadlines: [], first: [], week: [], after: [] };
+    if (!opts.steps && !opts.weekly && !opts.after) return out;
     const entries = (items || []).filter(it => it && (it.date || it.month)).map(it => {
       const a = it.cid ? (byId[it.cid] || null) : null;
       return { id: it.id, title: it.cid ? (a ? a.title : null) : it.title, item: it, activity: a };
@@ -1181,6 +1237,16 @@
         const own = c.steps.filter(s => s.pid === p.id && s.strand !== 'day' && !s.bare && !s.week);
         const first = own[0];   // steps come sorted by date
         if (first && first.date === today && !first.done) out.first.push({ pid: p.id, title: p.title, step: first });
+      });
+    }
+    // §6x row 17 (21 Dec 2026): the morning after a plan's last day (a stay's last day; a month plan's last day of the
+    // month), if it is not marked done, "Did it happen?", with the activity's page for how to carry on. Once only: on
+    // that one morning.
+    if (opts.after) {
+      const yday = iso(addDays(parse(today), -1));
+      live.filter(p => p.plan && p.plan.status === 'ok').forEach(p => {   // review: saved plans only, never a bare date or the reader's own thing
+        const last = p.month && !p.date ? iso(new Date(Date.UTC(+p.month.slice(0, 4), +p.month.slice(5, 7), 0))) : p.until || p.date;
+        if (last === yday) out.after.push({ pid: p.id, title: p.title, label: p.label, cid: p.cid || '' });
       });
     }
     if (opts.weekly && (opts.anyDay || parse(today).getUTCDay() === 1)) {
@@ -1221,5 +1287,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

@@ -401,6 +401,10 @@
         + (s.why ? '<p class="pl-why"><span>' + (s.week ? 'Why:' : 'Why then:') + '</span> ' + esc(s.why) + '</p>' : '')
         + (r.more ? '<p class="meta">' + esc(fill(N.week_more, { n: r.more })) + '</p>' : '')
         + '<div class="my-acts"><label class="my-tick"><input type="checkbox" data-my-tick data-my-wtick> Done<span class="sr-only">: ' + esc(s.text) + '</span></label></div>';
+      // Life happened (§6x row 16): steps gone by and not ticked can be spread over the days ahead in one go
+      const cu = r.kind === 'waiting' ? P.catchUp(all, r.pid, { today, busy: S.busy }) : null;
+      if (cu && cu.moves.length) h += '<p class="meta my-catch-help">' + esc(fill(N.catch_help, { day: p.label })) + '</p><p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" data-my-catch="' + esc(r.pid) + '">'
+        + esc(cu.moves.length === 1 ? N.catch_btn_one : fill(N.catch_btn, { n: cu.moves.length })) + '<span class="sr-only">: ' + esc(p.title) + '</span></button></p>';
     } else if (r.kind === 'ask' || (r.kind === 'day' && (p.date || p.month + '-01') <= today)) {
       h += '<p class="pl-acts"><button type="button" class="btn btn-small" data-my-mark="' + esc(r.pid) + '">' + esc(N.week_mark) + '<span class="sr-only">: ' + esc(p.title) + '</span></button>'
         + (r.kind === 'ask' ? '<a class="my-idea-other" href="' + link(p) + '">' + esc(N.week_newdate) + '<span class="sr-only">: ' + esc(p.title) + '</span></a>' : '') + '</p>';
@@ -440,6 +444,9 @@
     const lw = $('[data-my-done-lastwrap]'); lw.hidden = !last.length;
     $('[data-my-done-lastsum]').textContent = fill(S.notes.done_last, { year: y - 1, n: last.length });
     $('[data-my-done-last]').innerHTML = last.join('');
+    const rb = $('[data-my-review]');
+    if (rb) { rb.hidden = !now.length || !window.DDRYearReview; rb.textContent = fill(S.notes.review_open, { year: y }); }
+    const rv = $('[data-my-rev]'); if (rv && !rv.hidden && window.DDRYearReview) DDRYearReview.close(rv);   // review: never an old picture
   }
   /* ---------- the kit list (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless") ----------
      Every item the plans still to come say to get (DDRPlan.kitList), once each, with the plans that need it and when by.
@@ -509,6 +516,25 @@
       const xid = sv.dataset.mySave; L.add(xid); draw();
       const t = $$('[data-my-list-items] .my-idea-t a').find(x => x.getAttribute('href') === '/list/' + encodeURIComponent(xid) + '/'); if (t) t.focus();
       say('Saved for later: ' + (byId[xid] ? byId[xid].title : '') + '.'); return;
+    }
+    const ck = e.target.closest('[data-my-catch]');
+    if (ck) {   // Life happened (§6x row 16): the gone-by steps onto the days ahead, saved as the reader's own moves
+      const pid = ck.dataset.myCatch, cu = P.catchUp(all, pid, { today, busy: S.busy }), p = planOf(pid); if (!cu.moves.length || !p) return;
+      cu.moves.forEach(m => L.shift(pid, m.id, m.to)); draw();
+      const N = S.notes, msg = [fill(cu.moves.length === 1 ? N.catch_done_one : N.catch_done, { n: cu.moves.length, first: dayText(cu.moves[0].to) })];
+      if (cu.fixed.length) msg.push(fill(N.catch_fixed, { list: cu.fixed.map(f => f.text.replace(/[.\s]+$/, '') + ' (' + dayText(f.date) + ')').join('; ') }));
+      if (cu.left.length) msg.push(fill(N.catch_left, { day: p.label }));
+      if (cu.sessions) msg.push(N.catch_sessions);
+      const r = $$('[data-my-week-items] > li').find(x => x.dataset.wpid === pid);
+      const f = r && (r.querySelector('[data-my-wtick]') || r.querySelector('a')); if (f) f.focus(); else { const hh = $('[data-my-week-h]'); if (hh) hh.focus(); }
+      say(p.title + ': ' + msg.join(' ')); return;
+    }
+    const rv = e.target.closest('[data-my-review]');
+    if (rv && window.DDRYearReview) {   // Your year on one page (§6x row 15)
+      const y = +today.slice(0, 4), labels = {};
+      $$('input[name="yb-int"]', document).forEach(i => { labels[i.value] = i.dataset.label; });
+      DDRYearReview.open(P.review(L.live(L.load()), byId, { year: y }), { words: S.notes, labels, box: $('[data-my-rev]'), fill, month: s => MON[+s.slice(5, 7) - 1] });
+      return;
     }
     const mk = e.target.closest('[data-my-mark]');
     if (mk) {   // This week: "Yes, mark it done" (§6x row 3)

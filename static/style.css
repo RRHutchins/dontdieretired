@@ -1776,3 +1776,8 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .grp-step-by{flex-basis:100%;padding-left:2.2em;margin:0}.grp-step-by:empty{display:none}
 .grp-plan-acts{display:flex;flex-wrap:wrap;align-items:center;gap:.4em .6em;margin:.4em 0 .2em}
 .grp-plans select.grp-in{min-width:0}
+/* §6x rows 15-16: Your year on one page; catching up */
+.my-rev{margin:.6em 0 1em}.my-rev-img{display:block;width:100%;max-width:540px;height:auto;border:1px solid var(--line,#e6e1d8);border-radius:12px;margin:.4em 0 .8em}
+.my-rev .pl-acts{display:flex;flex-wrap:wrap;gap:.5em}.my-rev .btn{min-height:44px}
+.my-catch-help{margin:.4em 0 .2em}
+[data-my-review],[data-my-catch]{min-height:44px}

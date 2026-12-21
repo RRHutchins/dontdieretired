@@ -113,6 +113,8 @@
     <h2 id="my-d-h" tabindex="-1" data-my-done-h>Done this year</h2>
     <p class="meta" data-my-done-help></p>
     <ul class="my-done-list" data-my-done-items></ul>
+    <p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" data-my-review hidden>Your year on one page</button></p>
+    <div class="my-rev" data-my-rev hidden></div>
     <details class="my-done-last" data-my-done-lastwrap hidden><summary data-my-done-lastsum></summary><ul class="my-done-list" data-my-done-last></ul></details>
   </section>
 
@@ -177,4 +179,4 @@
   </div>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/year-review.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script>{% endblock %}

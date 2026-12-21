@@ -19,7 +19,11 @@ import DDRList from '../../static/list-store.js';
 import DDRPlan from '../../static/planner.js';
 import * as Feed from './feed.js';
 
-export const CONSENT = 'r1';   // raise when the wording on the account page (templates/account.html → data-acct-remind) changes
+export const CONSENT = 'r2';   // raise when the wording on the account page (templates/account.html → data-acct-remind) changes
+// r2 (21 Dec 2026, §6x row 17): "Dates and first steps" also covers a note the morning after a plan's day. Members who
+// agreed to r1 wording are not sent that note until they save their choices again (they then see the new wording).
+export const AFTER_FROM = 'r2';
+const consentNo = v => { const m = /^r(\d+)$/.exec(String(v || '')); return m ? +m[1] : 0; };   // review: r10 is after r2
 export const BATCH = 60;       // accounts looked at per hourly run (five runs a day: up to 300 accounts; raise with care)
 export const HOURS = [7, 12];  // UK hours: from 07:00, before 12:00
 const LIMIT_SET_HOUR = 30, LIMIT_TRY_HOUR = 3, LIMIT_STOP_MISS_HOUR = 30;
@@ -62,14 +66,24 @@ const LINKS = 3;   // links shown with a step (never affiliate ones: an email ca
    wording here; dates are shown only when the day we checked them is recent (r.deadlines[i].stale is false). */
 export function mail(r, o) {
   const site = String(o.site || 'https://dontdieretired.com').replace(/\/$/, '');
-  const D = r.deadlines || [], F = r.first || [], W = r.week || [];
-  if (!D.length && !F.length && !W.length) return null;
+  const D = r.deadlines || [], F = r.first || [], W = r.week || [], A = r.after || [];
+  if (!D.length && !F.length && !W.length && !A.length) return null;
   const T = [], H = [];
   const para = (t, h) => { T.push(t, ''); H.push('<p style="margin:0 0 14px">' + (h == null ? esc(t) : h) + '</p>'); };
   const head = t => { T.push(t.toUpperCase(), ''); H.push('<h2 style="font-size:20px;margin:26px 0 10px">' + esc(t) + '</h2>'); };
   const link = (label, url) => { const u = httpsOnly(url); return u ? { t: label + ': ' + u, h: '<a href="' + esc(u) + '">' + esc(label) + '</a>' } : null; };
   para('Hello,');
-  para(W.length && !D.length && !F.length ? "Here is your week ahead, from the plans in My year." : 'A reminder from the plans in My year.');
+  para(W.length && !D.length && !F.length && !A.length ? "Here is your week ahead, from the plans in My year." : 'A reminder from the plans in My year.');
+  if (A.length) {
+    head('Did it happen?');
+    A.forEach(a => {
+      const t = plainLine(a.title), when = plainLine(a.label);
+      para(t + (when ? ' (' + when + ')' : '') + ': if it happened, mark it done in My year. If it did not, pick a new day there.',
+        '<strong>' + esc(t) + '</strong>' + (when ? ' (' + esc(when) + ')' : '') + ': if it happened, mark it done in My year. If it did not, pick a new day there.');
+      const c = /^[a-z0-9-]{1,80}$/.test(a.cid || '') ? link('Liked it? More about it, and what to try next', site + '/list/' + a.cid + '/') : null;
+      if (c) para(c.t, c.h);
+    });
+  }
   if (D.length) {
     head(D.length > 1 ? 'Dates coming up' : 'A date coming up');
     D.forEach(d => {
@@ -113,7 +127,7 @@ export function mail(r, o) {
     'Stop these emails: ' + o.stop, "Don't Die Retired · " + site);
   H.push('<hr style="border:0;border-top:1px solid #ddd;margin:28px 0 14px"><p style="margin:0 0 10px;font-size:14px;color:#555">You get this because you turned on plan reminders on your Don\'t Die Retired account (' + esc(plainLine(o.email)) + '). Change them on your <a href="' + esc(acc) + '">account page</a>, or <a href="' + esc(o.stop) + '">stop these emails</a>.</p>'
     + '<p style="margin:0;font-size:14px;color:#555">Don\'t Die Retired · <a href="' + esc(site) + '">dontdieretired.com</a></p>');
-  const subject = D.length ? (D.length > 1 ? 'Dates coming up in your plans' : 'Coming up: ' + plainLine(D[0].title))
+  const subject = A.length && !D.length && !F.length ? (A.length > 1 ? 'Did they happen? Your recent plans' : 'Did it happen? ' + plainLine(A[0].title)) : D.length ? (D.length > 1 ? 'Dates coming up in your plans' : 'Coming up: ' + plainLine(D[0].title))
     : F.length ? (F.length > 1 ? 'Today: first steps in your plans' : 'Today: a first step for ' + plainLine(F[0].title)) : 'Your week ahead';
   const html = '<!doctype html><html lang="en-GB"><body style="margin:0;padding:24px 16px;background:#fff;color:#1b1b1f;font:17px/1.5 Georgia,serif">'
     + '<div style="max-width:560px;margin:0 auto">' + H.join('') + '</div></body></html>';
@@ -143,7 +157,8 @@ async function build(env, row, today, opts = {}) {
   const items = DDRList.live(DDRList.merge(stored, null)).filter(it => it.date || it.month);
   if (!items.length) return { mail: null };
   const P = await Feed.plannerFor(env, items);
-  const r = DDRPlan.reminders(items, P.settings, P.byId, { today, steps: !!row.steps, weekly: !!row.weekly, anyDay: !!opts.anyDay });
+  const r = DDRPlan.reminders(items, P.settings, P.byId, { today, steps: !!row.steps, weekly: !!row.weekly, anyDay: !!opts.anyDay,
+    after: !!row.steps && consentNo(row.consent) >= consentNo(AFTER_FROM) });
   const tok = await stopToken(env, row.user_id, row.gen), stop = api(env) + '/remind/stop/' + tok;
   // review: if SALT has ever changed, the stop link worked out now differs from the one stored: store the new one, so the
   // link in this email works (links in older emails then lead to a page that says to use the account page)
@@ -161,7 +176,7 @@ export async function run(env, at = new Date()) {
   const today = Feed.ukToday(at);
   // review: before going live, only the trial addresses' rows are looked at, so others never take up places in the batch
   const only = live ? '' : ' AND u.email IN (' + trial.map(() => '?').join(', ') + ')';
-  const rows = (await env.DB.prepare(`SELECT r.user_id, r.steps, r.weekly, r.gen, r.unsub, u.email FROM reminders r JOIN users u ON u.id = r.user_id
+  const rows = (await env.DB.prepare(`SELECT r.user_id, r.steps, r.weekly, r.consent, r.gen, r.unsub, u.email FROM reminders r JOIN users u ON u.id = r.user_id
       WHERE (r.last_day IS NULL OR r.last_day < ?) AND (r.steps = 1 OR r.weekly = 1)${only} ORDER BY r.last_day LIMIT ?`).bind(today, ...(live ? [] : trial), BATCH).all()).results || [];
   let looked = 0, sent = 0;
   for (const row of rows) {
@@ -217,7 +232,7 @@ export async function set(env, s, body, h) {
 export async function trial(env, s, h) {
   if (!sendable(env, s.email)) return h.json(env, { error: 'not open' }, 403);
   if (!(await Feed.feedOk(env, s.id))) return h.json(env, { error: 'plus' }, 403);
-  const row = await env.DB.prepare(`SELECT user_id, steps, weekly, gen, unsub FROM reminders WHERE user_id = ?`).bind(s.id).first();
+  const row = await env.DB.prepare(`SELECT user_id, steps, weekly, consent, gen, unsub FROM reminders WHERE user_id = ?`).bind(s.id).first();
   if (!row) return h.json(env, { error: 'off' }, 409);
   if (await h.over(env, 'remindtry', s.id, LIMIT_TRY_HOUR)) return h.json(env, { error: 'slow down' }, 429);
   let b;

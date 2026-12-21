@@ -343,7 +343,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await laptop.click('[data-acct-remind-form] button[type=submit]');
     await laptop.waitForFunction(() => /^Saved: dates and first steps, and your week ahead on Mondays/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 15000 });
     const row = env.DB.raw.prepare('SELECT steps, weekly, consent FROM reminders').get();
-    assert.deepStrictEqual({ ...row }, { steps: 1, weekly: 1, consent: 'r1' });
+    assert.deepStrictEqual({ ...row }, { steps: 1, weekly: 1, consent: 'r2' });
     await laptop.locator('[data-acct-remind]').scrollIntoViewIfNeeded(); await look(laptop, 'account-reminders');
     await laptop.click('[data-acct-remind-try]');
     await laptop.waitForFunction(() => /Local test: the email was not sent|Nothing in your plans is due today/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 20000 });

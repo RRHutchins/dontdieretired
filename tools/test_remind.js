@@ -157,6 +157,34 @@ globalThis.fetch = async (url, init = {}) => {
     const e3 = env({ REMINDERS_TRY_TO: '' }); assert.deepStrictEqual(await R.run(e3, morning(firstDay)), { looked: 0, sent: 0 });
   });
 
+  await t('§6x row 17: the morning after a plan\'s day, "Did it happen?", once, only with the r2 wording agreed, never once marked done', async () => {
+    const e = env(), robin = await signIn(e, ROBIN);
+    const dayPlan = Object.assign({}, beeItem, { month: '', date: later(TODAY, 40) });
+    await sync(e, robin, listWith([dayPlan]));
+    await turnOn(e, robin);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT consent FROM reminders`).get().consent, 'r2');
+    const after = later(dayPlan.date, 1);
+    mails.length = 0;
+    assert.deepStrictEqual(await R.run(e, morning(after)), { looked: 1, sent: 1 });
+    const m = mails[0];
+    assert.strictEqual(m.subject, 'Did it happen? ' + bee.title);
+    assert.ok(m.text.includes('if it happened, mark it done in My year') && m.text.includes(SITE + '/list/' + bee.id + '/'), 'the activity page for carrying on');
+    assert.ok(!/amazon|tag=/.test(m.text + m.html), 'no affiliate links');
+    // the next morning: not again
+    assert.deepStrictEqual(await R.run(e, morning(later(after, 1))), { looked: 1, sent: 0 });
+    // agreed to the r1 wording only: no "Did it happen?"
+    e.DB.raw.prepare(`UPDATE reminders SET consent = 'r1', last_day = NULL, sent_day = NULL`).run();
+    mails.length = 0;
+    assert.deepStrictEqual(await R.run(e, morning(after)), { looked: 1, sent: 0 });
+    // marked done: nothing
+    e.DB.raw.prepare(`UPDATE reminders SET consent = 'r2', last_day = NULL, sent_day = NULL`).run();
+    await sync(e, robin, listWith([Object.assign({}, dayPlan, { status: 'done', done_on: dayPlan.date, updated_at: new Date(Date.now() + 5000).toISOString() })]));
+    assert.deepStrictEqual(await R.run(e, morning(after)), { looked: 1, sent: 0 });
+    // a month plan: the 1st of the next month
+    const mo = R.mail({ deadlines: [], first: [], week: [], after: [{ pid: 'x', title: 'Paint\r\nthe shed', label: 'May 2027', cid: '' }] }, { site: SITE, stop: 's', email: ROBIN });
+    assert.ok(mo.subject === 'Did it happen? Paint the shed' && !mo.text.includes('carry on'), 'the reader\'s own thing: no activity page; one line');
+  });
+
   await t('the daily run: a failed send is not retried that day; the site unreachable sends nothing; a list with nothing dated sends nothing', async () => {
     const e = env(), robin = await signIn(e, ROBIN);
     await sync(e, robin, listWith([beeItem])); await turnOn(e, robin);
