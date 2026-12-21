@@ -53,7 +53,13 @@
      hub race whose page the plan was made from ("Plan this race", ?race=), so the planner can add that race's entry and
      ballot dates. Only with a date or month and a saved plan; same shape as a catalogue id. It belongs to the plan, like
      `with`: a new plan without it, or removing the plan, clears it; changing the date on the list keeps it. Not part of the
-     plan's identity. Newest wins in a merge, like the rest of the item. */
+     plan's identity. Newest wins in a merge, like the rest of the item.
+   - Plan together (RUNBOOK §6x row 12, 21 Dec 2026): no change to the stored list and no FIELDS change. A member can share
+     one of their saved plans with a group; what is shared is a copy of the plan's identity only, made by sharedPlan(item):
+     { cid, date | month, until, plan_made, level, race } (cleaned exactly as clean() cleans an item, so the Worker and the
+     page agree; never the note, the place typed, the trip it was added to, or the reader's own ticks and moves). The group's
+     ticks on it are its own: { stepId: { done, at } } merged by mergeMarks(), the same rule merge() uses for one plan on
+     two devices (key by key, newest `at` wins), so two people ticking different steps lose neither. */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api; else root.DDRList = api;
@@ -142,6 +148,23 @@
     return out;
   }
 
+  // PURE. Per-step marks from two copies of the same plan: every key from both, the newest `at` where both have it.
+  function mergeMarks(x, y) {
+    const o = { ...(x || {}) };
+    Object.keys(y || {}).forEach(k => { if (!o[k] || (y[k].at || '') > (o[k].at || '')) o[k] = y[k]; });
+    return o;
+  }
+  /* PURE. Plan together (§6x row 12): the part of a saved plan that is shared with a group, or null when the item has no
+     saved plan for a catalogue activity. Accepts a list item or a shared copy; the result is the same shape either way. */
+  function sharedPlan(item) {
+    if (!item || typeof item !== 'object' || typeof item.cid !== 'string' || !CID.test(item.cid) || /^x-/.test(item.cid)) return null;   // x-…: the reader's own
+    const it = clean({ items: [{ id: item.cid, cid: item.cid, status: 'planned', date: item.date, month: item.month, until: item.until, plan_made: item.plan_made, level: item.level, race: item.race }] }).items[0];
+    if (!it || !it.plan_made || (!it.date && !it.month)) return null;
+    return { cid: it.cid, date: it.date, month: it.month, until: it.until, plan_made: it.plan_made, level: it.level, race: it.race };
+  }
+  const sameShared = (a, b) => !!a && !!b && planKey(a) === planKey(b) && a.cid === b.cid;
+  const okStep = id => typeof id === 'string' && STEP.test(id);
+
   // PURE. Union of both lists. Where the same item is in both, the one changed most recently wins.
   // Nothing is dropped: an item in only one list is always kept (including deleted markers, so a
   // deletion on one device is not undone by an older copy on another).
@@ -158,8 +181,7 @@
       // the same saved plan on both sides: keep every tick and move, newest per step
       const win = by.get(it.id), lose = win === it ? cur : it;
       if (lose && win.plan_made && planKey(win) === planKey(lose)) {
-        const union = (x, y) => { const o = { ...x }; Object.keys(y).forEach(k => { if (!o[k] || (y[k].at || '') > (o[k].at || '')) o[k] = y[k]; }); return o; };
-        by.set(it.id, { ...win, ticks: union(win.ticks, lose.ticks), moves: union(win.moves, lose.moves) });
+        by.set(it.id, { ...win, ticks: mergeMarks(win.ticks, lose.ticks), moves: mergeMarks(win.moves, lose.moves) });
       }
     });
     out.items = [...by.values()].map(it => ({ ...it })).sort((x, y) => x.pos - y.pos || (x.added_at < y.added_at ? -1 : x.added_at > y.added_at ? 1 : 0) || (x.id < y.id ? -1 : 1));
@@ -390,5 +412,5 @@
   // "Sign out and remove my list from this browser": the copy on the account is untouched
   function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_c_made'); localStorage.removeItem(KEY + '_c_ret'); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
 
-  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, empty, clean, merge, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
+  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, MAX_STEPS, empty, clean, merge, mergeMarks, sharedPlan, sameShared, okStep, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
 });

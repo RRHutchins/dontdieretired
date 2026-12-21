@@ -1436,4 +1436,26 @@ t('try: prices in the real catalogue are sourced and dated, and the real ones re
   assert.strictEqual(pickIn('US', mc), mc.id, 'the Mammoth Cave Discovery Tour at $12 fits a US under-$25 month');
   assert.strictEqual(pickIn('US', jb), null, 'a price in pounds only does not fit a US month');
 });
+t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the group\'s ticks, never training sessions', () => {
+  const L = require('../static/list-store.js');
+  const a = byId['walk-yorkshire-three-peaks'];
+  const snap = L.sharedPlan({ cid: a.id, date: '2027-06-19', plan_made: TODAY, level: 'starter', note: 'mine' });
+  const own = P.combine([{ id: a.id, title: a.title, activity: a, item: Object.assign({ status: 'planned' }, snap) }], data, { today: TODAY });
+  const sh = P.shared(a, snap, {}, data, { today: TODAY });
+  assert.strictEqual(sh.status, 'ok');
+  const mine = own.steps.filter(s => !s.week).map(s => s.id + '@' + s.date), ours = sh.steps.map(s => s.id + '@' + s.date);
+  assert.deepStrictEqual(ours, mine, 'the same steps on the same days as in the sharer\'s own My year');
+  assert.ok(!sh.steps.some(s => s.week), 'no training sessions');
+  assert.strictEqual(sh.sessions, own.steps.filter(s => s.week).length);
+  const first = sh.steps[0].id;
+  const t2 = P.shared(a, snap, L.mergeMarks({ [first]: { done: true, at: '2026-11-02T10:00:00.000Z' } }, { [first]: { done: false, at: '2026-11-02T09:00:00.000Z' } }), data, { today: TODAY });
+  assert.ok(t2.steps.find(s => s.id === first).done, 'the newest tick wins');
+  assert.ok(!t2.past && P.shared(a, snap, {}, data, { today: '2027-06-20' }).past, 'past once the day has gone');
+  assert.strictEqual(P.shared(null, snap, {}, data, { today: TODAY }).status, 'gone', 'an activity no longer listed');
+  assert.strictEqual(P.shared(a, null, {}, data, { today: TODAY }).status, 'gone');
+  const m = P.shared(byId['take-up-beekeeping'] || acts.find(x => !x.event), { cid: 'x', month: '2027-05', plan_made: TODAY, date: '', until: '', level: '', race: '' }, {}, data, { today: TODAY });
+  assert.ok(m.status === 'ok' && m.steps.length && !m.past && m.label);
+  // every activity: a shared plan a few months off builds, and its words are the plan's own
+  acts.slice(0, 400).forEach(x => { const r = P.shared(x, { cid: x.id, date: '2027-09-14', month: '', until: '', plan_made: TODAY, level: '', race: '' }, {}, data, { today: TODAY }); assert.ok(['ok', 'too_soon'].includes(r.status), x.id + ' ' + r.status); });
+});
 console.log(n + ' tests passed');

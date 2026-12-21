@@ -981,6 +981,22 @@
     return { plans, steps: sortSteps(steps), clashes };
   }
 
+  /* shared(activity, snap, ticks, settings, { today }) → { status, label, past, sessions, steps }   PURE. Plan together
+     (RUNBOOK §6x row 12): a plan shared with a group, rebuilt exactly as the sharer's own (build() with today = the day it
+     was made, so everyone in the group sees the same steps on the same days), with the group's own ticks on it (from
+     static/list-store.js → sharedPlan(), the group's ticks { stepId: { done, at } }). Training sessions are left out (each
+     person trains to their own plan in My year); `sessions` says how many there were. Moves are the sharer's own and are not
+     shared. status: 'ok', or build()'s 'past' / 'too_soon'; with no activity, 'gone' (no longer listed). */
+  function shared(a, snap, ticks, settings, opts) {
+    if (!a || !snap || !snap.plan_made || (!snap.date && !snap.month)) return { status: 'gone', label: '', past: false, sessions: 0, steps: [] };
+    const today = iso(todayUTC(opts && opts.today));
+    const b = build(a, settings, Object.assign({ today: snap.plan_made, level: snap.level, race: snap.race || '' }, snap.date ? { date: snap.date, until: snap.until } : { month: snap.month }));
+    const end = snap.date ? (b.until || snap.date) : iso(new Date(Date.UTC(+snap.month.slice(0, 4), +snap.month.slice(5, 7), 0)));
+    if (b.status !== 'ok') return { status: b.status, label: b.label, past: end < today, sessions: 0, steps: [] };
+    const all = applyMarks(b, { ticks: ticks || {} }, settings, { today });
+    return { status: 'ok', label: b.label, past: end < today, sessions: all.filter(st => st.week).length, steps: all.filter(st => !st.week) };
+  }
+
   /* upcoming(combined, { today, days }) → { now, soon, late, next }   PURE. The app's Today card (RUNBOOK §6t row 18).
      combined is what combine() gives. now: the get-ready and training steps dated today that are not ticked off;
      soon: the same for the `days` days after today (default 6, so a week with today); late: how many such steps before
@@ -1205,5 +1221,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, doneList, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

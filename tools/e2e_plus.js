@@ -458,7 +458,34 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await laptop.goto(SITE + '/groups/'); await vis(laptop, '.grp h3');
     assert.match(await laptop.textContent('.grp-people'), /Bea/);
     await look(laptop, 'groups-two');
-    await phone.goto(SITE + '/groups/'); await vis(phone, '.grp h3'); await look(phone, 'groups');
+    // §6x row 12: Alex shares one of his plans; Bea (free account) says she is in, ticks a step by keyboard and adds it to her year
+    await vis(laptop, '.grp-plans select');
+    const shareName = await laptop.locator('.grp-plans select option').first().textContent();
+    await laptop.locator('.grp-plans form button[type=submit]').click();
+    await vis(laptop, '.grp-plan h5');
+    assert.match(await laptop.textContent('.grp-plan'), /You shared this.*In: Alex/s);
+    const sharedRow = env.DB.raw.prepare('SELECT plan FROM group_plans').get();
+    assert.ok(sharedRow && !/note|where|ticks/.test(sharedRow.plan), 'only the plan itself is kept');
+    await friend.goto(SITE + '/groups/'); await vis(friend, '.grp-plan h5');
+    assert.strictEqual((await friend.textContent('.grp-plan h5')).trim(), shareName.replace(/ \(.*$/, '').trim());
+    assert.match(await friend.textContent('.grp-plan'), /Shared by Alex/);
+    await friend.locator('[data-gp-in]').click();
+    await friend.waitForFunction(() => /In: Alex, Bea.*You're in/.test((document.querySelector('.grp-who-in') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.strictEqual(await friend.evaluate(() => document.activeElement && document.activeElement.hasAttribute('data-gp-in')), true, 'focus stays on the button');
+    await friend.locator('.grp-steps summary').click();
+    const box = friend.locator('.grp-step-list input[type=checkbox]').first();
+    await box.focus(); await friend.keyboard.press('Space');
+    await friend.waitForFunction(() => /Ticked by you/.test((document.querySelector('.grp-step-list li') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.strictEqual(env.DB.raw.prepare('SELECT COUNT(*) AS n FROM group_plan_ticks WHERE done = 1').get().n, 1);
+    await look(friend, 'groups-plan');
+    await friend.locator('.grp-plan-acts button', { hasText: 'Add to my year too' }).click();
+    await friend.waitForFunction(() => /In your year too/.test((document.querySelector('.grp-plan-acts') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.ok(await friend.evaluate(() => DDRList.live(DDRList.load()).some(it => it.plan_made && (it.date || it.month))), 'an ordinary plan of her own');
+    await laptop.locator('.grp-plans button', { hasText: 'Check for changes' }).click();
+    await laptop.waitForFunction(() => /Ticked by Bea/.test((document.querySelector('.grp-plan') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.match(await laptop.textContent('.grp-who-in'), /In: Alex, Bea/);
+    await look(laptop, 'groups-plan');
+    await phone.goto(SITE + '/groups/'); await vis(phone, '.grp-plan h5'); await look(phone, 'groups');
     // the same link again: used
     await friend.goto(link); await vis(friend, '[data-grp-bad]');
     // Bea leaves
@@ -468,6 +495,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await friend.locator('.grp-change button', { hasText: 'Leave the group' }).click();
     await vis(friend, '[data-grp-none]');
     assert.strictEqual(env.DB.raw.prepare('SELECT COUNT(*) AS n FROM group_members').get().n, 1);
+    assert.deepStrictEqual([env.DB.raw.prepare('SELECT COUNT(*) AS n FROM group_plan_in').get().n, env.DB.raw.prepare("SELECT COUNT(*) AS n FROM group_plan_ticks WHERE mid <> ''").get().n], [1, 0], 'her "I\'m in" went; her tick stays without her name');
   });
   await step('friend: the gift shows as used (never by whom); a second gift refunded unused can no longer be used', async () => {
     await friend.goto(SITE + '/account/');

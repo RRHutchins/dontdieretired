@@ -3,6 +3,11 @@
 // everything; this page only shows its answers. Every name a person typed is shown with textContent, never as HTML.
 // An invitation link's token arrives after "#" (the head script takes it out of the address at once). It is kept in
 // this browser (localStorage) only until it is used or turned down, so it survives the trip to sign in.
+// Row 12 (21 Dec 2026): shared plans. A member shares one of their own saved plans (read ONLY through DDRList; what is
+// sent is DDRList.sharedPlan(item): the activity and its day, never notes, place or their own ticks); everyone sees its
+// steps, rebuilt by DDRPlan.shared() from /planner/activities.json exactly as the sharer sees them, says "I'm in", and
+// ticks steps for the group. "Add to my year too" makes an ordinary plan of one's own through DDRList.plan(). The page
+// asks the Worker again when it comes back into view or on "Check for changes" (no polling while someone is reading).
 (function () {
   const box = document.querySelector('[data-grp]');
   if (!box || !box.dataset.api) return;
@@ -49,6 +54,11 @@
     'not open': 'Starting groups is being tried out and is not open yet.', owner: 'Only the person who started the group can do that.',
     link: 'That invitation has been used already, been cancelled, or run out.', 'signed out': 'You have been signed out. Sign in again.',
   };
+  Object.assign(ERR, {
+    plan: 'That plan cannot be shared (it needs a day or month, made in My year).', shared: 'Someone in the group has shared that activity already: say you are in on theirs.',
+    gone: 'That plan is no longer shared. The list has been brought up to date.',
+    'full plans': 'The group has as many shared plans as it can hold (30). Stop sharing one first.', 'full ticks': 'That plan cannot take any more ticks.',
+  });
   const errText = r => ERR[r.d && r.d.error] || (r.status === 404 ? 'That group is no longer there.' : 'Something went wrong. Please try again.');
 
   let state = null;   // the last /group/mine answer
@@ -89,6 +99,7 @@
       ul.append(li);
     });
     sec.append(ul);
+    sec.append(plansBox(g));
     if (g.owner) sec.append(inviteBox(g));
     sec.append(changeBox(g));
     return sec;
@@ -161,6 +172,199 @@
     }
     return d;
   }
+
+
+  /* ---------- row 12: shared plans ---------- */
+  const L = window.DDRList, P = window.DDRPlan;
+  const pad = n => String(n).padStart(2, '0'), d0 = new Date(), today = d0.getFullYear() + '-' + pad(d0.getMonth() + 1) + '-' + pad(d0.getDate());
+  const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const stepDay = s => { const d = P.parse(s); return d ? DAYS[d.getUTCDay()] + ' ' + P.longDate(s) : s; };
+  let S = null, byId = {}, dataP = null;
+  const plansBy = {};   // group id → the last /group/plans answer
+  function data() {
+    if (!dataP) dataP = fetch('/planner/activities.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(d => { S = d; S.training = {}; d.activities.forEach(a => { byId[a.id] = a; }); return S; });
+    return dataP;
+  }
+  const whenText = p => (p.date ? (p.until ? P.longDate(p.date) + ' to ' + P.longDate(p.until) : stepDay(p.date)) : 'Some time in ' + P.monthYear(p.month));
+  // my own plans that can be shared: a catalogue activity with a saved plan whose day (or month) has not gone
+  function mine() {
+    if (!L) return [];
+    return L.live(L.load()).map(it => ({ it, sp: L.sharedPlan(it) })).filter(x => x.sp && byId[x.sp.cid] && x.it.status !== 'done'
+      && (x.sp.date ? (x.sp.until || x.sp.date) >= today : x.sp.month >= today.slice(0, 7)));
+  }
+
+  function plansBox(g) {
+    const wrap = el('div', { class: 'grp-plans', 'data-gp': g.id });
+    const hid = 'grp-p-' + g.id;
+    wrap.append(el('h4', { class: 'h5', id: hid, tabindex: '-1', text: 'Plans in this group' }));
+    if (!L || !P) { wrap.append(el('p', { class: 'meta', text: 'Shared plans could not load on this page.' })); return wrap; }
+    wrap.append(el('p', { class: 'meta', 'data-gp-body': '', text: 'Loading the plans…' }));
+    loadPlans(g);
+    return wrap;
+  }
+  async function loadPlans(g, focus) {
+    let r;
+    try { [r] = await Promise.all([call('/group/plans', { group: g.id }), data()]); } catch (e) { r = null; }
+    const wrap = $(`[data-gp="${g.id}"]`); if (!wrap) return;
+    if (!r || r.status !== 200 || !S) { const b = wrap.querySelector('[data-gp-body]'); if (b) b.textContent = 'The shared plans could not load just now. Check your connection and try again.'; return; }
+    plansBy[g.id] = r.d;
+    drawPlans(g, wrap, focus);
+  }
+
+  function drawPlans(g, wrap, focus) {
+    const d = plansBy[g.id], open = !!d.open;
+    // steps lists that are open stay open when the plans are drawn again (review)
+    const opened = new Set([...wrap.querySelectorAll('[data-pid] details[open]')].map(x => x.closest('[data-pid]').dataset.pid));
+    if (focus && focus.what === 'step') opened.add(focus.pid);
+    [...wrap.children].slice(1).forEach(c => c.remove());
+    wrap.append(el('p', { text: 'Share a plan from your year: everyone in the group sees its steps, can say they are in, and can tick steps off for the group. What is shared is the activity, its day or month and how the plan was set up (the day you made it, and a training level or race if it has one), never your notes, the place you typed or your own ticks.' }));
+    if (!open) wrap.append(el('p', { class: 'meta', text: 'This group cannot be changed just now (Plan together is being tried out), so the plans are shown as they are.' }));
+    const shared = d.plans;
+    if (!shared.length) wrap.append(el('p', { class: 'meta', text: 'No plans shared yet.' }));
+    const ul = el('ul', { class: 'grp-plan-list' });
+    shared.forEach(p => ul.append(byId[p.plan.cid] ? planItem(g, p, open, opened.has(p.pid)) : goneItem(g, p)));
+    if (shared.length) wrap.append(ul);
+    // share one of mine
+    const taken = new Set(d.plans.map(p => p.plan.cid)), mineNow = mine().filter(x => !taken.has(x.sp.cid));
+    if (open) {
+      if (mineNow.length && d.plans.length < d.max) {
+        const id = 'grp-share-' + g.id;
+        const sel = el('select', { id, class: 'grp-in' });
+        mineNow.forEach(x => sel.append(el('option', { value: x.sp.cid, text: byId[x.sp.cid].title + ' (' + whenText(x.sp) + ')' })));
+        const f = el('form', { class: 'grp-form', novalidate: '' });
+        f.append(el('label', { for: id, text: 'Share one of your plans' }), el('div', { class: 'acct-row' }, sel, el('button', { type: 'submit', class: 'btn btn-small', text: 'Share it' })));
+        f.addEventListener('submit', async ev => {
+          ev.preventDefault();
+          const x = mineNow.find(y => y.sp.cid === sel.value); if (!x) return;
+          const r = await safe('/group/share', { group: g.id, plan: x.sp });
+          if (r.status === 200) { say(byId[x.sp.cid].title + ' is shared with ' + g.name + '.'); await loadPlans(g, { pid: r.d.pid, what: 'title' }); }
+          else planFail(g, r);
+        });
+        wrap.append(f);
+      } else if (!mineNow.length) {
+        const p = el('p', { class: 'meta' }); p.append('To share a plan, give an activity a day or month first: ');
+        p.append(el('a', { href: '/my-year/', text: 'My year' }), '.'); wrap.append(p);
+      }
+    }
+    const again = el('button', { type: 'button', class: 'btn btn-ghost btn-small', 'data-gp-again': '', text: 'Check for changes' });
+    again.addEventListener('click', async () => { await loadPlans(g, { what: 'again' }); say('Up to date.'); });
+    wrap.append(el('p', {}, again));
+    if (focus) {
+      const t = focus.what === 'again' ? wrap.querySelector('[data-gp-again]') : focus.pid ? wrap.querySelector(`[data-pid="${focus.pid}"] ${focus.what === 'in' ? '[data-gp-in]' : focus.what === 'step' ? `[data-step="${focus.step}"]` : 'h5'}`) : wrap.querySelector('h4');
+      if (t) t.focus();
+    }
+  }
+
+  // a shared plan for an activity we no longer list (or an id we do not know): it can still be stopped (review)
+  function goneItem(g, p) {
+    const li = el('li', { class: 'grp-plan', 'data-pid': p.pid });
+    li.append(el('h5', { class: 'h5', tabindex: '-1', text: 'An activity we no longer list' }));
+    li.append(el('p', { class: 'meta', text: (p.mine ? 'You shared this' : 'Shared by ' + (p.by || 'someone in the group')) + '. Its steps cannot be shown.' }));
+    if (p.can_stop) li.append(el('p', { class: 'grp-plan-acts' }, stopBtn(g, p, 'this plan')));
+    return li;
+  }
+  function stopBtn(g, p, title) {
+    const b = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Stop sharing' });
+    b.setAttribute('aria-label', 'Stop sharing ' + title);
+    b.addEventListener('click', async () => {
+      if (!window.confirm('Stop sharing ' + title + ' with the group? Its ticks and who is in go too. ' + (p.mine ? 'Your own plan stays in your year.' : 'The person who shared it keeps their own plan.'))) return;
+      const r = await safe('/group/unshare', { group: g.id, plan: p.pid });
+      if (r.status === 200) { say(title.charAt(0).toUpperCase() + title.slice(1) + ' is no longer shared.'); await loadPlans(g, { what: 'list' }); } else planFail(g, r);
+    });
+    return b;
+  }
+  function planFail(g, r) { say(planErr(r)); if (r.d && r.d.error === 'gone') loadPlans(g, { what: 'list' }); }
+
+  function planItem(g, p, open, isOpen) {
+    const a = byId[p.plan.cid], sh = P.shared(a, p.plan, p.ticks, S, { today });
+    const li = el('li', { class: 'grp-plan', 'data-pid': p.pid });
+    const h = el('h5', { class: 'h5', tabindex: '-1' }); h.append(el('a', { href: '/list/' + encodeURIComponent(a.id) + '/', text: a.title })); li.append(h);
+    li.append(el('p', { class: 'meta', text: whenText(p.plan) + ' · ' + (p.mine ? 'You shared this' : 'Shared by ' + (p.by || 'someone in the group')) + (sh.past ? ' · This has been and gone' : '') }));
+    // who is in
+    const who = el('p', { class: 'grp-who-in' });
+    who.append(el('span', { text: p.in.length ? 'In: ' + p.in.join(', ') : 'Nobody has said they are in yet.' }));
+    if ((open || p.me_in) && !sh.past) {
+      if (p.me_in) who.append(' ', el('strong', { text: "You're in." }));
+      const b = el('button', { type: 'button', class: 'btn btn-small' + (p.me_in ? ' btn-ghost' : ''), 'data-gp-in': '', text: p.me_in ? 'Count me out' : "I'm in" });
+      b.setAttribute('aria-label', (p.me_in ? 'Count me out of ' : "I'm in for ") + a.title);
+      b.addEventListener('click', async () => {
+        const r = await safe('/group/in', { group: g.id, plan: p.pid, on: !p.me_in });
+        if (r.status === 200) { say(r.d.on ? 'You are in for ' + a.title + '.' : 'You are no longer down for ' + a.title + '.'); await loadPlans(g, { pid: p.pid, what: 'in' }); }
+        else planFail(g, r);
+      });
+      who.append(' ', b);
+    }
+    li.append(who);
+    // steps, ticked for the group
+    if (sh.status === 'ok' && sh.steps.length) {
+      const n = sh.steps.filter(s => s.done).length;
+      const det = el('details', { class: 'grp-steps' }); if (isOpen) det.open = true;
+      det.append(el('summary', { text: 'Steps: ' + n + ' of ' + sh.steps.length + ' ticked off for the group' }));
+      const sul = el('ul', { class: 'grp-step-list' });
+      sh.steps.forEach(st => {
+        const cid = 'gs-' + p.pid.slice(0, 8) + '-' + st.id;
+        const box = el('input', { type: 'checkbox', id: cid, 'data-step': st.id });
+        box.checked = !!st.done; if (!open) box.disabled = true;
+        const t = p.ticks[st.id];
+        const lab = el('label', { for: cid });
+        lab.append(el('span', { class: 'grp-step-when', text: st.id === 'day' ? 'The day' : stepDay(st.date) }), ' ', el('span', { text: st.text }));
+        const by = el('span', { class: 'meta grp-step-by', text: t && t.by && st.done ? ' Ticked by ' + t.by : '' });
+        box.addEventListener('change', async () => {
+          const want = box.checked;
+          const r = await safe('/group/tick', { group: g.id, plan: p.pid, step: st.id, done: want });
+          if (r.status === 200 && r.d.newer) { await loadPlans(g, { pid: p.pid, what: 'step', step: st.id }); say('Someone in the group changed that step a moment ago; this is how it stands now.'); return; }
+          if (r.status === 200) { p.ticks[st.id] = { done: want, at: new Date().toISOString(), by: 'you' }; by.textContent = want ? ' Ticked by you' : '';
+            const m = sh.steps.filter(s => s.id === st.id ? want : s.done).length; st.done = want; det.querySelector('summary').textContent = 'Steps: ' + m + ' of ' + sh.steps.length + ' ticked off for the group';
+            say(want ? 'Ticked off for the group.' : 'Not done yet.'); }
+          else { box.checked = !want; planFail(g, r); }
+        });
+        sul.append(el('li', { class: st.done ? 'is-done' : '' }, box, lab, by));
+      });
+      det.append(sul);
+      if (sh.sessions) det.append(el('p', { class: 'meta', text: 'Plus ' + sh.sessions + ' training sessions, which each person keeps in their own My year.' }));
+      li.append(det);
+    } else if (sh.status !== 'ok') li.append(el('p', { class: 'meta', text: 'The steps for this plan cannot be shown.' }));
+    // my own year
+    const acts = el('p', { class: 'grp-plan-acts' });
+    const own = L.get(a.id), ownPlan = own && L.sharedPlan(own);
+    if (p.mine && ownPlan && !L.sameShared(ownPlan, p.plan) && open) {
+      const b = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Share my new day (' + whenText(ownPlan) + ')' });
+      b.addEventListener('click', async () => {
+        if (!window.confirm('Share the new day? Ticks on this plan start again, and everyone else is asked again whether they are in.')) return;
+        const r = await safe('/group/share', { group: g.id, plan: ownPlan });
+        if (r.status === 200) { say('The group now has your new day for ' + a.title + '.'); await loadPlans(g, { pid: p.pid, what: 'title' }); } else planFail(g, r);
+      });
+      acts.append(b, ' ');
+    }
+    if (ownPlan && !p.mine) acts.append(el('span', { class: 'meta', text: (L.sameShared(ownPlan, p.plan) || (ownPlan.date && ownPlan.date === p.plan.date) ? 'In your year too' : 'In your year on another day: ' + whenText(ownPlan)) + '. ' }));
+    else if (!ownPlan && !sh.past) {
+      const b = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Add to my year too' });
+      b.addEventListener('click', () => {
+        L.plan(a.id, Object.assign(p.plan.date ? { date: p.plan.date, until: p.plan.until } : { month: p.plan.month }, { level: p.plan.level, race: p.plan.race }), today);
+        say(a.title + ' is in your year, with its own steps to tick in My year.');
+        drawPlans(g, $(`[data-gp="${g.id}"]`), { pid: p.pid, what: 'title' });
+      });
+      acts.append(b, ' ');
+    }
+    if (p.can_stop) acts.append(stopBtn(g, p, a.title));   // allowed even while the group cannot otherwise be changed (review)
+    if (acts.childNodes.length) li.append(acts);
+    return li;
+  }
+  const planErr = r => (r.d && r.d.error === 'not open' ? 'Plan together is being tried out and this group cannot be changed just now.'
+    : r.d && r.d.error === 'owner' ? 'Only the person who shared it, or who started the group, can do that.' : errText(r));
+  async function safe(path, body) {
+    let r; try { r = await call(path, body); } catch (e) { r = { status: 0, d: {} }; }
+    if (r.status === 401) { show('out'); $('[data-grp-out-plain]').hidden = false; }
+    return r;
+  }
+  // back to this tab: ask again (the plans may have changed on someone else's phone); never while typing in a box
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !state || $('[data-grp-in]').hidden) return;
+    const a = document.activeElement; if (a && (a.tagName === 'INPUT' && a.type !== 'checkbox' || a.tagName === 'SELECT' || a.tagName === 'TEXTAREA')) return;
+    const f = a && a.closest && a.closest('[data-pid]'), keep = f ? { pid: f.dataset.pid, what: a.dataset.step ? 'step' : a.hasAttribute('data-gp-in') ? 'in' : 'title', step: a.dataset.step } : null;
+    state.groups.forEach(g => loadPlans(g, keep && $(`[data-gp="${g.id}"] [data-pid="${keep.pid}"]`) ? keep : null));
+  });
 
   async function act(g, route, body, ask, done) {
     if (ask && !window.confirm(ask)) return;

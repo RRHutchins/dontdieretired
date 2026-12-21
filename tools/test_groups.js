@@ -248,6 +248,153 @@ globalThis.fetch = async (url, init = {}) => {
     assert.strictEqual(r.status, 429);
   });
 
+
+  // ---- row 12: shared plans, "I'm in" and shared ticks ----
+  const PLAN = { cid: 'walk-yorkshire-three-peaks', date: '2027-06-19', month: '', until: '', plan_made: '2026-12-21', level: 'starter', race: '' };
+  const withAnn = async (o) => { const x = await setup(o); await as(x.e, x.ann, '/group/join', { token: tokOf((await invite(x.e, x.robin, x.gid)).link), display: 'Ann' }); return x; };
+  const plansOf = async (e, who, gid) => (await J(await as(e, who, '/group/plans', { group: gid }))).d;
+
+  await t('sharing a plan: a free member can share; only the plan is kept; one per activity; others say "I\'m in"', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const r = await J(await as(e, ann, '/group/share', { group: gid, plan: Object.assign({ note: 'my secret note', where: 'Leeds', with: 'trip', ticks: { a: { done: true, at: 'x' } } }, PLAN) }));
+    assert.strictEqual(r.status, 200, 'Ann has no Plus and shares all the same');
+    const row = e.DB.raw.prepare(`SELECT plan FROM group_plans`).get();
+    assert.deepStrictEqual(JSON.parse(row.plan), PLAN, 'only the plan itself: no note, place, trip or ticks');
+    let d = await plansOf(e, robin, gid);
+    assert.strictEqual(d.plans.length, 1);
+    const p = d.plans[0];
+    assert.deepStrictEqual([p.by, p.mine, p.can_stop, p.in, p.me_in], ['Ann', false, true, ['Ann'], false], 'the owner may stop it; the sharer is in');
+    assert.ok(d.open && !JSON.stringify(d).includes('@') && !JSON.stringify(d).includes(ann.id) && !JSON.stringify(d).includes(robin.id));
+    // Robin cannot share the same activity again: he says "I'm in"
+    assert.strictEqual((await J(await as(e, robin, '/group/share', { group: gid, plan: PLAN }))).d.error, 'shared');
+    assert.strictEqual((await J(await as(e, robin, '/group/in', { group: gid, plan: p.pid, on: true }))).status, 200);
+    assert.strictEqual((await J(await as(e, robin, '/group/in', { group: gid, plan: p.pid, on: true }))).status, 200, 'twice is the same');
+    d = await plansOf(e, ann, gid);
+    assert.deepStrictEqual([d.plans[0].in, d.plans[0].mine, d.plans[0].me_in], [['Ann', 'Robin'], true, true]);
+    assert.strictEqual((await J(await as(e, robin, '/group/in', { group: gid, plan: p.pid, on: false }))).status, 200);
+    assert.deepStrictEqual((await plansOf(e, ann, gid)).plans[0].in, ['Ann']);
+    // bad plans and bad requests
+    for (const bad of [null, {}, { cid: 'x-own', date: '2027-01-01', plan_made: '2026-12-21' }, { cid: 'A b', date: '2027-01-01', plan_made: '2026-12-21' }, { cid: 'a', date: '2027-01-01' }, { cid: 'a', plan_made: '2026-12-21' }, 'a'])
+      assert.strictEqual((await J(await as(e, ann, '/group/share', { group: gid, plan: bad }))).status, 400, JSON.stringify(bad));
+    assert.strictEqual((await J(await as(e, ann, '/group/in', { group: gid, plan: p.pid, on: 'yes' }))).status, 400);
+    assert.strictEqual((await J(await as(e, ann, '/group/in', { group: gid, plan: '00000000-0000-4000-8000-000000000000', on: true }))).d.error, 'gone');
+    assert.ok((await J(await as(e, ann, '/group/share', { group: gid, plan: PLAN }))).d.same, 'the sharer pressing twice is not told someone else shared it');
+    // someone outside the group sees and changes nothing
+    const cat = await signIn(e, 'cat@example.com');
+    assert.strictEqual((await J(await as(e, cat, '/group/plans', { group: gid }))).status, 404);
+    for (const [r, b] of [['/group/share', { plan: PLAN }], ['/group/in', { plan: p.pid, on: true }], ['/group/tick', { plan: p.pid, step: 'day', done: true }], ['/group/unshare', { plan: p.pid }]])
+      assert.strictEqual((await J(await as(e, cat, r, Object.assign({ group: gid }, b)))).status, 404, r);
+    // a plan id from another group does not reach this one
+    const { e: e2 } = { e };
+    plus(e, cat);
+    const cg = (await J(await as(Object.assign({}, e2, { GROUPS_LIVE: '1' }), cat, '/group/make', { name: 'Cat\'s', display: 'Cat' }))).d.id;
+    assert.strictEqual((await J(await as(Object.assign({}, e2, { GROUPS_LIVE: '1' }), cat, '/group/tick', { group: cg, plan: p.pid, step: 'day', done: true }))).status, 404);
+  });
+
+  await t('shared ticks: anyone in the group, newest per step wins, named; the cap per plan', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const pid = (await J(await as(e, ann, '/group/share', { group: gid, plan: PLAN }))).d.pid;
+    assert.strictEqual((await J(await as(e, robin, '/group/tick', { group: gid, plan: pid, step: 'book-1', done: true }))).status, 200);
+    assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: 'learn-2', done: true }))).status, 200);
+    let tk = (await plansOf(e, ann, gid)).plans[0].ticks;
+    assert.deepStrictEqual([tk['book-1'].done, tk['book-1'].by, tk['learn-2'].by], [true, 'Robin', 'Ann'], 'both ticks kept, each with a name');
+    await new Promise(r => setTimeout(r, 3));
+    assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: 'book-1', done: false }))).status, 200);
+    tk = (await plansOf(e, robin, gid)).plans[0].ticks;
+    assert.deepStrictEqual([tk['book-1'].done, tk['book-1'].by], [false, 'Ann'], 'the later press wins');
+    // an older time never overwrites a newer one (the same rule as list-store mergeMarks)
+    e.DB.raw.prepare(`UPDATE group_plan_ticks SET at = '2999-01-01T00:00:00.000Z' WHERE step = 'learn-2'`).run();
+    const nr = await J(await as(e, robin, '/group/tick', { group: gid, plan: pid, step: 'learn-2', done: false }));
+    assert.deepStrictEqual([nr.status, nr.d.done, nr.d.newer], [200, true, true], 'told what stands, not "full"');
+    assert.strictEqual((await plansOf(e, robin, gid)).plans[0].ticks['learn-2'].done, true);
+    for (const bad of ['', 'A', 'x'.repeat(41), 5, '<b>']) assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: bad, done: true }))).status, 400);
+    assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: 'day', done: 1 }))).status, 400);
+    // the cap: up to MAX_STEPS different steps; ticking one already there still works
+    const L = require('../static/list-store.js');
+    const ins = e.DB.raw.prepare(`INSERT INTO group_plan_ticks (pid, step, done, at, mid) VALUES (?, ?, 1, '2026-01-01T00:00:00.000Z', '')`);
+    for (let i = 0; i < L.MAX_STEPS - 2; i++) ins.run(pid, 's-' + i);
+    assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: 'one-more', done: true }))).d.error, 'full ticks');
+    assert.strictEqual((await J(await as(e, ann, '/group/tick', { group: gid, plan: pid, step: 'book-1', done: true }))).status, 200);
+  });
+
+  await t('changing the shared plan\'s day starts its ticks and others\' "I\'m in" again; only the sharer can; stop sharing', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const pid = (await J(await as(e, ann, '/group/share', { group: gid, plan: PLAN }))).d.pid;
+    await as(e, robin, '/group/in', { group: gid, plan: pid, on: true });
+    await as(e, robin, '/group/tick', { group: gid, plan: pid, step: 'book-1', done: true });
+    assert.ok((await J(await as(e, ann, '/group/share', { group: gid, plan: PLAN }))).d.same, 'the same plan again changes nothing');
+    const r = await J(await as(e, ann, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { date: '2027-07-17' }) }));
+    assert.ok(r.d.updated && r.d.fresh && r.d.pid === pid);
+    const p = (await plansOf(e, robin, gid)).plans[0];
+    assert.deepStrictEqual([p.plan.date, p.in, Object.keys(p.ticks).length], ['2027-07-17', ['Ann'], 0]);
+    // a member who did not share it cannot stop it; the sharer and the owner can
+    const cat = await signIn(e, 'cat@example.com');
+    await as(e, cat, '/group/join', { token: tokOf((await invite(e, robin, gid)).link), display: 'Cat' }, { ip: 9 });
+    assert.strictEqual((await J(await as(e, cat, '/group/unshare', { group: gid, plan: pid }))).d.error, 'owner');
+    assert.strictEqual((await J(await as(e, robin, '/group/unshare', { group: gid, plan: pid }))).status, 200);
+    for (const tb of ['group_plans', 'group_plan_in', 'group_plan_ticks']) assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM ${tb}`).get().n, 0, tb);
+  });
+
+  await t('up to MAX_PLANS shared plans in a group; a closed trial keeps them readable and unchangeable', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    for (let i = 0; i < G.MAX_PLANS; i++) assert.strictEqual((await J(await as(e, i % 2 ? ann : robin, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { cid: 'act-' + i }) }))).status, 200);
+    assert.strictEqual((await J(await as(e, ann, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { cid: 'one-more' }) }))).d.error, 'full plans');
+    const closed = Object.assign({}, e, { REMINDERS_TRY_TO: ' ' });
+    const d = await plansOf(closed, ann, gid);
+    assert.ok(d.plans.length === G.MAX_PLANS && d.open === false, 'still readable');
+    const pid = d.plans[0].pid;
+    for (const [r, b] of [['/group/share', { plan: Object.assign({}, PLAN, { cid: 'z' }) }], ['/group/in', { plan: pid, on: true }], ['/group/tick', { plan: pid, step: 'day', done: true }]])
+      assert.strictEqual((await J(await as(closed, robin, r, Object.assign({ group: gid }, b)))).d.error, 'not open', r);
+    // taking things back is always allowed (review)
+    assert.strictEqual((await J(await as(closed, robin, '/group/in', { group: gid, plan: pid, on: false }))).status, 200);
+    assert.strictEqual((await J(await as(closed, robin, '/group/unshare', { group: gid, plan: pid }))).status, 200);
+  });
+
+  await t('leaving, removal, group and account deletion take shared plans with them; ticks on others\' plans stay without a name', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const rp = (await J(await as(e, robin, '/group/share', { group: gid, plan: PLAN }))).d.pid;
+    await as(e, ann, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { cid: 'anns-thing' }) });
+    await as(e, ann, '/group/in', { group: gid, plan: rp, on: true });
+    await as(e, ann, '/group/tick', { group: gid, plan: rp, step: 'book-1', done: true });
+    assert.strictEqual((await J(await as(e, ann, '/group/leave', { group: gid }))).status, 200);
+    let d = await plansOf(e, robin, gid);
+    assert.deepStrictEqual(d.plans.map(p => p.plan.cid), [PLAN.cid], 'Ann\'s shared plan went with her');
+    assert.deepStrictEqual([d.plans[0].in, d.plans[0].ticks['book-1'].done, d.plans[0].ticks['book-1'].by], [['Robin'], true, ''], 'her tick stays, nameless');
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_plan_ticks WHERE mid <> ''`).get().n, 0);
+    // removal works the same way
+    const bea = await signIn(e, 'bea@example.com');
+    await as(e, bea, '/group/join', { token: tokOf((await invite(e, robin, gid)).link), display: 'Bea' }, { ip: 8 });
+    await as(e, bea, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { cid: 'beas-thing' }) });
+    const beaM = (await mine(e, robin)).groups[0].members.find(m => m.name === 'Bea');
+    await as(e, robin, '/group/remove', { group: gid, member: beaM.mid });
+    assert.deepStrictEqual((await plansOf(e, robin, gid)).plans.map(p => p.plan.cid), [PLAN.cid]);
+    // Bea's account goes while she is in a group: her shared plan goes too
+    await as(e, bea, '/group/join', { token: tokOf((await invite(e, robin, gid)).link), display: 'Bea' }, { ip: 8 });
+    await as(e, bea, '/group/share', { group: gid, plan: Object.assign({}, PLAN, { cid: 'beas-thing' }) });
+    assert.strictEqual((await J(await as(e, bea, '/auth/delete', { confirm: true }))).status, 200);
+    assert.deepStrictEqual((await plansOf(e, robin, gid)).plans.map(p => p.plan.cid), [PLAN.cid]);
+    // tidy: rows left behind by hand go
+    e.DB.raw.prepare(`INSERT INTO group_plans (pid, group_id, mid, cid, plan, created, updated) VALUES ('p-x', ?, 'gone', 'c', '{}', 0, 0)`).run(gid);
+    e.DB.raw.prepare(`INSERT INTO group_plan_in (pid, mid, at) VALUES ('p-y', 'gone', 0)`).run();
+    e.DB.raw.prepare(`INSERT INTO group_plan_ticks (pid, step, done, at, mid) VALUES ('p-y', 's', 1, 'x', 'gone'), (?, 's2', 1, 'x', 'gone')`).run(rp);
+    await W.tidy(e);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_plans`).get().n, 1);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_plan_in`).get().n, 1);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_plan_ticks WHERE mid = 'gone' OR pid = 'p-y'`).get().n, 0);
+    // the group goes: everything in it
+    assert.strictEqual((await J(await as(e, robin, '/group/delete', { group: gid, confirm: true }))).status, 200);
+    for (const tb of ['group_plans', 'group_plan_in', 'group_plan_ticks']) assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM ${tb}`).get().n, 0, tb);
+  });
+
+  await t('changes to shared plans are throttled per account', async () => {
+    const { e, robin, gid } = await withAnn();
+    const pid = (await J(await as(e, robin, '/group/share', { group: gid, plan: PLAN }))).d.pid;
+    let r;
+    for (let i = 0; i < 300; i++) r = await J(await as(e, robin, '/group/tick', { group: gid, plan: pid, step: 'day', done: !!(i % 2) }));
+    assert.strictEqual(r.status, 429);
+    assert.strictEqual((await J(await as(e, robin, '/group/plans', { group: gid }))).status, 200, 'reading is not held up');
+  });
+
   await t('cleanName(): one line, no control or direction characters, length in characters', () => {
     assert.strictEqual(G.cleanName('  a\r\n b  ', 10), 'a b');
     assert.strictEqual(G.cleanName('\u2066x\u2069', 10), 'x');

@@ -15,6 +15,22 @@ t('kit "Got it" ticks (17 Dec 2026) are kept as plan ticks, survive clean() and 
   assert.ok(m.ticks['kit-beekeeping-smoker'].done && m.ticks['kit-hive-tool'].done, 'both items got on two devices');
   assert.ok(L.clean(list([item('x', Object.assign({}, base, { ticks: { ['kit-' + 'a'.repeat(36)]: { done: true, at: 'x' } } }))])).items[0].ticks['kit-' + 'a'.repeat(36)], 'a 40-character key is kept');
 });
+t('Plan together (§6x row 12): sharedPlan() copies only the plan, cleaned as clean() does; mergeMarks() keeps both sides', () => {
+  const it = item('take-up-beekeeping', { status: 'planned', date: '2027-03-13', until: '2027-03-14', plan_made: '2026-12-21', level: 'starter', race: 'x', note: 'private note', where: 'Leeds', with: 'some-trip', ticks: { a: { done: true, at: 't' } } });
+  assert.deepStrictEqual(L.sharedPlan(it), { cid: 'take-up-beekeeping', date: '2027-03-13', month: '', until: '2027-03-14', plan_made: '2026-12-21', level: 'starter', race: 'x' }, 'no note, place, trip or ticks');
+  assert.deepStrictEqual(L.sharedPlan(L.sharedPlan(it)), L.sharedPlan(it), 'a shared copy cleans to itself');
+  assert.strictEqual(L.sharedPlan(item('a', { date: '2027-01-01' })), null, 'a date without a saved plan is not shareable');
+  assert.strictEqual(L.sharedPlan(item('x-own', { date: '2027-01-01', plan_made: '2026-12-21' })), null, 'the reader\'s own things are not shared');
+  assert.strictEqual(L.sharedPlan({ cid: 'A B', date: '2027-01-01', plan_made: '2026-12-21' }), null);
+  assert.strictEqual(L.sharedPlan({ cid: 'a', date: '2027-02-31x', plan_made: '2026-12-21' }), null);
+  assert.strictEqual(L.sharedPlan(null), null);
+  const m = L.sharedPlan({ cid: 'a', date: '2027-01-05', month: '2027-01', plan_made: '2026-12-21', level: 'pro' });
+  assert.ok(m.date === '2027-01-05' && m.month === '' && m.level === '', 'a date wins over a month; unknown level dropped');
+  assert.ok(L.sameShared(m, { ...m }) && !L.sameShared(m, { ...m, date: '2027-01-06' }) && !L.sameShared(m, { ...m, cid: 'b' }));
+  assert.deepStrictEqual(L.mergeMarks({ a: { done: true, at: '2' }, b: { done: true, at: '1' } }, { b: { done: false, at: '3' }, c: { done: true, at: '1' } }),
+    { a: { done: true, at: '2' }, b: { done: false, at: '3' }, c: { done: true, at: '1' } });
+  assert.ok(L.okStep('entry-20270101-0') && !L.okStep('A') && !L.okStep('x'.repeat(41)) && !L.okStep(3));
+});
 t('done_on (§6x row 3): kept only on a done item, dropped when removed, newest wins in a merge', () => {
   const c = L.clean(list([item('a', { status: 'done', done_on: '2026-12-17' }), item('b', { status: 'want', done_on: '2026-12-17' }), item('c', { status: 'done', done_on: '17/12/2026' }), item('d', { status: 'done', done_on: '2026-12-17', deleted: true })]));
   assert.deepStrictEqual(c.items.map(i => i.done_on), ['2026-12-17', '', '', '']);

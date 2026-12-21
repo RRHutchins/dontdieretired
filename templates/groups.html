@@ -3,7 +3,8 @@
 {% block description %}A small private group for planning together, by invitation only.{% endblock %}
 {# §6x row 11 (21 Dec 2026): Plan together, groups and invitations. Being tried out: noindex, not in the sitemap, linked
    only from the account page for accounts that are in a group or may start one, and from invitation links. An invitation
-   link's token comes after "#": it is taken out of the address before any other script runs and no analytics load here. #}
+   link's token comes after "#": it is taken out of the address before any other script runs and no analytics load here.
+   Row 12 (21 Dec 2026): shared plans, "I'm in" and shared ticks (static/groups.js, with DDRList and DDRPlan). #}
 {% block robots %}<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">{% endblock %}
 {% block pagetype %}groups{% endblock %}
 {% block head %}<script>(function(){var m=/^#i=([A-Za-z0-9_-]{43})$/.exec(location.hash);if(m){window.__ddrInvite=m[1];history.replaceState(null,"",location.pathname+location.search);}})();</script>{% endblock %}
@@ -48,7 +49,7 @@
 
   <section data-grp-in hidden aria-labelledby="grp-in-h">
     <h2 id="grp-in-h" class="h3" tabindex="-1">Your groups</h2>
-    <p class="grp-trial">Plan together is new and being tried out. For now a group is the people in it and their names: sharing plans and talking in the group come next, and we will say here when they work.</p>
+    <p class="grp-trial">Plan together is new and being tried out. In a group you can share plans from your year, say you are in, and tick steps off together. Talking in the group comes next, and we will say here when it works.</p>
     <p data-grp-none hidden>You are not in a group yet.</p>
     <div data-grp-list></div>
 
@@ -71,4 +72,4 @@
 {% endif %}
 </div>
 {% endblock %}
-{% block scripts %}{% if accounts_api %}<script src="/static/groups.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}
+{% block scripts %}{% if accounts_api %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/groups.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}
