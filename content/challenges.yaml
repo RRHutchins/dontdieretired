@@ -14212,16 +14212,33 @@
   company: solo
   regions:
   - anywhere
-  why: Artificial intelligence is easier to judge once you know roughly how it works. This free course from the University of Helsinki needs no programming and no maths beyond school level.
+  why: Artificial intelligence is easier to judge once you know roughly how it works, and this free course from the University of Helsinki and MinnaLearn explains it without programming. Finish it and you
+    get a free certificate, plus the option of 2 university credits.
   start:
-  - Sign up for Introduction to AI on the Elements of AI site.
-  - Work through one chapter a week and do the exercises, not just the reading.
-  - 'Explain one idea from each chapter to someone else: it shows you what has stuck.'
+  - Sign up for Introduction to AI on the Elements of AI site and block out a few study slots each week.
+  - Work through one chapter at a time, keep a pen and paper beside you, and do the exercises, not just the reading.
+  - Give at least three peer reviews on each peer-reviewed exercise, because the FAQ says you need them to get the certificate.
   links:
   - label: 'Elements of AI: free online course'
     url: https://www.elementsofai.com/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-21'
+  - label: 'Elements of AI: how to get ECTS credits'
+    url: https://www.elementsofai.com/faq/how-can-i-get-ects-credits
+    region: any
+    checked: '2026-12-21'
+  - label: 'OpenLearn: An introduction to artificial intelligence'
+    url: https://www.open.edu/openlearn/education-development/ai-matters
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Coursera: AI For Everyone'
+    url: https://www.coursera.org/learn/ai-for-everyone
+    region: us
+    checked: '2026-12-21'
+  - label: 'Microsoft Learn: Explore AI basics'
+    url: https://learn.microsoft.com/en-us/training/modules/explore-ai-basics
+    region: any
+    checked: '2026-12-21'
   guide: ai-after-50-the-complete-guide
   kit:
   - name: Book about artificial intelligence
@@ -14230,6 +14247,148 @@
   - name: Study notebook
     why: for notes and exercise answers as you go
     url: https://www.amazon.co.uk/s?k=study+notebook
+  seo_title: 'Elements of AI free course: is it worth it?'
+  description: What the free Elements of AI course covers, how long it takes, the free certificate and 2 ECTS credits, and how it compares with other free AI courses.
+  detail:
+  - h: What Elements of AI is, and who runs it
+    p:
+    - Elements of AI is a free online introduction to artificial intelligence created by MinnaLearn and the University of Helsinki. The University of Helsinki says the two launched it in 2018, and that
+      by May 2023 more than one million people from 170 countries had taken it and it had been translated into 26 languages. The course site now says over 2 million students have signed up.
+    - It comes in two parts. Introduction to AI is for anyone, with no complicated math or programming. Building AI is the follow-on, covering the algorithms that make AI methods possible, and the site
+      recommends some basic Python for it.
+    - It is a course about how AI works and what it means for society, not a lesson in using chatbots. If you mainly want to get better at using an AI assistant, our page on beginner AI fluency courses
+      covers that.
+  - h: What the six chapters cover
+    p:
+    - 'The course outline published by its lead instructor, Teemu Roos of the University of Helsinki''s Department of Computer Science, lists six chapters: What is AI?, AI problem solving, Real world AI,
+      Machine learning, Neural networks, and Implications.'
+    - The learning objectives in that outline run from telling realistic from unrealistic AI, through the Turing test and the Chinese room, search and game trees, probability and Bayes' rule, to the nearest
+      neighbor method, linear and logistic regression, and neural networks. The last chapter turns to predicting the future and judging claims about AI, then to algorithmic bias, AI-generated content, privacy
+      and work.
+    - The course FAQ says some basic math is needed but nothing advanced, and some exercises ask you to draw with pen and paper.
+  - h: Time, passing, the certificate and credits
+    p:
+    - The course is self-paced. The FAQ estimates about 4 to 8 hours for each part of Introduction to AI and recommends finishing in six weeks, but it also says there is no hard cutoff and your progress
+      stays available afterward. Building AI is bigger, at about 50 hours, depending on the difficulty level you choose and whether you do the optional project.
+    - To pass Introduction to AI you must complete at least 90% of the exercises and get 50% of them right. Five exercises are peer-reviewed, and each counts only after you have given at least three reviews
+      and received at least two.
+    - The Introduction to AI certificate is free and appears on your profile page once your answers are confirmed. The FAQ says your score does not appear on it. Building AI's content is free too, but its
+      shareable certificate costs €50 including VAT where applicable.
+    - 'Credits are the unusual part. The FAQ says the University of Helsinki Open University will issue a transcript free of charge: 2 ECTS credits for Introduction to AI, and 1 or 2 for Building AI at
+      intermediate or advanced level (none at beginner level). You apply through the mooc.fi profile page with strong electronic identification, such as Finland''s Suomi.fi or a European eIDAS ID, and the
+      FAQ warns that without it the process may take several weeks. ECTS is the European credit system; ask your own college whether it will count them.'
+  - h: Elements of AI compared with other free beginner courses
+    table:
+      head:
+      - Course
+      - Who runs it
+      - Length, as listed
+      - Certificate or credit
+      - Cost (as last listed)
+      rows:
+      - - Elements of AI, Introduction to AI
+        - University of Helsinki and MinnaLearn
+        - About 4 to 8 hours for each part of the course, six weeks suggested, self-paced
+        - Free certificate; 2 ECTS credits through the University of Helsinki Open University
+        - Free
+      - - Elements of AI, Building AI
+        - University of Helsinki and MinnaLearn
+        - About 50 hours; basic Python recommended
+        - Certificate €50; 1 to 2 ECTS credits at intermediate or advanced level
+        - Course free; certificate €50
+      - - AI For Everyone
+        - DeepLearning.AI on Coursera, taught by Andrew Ng
+        - 7 hours, 4 modules, beginner level
+        - Shareable certificate
+        - First module free to preview; full course and certificate need payment
+      - - An introduction to artificial intelligence
+        - OpenLearn (The Open University)
+        - 6 hours over 2 weeks, Level 1 introductory
+        - Free Statement of Participation
+        - Free
+      - - Introduction to Generative AI
+        - Google Skills
+        - 45 minutes, introductory
+        - Badge
+        - No cost stated on the course page
+      - - Explore AI basics (AI Fluency)
+        - Microsoft Learn
+        - 58 minutes, 11 units
+        - None described on the page
+        - No cost stated for the module
+    after: Coursera replaced its old free audit option with a free preview of the first module in August 2025, so older advice to audit AI For Everyone for free no longer holds. Of these, only Elements
+      of AI offers university credits.
+  - h: Is it worth it? The honest hard parts
+    p:
+    - It is a real course, not a video playlist. The exercises are marked, a few need written answers that other students review, and you have to complete nine in ten of them. The course's own advice is
+      to set aside a few study slots each week, study with others if you can, and not worry about mistakes.
+    - In return you get more depth than the short courses in the table, a free certificate and the chance of university credits, which none of the others offer. If you want something lighter first, OpenLearn's
+      six-hour course or one of the under-an-hour modules from Google or Microsoft is a gentler start.
+  faq:
+  - q: Is Elements of AI really free?
+    a: Yes. Introduction to AI and its certificate are free, and so is the Building AI course content. Only the shareable Building AI certificate costs €50.
+  - q: How long does Elements of AI take?
+    a: It is self-paced. The FAQ estimates about 4 to 8 hours for each part of Introduction to AI and suggests finishing in six weeks, with no hard cutoff. Building AI takes about 50 hours.
+  - q: Do you get ECTS credits for Elements of AI?
+    a: The FAQ says the University of Helsinki Open University issues 2 ECTS credits for Introduction to AI free of charge. You apply through mooc.fi with strong electronic identification, or the process
+      may take several weeks. Credits apply to the Global, Finnish or Swedish versions of the course.
+  - q: Do you need math or programming for Elements of AI?
+    a: Not for Introduction to AI, which needs some basic math but no programming. Building AI has three levels, and the intermediate and advanced ones use Python.
+  - q: Is there a certificate for Elements of AI?
+    a: Yes. Once you pass, the free Introduction to AI certificate appears on your profile page.
+  - q: Is Coursera's AI For Everyone free?
+    a: Not in full. Since August 2025 Coursera lets you preview the first module of most courses free, but the full course and certificate need payment unless you get financial aid.
+  sources:
+  - label: Elements of AI, Home
+    url: https://www.elementsofai.com/
+    checked: '2026-12-21'
+  - label: Elements of AI, How many hours will the course take?
+    url: https://www.elementsofai.com/faq/how-many-hours-will-the-course-take
+    checked: '2026-12-21'
+  - label: Elements of AI, How can I get ECTS credits?
+    url: https://www.elementsofai.com/faq/how-can-i-get-ects-credits
+    checked: '2026-12-21'
+  - label: Elements of AI, I have passed an Elements of AI course, where is my certificate?
+    url: https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2
+    checked: '2026-12-21'
+  - label: Elements of AI, What are the requirements for completing the Introduction to AI and Building AI courses?
+    url: https://www.elementsofai.com/faq/what-are-the-requirements-for-completing-the-introduction-to-ai-and-building-ai-courses-2
+    checked: '2026-12-21'
+  - label: Elements of AI, I signed up for the 6-week course but couldn't finish on time, what happens now?
+    url: https://www.elementsofai.com/faq/i-signed-up-for-the-6-week-course-but-couldnt-finish-on-time-what-happens-now
+    checked: '2026-12-21'
+  - label: Elements of AI, Is there any math in the course?
+    url: https://www.elementsofai.com/faq/is-there-any-math-in-the-course
+    checked: '2026-12-21'
+  - label: Elements of AI, How can I make the most out of the Elements of AI courses?
+    url: https://www.elementsofai.com/faq/how-to-make-the-most-out-of-elements-of-ai
+    checked: '2026-12-21'
+  - label: University of Helsinki (Teemu Roos), Elements of AI learning objectives
+    url: https://www.cs.helsinki.fi/u/ttonteri/elements/elements_objectives.pdf
+    checked: '2026-12-21'
+  - label: University of Helsinki, Elements of AI has introduced one million people to the basics of artificial intelligence
+    url: https://www.helsinki.fi/en/news/artificial-intelligence/elements-ai-has-introduced-one-million-people-basics-artificial-intelligence
+    checked: '2026-12-21'
+  - label: Coursera, AI For Everyone
+    url: https://www.coursera.org/learn/ai-for-everyone
+    checked: '2026-12-21'
+  - label: Coursera Blog, Introducing Coursera's new course preview experience
+    url: https://blog.coursera.org/introducing-courseras-new-course-preview-experience
+    checked: '2026-12-21'
+  - label: OpenLearn, An introduction to artificial intelligence
+    url: https://www.open.edu/openlearn/education-development/ai-matters
+    checked: '2026-12-21'
+  - label: Google Skills, Introduction to Generative AI
+    url: https://www.skills.google/paths/118/course_templates/536?locale=en
+    checked: '2026-12-21'
+  - label: Microsoft Learn, Explore AI basics
+    url: https://learn.microsoft.com/en-us/training/modules/explore-ai-basics
+    checked: '2026-12-21'
+  related:
+  - take-an-ai-fluency-course
+  - learn-with-an-ai-tutor
+  - finish-a-university-mooc
+  - learn-to-spot-ai-fakes
 - id: plan-a-project-with-ai
   title: Plan a real project with an AI assistant, and check its work
   category: ai
@@ -14241,20 +14400,41 @@
   company: solo
   regions:
   - anywhere
-  why: The quickest way to find out what these assistants are good for is to give one a job you actually need doing. Checking what it tells you is half the skill, and it is learned by doing.
+  why: The quickest way to find out what these assistants are good for is to give one a job you actually need doing, such as a trip, a garden bed or a family gathering. Checking what it tells you is half
+    the skill, and the makers themselves say their assistants can make mistakes.
   start:
-  - Read our guide to a first conversation with an AI assistant.
-  - 'Ask it to plan something real: a trip, a garden bed, a family gathering.'
-  - Pick three facts from its answer and check each against a source you trust.
+  - Read our guide to a first conversation with an AI assistant, then write down the project, the budget, the dates and anything that cannot change.
+  - Ask the assistant for a plan as a table, with a column for what it is assuming and what you should check.
+  - Pick three facts from its answer, such as an opening time, a price and an entry rule, and check each one on the official page before you book or buy.
   links:
   - label: 'Our guide: your first conversation with an AI assistant'
     url: https://dontdieretired.com/ai/your-first-conversation-with-an-ai-assistant/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-21'
   - label: 'Our guide: when AI gets it wrong, and how to check'
     url: https://dontdieretired.com/ai/when-ai-gets-it-wrong-how-to-check/
     region: any
-    checked: '2026-10-06'
+    checked: '2026-12-21'
+  - label: 'NCSC: ChatGPT and LLMs, what''s the risk?'
+    url: https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: about Foreign Office travel advice'
+    url: https://www.gov.uk/foreign-travel-advice-guide
+    region: uk
+    checked: '2026-12-21'
+  - label: 'New York State: sharing personal information with AI chatbots'
+    url: https://dos.ny.gov/news/consumer-alert-nys-department-states-division-consumer-protection-cautions-against-sharing
+    region: us
+    checked: '2026-12-21'
+  - label: 'U.S. State Department: International Travel Checklist'
+    url: https://travel.state.gov/checklist
+    region: us
+    checked: '2026-12-21'
+  - label: 'Princeton University Library: the SIFT method'
+    url: https://libguides.princeton.edu/medialiteracy/sift
+    region: any
+    checked: '2026-12-21'
   guide: your-first-conversation-with-an-ai-assistant
   kit:
   - name: Project planner notebook
@@ -14263,6 +14443,135 @@
   - name: Book about using AI assistants
     why: how to ask good questions and check the answers
     url: https://www.amazon.co.uk/s?k=book+using+ai+chatgpt+beginners
+  seo_title: How to use ChatGPT or AI to plan a trip or project
+  description: A step-by-step way to plan a trip, garden or family event with ChatGPT, Gemini, Copilot or Claude, check three facts, and keep private details out.
+  detail:
+  - h: What these assistants are good for, and what they get wrong
+    p:
+    - An AI assistant is good at turning a loose idea into a first draft of a plan, a list or a timetable, and at changing it when you push back. It is not a reliable source of facts, and its makers say
+      so on their own help pages.
+    - OpenAI says ChatGPT can make up things like quotes or citations, so it should not be your only source for research. Google says Gemini can hallucinate and present inaccurate information as factual.
+      Microsoft's terms of use say Copilot can make mistakes and tell you to verify the information before you rely on it. Anthropic says Claude can give incorrect or misleading answers, that you should
+      not rely on it as a single source of truth, and that high-stakes advice deserves careful scrutiny.
+    - The facts most likely to be wrong in a plan are the ones that change. Opening times, prices, timetables, entry rules and anything about a named person all need checking.
+  - h: A worked method, step by step
+    list:
+    - 'Brief it like a helper. Google''s prompt tips suggest covering persona, task, context and format. For a trip that might be: "You are helping me plan four days in York in May for two people who like
+      history and do not drive. Budget about £600 (about $770) for hotel and food. Give me a day-by-day plan as a table."'
+    - Give it the fixed points. Dates, budget, who is coming, mobility needs and anything that cannot move go in the first message. Leave out names, addresses and account details (see below).
+    - Ask what it is assuming. A follow-up such as "List every fact in this plan that I should check before booking, and where I would check it" turns the hidden guesses into a to-do list.
+    - Iterate. Google's tips note that first prompts are usually short and better ones run to about 21 words, so add detail and ask again rather than starting over.
+    - Check three facts, then make the plan yours. Copy the parts you keep into your own notes and change them by hand once you have checked them.
+  - h: How to check three facts
+    p:
+    - Princeton University Library's media literacy guide explains a method called SIFT, credited to the researcher Mike Caulfield. Stop before you act on a claim. Investigate the source. Find better coverage,
+      checking several reputable sources rather than one. Trace claims, quotes and media back to the original, to see whether they were changed or taken out of context.
+    - For a plan, that means leaving the chat and opening the official page for each fact. Check opening times and prices on the venue's own site, and timetables with the operator. If an assistant cites
+      a source, open it, because Anthropic notes the original page may hold context a summary leaves out.
+    - For a trip abroad, check entry rules with your own government. In the UK, the Foreign, Commonwealth & Development Office travel advice on GOV.UK covers entry requirements, safety and health, and you
+      can sign up for email alerts for a country. In the US, the State Department's International Travel Checklist says to review entry, exit and visa requirements and the travel advisory level, warns that
+      some countries want a passport valid for at least six more months, and suggests enrolling in STEP for alerts.
+  - h: What not to paste in
+    p:
+    - Treat a chat like a postcard. The UK's National Cyber Security Centre says your query will be visible to the organization providing the service, will almost certainly be used to develop the service
+      at some point, and may be hacked, leaked or accidentally made public. It recommends not including sensitive information in queries to public chatbots.
+    - New York State's Division of Consumer Protection lists what to keep out, including Social Security numbers, names, addresses and dates of birth, account numbers, health information, legal documents,
+      usernames and passwords, and an official it quotes adds driver's license, passport and credit card numbers. (The nearest UK equivalent of a Social Security number is your National Insurance number.)
+      It also says many chatbots may save chats and use them for training by default, so change the privacy and training settings if the service allows it.
+    - None of that stops you planning. "Two adults, one uses a walking stick" tells the assistant what it needs without a name or a date of birth.
+  - h: The free versions compared
+    table:
+      head:
+      - Assistant
+      - Made by
+      - What the free version includes, as listed
+      - Limits, as listed
+      - Cost (as last listed)
+      rows:
+      - - ChatGPT
+        - OpenAI
+        - Web search, file and image uploads, image creation, data analysis, 512 MB library
+        - Everyday text messages unlimited subject to abuse safeguards; separate limits on images, uploads and analysis; ads may appear in some countries
+        - Free; paid plan price not confirmed on an OpenAI page today
+      - - Gemini
+        - Google
+        - Image generation and editing, Deep Research, Gemini Live, Canvas, 15 GB of Google storage
+        - Compute-based limits that refresh every 5 hours up to a weekly cap; rate limits may apply; Google AI plans are for ages 18 and over
+        - Free with a Google Account; Google AI Plus $4.99 a month (about £3.90) on the US page
+      - - Copilot
+        - Microsoft
+        - Not itemized on the pricing page
+        - A limited free version subject to available capacity and limits; terms say you must be at least 13, sometimes older
+        - Free; Microsoft 365 Personal $9.99 a month (about £7.80) on the US page
+      - - Claude
+        - Anthropic
+        - Web search, file creation, memory, connections to apps, Artifacts, up to 5 projects
+        - Limited usage every 5 hours and every week; no numbers given
+        - Free; Pro $20 a month (about £16) billed monthly
+    after: Each company lists more than this on its own page, and free allowances change often, so check before you rely on one. Paid prices are from US pages; UK prices are set separately. This table describes
+      what each lists, not which is better.
+  faq:
+  - q: Can I use ChatGPT to plan a trip?
+    a: Yes, as a first draft. Give it your dates, budget and must-dos, ask for a day-by-day table, then check opening times, prices and entry rules on the official pages, because OpenAI says ChatGPT can
+      make things up.
+  - q: Is it safe to put personal information into ChatGPT or Gemini?
+    a: Keep it general. The NCSC says queries are visible to the provider and may be leaked, and New York's consumer protection division says not to share ID numbers, account details, health information
+      or passwords.
+  - q: How do I check if what AI tells me is true?
+    a: Open the original source yourself. Princeton University Library's SIFT method says to stop, investigate the source, find better coverage and trace claims back to their original context.
+  - q: Is the free version of ChatGPT, Gemini, Copilot or Claude enough?
+    a: For planning one project, each has a free version. Each also has usage limits, which the table above sets out as the companies list them.
+  - q: What is a good prompt for planning a project with AI?
+    a: Say who it is helping, what the task is, the context (dates, budget, who is involved) and the format you want, such as a table. Then ask it to list every fact you should check.
+  safety: Do not paste Social Security, National Insurance or account numbers, passwords or health records into a chatbot; the NCSC says queries are visible to the provider and may be hacked or leaked.
+  sources:
+  - label: OpenAI Help Center, Does ChatGPT tell the truth?
+    url: https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+    checked: '2026-12-21'
+  - label: Gemini Apps Help, Learn about responses from Gemini Apps
+    url: https://support.google.com/gemini/answer/16279220?hl=en
+    checked: '2026-12-21'
+  - label: Microsoft, Copilot Terms of Use
+    url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse
+    checked: '2026-12-21'
+  - label: Claude Help Center, Claude is providing incorrect or misleading responses. What's going on?
+    url: https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on
+    checked: '2026-12-21'
+  - label: Google, 5 tips for writing great prompts for Gemini in the Workspace side panel
+    url: https://blog.google/products/workspace/google-gemini-workspace-ai-prompt-tips/
+    checked: '2026-12-21'
+  - label: Princeton University Library, SIFT (Media Literacy research guide)
+    url: https://libguides.princeton.edu/medialiteracy/sift
+    checked: '2026-12-21'
+  - label: National Cyber Security Centre, ChatGPT and LLMs, what's the risk?
+    url: https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk
+    checked: '2026-12-21'
+  - label: New York State Department of State, Consumer alert on sharing personal information with AI chatbots
+    url: https://dos.ny.gov/news/consumer-alert-nys-department-states-division-consumer-protection-cautions-against-sharing
+    checked: '2026-12-21'
+  - label: GOV.UK, About Foreign, Commonwealth & Development Office travel advice
+    url: https://www.gov.uk/foreign-travel-advice-guide
+    checked: '2026-12-21'
+  - label: U.S. Department of State, International Travel Checklist
+    url: https://travel.state.gov/checklist
+    checked: '2026-12-21'
+  - label: OpenAI Help Center, ChatGPT Free Tier FAQ
+    url: https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+    checked: '2026-12-21'
+  - label: Google, Gemini subscriptions (US)
+    url: https://gemini.google/us/subscriptions/?hl=en
+    checked: '2026-12-21'
+  - label: Microsoft, Copilot pricing for individuals (US)
+    url: https://www.microsoft.com/en-us/copilot/pricing/individuals
+    checked: '2026-12-21'
+  - label: Anthropic, Claude pricing
+    url: https://claude.com/pricing
+    checked: '2026-12-21'
+  related:
+  - take-an-ai-fluency-course
+  - write-with-an-ai-assistant
+  - build-an-ai-notebook-from-your-own-documents
+  - solo-trip
 - id: get-your-state-pension-forecast
   title: Get your State Pension forecast or Social Security statement
   category: money
@@ -14816,17 +15125,174 @@
   company: solo
   regions:
   - uk
-  why: Jobs from decades ago often came with a pension that has been quietly sitting there since you left. The government's tracing service gives you contact details for a scheme from nothing more than an employer's name.
+  - us
+  why: The Pensions Policy Institute estimates that more than three million UK workplace pension pots have lost touch with their owners, and in the US the PBGC holds unclaimed benefits for people who were
+    not paid when their plan ended. None of the official tracing routes in either country lists a fee, and most start from an employer's name or your own name and Social Security number.
   start:
-  - List every employer you have worked for, with rough dates.
-  - Search the GOV.UK Pension Tracing Service for each one you have no paperwork for.
-  - Write to each scheme with your details and ask for a statement.
+  - List every employer you have worked for, with rough dates, and cross one off only if you are sure you had no pension there or took a refund.
+  - In the UK, look up each scheme on the GOV.UK Pension Tracing Service; in the US, search the Department of Labor's Retirement Savings Lost and Found and the PBGC's unclaimed benefits database.
+  - Write to each scheme with your National Insurance or Social Security number, past names and addresses and the dates you worked there, and ask what you hold.
   links:
   - label: 'GOV.UK: find pension contact details (Pension Tracing Service)'
     url: https://www.gov.uk/find-pension-contact-details
     region: uk
-    checked: '2026-10-06'
+    checked: '2026-12-21'
+  - label: 'MoneyHelper: how to find old or lost pensions'
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/pension-problems/tracing-and-finding-lost-pensions
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Pensions Dashboards Programme: launch expected summer 2027'
+    url: https://www.pensionsdashboardsprogramme.org.uk/publications/news/first-pensions-dashboard-expected-to-launch-in-summer-2027
+    region: uk
+    checked: '2026-12-21'
+  - label: 'FCA: pension scams'
+    url: https://www.fca.org.uk/consumers/pension-scams
+    region: uk
+    checked: '2026-12-21'
+  - label: 'US Department of Labor: Retirement Savings Lost and Found'
+    url: https://lostandfound.dol.gov/
+    region: us
+    checked: '2026-12-21'
+  - label: 'PBGC: search for unclaimed retirement benefits'
+    url: https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/search-unclaimed
+    region: us
+    checked: '2026-12-21'
+  - label: 'NAUPA: search your state for unclaimed property'
+    url: https://unclaimed.org/search/
+    region: us
+    checked: '2026-12-21'
   guide: finding-lost-pensions-and-retirement-accounts
+  seo_title: How to find a lost pension (UK and US), free routes
+  description: How to find a lost pension or old 401(k) for free in the UK and US, the official tracing services side by side, what to send a scheme and scams to avoid.
+  detail:
+  - h: How much is out there, and what tracing really does
+    p:
+    - In October 2026 the Pensions Policy Institute put the number of lost UK pension pots at 3,004,370, with a lower-bound value of £18.7 billion (about $23.9 billion) and an average pot of £6,220 (about
+      $7,962). It says 81.88% of lost pots belong to people under 55, and that people over 75 have the highest share of pots considered lost, at 13%.
+    - Be clear about what the tracing services do. GOV.UK says its Pension Tracing Service gives contact details for a scheme but will not tell you whether you have a pension or what it is worth. The US
+      Department of Labor says the same of its database, it is an information database only, and only the plan administrator can tell you if you still have benefits to claim.
+    - So the real work is a short run of letters and phone calls. MoneyHelper's advice is to start by listing all the employers you have had, find the provider's name from old paperwork, former employers
+      or colleagues, then contact the provider.
+  - h: Every free tracing route, side by side
+    table:
+      head:
+      - Route
+      - Country
+      - What it finds
+      - What you need
+      - Cost
+      rows:
+      - - GOV.UK Pension Tracing Service
+        - UK
+        - Contact details for a workplace or personal pension scheme, not whether you have a pension or its value
+        - The name of an employer or pension provider
+        - No fee listed; phone 0800 731 0175, Monday to Friday 10am to 3pm
+      - - MoneyHelper
+        - UK
+        - Guidance on tracing, plus a pointer to the Pension Protection Fund list if the employer went bust
+        - Nothing; phone 0800 011 3797, webchat or WhatsApp
+        - Free
+      - - MoneyHelper Pensions Dashboard
+        - UK
+        - All your connected pensions in one place, including ones you have lost touch with
+        - Not yet open to the public; expected summer 2027
+        - Not yet available
+      - - Retirement Savings Lost and Found (Department of Labor)
+        - US
+        - Private-sector employer or union plans linked to your Social Security number, including traditional pensions and 401(k)s; not IRAs, government plans or Social Security
+        - A verified Login.gov account
+        - No fee
+      - - PBGC unclaimed retirement benefits search
+        - US
+        - Benefits the PBGC holds for people who were not paid when their plan ended
+        - Your last name and the last four digits of your Social Security number
+        - No fee listed
+      - - State unclaimed property offices (via unclaimed.org or MissingMoney.com)
+        - US
+        - Money states hold, such as uncashed payroll checks, stocks and credit balances; a separate clearinghouse is where retirement plans report uncashed distribution checks
+        - A search in each state you have lived or done business in
+        - Free on official state sites
+    after: The PBGC and the Department of Labor both say a match is not proof of money owed; the scheme or plan administrator has the final word.
+  - h: What to send a scheme
+    list:
+    - Your National Insurance number (UK) or Social Security number (US).
+    - Any previous names and addresses.
+    - The dates you worked for the company.
+    - When you think the pension was set up.
+    - A request for a statement of what you hold, and in the US, whether benefits were paid out, rolled over or turned into an annuity, which the Department of Labor says can already have happened.
+  - h: When the trail goes cold
+    p:
+    - Companies merge and change names. MoneyHelper points to the Association of British Insurers' website for a provider that has changed name or merged, to Gretel, which it describes as a free service
+      to trace lost pensions, accounts and investments, and to the Pension Protection Fund's list of schemes if your employer went bust, where the scheme may have been transferred to the PPF to run.
+    - In the US, the Lost and Found data comes from old Form 8955-SSA filings and may have outdated contact details, and you can search only your own Social Security number, not a late spouse's. The PBGC
+      says that if you find nothing, your plan may be a multiemployer plan, on which it has no information, and suggests the Pension Counseling and Information Program for free legal help. You can also
+      ask the Department of Labor's benefits advisers on 1-866-444-3272.
+  - h: The pensions dashboard, and the scams to avoid
+    p:
+    - The UK's MoneyHelper Pensions Dashboard will show your pensions in one place, but not yet. On 19 November 2026 the Pensions Dashboards Programme said it is now expected to become publicly available
+      in summer 2027, with more than 2,400 schemes and providers connected, covering over 75 million records, after the connection deadline passed on 31 October 2026. Until it opens, the tracing service
+      and a letter to each scheme are still the way.
+    - Lost money attracts fraudsters. The FCA says an unexpected offer of a free pension review is likely to be a scam, that a cold call about your pension is illegal and probably a scam, and that you should
+      check any firm with its Firm Checker; report to the FCA on 0800 111 6768 and, if you have lost money, to Report Fraud. In the US, the FTC says every state lets you search for unclaimed funds for free
+      and the government won't call or text asking you to pay to search; report scams at ReportFraud.ftc.gov.
+  faq:
+  - q: How do I find a lost pension in the UK?
+    a: Use the GOV.UK Pension Tracing Service with the name of the employer or pension provider to get the scheme's contact details, then write to the scheme. You can also phone the service on 0800 731
+      0175, Monday to Friday, 10am to 3pm.
+  - q: Can I find a lost pension with my National Insurance number?
+    a: The Pension Tracing Service asks for the name of an employer or pension provider. Once you have the scheme's details, MoneyHelper says the provider may ask for your National Insurance number, previous
+      names and addresses and the dates you worked there.
+  - q: How do I find an old 401(k) from a previous employer?
+    a: Search the Department of Labor's Retirement Savings Lost and Found with a verified Login.gov account, then contact the plan administrator it lists. It covers private-sector employer and union plans,
+      but not IRAs or government plans.
+  - q: Is the pensions dashboard available yet?
+    a: No. The Pensions Dashboards Programme said on 19 November 2026 that the MoneyHelper Pensions Dashboard is expected to become publicly available in summer 2027, and the government has promised six
+      months' notice of the launch date.
+  - q: Should I pay a company to trace my pension?
+    a: The official routes in this guide list no fee. The Department of Labor warns not to pay anyone who says they can recover funds for you, and the FTC says every state lets you search for unclaimed
+      money for free.
+  - q: How much money is in lost pensions in the UK?
+    a: The Pensions Policy Institute's October 2026 report puts it at a lower-bound £18.7 billion (about $23.9 billion) across 3,004,370 lost pots, an average of £6,220 (about $7,962) each.
+  safety: You do not need to pay anyone to find a pension; the Department of Labor says it charges no fee and not to pay anyone who claims to recover funds on its behalf, and the FCA says a cold call about
+    your pension is illegal and probably a scam.
+  sources:
+  - label: GOV.UK, Find pension contact details
+    url: https://www.gov.uk/find-pension-contact-details
+    checked: '2026-12-21'
+  - label: MoneyHelper, How to find old or lost pensions
+    url: https://www.moneyhelper.org.uk/en/pensions-and-retirement/pension-problems/tracing-and-finding-lost-pensions
+    checked: '2026-12-21'
+  - label: Pensions Policy Institute, Lost Pensions 2026 press release (12 October 2026)
+    url: https://www.pensionspolicyinstitute.org.uk/media/rninjtqm/20261012-lost-pensions-press-release.pdf
+    checked: '2026-12-21'
+  - label: Pensions Dashboards Programme, First pensions dashboard expected to launch in summer 2027
+    url: https://www.pensionsdashboardsprogramme.org.uk/publications/news/first-pensions-dashboard-expected-to-launch-in-summer-2027
+    checked: '2026-12-21'
+  - label: U.S. Department of Labor, Retirement Savings Lost and Found Database
+    url: https://lostandfound.dol.gov/
+    checked: '2026-12-21'
+  - label: PBGC, Find unclaimed retirement benefits
+    url: https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/search-unclaimed
+    checked: '2026-12-21'
+  - label: PBGC, Tips for finding an unclaimed retirement benefit
+    url: https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/tips
+    checked: '2026-12-21'
+  - label: NAUPA, unclaimed.org
+    url: https://unclaimed.org/
+    checked: '2026-12-21'
+  - label: NAUPA, Search for unclaimed property
+    url: https://unclaimed.org/search/
+    checked: '2026-12-21'
+  - label: Financial Conduct Authority, Pension scams
+    url: https://www.fca.org.uk/consumers/pension-scams
+    checked: '2026-12-21'
+  - label: Federal Trade Commission, How to handle unexpected calls about unclaimed funds
+    url: https://consumer.ftc.gov/consumer-alerts/2026/03/how-handle-unexpected-calls-about-unclaimed-funds
+    checked: '2026-12-21'
+  related:
+  - book-a-pension-wise-appointment
+  - get-your-state-pension-forecast
+  - learn-to-spot-a-scam
 - id: start-a-small-business
   title: Start a small business and make your first sale
   category: earn
@@ -14841,22 +15307,42 @@
   - us
   why: Turning something you know into something a stranger pays for is a real test of an idea. The first sale, however small, tells you more than any business plan.
   start:
-  - Read the official government guide to setting up a business in your country.
-  - Write one page covering what you sell, to whom, and what it costs you.
-  - Register in the way the guide describes, then ask for a free mentor if one is offered.
+  - Write one page on what you will sell, to whom, and what it costs you to make or deliver.
+  - Choose a structure, usually sole trader or limited company in the UK, sole proprietorship or LLC in the US, and register as the official guide for it describes.
+  - Book a free session with the Business Support Service or a Business & IP Centre in the UK, or a SCORE mentor in the US.
   links:
   - label: 'GOV.UK: set up a business'
     url: https://www.gov.uk/set-up-business
     region: uk
-    checked: '2026-10-06'
-  - label: 'US Small Business Administration: business guide'
-    url: https://www.sba.gov/business-guide
+    checked: '2026-12-21'
+  - label: 'GOV.UK: register as a sole trader'
+    url: https://www.gov.uk/become-sole-trader/register-sole-trader
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Business Support Service (England): talk to a free adviser'
+    url: https://www.business.gov.uk/campaign/business-support-service/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'British Library: Business & IP Centre'
+    url: https://www.bl.uk/business-and-ip-centre
+    region: uk
+    checked: '2026-12-21'
+  - label: 'US Small Business Administration: choose a business structure'
+    url: https://www.sba.gov/business-guide/launch-your-business/choose-business-structure
     region: us
-    checked: '2026-10-06'
+    checked: '2026-12-21'
+  - label: 'IRS: get an employer identification number (free)'
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number
+    region: us
+    checked: '2026-12-21'
   - label: 'SCORE: find a business mentor'
     url: https://www.score.org/find-mentor
     region: us
-    checked: '2026-10-06'
+    checked: '2026-12-21'
+  - label: 'US Small Business Administration: find local assistance'
+    url: https://www.sba.gov/counseling/local-assistance/
+    region: us
+    checked: '2026-12-21'
   guide: starting-a-business-after-50
   story: natalie-brock-flower-farm-at-51
   kit:
@@ -14869,6 +15355,147 @@
   - name: Card reader
     why: for taking card payments at markets and events
     url: https://www.amazon.co.uk/s?k=card+reader+small+business
+  seo_title: 'How to start a small business: first steps (UK and US)'
+  description: How to start a small business in the UK or US, sole trader, limited company or LLC, registering for tax, the real fees today and where to get free help.
+  detail:
+  - h: What starting really involves
+    p:
+    - Most small businesses start simply. GOV.UK calls sole trader the simplest structure to set up and keep records for, and says you can trade straight away. In the US, the SBA says you are automatically
+      a sole proprietor if you do business without registering as any other kind of business.
+    - The catch with the simple route is personal risk. GOV.UK says a sole trader is personally responsible for all of the debts of the business, and the SBA says a sole proprietor can be held personally
+      liable for the business's debts and obligations. A limited company or LLC changes that, at the cost of more paperwork.
+    - Tax arrives sooner than people expect. In the UK you must register for Self Assessment once you earn more than £1,000 (about $1,280) in a tax year. In the US, the IRS says self-employment tax applies
+      once your net earnings from self-employment are $400 (about £313) or more. This guide is general information; check with HMRC or the IRS, or a qualified accountant, about your own case.
+  - h: Business structures compared, UK and US
+    table:
+      head:
+      - Structure
+      - Country
+      - Setting up
+      - Personal liability
+      - Tax basics
+      rows:
+      - - Sole trader
+        - UK
+        - Trade straight away; register for Self Assessment with HMRC if you earn more than £1,000 (about $1,280) in a tax year
+        - You are personally responsible for all of the business's debts
+        - You pay tax on profits through a Self Assessment tax return
+      - - Limited company
+        - UK
+        - Register with Companies House before trading; £100 (about $128) online, £124 (about $159) on paper, then a £50 (about $64) online confirmation statement each year
+        - Owners are liable only up to the value of their financial investment
+        - The company pays Corporation Tax and files accounts; directors may owe Income Tax and National Insurance depending on whether they take salary, dividends or loans
+      - - Sole proprietorship
+        - US
+        - Automatic if you do business without registering as another kind of business; you may still need a business name registration, licenses and permits
+        - You can be held personally liable for the business's debts and obligations
+        - Self-employment tax and personal income tax
+      - - Limited liability company (LLC)
+        - US
+        - Register with your state; the SBA says fees depend on the state and structure and are usually under $300 (about £234)
+        - Protects you from personal liability in most instances
+        - Profits pass through to your personal income; members pay self-employment tax
+      - - Corporation
+        - US
+        - Costs more to form, the SBA says
+        - The strongest protection from personal liability
+        - The corporation pays income tax on its profits
+    after: Summarized from GOV.UK, Companies House and SBA pages checked on 21 December 2026. GOV.UK also lists partnerships and other structures.
+  - h: First steps in the UK
+    p:
+    - 'As a sole trader you register by registering for Self Assessment, and you need your National Insurance number. The deadline is 5 October after the end of the tax year (6 April to 5 April) you need
+      to file for: GOV.UK gives 5 October 2026 for the 2025 to 2026 tax year, so income in 2026 to 2027 follows the same rule a year later, and it warns that you may get a penalty if you register late.'
+    - The £1,000 trading allowance is a tax exemption on trading income. If your gross trading income is £1,000 or less, GOV.UK says you do not usually need to tell HMRC; above that you can deduct the £1,000
+      allowance instead of your actual expenses. It cannot be used on income from your own company, a partnership, or your or your spouse's employer.
+    - VAT comes much later for most. You must register when your taxable turnover over the last 12 months goes over £90,000 (about $115,200), or you expect it to in the next 30 days, and you can register
+      voluntarily below that.
+    - 'Free help: the Business Support Service for England (0800 998 1098, Monday to Friday 9am to 6pm; hours differ over Christmas and New Year) offers a free adviser and points to your local growth hub;
+      Business Wales, NI Business Info and Scotland''s business support site cover the other nations. The British Library''s Business & IP Centre in London, and centers in over 70 UK libraries, run free
+      events, workshops and one-to-one support.'
+  - h: The SBA's 10 steps, in brief
+    list:
+    - Conduct market research to see whether there is an opportunity, and learn about customers and competitors.
+    - Write your business plan.
+    - Fund your business, starting with an estimate of your startup costs.
+    - Pick your business location, physical or online, which affects taxes and legal requirements.
+    - Choose a business structure, which affects registration, taxes and personal liability.
+    - Choose your business name and check no one else is using it.
+    - Register your business, including your name if you trade under one other than your own.
+    - Get federal and state tax IDs, such as an employer identification number (EIN).
+    - Apply for the licenses and permits your industry, state and location require.
+    - Open a business bank account.
+  - h: Tax and free help in the US
+    p:
+    - An EIN costs nothing. The IRS says to beware of websites that charge for an EIN and that you never have to pay a fee for one; its online application issues the number straight away if approved. The
+      IRS lists cases where you generally need one, such as hiring employees or running a partnership or corporation.
+    - The IRS self-employment tax rate is 15.3%, made up of 12.4% for Social Security and 2.9% for Medicare. For 2026, the first $184,500 (about £144,100) of combined wages, tips and net earnings is subject
+      to the Social Security part. You can deduct the employer-equivalent portion when working out adjusted gross income, and estimated tax payments can cover the bill through the year.
+    - 'Free help: SCORE says its mentoring is free, for the life of your business, by phone, video, email or in person, and that you typically hear from a mentor within 48 hours of a request. The SBA says
+      it and its partners, including Small Business Development Centers and Women''s Business Centers, offer free or low-cost counseling and training; search by ZIP code on its local assistance page.'
+  faq:
+  - q: Do I need to register as a sole trader if I earn under £1,000?
+    a: Usually not. GOV.UK says you must register if you earn more than £1,000 in a tax year, and that with gross trading income of £1,000 or less you do not normally need to tell HMRC, though there are
+      exceptions on its trading allowance page.
+  - q: When do I need to register for Self Assessment as a sole trader?
+    a: By 5 October after the end of the tax year you need to file for; GOV.UK gives 5 October 2026 for the year that ended on 5 April 2026. Registering late can bring a penalty.
+  - q: How much does it cost to set up a limited company in the UK?
+    a: Companies House charges £100 (about $128) to incorporate online and £124 (about $159) on paper, and £50 (about $64) online for the annual confirmation statement.
+  - q: Do I have to pay for an EIN?
+    a: No. The IRS says you never have to pay a fee for an EIN and warns against websites that charge for one; apply directly on IRS.gov.
+  - q: What is the self-employment tax rate in the US?
+    a: The IRS gives 15.3%, which is 12.4% for Social Security and 2.9% for Medicare. It applies once your net earnings from self-employment are $400 or more.
+  - q: Where can I get free help to start a small business?
+    a: In England, the Business Support Service on 0800 998 1098, and in libraries, the Business & IP Centres. In the US, SCORE mentors are free, and the SBA lists Small Business Development Centers and
+      Women's Business Centers by ZIP code.
+  safety: Never pay a website for an EIN; the IRS says you never have to pay a fee for one and to beware of sites that charge.
+  sources:
+  - label: GOV.UK, Set up a business
+    url: https://www.gov.uk/set-up-business
+    checked: '2026-12-21'
+  - label: GOV.UK, Become a sole trader, Register as a sole trader
+    url: https://www.gov.uk/become-sole-trader/register-sole-trader
+    checked: '2026-12-21'
+  - label: GOV.UK, Tax-free allowances on property and trading income
+    url: https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income
+    checked: '2026-12-21'
+  - label: GOV.UK (Companies House), Companies House fees
+    url: https://www.gov.uk/government/publications/companies-house-fees/companies-house-fees
+    checked: '2026-12-21'
+  - label: GOV.UK, Register for VAT
+    url: https://www.gov.uk/register-for-vat
+    checked: '2026-12-21'
+  - label: Business.gov.uk, Business Support Service
+    url: https://www.business.gov.uk/campaign/business-support-service/
+    checked: '2026-12-21'
+  - label: British Library, Business & IP Centre
+    url: https://www.bl.uk/business-and-ip-centre
+    checked: '2026-12-21'
+  - label: U.S. Small Business Administration, 10 steps to start your business
+    url: https://legacy.sba.gov/business-guide/10-steps-start-your-business
+    checked: '2026-12-21'
+  - label: U.S. Small Business Administration, Choose a business structure
+    url: https://www.sba.gov/business-guide/launch-your-business/choose-business-structure
+    checked: '2026-12-21'
+  - label: IRS, Get an employer identification number
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number
+    checked: '2026-12-21'
+  - label: IRS, Self-employment tax (Social Security and Medicare taxes)
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes
+    checked: '2026-12-21'
+  - label: SCORE, How Mentoring Works
+    url: https://www.score.org/find-mentor
+    checked: '2026-12-21'
+  - label: U.S. Small Business Administration, Local assistance
+    url: https://www.sba.gov/counseling/local-assistance/
+    checked: '2026-12-21'
+  - label: U.S. Small Business Administration, Get help from local SBA partners
+    url: https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc
+    checked: '2026-12-21'
+  related:
+  - go-freelance-for-one-client
+  - mentor-a-founder
+  - sell-your-crafts-online
+  - learn-bookkeeping
 - id: mentor-a-founder
   title: Become a volunteer mentor to a new business owner
   category: earn
@@ -220393,3 +221020,1447 @@
   - cycle-around-mackinac-island
   - see-the-cliffs-of-pictured-rocks
   - take-the-ferry-to-isle-royale-national-park
+- id: take-a-furniture-making-course
+  title: Take a furniture-making course
+  category: think
+  kind: skill
+  effort: demanding
+  cost: high
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: On a good beginners' course you leave with a piece of hardwood furniture you cut and jointed yourself, such as a side table, a box or a three-legged stool. Specialist schools also run programs lasting
+    from 30 weeks to nine months, so a short course is an honest test of whether you want to go further.
+  start:
+  - 'Decide on a format: a one-week residential course at a specialist school, or a weekly evening class at a college near you.'
+  - Read what the course makes and whether timber and materials are in the fee or extra.
+  - Buy safety glasses, ear protection and sturdy closed-toe shoes before the first session.
+  links:
+  - label: 'The Chippendale International School of Furniture: 1-week courses (East Lothian, Scotland)'
+    url: https://chippendaleschool.com/furniture-making-courses/1-week-courses/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'West Dean College: Furniture Making for Beginners, A Side Table (West Sussex)'
+    url: https://www.westdean.ac.uk/short-courses/s5d41751-furniture-making-for-beginners-a-side-table
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Center for Furniture Craftsmanship: 2027 course calendar (Rockport, Maine)'
+    url: https://woodschool.org/2027-course-calendar/
+    region: us
+    checked: '2026-12-21'
+  - label: 'Seattle Central College Continuing Education: Woodworking - Level 1'
+    url: https://ce.seattlecentral.edu/art/woodworking-level-1
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Furniture making courses for beginners: UK and US'
+  description: What a beginners' furniture-making course teaches, what you make, short and long courses compared, and what they cost in the UK and US.
+  detail:
+  - h: Short course or long course?
+    p:
+    - Beginners' courses are built around one piece. The Chippendale School's introductory week makes a hardwood box and a side table, with a chance to turn a bowl on the lathe. West Dean's beginners' course
+      makes a small hardwood side table with hand tools and is for people with little or no experience of fine woodworking. Seattle Central College's evening class builds a small project such as a three-legged
+      stool.
+    - The longer programs are a big step up. The Chippendale School runs a 30-week professional course that takes 30 students a year. The Center for Furniture Craftsmanship in Maine runs one- and two-week
+      workshops, a three-month Furniture Intensive and a Nine-Month Comprehensive for dedicated amateurs and aspiring professionals.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Chippendale International School of Furniture, East Lothian
+        - Introductory course, 5 days, groups of up to ten; box and side table
+        - £1,000 (about $1,280), £250 (about $320) deposit, fees non-refundable
+      - - West Dean College, West Sussex
+        - Residential or non-residential short course; small hardwood side table
+        - £959 (about $1,228), plus about £95 (about $122) for timber
+      - - Center for Furniture Craftsmanship, Rockport, Maine
+        - Basic Woodworking (2 weeks) or Really Basic Woodworking (1 week)
+        - $2,275 (about £1,777) for two weeks, $1,250 (about £977) for one week, plus $95 (about £74) registration fee
+      - - Center for Furniture Craftsmanship, Rockport, Maine
+        - Furniture Intensive (three months) or Nine-Month Comprehensive
+        - $9,950 (about £7,773) or $25,950 (about £20,273)
+      - - Seattle Central College Continuing Education
+        - Woodworking - Level 1, weekly evening sessions; small project such as a stool
+        - $899 (about £702)
+    after: The Center for Furniture Craftsmanship also offers workshop students a private room in a shared house, for an extra weekly charge. The Chippendale and Seattle courses are for adults 18 and over.
+  faq:
+  - q: Do I need woodworking experience for a furniture making course?
+    a: Not for a beginners' course. The Chippendale School's introductory week needs no experience, West Dean's side-table course is for people with little or no experience, and Seattle Central's Level
+      1 class lists no prerequisite.
+  - q: What will I make on a beginners' furniture course?
+    a: Usually one or two small pieces. Examples are a hardwood box and side table at the Chippendale School, a side table at West Dean and a three-legged stool at Seattle Central College.
+  - q: Are materials included in the course fee?
+    a: It varies. West Dean charges extra for timber, while the Chippendale School's introductory week provides all tools and materials. Check before you book.
+  - q: How long does it take to train as a furniture maker?
+    a: Longer programs run from 30 weeks at the Chippendale School to nine months at the Center for Furniture Craftsmanship in Maine.
+  sources:
+  - label: The Chippendale International School of Furniture, Short courses
+    url: https://chippendaleschool.com/furniture-making-courses/1-week-courses/
+    checked: '2026-12-21'
+  - label: West Dean College, Furniture Making for Beginners – A Side Table with Tom Kealy
+    url: https://www.westdean.ac.uk/short-courses/s5d41751-furniture-making-for-beginners-a-side-table
+    checked: '2026-12-21'
+  - label: Center for Furniture Craftsmanship, Learn woodworking in Maine
+    url: https://woodschool.org/home/
+    checked: '2026-12-21'
+  - label: Center for Furniture Craftsmanship, 2027 course calendar
+    url: https://woodschool.org/2027-course-calendar/
+    checked: '2026-12-21'
+  - label: Center for Furniture Craftsmanship, Registration information
+    url: https://woodschool.org/wood-school-registration/
+    checked: '2026-12-21'
+  - label: Seattle Central College Continuing Education, Woodworking - Level 1
+    url: https://ce.seattlecentral.edu/art/woodworking-level-1
+    checked: '2026-12-21'
+  kit:
+  - name: Safety glasses
+    why: Eye protection, on the kit list for Seattle Central College's woodworking class.
+    url: https://www.amazon.co.uk/s?k=safety+glasses
+  - name: Ear defenders
+    why: Hearing protection when machines such as the planer and table saw are running.
+    url: https://www.amazon.co.uk/s?k=ear+defenders
+  related:
+  - learn-woodworking
+  - learn-japanese-joinery
+  - try-green-woodworking
+  - learn-furniture-restoration
+  safety: Seattle Central College asks woodworking students to bring eye protection, hearing protection, a dust mask or respirator and sturdy closed-toe shoes.
+- id: take-a-music-appreciation-course
+  title: Take a music appreciation course
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  collection: arts
+  why: A music appreciation course teaches you what to listen for, from how a symphony is put together to why Bach sounds different from Beethoven. Most beginners' courses need no musical knowledge, and
+    many run online, so you can join from home.
+  start:
+  - Pick a period or style you already like, such as Baroque, jazz or 20th-century music, and look for a course on it.
+  - Check whether the course is in person or online, and whether classes are recorded.
+  - Try a free online course first if you are not sure how much you want to commit.
+  links:
+  - label: 'City Lit: music history courses for beginners (London and online)'
+    url: https://www.citylit.ac.uk/courses/performing-arts/music/music-history/beginners
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Bloomingdale School of Music: Online Music Appreciation Series (New York)'
+    url: https://www.bsmny.org/class/adults/music-appreciation-series/
+    region: us
+    checked: '2026-12-21'
+  - label: 'Yale Online: Listening to Music with Craig Wright (free)'
+    url: https://online.yale.edu/courses/listening-music
+    region: any
+    checked: '2026-12-21'
+  seo_title: 'Music appreciation courses: online and in person'
+  description: How a music appreciation course works, what you need to know first (nothing), and what classes cost in the UK and US, plus a free online option.
+  detail:
+  - h: What you actually do
+    p:
+    - Classes are mostly listening and talking. City Lit's Exploring classical music 2 is a chronological survey from the high Baroque through the 18th century, covering the elements of music and composers
+      such as Bach, Handel, Haydn, Mozart and Beethoven. The page says no previous musical knowledge is necessary and calls it an overview for absolute beginners.
+    - Bloomingdale School of Music in New York runs its series online as lectures with live demonstrations, discussion and recorded listening examples, in four-week sections you can take on their own. Yale's
+      free Listening to Music, taught by Craig Wright, is about 22 hours of video on YouTube aimed at the musical novice.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Exploring classical music 2, 10 sessions over 11 weeks, in person or online
+        - £299 (about $383) full fee, £209 (about $268) concession
+      - - Imperial College London evening classes
+        - Discovering classical music, 20 weeks live online, not recorded
+        - £531 (about $680) early-booking fee for the October 2026 start, now closed; check for the next run
+      - - Bloomingdale School of Music, New York
+        - Online Music Appreciation Series, weekly one-hour classes in 4-week sections
+        - $216 (about £169) per semester
+      - - Yale Online
+        - Listening to Music, about 22 hours of video on YouTube
+        - Free, no credential
+    after: City Lit also runs shorter single-subject courses, from a jazz history in 20 recordings to introductions to individual composers. Bloomingdale's series is for ages 18 and up.
+  faq:
+  - q: Do I need to read music to take a music appreciation course?
+    a: Not for a beginners' course. City Lit says no previous musical knowledge is necessary for Exploring classical music, though tutors may sometimes point out features of a score.
+  - q: Is there a free music appreciation course online?
+    a: Yes. Yale's Listening to Music with Craig Wright is free on YouTube, with no fee and no credential.
+  - q: Are online music appreciation classes recorded?
+    a: Not always. Imperial College's Discovering classical music is live online and is not recorded, so check before you book.
+  sources:
+  - label: City Lit, Music history courses for beginners
+    url: https://www.citylit.ac.uk/courses/performing-arts/music/music-history/beginners
+    checked: '2026-12-21'
+  - label: City Lit, Exploring classical music 2
+    url: https://www.citylit.ac.uk/courses/exploring-classical-music-2
+    checked: '2026-12-21'
+  - label: Imperial College London, Discovering classical music
+    url: https://www.imperial.ac.uk/evening-classes/winter-courses-list/discovering-classical-music/
+    checked: '2026-12-21'
+  - label: Bloomingdale School of Music, Music Appreciation Series
+    url: https://www.bsmny.org/class/adults/music-appreciation-series/
+    checked: '2026-12-21'
+  - label: Yale Online, Listening to Music
+    url: https://online.yale.edu/courses/listening-music
+    checked: '2026-12-21'
+  kit:
+  - name: Over-ear headphones
+    why: For the listening between classes.
+    url: https://www.amazon.co.uk/s?k=over+ear+headphones
+  - name: Listening notebook
+    why: To note what you heard in each piece and the terms the tutor uses.
+    url: https://www.amazon.co.uk/s?k=a5+notebook
+  related:
+  - learn-to-read-music
+  - learn-music-theory
+  - play-chamber-music
+  - join-an-early-music-group
+- id: take-a-film-studies-course
+  title: Take a film studies course
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  - anywhere
+  collection: arts
+  why: A film studies course teaches you to see how a film works, from the way a scene is shot and cut to the history behind it. You need no background, and on some courses the tutor shows the extracts
+    in class, so there is nothing to watch in advance.
+  start:
+  - Choose between a general introduction and a course on one subject, such as film noir or Italian Neorealism.
+  - Check whether films are shown in class or must be watched at home, and on which streaming services.
+  - Take a pen and paper or a laptop to the first session and be ready to talk about what you saw.
+  links:
+  - label: 'City Lit: film studies courses (London and online)'
+    url: https://www.citylit.ac.uk/courses/history-culture-and-writing/film-studies/beginners
+    region: uk
+    checked: '2026-12-21'
+  - label: 'City Lit: An Introduction to Film (online)'
+    url: https://www.citylit.ac.uk/courses/an-introduction-to-film
+    region: uk
+    checked: '2026-12-21'
+  - label: 'OpenLearn: free film courses'
+    url: https://www.open.edu/openlearn/course/index.php?categoryid=320
+    region: any
+    checked: '2026-12-21'
+  seo_title: 'Film studies courses for adults: online and in London'
+  description: What an adult film studies course covers, whether you watch films in class or at home, and what courses cost in the UK and US, plus a free option.
+  detail:
+  - h: What a course is like
+    p:
+    - City Lit's An Introduction to Film is five weekly evening sessions online. The tutor shows extracts from a wide range of films in class, so you do not have to get hold of them, and the page says no
+      particular skills are needed, just an enthusiasm for film and discussing it.
+    - Subject courses ask more of you. Stanford Continuing Studies' Film Noir course covered more than 20 films over ten weeks online, with students watching them at home on major streaming platforms. City
+      Lit also runs a six-week Italian Neorealism course in The Studio at BFI Southbank.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - An Introduction to Film, 5 weekly evening sessions online
+        - £139 (about $178) full fee, £90 (about $115) concession
+      - - Stanford Continuing Studies
+        - Film Noir, 10 weeks online, sessions recorded, films streamed at home
+        - $520 (about £406) for the fall run, which ended in December; closed, with a notify option
+      - - OpenLearn (The Open University)
+        - The business of film, self-paced, 12 hours
+        - Free
+    after: City Lit also runs short film studies tasters and subject courses; check its beginners' page for what is running.
+  faq:
+  - q: Do I need any background for a film studies course?
+    a: No. City Lit's An Introduction to Film says you need no particular skills, just an enthusiasm for film and discussing film.
+  - q: Do you watch whole films in a film studies class?
+    a: It depends. City Lit's introduction shows extracts in class, while Stanford's Film Noir course has students stream the films at home.
+  - q: Is there a free online film studies course?
+    a: OpenLearn, from The Open University, has a free 12-hour course called The business of film.
+  sources:
+  - label: City Lit, Film studies courses for beginners
+    url: https://www.citylit.ac.uk/courses/history-culture-and-writing/film-studies/beginners
+    checked: '2026-12-21'
+  - label: City Lit, An Introduction to Film
+    url: https://www.citylit.ac.uk/courses/an-introduction-to-film
+    checked: '2026-12-21'
+  - label: City Lit, Film studies at BFI Southbank
+    url: https://www.citylit.ac.uk/courses/history-culture-and-writing/film-studies/bfi_southbank
+    checked: '2026-12-21'
+  - label: 'Stanford Continuing Studies, FLM 171 Film Noir: The Glamour and the Grit, 1950–65'
+    url: https://continuingstudies.stanford.edu/courses/detail/20261_FLM-171
+    checked: '2026-12-21'
+  - label: OpenLearn, Film courses
+    url: https://www.open.edu/openlearn/course/index.php?categoryid=320
+    checked: '2026-12-21'
+  kit:
+  - name: Film studies introduction book
+    why: Background reading on film form and terms between sessions.
+    url: https://www.amazon.co.uk/s?k=film+studies+introduction
+  - name: Notebook
+    why: City Lit asks students to bring a pen and paper, or a laptop or device.
+    url: https://www.amazon.co.uk/s?k=a5+notebook
+  related:
+  - join-a-film-society
+  - learn-filmmaking
+  - learn-video-editing
+  - work-as-a-film-extra
+- id: try-eco-printing
+  title: Try eco-printing with leaves
+  category: think
+  kind: experience
+  effort: gentle
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Eco-printing transfers the shape and color of real leaves and flowers straight onto cloth or paper, so you unroll a bundle and find a near-perfect print of a eucalyptus leaf. It is a natural-dye
+    technique, and workshops run from an afternoon at a public garden to four-day courses at a craft college.
+  start:
+  - Book a beginners' workshop, ideally one that supplies prepared fabric so you can see results on day one.
+  - Wear old clothes and an apron, and bring gloves if the workshop asks for them.
+  - Collect leaves near home before and after the class to see which ones print well.
+  links:
+  - label: 'Westonbirt, The National Arboretum: botanical leaf printing (Gloucestershire)'
+    url: https://forestryengland.uk/westonbirt/botanical-leaf-printing
+    region: uk
+    checked: '2026-12-21'
+  - label: 'West Dean College: Botanical contact print (ecoprint) with Caroline Nixon (West Sussex)'
+    url: https://www.westdean.ac.uk/short-courses/s4d40338-botanical-contact-print-ecoprint
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Art Center Sarasota: Eco-Printing with Nature (Florida)'
+    url: https://www.artsarasota.org/2627-adult-edu/p/kasowitz-w-apr2027
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Eco printing workshops: botanical prints on fabric'
+  description: How eco-printing with leaves works, what happens on a beginners' workshop, and what UK and US botanical printing classes cost as last listed.
+  detail:
+  - h: How it works
+    p:
+    - Plant material is laid on cloth, rolled into a tight bundle and steamed so the leaves release their dye. Longwood Gardens describes it as a direct dyeing technique that creates near-perfect plant
+      prints on fabric or paper.
+    - Longer courses add the preparation. West Dean's four-day course covers mordanting, natural dyes and tannins for colored backgrounds, and bundling, and the tutor supplies mordanted fabric for the first
+      day. Art Center Sarasota's two-day workshop prints on both fabric and paper.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Westonbirt, The National Arboretum, Gloucestershire
+        - 2-day workshop on silk, two textiles to take home, materials included
+        - £225 (about $288)
+      - - Longwood Gardens, Pennsylvania
+        - 2.5-hour class, an organic cotton bandana printed with eucalyptus and autumn leaves
+        - $139 (about £109), $125 (about £98) for members; last run 14 November 2026, sold out
+      - - Art Center Sarasota, Florida
+        - 2-day workshop on fabric and paper, all skill levels
+        - $375 (about £293), $325 (about £254) for members
+      - - West Dean College, West Sussex
+        - Residential short course; mordanting, bundling and printing a garment or scarf
+        - Not shown on the course page
+    after: Westonbirt says its workshop suits beginners and includes all textiles and materials plus entry to the arboretum. West Dean asks students to bring gloves, an apron or old clothes and stout covered
+      footwear.
+  faq:
+  - q: What is eco printing?
+    a: A way of printing leaves and flowers onto fabric or paper by bundling them and steaming or cooking the bundle, so the plants' own dyes leave the print.
+  - q: Do I need experience for an eco printing workshop?
+    a: No. Westonbirt's workshop is for beginners and experienced printers, and Art Center Sarasota's welcomes all skill levels.
+  - q: What fabric is used for eco printing?
+    a: Workshops use natural fibers. Westonbirt prints on silk, with vegan alternatives available, and Longwood Gardens uses an organic cotton bandana.
+  - q: Is eco printing the same as natural dyeing?
+    a: It is a form of it. Longwood Gardens calls eco-printing a direct dyeing technique, and its class also covers the dye properties of flowers and leaves.
+  sources:
+  - label: Forestry England, Botanical leaf printing at Westonbirt
+    url: https://forestryengland.uk/westonbirt/botanical-leaf-printing
+    checked: '2026-12-21'
+  - label: West Dean College, Botanical contact print (ecoprint) with Caroline Nixon
+    url: https://www.westdean.ac.uk/short-courses/s4d40338-botanical-contact-print-ecoprint
+    checked: '2026-12-21'
+  - label: Longwood Gardens, Eco-Printing with Autumn Leaves
+    url: https://longwoodgardens.org/events-performances/events/eco-printing-autumn-leaves
+    checked: '2026-12-21'
+  - label: 'Art Center Sarasota, APR 1-2: Eco-Printing with Nature, Robin Kasowitz'
+    url: https://www.artsarasota.org/2627-adult-edu/p/kasowitz-w-apr2027
+    checked: '2026-12-21'
+  - label: Washington State Department of Health, Textiles
+    url: https://doh.wa.gov/community-and-environment/contaminants/art-hazards/textiles
+    checked: '2026-12-21'
+  kit:
+  - name: Nitrile gloves
+    why: For handling mordants and wet dyed fabric.
+    url: https://www.amazon.co.uk/s?k=nitrile+gloves
+  - name: Silk scarf blanks
+    why: Undyed silk to print on at home after the workshop.
+    url: https://www.amazon.co.uk/s?k=silk+scarf+blank
+  related:
+  - learn-natural-dyeing
+  - learn-shibori
+  - try-cyanotype
+  - try-fabric-block-printing
+  safety: The Washington State Department of Health advises chemical-resistant gloves when handling dyes and mordants, and a dust mask with local ventilation when working with powdered dyes or corrosive
+    mordants.
+- id: learn-shorthand
+  title: Learn shorthand
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: months
+  setting: indoors
+  company: solo
+  regions:
+  - uk
+  - us
+  why: Shorthand gives every word a quick outline you can write as fast as people talk, and the UK journalism standard is 100 words a minute. One journalism student went from her first session to that speed
+    in about 16 weeks, practicing about two hours a day.
+  start:
+  - 'Pick a system: Teeline is the one the NCTJ calls the most popular in the UK; Gregg is the system taught on US online courses such as UniversalClass''s Gregg Shorthand 101.'
+  - Sign up for a self-paced course with a textbook, such as the NCTJ's distance-learning Teeline module or Pitman Training's Teeline Fast Shorthand.
+  - Practice in short daily sessions, read back what you wrote, and once you are near 60 words a minute book an NCTJ national exam to test yourself.
+  links:
+  - label: 'NCTJ: Shorthand for journalists, distance-learning Teeline module'
+    url: https://www.nctj.com/product/shorthand-for-journalists-diploma/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'NCTJ: national shorthand exams (60wpm and 100wpm)'
+    url: https://nctj.com/qualifications-courses/assessments-results/national-shorthand-exams
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Pitman Training: Teeline Fast Shorthand'
+    url: https://pitman-training.com/our-courses/teeline-fast-shorthand/
+    region: any
+    checked: '2026-12-21'
+  - label: 'UniversalClass: Gregg Shorthand 101 (online)'
+    url: https://www.universalclass.com/i/course/learn-shorthand.htm
+    region: us
+    checked: '2026-12-21'
+  - label: 'NCRA: Registered Professional Reporter skills test (machine shorthand)'
+    url: https://ncra.org/certification/registered-professional-reporter
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Learn shorthand: Teeline and Gregg courses, speeds explained'
+  description: How to learn Teeline or Gregg shorthand, with UK and US courses compared, what 40, 60 and 100 words a minute mean, and how the NCTJ exams work.
+  detail:
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - NCTJ, distance learning (UK)
+        - 'Shorthand for journalists: Teeline module, textbook posted to you, assessed by exams from 60wpm to 120wpm'
+        - £104 (about $133) excluding VAT
+      - - Pitman Training, in person or online
+        - 'Teeline Fast Shorthand: self-study, 14 lessons, around 35 hours, from novice to 40 words a minute'
+        - Not listed; ask a local Pitman center
+      - - UniversalClass, online (US)
+        - 'Gregg Shorthand 101: Simplified Gregg, 11 lessons, 15 hours, self-paced, certificate of completion'
+        - Through a UniversalClass membership; price not on the course page
+      - - NCTJ national shorthand exams (UK)
+        - Four minutes of recorded dictation at 60wpm or 100wpm, transcribed online; open to external candidates
+        - Fee not on the exam page; sittings listed for 5 February and 3 June 2027
+    after: NCTJ exams allow an error tolerance of 3%, and at 100wpm a key quote in the final passage must also be transcribed accurately.
+  - h: What the speeds mean
+    p:
+    - Speeds are words a minute of dictation you can take down and then read back accurately. Pitman Training's beginners' Teeline course aims to take you from nothing to 40 words a minute in around 35
+      hours of study.
+    - The NCTJ sets national exams at 60 and 100 words a minute. Journalism.co.uk calls 100 words a minute the necessary standard for the NCTJ diploma. The 100wpm exam is four minutes long, in three passages.
+    - Court reporters in the US work at much higher speeds on a stenotype machine, which is a different skill from pen shorthand. The NCRA's Registered Professional Reporter test has legs at 180, 200 and
+      225 words a minute, with 95 percent accuracy needed on each.
+    - Little and often seems to work. One student who reached 100 words a minute found two hours a day about right, and wrote that half an hour a day beats long sessions twice a week.
+  faq:
+  - q: How long does it take to learn Teeline shorthand?
+    a: It depends on practice. Pitman Training's beginners' course is around 35 hours to reach 40 words a minute, and one journalism student reached 100 words a minute in about 16 weeks.
+  - q: What shorthand speed do journalists need?
+    a: In the UK, 100 words a minute is the standard for the NCTJ diploma. The NCTJ also runs a 60wpm exam.
+  - q: Should I learn Teeline or Gregg?
+    a: The NCTJ calls Teeline the most popular shorthand system in the UK. Gregg is the system on US online courses such as UniversalClass's, which teaches the Simplified edition.
+  - q: Can I take an NCTJ shorthand exam if I am not a journalism student?
+    a: Yes. The national exams are open to external candidates, including distance learners and people on non-accredited courses.
+  sources:
+  - label: NCTJ, National shorthand exams
+    url: https://nctj.com/qualifications-courses/assessments-results/national-shorthand-exams
+    checked: '2026-12-21'
+  - label: NCTJ, Shorthand for journalists – Diploma
+    url: https://www.nctj.com/product/shorthand-for-journalists-diploma/
+    checked: '2026-12-21'
+  - label: Pitman Training, Teeline Fast Shorthand
+    url: https://pitman-training.com/our-courses/teeline-fast-shorthand/
+    checked: '2026-12-21'
+  - label: UniversalClass, Gregg Shorthand 101
+    url: https://www.universalclass.com/i/course/learn-shorthand.htm
+    checked: '2026-12-21'
+  - label: NCRA, Registered Professional Reporter (RPR)
+    url: https://ncra.org/certification/registered-professional-reporter
+    checked: '2026-12-21'
+  - label: Journalism.co.uk, A guide to mastering 100wpm shorthand
+    url: https://www.journalism.co.uk/a-student-s-guide-to-mastering-100wpm-shorthand/
+    checked: '2026-12-21'
+  kit:
+  - name: Teeline Gold Standard for Journalists
+    why: The Teeline textbook the NCTJ's distance-learning module is built on.
+    url: https://www.amazon.co.uk/s?k=teeline+gold+standard
+  - name: Reporter's notepad
+    why: A narrow spiral-bound pad for daily outline drills and dictation practice.
+    url: https://www.amazon.co.uk/s?k=reporters+notepad
+  related:
+  - learn-touch-typing
+  - learn-calligraphy
+  - write-your-life-story
+  - volunteer-with-the-witness-service
+  inspire:
+  - kind: read
+    person: Mamiyo Padi
+    line: Went from her first shorthand session to passing 100 words a minute in about 16 weeks while studying for an MA in journalism at Brunel University.
+    title: A guide to mastering 100wpm shorthand
+    outlet: Journalism.co.uk
+    url: https://www.journalism.co.uk/a-student-s-guide-to-mastering-100wpm-shorthand/
+    checked: '2026-12-21'
+- id: learn-basic-home-repairs
+  title: Take a beginners' home repair course
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Fixing a toilet, swapping a light switch or patching plaster are jobs most people pay for, and a short evening course shows you how in a workshop. Many college courses need no experience, and some
+    also teach you when to call a professional.
+  start:
+  - Look for a beginners' DIY or home repair course at a further-education college (UK) or community college (US); search for "DIY", "home repair" or "home maintenance".
+  - Read the course list closely, because they differ. Some are mostly demonstration; others are hands-on in a workshop and cover bricklaying, tiling or plumbing.
+  - Check what you must buy or bring, such as safety goggles, ear protection, a tape measure or a starter tool kit.
+  links:
+  - label: 'East Sussex College: Introduction to DIY / Household Repair and Maintenance (Hastings)'
+    url: https://adult.escg.ac.uk/courses/construction-built-environment/construction/introduction-to-diy-household-repair-and-maintenance-103658/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Sutton College: DIY Home Improvement'
+    url: https://www.suttoncollege.ac.uk/product/diy-home-improvement/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Portland Community College: Home Repair 101 (Oregon)'
+    url: https://www.pcc.edu/schedule/winter/hom/9hi620m
+    region: us
+    checked: '2026-12-21'
+  - label: 'The Home Depot: free DIY workshops'
+    url: https://www.homedepot.com/c/workshops
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Home repair classes for beginners: DIY courses near you'
+  description: Beginners' DIY and home repair courses in the UK and US compared, from free Home Depot workshops to college evening classes, plus electrical safety.
+  detail:
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - East Sussex College, Hastings
+        - 11 Thursday evenings of two hours in the college workshops; bricklaying and pointing, patching render and plaster, assembling kitchen units, tiling
+        - £150 (about $192)
+      - - Sutton College
+        - 'DIY Home Improvement: combi drill and fixings, sockets and plugs, tiling, preparing walls, draining a radiator, clearing a sink; you buy tools for a mini kit'
+        - Not on the course page; runs from 21 April 2027
+      - - Portland Community College, Oregon
+        - 'Home Repair 101: Tuesday evenings, mostly demonstration; shelves, toilets, light switches, safety and when to hire a professional'
+        - $79 (about £62)
+      - - North Seattle College, Washington
+        - Three Thursday daytime sessions, hands-on and demonstration; outlets and lighting, faucets, wall repair, doors and windows, weatherization
+        - $255 (about £199), plus a $70 (about £55) supply fee; last listed run October 2026
+      - - The Home Depot
+        - Free DIY workshops, including Homeowner 101; more than 80 streamed on YouTube
+        - Free
+    after: North Seattle College requires eye goggles, a respiratory mask and ear protection, and recommends a dependable tape measure.
+  - h: Electrics, and what to leave alone
+    p:
+    - Most beginners' courses include some electrics, such as replacing a socket, a plug or a light switch. Electrical Safety First, a UK charity, says to switch off at the fuseboard first and check the
+      power is off by plugging in an appliance or switching on a light.
+    - It warns that a common error is drilling, nailing or screwing into cables hidden in walls; use a cable detector before you start. It also recommends an RCD, which switches off the power quickly if
+      there is a fault.
+    - The charity says more dangerous work, such as in a bathroom or adding a new circuit, must be done by or signed off by a registered competent electrician under Part P of the Building Regulations.
+  faq:
+  - q: Are there free DIY classes for adults?
+    a: The Home Depot describes its workshops as free and streams more than 80 of them on YouTube, including Homeowner 101.
+  - q: Do I need experience for a DIY course?
+    a: Not for beginners' courses. Sutton College's DIY Home Improvement is for all abilities with no prior experience.
+  - q: What do you learn on a home repair course?
+    a: Typically small jobs such as fixing a toilet, replacing a light switch, mounting shelves, tiling, patching plaster and simple plumbing. Some courses, such as Portland Community College's, also cover
+      when to hire a professional.
+  - q: Can I do my own electrical work in the UK?
+    a: Electrical Safety First says more dangerous work, such as a new circuit or work in a bathroom, must be done or signed off by a registered competent electrician, and much electrical work must be notified
+      to the local authority.
+  sources:
+  - label: East Sussex College, Introduction to DIY / Household Repair and Maintenance
+    url: https://adult.escg.ac.uk/courses/construction-built-environment/construction/introduction-to-diy-household-repair-and-maintenance-103658/
+    checked: '2026-12-21'
+  - label: Sutton College, DIY Home Improvement
+    url: https://www.suttoncollege.ac.uk/product/diy-home-improvement/
+    checked: '2026-12-21'
+  - label: Portland Community College, Home Repair 101
+    url: https://www.pcc.edu/schedule/winter/hom/9hi620m
+    checked: '2026-12-21'
+  - label: North Seattle College, Basic Hands-On Home Repair and Maintenance
+    url: https://conted.northseattle.edu/node/96791
+    checked: '2026-12-21'
+  - label: The Home Depot, Workshops
+    url: https://www.homedepot.com/c/workshops
+    checked: '2026-12-21'
+  - label: Electrical Safety First, Advice for DIYers
+    url: https://electricalsafetyfirst.org.uk/guidance/advice-for-you/diyers
+    checked: '2026-12-21'
+  kit:
+  - name: Cable detector
+    why: Finds hidden cables and pipes in a wall before you drill or nail into it.
+    url: https://www.amazon.co.uk/s?k=cable+detector
+  - name: Safety goggles
+    why: Eye protection for drilling, cutting and demolition work.
+    url: https://www.amazon.co.uk/s?k=safety+goggles
+  related:
+  - mend-at-a-repair-cafe
+  - learn-woodworking
+  - do-a-home-energy-check
+  - learn-to-weld
+  safety: Electrical Safety First warns that drilling, nailing or screwing into hidden cables is a common DIY mistake, so switch off at the fuseboard and use a cable detector before you start.
+- id: learn-bricklaying
+  title: Build a brick wall on a bricklaying course
+  category: think
+  kind: skill
+  effort: demanding
+  cost: low
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Laying bricks to a line, so the wall is straight, level and evenly jointed, is a craft you can try in a single day or over a few weeks of evenings. Courses run in college workshops, and hobby classes
+    work toward projects such as a small garden wall or a brick barbecue.
+  start:
+  - 'Choose a format: a one-day hobby course, a five- or six-week evening course, or a longer trade course if you are thinking of working in construction.'
+  - Ask what personal protective equipment you must bring; NPTC Group asks for safety boots, safety glasses and a dust mask, and Derby College requires safety shoes in the workshop.
+  - Plan a first project at home, such as a low garden wall or a raised bed, to practice what you learn.
+  links:
+  - label: 'York College: Introduction to Basic Bricklaying Skills (one day)'
+    url: https://www.yorkcollege.ac.uk/study/introduction-to-basic-bricklaying-skills-hobbies-leisure-activity
+    region: uk
+    checked: '2026-12-21'
+  - label: 'NPTC Group of Colleges: Introduction to Bricklaying, evening (Neath)'
+    url: https://www.nptcgroup.ac.uk/courses/introduction-to-bricklaying-part-time-evening-january-start/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Furness College: Level 1 Award in Bricklaying (Barrow-in-Furness)'
+    url: https://www.furness.ac.uk/courses/course-detail/course/level-1-award-in-bricklaying/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Gaston College: Masonry Basics (Dallas, North Carolina)'
+    url: https://www.gaston.edu/economic-workforce-development/construction-academy-introduction-to-masonry/
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Bricklaying courses for beginners: UK and US short courses'
+  description: Short bricklaying courses for beginners in the UK and US compared, from a one-day hobby class to evening and trade courses, with costs and what to wear.
+  detail:
+  - h: What you learn
+    p:
+    - Beginners start with the tools, mixing mortar and setting out, then lay bricks to build a half-brick wall. Derby College's five-week Bricklaying for Beginners adds pyramid corners, pointing, piers,
+      bonds and block work, with no assessment, just "observe, have a go and enjoy!"
+    - Hobby courses aim at projects at home. York College's one-day course works toward a small wall or a garden feature such as a barbecue. US evening courses can be broader; Whittier Tech's Basic Masonry
+      has covered brick walkways and patios, interlocking-block retaining walls, brick stairs and stucco.
+    - If you want a qualification, look for a Level 1 Award or Certificate. Furness College's Level 1 Award covers health and safety in construction and building half-brick walls and return walls, and can
+      lead on to the Level 1 Certificate.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - York College
+        - One day, 9.30am to 4pm, in the college bricklaying workshop
+        - £60 (about $77)
+      - - NPTC Group of Colleges, Neath College
+        - Five Wednesday evenings, 6pm to 9pm; no experience needed, no formal assessment; bring your own PPE
+        - £100 (about $128)
+      - - Furness College, Barrow-in-Furness
+        - 'Level 1 Award in Bricklaying: six-week evening block, small groups, for adults 19 and over'
+        - £40 (about $51); funding may be available on a low income
+      - - Gaston College, North Carolina
+        - 'Masonry Basics: 189 hours, 105 of them online, following NCCER competencies with OSHA-10 training; for people entering the trade'
+        - $192 (about £150)
+      - - Whittier Tech evening programs
+        - 'Basic Masonry: 30 hours hands-on, Monday evenings 6pm to 9pm; safety glasses provided'
+        - $350 (about £273) for the fall 2025 run; listed as out of stock
+    after: Derby College's five-week course includes all materials in the fee but its page, last updated in October 2023, lists no price or dates.
+  faq:
+  - q: Can I learn bricklaying as a hobby?
+    a: Yes. York College runs a one-day hobbies and leisure course for adults who want to do simple projects at home, listed at £60.
+  - q: Do I need experience for a bricklaying course?
+    a: No. NPTC Group's evening course is for adults with no experience and has no formal entry requirements.
+  - q: What should I wear to a bricklaying course?
+    a: Clothes you do not mind getting dirty and safety footwear. NPTC Group asks students to bring safety boots, safety glasses and a dust mask.
+  - q: Is wet cement dangerous to skin?
+    a: It can be. The HSE says wet cement is highly alkaline and can cause a serious burn if trapped against the skin, so wear suitable waterproof gloves and wash it off as soon as possible.
+  sources:
+  - label: York College, Introduction to Basic Bricklaying Skills - Hobbies & Leisure Activity
+    url: https://www.yorkcollege.ac.uk/study/introduction-to-basic-bricklaying-skills-hobbies-leisure-activity
+    checked: '2026-12-21'
+  - label: Derby College Group, Bricklaying for Beginners
+    url: https://www.derby-college.ac.uk/course/bricklaying-for-beginners
+    checked: '2026-12-21'
+  - label: NPTC Group of Colleges, Introduction to Bricklaying (Part-Time Evening) January Start
+    url: https://www.nptcgroup.ac.uk/courses/introduction-to-bricklaying-part-time-evening-january-start/
+    checked: '2026-12-21'
+  - label: Furness College, Level 1 Award in Bricklaying
+    url: https://www.furness.ac.uk/courses/course-detail/course/level-1-award-in-bricklaying/
+    checked: '2026-12-21'
+  - label: Gaston College, Construction Academy (Masonry Basics)
+    url: https://www.gaston.edu/economic-workforce-development/construction-academy-introduction-to-masonry/
+    checked: '2026-12-21'
+  - label: Whittier Tech, Basic Masonry
+    url: https://wtatnight.whittiertech.org/personal-enrichment-courses/basicmasonry-te4ra
+    checked: '2026-12-21'
+  - label: HSE, Construction hazardous substances - Cement
+    url: https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cement.htm
+    checked: '2026-12-21'
+  kit:
+  - name: Brick trowel
+    why: The main tool for spreading mortar and laying bricks.
+    url: https://www.amazon.co.uk/s?k=brick+trowel
+  - name: Cement-resistant gloves
+    why: Waterproof gloves to keep wet mortar off your skin.
+    url: https://www.amazon.co.uk/s?k=cement+gloves
+  related:
+  - learn-dry-stone-walling
+  - build-a-raised-bed
+  - build-with-habitat
+  - try-stone-carving
+  safety: The HSE warns that wet cement is highly alkaline and can cause serious burns if trapped against the skin, so wear waterproof gloves fitted at the wrist and wash it off as soon as possible.
+- id: check-your-national-insurance-record
+  title: Check your National Insurance record for gaps
+  category: money
+  kind: project
+  effort: gentle
+  cost: free
+  time: afternoon
+  setting: indoors
+  company: solo
+  regions:
+  - uk
+  why: Your National Insurance record decides how much State Pension you get, and a year with a gap may still be fillable, sometimes free through credits. GOV.UK's online record shows which years do not
+    count, whether paying would help, and what it would cost.
+  start:
+  - Sign in to GOV.UK's "Check your National Insurance record" and note every year that is not a full qualifying year, plus what the service says paying would cost and add.
+  - Check whether National Insurance credits cover any of those years, for example through Child Benefit, Carer's Allowance or caring for a grandchild, before you pay anything.
+  - Call the Future Pension Centre on 0800 731 0175 (Monday to Friday, 8am to 6pm) to ask whether a given year would increase your State Pension, then decide.
+  links:
+  - label: 'GOV.UK: check your National Insurance record'
+    url: https://www.gov.uk/check-national-insurance-record
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: voluntary National Insurance'
+    url: https://www.gov.uk/voluntary-national-insurance-contributions
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: pay voluntary Class 3 National Insurance'
+    url: https://www.gov.uk/pay-voluntary-class-3-national-insurance
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: National Insurance credits, eligibility'
+    url: https://www.gov.uk/national-insurance-credits/eligibility
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: contact the Future Pension Centre'
+    url: https://gov.uk/future-pension-centre
+    region: uk
+    checked: '2026-12-21'
+  seo_title: Check your National Insurance record and fill gaps
+  description: How to check your National Insurance record for gaps, when free credits fill them, what voluntary Class 3 costs, and the 6-year deadline.
+  detail:
+  - h: What the record shows, and where gaps come from
+    p:
+    - The online record shows what you have paid up to the start of the current tax year, any National Insurance credits, and which years do not count toward your State Pension. It also says whether voluntary
+      contributions would fill a gap, how your State Pension forecast would change, and whether you can pay online and what it would cost.
+    - GOV.UK lists the usual causes of gaps as low earnings, time out of work without claiming benefits, credits for only part of a year, small self-employed profits, and time living or working abroad.
+      Check for credits before paying. Some come automatically, for example with Universal Credit, Carer's Allowance, or Child Benefit for a child under 12. Others you must apply for, such as Specified
+      Adult Childcare credits, which a grandparent or other family member under State Pension age can claim for caring for a child under 12 if the parent agrees to transfer them.
+    - GOV.UK says voluntary contributions do not always increase your State Pension, for example if you were contracted out, and MoneyHelper says they usually cannot be refunded. MoneyHelper lists cases
+      where paying may not help, such as already being on track for the full State Pension, getting Pension Credit, or having reached State Pension age before 6 April 2016. This is general information,
+      not advice. Check with the Future Pension Centre (or the Pension Service if you have reached State Pension age) or MoneyHelper's free pensions helpline before you pay.
+  - h: The ways to fill a gap, side by side
+    table:
+      head:
+      - Option
+      - What it is
+      - What it costs or pays (as last listed)
+      rows:
+      - - Class 3 voluntary contributions
+        - The usual way to fill a gap, for example if you had low earnings or were not working and not claiming benefits
+        - £18.40 (about $24) a week for 2026 to 2027, so £956.80 (about $1,225) for a full year
+      - - Class 2 voluntary contributions
+        - For some self-employed people with low profits and some people who live or work abroad
+        - £3.65 (about $5) a week for 2026 to 2027
+      - - National Insurance credits
+        - Given with some benefits and for caring; some are automatic, others you apply for
+        - Free
+      - - What one extra full year can add
+        - MoneyHelper's figure for one more complete qualifying year
+        - Up to £6.89 (about $9) a week, or £358 (about $458) a year, before annual increases
+    after: Class 3 for the previous 2 tax years is charged at the original rates and older years at the 2026 to 2027 rate. You can usually pay only for the past 6 tax years, with a deadline of 5 April each
+      year, so gaps back to 2020 to 2021 can be filled until 5 April 2027 and 2025 to 2026 until 5 April 2032. GOV.UK's deadlines page lists no special extended deadline today. Paying online through the
+      forecast service updates your record in up to 5 working days; other methods can take up to 8 weeks.
+  faq:
+  - q: How do I check my National Insurance record for gaps?
+    a: Sign in to GOV.UK's "Check your National Insurance record" service. It shows the years that do not count toward your State Pension, whether voluntary contributions would help, and what they would
+      cost.
+  - q: How much does it cost to fill a gap in my National Insurance record?
+    a: GOV.UK lists Class 3 voluntary contributions at £18.40 a week for 2026 to 2027, which MoneyHelper puts at £956.80 for a full year. The previous 2 tax years are charged at their original rates.
+  - q: How far back can I pay voluntary National Insurance contributions?
+    a: Usually only for the past 6 tax years, with a deadline of 5 April each year. MoneyHelper says gaps back to 2020 to 2021 can be paid until 5 April 2027.
+  - q: Is it worth paying voluntary National Insurance contributions?
+    a: Not always, and they usually cannot be refunded. Check first with the Future Pension Centre on 0800 731 0175 or MoneyHelper on 0800 011 3797 whether a particular year would add to your State Pension.
+  sources:
+  - label: GOV.UK, Check your National Insurance record
+    url: https://www.gov.uk/check-national-insurance-record
+    checked: '2026-12-21'
+  - label: GOV.UK, Voluntary National Insurance
+    url: https://www.gov.uk/voluntary-national-insurance-contributions
+    checked: '2026-12-21'
+  - label: GOV.UK, Voluntary National Insurance, Rates
+    url: https://www.gov.uk/voluntary-national-insurance-contributions/rates
+    checked: '2026-12-21'
+  - label: GOV.UK, Voluntary National Insurance, How and when to pay
+    url: https://www.gov.uk/voluntary-national-insurance-contributions/deadlines
+    checked: '2026-12-21'
+  - label: GOV.UK, Pay voluntary Class 3 National Insurance
+    url: https://www.gov.uk/pay-voluntary-class-3-national-insurance
+    checked: '2026-12-21'
+  - label: GOV.UK, National Insurance credits, Eligibility
+    url: https://www.gov.uk/national-insurance-credits/eligibility
+    checked: '2026-12-21'
+  - label: GOV.UK, Future Pension Centre
+    url: https://gov.uk/future-pension-centre
+    checked: '2026-12-21'
+  - label: MoneyHelper, Voluntary National Insurance contributions and the State Pension
+    url: https://moneyhelper.org.uk/en/pensions-and-retirement/state-pension/voluntary-national-insurance-contributions-and-the-state-pension
+    checked: '2026-12-21'
+  kit:
+  - name: Document folder
+    why: For keeping National Insurance statements, payment confirmations and letters from HMRC together.
+    url: https://www.amazon.co.uk/s?k=document+folder
+  - name: Household finance notebook
+    why: For noting each call to the Future Pension Centre or HMRC, the date and what you were told.
+    url: https://www.amazon.co.uk/s?k=household+finance+notebook
+  related:
+  - get-your-state-pension-forecast
+  - find-your-lost-pensions
+  - run-a-benefits-check
+  - book-a-pension-wise-appointment
+- id: learn-how-inheritance-tax-works
+  title: Learn how inheritance tax and estate tax work
+  category: money
+  kind: project
+  effort: gentle
+  cost: free
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: In the UK, inheritance tax is charged only on the part of an estate above a tax-free threshold, and a gift is normally free of it if the giver lives 7 more years. The US federal estate and gift tax
+    works on a far larger lifetime exemption, so knowing both sets of rules tells you which questions to take to a professional.
+  start:
+  - Read GOV.UK's "How Inheritance Tax works" (UK) or the IRS page "What's new, Estate and gift tax" (US) and write down this year's threshold or exclusion.
+  - List roughly what you own, including your share of your home, and any gifts you have made in the last 7 years with dates and amounts.
+  - Take the list to a regulated financial adviser or solicitor (UK) or a fee-only adviser (US), with any questions for HMRC or the IRS, and ask whether your will needs updating.
+  links:
+  - label: 'GOV.UK: how Inheritance Tax works'
+    url: https://www.gov.uk/inheritance-tax
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: Inheritance Tax rules on giving gifts'
+    url: https://www.gov.uk/inheritance-tax/gifts
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: Inheritance Tax thresholds and interest rates'
+    url: https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates/inheritance-tax-thresholds-and-interest-rates
+    region: uk
+    checked: '2026-12-21'
+  - label: 'IRS: what''s new, estate and gift tax'
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax
+    region: us
+    checked: '2026-12-21'
+  - label: 'IRS: frequently asked questions on gift taxes'
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Inheritance tax and estate tax explained: UK and US'
+  description: How UK inheritance tax and the US estate and gift tax work, with this year's thresholds, the 7-year gift rule, annual gift limits and who to ask.
+  detail:
+  - h: How the rules work
+    p:
+    - In the UK, inheritance tax is charged at 40% only on the part of an estate above the threshold, or 36% on some assets if 10% or more of the net value is left to charity in the will. Nothing is normally
+      due on what goes to a spouse or civil partner, a charity or a community amateur sports club, and a married couple or civil partners can pass any unused threshold to the survivor. The threshold rises
+      if you leave your home, or a share in it, to your children (including adopted, foster or stepchildren) or grandchildren and your estate is under a set limit.
+    - No inheritance tax is due on a gift if the giver lives 7 years after making it, unless it is part of a trust. Gifts in the 3 years before death are taxed at 40%, and taper relief lowers the rate for
+      gifts made 3 to 7 years before death, but only when total gifts in those 7 years are above the threshold. Some gifts are exempt at once, including the annual exemption, small gifts, wedding and civil
+      partnership gifts, and regular gifts from income that you can afford after your usual living costs.
+    - A change is coming for pensions. A government policy paper published on 26 November 2025 says that for deaths on or after 6 April 2027, unused pension funds and death benefits will count toward the
+      estate for inheritance tax. Death in service benefits and dependants' scheme pensions from defined benefit or collective money purchase schemes are left out, and pension benefits passing to a surviving
+      spouse or civil partner stay exempt.
+    - In the US, the giver generally pays federal gift tax, not the recipient. Gifts within the annual exclusion, tuition or medical expenses you pay for someone, gifts to your spouse and gifts to a political
+      organization are generally not taxable. Larger gifts count toward the basic exclusion amount, which also applies to the estate. When an estate tax return is required, it is due nine months after death,
+      with a six-month extension available, and a surviving spouse can generally receive the unused exclusion only if the estate elects it on a return filed on time, with limited late relief.
+    - This is general information, not advice. Check with HMRC's guidance, a regulated financial adviser or a solicitor in the UK, and the IRS or a fee-only adviser in the US, before you give money away
+      or change a will.
+  - h: The thresholds and allowances, side by side
+    table:
+      head:
+      - Rule
+      - What it is
+      - Amount (as last listed)
+      rows:
+      - - UK nil-rate band
+        - The tax-free threshold for an estate, 2026 to 2027 tax year
+        - £325,000 (about $416,000)
+      - - UK residence nil-rate band
+        - Extra threshold when your home goes to children or grandchildren and the estate is worth less than £2 million (about $2.56 million)
+        - £175,000 (about $224,000), so up to £500,000 (about $640,000) in all
+      - - UK annual and small gift exemptions
+        - Gifts exempt each tax year; an unused annual exemption carries forward one year only
+        - £3,000 (about $3,840) a year, plus any number of gifts up to £250 (about $320) per person
+      - - UK wedding or civil partnership gifts
+        - Exempt gifts per wedding, by relationship
+        - £5,000 (about $6,400) to a child, £2,500 (about $3,200) to a grandchild or great-grandchild, £1,000 (about $1,280) to anyone else
+      - - UK taper relief
+        - Tax rate on gifts made 3 to 7 years before death
+        - 32% at 3 to 4 years, 24% at 4 to 5, 16% at 5 to 6, 8% at 6 to 7, 0% after 7
+      - - US basic exclusion amount
+        - Federal estate and lifetime gift exemption, by year of death
+        - $15,000,000 (about £11.7 million) for 2026; $15,480,000 (about £12.1 million) listed for 2027
+      - - US annual gift exclusion
+        - Tax-free gifts per recipient per calendar year
+        - $19,000 (about £14,800) for 2026, or $38,000 (about £29,700) for spouses giving jointly; $20,000 (about £15,600) listed for 2027
+    after: UK figures are from GOV.UK for the 2026 to 2027 tax year, which runs from 6 April to 5 April. US figures are from IRS.gov. Both governments change these figures, so check the official pages before
+      acting.
+  faq:
+  - q: What is the inheritance tax threshold in 2026?
+    a: GOV.UK lists the nil-rate band at £325,000 for 2026 to 2027. It can rise to £500,000 if you leave your home to your children or grandchildren and your estate is worth less than £2 million.
+  - q: What is the 7-year rule for inheritance tax?
+    a: No inheritance tax is due on a gift if you live 7 years after giving it, unless it is part of a trust. Gifts in the 3 years before death are taxed at 40%, with taper relief for gifts made 3 to 7
+      years before death.
+  - q: How much can I gift tax-free in 2026 in the US?
+    a: The IRS lists the annual exclusion at $19,000 per recipient for 2026, or $38,000 for spouses giving jointly. It rises to $20,000 for 2027.
+  - q: What is the federal estate tax exemption for 2026?
+    a: The IRS lists the basic exclusion amount at $15,000,000 for deaths in 2026 and $15,480,000 for 2027. Check with the IRS or a fee-only adviser about your own estate.
+  sources:
+  - label: GOV.UK, How Inheritance Tax works, thresholds, rules and allowances
+    url: https://www.gov.uk/inheritance-tax
+    checked: '2026-12-21'
+  - label: GOV.UK, How Inheritance Tax works, Passing on a home
+    url: https://www.gov.uk/inheritance-tax/passing-on-home
+    checked: '2026-12-21'
+  - label: GOV.UK, How Inheritance Tax works, Rules on giving gifts
+    url: https://www.gov.uk/inheritance-tax/gifts
+    checked: '2026-12-21'
+  - label: GOV.UK, Inheritance Tax thresholds and interest rates
+    url: https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates/inheritance-tax-thresholds-and-interest-rates
+    checked: '2026-12-21'
+  - label: IRS, What's new, Estate and gift tax
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax
+    checked: '2026-12-21'
+  - label: IRS, Frequently asked questions on gift taxes
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes
+    checked: '2026-12-21'
+  - label: IRS, Frequently asked questions on estate taxes
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-estate-taxes
+    checked: '2026-12-21'
+  - label: 'GOV.UK (HM Revenue and Customs), Inheritance Tax: unused pension funds and death benefits (policy paper, 26 November 2025)'
+    url: https://www.gov.uk/government/publications/inheritance-tax-unused-pension-funds-and-death-benefits/inheritance-tax-unused-pension-funds-and-death-benefits
+    checked: '2026-12-21'
+  kit:
+  - name: Document folder
+    why: For keeping your will, property papers and records of gifts in one place for whoever deals with your estate.
+    url: https://www.amazon.co.uk/s?k=document+folder
+  - name: Household finance notebook
+    why: For a dated list of gifts you make, who received them and how much, which the 7-year rule makes relevant.
+    url: https://www.amazon.co.uk/s?k=household+finance+notebook
+  related:
+  - make-or-update-your-will
+  - set-up-a-lasting-power-of-attorney
+  - find-your-lost-pensions
+  - write-an-advance-decision-or-living-will
+- id: check-if-you-can-get-attendance-allowance
+  title: Check if you can get Attendance Allowance
+  category: money
+  kind: project
+  effort: gentle
+  cost: free
+  time: days
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  why: Attendance Allowance is paid for needing help with personal care or supervision, not for having a carer, and it is not means-tested, so what you earn and your savings do not affect it. Getting it
+    can also mean extra Pension Credit, Housing Benefit or Council Tax Reduction.
+  start:
+  - Read GOV.UK's eligibility page; you must have reached State Pension age and have needed help or supervision for at least 6 months. If you live in Scotland, apply for Pension Age Disability Payment instead;
+    Northern Ireland claims go through nidirect.
+  - Gather your National Insurance number, your GP surgery details and papers such as doctor's letters, care plans or a prescription list.
+  - Apply online through GOV.UK or call 0800 731 0122 (Monday to Friday, 8am to 6pm; hours differ over Christmas and New Year) for a paper form; the Age UK Advice Line on 0800 678 1602 can point you to
+    help filling it in.
+  links:
+  - label: 'GOV.UK: Attendance Allowance'
+    url: https://www.gov.uk/attendance-allowance
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: Attendance Allowance eligibility'
+    url: https://www.gov.uk/attendance-allowance/eligibility
+    region: uk
+    checked: '2026-12-21'
+  - label: 'GOV.UK: how to claim Attendance Allowance'
+    url: https://www.gov.uk/attendance-allowance/how-to-claim
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Age UK: key things to include in your Attendance Allowance application'
+    url: https://www.ageuk.org.uk/information-advice/money-legal/benefits-entitlements/attendance-allowance/what-to-include-in-your-attendance-allowance-application/
+    region: uk
+    checked: '2026-12-21'
+  seo_title: 'Attendance Allowance: who can get it and how to claim'
+  description: Who can get Attendance Allowance, the two weekly rates for 2026 to 2027, why savings do not affect it, how to claim and what to put on the form.
+  detail:
+  - h: Who can get it and what the form needs
+    p:
+    - You must have reached State Pension age and have a physical, sensory or mental disability or a health condition that means you need help caring for yourself or someone to supervise you for safety,
+      and you must have needed that help for at least 6 months. There are residence rules, including being in Great Britain for at least 2 of the last 3 years. You cannot get it if you already get Disability
+      Living Allowance, Personal Independence Payment, Adult Disability Payment, Scottish Adult Disability Living Allowance or Armed Forces Independence Payment.
+    - It covers personal support, not mobility, and you do not need to have someone caring for you to claim. Age UK suggests focusing on how often you need help, describing falls and things you struggle
+      with even if you have found ways to cope, and attaching doctor's letters or care plans. It notes that housework, cooking, shopping and gardening usually are not taken into account.
+    - If a medical professional has said you may have 12 months or less to live, you can claim under special rules. Ask them for form SR1, you are paid the higher rate, there is no face-to-face assessment,
+      and someone else can claim for you without your permission.
+    - After you claim, you get a text or letter within 3 weeks saying when to expect a decision. This is general information, not advice; check your own case with the Attendance Allowance helpline or the
+      Age UK Advice Line.
+  - h: The two rates, side by side
+    table:
+      head:
+      - Option
+      - Who it is for
+      - Weekly amount (as last listed)
+      rows:
+      - - Lower rate
+        - Frequent help or constant supervision during the day, or supervision at night
+        - £76.70 (about $98) a week, 2026 to 2027 rate
+      - - Higher rate
+        - Help or supervision throughout both day and night, or a medical professional has said you are nearing the end of life
+        - £114.60 (about $147) a week, 2026 to 2027 rate
+      - - Pension Age Disability Payment
+        - Replaces Attendance Allowance for people who live in Scotland
+        - Not listed on the GOV.UK pages used here
+    after: The GOV.UK rates match the Department for Work and Pensions table for the 2026 to 2027 tax year; for 2025 to 2026 they were £73.90 (about $95) and £110.40 (about $141). What you earn or have
+      in savings does not affect what you get.
+  faq:
+  - q: Is Attendance Allowance means tested?
+    a: No. GOV.UK says what you earn or have in savings will not affect what you get.
+  - q: How much is Attendance Allowance in 2026?
+    a: For the 2026 to 2027 tax year GOV.UK lists £76.70 a week at the lower rate and £114.60 a week at the higher rate.
+  - q: Do I need a carer to claim Attendance Allowance?
+    a: No. GOV.UK says you do not have to have someone caring for you in order to claim.
+  - q: Can I get Attendance Allowance in Scotland?
+    a: No. People who live in Scotland apply for Pension Age Disability Payment instead, and Attendance Allowance stops 13 weeks after a move from England or Wales to Scotland.
+  sources:
+  - label: GOV.UK, Attendance Allowance
+    url: https://www.gov.uk/attendance-allowance
+    checked: '2026-12-21'
+  - label: GOV.UK, Attendance Allowance, What you'll get
+    url: https://www.gov.uk/attendance-allowance/what-youll-get
+    checked: '2026-12-21'
+  - label: GOV.UK, Attendance Allowance, Eligibility
+    url: https://www.gov.uk/attendance-allowance/eligibility
+    checked: '2026-12-21'
+  - label: GOV.UK, Attendance Allowance, How to claim
+    url: https://www.gov.uk/attendance-allowance/how-to-claim
+    checked: '2026-12-21'
+  - label: GOV.UK, Attendance Allowance, Claiming if you're nearing the end of life
+    url: https://www.gov.uk/attendance-allowance/claiming-end-of-life
+    checked: '2026-12-21'
+  - label: GOV.UK, Benefit and pension rates 2026 to 2027
+    url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+    checked: '2026-12-21'
+  - label: Age UK, Key things to include in your Attendance Allowance application
+    url: https://www.ageuk.org.uk/information-advice/money-legal/benefits-entitlements/attendance-allowance/what-to-include-in-your-attendance-allowance-application/
+    checked: '2026-12-21'
+  kit:
+  - name: Document folder
+    why: For keeping doctor's letters, care plans, a prescription list and letters from the Department for Work and Pensions together.
+    url: https://www.amazon.co.uk/s?k=document+folder
+  - name: Household notebook
+    why: For noting how often you need help and with what, which Age UK says to focus on in the claim form.
+    url: https://www.amazon.co.uk/s?k=household+notebook
+  related:
+  - run-a-benefits-check
+  - set-up-a-lasting-power-of-attorney
+  - get-your-state-pension-forecast
+  - write-an-advance-decision-or-living-will
+- id: learn-temari
+  title: Make a Japanese temari ball
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A temari is a ball wound tightly in thread and then embroidered with geometric patterns, a craft whose Shikoku form, Sanuki kagari temari, has been passed down for more than 1,000 years, the Associated
+    Press reports. A one-day class takes a beginner from a bare core to a finished, stitched ball.
+  start:
+  - Book a one-day beginners' workshop, or a short class at a craft show, where the kit is included.
+  - At the class, learn the three stages in order, wrapping the ball, marking it out with guide lines and stitching the pattern.
+  - At home, practice with a spare ball of yarn or a foam ball, sewing thread, perle cotton, a long sharp needle and marking pins.
+  links:
+  - label: 'The Knitting and Stitching Show: Temari Ball Decorations workshop (Alexandra Palace, London)'
+    url: https://knitandstitchlondon.seetickets.com/event/095-temari-ball-decorations/room-10-alexandra-palace/3644072
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Sievers School of Fiber Arts: Exploring Color with Temari'
+    url: https://sieversschool.com/classesinstructors/all-classes/judith-t-yamamoto/japanese-temari-kikus-and-triwings
+    region: us
+    checked: '2026-12-21'
+  - label: 'John C. Campbell Folk School: Exploring Japanese Temari (Brasstown, North Carolina)'
+    url: https://folkschool.configio.com/pd/4601/exploring-japanese-temari
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Temari ball classes for beginners: how to start'
+  description: How Japanese temari balls are wrapped, marked and stitched, what a beginners' class covers and costs in the UK and US, and what kit you need.
+  detail:
+  - h: How a temari is made
+    p:
+    - Traditional balls start with a core of cooked, dried rice husks wrapped in cotton, with thread wound over it again and again. Guide lines are then marked, one around the "equator" and others running
+      to the top and bottom, and the pattern is stitched over them. The balls are so hard that each stitch takes a firm push, the Associated Press reports.
+    - Classes in the UK and US use simpler cores. The Sievers School of Fiber Arts kit includes foam balls, and the Duttons for Buttons workshop in Ilkley has beginners make a simple ball from scratch,
+      learning to wrap, mark and stitch it. On Shikoku, the AP says, only several dozen people, all women, can make Sanuki kagari temari to the traditional standard, and the training takes more than ten
+      years.
+  - h: Where to learn
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Duttons for Buttons, Ilkley
+        - One day, 10am to 4pm; tools and materials included; for absolute beginners and experienced embroiderers, 18 and over
+        - £89 (about $114); last listed for 15 November 2026
+      - - The Knitting and Stitching Show, Alexandra Palace, London
+        - Short show workshop making a temari decoration; kit and instructions included
+        - £34 (about $44), or £32 (about $41) as a VIP session, plus show entry; date not shown, check the next show
+      - - Sievers School of Fiber Arts
+        - Four-day class, all levels, combining basic stitch patterns with color theory
+        - $540 (about £422), plus a $50 (about £39) materials fee covering foam balls, pins, needle, threads and handouts; last listed for July 2026
+      - - John C. Campbell Folk School, Brasstown, North Carolina
+        - Weeklong class, all levels, 18 and over; the instructor holds teacher certification from the Japanese Temari Association
+        - $950 (about £742), plus an $80 to $85 materials fee (about £63 to £66)
+    after: The two US classes run over several days at craft schools; the UK options listed were single sessions. The Folk School class was listed as full with a wait list.
+  faq:
+  - q: What is a temari ball made of?
+    a: Traditionally, a core of dried rice husks wrapped in cotton and wound with thread, then embroidered. Beginners' classes often use a foam core or a ball of spare yarn instead.
+  - q: Is temari hard for beginners?
+    a: A first ball is within reach in a day. Duttons for Buttons says its workshop suits absolute beginners as well as experienced embroiderers.
+  - q: What do I need to make a temari at home?
+    a: One UK workshop lists a ball of spare yarn, fine thread for wrapping, three colors of perle cotton, a long sharp large-eyed needle, a yarn needle, colored marking pins and scissors.
+  - q: Where did temari come from?
+    a: The Associated Press says one regional form, Sanuki kagari temari, has been passed down on Shikoku, Japan, for more than 1,000 years, and was revived after nearly dying out in the modern era.
+  sources:
+  - label: Associated Press via ABC News, Dedicated artists are keeping Japan's ancient craft of temari alive
+    url: https://abcnews.go.com/Lifestyle/wireStory/dedicated-artists-keeping-japans-ancient-craft-temari-alive-113747355
+    checked: '2026-12-21'
+  - label: Duttons for Buttons, Embroidered Japanese Temari Ball Workshop
+    url: https://duttonsforbuttons.co.uk/?p=49865
+    checked: '2026-12-21'
+  - label: The Knitting and Stitching Show, 095-Temari Ball Decorations
+    url: https://knitandstitchlondon.seetickets.com/event/095-temari-ball-decorations/room-10-alexandra-palace/3644072
+    checked: '2026-12-21'
+  - label: Sievers School of Fiber Arts, Exploring Color with Temari
+    url: https://sieversschool.com/classesinstructors/all-classes/judith-t-yamamoto/japanese-temari-kikus-and-triwings
+    checked: '2026-12-21'
+  - label: John C. Campbell Folk School, Exploring Japanese Temari
+    url: https://folkschool.configio.com/pd/4601/exploring-japanese-temari
+    checked: '2026-12-21'
+  - label: Beaker Button, Temari Taster Workshop
+    url: https://beakerbutton.co.uk/product/temari-taster-workshop
+    checked: '2026-12-21'
+  kit:
+  - name: Perle cotton thread
+    why: The embroidery thread used to stitch the patterns over the wrapped ball.
+    url: https://www.amazon.co.uk/s?k=perle+cotton+thread
+  - name: Polystyrene craft balls
+    why: Ready-made cores to wrap in thread for practice balls.
+    url: https://www.amazon.co.uk/s?k=polystyrene+craft+balls
+  related:
+  - learn-sashiko
+  - learn-embroidery
+  - learn-kumihimo
+  - join-an-embroiderers-guild
+  inspire:
+  - kind: read
+    person: Caroline Kennedy
+    line: Took temari ball-making lessons while she was US ambassador to Japan.
+    title: Dedicated artists are keeping Japan's ancient craft of temari alive
+    outlet: Associated Press
+    url: https://abcnews.go.com/Lifestyle/wireStory/dedicated-artists-keeping-japans-ancient-craft-temari-alive-113747355
+    checked: '2026-12-21'
+- id: learn-plastering
+  title: Take a short plastering course
+  category: think
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Skimming a wall flat with a hawk and trowel is a skill most people pay a tradesperson for, and a short course lets you try it on practice walls before your own. Evening classes at UK colleges run
+    for five or six weeks, and short US classes, from 90 minutes to a day, cover patching cracked plaster and drywall.
+  start:
+  - Look for an introduction to plastering course at a further-education college, a private training center or a community college, and check whether it covers plasterboard, skimming and patch repairs.
+  - Check what is included; Easton College provides tools but asks students to bring safety boots and overalls, and Derby College requires safety shoes in the workshop.
+  - Decide whether you want a certificate; some courses give only a certificate of attendance, while Able Skills' five-day course gives a certificate assured by City & Guilds.
+  links:
+  - label: 'Easton College: Plastering Evening Course (Norfolk)'
+    url: https://easton.ac.uk/adults/professional-development/course/plastering-evening-course-2
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Derby College: Plastering for Beginners'
+    url: https://www.derby-college.ac.uk/course/plastering-for-beginners-3/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Able Skills: City & Guilds Introduction to Plastering (Dartford)'
+    url: https://www.ableskills.co.uk/plastering-courses/city-guilds-introduction-to-plastering/
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Anne Arundel Community College: Drywall Repair (Maryland)'
+    url: https://www.aacc.edu/course-search/course/drywall-repair-1.php
+    region: us
+    checked: '2026-12-21'
+  - label: 'LimeWorks.us: Basic Plaster Wall Repair workshop (Telford, Pennsylvania)'
+    url: https://limeworks.us/product/artisan-objective-workshop-mas-04/
+    region: us
+    checked: '2026-12-21'
+  seo_title: 'Plastering courses for beginners: UK and US options'
+  description: What a beginners' plastering course teaches, from plasterboard to skimming and patch repairs, what it costs in the UK and US, and what to wear.
+  detail:
+  - h: What you learn
+    p:
+    - UK beginners' courses cover much the same ground. Derby College's five-week course teaches health and safety, fixing plasterboard to stud walls, flat skimming, dry lining, re-skimming and feathering
+      in patch repairs, with materials included and no exams. Easton College's evening course adds surface preparation, mixing plaster and working on ceilings.
+    - In the US, plaster work is often taught as repair. Anne Arundel Community College's short class covers taping, patching, spackling, sanding and repainting damaged drywall. LimeWorks.us runs a one-day
+      workshop on lime plaster, covering mixing and curing, meshing over hairline cracks, hawk and trowel technique, and blending a repair into the wall around it.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Easton College, Norfolk
+        - Six weekly three-hour evening sessions, Thursdays 6pm to 9pm; certificate of attendance
+        - £245 (about $314)
+      - - Able Skills, Dartford, Kent
+        - Five days Monday to Friday, or two weekends; certificate assured by City & Guilds; no entry requirements
+        - £525 (about $672), with a £150 (about $192) deposit; accommodation £35 (about $45) a night
+      - - Anne Arundel Community College, Maryland
+        - One 90-minute noncredit drywall repair class, class size 10
+        - $52 or more (about £41), including a $24 (about £19) fee
+      - - LimeWorks.us, Telford, Pennsylvania
+        - One-day lime plaster wall repair workshop, 8am to 3pm; tools and a light lunch included; minimum six participants
+        - From $650 (about £508), with a $225 (about £176) nonrefundable deposit
+    after: LimeWorks.us says prior plastering experience is helpful but not required. Derby College's course is open to adults 19 and over with no formal entry requirements.
+  faq:
+  - q: Can I learn plastering in a week?
+    a: You can learn the basics. Able Skills' introduction course runs for five days and covers plasterboard, angle beads, mixing and skimming walls and ceilings.
+  - q: How much is a plastering course for beginners?
+    a: As last listed, Easton College's six-week evening course was £245 (about $314) and Able Skills' five-day course was £525 (about $672).
+  - q: Do I need any experience to do a plastering course?
+    a: No. Derby College, Easton College and Able Skills all list no formal entry requirements.
+  - q: What should I wear to a plastering course?
+    a: Old clothes or overalls and safety footwear. Derby College says safety shoes must be worn in the workshop at all times.
+  sources:
+  - label: Easton College, Plastering Evening Course
+    url: https://easton.ac.uk/adults/professional-development/course/plastering-evening-course-2
+    checked: '2026-12-21'
+  - label: Derby College, Plastering for Beginners
+    url: https://www.derby-college.ac.uk/course/plastering-for-beginners-3/
+    checked: '2026-12-21'
+  - label: Able Skills, City & Guilds Introduction to Plastering
+    url: https://www.ableskills.co.uk/plastering-courses/city-guilds-introduction-to-plastering/
+    checked: '2026-12-21'
+  - label: Anne Arundel Community College, WIS-324 Drywall Repair
+    url: https://www.aacc.edu/course-search/course/drywall-repair-1.php
+    checked: '2026-12-21'
+  - label: LimeWorks.us, ARTisAn Objective Workshop MAS-04 Basic Plaster Wall Repair
+    url: https://limeworks.us/product/artisan-objective-workshop-mas-04/
+    checked: '2026-12-21'
+  - label: 'HSE, Construction dust: Sanding taped and covered plasterboard joints'
+    url: https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/sanding-taped-and-covered-plasterboard-joints.htm
+    checked: '2026-12-21'
+  kit:
+  - name: Plastering hawk and trowel
+    why: The board that holds the plaster and the flat steel trowel used to spread and smooth it.
+    url: https://www.amazon.co.uk/s?k=plastering+hawk+trowel
+  - name: Safety boots
+    why: Protective footwear that college workshops ask students to wear.
+    url: https://www.amazon.co.uk/s?k=safety+boots
+  related:
+  - learn-woodworking
+  - mend-at-a-repair-cafe
+  - do-a-home-energy-check
+  - learn-to-weld
+  safety: The HSE warns that sanding plasterboard joints can produce high levels of gypsum dust, so avoid sanding where you can and otherwise use a sander with on-tool dust extraction.
+- id: volunteer-to-repair-homes
+  title: Volunteer to fix up people's homes
+  category: connect
+  kind: experience
+  effort: moderate
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Fitting a grab bar, a smoke alarm or a door lock can be what lets someone keep living safely in their own home. Volunteer repair schemes send people round to do these small jobs, and several ask
+    for practical sense rather than a trade.
+  start:
+  - Find a scheme near you; in the US, use Rebuilding Together's affiliate finder, and in the UK, ask your local Age UK or Care & Repair service whether it takes handyperson volunteers.
+  - Tell them what you can do, from changing light bulbs and assembling flat-pack furniture to fitting handrails or building ramps.
+  - Allow time for checks; UK roles working in people's homes usually need an Enhanced DBS check, or a PVG check in Scotland, before you start.
+  links:
+  - label: 'Rebuilding Together: find your local affiliate'
+    url: https://rebuildingtogether.org/find-your-local-affiliate
+    region: us
+    checked: '2026-12-21'
+  - label: 'Volunteers of America Colorado: Handyperson Program volunteers (Northern Colorado)'
+    url: https://www.voacolorado.org/volunteer-opportunities/handyperson
+    region: us
+    checked: '2026-12-21'
+  - label: 'Age UK Northamptonshire: Handyperson Volunteer'
+    url: https://ageuk.org.uk/northamptonshire/get-involved/volunteer/handyperson-volunteer
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Care & Repair Edinburgh: volunteer with us (EVOC Red Book listing)'
+    url: https://evocredbook.org.uk/services/volunteer-with-us/a0V6700000wzl0VEAQ
+    region: uk
+    checked: '2026-12-21'
+  - label: 'Volunteering Matters: Handyperson Project (Stirlingshire and Clackmannanshire)'
+    url: https://volunteeringmatters.org.uk/project/handyperson-project/
+    region: uk
+    checked: '2026-12-21'
+  seo_title: Volunteer to do home repairs for people in need
+  description: How to volunteer with Rebuilding Together or a UK handyperson scheme, fixing small jobs and safety hazards in people's own homes near you.
+  detail:
+  - h: What the work involves
+    p:
+    - This is repair work in homes people already live in, not building new houses. Rebuilding Together, which began in Midland, Texas, in 1973, says its local affiliates and nearly 100,000 volunteers complete
+      about 10,000 rebuild projects a year. Typical jobs on its list include grab bars in bathrooms, roof repairs, wheelchair ramps, painting, yard work and smoke alarms. Most people it serves are veterans,
+      people with disabilities, older adults or families with children.
+    - UK schemes are smaller and the jobs are shorter. Volunteering Matters says its handyperson jobs usually take under two hours, such as putting up shelves, assembling flat-pack furniture or changing
+      smoke alarm batteries. Care & Repair Edinburgh's volunteers also fit door chains and locks, give home safety advice and help set up TVs, printers and phones.
+  - h: Ways to volunteer
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Rebuilding Together, US-wide through local affiliates
+        - Repair projects for neighbors on lower incomes; each affiliate sets its own rules
+        - Free to volunteer
+      - - Volunteers of America Colorado, Fort Collins
+        - Grab bars, handrails, ramps and smaller jobs for older adults and people with disabilities; a couple of hours a month; learn alongside an experienced volunteer
+        - Free to volunteer
+      - - Age UK Northamptonshire
+        - Weekly handyperson role, 18 and over; plugs, shelves, curtains, minor repairs, smoke alarms; Enhanced DBS check
+        - Free to volunteer
+      - - Care & Repair Edinburgh
+        - DIY and tech tasks in older and disabled people's homes; training and expenses; PVG check that can take 6 to 8 weeks
+        - Free to volunteer
+    after: Volunteers of America Colorado says volunteers need some basic tools, but non-technical helpers can change light bulbs and fit plug-in night lights.
+  faq:
+  - q: Do I need building skills to volunteer for home repairs?
+    a: Not always. Volunteers of America Colorado says it can pair newcomers with an experienced handyman volunteer, and Age UK Northamptonshire asks for a practical, hands-on person and lists no trade
+      qualification.
+  - q: Is this the same as volunteering on a building site?
+    a: No. Rebuilding Together and handyperson schemes repair and adapt homes people already live in, so they can stay there.
+  - q: Do I need a DBS check to be a handyperson volunteer?
+    a: Usually, because you work in people's homes. Age UK Northamptonshire's role needs an Enhanced DBS check, and Care & Repair Edinburgh's volunteers need a PVG check.
+  - q: Who gets help from Rebuilding Together?
+    a: Mostly veterans, people with disabilities, older adults and families with children. Eligibility is generally based on household income at or below 80% of the local median, but each affiliate sets
+      its own rules.
+  sources:
+  - label: Rebuilding Together, History
+    url: https://rebuildingtogether.org/node/5
+    checked: '2026-12-21'
+  - label: Rebuilding Together, About Us
+    url: https://rebuildingtogether.org/node/7
+    checked: '2026-12-21'
+  - label: Rebuilding Together, FAQ
+    url: https://rebuildingtogether.org/faq
+    checked: '2026-12-21'
+  - label: Volunteers of America Colorado, Handyperson
+    url: https://www.voacolorado.org/volunteer-opportunities/handyperson
+    checked: '2026-12-21'
+  - label: Age UK Northamptonshire, Handyperson Volunteer
+    url: https://ageuk.org.uk/northamptonshire/get-involved/volunteer/handyperson-volunteer
+    checked: '2026-12-21'
+  - label: EVOC Red Book, Care & Repair Edinburgh, Volunteer with us
+    url: https://evocredbook.org.uk/services/volunteer-with-us/a0V6700000wzl0VEAQ
+    checked: '2026-12-21'
+  - label: Volunteering Matters, Handyperson Project
+    url: https://volunteeringmatters.org.uk/project/handyperson-project/
+    checked: '2026-12-21'
+  kit:
+  - name: Cordless drill driver
+    why: Drills holes and drives screws for shelves, grab bars and handrails.
+    url: https://www.amazon.co.uk/s?k=cordless+drill+driver
+  - name: Tool bag
+    why: Carries a basic tool kit from one home to the next.
+    url: https://www.amazon.co.uk/s?k=tool+bag
+  related:
+  - build-with-habitat
+  - mend-at-a-repair-cafe
+  - volunteer-as-a-community-driver
+  - volunteer-as-a-befriender
