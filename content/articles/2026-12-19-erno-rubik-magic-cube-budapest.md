@@ -10,6 +10,7 @@ art: grid
 photo_file: "File:2021-01-14 18 19 36 A solved Rubik's Cube in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg"
 photo_caption: "A solved Rubik's Cube, photographed in Oak Hill, Virginia, in January 2021."
 photo_alt: "A solved Rubik's Cube on a white background, showing its white, red and blue faces, with a small Rubik's logo on the center white square."
+photo_checked: 2026-12-21
 photo_social: false  # photo chosen 20 Dec 2026; the 19 Dec pack is inside the Buffer window and is not rewritten (§6d); the cube also carries the maker's logo
 hook: "In 1974 Ernő Rubik built a twisting cube in Budapest, scrambled it and did not know if it could be put back."
 social_card: "In 1974 a teacher in Budapest scrambled his own invention and had no idea if it could be fixed."
@@ -24,7 +25,6 @@ social_text: |-
 
   Have you ever solved one?
 social_reviewed: "2026-12-19, Claude Sonnet"
-photo_social: false  # no photo yet; queued for the Photos workflow on 19 Dec 2026, and today's pack goes out before one can be checked (§6l)
 lesson: "Some of the best puzzles start as an honest question their maker cannot yet answer."
 standfirst: "In 1974 a design teacher in Budapest built a cube whose pieces turned without falling apart, then had to work out how to put it back in order. The accounts of how long that took, and how the Magic Cube reached the West, do not all agree."
 summary: "How Ernő Rubik, a design teacher in Budapest, built the first Magic Cube in 1974, took a month (or three) to solve it, patented it in Hungary and saw it renamed Rubik's Cube by Ideal Toy in 1980; where the accounts of his purpose, his solving time and the cube's route west disagree; and where to see one or learn to solve it."

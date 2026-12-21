@@ -8,6 +8,10 @@ segments: [learner, carer]
 level: starter
 subject_age: 54  # her age in Signal Akron's report, 15 March 2026
 art: books
+photo_file: "File:Air view of Downtown section, Akron, Ohio (64052).jpg"
+photo_caption: "An old Tichnor Brothers postcard of downtown Akron, Ohio, seen from the air."
+photo_alt: "A brightly colored printed postcard showing an aerial view of downtown Akron, with tall office towers among red-roofed buildings and green hills beyond, titled Air View of Downtown Section, Akron, Ohio."
+photo_social: false  # photo chosen 21 Dec 2026, after the 20 Dec pack was in the Buffer window (§6d); a printed postcard, so not for social use
 hook: "Stephanie Singleton spent two weeks with old albums and ChatGPT to make a picture book of her mother's life."
 social_card: "A daughter in Akron, Ohio, made an illustrated book of her mother's life, with AI's help."
 social_text: |-
