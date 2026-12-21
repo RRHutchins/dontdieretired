@@ -1096,6 +1096,7 @@ def build(make_social=True):
             for pl in c.get("places") or []: area_n[pl] = area_n.get(pl, 0) + 1
         out("/account/", "account.html", pset={"plus": _pdata["plus"]})   # sign-in for Planner Plus (RUNBOOK §6t day 12): noindex, not in the sitemap, linked from nowhere yet
         out("/redeem/", "account.html", redeem=True, pset={"plus": _pdata["plus"]})   # the address on the gift card (day 16): the account page with "Use a gift code" first
+        out("/groups/", "groups.html")   # Plan together (RUNBOOK §6x row 11): being tried out; noindex, not in the sitemap, linked only from the account page
         # Build my year for me (§6x rows 4-5): the areas a reader can pick are the map's UK and US areas with at least one
         # activity tied to them (the only thing "your area" is used for), by name
         _anames = _pl._areas(ROOT)

@@ -5,6 +5,7 @@ design, the security review and what Robin sets up.
 
 - `src/accounts.js`: all the logic (tested by `node tools/test_accounts.js`, which runs it against Node's own SQLite with the real migration).
 - `src/plus.js` (day 14, Stripe), `src/gifts.js` (day 16, gift codes), `src/feed.js` (day 17, the members' live calendar feed at `/feed/<secret>.ics`, built with `static/planner.js` from the site's `/planner/activities.json`; tested by `node tools/test_feed.js`, which needs Python and the site's requirements for `tools/planner.py`).
+- `src/count.js` (§6x row 7, the anonymous counter), `src/remind.js` (§6x rows 8-9, email reminders; `node tools/test_remind.js`), `src/groups.js` (§6x row 11, Plan together: groups and single-use invitation links, `/group/*`; `node tools/test_groups.js`; only the `REMINDERS_TRY_TO` addresses may start groups until the repository variable `PLUS_GROUPS` is `live`).
 - `src/index.js`: the Worker entry (a Worker module may export only handlers) and the hourly clean-up.
 - `tools/e2e_plus.js` (day 20): the whole member journey in Chromium against this code and a stand-in Stripe (how to run it is at the top of the file).
 - `migrations/`: the D1 schema. Add a new numbered file for any change; never edit an applied one.

@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Plan together — {{ cfg.site.name }}{% endblock %}
+{% block description %}A small private group for planning together, by invitation only.{% endblock %}
+{# §6x row 11 (21 Dec 2026): Plan together, groups and invitations. Being tried out: noindex, not in the sitemap, linked
+   only from the account page for accounts that are in a group or may start one, and from invitation links. An invitation
+   link's token comes after "#": it is taken out of the address before any other script runs and no analytics load here. #}
+{% block robots %}<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">{% endblock %}
+{% block pagetype %}groups{% endblock %}
+{% block head %}<script>(function(){var m=/^#i=([A-Za-z0-9_-]{43})$/.exec(location.hash);if(m){window.__ddrInvite=m[1];history.replaceState(null,"",location.pathname+location.search);}})();</script>{% endblock %}
+{% block thirdparty %}{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker">My year</p><h1>Plan together</h1></header>
+<div class="prose narrow acct grp-page" data-grp data-api="{{ accounts_api }}">
+{% if not accounts_api %}
+  <p class="lead">Accounts are not open yet.</p>
+{% else %}
+  <noscript><p>Groups need JavaScript switched on.</p></noscript>
+  <p class="meta" data-grp-loading>Checking whether you are signed in…</p>
+  <p class="pl-err" data-grp-fail role="alert" hidden>We could not reach your account just now. Check your connection and try again.</p>
+  <p data-grp-say role="status" aria-live="polite" class="grp-say"></p>
+
+  <section data-grp-out hidden aria-labelledby="grp-out-h">
+    <h2 id="grp-out-h" class="h3">Sign in first</h2>
+    <p data-grp-out-inv hidden>You have an invitation to a group. To join, sign in or make a free account with your email address (there is no password), then come back to this page: the invitation is kept in this browser for a day, until you use it.</p>
+    <p data-grp-out-plain hidden>Groups are part of your account. Sign in to see yours.</p>
+    <p><a class="btn" href="/account/">Sign in</a></p>
+  </section>
+
+  <section data-grp-bad hidden tabindex="-1" aria-labelledby="grp-bad-h">
+    <h2 id="grp-bad-h" class="h3">That invitation cannot be used</h2>
+    <p>It has been used already, been cancelled, or run out (each link works once, for 14 days). Ask the person who sent it for a new one.</p>
+  </section>
+
+  <section class="acct-plus grp-join" data-grp-join hidden tabindex="-1" aria-labelledby="grp-join-h">
+    <h2 id="grp-join-h" class="h3">Join <span data-grp-join-name></span>?</h2>
+    <p><span data-grp-join-by></span> invited you. <span data-grp-join-n></span></p>
+    <form class="acct-form" data-grp-join-form novalidate>
+      <label for="grp-join-display">Your name in this group</label>
+      <div class="acct-row">
+        <input id="grp-join-display" name="display" maxlength="40" autocomplete="nickname" required aria-describedby="grp-join-err grp-join-note">
+        <button type="submit" class="btn">Join the group</button>
+      </div>
+      <p class="pl-err" id="grp-join-err" data-grp-join-err role="alert" hidden></p>
+      <p class="meta" id="grp-join-note">The people in the group see this name, never your email address. We keep it, and the fact that you are in the group, only while you are in it: leave at any time and both are deleted (<a href="/privacy/">privacy</a>).</p>
+    </form>
+    <p><button type="button" class="btn btn-ghost btn-small" data-grp-join-no>Not now</button></p>
+  </section>
+
+  <section data-grp-in hidden aria-labelledby="grp-in-h">
+    <h2 id="grp-in-h" class="h3" tabindex="-1">Your groups</h2>
+    <p class="grp-trial">Plan together is new and being tried out. For now a group is the people in it and their names: sharing plans and talking in the group come next, and we will say here when they work.</p>
+    <p data-grp-none hidden>You are not in a group yet.</p>
+    <div data-grp-list></div>
+
+    <section class="acct-plus" data-grp-make hidden aria-labelledby="grp-make-h">
+      <h3 id="grp-make-h" class="h4">Start a group</h3>
+      <p>For a couple, friends or a club: up to 12 people, by invitation only. Nobody can find the group or see who is in it unless they are in it.</p>
+      <form class="grp-form" data-grp-make-form novalidate>
+        <p><label for="grp-make-name">Name of the group</label><br>
+        <input id="grp-make-name" class="grp-in" name="name" maxlength="60" required aria-describedby="grp-make-err"></p>
+        <p><label for="grp-make-display">Your name in the group</label><br>
+        <input id="grp-make-display" class="grp-in" name="display" maxlength="40" autocomplete="nickname" required aria-describedby="grp-make-err grp-make-note"></p>
+        <p class="meta" id="grp-make-note">The people you invite see this name, never your email address.</p>
+        <p><button type="submit" class="btn">Start the group</button></p>
+        <p class="pl-err" id="grp-make-err" data-grp-make-err role="alert" hidden></p>
+      </form>
+    </section>
+    <p class="meta" data-grp-closed hidden>Starting a group comes with Planner Plus and is being tried out before it opens to every member. You can join a group whenever someone sends you an invitation.</p>
+    <p><a href="/account/">Your account</a> · <a href="/my-year/">My year</a></p>
+  </section>
+{% endif %}
+</div>
+{% endblock %}
+{% block scripts %}{% if accounts_api %}<script src="/static/groups.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}

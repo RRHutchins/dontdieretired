@@ -17,6 +17,7 @@ import * as Gifts from './gifts.js';                   // day 16: gift codes (bu
 import * as Feed from './feed.js';                     // day 17: the member's live calendar feed
 import * as Count from './count.js';                   // §6x row 7: the anonymous planner counter (no account, no address)
 import * as Remind from './remind.js';                 // §6x rows 8-9: email reminders (opt-in, Plus)
+import * as Groups from './groups.js';                 // §6x row 11: Plan together, groups and invitations
 
 export const LINK_MINUTES = 30;            // a sign-in link works once, for this long
 export const SESSION_DAYS = 90;            // then the member signs in again
@@ -107,6 +108,7 @@ export async function tidy(env) {
     env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by IS NOT NULL AND redeemed_by NOT IN (SELECT id FROM users)`),
   ]);
   await Count.tidy(env);   // §6x row 7: on its own, so it can never hold up the clean-up above
+  await Groups.tidy(env);  // §6x row 11: spent and expired invitations, groups and memberships of deleted accounts
 }
 
 export function mailText(link) {
@@ -240,7 +242,7 @@ export async function handle(req, env) {
     const m = await Plus.membership(env, s.id);
     const plus = { member: m.member, plan: m.plan || null, until: m.until || null, ending: !!m.ending, status: m.status || null, gift_until: m.gift_until || null, then: m.then || null, paid_plan: m.paid_plan || null, paid_until: m.paid_until || null, gifts: m.gifts || 0 };
     const feed = await Feed.state(env, s.id);
-    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env), gifts: Gifts.giftReady(env), feed, remind: await Remind.state(env, s, feed.ok) }, 200, extra);
+    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env), gifts: Gifts.giftReady(env), feed, remind: await Remind.state(env, s, feed.ok), groups: await Groups.state(env, s) }, 200, extra);
   }
 
   // Day 17: a calendar app fetching the member's feed (no cookie, no origin: the secret address is the key)
@@ -302,6 +304,11 @@ export async function handle(req, env) {
     if (!s) return json(env, { error: 'signed out' }, 401);
     return route === '/remind/set' ? Remind.set(env, s, body, { json, over }) : Remind.trial(env, s, { json, over });
   }
+  if (Groups.ROUTES.includes(route)) {   // §6x row 11: Plan together, groups and invitations
+    const s = await session(env, req);
+    if (!s) return json(env, { error: 'signed out' }, 401);
+    return Groups.route(env, req, s, route, body, { json, over, netKey, randomToken });
+  }
   if (route === '/auth/signout') {
     const s = await session(env, req);
     if (s) await env.DB.prepare(`DELETE FROM sessions WHERE hash = ?`).bind(s.hash).run();
@@ -319,6 +326,7 @@ export async function handle(req, env) {
       env.DB.prepare(`DELETE FROM lists WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM feeds WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(s.id),
+      ...Groups.forget(env, s.id),
       env.DB.prepare(`DELETE FROM sessions WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM signin WHERE email = ?`).bind(s.email),
       env.DB.prepare(`DELETE FROM users WHERE id = ?`).bind(s.id),

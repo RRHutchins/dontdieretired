@@ -60,7 +60,17 @@
     else if (r && SAY[r.reason]) line.textContent = SAY[r.reason];
     else line.textContent = 'We could not reach your account to bring your list up to date. It is still saved in this browser and will be sent next time.';
   }
-  function signedOut() { if (L) L.account(false); feedClear(); remindClear(); }
+  function signedOut() { if (L) L.account(false); feedClear(); remindClear(); groupsShow(null); }
+  // §6x row 11: Plan together (being tried out): a link to /groups/ for an account in a group or allowed to start one,
+  // or one this browser holds an invitation for (kept by static/groups.js until it is used)
+  function groupsShow(me) {
+    const sec = $('[data-acct-groups]'); if (!sec) return;
+    let inv = false;
+    try { const v = JSON.parse(localStorage.getItem('ddr_group_inv') || 'null'); inv = !!(v && Date.now() - v.at < 864e5); } catch (e) { /* none */ }
+    const g = me && me.groups;
+    sec.hidden = !me || !(inv || (g && (g.trial || g.n > 0)));
+    $('[data-acct-groups-inv]').hidden = !inv;
+  }
   function signedIn(email, focus, account, me) {
     who = typeof account === 'string' ? account : '';
     feedClear();   // never leave another account's calendar address on show (a shared computer)
@@ -106,6 +116,7 @@
     giftsShow(me);
     feedShow(me);
     remindShow(me);
+    groupsShow(me);
     return p;
   }
 
@@ -519,6 +530,7 @@
   $('[data-acct-finish]').addEventListener('click', finish);
   $('[data-acct-again]').addEventListener('click', () => { show('out'); input.focus(); });
   async function signOut(clear) {
+    try { localStorage.removeItem('ddr_group_inv'); } catch (e) { /* nothing kept */ }   // §6x row 11 review: never leave an invitation for the next person
     try { await call('/auth/signout', {}); signedOut(); if (clear && L) L.forget(); show('out'); input.focus(); } catch (e) { fail(); }
   }
   $('[data-acct-signout]').addEventListener('click', () => signOut(false));

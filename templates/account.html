@@ -132,6 +132,14 @@
       <p data-acct-remind-trywrap hidden><button type="button" class="btn btn-ghost btn-small" data-acct-remind-try>Send me today's email now</button></p>
       <p class="meta" data-acct-remind-trynote hidden>To see what you will get: it sends today's reminders, with the week ahead whatever the day, to your own address. If nothing in your plans is due, nothing is sent.</p>
     </section>
+    {# §6x row 11 (21 Dec 2026): Plan together, being tried out. Shown only to an account that is in a group or may start
+       one (the Worker's /auth/me → groups), or when this browser holds an invitation from /groups/. #}
+    <section class="acct-plus" data-acct-groups hidden aria-labelledby="acct-groups-h">
+      <h3 id="acct-groups-h" class="h4">Plan together</h3>
+      <p data-acct-groups-inv hidden><strong>You have an invitation to a group waiting.</strong></p>
+      <p>Your groups, and inviting people to them. This is new and being tried out.</p>
+      <p><a class="btn" href="/groups/">Your groups</a></p>
+    </section>
     <section class="acct-plus acct-redeem" data-acct-redeem hidden aria-labelledby="acct-redeem-h">
       <h3 id="acct-redeem-h" class="h4">Use a gift code</h3>
       <form class="acct-form" data-acct-redeem-form novalidate>

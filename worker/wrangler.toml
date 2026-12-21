@@ -23,6 +23,10 @@ STRIPE_LIVE = "0"
 # secret REMINDERS_TRY_TO (Robin's trial). The workflow makes it "1" only when Robin sets the repository variable
 # PLUS_REMINDERS to live. Never edit it by hand.
 REMINDERS_LIVE = "0"
+# Plan together (RUNBOOK §6x row 11): always "0" here. With "0" only the trial addresses (the same Worker secret
+# REMINDERS_TRY_TO) may start groups. The workflow makes it "1" only when Robin sets the repository variable PLUS_GROUPS
+# to live. Never edit it by hand.
+GROUPS_LIVE = "0"
 REMIND_FROM = "Don't Die Retired <plans@dontdieretired.com>"
 REMIND_REPLY = "hello@dontdieretired.com"
 API_ORIGIN = "https://api.dontdieretired.com"

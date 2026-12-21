@@ -13,7 +13,7 @@ name: Accounts worker
 on:
   push:
     branches: [main]
-    paths: ["worker/**", "static/list-store.js", "tools/test_accounts.js", "tools/test_plus.js", "tools/test_gifts.js", "tools/test_feed.js", "tools/test_remind.js", "tools/d1_stub.js", "static/planner.js", "tools/planner.py", ".github/workflows/worker.yml"]
+    paths: ["worker/**", "static/list-store.js", "tools/test_accounts.js", "tools/test_plus.js", "tools/test_gifts.js", "tools/test_feed.js", "tools/test_remind.js", "tools/test_groups.js", "tools/d1_stub.js", "static/planner.js", "tools/planner.py", ".github/workflows/worker.yml"]
   workflow_dispatch:
     inputs:
       rotate_webhook:
@@ -43,6 +43,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: node tools/test_feed.js
       - run: node tools/test_remind.js
+      - run: node tools/test_groups.js
   deploy:
     needs: test
     runs-on: ubuntu-latest
@@ -60,6 +61,7 @@ jobs:
           HAS_LIVE: ${{ secrets.STRIPE_LIVE_SECRET_KEY != '' }}
           MODE_VAR: ${{ vars.PLUS_STRIPE_MODE }}
           REMIND_VAR: ${{ vars.PLUS_REMINDERS }}
+          GROUPS_VAR: ${{ vars.PLUS_GROUPS }}
         run: |
           missing=""
           [ -n "$CLOUDFLARE_API_TOKEN" ] || missing="$missing CLOUDFLARE_API_TOKEN"
@@ -85,6 +87,13 @@ jobs:
             off) echo "::notice::Plan reminders OFF (PLUS_REMINDERS=off): no trial address either"; echo "remind=off" >> "$GITHUB_OUTPUT";;
             *) echo "::error::PLUS_REMINDERS must be live or try (or not set): nothing deployed"; exit 1;;
           esac
+          # §6x row 11: Plan together opens to every Planner Plus member only when Robin sets PLUS_GROUPS to live; otherwise
+          # only the REMINDERS_TRY_TO address(es) may start groups (his trial)
+          case "$GROUPS_VAR" in
+            live) echo "::notice::Plan together LIVE (PLUS_GROUPS=live)"; echo "groups=live" >> "$GITHUB_OUTPUT";;
+            ""|try) echo "groups=try" >> "$GITHUB_OUTPUT";;
+            *) echo "::error::PLUS_GROUPS must be live or try (or not set): nothing deployed"; exit 1;;
+          esac
       - if: steps.ready.outputs.go == 'yes'
         uses: actions/setup-node@v4
         with:
@@ -97,6 +106,7 @@ jobs:
           REMINDERS_TRY_TO: ${{ secrets.REMINDERS_TRY_TO }}
           MODE: ${{ steps.ready.outputs.mode }}
           REMIND: ${{ steps.ready.outputs.remind }}
+          GROUPS: ${{ steps.ready.outputs.groups }}
         run: |
           echo "$D1_DATABASE_ID" | grep -Eq '^[0-9a-f-]{36}$' || { echo "::error::D1_DATABASE_ID is not a database id"; exit 1; }
           sed -i "s/00000000-0000-0000-0000-000000000000/$D1_DATABASE_ID/" wrangler.toml
@@ -107,6 +117,9 @@ jobs:
           grep -q '^REMINDERS_LIVE = "0"$' wrangler.toml || { echo "::error::wrangler.toml must say REMINDERS_LIVE = \"0\""; exit 1; }
           if [ "$REMIND" = "live" ]; then sed -i 's/^REMINDERS_LIVE = "0"$/REMINDERS_LIVE = "1"/' wrangler.toml; fi
           grep '^REMINDERS_LIVE = ' wrangler.toml
+          grep -q '^GROUPS_LIVE = "0"$' wrangler.toml || { echo "::error::wrangler.toml must say GROUPS_LIVE = \"0\""; exit 1; }
+          if [ "$GROUPS" = "live" ]; then sed -i 's/^GROUPS_LIVE = "0"$/GROUPS_LIVE = "1"/' wrangler.toml; fi
+          grep '^GROUPS_LIVE = ' wrangler.toml
           npx --yes wrangler@3.114.0 d1 migrations apply ddr-accounts --remote
           npx --yes wrangler@3.114.0 deploy
           # SALT keys the abuse counters (sign-in, gift-code and calendar limits). Made once, only when missing (review, day 20:

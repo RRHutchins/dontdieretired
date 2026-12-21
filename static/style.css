@@ -1743,3 +1743,17 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .yb-near{border-left:3px solid var(--line);padding-left:10px;margin-top:4px}
 .yb-habit{background:var(--paper);padding:10px;border-radius:8px;border-top:0}
 @media (prefers-reduced-motion:reduce){.yb .btn{transition:none}}
+/* Plan together (/groups/, RUNBOOK §6x row 11) */
+.grp-page .grp-trial{background:#f6f2ea;border-radius:12px;padding:.8em 1em}
+.grp-say:empty{display:none}.grp-say{font-weight:600}
+.grp .h4:focus{outline:none}.grp .h4:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.grp-people{list-style:none;padding:0;margin:0 0 1em}.grp-people li{display:flex;flex-wrap:wrap;align-items:center;gap:.3em .5em;min-height:44px;border-bottom:1px solid var(--line,#e6e1d8);padding:.3em 0}
+.grp-people .grp-who{font-weight:600;overflow-wrap:anywhere}.grp-people .btn-small{margin-left:auto;min-height:44px}
+.grp-inv{margin:0 0 1em}.grp-inv .h5{font-size:1.05rem;margin:.2em 0 .4em}
+.grp-in{width:100%;min-height:44px;padding:.7em 1em;border:1px solid #8a8f99;border-radius:12px;font:inherit;background:#fff;box-sizing:border-box}
+.grp-link .acct-row input{font-size:.9em}
+.grp-change{margin:0 0 1em}.grp-change summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+.grp-change summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.grp-form{margin:.4em 0 1em}.grp-form label{font-weight:600}
+.grp-page .btn[disabled]{opacity:.55;cursor:not-allowed}
+.grp-page .btn-small{min-height:44px}

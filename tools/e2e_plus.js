@@ -423,6 +423,52 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     const row = env.DB.raw.prepare('SELECT data FROM lists').all().map(r => r.data).find(d => d.includes('take-up-beekeeping'));
     assert.ok(row && row.includes('learn-the-ukulele') && row.includes('try-archery'), 'Plus again: the plan made while lapsed reaches the account too');
   });
+  let groupTok = null;
+  await step('§6x row 11: Plan together (trial): the member starts a group and makes a link; a free account joins with it; a used link is refused; leaving', async () => {
+    await laptop.goto(SITE + '/account/'); await vis(laptop, '[data-acct-groups]');
+    await laptop.click('[data-acct-groups] a[href="/groups/"]');
+    await vis(laptop, '[data-grp-make]');
+    assert.ok(await laptop.locator('[data-grp-none]').isVisible());
+    await look(laptop, 'groups-empty');
+    await laptop.fill('#grp-make-name', 'Saturday walkers'); await laptop.fill('#grp-make-display', 'Alex');
+    await laptop.click('[data-grp-make-form] button[type=submit]');
+    await vis(laptop, '.grp h3');
+    assert.strictEqual(await laptop.textContent('.grp h3'), 'Saturday walkers');
+    await laptop.locator('.grp-inv button', { hasText: 'Make an invitation link' }).click();
+    await laptop.waitForFunction(() => { const i = document.querySelector('.grp-link input'); return i && i.value; }, null, { timeout: 15000 });
+    const link = await laptop.inputValue('.grp-link input');
+    assert.match(link, /^http:\/\/localhost:8000\/groups\/#i=[A-Za-z0-9_-]{43}$/, 'the token is after #');
+    groupTok = link.split('#i=')[1];
+    await look(laptop, 'groups-link');
+    // Bea has no Plus of her own (she bought a gift, not a membership): a free account is enough to join
+    await friend.goto(link);
+    assert.ok(!friend.url().includes('#i='), 'token out of the address at once');
+    await vis(friend, '[data-grp-join]');
+    assert.match(await friend.textContent('[data-grp-join]'), /Saturday walkers.*Alex invited you/s);
+    await look(friend, 'groups-invited');
+    await friend.click('[data-grp-join-form] button[type=submit]');
+    await vis(friend, '#grp-join-err');
+    await friend.fill('#grp-join-display', 'Bea'); await friend.press('#grp-join-display', 'Enter');
+    await vis(friend, '.grp h3');
+    assert.match(await friend.textContent('.grp-people'), /Alex.*started the group.*Bea.*you/s);
+    assert.ok(!(await friend.textContent('[data-grp-in]')).includes('@'), 'no email address on show');
+    assert.ok(await friend.locator('[data-grp-make]').isHidden(), 'starting a group is not offered to a free account');
+    assert.strictEqual(await friend.evaluate(() => localStorage.getItem('ddr_group_inv')), null, 'the invitation is not kept once used');
+    await look(friend, 'groups-joined');
+    await laptop.goto(SITE + '/groups/'); await vis(laptop, '.grp h3');
+    assert.match(await laptop.textContent('.grp-people'), /Bea/);
+    await look(laptop, 'groups-two');
+    await phone.goto(SITE + '/groups/'); await vis(phone, '.grp h3'); await look(phone, 'groups');
+    // the same link again: used
+    await friend.goto(link); await vis(friend, '[data-grp-bad]');
+    // Bea leaves
+    await friend.goto(SITE + '/groups/'); await vis(friend, '.grp h3');
+    await friend.locator('.grp-change summary').click();
+    friend.once('dialog', d => d.accept());
+    await friend.locator('.grp-change button', { hasText: 'Leave the group' }).click();
+    await vis(friend, '[data-grp-none]');
+    assert.strictEqual(env.DB.raw.prepare('SELECT COUNT(*) AS n FROM group_members').get().n, 1);
+  });
   await step('friend: the gift shows as used (never by whom); a second gift refunded unused can no longer be used', async () => {
     await friend.goto(SITE + '/account/');
     await friend.waitForFunction(() => /used on/.test((document.querySelector('[data-acct-gift-list]') || {}).textContent || ''), null, { timeout: 15000 });
@@ -482,6 +528,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
   await step('nothing personal in any address the browsers asked for, and no token or code in a query', async () => {
     const bad = seen.filter(s => /alex\.e2e|bea\.e2e|%40example|@example/i.test(s.url) || (giftCode && s.url.toUpperCase().includes(giftCode.replace(/-/g, ''))) || s.url.includes(giftCode) || /[?&](t|token|code)=/i.test(s.url));
     assert.deepStrictEqual(bad.map(b => b.who + ' ' + b.url), []);
+    assert.ok(!groupTok || seen.every(s => !s.url.includes(groupTok)), 'the invitation token never went in an address');
     assert.ok(stripeCalls.every(c => !/[?&]email=/.test(c.p)), 'no email in a Stripe address');
   });
   await browser.close(); servers.forEach(s => s.close());
