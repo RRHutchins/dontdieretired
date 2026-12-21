@@ -42,6 +42,48 @@ about: We list a route only after opening its official page (a trail authority, 
 safety: Walk within your fitness and experience, carry a map and know your route, check the forecast, and tell someone where you are going. In an emergency call 999 or 112 in the UK (911 in the US); in the UK mountains ask for the police, then mountain rescue. High-altitude treks carry a risk of altitude sickness; see your GP (family doctor) before you book if you have a heart or lung condition.
 bands_def: [[short, Under 100 km, 0, 99.9], [mid, 100 to 249 km, 100, 249.9], [long, 250 to 999 km, 250, 999.9], [epic, '1,000 km or more', 1000, 99999]]
 event_pages: true
+landing_seo_tail: route list and how to plan
+landing_desc_tail: checked on official trail pages, with length, season, terrain and what you must book.
+landing_entry_lead: What you must book
+landing_entry_tail: (some routes need more than one kind of booking).
+landing_month_lead: Seasons given on the official pages span
+landing_link_text: 'Route page: booking, season and the official link'
+landing_about: We list a route only after opening its official page (a trail authority, national park, government or official tourism body), and the facts above come from those pages, each linked from its route page with the date we opened it. Diversions, closures, permits and booking rules change, so the official page is the one to trust. Being listed does not mean any of these bodies endorses this site.
+landings:
+- {slug: in-england, title: Long-distance walks in England, short: England, group: Where, filter: {country_has: England}}
+- {slug: in-scotland, title: Long-distance walks in Scotland, short: Scotland, group: Where, filter: {country_has: Scotland}}
+- {slug: in-wales, title: Long-distance walks in Wales, short: Wales, group: Where, filter: {country_has: Wales}}
+- {slug: in-ireland, title: Long-distance walks in Ireland and Northern Ireland, short: Ireland, group: Where, filter: {country_has: Ireland}}
+- {slug: in-europe, title: Long-distance walks in Europe, short: Europe, group: Where, filter: {continent: europe}, intro: ['This page takes in Britain and Ireland as well as mainland Europe and Iceland.']}
+- {slug: in-the-usa, title: Long-distance hiking trails in the USA, short: USA, group: Where, filter: {country_has: USA}}
+- {slug: in-north-america, title: Long-distance hiking trails in North America, short: North America, group: Where, filter: {continent: north-america}}
+- {slug: in-new-zealand, title: Long-distance walks and Great Walks in New Zealand, short: New Zealand, group: Where, filter: {country_has: New Zealand}}
+- {slug: in-australia, title: Long-distance walks in Australia, short: Australia, group: Where, filter: {country_has: Australia}}
+- slug: national-trails
+  title: The National Trails of England and Wales
+  short: National Trails
+  group: Network
+  filter: {series: national-trail}
+  intro: ['These are the routes in the finder that are National Trails of England and Wales, waymarked with the acorn symbol. Each route page links to the official page, which has the latest diversions and closures.']
+- slug: scotlands-great-trails
+  title: "Scotland's Great Trails"
+  short: "Scotland's Great Trails"
+  group: Network
+  filter: {series: great-trail}
+  intro: ["These are the routes in the finder listed on the Scotland's Great Trails website. In Scotland the Scottish Outdoor Access Code sets out your rights and responsibilities on the way."]
+- {slug: us-national-scenic-trails, title: US National Scenic Trails, short: National Scenic Trails, group: Network, filter: {series: us-nst}, intro: ['These are the routes in the finder that are US National Scenic Trails. Permit rules differ from trail to trail and from park to park, so each route page says what the official pages require.']}
+- {slug: new-zealand-great-walks, title: "New Zealand's Great Walks", short: NZ Great Walks, group: Network, filter: {series: nz-great-walk}, intro: ['These are the routes in the finder that are Great Walks, run by New Zealand''s Department of Conservation (DOC). Each route page says when huts and campsites must be booked.']}
+- {slug: under-100-km, title: Long-distance walks under 100 km (62 miles), short: Under 100 km, group: Length, filter: {band: short}, intro: ['Routes under 100 km (62 miles). Each route page gives the time the official page suggests, where it gives one.']}
+- {slug: 100-to-249-km, title: Long-distance walks of 100 to 249 km (62 to 155 miles), short: 100 to 249 km, group: Length, filter: {band: mid}}
+- {slug: 250-to-999-km, title: Long-distance walks of 250 to 999 km (155 to 621 miles), short: 250 to 999 km, group: Length, filter: {band: long}}
+- {slug: thru-hikes, title: 'Thru-hikes: walks of 1,000 km (621 miles) or more', short: '1,000 km or more', group: Length, filter: {band: epic}, intro: ['Walking one of these end to end usually means weeks or months on the trail. You can also walk many of them in sections.']}
+- {slug: coastal-walks, title: Long-distance coastal walks, short: Coast, group: Terrain, filter: {terrain: coast}, intro: ['Some coastal routes cross beaches, estuaries or causeways that flood at high tide. Each route page says where the official page warns about tides.']}
+- {slug: mountain-treks, title: Mountain and high-altitude treks, short: Mountain, group: Terrain, filter: {terrain: mountain}}
+- {slug: hill-walks, title: Long-distance walks over hills and moorland, short: Hills and moorland, group: Terrain, filter: {terrain: hills}}
+- {slug: lowland-walks, title: 'Long-distance walks by rivers, farmland and lowland', short: Lowland, group: Terrain, filter: {terrain: lowland}}
+- {slug: nothing-to-book, title: Long-distance walks with nothing to book, short: Nothing to book, group: What you must book, filter: {entry: any}, intro: ['On these routes there is no permit, quota or compulsory hut booking: you arrange your own beds. Beds can still fill up in season, and some official pages recommend booking early.']}
+- {slug: hut-bookings, title: 'Walks with huts, campsites or lodges to book', short: Huts and campsites, group: What you must book, filter: {entry: huts}, intro: ['On these routes you book your hut, campsite or lodge for each night before you set off. Some official pages advise booking well in advance.']}
+- {slug: permits-and-quotas, title: 'Treks that need a permit, quota place or ballot', short: Permits and quotas, group: What you must book, filter: {entry: permit}, intro: ['These routes limit or register walkers through a permit, a daily quota or a ballot. Each route page says how the official page describes it.']}
 month_range: true
 month_dt: Season
 month_filter: Season
@@ -988,6 +1030,165 @@ events:
   link: {label: 'Superior Hiking Trail Association: Thru-Hiking', url: 'https://superiorhiking.org/thru-hiking/', checked: '2026-12-16'}
   more:
   - {label: 'Superior Hiking Trail Association: FAQs', url: 'https://superiorhiking.org/faqs/', checked: '2026-12-16'}
+- id: fife-coastal-path
+  name: Fife Coastal Path
+  series: great-trail
+  place: Kincardine-on-Forth to Newburgh, Fife
+  country: Scotland
+  continent: europe
+  km: [187]
+  distances: '187 km (about 116 miles) and 1,865 m of ascent per Scotland''s Great Trails, which gives 8 to 10 days; the Fife Coast and Countryside Trust gives around 117 miles (188 km) in eight sections'
+  terrain: [coast, lowland]
+  format: single
+  entry: [any]
+  entry_note: 'Nothing to book or permit. Scotland''s Great Trails says it is clearly and consistently waymarked throughout, so map-and-compass skills are not essential. Accommodation is plentiful except between Balmerino and Newburgh, and walkers are recommended to book early.'
+  note: 'Follows the Fife coast from the Forth to the Tay, with terrain ranging from level paths to wild and demanding rocky beaches. Highlights named by Scotland''s Great Trails include the three bridges over the River Forth and the historic village of Culross. Some sections are passable only at low tide, so check local tide times; keep to the path near golf courses.'
+  link: {label: 'Scotland''s Great Trails: Fife Coastal Path', url: 'https://www.scotlandsgreattrails.com/trail/fife-coastal-path/', checked: '2026-12-21'}
+  more:
+  - {label: 'Fife Coast and Countryside Trust: Fife Coastal Path', url: 'https://fifecoastandcountrysidetrust.co.uk/walks/fife-coastal-path/', checked: '2026-12-21'}
+- id: dingle-way
+  name: Dingle Way
+  series: independent
+  place: Loop from Tralee around the Dingle Peninsula, County Kerry
+  country: Ireland
+  continent: europe
+  km: [162.9]
+  distances: '162.9 km (about 101 miles) loop; Sport Ireland gives 7 days'
+  terrain: [coast, hills]
+  format: single
+  entry: [any]
+  entry_note: 'Nothing to book or permit. Waymarked with a yellow arrow on a black background; Sport Ireland says overnight accommodation is plentiful. Dogs are not permitted on the Dingle Way. The route closes for one day on 28 February each year by agreement with landowners.'
+  note: 'Graded strenuous. Sport Ireland describes coastal plains, sandy beaches, mountains and lakes, passing Dingle town and the westernmost point of Ireland. Terrain is mainly quiet tarmac roads, mountain, field and cliff paths, plus over 20 km of beach walking; about 76 km (47%) is on local roads and some sections have trail surface issues. Total ascent is given as 2,590 m in the trail table and 2,480 m in the text.'
+  link: {label: 'Sport Ireland: Dingle Way', url: 'https://www.sportireland.ie/outdoors/walking/trails/dingle-way', checked: '2026-12-21'}
+- id: camino-portugues
+  name: Camino Portugués (Portuguese Way)
+  series: pilgrim
+  place: Tui to Santiago de Compostela, Galicia
+  country: Spain
+  continent: europe
+  km: [118.8]
+  distances: '118.8 km (about 74 miles) from Tui to Santiago de Compostela in six stages, per the Xunta de Galicia; the historical route continues south through Valença do Minho, Ponte de Lima, Barcelos and Porto, for which the page gives no distance'
+  terrain: [lowland]
+  format: single
+  entry: [any]
+  entry_note: 'No permit. Galicia''s public hostels cannot be reserved: places go to pilgrims as they arrive, for one night only, with walkers ahead of cyclists. To receive the Compostela you must cover at least 100 km on foot and have your pilgrim credential stamped at least twice a day over the final 100 km.'
+  note: 'Rated medium-low difficulty by the official Galician site. Six stages: Tui, O Porriño, Redondela, Pontevedra, Caldas de Reis, Padrón, Santiago de Compostela. A coastal variant crosses the Miño at A Guarda and follows the coastline.'
+  link: {label: 'Xunta de Galicia (Way of Saint James official web): Portuguese Way', url: 'https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-way', checked: '2026-12-21'}
+  more:
+  - {label: 'Xunta de Galicia: The network of public hostels', url: 'https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels', checked: '2026-12-21'}
+  - {label: 'Xunta de Galicia: The credential and Compostela', url: 'https://www.caminodesantiago.gal/en/durante-el-camino/informacion-practica/la-credencial-del-peregrino', checked: '2026-12-21'}
+- id: kungsleden
+  name: Kungsleden (King's Trail)
+  series: independent
+  place: Abisko to Hemavan, Swedish Lapland
+  country: Sweden
+  continent: europe
+  km: [450]
+  distances: 'About 450 km (about 280 miles); Visit Sweden says the full trail takes about a month. Abisko to Nikkaluokta, the northernmost section, is 107 km (about 66 miles) and usually takes five to seven days. Arctic Sweden also gives "more than 400" and "some 430" km, and the five section lengths STF lists add up to 540 km, so the official figures differ.'
+  terrain: [mountain]
+  format: single
+  month: [6, 7, 8, 9]
+  entry: [huts]
+  entry_note: 'The Swedish Tourist Association (STF) runs mountain cabins and stations roughly 10 to 20 km apart; Visit Sweden says the cabins are popular, so book in advance. There are no cabins between Kvikkjokk and Ammarnäs, where STF says a tent is required. Some lakes are crossed by rowing boat. Well marked, with bridges over difficult watercourses.'
+  note: 'Crosses mountain heaths, deep valleys and, further south, mountain birch forest, through four national parks (Abisko, Stora Sjöfallet, Sarek and Pieljekaise) and the Laponia World Heritage area; the Abisko to Nikkaluokta section passes Kebnekaise, which Visit Sweden calls Sweden''s highest mountain. Arctic Sweden says the summer season runs from June to mid or late September. Weather can change quickly even in summer, mobile coverage is limited, and you should carry map and compass. Kvikkjokk to Ammarnäs is the least hiked and most demanding section.'
+  link: {label: 'Swedish Tourist Association: Kungsleden', url: 'https://www.swedishtouristassociation.com/trails/kungsleden/', checked: '2026-12-21'}
+  more:
+  - {label: 'Visit Sweden: Hiking the King''s Trail in Sweden', url: 'https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/kings-trail-kungsleden/', checked: '2026-12-21'}
+  - {label: 'Arctic Sweden: The King of all trails', url: 'https://www.arcticsweden.com/stories/kings-trail/', checked: '2026-12-21'}
+- id: oregon-coast-trail
+  name: Oregon Coast Trail
+  series: independent
+  place: Columbia River to the California border, Oregon
+  country: USA
+  continent: north-america
+  km: [684]
+  distances: 'Approximately 425 miles (about 684 km) in 10 sections of roughly 35 to 45 miles (56 to 72 km) each, per the Oregon Coast Visitors Association; Oregon State Parks describes the trail along Oregon''s 362-mile (583 km) coastline'
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'No trail permit mentioned. Hiker/biker tent sites at nearly every coastal state park are first-come, first-served, near water, restrooms and showers. Beach camping is allowed in some places above the high tide line but banned in most cities, near state parks and in snowy plover habitat from March 15 to September 15. Oregon State Parks lists better wayfinding as a planned improvement and publishes 10 section maps.'
+  note: 'Mostly on the beach, crossing sandy beaches, forest corridors and headlands and passing through 28 coastal towns; about 10% is on the shoulders of U.S. 101, county roads and city streets. Some areas are passable only in certain seasons or at low tide, so check tide times. About 40 miles (64 km) of the route are disconnected, inconvenient, unsafe or inaccessible in certain seasons.'
+  activity: walk-oregon-coast-trail
+  link: {label: 'Oregon State Parks: Oregon Coast Trail', url: 'https://stateparks.oregon.gov/index.cfm?do=v.page&id=95', checked: '2026-12-21'}
+  more:
+  - {label: 'Oregon Coast Visitors Association: The Oregon Coast Trail', url: 'https://visittheoregoncoast.com/activities/the-oregon-coast-trail', checked: '2026-12-21'}
+- id: bibbulmun-track
+  name: Bibbulmun Track
+  series: independent
+  place: Kalamunda to Albany, Western Australia
+  country: Australia
+  continent: oceania
+  km: [1000]
+  distances: 'Around 1,000 km (about 621 miles); the Bibbulmun Track Foundation says six to eight weeks is the average time to walk the whole track'
+  terrain: [lowland, coast]
+  format: single
+  month: [4, 5, 6, 7, 8, 9, 10]
+  entry: [any]
+  entry_note: 'The Bibbulmun Track Foundation says there is no booking system for the campsites or shelters. There are 49 campsites spaced a day''s walk apart, each with a three-sided shelter that sleeps 8 to 24 people. Groups of eight or more staying overnight are asked to fill in a Group Notification. The track is marked with yellow triangular markers showing the Waugal (rainbow serpent).'
+  note: 'Runs through karri forest and along south coast cliffs, beaches and inlets. The foundation says the cooler months are better, any time between April and early November, and strongly recommends no extended walk between December and the start of March. The Torbay and Parry Inlet channels may need to be waded with care at certain times of the year.'
+  link: {label: 'Bibbulmun Track Foundation: Frequently Asked Questions', url: 'https://www.bibbulmuntrack.org.au/the-track/frequently-asked-questions/', checked: '2026-12-21'}
+- id: cape-to-cape-track
+  name: Cape to Cape Track
+  series: independent
+  place: Cape Naturaliste to Cape Leeuwin, Western Australia
+  country: Australia
+  continent: oceania
+  km: [130]
+  distances: '130 km (about 81 miles); Explore Parks WA says the whole track usually takes 5 to 7 days'
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'Explore Parks WA says Cape to Cape campsites cannot be reserved; national park campgrounds with vehicle access are also on the route. Multiple vehicle access points allow shorter sections.'
+  note: 'A coastal trail between two historic lighthouses, alternating clifftop views with stretches of beach and passing through the karri of Boranup Forest. Surfaces range from sealed paths to steep, rough tracks and sandy beaches. Explore Parks WA advises planning for cooler periods and avoiding the hot summer months; there are periods in winter when the Margaret River mouth is not safe to cross, so walkers take an inland diversion. Campsite tank water must be treated, and the page says not to go on trails at an Extreme or Catastrophic fire danger rating. Whales pass close to shore between May and December.'
+  link: {label: 'Explore Parks WA: Cape to Cape Track', url: 'https://exploreparks.dbca.wa.gov.au/trail/cape-cape-track', checked: '2026-12-21'}
+- id: great-ocean-walk
+  name: Great Ocean Walk
+  series: independent
+  place: Apollo Bay to the Twelve Apostles, Victoria
+  country: Australia
+  continent: oceania
+  km: [100]
+  distances: 'More than 100 km (more than 62 miles); the full walk is usually completed over eight days'
+  terrain: [coast, hills]
+  format: single
+  entry: [huts]
+  entry_note: 'The Great Ocean Road Coast and Parks Authority says campsites are small and must be booked before you walk; a valid booking acts as your permit to camp. There are seven hike-in campgrounds, each booked per night, with a maximum of 3 guests per site. The walk is designed to be walked east to west.'
+  note: 'Passes tall Otway forests, coastal heathlands, wild beaches, river crossings, rocky shore platforms and windswept clifftops. Some beach access and river crossings may become unsafe at high tide or in rough surf, so check tide times. Expect stairs and sustained climbs; carry at least 4 to 6 liters of water a day, as many creeks are dry in summer and autumn and campsite tank water is untreated.'
+  link: {label: 'Great Ocean Road Coast and Parks Authority: Great Ocean Walk and Hike-in Campsites', url: 'https://www.greatoceanroadauthority.vic.gov.au/Land-We-Manage/National-Parks/Great-Otway-National-Park/Great-Ocean-Walk', checked: '2026-12-21'}
+- id: te-araroa
+  name: Te Araroa
+  series: independent
+  place: Cape Reinga (Te Rerenga Wairua) to Bluff (Motupōhue), New Zealand
+  country: New Zealand
+  continent: oceania
+  km: [3000]
+  distances: 'Te Araroa Trust gives roughly 3,000 km (about 1,864 miles) and four to six months, with most walkers taking 50 to 80 days per island; its regional figures are 1,838 km (about 1,142 miles) for the North Island and 1,363 km (about 847 miles) for the South Island'
+  terrain: [coast, lowland, hills, mountain]
+  format: single
+  entry: [permit, huts]
+  entry_note: 'Te Araroa Trust asks every through-walker to register. Its Trail Pass is required for the full trail or the South Island; it covers over 100 DOC huts and campsites on the trail but not Great Walk huts and campsites. About 1,200 km is not on public conservation land, where accommodation is bought separately from private providers.'
+  note: 'Runs the length of New Zealand through eleven regions, past beaches, farm tracks, cities and mountain ranges such as the Tararua Ranges. The trust says walkers need river-crossing skill, navigation and the judgment to turn back, and lists bypass routes around hazards, closures and river crossings. Most southbound walkers leave Cape Reinga between late October and early December; northbound walkers start at Bluff around late November. The Trail Pass is valid for the walking season, 1 September 2026 to 30 June 2027.'
+  link: {label: 'Te Araroa: The Full Trail', url: 'https://www.teararoa.org.nz/ways-to-walk/full-trail/', checked: '2026-12-21'}
+  more:
+  - {label: 'Te Araroa: The Trail', url: 'https://www.teararoa.org.nz/the-trail/', checked: '2026-12-21'}
+  - {label: 'Te Araroa: Register to Walk (Trail Pass)', url: 'https://www.teararoa.org.nz/the-trail-pass/', checked: '2026-12-21'}
+- id: east-coast-trail
+  name: East Coast Trail
+  series: independent
+  place: Topsail Beach to Cappahayden, Avalon Peninsula, Newfoundland
+  country: Canada
+  continent: north-america
+  km: [336]
+  distances: '336 km (about 209 miles) in 25 paths; the East Coast Trail Association''s FAQ splits this into 270 km (about 168 miles) of coastal hiking paths and 66 km (about 41 miles) of community walks'
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'The East Coast Trail Association says the trail is free for hikers to use and permits are not required. There are six designated, non-serviced campsites, first-come, first-served. No open fires are permitted on the trail.'
+  note: 'Follows what the association calls North America''s easternmost coastline, with towering cliffs and headlands, sea stacks, deep fjords, a wave-driven geyser called the Spout, abandoned settlements, lighthouses, seabird colonies, whales and icebergs. The trail crosses crown and private land. No path clearing or condition updates take place in winter (November to April).'
+  activity: hike-the-east-coast-trail
+  link: {label: 'East Coast Trail Association: FAQ', url: 'https://eastcoasttrail.com/faq/', checked: '2026-12-21'}
+  more:
+  - {label: 'East Coast Trail Association: East Coast Trail', url: 'https://eastcoasttrail.com/', checked: '2026-12-21'}
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
@@ -1207,3 +1408,40 @@ guides:
   - {label: 'NHS: Sunscreen and sun safety', url: 'https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/', checked: '2026-12-16'}
   - {label: 'CDC: Sun Safety Facts', url: 'https://www.cdc.gov/skin-cancer/sun-safety/index.html', checked: '2026-12-16'}
   - {label: 'NHS: Dehydration', url: 'https://www.nhs.uk/conditions/dehydration/', checked: '2026-12-16'}
+- slug: walking-a-camino
+  title: 'Walking a Camino: the credential, the Compostela and pilgrim hostels'
+  short: Walking a Camino
+  seo_title: 'Camino de Santiago: credential, Compostela and hostels'
+  description: 'How the pilgrim credential and stamps work, who gets the Compostela or a certificate of distance, how Galicia''s public pilgrim hostels allocate beds, and the papers Americans and Britons need for Spain, from the official pages.'
+  standfirst: 'On the way to Santiago de Compostela, a folded card of stamps gets you a bunk in a pilgrim hostel and, at the end, a certificate from the cathedral. Here is how the credential, the Compostela and the hostels work, from the Pilgrim''s Office and the Galician government''s own pages, checked on 21 December 2026.'
+  detail:
+  - h: 'The credential: your pilgrim passport'
+    p: ['The Galician government''s official Camino site calls the credential "the pilgrim''s passport", stamped on each stage. The Pilgrim''s Office in Santiago says the official credencial is printed on card with 16 concertina-folded pages, and is also available as an app for Android and iOS.', 'You can get one in person at the Pilgrim''s Office, or from parish churches, pilgrim hostels, confraternities and the associations the cathedral authorizes, in Spain and abroad. In the US, American Pilgrims on the Camino describes itself as "the only provider of credentials in the United States authorized by the Pilgrim''s Office". In the UK, the Confraternity of Saint James gives members a credencial free and sells them to non-members.', 'The Confraternity calls the credencial "the all-important document you must carry to prove your pilgrim status": it is what lets you stay in pilgrim hostels along the way.']
+  - h: Collecting stamps
+    p: ['The Pilgrim''s Office says stamps are usually collected where you sleep, and also at parish churches, monasteries, cathedrals, hotels and town halls. The Confraternity of Saint James adds cafés, tourist offices and petrol (gas) stations.', 'Over the final 100 km (62 miles) on foot or horseback, or the final 200 km (124 miles) by bicycle, the Galician government says your credential must be stamped at least twice a day. If you walk the route in stages over separate trips, the Pilgrim''s Office says to get a dated stamp at the start and end of each stage.']
+  - h: The Compostela and the certificate of distance
+    p: ['The Compostela is issued by the Pilgrim''s Office to those who come to Santiago for religious or spiritual reasons, the office says. It asks for at least 100 continuous km on the same route on foot or on horseback, or 200 km by bicycle, and the last stage must be the one into Santiago''s cathedral. On the French Way, the Galician site says the usual starting point on foot is Sarria or Barbadelo.', 'You do not have to walk on consecutive days. The Galician site says the journey must be "geographically consecutive": each section picks up where the last one ended, so you can walk the route in stages over more than one trip.', 'The Pilgrim''s Office also issues, for a charge, a certificate of distance from the cathedral chapter. It records the day and place you started, the kilometers covered, the day you arrived and the route, whatever your starting point, and pilgrims who walked in earlier years can ask for one too. The Confraternity of Saint James says pilgrims who give a cultural, sporting or tourist motive are given a certificate rather than the Compostela.', 'The Pilgrim''s Office is open every day from 10am to 7pm, except 25 December and 1 January. It gives you a ticket with a QR code so you can check your place in the queue in real time.']
+  - h: Pilgrim hostels in Galicia
+    p: ['The Galician government runs a network of 76 public hostels with more than 3,000 places. They cannot be reserved: beds go to pilgrims as they arrive, with priority for pilgrims with physical limitations, then walkers, then riders, then cyclists, and last those traveling with a support car.', 'You can stay one night in each hostel, unless you are ill or there is another reason beyond your control. Doors open at 1pm and close at 10pm, and you must leave before 8am. Disposable bed linen is provided.']
+  - h: 'Papers for Spain: Americans and Britons'
+    p: ['UK: GOV.UK says British citizens can travel without a visa to the Schengen area, which includes Spain, for up to 90 days in any 180-day period. Your passport must have been issued less than 10 years before you arrive and expire at least 3 months after the day you plan to leave the Schengen area. The EU''s Entry/Exit System (EES) is now live, and the page says your EES record is valid for 3 years.', 'US: the State Department says that with a valid US passport you can stay up to 90 days in any 180-day period, and that your passport must be valid for at least 3 months beyond your planned departure. Its page (last updated 24 November 2025) says US citizens do not yet need the EU''s electronic travel authorization, ETIAS, which the EU planned to launch in late 2026. Rules like these change, so read both official pages again before you book.', 'Health cover: the NHS says a UK Global Health Insurance Card (GHIC) lets you get necessary state healthcare in the European Economic Area, is free, and is not a replacement for travel insurance. It warns against unofficial websites that charge to apply.']
+  faq:
+  - {q: 'Can I walk the Camino in sections over several trips?', a: 'Yes. The Galician government''s official site says the days do not have to be consecutive, but the journey must be geographically consecutive: each section starts where the last one ended.'}
+  - {q: 'How far must I walk for the Compostela?', a: 'The Pilgrim''s Office asks for at least 100 continuous km on foot or horseback on the same route (200 km by bicycle), ending at the cathedral in Santiago, with your credential stamped along the way.'}
+  - {q: 'Can I book a bed in a public pilgrim hostel?', a: 'Not in Galicia''s public network. The Galician government says places cannot be reserved and go to pilgrims as they arrive, for one night only.'}
+  - {q: 'Where do Americans get a pilgrim credential?', a: 'American Pilgrims on the Camino says it is the only provider of credentials in the United States authorized by the Pilgrim''s Office. You can also get one along the routes, from cathedrals, hostels and tourist offices.'}
+  kit:
+  - {name: Waterproof document pouch, why: 'Keeps your credential, passport and cards dry in rain. Check the credential fits flat inside.', url: 'https://www.amazon.co.uk/s?k=waterproof+document+pouch'}
+  - {name: Blister plasters, why: 'Many days in a row on your feet. Check the sizes suit heels and toes.', url: 'https://www.amazon.co.uk/s?k=blister+plasters'}
+  - {name: Trekking poles, why: 'Can help on descents. Check the packed length fits your pack and any flight rules.', url: 'https://www.amazon.co.uk/s?k=trekking+poles'}
+  sources:
+  - {label: 'Xunta de Galicia (Way of Saint James official web): The credential and Compostela', url: 'https://www.caminodesantiago.gal/en/durante-el-camino/informacion-practica/la-credencial-del-peregrino', checked: '2026-12-21'}
+  - {label: 'Xunta de Galicia: The network of public hostels', url: 'https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels', checked: '2026-12-21'}
+  - {label: 'Pilgrim''s Reception Office: The Compostela', url: 'https://oficinadelperegrino.com/en/pilgrimage/the-compostela/', checked: '2026-12-21'}
+  - {label: 'Pilgrim''s Reception Office: The Credencial', url: 'https://oficinadelperegrino.com/en/pilgrimage/the-credencial/', checked: '2026-12-21'}
+  - {label: 'Pilgrim''s Reception Office: Certificate of distance', url: 'https://oficinadelperegrino.com/en/pilgrimage/certificate-of-distance/', checked: '2026-12-21'}
+  - {label: 'American Pilgrims on the Camino: Prepare for Your Camino', url: 'https://americanpilgrims.org/prepare-for-camino/', checked: '2026-12-21'}
+  - {label: 'Confraternity of Saint James: Purpose of a credencial', url: 'https://www.csj.org.uk/purpose-of-a-credencial', checked: '2026-12-21'}
+  - {label: 'GOV.UK: Spain travel advice, entry requirements', url: 'https://www.gov.uk/foreign-travel-advice/spain/entry-requirements', checked: '2026-12-21'}
+  - {label: 'US Department of State: U.S. Travelers in Europe', url: 'https://travel.state.gov/en/international-travel/planning/guidance/europe.html', checked: '2026-12-21'}
+  - {label: 'NHS: Applying for healthcare cover abroad (GHIC and EHIC)', url: 'https://www.nhs.uk/using-the-nhs/healthcare-abroad/apply-for-a-free-uk-global-health-insurance-card-ghic/', checked: '2026-12-21'}

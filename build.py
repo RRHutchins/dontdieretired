@@ -1559,16 +1559,16 @@ def build(make_social=True):
                     facts.append(f"They are in {len(_cn)} countries or areas.")
                 _ms = sorted({m for e in _ev for m in e.get("month") or []})
                 if not L["filter"].get("month") and _ms:
-                    facts.append("Usual months run across " + (f"{len(_ms)} months of the year." if len(_ms) > 3 else " and ".join(MONTHS[m - 1] for m in _ms) + "."))
+                    facts.append((h.get("landing_month_lead") or "Usual months run across") + " " + (f"{len(_ms)} months of the year." if len(_ms) > 3 else " and ".join(MONTHS[m - 1] for m in _ms) + "."))
                 _ent = [(k, sum(1 for e in _ev if k in e["entry"])) for k in F["entry"]]
                 _ent = [(k, n) for k, n in _ent if n and k != L["filter"].get("entry")]
                 if _ent:
-                    facts.append("How you get a place: " + "; ".join(f"{F['entry'][k].lower()}, {n}" for k, n in _ent) + " (some races use more than one route).")
+                    facts.append((h.get("landing_entry_lead") or "How you get a place") + ": " + "; ".join(f"{F['entry'][k].lower()}, {n}" for k, n in _ent) + " " + (h.get("landing_entry_tail") or "(some races use more than one route)."))
                 L["facts"] = facts
                 L["item_list"] = [{"@type": "ListItem", "position": n, "name": e["name"], "url": f"{cfg['site']['url']}{e['url']}"} for n, e in enumerate(_ev, 1)]
-                _t = L.get("seo_title") or f"{L['title']}: race list and how to enter"
+                _t = L.get("seo_title") or f"{L['title']}: " + (h.get("landing_seo_tail") or "race list and how to enter")
                 L["seo_title"] = _t if len(_t) <= 60 else L["title"]
-                L["description"] = L.get("description") or f"{L['title']}: {len(_ev)} {_w} checked on their organisers' pages, with distances, usual month, terrain and how entry works."
+                L["description"] = L.get("description") or f"{L['title']}: {len(_ev)} {_w} " + (h.get("landing_desc_tail") or "checked on their organisers' pages, with distances, usual month, terrain and how entry works.")
                 h["landing_pages"].append(L)
             for e in h["events"]:
                 e["landings"] = [L for L in h["landing_pages"] if e in L["events"]]
