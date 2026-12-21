@@ -1081,6 +1081,202 @@ events:
   - {label: 'Organizer: GFNY Chile schedule of events', url: 'https://chile.gfny.com/schedule-of-events/?lang=en', checked: '2026-12-20'}
   - {label: 'Organizer: GFNY Chile course', url: 'https://chile.gfny.com/course/?lang=en', checked: '2026-12-20'}
   - {label: 'Organizer: 2026 GFNY Chile race report', url: 'https://gfny.com/diego-del-campo-wins-five-second-thriller-as-maria-laura-bugarin-defends-gfny-chile-crown/', checked: '2026-12-20'}
+- id: gfny-ventura
+  name: GFNY Ventura
+  series: gran-fondo
+  place: Ventura, California
+  country: USA
+  continent: north-america
+  km: [140, 75.6]
+  distances: "Long course 87 miles (about 140 km); medium course 47 miles (about 76 km)"
+  climb: "Long course about 6,500 ft (about 1,980 m)"
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: "Registration through GFNY, which runs its own registration, results and ranking system. GFNY describes its events as fully timed with age-group competition. GFNY calls the long course its competitive race and the medium course recreational."
+  note: "On April 11, 2027. Start and finish at Mission Park in downtown Ventura, about an hour north of Los Angeles; the route takes in coastal roads, rolling terrain and climbs, passing through Santa Paula, Ojai and Carpinteria."
+  link: {label: 'Organizer: GFNY announcement of GFNY Ventura', url: 'https://gfny.com/?p=189962', checked: '2026-12-21'}
+
+- id: gfny-walnut-creek
+  name: GFNY Walnut Creek
+  series: independent
+  place: Walnut Creek, California
+  country: USA
+  continent: north-america
+  km: [103.8, 63.7]
+  distances: "Long route 103.8 km (about 64.5 miles); medium route 63.7 km (about 39.6 miles)"
+  climb: "Long route 2,106 m (about 6,910 ft); medium route 1,252 m (about 4,110 ft)"
+  terrain: [road, mountain]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: "The announcement does not describe registration, so check GFNY's site. Chip timed; timing stops at the summit of Mount Diablo and the descent back is untimed. Medium-route and climb-only times are listed alphabetically rather than in finishing order."
+  note: "On April 18, 2027. Start, finish and post-ride festival at Shadelands SportsMall. The long route ends with the 11-mile (17.7 km) climb to the summit of Mount Diablo, with 3,300 ft (about 1,000 m) of elevation gain, and also crosses Morgan Territory Road. Riders must reach the foot of the Mount Diablo climb by 10:00 a.m. to be allowed up; later riders are routed back by bike path and count as medium-route finishers."
+  link: {label: 'Organizer: GFNY announcement of GFNY Walnut Creek', url: 'https://grandballon.gfny.com/?p=90609', checked: '2026-12-21'}
+
+- id: levis-granfondo
+  name: Levi's GranFondo
+  series: independent
+  place: Windsor, Sonoma County, California
+  country: USA
+  continent: north-america
+  km: [191.5, 61.2, 12.9]
+  distances: "Five routes: The Growler 119 miles (191.5 km); Piccolo 38 miles (61.2 km) in 2026; Medio and Gran (lengths not stated); Family Fondo 8 miles (12.9 km)"
+  climb: "Piccolo 1,500 ft (about 460 m) in 2026"
+  terrain: [road]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: "Registration through the organizer's site. In 2026, priority registration for past riders opened in early September and general registration on September 13. Entry to the separate elite Growler road race is not guaranteed. The Family Fondo is free."
+  note: "On Saturday, April 24, 2027, with an event weekend from April 23 to 25 (shakeout ride and expo on the Friday). Field starts from 7:05 a.m.; Family Fondo starts at 9:00 a.m. The Medio and Gran return to the Pacific coast for the first time in 8 years, using Coleman Valley Road and Meyers Grade; The Growler returns after an 8-year break and goes out to Stewarts Point and up Kruse Ranch Road."
+  link: {label: "Organizer: Levi's GranFondo home", url: 'https://levisgranfondo.com/', checked: '2026-12-21'}
+  more:
+  - {label: "Organizer: Levi's GranFondo routes", url: 'https://levisgranfondo.com/routes', checked: '2026-12-21'}
+  - {label: "Organizer: Levi's GranFondo dispatch on the Piccolo (April 2026)", url: 'https://levisgranfondo.com/dispatches/the-piccolo-38-mi-1-500', checked: '2026-12-21'}
+  - {label: "Organizer: Levi's GranFondo dispatch on 2027 registration", url: 'https://www.levisgranfondo.com/dispatches/the-edge-of-the-continent', checked: '2026-12-21'}
+
+- id: letape-cunha
+  name: L'Étape Cunha by Tour de France
+  series: gran-fondo
+  place: Cunha, São Paulo state
+  country: Brazil
+  continent: south-america
+  km: [111, 53]
+  distances: "Long route 111 km (about 69 miles); short route 53 km (about 33 miles)"
+  climb: "Long route 2,400 m (about 7,870 ft); short route 700 m (about 2,300 ft)"
+  terrain: [road, mountain]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: "Registration for 2027 is open through the organizer's site. Riders are timed; each route has overall winners (yellow jersey) plus second and third places, for men and women, and the main climb on the long route is a timed segment for a best-climber (polka dot) jersey."
+  note: "Part of the L'Étape Brasil series. The 2027 event runs April 2 to 4, with the ride on April 4, 2027. Both routes start at 6:00 a.m. The organizer lists it as a mountain event."
+  link: {label: "Organizer: L'Étape Cunha home", url: 'https://cunha.letapeseries.com/?locale=en', checked: '2026-12-21'}
+  more:
+  - {label: "Organizer: L'Étape Cunha routes", url: 'https://cunha.letapeseries.com/stages', checked: '2026-12-21'}
+
+- id: beechworth-granite-classic
+  name: Beechworth Granite Classic
+  series: sportive
+  place: Beechworth, North East Victoria
+  country: Australia
+  continent: oceania
+  km: [125, 100, 65, 45, 15]
+  distances: "125 km (about 78 miles), 100 km (about 62 miles), 65 km (about 40 miles), 45 km (about 28 miles) and 15 km (about 9 miles)"
+  climb: "Approximately 1,600 m (125 km), 1,250 m (100 km), 750 m (65 km) and 600 m (45 km)"
+  terrain: [gravel]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: "Registration through Race Roster. No timing, no results and no podium. E-bikes are allowed."
+  note: "Hosted by Bridge Road Brewers, who describe themselves as Beechworth locals and cyclists. The weekend runs Friday 16 to Sunday 18 April 2027, with the main ride on Saturday 17 April; shakeout rides, a party, a bike show and an expo fill the rest. Start and finish at the Beechworth Historic Precinct Reserve on Ford Street. Routes mix hardpack roads, sandy tracks and farm lanes; the organizer calls the 100 km 'a serious gravel century'."
+  link: {label: 'Organizer: Beechworth Granite Classic FAQ (Race Roster)', url: 'https://raceroster.com/events/2027/138512/beechworth-granite-classic/page/faq', checked: '2026-12-21'}
+
+- id: letape-dubai
+  name: L'Étape Dubai by Tour de France
+  series: gran-fondo
+  place: Dubai Design District (d3), Dubai
+  country: United Arab Emirates
+  continent: asia
+  km: [101, 62]
+  distances: "101 km (about 63 miles) or 62 km (about 39 miles)"
+  terrain: [road]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: "Registration is open through the organizer's online entry partner (Haku). Road bikes only, with tires no wider than 35 mm; e-bikes, time-trial bikes and aero bars are not allowed. A helmet is required."
+  note: "The 2027 event runs 19 to 21 March 2027, with the Epic (101 km) and Classic (62 km) rides both starting at 6:00 a.m. on Sunday 21 March. Riders get a finish time, and the organizer awards general classifications and age-category awards. It is part of the L'Étape series, which calls itself the official Tour de France sportive series. Elevation and GPX files had not been published yet."
+  link: {label: 'Organizer: L''Étape Dubai participant information', url: 'https://dubai.letapeseries.com/participant-information', checked: '2026-12-21'}
+  more:
+  - {label: 'Organizer: L''Étape Dubai routes', url: 'https://dubai.letapeseries.com/stages', checked: '2026-12-21'}
+  - {label: 'L''Étape Series: event calendar', url: 'https://letapeseries.com', checked: '2026-12-21'}
+
+- id: letape-marmaris
+  name: L'Étape Marmaris by Tour de France
+  series: independent
+  place: Marmaris, on Turkey's southwest coast
+  country: Turkey
+  continent: asia
+  km: [97, 66]
+  distances: "97 km (about 60 miles) or 66 km (about 41 miles)"
+  climb: "1,889 m (about 6,200 ft) on the long route; 800 m (about 2,600 ft) on the short route"
+  terrain: [road, mountain]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: "The organizer's page shows registration open for 2027."
+  note: "The 2027 edition is on 6 June 2027, with both routes starting at 8:00 a.m. The first edition, on 7 June 2026, drew more than 800 starters from more than 15 countries, on Turkey's southwest coast where the mountains meet the sea. Marmaris Municipality is the host city. It is part of the L'Étape series, which calls itself the official Tour de France sportive series."
+  link: {label: 'Organizer: L''Étape Marmaris', url: 'https://marmaris.letapeseries.com/?locale=en', checked: '2026-12-21'}
+  more:
+  - {label: 'Organizer: Look back at the first L''Étape Marmaris', url: 'https://marmaris.letapeseries.com/blog/events/throwback-to-a-successful-1st-edition-of-l-etape-marmaris-by-tour-de-france-presentad-by-visa-maximiles', checked: '2026-12-21'}
+  - {label: 'L''Étape Series: event calendar', url: 'https://letapeseries.com', checked: '2026-12-21'}
+
+- id: mt-fuji-hill-climb
+  name: Mt. Fuji Hill Climb
+  series: gran-fondo
+  place: Fuji Hokuroku Park, Fujiyoshida, Yamanashi
+  country: Japan
+  continent: asia
+  km: [24]
+  distances: "24 km (about 15 miles) up the Fuji Subaru Line to Mt. Fuji's Fifth Station"
+  climb: "1,255 m (about 4,100 ft) elevation difference"
+  terrain: [road, mountain]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: "For 2026, applications ran from 13 February to 13 March 2026. Open to healthy men and women over 12. The organizer page does not say whether entry is first come or by lottery."
+  note: "The 2026 (22nd) edition was on 7 June 2026; 2027 dates were not posted. Riders are timed and ranked, with age groups from 12-14 up to 70 and older for men (50 and over for women), and riders set off in waves of about 200. About 8,500 cyclists were expected. A separate Mt. Fuji Hill Ride Tour (about 44 km) ran on 5 June. Organized by the Mt. Fuji Hill Climb Executive Committee."
+  link: {label: 'Organizer: Mt. Fuji Hill Climb (English)', url: 'https://www.fujihc.jp/english/', checked: '2026-12-21'}
+
+- id: cycling-shimanami
+  name: Cycling Shimanami
+  series: sportive
+  place: Imabari and Onomichi
+  country: Japan
+  continent: asia
+  km: [30, 100, 140]
+  distances: "Several courses from about 30 km (about 19 miles) to about 140 km (about 87 miles), including a full Imabari-Onomichi round trip of about 140 km"
+  terrain: [road]
+  format: single
+  month: [10]
+  entry: [register, ballot]
+  entry_note: "For 2026, Premium Entry was first come, first served and General Entry was by lucky draw, with up to 7,000 riders in all."
+  note: "The 2026 edition was on Sunday 25 October 2026 (check-in the day before); 2027 dates were not posted. The organizer calls it a non-competitive public cycling event, not a race. The Nishi-Seto Expressway is closed to traffic for riders on the day, and each course has checkpoints with time limits. Organized by the Cycling Shimanami Executive Committee."
+  link: {label: 'Organizer: Cycling Shimanami 2026 entry guide (PDF)', url: 'https://cycling-shimanami.jp/download/cs2026_entry_english.pdf', checked: '2026-12-21'}
+
+- id: wicklow-200
+  name: Wicklow 200
+  series: sportive
+  place: Russborough House, Blessington, County Wicklow
+  country: Ireland
+  continent: europe
+  km: [200, 100]
+  distances: "200 km (about 124 miles) or 100 km (about 62 miles)"
+  terrain: [road, mountain]
+  format: single
+  month: [6]
+  entry: [register]
+  entry_note: "Entry is online through the organizer's Register Now link (Eventmaster)."
+  note: "The 2027 edition is on 13 June 2027, from Russborough House near Blessington. Climbs include the Sally Gap, Wicklow Gap, Shay Elliott and Slieve Mann. The event is owned by the Irish Veteran Cyclists Association and organized by Bear Races."
+  link: {label: 'Organizer: Wicklow 200', url: 'https://wicklow200.ie/', checked: '2026-12-21'}
+
+- id: tda-africa-ocean-to-ocean
+  name: "TDA Africa: Ocean to Ocean"
+  series: tour
+  place: Luanda, Angola to Maputo, Mozambique, through Namibia, Botswana, Zimbabwe, South Africa and Eswatini
+  country: Southern Africa
+  continent: africa
+  km: [5040]
+  distances: "About 5,040 km (about 3,130 miles) over two months; can be ridden in two sections"
+  terrain: [road]
+  format: stage
+  month: [6, 7, 8]
+  entry: [tour]
+  entry_note: "A supported expedition with a tour leader, chefs and a bike mechanic. Ride the full tour or one section: The Atlantic (Luanda to Maun) or The Indian (Maun to Maputo)."
+  note: "The 2027 tour rides from 27 June to 27 August 2027 (first and last days of cycling), from the Atlantic in Angola to the Indian Ocean in Mozambique across seven countries. Section 1 runs 27 June to 28 July; Section 2 runs 31 July to 27 August. Run by TDA Global Cycling."
+  link: {label: 'Organizer: TDA Global Cycling, Africa Ocean to Ocean', url: 'https://tdaglobalcycling.com/africa-ocean-to-ocean', checked: '2026-12-21'}
+  more:
+  - {label: 'TDA Global Cycling: Africa Ocean to Ocean overview', url: 'https://tdaglobalcycling.com/2026/04/africa-ocean-to-ocean-an-incredible-cycling-journey-across-southern-africa/', checked: '2026-12-21'}
 guides:
 - slug: your-first-sportive
   title: 'Your first sportive: how big organised bike rides work'
