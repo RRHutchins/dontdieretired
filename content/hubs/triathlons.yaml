@@ -4,7 +4,7 @@
 # of race; `terrain` is where the swim is (plus off-road for XTERRA-style bike and run). Every fact comes from the
 # organizer's page linked on the row (or a `more` link), opened on its `checked` date; no prices; months only where the
 # page shows a date; ids are permanent; the site never states a total. IRONMAN pages could not be opened on 22 Dec 2026
-# (ironman.com refused), so no IRONMAN race is listed yet.
+# (ironman.com is blocked to our fetch tool), so IRONMAN races are listed only where a licensed local organizer publishes its own page.
 id: triathlons
 slug: triathlons
 category: move
@@ -333,6 +333,38 @@ events:
   entry_note: Entry through the race's registration page. The page does not state a minimum age or license rule.
   note: The April 2027 race is on 18 April 2027, with a calm ocean swim. The organizer says "So popular, there are two races a year!"
   link: {label: 'Challenge Family: Challenge Florianópolis', url: 'https://challengefamily.com/races/challenge-florianopolis-april/', checked: '2026-12-22'}
+- id: ironman-brasil-florianopolis
+  name: IRONMAN Brasil
+  series: ironman
+  place: Jurerê Internacional, Florianópolis, Santa Catarina, with the swim from Praia de Jurerê
+  country: Brazil
+  continent: south-america
+  km: [226]
+  distances: 'Full: 3.8 km swim (2.4 miles, one lap), 180 km bike (112 miles, two laps), 42.2 km run (26.2 miles, four laps)'
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [open, qualifier]
+  entry_note: 'Register through the organizer, Unlimited Sports. The 2026 race sold out, with early priority for Nubank Ultravioleta clients (up to 25% of places); the organizer says 80 additional places are released per race, with the same priority. Under the 2026 athlete guide, age-group wetsuits were allowed when the water was 24.5°C (76.1°F) or colder; cut-offs were 2 hours 20 minutes for the swim, 10 hours 30 minutes for the bike (with an intermediate cut-off at 130 km, 15:40 on the day) and 17 hours to finish. In 2026 each age group had one automatic slot for the IRONMAN World Championship in Kona, claimed in person at the awards ceremony after the race.'
+  note: 'The 2027 race is on 13 June 2027 (the organizer lists "June, 13th | 2027"); 2026 was the 24th edition, on 31 May 2026. The swim starts on Praia de Jurerê, about 1 km from transition, and the organizer calls the race "the largest triathlon race in Latin America."'
+  link: {label: 'Unlimited Sports: IRONMAN Brasil Florianópolis', url: 'https://unlimitedsports.com.br/en/ironman-brasil-florianopolis-en/', checked: '2026-12-22'}
+  more:
+  - {label: 'Unlimited Sports: Guia do Atleta IRONMAN Brasil 2026 (PDF, Portuguese)', url: 'https://unlimitedsports.com.br/downloads/guia/ironman/fln/GUIA_IMBRASIL_2026_PT.pdf', checked: '2026-12-22'}
+- id: ironman-70-3-florianopolis
+  name: IRONMAN 70.3 Florianópolis
+  series: ironman-70-3
+  place: Jurerê Internacional, Florianópolis, Santa Catarina (the same venue as IRONMAN Brasil)
+  country: Brazil
+  continent: south-america
+  km: [113.1]
+  distances: 'Middle: 1.9 km swim (1.2 miles), 90.1 km bike (56 miles), 21.1 km run (13.1 miles), as given in the organizer''s report on the 2026 race'
+  terrain: [sea]
+  format: single
+  month: [10]
+  entry: [open]
+  entry_note: 'Register through the organizer, Unlimited Sports; the first 2026 entry tier sold out, and the page has a Register button for the 2027 race. The page links to the race regulation and to a World Championship page.'
+  note: 'The 2027 race is on 24 October 2027 (listed as "October, 24th | 2027"). After six editions at Praia dos Ingleses, the organizer says the race "will now take place at the same venue as the traditional IRONMAN Brazil."'
+  link: {label: 'Unlimited Sports: IRONMAN 70.3 Florianópolis', url: 'https://unlimitedsports.com.br/en/ironman-70-3-florianopolis-en/', checked: '2026-12-22'}
 guides:
 - slug: triathlon-distances-licenses-and-race-rules
   title: 'How a triathlon works: distances, licenses and the rules on race day'
