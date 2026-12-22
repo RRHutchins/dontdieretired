@@ -18,7 +18,7 @@
     <dl class="hub-e-facts hub-race-facts">
       <div><dt>Distance</dt><dd>{{ e.distances }}{% if e.format == 'stage' %} ({{ h.stage_text or "stage race" }}){% elif e.format == 'timed' %} (timed race){% endif %}</dd></div>
       {% if e.climb %}<div><dt>Climb</dt><dd>{{ e.climb }}</dd></div>{% endif %}
-      <div><dt>Terrain</dt><dd>{% for t in e.terrain %}{{ h.facets.terrain[t] }}{{ ", " if not loop.last }}{% endfor %}</dd></div>
+      <div><dt>{{ h.terrain_label or "Terrain" }}</dt><dd>{% for t in e.terrain %}{{ h.facets.terrain[t] }}{{ ", " if not loop.last }}{% endfor %}</dd></div>
       {% if e.month_label %}<div><dt>{{ h.month_dt or "Usually" }}</dt><dd>{{ e.month_label }} {% if h.month_suffix %}{{ h.month_suffix }}{% else %}(check the official page for this year's date){% endif %}</dd></div>{% endif %}
       {% if e.tl_label %}<div><dt>Time limit</dt><dd>{{ e.tl_label }}</dd></div>{% endif %}
       {% if e.walkers %}<div><dt>Walkers and slower runners</dt><dd>{{ e.walkers_note }}</dd></div>{% endif %}

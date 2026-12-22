@@ -1,0 +1,388 @@
+# Deep hub (RUNBOOK §6u): triathlons (built 22 Dec 2026 by the walks/rides/swims build-out run, step C; the first of the
+# "Next subjects" after bucket-list treks, which stay held back). Race-style schema with triathlon words: `km` is the TOTAL
+# race distance (swim + bike + run) of each distance offered, `distances` gives the legs; `series` is the brand or kind
+# of race; `terrain` is where the swim is (plus off-road for XTERRA-style bike and run). Every fact comes from the
+# organizer's page linked on the row (or a `more` link), opened on its `checked` date; no prices; months only where the
+# page shows a date; ids are permanent; the site never states a total. IRONMAN pages could not be opened on 22 Dec 2026
+# (ironman.com refused), so no IRONMAN race is listed yet.
+id: triathlons
+slug: triathlons
+category: move
+label: Triathlons
+h1: "Triathlons: sprint to full distance, branded series and classic races"
+seo_title: 'Triathlon finder: races by distance, swim and entry'
+description: Find a triathlon by region, distance, where you swim and how you get a place, from Challenge Roth, Norseman and Celtman to Escape From Alcatraz, the London T100 and Blenheim Palace, from organizers' own pages.
+lead: A triathlon can be a short swim, ride and run in a park or a full day from a ferry jump in a fjord to a mountain top. Here is how each race works and how to get a place, checked against the organizer's own page.
+intro:
+- 'Most triathlons use a handful of standard distances: British Triathlon lists the super sprint (400 m swim, 10 km bike, 2.5 km run), sprint, standard or Olympic, middle (often called 70.3) and long or full distance (3.8 km swim, 180 km bike and a 42.2 km marathon run). Some races now run a 100 km format of 2 km, 80 km and 18 km.'
+- Filter the list below by region, total distance, where you swim, kind of race or how you get a place. Every race links to its organizer's own page, opened on the date shown. Dates, courses, cut-offs and entry rules change every year, so the organizer's page is the last word.
+tags: [triathlon, triathlons, tri, sprint, olympic, 'standard distance', 'middle distance', '70.3', 'half ironman', 'full distance', 'long distance', ironman, challenge, xterra, 'extreme triathlon', multisport, duathlon, aquathlon]
+word: race
+words: races
+noun_one: a race
+noun_many: races
+finder_title: Triathlon finder
+search_hint: Name, place or country
+entry_h2: How you get a place
+series_label: Kind of race
+series_any: Any kind
+series_dt: Kind of race
+terrain_label: Swim and course
+terrain_any: Any water or course
+seo_suffix: distances, the swim and entry
+desc_mid: How entry works, where you swim
+trust_text: "Dates, courses, cut-offs, fees and entry rules change every year: the organizer's page is the one to trust."
+button_text: Open the triathlon finder
+chip_text: triathlon finder and guides
+back_text: Find another triathlon in the finder
+none_text: No races match those choices yet. Try any distance or any month.
+review_text: not reviewed by a triathlon coach or doctor.
+kit_text: Kit to compare before you race
+about: We list a race only after opening its organizer's own page, and every fact here comes from that page or another official page linked beside it. Dates, courses, cut-offs and entry rules change every year, so the organizer's page is the one to trust. Being listed does not mean any race or organizer endorses this site.
+safety: A triathlon starts with an open-water or pool swim, often in a crowd, and the bike and run follow without a rest. Build up all three over months, practice open-water swimming before race day, follow the race's safety briefing and wetsuit rules, and check with your GP (family doctor) or physician before you start training if you have a heart condition or another health worry. In an emergency call 999 or 112 in the UK and Europe (911 in the US).
+bands_def: [[sprint, Under 40 km (super sprint and sprint), 0, 39.99], [olympic, 40 to 99 km (Olympic and similar), 40, 99.99], [middle, 100 to 199 km (100 km and middle distance), 100, 199.99], [full, 200 km or more (full and extreme), 200, 99999]]
+event_pages: true
+month_range: true
+facets:
+  continent: {europe: Europe, north-america: North America, south-america: South America, asia: Asia, africa: Africa, oceania: Oceania}
+  terrain: {lake: Lake swim, sea: Sea or fjord swim, river: River swim, canal: Canal or dock swim, pool: Pool swim, off-road: Off-road bike and run}
+  entry: {open: Open entry (first come), ballot: Ballot or lottery, charity: Charity or donation place, qualifier: Qualifying slot from another race, license: Race license or federation membership needed, application: Application or exemption}
+  series: {ironman: IRONMAN, ironman-70-3: IRONMAN 70.3, challenge: Challenge Family, xterra: XTERRA (off-road), extreme: Extreme triathlon, independent: Independent race}
+activities: [first-triathlon, do-a-duathlon, try-aquathlon]
+events:
+- id: challenge-roth
+  name: DATEV Challenge Roth
+  series: challenge
+  place: Roth, Bavaria, with the swim in the canal
+  country: Germany
+  continent: europe
+  km: [226]
+  distances: 'Full: 3.8 km swim (2.4 miles) in the canal, 180 km bike (112 miles) on a two-lap course, 42.2 km run (26.2 miles)'
+  terrain: [canal]
+  format: single
+  month: [7]
+  entry: [open, ballot]
+  entry_note: Entries for 2027 went on sale on site at the Triathlon Park on 6 July 2026 (first come, first served, one entry per person) and online on 13 July 2026, in order of registration; both are now closed. Remaining places went through a Late Entry Draw (at least 300 individual and 25 relay places), open until 9 November 2026. Places are non-transferable.
+  note: The 2027 race is on 4 July 2027. The organizer describes it as "the world's largest long-distance triathlon event."
+  link: {label: 'Challenge Roth: The date for DATEV Challenge Roth 2027 has been set', url: 'https://www.challenge-roth.com/en/news-area/der-termin-fur-den-datev-challenge-roth-2027-steht-fest-kopie.html', checked: '2026-12-22'}
+  more:
+  - {label: 'Challenge Roth: Registration', url: 'https://www.challenge-roth.com/en/registration.html', checked: '2026-12-22'}
+  - {label: 'Challenge Roth: Information about Registration for 2027', url: 'https://www.challenge-roth.com/en/news-area/infos-zur-anmeldung-2027-kopie.html', checked: '2026-12-22'}
+  - {label: 'Challenge Roth: Course Info', url: 'https://www.challenge-roth.com/en/course-info.html', checked: '2026-12-22'}
+- id: challenge-wanaka
+  name: Challenge Wānaka 100
+  series: challenge
+  place: Wānaka, Otago, with the swim in Roys Bay on Lake Wānaka
+  country: New Zealand
+  continent: oceania
+  km: [100]
+  distances: '100 km: 2 km swim (1.2 miles), 80 km bike (49.7 miles, two laps of 40 km), 18 km run (11.2 miles, two laps)'
+  climb: Bike about 1,000 m; run about 135 m
+  terrain: [lake]
+  format: single
+  month: [2]
+  entry: [open]
+  entry_note: 'Online entry. Individuals must be 18 or older on 20 February 2027. Wetsuits and caps are compulsory (the lake is expected to be around 15°C). Provisional course closures: swim 9.30am, bike 1.30pm, run 5.00pm, to be confirmed closer to the event. Age groups follow Tri NZ rules.'
+  note: The 2027 race is on Saturday 20 February 2027, swum in what the organizer calls "New Zealand's fourth-largest lake."
+  link: {label: 'Challenge Wānaka: Challenge Wānaka 100', url: 'https://challenge-wanaka.com/races/challenge-wanaka-100/', checked: '2026-12-22'}
+  more:
+  - {label: 'Challenge Wānaka: Event Schedule', url: 'https://challenge-wanaka.com/race-information/event-schedule/', checked: '2026-12-22'}
+- id: norseman-xtreme-triathlon
+  name: Norseman Xtreme Triathlon
+  series: extreme
+  place: Eidfjord on the Hardangerfjord to Mount Gaustatoppen, near Rjukan
+  country: Norway
+  continent: europe
+  km: [226]
+  distances: 'Full: 3.8 km swim (2.4 miles) in the Hardangerfjord, 180 km bike (112 miles), 42.2 km run (26.2 miles) ending with a climb to Mount Gaustatoppen'
+  climb: 'Bike: more than 3,000 m of climbing'
+  terrain: [sea]
+  format: single
+  month: [8]
+  entry: [ballot, qualifier]
+  entry_note: There are 334 start places in total. 125 go through a ballot (each unsuccessful year adds a ticket); others go to X-Points members, XTRI World Tour qualifiers, sponsors, partners, media and local quotas. Athletes must be 18 or older on race day. At most 25% of the field is Norwegian and at least 15% are women.
+  note: The 2027 race is on Saturday 7 August 2027 (always the first Saturday of August). Athletes jump from a ferry into the fjord to start, and only the first 160 to reach Stavsro at 37 km of the run finish on Mount Gaustatoppen and earn the black t-shirt.
+  link: {label: 'Norseman: Registration 2027', url: 'https://www.nxtri.com/registration-slots', checked: '2026-12-22'}
+  more:
+  - {label: 'Norseman: About Norseman', url: 'https://nxtri.com/about-norseman', checked: '2026-12-22'}
+  - {label: 'Norseman: FAQ', url: 'https://nxtri.com/faq', checked: '2026-12-22'}
+- id: celtman
+  name: CELTMAN! Extreme Scottish Triathlon
+  series: extreme
+  place: Torridon, Wester Ross, Scottish Highlands, with the swim in Loch Shieldaig
+  country: Scotland
+  continent: europe
+  km: [245.4]
+  distances: 'Full: 3.4 km swim (2.1 miles) in the Atlantic, 200 km bike (124.3 miles) on Highland roads, 42 km run (26.1 miles) over two Munros'
+  climb: Bike 2,200 m; run over 1,600 m
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [ballot]
+  entry_note: Entry is by ballot (the page says the ballot opens on 17 October). The organizer shortens the swim to 3.4 km because of the cold water. Read the race manual for full rules before entering.
+  note: The 2027 race is on 12 June 2027. The first and second men and women qualify automatically for the 2027 XTRI World Championship at Norseman in August.
+  link: {label: 'CELTMAN!: Extreme Scottish Triathlon', url: 'https://cxtri.com', checked: '2026-12-22'}
+- id: escape-from-alcatraz-triathlon
+  name: Escape From Alcatraz Triathlon
+  series: independent
+  place: San Francisco, California, swimming from Alcatraz Island to Marina Green
+  country: United States
+  continent: north-america
+  km: [44.3]
+  distances: 'Full: 2.4 km swim (1.5 miles) from Alcatraz, 29 km bike (18 miles) through the San Francisco hills, 12.9 km run (8 miles) to Baker Beach, including the 400-step Sand Ladder'
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [ballot, charity]
+  entry_note: 'The organizer publishes random drawing winners for age-group places; for 2027 the organizer runs a waitlist "for a chance to Escape." Some places are held by charity partners. Water is about 55°F with strong currents; wetsuits and hoods are recommended. The course page gives course closures of 1.5 hrs (swim), 3 hrs (bike) and 5.5 hrs (run) after the start. Age-group entries are non-refundable.'
+  note: The 2027 race weekend is 5 to 6 June 2027. In May 2026 the organizer said the race was "now in its 46th year."
+  link: {label: 'Escape From Alcatraz Triathlon: Home', url: 'https://www.escapealcatraztri.com', checked: '2026-12-22'}
+  more:
+  - {label: 'Escape From Alcatraz Triathlon: The Course', url: 'https://www.escapealcatraztri.com/race-information/the-course', checked: '2026-12-22'}
+  - {label: 'Escape From Alcatraz Triathlon: Race Registration Policies', url: 'https://www.escapealcatraztri.com/race-information/race-registration-policies', checked: '2026-12-22'}
+- id: london-t100-triathlon
+  name: London T100 Triathlon
+  series: independent
+  place: ExCeL London, with the swim in Royal Victoria Dock
+  country: England
+  continent: europe
+  km: [12.9, 25.75, 51.5, 100]
+  distances: 'Super Sprint: 400 m swim (0.25 miles), 10 km bike (6.2 miles), 2.5 km run (1.6 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles). 100 km: 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [canal]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'Open online entry. Minimum ages (as of 31 December): 100 km 18, Olympic 17, Sprint 16, Super Sprint 15. Wetsuits are compulsory up to a water temperature of 24.9°C. Entries are non-transferable; drafting is not allowed on the bike.'
+  note: The 2027 race weekend is 21 to 22 August 2027. An extra Olympic Docklands race was "Added due to unprecedented London T100 demand."
+  link: {label: 'T100 Triathlon: London Participate', url: 'https://t100triathlon.com/london/participate', checked: '2026-12-22'}
+  more:
+  - {label: 'T100 Triathlon: London Event Info', url: 'https://t100triathlon.com/london/participate/event-info/', checked: '2026-12-22'}
+- id: blenheim-palace-triathlon
+  name: Supertri Blenheim Palace
+  series: independent
+  place: Blenheim Palace, Woodstock, Oxfordshire, with the swim in the Great Lake
+  country: England
+  continent: europe
+  km: [16.6, 25.95]
+  distances: 'SuperSprint: 400 m swim (0.25 miles), 13.3 km bike (8.3 miles), 2.9 km run (1.8 miles). Sprint: 750 m swim (0.5 miles), 19.8 km bike (12.3 miles), 5.4 km run (3.4 miles)'
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: Open entry. Wetsuits are strongly recommended. Bikes must comply with British Triathlon rules. The organizer says to check official race communications for any cut-offs.
+  note: The 2027 races are on 5 and 6 June 2027, on a closed-road bike course in the grounds of a UNESCO World Heritage Site. The organizer says "2027 Waves already selling out."
+  link: {label: 'Supertri: Blenheim Palace', url: 'https://supertri.com/blenheim-palace/', checked: '2026-12-22'}
+  more:
+  - {label: 'Supertri: Blenheim Palace Sprint', url: 'https://supertri.com/blenheim-palace-triathlon/sprint/', checked: '2026-12-22'}
+- id: outlaw-triathlon
+  name: Outlaw Original
+  series: independent
+  place: National Water Sports Centre, Nottingham, with the swim in the Regatta lake
+  country: England
+  continent: europe
+  km: [25.75, 113, 226]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Middle: 1.9 km swim (1.2 miles), 90 km bike (56 miles), 21.1 km run (13.1 miles). Full: 3.8 km swim (2.4 miles), 180 km bike (112 miles; the full-distance page also gives 113.5 miles), 42.2 km run (26.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [7]
+  entry: [open]
+  entry_note: 'Open entry. Full distance: individuals must be 19 by 31 December 2027; wetsuits are mandatory; cut-offs are 2 hrs 30 mins for swim and T1, 10 hrs 40 mins for bike and T2, and 17 hrs to finish, with intermediate cut-offs on the bike and run. An aquabike and relay are also offered.'
+  note: The 2027 race weekend is 24 to 25 July 2027, with the full distance on 25 July 2027. The organizer calls the course "famously fast and flat" and closes the day with fireworks.
+  link: {label: 'Outlaw Triathlon: Outlaw original weekend', url: 'https://outlawtriathlon.com/outlaw-original/weekend-overview', checked: '2026-12-22'}
+  more:
+  - {label: 'Outlaw Triathlon: Outlaw original', url: 'https://outlawtriathlon.com/outlaw-original/outlaw-full', checked: '2026-12-22'}
+- id: chicago-triathlon
+  name: Chicago Triathlon
+  series: independent
+  place: Chicago, Illinois, with the swim in Lake Michigan's Monroe Harbor
+  country: United States
+  continent: north-america
+  km: [29.9, 51.5]
+  distances: 'Sprint: 0.76 km swim (0.47 miles), 24.1 km bike (15 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'Open entry. Olympic: swim cut-off is 60 minutes after the final Olympic wave starts; all athletes must start the run by 12:00 PM and finish by 2:00 PM. Wetsuits up to 5 mm are allowed and recommended at 68–75°F. Bikes must comply with USAT rules; no drafting.'
+  note: The 2027 Olympic race is on Sunday 22 August 2027. The swim is in Monroe Harbor with the Chicago skyline behind it.
+  link: {label: 'Supertri: Chicago Olympic Triathlon', url: 'https://supertri.com/chicago-triathlon/olympic/', checked: '2026-12-22'}
+- id: st-anthonys-triathlon
+  name: St. Anthony's Triathlon
+  series: independent
+  place: St. Petersburg, Florida, with the swim in Tampa Bay near the St. Pete Pier
+  country: United States
+  continent: north-america
+  km: [23.75, 51.5]
+  distances: 'Sprint: 750 m swim (0.5 miles), 18 km bike (11.2 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles)'
+  terrain: [sea]
+  format: single
+  month: [4]
+  entry: [open, license]
+  entry_note: Open entry. You must be a current USA Triathlon member or buy a one-day license. Olympic is open to ages 15+, Sprint to ages 12+. The Olympic course closes at 1:15 pm.
+  note: The 2027 races are on Sunday 25 April 2027 (race weekend 23 to 25 April). The organizer says USA Triathlon named it "Race of the Year."
+  link: {label: 'St. Anthony''s Triathlon: Home', url: 'https://satriathlon.com/', checked: '2026-12-22'}
+  more:
+  - {label: 'St. Anthony''s Triathlon: Olympic Triathlon', url: 'https://satriathlon.com/olympic-triathlon/', checked: '2026-12-22'}
+  - {label: 'St. Anthony''s Triathlon: Sprint Triathlon', url: 'https://satriathlon.com/sprint-triathlon/', checked: '2026-12-22'}
+- id: xterra-world-championship
+  name: XTERRA World Championship
+  series: xterra
+  place: Ruidoso, New Mexico, starting at Grindstone Lake
+  country: United States
+  continent: north-america
+  km: [20.75, 38.5]
+  distances: 'Sprint: 750 m swim (0.5 miles), 15 km bike (9.3 miles), 5 km run (3.1 miles). Full: 1.5 km swim (0.9 miles), 27 km mountain bike (16.8 miles), 10 km trail run (6.2 miles)'
+  terrain: [lake, off-road]
+  format: single
+  month: [9]
+  entry: [qualifier, application, open, license]
+  entry_note: 'Full distance: the winner of each age group at a qualifying XTERRA World Tour race earns a slot (two weeks to confirm, then it rolls down); exemptions can be applied for case by case. The Open Sprint is open to all 16+. Every multisport athlete needs a USA Triathlon license; a single-event Bronze Membership is available. Full-distance bike cut-off is 14:30 on Saturday 18 September.'
+  note: The 2027 championship week is 15 to 19 September 2027, a high-altitude race in New Mexico. XTERRA is marking 30 years of off-road racing.
+  link: {label: 'XTERRA: World Championship', url: 'https://xterraplanet.com/worlds', checked: '2026-12-22'}
+  more:
+  - {label: 'XTERRA: XTERRA World Championship Qualification', url: 'https://www.xterraplanet.com/race-rules/xterra-world-championship-qualification', checked: '2026-12-22'}
+- id: patagonman
+  name: PATAGONMAN Xtreme Triathlon
+  series: extreme
+  place: Aysén region, Patagonia, from the Aysén Fjord to Puerto Ingeniero Ibáñez on General Carrera Lake
+  country: Chile
+  continent: south-america
+  km: [224]
+  distances: 'Full: 3.8 km swim (2.4 miles) in the Aysén Fjord, 177 km bike (110 miles) to Villa Cerro Castillo, 43.1 km run (26.8 miles) to Puerto Ingeniero Ibáñez; total 224 km (140 miles)'
+  climb: 'Bike: almost 2,500 m of elevation gain'
+  terrain: [sea]
+  format: single
+  month: [12]
+  entry: [ballot, charity]
+  entry_note: 'Most athletes are picked by lottery, with quotas for men, women and local athletes; direct entry is also possible with a donation to a partner social organization. Athletes must be over 18 on race day and must race with their own support person. Full wetsuits are mandatory. Cut-offs: out of the water in 2 hours, 17 hours to the finish.'
+  note: 'Only 2026 details were published: the 2026 race started on Sunday 6 December 2026. The swim starts from a ferry in the Aysén Fjord.'
+  link: {label: 'PATAGONMAN: Race Manual 2026', url: 'https://www.patagonman.com/_files/ugd/f06813_95f73e803a6e433b8f76dca8e23854c7.pdf', checked: '2026-12-22'}
+- id: challenge-taiwan
+  name: Challenge Taiwan
+  series: challenge
+  place: Taitung, southern Taiwan, with the swim in a reservoir
+  country: Taiwan
+  continent: asia
+  km: [25.75, 51.5, 113, 226]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Standard: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles). Middle: 1.9 km swim (1.2 miles), 90 km bike (56 miles), 21.1 km run (13.1 miles). Long: 3.8 km swim (2.4 miles), 180 km bike (112 miles), 42.2 km run (26.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: Entry through the race's own registration page; the organizer says it sells out in hours. The page does not state a minimum age; shorter distances are offered for all ages.
+  note: The 2027 race is on 24 April 2027. The organizer calls it "The world's biggest triathlon," with more than 10,000 athletes, and the two-lap swim is in a man-made reservoir.
+  link: {label: 'Challenge Family: Challenge Taiwan', url: 'https://challengefamily.com/races/challenge-taiwan/', checked: '2026-12-22'}
+- id: challenge-israman
+  name: Challenge Israman
+  series: challenge
+  place: Eilat, on the Red Sea
+  country: Israel
+  continent: asia
+  km: [113, 226]
+  distances: 'Middle: 1.9 km swim (1.2 miles), 90 km bike (56 miles), 21.1 km run (13.1 miles). Long: 3.8 km swim (2.4 miles), 180 km bike (112 miles), 42.2 km run (26.2 miles)'
+  climb: 'Long distance: bike 3,766 m; run 255 m'
+  terrain: [sea]
+  format: single
+  month: [1]
+  entry: [open]
+  entry_note: Entry through the race's registration page. The page does not state a minimum age or license rule.
+  note: The 2027 race is on 29 January 2027. The swim is a buoyed triangle in the Red Sea, and the organizer says it was "Voted a top 10 destination race by the world's pro triathletes."
+  link: {label: 'Challenge Family: Challenge Israman', url: 'https://challengefamily.com/races/challenge-israman/', checked: '2026-12-22'}
+- id: challenge-samarkand
+  name: Challenge Samarkand
+  series: challenge
+  place: Samarkand, with the swim at a purpose-built rowing center
+  country: Uzbekistan
+  continent: asia
+  km: [24.75, 100]
+  distances: 'Sprint: 750 m swim (0.5 miles), 19 km bike (11.8 miles), 5 km run (3.1 miles). 100 distance: 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: Entry through the race's registration page. The page does not state a minimum age or license rule.
+  note: The 2027 race is on 22 August 2027. The run is in the Silk Road Samarkand tourist complex, and the swim starts from the pier of a purpose-built rowing center fed by mountain water.
+  link: {label: 'Challenge Family: Challenge Samarkand', url: 'https://challengefamily.com/races/challenge-samarkand/', checked: '2026-12-22'}
+- id: challenge-gunsan-saemangeum
+  name: Challenge Gunsan-Saemangeum
+  series: challenge
+  place: Gunsan, starting from Bieung Beach on the Saemangeum Seawall
+  country: South Korea
+  continent: asia
+  km: [51.5, 100]
+  distances: 'Standard: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles). 100 distance: 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [sea]
+  format: single
+  month: [5]
+  entry: [open]
+  entry_note: Entry through the race's registration page. The page does not state a minimum age or license rule.
+  note: The 2027 race is on 30 May 2027. The bike runs on the Saemangeum Seawall, which the organizer calls "the world's longest sea wall" at 33.9 km.
+  link: {label: 'Challenge Family: Challenge Gunsan-Saemangeum', url: 'https://challengefamily.com/races/challenge-gunsan-saemangeum/', checked: '2026-12-22'}
+- id: challenge-florianopolis
+  name: Challenge Florianópolis
+  series: challenge
+  place: Florianópolis, Santa Catarina
+  country: Brazil
+  continent: south-america
+  km: [37.75, 100]
+  distances: 'Sprint: 750 m swim (0.5 miles), 30 km bike (18.6 miles), 7 km run (4.3 miles). 100 distance: 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [sea]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: Entry through the race's registration page. The page does not state a minimum age or license rule.
+  note: The April 2027 race is on 18 April 2027, with a calm ocean swim. The organizer says "So popular, there are two races a year!"
+  link: {label: 'Challenge Family: Challenge Florianópolis', url: 'https://challengefamily.com/races/challenge-florianopolis-april/', checked: '2026-12-22'}
+guides:
+- slug: triathlon-distances-licenses-and-race-rules
+  title: 'How a triathlon works: distances, licenses and the rules on race day'
+  short: Distances, licenses and race rules
+  seo_title: 'Triathlon distances, race licenses and rules: what to know first'
+  description: 'The standard triathlon distances from super sprint to full, how to choose a first one, the UK Race Pass and the USA Triathlon Bronze membership, the rules officials enforce most, and what research says about the swim, from British Triathlon, USA Triathlon and a 2017 study.'
+  standfirst: 'A triathlon is three sports with the clock running through the changeovers, and it comes with its own distances, paperwork and rules. Here is what British Triathlon, USA Triathlon and the races in the finder say, from pages we opened on 22 December 2026.'
+  detail:
+  - h: The standard distances
+    p: ['British Triathlon lists five common distances. The legs are always in the same order: swim, then bike, then run. Many races in the finder offer more than one of them on the same weekend, and some now use a 100 km format (a 2 km swim, 80 km bike and 18 km run).']
+    table:
+      head: [Distance, Swim, Bike, Run]
+      rows:
+      - [Super sprint, '400 m (16 lengths of a 25 m pool)', '10 km (6.2 miles)', '2.5 km (1.5 miles)']
+      - [Sprint, '400 m in a pool or 750 m in open water (0.25 to 0.5 miles)', '20 km (12.4 miles)', '5 km (3.1 miles)']
+      - [Standard or Olympic, '1.5 km (just under 1 mile)', '40 km (25 miles)', '10 km (6.2 miles)']
+      - [Middle (70.3), '1.9 km (1.2 miles)', '90 km (56 miles)', '21.1 km (13.1 miles)']
+      - [Long or full, '3.8 km (2.4 miles)', '180 km (112 miles)', '42.2 km (26.2 miles), a full marathon']
+  - h: Choosing a first distance
+    p: ['British Triathlon says beginners can start with the shorter distances and build up, and that the super sprint is often aimed at beginners. It points to its Swim Bike Run introductory events as a way to build confidence and skills before a full race, and says that if you are not ready to do a whole event alone, you can enter as a relay team and each take one leg.', 'Read the race page before you enter: the races in the finder set their own minimum ages, cut-off times and wetsuit rules. The London T100, for example, sets minimum ages of 16 for its sprint, 17 for its Olympic and 18 for its 100 km, and the Outlaw full distance at Nottingham sets a 17-hour limit to finish.']
+  - h: Race licenses in the UK
+    p: ['In the UK, races permitted by British Triathlon need a race license. British Triathlon says anyone who is not an annual member must buy a Race Pass to take part in a permitted event; it calls the pass "a British Triathlon membership product" for one race. Overseas residents and people in a Swim Bike Run Programme event (where it is included in the entry) are exempt.', 'British Triathlon says the Race Pass gives a race license and public liability insurance (cover if you injure someone or damage their property and are legally responsible), but no personal accident cover and no cover for your equipment and kit. Annual membership adds personal accident cover and legal support.']
+  - h: Race licenses in the US
+    p: ['In the US, races sanctioned by USA Triathlon need either an annual membership or a single-event membership. In January 2024 USA Triathlon announced that its Bronze membership, "a single-event membership with pricing based on event distance," replaces the old one-day license. Silver and higher tiers include unlimited access to sanctioned events.', 'Race pages often say the same thing in their own words. St. Anthony''s Triathlon in Florida, for example, says you must be a current USA Triathlon member or buy a one-day license, and the XTERRA World Championship page says every athlete needs a USA Triathlon license, with the Bronze membership covering a single sanctioned event.']
+  - h: The rules officials enforce most
+    p: ['USA Triathlon''s rules page lists the rules it sees broken most often. Your helmet must be worn and buckled whenever you have your bike. You may not physically help another athlete forward, must cover the whole course in the right order, and must keep your race number clearly visible. Headphones and phone calls, texts or music during the race can lead to disqualification, as can a glass container in transition, and racing on someone else''s number without the race director''s permission can bring disqualification and a one-year suspension.', 'Most age-group races ban drafting on the bike. A December 2023 USA Triathlon article on what its officials want athletes to know says the draft zone is 10 meters (about five bike lengths) in sprint and Olympic races and 12 meters in anything longer, with 20 or 25 seconds to complete a pass; once passed, you must drop back. It says drafting penalties (blue cards) carry 1 to 5 minutes and blocking or illegal passes (yellow cards) 10 to 60 seconds, depending on the distance. UK and other races follow their own federation''s rules, so read the race''s athlete guide.']
+  - h: The swim and your heart
+    p: ['A case series in Annals of Internal Medicine (2017) looked at deaths and cardiac arrests among US triathletes from 1985 to 2016. It found 135 sudden deaths, resuscitated cardiac arrests and trauma-related deaths, that most sudden deaths and cardiac arrests (90) happened in the swim, and that 27 of 61 people examined at autopsy had heart abnormalities that mattered clinically. Its conclusion: deaths and cardiac arrests during triathlons "are not rare," and most have occurred in middle-aged and older men.', 'Follow the race''s wetsuit rules and safety briefing, and talk to your GP (family doctor) or physician before you start training if you have a heart condition, chest pain on exertion or another health worry. Our open-water swims finder has guides on cold water and on sighting, turns and crowded starts.']
+  - h: How you get a place
+    p: ['Entry works very differently from race to race. Many sprint and Olympic races are open entry until they sell out. Some famous races use a ballot: Norseman in Norway gives 125 of its 334 places by ballot, and Celtman in Scotland is entered by ballot. Escape From Alcatraz fills its age-group places by random drawing. XTERRA''s World Championship gives a place to the winner of each age group at qualifying XTERRA World Tour races, and Challenge Roth sold its 2027 places on site and online in July 2026, then drew the rest in a late-entry draw. The "How you get a place" line on each race in the finder says what its page says.']
+  faq:
+  - {q: 'What is the best distance for a first triathlon?', a: 'British Triathlon says beginners can start with the shorter distances and build up, and that the super sprint (400 m swim, 10 km bike, 2.5 km run) is often aimed at beginners. A sprint is the next step up.'}
+  - {q: 'Do I need a license or membership to race?', a: 'In the UK, races permitted by British Triathlon need annual membership or a one-race Race Pass. In the US, USA Triathlon-sanctioned races need an annual membership or a single-event Bronze membership, which replaced the one-day license in 2024. Races elsewhere follow their own federation''s rules.'}
+  - {q: 'Can I ride close behind another cyclist in a triathlon?', a: 'In most age-group races, no. USA Triathlon''s draft zone is 10 meters in sprint and Olympic races and 12 meters in longer ones, with 20 or 25 seconds to pass. Check your race''s rules.'}
+  kit:
+  - {name: Triathlon suit, why: 'Check the fit while seated on a bike, that the pad is thin enough to run in, and that it is allowed under your wetsuit at your race.', url: 'https://www.amazon.co.uk/s?k=triathlon+suit'}
+  - {name: Elastic race number belt, why: 'Check that it holds the number securely and lets you turn it to the front for the run, since numbers must be visible.', url: 'https://www.amazon.co.uk/s?k=triathlon+race+number+belt'}
+  - {name: Elastic no-tie laces, why: 'Check that they hold your running shoes firmly before you rely on them in transition.', url: 'https://www.amazon.co.uk/s?k=elastic+no+tie+laces+running'}
+  sources:
+  - {label: 'British Triathlon: Triathlon Distances Explained', url: 'https://www.britishtriathlon.org/tips-and-advice/beginner-tips-and-advice/triathlon-distances-explained', checked: '2026-12-22'}
+  - {label: 'British Triathlon: Race Pass', url: 'https://www.britishtriathlon.org/race-pass', checked: '2026-12-22'}
+  - {label: 'USA Triathlon: USA Triathlon Launches New Tiered Annual Membership Offerings and Benefits (16 January 2024)', url: 'https://www.usatriathlon.org/article/news/usa-triathlon-launches-new-tiered-annual-membership-offerings-and-benefits', checked: '2026-12-22'}
+  - {label: 'USA Triathlon: Multisport Rules', url: 'https://www.usatriathlon.org/multisport/rules', checked: '2026-12-22'}
+  - {label: 'USA Triathlon: What USA Triathlon Officials Really Want You to Know (Kelly O''Mara, 20 December 2023)', url: 'https://www.usatriathlon.org/articles/features/what-usa-triathlon-officials-really-want-you-to-know', checked: '2026-12-22'}
+  - {label: 'Death and Cardiac Arrest in U.S. Triathlon Participants, 1985 to 2016: A Case Series (Annals of Internal Medicine, 2017), PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/28975231/', checked: '2026-12-22'}
+  - {label: 'T100 Triathlon: London Event Info', url: 'https://t100triathlon.com/london/participate/event-info/', checked: '2026-12-22'}
+  - {label: 'Outlaw Triathlon: Outlaw original', url: 'https://outlawtriathlon.com/outlaw-original/outlaw-full', checked: '2026-12-22'}
+  - {label: 'St. Anthony''s Triathlon: Home', url: 'https://satriathlon.com/', checked: '2026-12-22'}
+  - {label: 'XTERRA: World Championship', url: 'https://xterraplanet.com/worlds', checked: '2026-12-22'}
+  - {label: 'Norseman: Registration 2027', url: 'https://www.nxtri.com/registration-slots', checked: '2026-12-22'}
+  - {label: 'CELTMAN!: Extreme Scottish Triathlon', url: 'https://cxtri.com', checked: '2026-12-22'}
+  - {label: 'Escape From Alcatraz Triathlon: Home', url: 'https://www.escapealcatraztri.com', checked: '2026-12-22'}
+  - {label: 'Challenge Roth: Information about Registration for 2027', url: 'https://www.challenge-roth.com/en/news-area/infos-zur-anmeldung-2027-kopie.html', checked: '2026-12-22'}
