@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# The long view (RUNBOOK §6x row 24): the index. No totals. #}
+{% block title %}The long view: big things to do, worked back into small steps{% endblock %}
+{% block description %}See an eclipse, write a book, walk the Camino, sail a tall ship: big plans worked back into smaller things to do first, month by month. Free.{% endblock %}
+{% block pagetype %}paths{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ItemList","name":"The long view","itemListElement":path_items} | tojson }}</script>{% endblock %}
+{% block content %}
+<header class="page-head"><p class="kicker"><a href="/list/">Things to do</a></p>
+<h1>The long view: big things, worked back</h1>
+<p class="lead">Pick something you would love to have done. Each plan starts from the day itself and works back to something small to begin with.</p>
+{{ share_button(cfg.site.url ~ '/long-view/', 'The long view: big things to do, worked back into small steps', 'paths') }}</header>
+<ul class="lv-cards">{% for p in paths %}<li class="lv-card" data-cat="{{ p.goal_act.category }}"><a href="/long-view/{{ p.id }}/"><strong>{{ p.title }}</strong><span>{{ p.blurb }}</span></a><p class="meta">Begins with: {{ p.steps[0].a.title|lower_first }}. About {{ p.lead }} months.</p></li>{% endfor %}</ul>
+<div class="prose narrow"><p>Want a whole year suggested instead? <a href="/my-year/#build">Build my year for me</a>. Rather go when the moment comes? <a href="/when-its-right/">When it's right</a> watches for dark skies, low tides and dry days.</p></div>
+{% endblock %}

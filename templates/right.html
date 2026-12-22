@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# When it's right (RUNBOOK §6x row 23, Robin 22 Dec 2026). Everything on it is worked out in the browser by static/sky.js
+   from content/right.yaml; a forecast is added where the accounts Worker has one. No totals. #}
+{% block title %}What's good when: dark skies, low tides and dry days near you{% endblock %}
+{% block description %}The next moonless nights, meteor showers, lowest tides and good-weather days near you, matched to things worth doing. Free, for the UK, the US and Canada.{% endblock %}
+{% block pagetype %}right{% endblock %}
+{% block content %}
+<header class="page-head">
+  <p class="kicker"><a href="/list/">Things to do</a></p>
+  <h1>When it's right</h1>
+  <p class="lead">Some of the best things to do have no date. They wait for a dark sky, a low tide or a still morning. Choose your nearest town and see what is coming up, and when.</p>
+  {{ share_button(cfg.site.url ~ '/when-its-right/', "When it's right: dark skies, low tides and dry days near you", 'right') }}
+</header>
+<div class="rt rt-page" data-rt="page" data-api="{{ accounts_api }}">
+  {% include "_right-place.html" %}
+  <noscript><p>The dates are worked out in your browser, so they need JavaScript switched on. Each activity below works without it.</p></noscript>
+  <section data-rt-soon-wrap hidden aria-labelledby="rt-soon-h"><h2 id="rt-soon-h">In the next week</h2><ul class="rt-list" data-rt-soon></ul></section>
+  <section aria-labelledby="rt-next-h"><h2 id="rt-next-h" data-rt-next-h>What waits for its moment</h2>
+  <ul class="rt-list" data-rt-list>{% for r in rt.activities %}<li class="rt-card"><h3 class="h4"><a href="/list/{{ r.id }}/">{{ r.title }}</a></h3><p>Waits for {{ r.wait }}.</p><p class="meta">{{ r.tip }}</p></li>{% endfor %}</ul></section>
+  <p class="meta" data-rt-src></p>
+</div>
+<div class="prose narrow">
+  <h2>How this works</h2>
+  <p>The Moon, darkness, sunrise and sunset are worked out in your browser for the town you choose, so they are the same however far ahead you look. A dark night here means at least two hours with the Sun well down and the Moon either below the horizon or a thin crescent.</p>
+  <p>Low tides fall lower around new and full Moon, when the pull of the Sun adds to the Moon's (<a href="{{ rt.tide_source.url }}" rel="noopener" target="_blank">{{ rt.tide_source.label }}</a>). We show those days, not the times: look up the exact low water for your beach on <a href="https://easytide.admiralty.co.uk/" rel="noopener" target="_blank">EasyTide</a> (UK) or <a href="https://tidesandcurrents.noaa.gov/tide_predictions.html" rel="noopener" target="_blank">NOAA Tide Predictions</a> (US). Meteor shower peaks come from the <a href="{{ rt.showers.source.url }}" rel="noopener" target="_blank">International Meteor Organization</a>.</p>
+  <p>Where we have a forecast, days are marked by our own limits: mostly clear sky for stargazing, a low chance of rain for a dry day, light wind for a still one. A forecast can be wrong. These are days worth looking at, not a promise of what you will see, and never a statement that somewhere is safe. Check the local forecast and any warnings before you set off.</p>
+  <h2>Your place</h2>
+  <p>The town you choose is kept in this browser. To fetch a forecast we are sent only a position rounded to about 7 miles, with nothing about who asked (<a href="/privacy/">privacy</a>).</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/sky.js?v={{ asset_v }}" defer></script><script src="/static/right.js?v={{ asset_v }}" defer></script>{% endblock %}

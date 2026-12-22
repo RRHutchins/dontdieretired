@@ -31,14 +31,14 @@ NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
-             "done_head", "done_help", "done_planned", "done_last", "done_undo", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org")
+             "done_head", "done_help", "done_planned", "done_last", "done_undo", "felt_q", "felt_more", "felt_glad", "felt_no", "felt_said_more", "felt_said_glad", "felt_said_no", "felt_off", "idea_surprise", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org")
 # Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
 YEAR_KEYS = ("head", "intro", "q_interests", "q_interests_help", "q_country", "q_country_uk", "q_country_us", "q_country_other", "q_area", "q_area_none", "q_area_help",
              "q_pace", "pace_few", "pace_most", "pace_weekly", "q_goal", "goal_none", "goal_challenge", "goal_trip", "goal_skill",
              "strip_head", "strip_help", "strip_from", "strip_to", "q_where", "where_any", "where_home", "where_daytrip", "where_away", "where_abroad",
              "q_spend", "spend_any", "spend_free", "spend_u20", "spend_low", "spend_mid", "spend_u20_help", "q_time", "time_any", "time_afternoon", "time_weekend",
              "q_taster", "taster_help", "taster_list", "q_off", "set", "clear_set", "month_default", "build", "result_head", "result_help",
-             "why_asked", "why_fixed", "why_season", "why_any", "why_list", "why_interest", "why_near", "why_goal", "why_habit", "why_try", "first_step", "carry_on",
+             "why_asked", "why_fixed", "why_season", "why_any", "why_list", "why_interest", "why_near", "why_more", "why_goal", "why_habit", "why_try", "first_step", "carry_on",
              "month_off", "rest", "none_fit", "none_area", "nearest", "use_nearest", "keep", "kept", "swap", "swap_none", "remove", "removed", "keep_all", "kept_all", "mix", "mix_free", "mix_low", "mix_mid", "mix_high", "sum_taster", "mix_away", "mix_abroad", "saved", "again")
 PLUS_KEYS = ("intro", "diy_head", "diy_tag", "diy_help", "diy_open", "diy_book", "diy_place_help", "diy_nearby", "diy_goes", "head", "head_open", "free_tag", "free_line",
              "what", "adds", "adds_link", "price", "sample", "join", "signin", "sample_title", "sample_intro")

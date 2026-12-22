@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# One long view (RUNBOOK §6x row 24): readable without JavaScript ("about 9 months before"); static/paths.js puts real months on it #}
+{% block title %}{{ p.title }}: what to do first, month by month{% endblock %}
+{% block description %}{{ p.title }}: a plan of about {{ p.lead }} months, worked back from the day into {{ p.steps|length }} smaller things to do first. Free.{% endblock %}
+{% block pagetype %}path{% endblock %}
+{% block content %}
+{% macro row(a, when, why, goal=false) %}<li class="lv-step{% if goal %} is-goal{% endif %}" data-act="{{ a.id }}">
+  <p class="lv-when" data-path-m>{{ when }}</p>
+  <h2 class="h4"><a href="/list/{{ a.id }}/">{{ a.title }}</a></h2>
+  <p>{{ why }}</p>
+  <p class="meta">{{ L.time[a.time] }} · {{ L.cost[a.cost] }}</p>
+  <p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" hidden>Add to my year<span class="sr-only">: {{ a.title }}</span></button> <span class="lv-in" data-path-in></span></p>
+</li>{% endmacro %}
+<header class="page-head"><p class="kicker"><a href="/long-view/">The long view</a></p><h1>{{ p.title }}</h1><p class="lead">{{ p.blurb }}</p>
+{{ share_button(cfg.site.url ~ '/long-view/' ~ p.id ~ '/', p.title, 'path') }}</header>
+<div class="lv" data-path='{{ p.data | tojson }}' data-seasons='{{ p.seasons | tojson }}'>
+  <form class="rt-place" data-path-form hidden><label for="lv-when">When would you like it to happen?</label>
+    <select id="lv-when" class="grp-in" data-path-when></select>
+    <p class="meta" data-path-short hidden>That leaves less time than this plan is made for, so the first steps come close together. A later date gives them room.</p>
+    <p class="pl-acts"><button type="button" class="btn" data-path-all>Add all of it to my year</button> <span data-path-done hidden>All of it is in your year. <a href="/my-year/">See my year</a></span></p>
+    <p class="meta" data-path-say role="status" aria-live="polite"></p></form>
+  <ol class="lv-steps" data-path-steps>{% for s in p.steps %}{{ row(s.a, 'About ' ~ s.before ~ (' month' if s.before == 1 else ' months') ~ ' before', s.why) }}{% endfor %}{{ row(p.goal_act, 'The big day' if p.days else 'What it was all for', p.goal_act.why_short or p.blurb, true) }}</ol>
+</div>
+<div class="prose narrow"><p>Each step opens its own page, with how to start, where to go and where the facts come from. Leave out any you do not fancy, or do them in another order: the plan is a suggestion, and it is yours to change in <a href="/my-year/">My year</a>.</p>
+{% if p.goal_act.safety %}<p><strong>Before you go:</strong> {{ p.goal_act.safety }}</p>{% endif %}
+<h2>More long views</h2><ul>{% for o in others %}<li><a href="/long-view/{{ o.id }}/">{{ o.title }}</a></li>{% endfor %}</ul></div>
+{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/paths.js?v={{ asset_v }}" defer></script>{% endblock %}

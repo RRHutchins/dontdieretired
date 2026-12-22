@@ -146,6 +146,19 @@
      nothing that takes a year), and at most two picks from one
      category or in one month.
      Never anything already on the list; never an activity for the other country when the member's country is known. */
+  /* How it went (RUNBOOK §6x row 25). PURE. taste(acts, items) → { near: { id: weight }, cat: { category: weight } } from the
+     reader's one tap on things they have done: "more like this" lifts what goes with it and, a little, its topic; "not for
+     me" lowers the same. Capped, so one tap never takes over a year, and "glad I tried it" changes nothing. */
+  function taste(acts, items) {
+    const by = {}, near = {}, cat = {}; acts.forEach(a => { by[a.id] = a; });
+    const put = (o, k, v, cap) => { o[k] = Math.max(-cap, Math.min(cap, (o[k] || 0) + v)); };
+    (items || []).forEach(it => {
+      const a = it && !it.deleted && it.status === 'done' && it.cid && by[it.cid], v = !a ? 0 : it.felt === 'more' ? 1 : it.felt === 'no' ? -1 : 0;
+      if (!v) return;
+      put(cat, a.category, v, 2); (a.goes || []).slice(0, 12).forEach((g, i) => put(near, g, v * (i < 4 ? 3 : 1.5), 4));
+    });
+    return { near, cat };
+  }
   function ideas(acts, items, opts) {
     const o = opts || {}, n = o.n || 6, byId = {}; acts.forEach(a => { byId[a.id] = a; });
     const have = new Set((items || []).map(it => it.cid).filter(Boolean));
@@ -156,13 +169,14 @@
     const TM = { afternoon: 0, days: 1, weeks: 2, months: 3, year: 4 }, tm = a => (a.time in TM ? TM[a.time] : 2);
     const score = {}, from = {};
     (items || []).forEach(it => {
-      const src = it.cid && byId[it.cid]; if (!src || it.status === 'done') return;
+      const src = it.cid && byId[it.cid]; if (!src || (it.status === 'done' && it.felt !== 'more')) return;
       (src.goes || []).slice(0, 12).forEach((g, i) => {
         if (!ok(byId[g]) || lv(byId[g]) > lv(src) + 1 || tm(byId[g]) > tm(src) + 1) return;
         const w = i < 3 ? 3 : 1; score[g] = (score[g] || 0) + w;
         if (!from[g] || w > from[g].w) from[g] = { w, id: src.id };
       });
     });
+    const liked = taste(acts, items); Object.keys(score).forEach(g => { if ((liked.near[g] || 0) < 0) delete score[g]; else score[g] += (liked.cat[byId[g].category] || 0); });
     let ids = Object.keys(score); const kind = ids.length ? 'goes' : 'season';
     if (kind === 'season') ids = acts.filter(a => ok(a) && a.kind !== 'habit' && lv(a) <= 1 && tm(a) <= 3 && ((a.dates && a.dates.next) || (a.when || []).length && a.when.length < 12)).map(a => a.id);
     const t0 = todayUTC(o.today), horizon = iso(new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth() + 6, 1))).slice(0, 7);
@@ -179,6 +193,13 @@
       if (pick.length >= n) break;
       if ((per[x.category] || 0) >= 2 || (perM[x.m] || 0) >= 2) continue;
       per[x.category] = (per[x.category] || 0) + 1; perM[x.m] = (perM[x.m] || 0) + 1; delete x.rank; delete x.m; pick.push(x);
+    }
+    // always one surprise: when the picks follow the reader's list, the last is something in season from a topic not on it
+    if (kind === 'goes' && n > 3 && (items || []).filter(it => it.cid && byId[it.cid]).length >= 3) {   // (with one or two things, their own company comes first)
+      const seen = new Set((items || []).map(it => it.cid && byId[it.cid] && byId[it.cid].category).concat(pick.map(x => x.category)));
+      const s = acts.filter(a => ok(a) && !seen.has(a.category) && !['money', 'tech', 'earn', 'ai'].includes(a.category) && a.kind !== 'habit' && lv(a) <= 1 && tm(a) <= 1 && (liked.cat[a.category] || 0) >= 0 && (a.when || []).length && a.when.length < 12)
+        .map(a => ({ a, f: fit(a, o.busy, o) })).filter(x => (x.f.month || x.f.date).slice(0, 7) < horizon && x.f.why !== 'any').sort((x, y) => mix(x.a.id) - mix(y.a.id))[0];
+      if (s) pick[Math.min(pick.length, n - 1)] = { id: s.a.id, title: s.a.title, category: s.a.category, when: s.f.date ? { date: s.f.date } : { month: s.f.month }, why: s.f.why, free: s.f.free, soon: !!s.f.soon, with: '', kind: 'surprise' };
     }
     return pick;
   }
@@ -203,6 +224,7 @@
      event or experience; trip: a few days or weeks somewhere; skill: learning over months) or, for "every week", one weekly
      habit from the first open month. Variety: a topic repeats only after the others (sport no more than a third of the
      picks unless it is the only interest); money, tech, work and AI only when picked as interests.
+     What the reader said about things they have done (taste(), above) nudges the choice; `why` says 'more' when it did.
      → { start, months: [{ month, set, off, rest, pick, none, nearest, relaxed, seen }], goal, habit }
        pick = { id, when: { date } | { month }, why: [codes] } with codes list | interest | fixed | season | any | near | asked
        | goal | habit | try. Same input, same output: ties are broken by a hash of seed, id and month. */
@@ -278,7 +300,7 @@
     const items = (o.items || []).filter(it => it && !it.deleted && it.cid);
     const taken = new Set(items.filter(it => it.date || it.month || it.status === 'done').map(it => it.cid));
     const want = new Set(items.filter(it => !it.date && !it.month && it.status !== 'done').map(it => it.cid));
-    return { t, A, acts: acts.filter(a => a && a.id && !taken.has(a.id)), want, seed: String(o.seed == null ? '' : o.seed), byId: Object.fromEntries(acts.map(a => [a.id, a])) };
+    return { t, A, liked: taste(acts, items), acts: acts.filter(a => a && a.id && !taken.has(a.id)), want, seed: String(o.seed == null ? '' : o.seed), byId: Object.fromEntries(acts.map(a => [a.id, a])) };
   }
   // the best activity for month M under settings s (ctx.used and exclude left out), or null
   function pickMonth(ctx, M, s, mode, cats, exclude, keepScore) {
@@ -302,6 +324,7 @@
       why.push(w.why);
       if (w.why === 'fixed') sc += 3; else if (w.why === 'season' && ((a.dates && a.dates.months) || a.when).length <= 6) sc += 2;
       if (inArea(a, A)) { sc += 2; why.push('near'); }
+      sc += (ctx.liked.near[a.id] || 0) + (ctx.liked.cat[a.category] || 0); if ((ctx.liked.near[a.id] || 0) > 0) why.push('more');
       if (A.pace === 'few' && mode === 'month' && (a.time === 'days' || a.time === 'weeks')) sc += 2;
       if (s.taster && a.try) { sc += 1; why.push('try'); }
       if (mode === 'challenge' && a.event) sc += diffDays(t, parse(M + '-01')) >= a.event.weeks * 7 ? 8 : 6;   // a training plan from the engine, ideally its full length
@@ -1287,5 +1310,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

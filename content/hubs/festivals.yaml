@@ -1,0 +1,803 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: more hubs that feed the planner). Every entry is made from an activity already on the
+# site (its own sourced `why`, first step, months, link and checked date), so nothing here is a new claim. `see` is the rough cost.
+# Runs may deepen it: new entries follow the same rules as the other phenomenon hubs, and give `activity` where we have a page.
+id: festivals
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: festivals
+category: connect
+label: Festivals and great days out
+h1: Festivals and great days out, month by month
+seo_title: 'Festivals 2027: music, books, food, flowers and carnivals by month'
+description: 'Festivals in 2027 to plan a trip around: the Edinburgh Fringe, Hay, Mardi Gras, the Calgary Stampede, Up Helly Aa and more, by month and rough cost.'
+lead: Some days only come round once a year. Here they are by month, with what each one is like, roughly what it costs and what to do first.
+intro:
+- Choose a month and see what is on, from a Viking galley burning in Shetland in January to Christmas markets in December. Filter by kind of festival, by region or by roughly what it will cost you.
+- Every entry comes from our own page about that festival, written from its organizer's or tourist board's page on the date shown. Dates move from year to year, so check with the organizer before you book anything.
+activities:
+- go-to-a-folk-festival
+- go-to-a-food-festival
+- go-to-a-science-festival
+- go-to-a-bluegrass-festival
+- steward-a-festival
+- volunteer-at-a-folk-or-jazz-festival
+- go-to-a-county-show
+- go-to-a-beer-festival
+tags:
+- festival
+- festivals
+- carnival
+- music festival
+- book festival
+- christmas market
+- parade
+- fair
+- flower show
+finder_title: Festival finder
+search_hint: Name, place or country
+noun_one: a festival
+noun_many: festivals
+none_text: Nothing matches those choices yet. Try any month or any kind.
+button_text: Open the festival finder
+chip_text: finder
+back_text: Find another in the festival finder
+review_text: not run by, or checked with, the festivals themselves.
+kit_text: Kit to compare before you buy
+about: We list a festival only when we have a full page about it, written from its organizer's or tourist board's own page. Dates, prices and programs change every year, so the organizer's page is the one to trust. Being listed does not mean any festival endorses this site.
+facets:
+  continent:
+    europe: Europe
+    north-america: North America
+    asia: Asia
+    africa: Africa
+    oceania: Oceania
+    south-america: South America
+  type:
+    music: Music and opera
+    stage: Theater and performance
+    books: Books and ideas
+    carnival: Carnivals and parades
+    folk: Folk and tradition
+    food: Food, fairs and markets
+    flowers: Flowers and gardens
+    sport: Sport and spectacle
+    winter: Winter festivals
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: edinburgh-festival-fringe
+  name: Edinburgh Festival Fringe
+  type: stage
+  place: Edinburgh
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Read the Fringe Society's About page and download the official Fringe app to browse the program.
+  note: The Fringe began in 1947 when eight theatre groups turned up uninvited to the Edinburgh International Festival, and it now fills the city with performing arts for three weeks. You can go for a single day, with shows in venues big and small and free street events, or stay for several.
+  activity: go-to-edinburgh-fringe
+  link:
+    label: Edinburgh Festival Fringe Society, Planning your Fringe (official festival site)
+    url: https://www.edfringe.com/experience/plan-your-visit/
+    checked: '2026-11-16'
+  month:
+  - 8
+  when: Next from Friday 6 August 2027, as last listed. Usually August
+- id: national-book-festival
+  name: National Book Festival
+  type: books
+  place: Washington, DC
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check the Library of Congress festival page at loc.gov/bookfest for this year's announcement and author line-up.
+  note: The Library of Congress National Book Festival brings best-selling authors and book fans together in Washington, DC, for a day of author talks, panel discussions and book signings. Admission is free for everyone, and the Library posts videos of the conversations online afterwards.
+  activity: go-to-national-book-festival
+  link:
+    label: Library of Congress National Book Festival (official page)
+    url: https://www.loc.gov/bookfest/
+    checked: '2026-10-07'
+  month:
+  - 8
+  - 9
+  when: Next on Saturday 21 August 2027, as last listed
+  more:
+  - label: 'Library of Congress Bookmarked blog: 2026 National Book Festival videos and looking ahead at 2027'
+    url: https://blogs.loc.gov/bookmarked/2026/09/15/2026-national-book-festival-videos-and-looking-ahead-at-2027/
+    checked: '2026-11-21'
+- id: smithsonian-folklife-festival
+  name: Smithsonian Folklife Festival
+  type: folk
+  place: National Mall, Washington, DC
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Read the Visit section of the official festival site for general information, the map and accessibility details.
+  note: Established in 1967, this festival brings master artisans, musicians and other tradition bearers to the National Mall in Washington each summer to show how their crafts and customs are practiced. The Smithsonian Center for Folklife and Cultural Heritage produces it, with free performances, workshops and demonstrations.
+  activity: go-to-the-smithsonian-folklife-festival
+  link:
+    label: Smithsonian Folklife Festival official site
+    url: https://festival.si.edu/
+    checked: '2026-10-08'
+  month:
+  - 6
+  - 7
+  - 8
+- id: up-helly-aa
+  name: Up Helly Aa
+  type: folk
+  place: Lerwick, Shetland
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Read the Up Helly Aa Committee's 2027 page for the day's timetable, and check its tickets page and the Shetland Times towards the end of the year if you hope to get into a hall.
+  note: On the last Tuesday of January, Lerwick in Shetland marches a Viking galley through the town by day and, after dark, a torch-lit procession sets it alight. The morning march, the evening procession and the burning of the galley are all public events, open to anyone to watch.
+  activity: see-up-helly-aa
+  link:
+    label: Up Helly Aa Committee, Up Helly Aa 2027 (official festival site)
+    url: https://www.uphellyaa.org/up-helly-aa-2027/
+    checked: '2026-11-16'
+  month:
+  - 1
+  when: Next from Tuesday 26 January 2027, as last listed. Usually January
+- id: edinburghs-hogmanay
+  name: Edinburgh's Hogmanay
+  type: folk
+  place: Edinburgh
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look at the official Edinburgh's Winter Festivals Hogmanay pages and decide which nights you want; the Street Party and Torchlight Procession both need tickets.
+  note: Edinburgh's Hogmanay (the Scottish New Year) runs over four days, opening with a torchlight procession through the Old Town and building to the Midnight Moment on 31 December. You can choose a ticketed street party, a concert in Princes Street Gardens or a free music trail on New Year's Day.
+  activity: celebrate-hogmanay-in-edinburgh
+  link:
+    label: Edinburgh's Hogmanay, official events and tickets
+    url: https://edwinterfest.com/hogmanay/torchlight-procession-information
+    checked: '2026-11-19'
+  month:
+  - 1
+  - 12
+  when: Next from Tuesday 29 December 2026, as last listed. Usually January and December
+  more:
+  - label: 'Edinburgh''s Hogmanay: Torchlight Procession, 29 December'
+    url: https://edwinterfest.com/hogmanay/whats-on/torchlight-procession
+    checked: '2026-11-20'
+- id: birmingham-frankfurt-christmas-market
+  name: Birmingham Frankfurt Christmas Market
+  type: food
+  place: Birmingham
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the organizers' Plan your visit page for this year's dates and opening hours before you set a day.
+  note: Birmingham's Frankfurt Christmas Market fills Victoria Square and New Street for seven weeks before Christmas. Entry is free, there is free live music on the Victoria Square stage, and you can get around the whole market on routes that avoid steps.
+  activity: visit-birmingham-frankfurt-christmas-market
+  link:
+    label: Birmingham Frankfurt Christmas Market, Plan your visit
+    url: https://thebfcm.co.uk/plan-your-visit/
+    checked: '2026-11-30'
+  month:
+  - 11
+  - 12
+- id: bath-christmas-market
+  name: Bath Christmas Market
+  type: food
+  place: Bath, Somerset
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the organizers' home page for this year's dates and opening hours before you set a day; the market runs for less than three weeks.
+  note: Bath and North East Somerset Council runs a Christmas market of more than 180 wooden chalets in the historic center around Bath Abbey, from late November to mid-December. Bath Spa station is a short walk away, so it suits a day out by train.
+  activity: visit-bath-christmas-market
+  link:
+    label: Bath Christmas Market (dates and opening hours)
+    url: https://www.bathchristmasmarket.co.uk/
+    checked: '2026-11-30'
+  month:
+  - 11
+  - 12
+- id: hay-festival
+  name: Hay Festival
+  type: books
+  place: Hay-on-Wye, Wales
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Check the dates on the Hay Festival website: the organizer lists Thursday 27 May to Sunday 6 June 2027.'
+  note: For 11 days each spring a tented village outside Hay-on-Wye, a Welsh border town of second-hand bookshops, hosts more than 500 events, most of them about an hour long.
+  activity: go-to-hay-festival
+  link:
+    label: Hay Festival, frequently asked questions
+    url: https://www.hayfestival.com/wales/faq
+    checked: '2026-11-19'
+  month:
+  - 5
+  - 6
+  when: Next from Thursday 27 May 2027, as last listed. Usually May and June
+  more:
+  - label: 'Hay Festival Hay-on-Wye: FAQ'
+    url: https://www.hayfestival.com/hay-on-wye/faq
+    checked: '2026-11-22'
+- id: rhs-chelsea-flower-show
+  name: RHS Chelsea Flower Show
+  type: flowers
+  place: Royal Hospital Chelsea, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Choose a day: 18 and 19 May 2027 are for RHS members, and the public days are 20 to 22 May.'
+  note: For five days each May the Royal Horticultural Society fills the grounds of the Royal Hospital Chelsea, beside the Thames, with show gardens and plant displays; the RHS calls it its most important fundraiser. The last day ends with the Great Plant Sell Off.
+  activity: see-the-chelsea-flower-show
+  link:
+    label: RHS Chelsea Flower Show
+    url: https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show
+    checked: '2026-11-19'
+  month:
+  - 5
+  when: Next public days from Thursday 20 May 2027, as last listed. Usually May
+  more:
+  - label: 'RHS: Plan your visit to the RHS Chelsea Flower Show'
+    url: https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit
+    checked: '2026-11-22'
+- id: royal-edinburgh-military-tattoo
+  name: Royal Edinburgh Military Tattoo
+  type: stage
+  place: Edinburgh Castle Esplanade
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick a date between 6 and 28 August 2027; the early shows are popular with families, and evening shows start at 9.30pm.
+  note: Each August military bands and traditional performers from several countries perform on the esplanade in front of Edinburgh Castle, and more than 225,000 people watched in 2026. The 2027 show, The Same Heart Beat, is built around drumming from around the world.
+  activity: see-the-royal-edinburgh-military-tattoo
+  link:
+    label: Royal Edinburgh Military Tattoo, tickets for 2027
+    url: https://www.edintattoo.co.uk/tickets/tattoo-2027
+    checked: '2026-11-19'
+  month:
+  - 8
+  when: Next from Friday 6 August 2027, as last listed. Usually August
+- id: national-eisteddfod-of-wales
+  name: National Eisteddfod of Wales
+  type: folk
+  place: A different place in Wales each year
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Check where it is: Powys County Council reported that the Eisteddfod has announced the Glantwymyn area for 2027, from 31 July to 7 August.'
+  note: The National Eisteddfod is an eight-day festival of Welsh culture that alternates between north and south Wales, with competitions in music, poetry, drama, dance and art. Its high points are the Chairing and the Crowning of the Bard, and a free translation service helps people who do not speak Welsh follow along.
+  activity: go-to-the-national-eisteddfod
+  link:
+    label: National Eisteddfod, general festival FAQs
+    url: https://eisteddfod.wales/general-festival-faqs
+    checked: '2026-11-19'
+  month:
+  - 7
+  - 8
+- id: henley-royal-regatta
+  name: Henley Royal Regatta
+  type: sport
+  place: Henley-on-Thames, Oxfordshire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the dress rules. The official site says the Regatta Enclosure has no formal dress code, while the Stewards' Enclosure has a strict one.
+  note: Henley Royal Regatta packs more than 400 head-to-head rowing races into six days on the Thames. The famous Stewards' Enclosure is for members, but the Regatta Enclosure next door is open to anyone with a ticket.
+  activity: watch-henley-royal-regatta
+  link:
+    label: Henley Royal Regatta, Regatta Enclosure
+    url: https://www.hrr.co.uk/regattaenclosure
+    checked: '2026-11-19'
+  month:
+  - 6
+  - 7
+  when: Next from Tuesday 29 June 2027, as last listed. Usually June and July
+  more:
+  - label: Henley Royal Regatta
+    url: https://www.hrr.co.uk/
+    checked: '2026-11-22'
+- id: notting-hill-carnival
+  name: Notting Hill Carnival
+  type: carnival
+  place: West London
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Go on the Sunday, Family Day, if you want the Children's Day Parade and the more family-focused day.
+  note: Notting Hill Carnival fills west London's streets with masquerade bands in huge handmade costumes, steel bands, calypso, soca and sound systems, and millions are expected over the weekend. It began as a street party in 1966 and celebrated its 60th year in 2026.
+  activity: go-to-notting-hill-carnival
+  link:
+    label: Notting Hill Carnival, 2026 programme
+    url: https://nhcarnival.org/notting-hill-carnival-2026
+    checked: '2026-11-19'
+  month:
+  - 8
+- id: iowa-state-fair
+  name: Iowa State Fair
+  type: food
+  place: Des Moines, Iowa
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Note the dates; the fair lists 12 to 22 August 2027.
+  note: For 11 days each August the Iowa State Fair fills its Des Moines grounds with livestock, grandstand shows, rides and food, and its organizers say it draws more than a million people a year.
+  activity: go-to-the-iowa-state-fair
+  link:
+    label: Iowa State Fair, buy tickets
+    url: https://www.iowastatefair.org/VISIT/BUY-TICKETS
+    checked: '2026-11-19'
+  month:
+  - 8
+- id: new-orleans-jazz-heritage-festival
+  name: New Orleans Jazz & Heritage Festival
+  type: music
+  place: New Orleans, Louisiana
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Note the 2027 dates the organizers list, 22 to 25 April and 29 April to 2 May.
+  note: Over two long weekends in spring, more than 5,000 musicians play across 14 stages at the historic Fair Grounds Race Course in New Orleans. The festival is run by a nonprofit foundation that puts its proceeds back into Louisiana communities through education, economic development and cultural programs.
+  activity: go-to-new-orleans-jazz-fest
+  link:
+    label: New Orleans Jazz & Heritage Festival, tickets
+    url: https://www.nojazzfest.com/tickets/
+    checked: '2026-11-19'
+  month:
+  - 4
+  - 5
+- id: kentucky-derby
+  name: Kentucky Derby
+  type: sport
+  place: Churchill Downs, Louisville, Kentucky
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Note the dates; Churchill Downs lists the Oaks on Friday 30 April and the Derby on Saturday 1 May 2027.
+  note: The Kentucky Derby is run on the first Saturday in May at Churchill Downs in Louisville, the day after the Kentucky Oaks, a race for three-year-old fillies. The cheapest way in is a general admission standing ticket, and Oaks day on the Friday costs less.
+  activity: go-to-the-kentucky-derby
+  link:
+    label: Kentucky Derby, 2027 tickets
+    url: https://www.kentuckyderby.com/tickets/2027/
+    checked: '2026-11-19'
+  month:
+  - 4
+  - 5
+  when: Next on Saturday 1 May 2027, as last listed
+- id: calgary-stampede
+  name: Calgary Stampede
+  type: sport
+  place: Calgary, Alberta
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Note the 2027 dates the organizers list, 9 to 18 July, with the parade on the opening Friday.
+  note: For ten days each July, Calgary hosts a rodeo every afternoon and chuckwagon races every evening, after a downtown parade that has run since 1912. Several mornings offer free entry to the park and free pancake breakfasts.
+  activity: see-the-calgary-stampede
+  link:
+    label: Calgary Stampede, tickets
+    url: https://www.calgarystampede.com/stampede/tickets
+    checked: '2026-11-19'
+  month:
+  - 7
+- id: venice-carnival
+  name: Venice Carnival
+  type: carnival
+  place: Venice
+  country: Italy
+  continent: europe
+  see:
+  - mid
+  see_note: Note the dates; the official site lists 23 January to 9 February 2027, with the full program yet to be published.
+  note: For just over two weeks before Lent, Venice fills with masks and costume, a gondola procession on the Grand Canal and shows on a stage in St Mark's Square.
+  activity: see-carnival-in-venice
+  link:
+    label: Carnevale di Venezia, Full program 2027 (official site)
+    url: https://carnevale.venezia.it/en/full-program/
+    checked: '2026-11-28'
+  month:
+  - 1
+  - 2
+  when: Next from Saturday 23 January 2027, as last listed. Usually January and February
+- id: mardi-gras-in-new-orleans
+  name: Mardi Gras in New Orleans
+  type: carnival
+  place: New Orleans, Louisiana
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Note the dates; in 2027 parades roll every night from 3 to 9 February, with Mardi Gras day on Tuesday 9 February.
+  note: In the week before Lent, New Orleans has big parades nearly every night, each run by a carnival club called a krewe, with riders throwing beads, cups and toys from the floats. Watching is free; what costs money is a hotel, which fills up fast.
+  activity: see-mardi-gras-in-new-orleans
+  link:
+    label: New Orleans & Company, the ultimate Mardi Gras guide
+    url: https://www.neworleans.com/events/holidays-seasonal/mardi-gras/the-ultimate-mardi-gras-survival-guide/
+    checked: '2026-11-19'
+  month:
+  - 1
+  - 2
+  - 3
+  when: Mardi Gras day is Tuesday 9 February 2027; the carnival season starts on 6 January
+  more:
+  - label: 'New Orleans & Company: Future Mardi Gras dates'
+    url: https://www.neworleans.com/events/holidays-seasonal/mardi-gras/future-mardi-gras-dates
+    checked: '2026-11-22'
+- id: glastonbury-festival
+  name: Glastonbury Festival
+  type: music
+  place: Worthy Farm, Somerset
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Register on the festival's site well before the next sale; ITV reported that advance registration is required to buy.
+  note: Glastonbury fills Worthy Farm in Somerset with five days of music, and ITV reported on 4 October 2026 that general tickets for 2027 sold out in under 45 minutes. After a fallow year in 2026, the festival lists the next event for 23 to 27 June 2027.
+  activity: go-to-glastonbury-festival
+  link:
+    label: Glastonbury Festival, Information
+    url: https://glastonburyfestivals.co.uk/info/
+    checked: '2026-11-20'
+  month:
+  - 6
+- id: montreux-jazz-festival
+  name: Montreux Jazz Festival
+  type: music
+  place: Montreux, on Lake Geneva
+  country: Switzerland
+  continent: europe
+  see:
+  - mid
+  see_note: Note the 2027 dates listed by Switzerland Tourism, 2 to 17 July, and watch for the line-up and ticket release on the festival's own website.
+  note: Montreux Jazz Festival on Lake Geneva has run since 1967, and a 1971 fire at its first home, the Montreux Casino, is the subject of the song Smoke on the Water. Alongside the ticketed concerts there is a free program of lakeside stages, talks and screenings.
+  activity: go-to-montreux-jazz-festival
+  link:
+    label: Switzerland Tourism, Montreux Jazz Festival
+    url: https://www.myswitzerland.com/en-gb/experiences/events/montreux-jazz-festival/
+    checked: '2026-11-20'
+  month:
+  - 7
+- id: fleadh-cheoil-na-heireann
+  name: Fleadh Cheoil na hÉireann
+  type: music
+  place: A host town each year (Belfast is the latest we checked)
+  country: Ireland and Northern Ireland
+  continent: europe
+  see:
+  - low
+  see_note: Watch Comhaltas and Belfast City Council for the 2027 dates; the 2026 Fleadh ran from 2 to 9 August.
+  note: Fleadh Cheoil na hÉireann is the week each August when Irish traditional music, song and dance take over a host town, with up to 150 competitions, street and pub sessions and concerts. Comhaltas Ceoltóirí Éireann has confirmed that Belfast will host it again in 2027, after the 2026 Fleadh there.
+  activity: go-to-the-fleadh
+  link:
+    label: 'Comhaltas Ceoltóirí Éireann: Fleadh Cheoil na hÉireann'
+    url: https://comhaltas.ie/event/all-ireland-fleadh/
+    checked: '2026-11-21'
+  month:
+  - 8
+- id: stratford-festival
+  name: Stratford Festival
+  type: stage
+  place: Stratford, Ontario
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Pick a play from the 2027 season, which runs from late April to late November across the Festival, Avon, Tom Patterson and Studio theatres.
+  note: The Stratford Festival began in a giant canvas tent in Stratford, Ontario, on the night of July 13, 1953, with Alec Guinness speaking the opening lines of Richard III from a thrust stage designed by Tanya Moiseiwitsch for the director Tyrone Guthrie. It now runs four theatres, and in 2027 Hamlet opens there on July 13, the same date as that first night.
+  activity: see-a-play-at-the-stratford-festival
+  link:
+    label: Stratford Festival, The 2027 season
+    url: https://www.stratfordfestival.ca/landingpages/the-season
+    checked: '2026-11-27'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+- id: prince-edward-island-oyster-festivals
+  name: Prince Edward Island oyster festivals
+  type: food
+  place: Prince Edward Island
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Choose a festival from the table on our guide page and check its 2027 dates on Tourism PEI.
+  note: Prince Edward Island is known for its shellfish, and from midsummer to early fall it holds festivals where you can eat oysters close to where they are grown. The Canadian Oyster Shucking Championship, which picks Canada's entry for the world championships, is held in the village of Tyne Valley; Charlottetown's International Shellfish Festival has run for 30 years; and Fall Flavours spreads more than 20 food events across the island.
+  activity: eat-oysters-at-a-pei-oyster-festival
+  link:
+    label: Tourism PEI, Tyne Valley Oyster Festival
+    url: https://www.tourismpei.com/what-to-do/events/tyne-valley-oyster-festival
+    checked: '2026-11-27'
+  month:
+  - 7
+  - 8
+  - 9
+  - 10
+- id: festival-du-voyageur
+  name: Festival du Voyageur
+  type: winter
+  place: Winnipeg, Manitoba
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: 'Pick your days: the 2027 festival runs February 12 to 21, but the park is closed to the public on February 16 and 17, when only the school program runs.'
+  note: Every February, Winnipeg holds Festival du Voyageur, which calls itself Western Canada's largest winter festival and celebration of French-Canadian culture. In Whittier Park you can watch sculptors carve blocks of Manitoba snow, eat maple taffy, and hear traditional French-Canadian fiddle music and, after 6 p.m., bands of many genres in the tents. Citizens of Saint-Boniface first ran it in 1970, over four days, for Manitoba's centenary; 2027 is the 58th.
+  activity: go-to-festival-du-voyageur-in-winnipeg
+  link:
+    label: Festival du Voyageur, home page and tickets
+    url: https://www.heho.ca/en
+    checked: '2026-11-28'
+  month:
+  - 2
+  when: Next from Friday 12 February 2027, as last listed. Usually February
+  more:
+  - label: 'Festival du Voyageur: General info'
+    url: https://heho.ca/en/festival/general-info/
+    checked: '2026-11-29'
+- id: tulip-time
+  name: Tulip Time
+  type: flowers
+  place: Holland, Michigan
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a room early for 2027's April 30 to May 9 dates, and pick the days from the published Festival Guide; the Volksparade is on May 6 at 2 p.m.
+  note: Holland's Tulip Time Festival began in 1929, when the city celebrated the blooming of its first 100,000 tulips, and the 2027 festival runs from April 30 to May 9. Visit Holland says the town bursts into bloom each spring with millions of tulips, and Dutch dancers in wooden shoes perform in the parades and across downtown. There is no single festival ticket; parades, concerts and tours are ticketed one by one, and many dance performances and the fireworks are free.
+  activity: see-tulip-time-in-holland-michigan
+  link:
+    label: Tulip Time Festival, Visit
+    url: https://tuliptime.com/visit
+    checked: '2026-12-07'
+  month:
+  - 4
+  - 5
+- id: fall-flavours
+  name: Fall Flavours
+  type: food
+  place: Prince Edward Island
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Join the festival's mailing list at fallflavours.ca; it is how you hear first when tickets go on sale, and the 2027 dates and events had not been posted on 11 December 2026.
+  note: For 17 days in 2026, from late September into October, Prince Edward Island turned its harvest into a run of ticketed dinners, parties and tastings at venues across the island, from a carriage house to a theater and a hotel. The 2025 edition, the seventeenth, had 20 signature events, with a signature event on each full day of the festival. In 2026 you could eat a whole-lobster dinner presented by the Lobster Fishers of PEI at a carriage house in Green Gables, or a five-course halibut and prime rib dinner high above Tracadie Bay.
+  activity: eat-at-the-fall-flavours-festival-in-pei
+  link:
+    label: Fall Flavours Food and Drink Festival
+    url: https://fallflavours.ca/
+    checked: '2026-12-11'
+  month:
+  - 9
+  - 10
+- id: quebec-winter-carnival
+  name: Québec Winter Carnival
+  type: winter
+  place: Québec City
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Book a hotel in or near Old Québec; Québec City Tourism says downtown hotels are a short walk from the carnival sites.
+  note: For ten days each February, Québec City throws a winter party led by Bonhomme, a snowman in an arrow sash who first appeared at the St. Louis Gate on January 9, 1955, when the mayor handed him the key to the city. The 2027 Carnaval de Québec runs from February 5 to 14.
+  activity: go-to-the-quebec-winter-carnival
+  link:
+    label: Carnaval de Québec, official site
+    url: https://carnaval.qc.ca/en/
+    checked: '2026-12-11'
+  month:
+  - 2
+- id: toonik-tyme
+  name: Toonik Tyme
+  type: winter
+  place: Iqaluit, Nunavut
+  country: Canada
+  continent: north-america
+  see:
+  - high
+  see_note: Confirm the year's dates before you book; the City of Iqaluit says only that it is held every April, and none of the pages checked gave 2027 dates.
+  note: Every April since 1965, Iqaluit has marked the return of spring with Toonik Tyme. The name comes from the Toonik, one of the Tuniit, a people who lived in Greenland and the eastern Canadian Arctic; the ancestors of today's Inuit arrived from Alaska about 1,000 years ago, Canadian North says. The City of Iqaluit lists traditional Inuit games and skills such as igloo building and seal skinning alongside music, scavenger hunts and ice golf, and Destination Indigenous adds throat singing, dancing and skijoring.
+  activity: go-to-toonik-tyme-in-iqaluit
+  link:
+    label: City of Iqaluit, What to do
+    url: https://iqaluit.ca/node/36
+    checked: '2026-12-19'
+  month:
+  - 4
+- id: snowking-winter-festival
+  name: Snowking Winter Festival
+  type: winter
+  place: Yellowknife, Northwest Territories
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Plan for the 2027 festival, which Northwest Territories Tourism lists from 27 February to 27 March 2027.
+  note: Every year since 1995 a castle of snow and ice has gone up on the frozen surface of Great Slave Lake at Yellowknife. Inside, Northwest Territories Tourism lists a great hall with an ice stage, a snow café, VIP snow rooms and a courtyard with ice slides and snow tunnels, and for a month it hosts live music, theatre, dance, a film festival, comedy and magic. Outside, an international snow sculpture competition lets visitors vote for their favourite.
+  activity: go-to-the-snowking-winter-festival-in-yellowknife
+  link:
+    label: Northwest Territories Tourism, Snowking Winter Festival
+    url: https://spectacularnwt.com/events/snowking-winter-festival
+    checked: '2026-12-19'
+  month:
+  - 2
+  - 3
+- id: arena-di-verona-opera-festival
+  name: Arena di Verona Opera Festival
+  type: music
+  place: Verona
+  country: Italy
+  continent: europe
+  see:
+  - low
+  see_note: Look at the 2027 program on the official Arena di Verona site and pick a date; premieres and the opening nights cost more.
+  note: Opera in Verona's Roman arena runs every summer, and the 2027 festival, from 11 June to 11 September, brings back Aida in two productions alongside La Traviata, Nabucco and Carmen, plus Romeo and Juliet, the ballet that the Arena says marks the return of ballet after 34 years.
+  activity: see-opera-at-the-arena-di-verona
+  link:
+    label: 'Arena di Verona Opera Festival: rates and sectors 2027'
+    url: https://www.arena.it/en/arena-verona-opera-festival/tickets/rates-and-sectors
+    checked: '2026-11-21'
+  month:
+  - 6
+  - 7
+  - 8
+  - 9
+- id: the-minack-theatre-season
+  name: The Minack Theatre season
+  type: stage
+  place: Porthcurno, Cornwall
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Look at the season program on the Minack''s website and book: advance booking is essential in school holidays and strongly advised at all times.'
+  note: The Minack is an open-air theatre built into the cliffs above Porthcurno Bay in Cornwall, created by Rowena Cade with her gardener Billy Rawlings on what was a gully of gorse and heather. It stages a live program from Easter to October, and it plays in the rain.
+  activity: watch-a-play-at-the-minack-theatre
+  link:
+    label: The Minack Theatre
+    url: https://minack.com
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: oktoberfest
+  name: Oktoberfest
+  type: food
+  place: Munich
+  country: Germany
+  continent: europe
+  see:
+  - mid
+  see_note: Note the dates; the City of Munich lists 18 September to 3 October 2027.
+  note: Oktoberfest takes over a fairground in Munich for just over two weeks, and walking in costs nothing. The money goes on litre mugs of beer and, if you want a guaranteed seat, a table booked months ahead with one of the tents.
+  activity: go-to-oktoberfest
+  link:
+    label: City of Munich, Oktoberfest visitor FAQ
+    url: https://www.muenchen.de/en/events/oktoberfest/visitor-service/faq
+    checked: '2026-11-19'
+  month:
+  - 9
+  - 10
+- id: diwali-in-leicester
+  name: Diwali in Leicester
+  type: carnival
+  place: Leicester
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: 'Go between mid-October and Diwali Day: in 2026 the lights were up on Melton Road from October 17 until Diwali Day on Sunday, November 8.'
+  note: Each autumn, Leicester hangs Diwali lights along Melton Road, near the Golden Mile, the shopping street that grew after Ugandan Asian refugees fled Idi Amin, and ends with a Diwali Day the University of Leicester describes as believed to be the biggest outside India. City Mayor Sir Peter Soulsby estimated about 30,000 people came in 2026. After crowd-safety changes, the main stage, food and funfair now sit in a park, with the lights, the Wheel of Light and a rangoli exhibition nearby.
+  activity: see-diwali-in-leicester
+  link:
+    label: Visit Leicester, Diwali in Leicester
+    url: https://visitleicester.info/discover-leicester-and-leicestershire/blog/diwali-in-leicester/
+    checked: '2026-11-28'
+  month:
+  - 10
+  - 11
+- id: day-of-the-dead-in-mexico-city
+  name: Day of the Dead in Mexico City
+  type: carnival
+  place: Mexico City
+  country: Mexico
+  continent: north-america
+  see:
+  - mid
+  see_note: Plan to be in Mexico City for the last week of October and the first days of November.
+  note: Each year at the turn of October and November, Mexican families lay petals, candles and offerings to guide the souls of their dead home, a tradition UNESCO lists as intangible heritage. Mexico City adds a run of street events, from monumental alebrijes on Paseo de la Reforma to a big parade that ends in the Zócalo.
+  activity: see-day-of-the-dead-in-mexico-city
+  link:
+    label: UNESCO, Indigenous festivity dedicated to the dead
+    url: https://ich.unesco.org/en/RL/the-indigenous-festivity-dedicated-to-the-dead-00054
+    checked: '2026-11-19'
+  month:
+  - 10
+  - 11
+- id: lunar-new-year-parades
+  name: Lunar New Year parades
+  type: carnival
+  place: London and San Francisco
+  country: UK and US
+  continent: europe
+  see:
+  - free
+  see_note: 'London: watch Visit London for the 2027 program, which had not been published when we checked; the parade usually sets off near Charing Cross and circles Chinatown.'
+  note: Lunar New Year falls on February 6 in 2027, opening the Year of the Goat, which San Francisco's parade calls the Ram. In London, the London Chinatown Chinese Association fills Trafalgar Square, Chinatown and the West End with lion and dragon dances, and Visit London calls it the biggest celebration outside Asia. San Francisco's parade runs after dark, one of the few illuminated night parades left in North America, its organizers say.
+  activity: see-a-lunar-new-year-parade
+  link:
+    label: Visit London, Chinese Lunar New Year in London
+    url: https://www.visitlondon.com/things-to-do/whats-on/chinese-new-year/about
+    checked: '2026-11-28'
+  month:
+  - 1
+  - 2
+- id: st-patricks-day-parades
+  name: St Patrick's Day parades
+  type: carnival
+  place: Dublin, New York and Chicago
+  country: Ireland and US
+  continent: europe
+  see:
+  - free
+  see_note: 'Pick your city: Dublin''s festival runs March 13 to 17, 2027, with the parade on Wednesday, March 17, and New York''s 266th parade steps off at 11 a.m. the same day.'
+  note: On March 17, Dublin's parade fills the city center; in 2026 it brought more than 3,000 participants, 12 large floats and marching bands from Scotland and the US. New York's parade on Fifth Avenue traces its history to 1762, and Chicago turns a stretch of its river green on the Saturday before. You can watch all three from the street, and Dublin sells grandstand seats for those who would rather sit.
+  activity: see-a-st-patricks-day-parade
+  link:
+    label: St. Patrick's Festival, The parade
+    url: https://stpatricksfestival.ie/event/st-patricks-festival-parade/
+    checked: '2026-11-28'
+  month:
+  - 3
+- id: balloon-fiestas
+  name: Balloon fiestas
+  type: sport
+  place: Bristol and Albuquerque, New Mexico
+  country: UK and US
+  continent: europe
+  see:
+  - free
+  see_note: Book parking or park and ride ahead; Bristol is free to enter but charges for car parks.
+  note: At a balloon fiesta, dozens of hot air balloons inflate on one field and lift off together at dawn, and on some nights they glow in time to music. Bristol's fiesta is free to attend, and Albuquerque's ran for nine days in 2025.
+  activity: see-a-balloon-fiesta
+  link:
+    label: Bristol International Balloon Fiesta, about the fiesta
+    url: https://www.bristolballoonfiesta.co.uk/about-the-fiesta
+    checked: '2026-11-19'
+  month:
+  - 8
+  - 10

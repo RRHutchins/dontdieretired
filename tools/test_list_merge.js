@@ -39,8 +39,15 @@ t('done_on (§6x row 3): kept only on a done item, dropped when removed, newest 
   assert.strictEqual(L.merge(list([neu]), list([old])).items[0].done_on, '');
   assert.strictEqual(L.merge(list([item('a')]), list([old])).items[0].done_on, '2026-12-17');
 });
+t('felt (§6x row 25): only on a done item, only known words, gone when it is not done, newest wins, never shared', () => {
+  const c = L.clean(list([item('a', { status: 'done', felt: 'more' }), item('b', { status: 'want', felt: 'more' }), item('c', { status: 'done', felt: 'x' }), item('d', { status: 'done', felt: 'no', deleted: true })]));
+  assert.deepStrictEqual(c.items.map(i => i.felt), ['more', '', '', '']);
+  const old = item('a', { status: 'done', felt: 'more', updated_at: '2026-12-17T10:00:00.000Z' }), neu = item('a', { status: 'done', felt: 'no', updated_at: '2026-12-18T10:00:00.000Z' });
+  assert.strictEqual(L.merge(list([neu]), list([old])).items[0].felt, 'no');
+  assert.ok(!('felt' in (L.sharedPlan({ cid: 'a', status: 'done', felt: 'no', date: '2026-12-17', plan_made: '2026-12-01' }) || {})));
+});
 t('year (§6x rows 4-5): Build my year answers cleaned, kept, newest wins as a whole, never mixed with items', () => {
-  assert.strictEqual(L.FIELDS, 9, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+  assert.strictEqual(L.FIELDS, 10, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
   assert.strictEqual(L.clean(list([])).year, null, 'a list without answers has year: null');
   assert.strictEqual(L.clean(list([], { year: 'x' })).year, null);
   const y = L.clean(list([], { year: { interests: ['move', 'x y', 'move', 7], country: 'FR', area: '<script>', pace: 'loads', goal: 'skill', start: '2027-01', name: 'Robin',

@@ -797,7 +797,7 @@ def build(make_social=True):
             HUBS[_h["id"]] = _h
     env.globals.update(hubs=HUBS)
     # The order finders are shown in (menus, home, /finders/): the broadest first; hubs not named here follow in file order
-    _f_order = ["marathons", "courses-and-creative-holidays", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles", "tick-off-lists"]
+    _f_order = ["festivals", "great-train-rides", "marathons", "courses-and-creative-holidays", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "natures-spectacles", "tick-off-lists"]
     FINDERS = sorted(HUBS.values(), key=lambda h: (_f_order.index(h["id"]) if h["id"] in _f_order else 99))
     env.globals.update(finders=FINDERS)
     # Gift ideas (RUNBOOK §6v, Robin 19 Nov 2026): content/gifts.yaml. Loaded here so activity pages can link to their gift page;
@@ -1101,6 +1101,41 @@ def build(make_social=True):
         # activity tied to them (the only thing "your area" is used for), by name
         _anames = _pl._areas(ROOT)
         yb_areas = {cc: sorted(({"id": k, "name": _anames.get(k, k)} for k in area_n if _pl._place_country(k) == cc and k in _anames), key=lambda x: x["name"]) for cc in ("GB", "US")}
+        # When it's right (§6x row 23): content/right.yaml checked here; static/right.js reads /planner/right.json
+        _rt = load_yaml(CONTENT / "right.yaml"); _cby = {c["id"]: c for c in chs}
+        assert all(str(s["checked"]) and s["url"].startswith("https://") for s in (_rt["showers"]["source"], _rt["tide_source"])), "right.yaml: sources need url and checked"
+        for _r in _rt["activities"]:
+            assert _r["id"] in _cby, f"right.yaml: no activity {_r['id']}"
+            assert _r["kind"] in ("stars", "meteors", "fullmoon", "lowtide", "day", "dusk", "dawn") and _r.get("wait") and _r.get("tip"), f"right.yaml {_r['id']}: kind, wait and tip"
+            assert set(_r.get("need") or {}) <= {"clear", "dry", "calm", "breeze"} and all(1 <= m <= 12 for m in _r.get("months") or []), f"right.yaml {_r['id']}: need or months"
+            assert _cby[_r["id"]]["effort"] != "demanding", f"right.yaml {_r['id']}: nothing demanding here (a wrong call could hurt someone)"
+            assert _r["kind"] != "lowtide" or (_r.get("tide_note") and _cby[_r["id"]].get("safety")), f"right.yaml {_r['id']}: a shore activity needs its tide_note and safety line"
+            _r.update(title=_cby[_r["id"]]["title"], category=_cby[_r["id"]]["category"], safety=_cby[_r["id"]].get("safety") or "")
+        for _s in _rt["showers"]["list"]: assert re.fullmatch(r"20\d\d-\d\d-\d\d", _s["night"]), "right.yaml: shower night"
+        if max(_s["night"] for _s in _rt["showers"]["list"]) < (dt.date.today() + dt.timedelta(days=60)).isoformat(): print("LIST WARNING: right.yaml needs next year's meteor shower peaks (IMO calendar)")
+        (DIST / "planner" / "right.json").write_text(json.dumps(_rt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        urls.append(out("/when-its-right/", "right.html", rt=_rt))
+        # The long view (§6x row 24): content/paths.yaml, every step an activity already on the site
+        PATHS = load_yaml(CONTENT / "paths.yaml")["paths"]
+        for _p in PATHS:
+            assert re.fullmatch(r"[a-z0-9-]+", _p["id"]) and _p["goal"] in _cby and _p.get("title") and _p.get("blurb"), f"paths.yaml: {_p.get('id')}"
+            assert all(s["act"] in _cby and s.get("why") and 0 < s["before"] <= _p["lead"] for s in _p["steps"]), f"paths.yaml {_p['id']}: a step names no activity, has no why, or comes before the plan begins"
+            assert len({s["act"] for s in _p["steps"]} | {_p["goal"]}) == len(_p["steps"]) + 1, f"paths.yaml {_p['id']}: a step twice"
+            _p["days"] = [str(d) for d in _p.get("days") or []]; _p["steps"].sort(key=lambda s: -s["before"])
+            _ids = [_p["goal"]] + [s["act"] for s in _p["steps"]]
+            _p["data"] = {k: _p.get(k) for k in ("goal", "lead", "days", "months")} | {"steps": [{k: s[k] for k in ("act", "before")} for s in _p["steps"]]}
+            _p["seasons"] = {i: _pby[i]["when"] for i in _ids if _pby[i]["when"]}
+            _p["goal_act"] = _cby[_p["goal"]]
+            for s in _p["steps"]: s["a"] = _cby[s["act"]]
+            if _p["days"] and max(_p["days"]) < _today: print(f"LIST WARNING: paths.yaml {_p['id']}: every day has gone by")
+        for _p in PATHS:
+            for s in _p["steps"]: s["a"].setdefault("paths_in", []).append({"id": _p["id"], "title": _p["title"]})
+            _p["goal_act"]["path_to"] = {"id": _p["id"], "title": _p["title"]}
+        for _r in _rt["activities"]: _cby[_r["id"]]["right"] = _r["wait"]
+        env.filters["lower_first"] = lambda t: t[:1].lower() + t[1:]
+        urls.append(out("/long-view/", "paths.html", paths=PATHS, path_items=[{"@type": "ListItem", "position": i + 1, "url": f"{cfg['site']['url']}/long-view/{q['id']}/", "name": q["title"]} for i, q in enumerate(PATHS)]))
+        for _i, _p in enumerate(PATHS):
+            urls.append(out(f"/long-view/{_p['id']}/", "path.html", p=_p, L=LBL, others=[PATHS[(_i + k) % len(PATHS)] for k in range(1, 5)]))
         out("/my-year/", "my-year.html", yb_areas=yb_areas, yw=_pdata["year"])   # My year (RUNBOOK §6s): not in the sitemap until the planner launches (day 14)
         # the Planner Plus sales, gift and terms pages (RUNBOOK §6t day 19): noindex and out of the sitemap until launch (plus.paywall)
         for _pu, _pt in (("/planner-plus/", "plus.html"), ("/planner-plus/gift/", "plus-gift.html"), ("/planner-plus/terms/", "plus-terms.html")):

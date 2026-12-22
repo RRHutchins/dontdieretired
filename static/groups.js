@@ -57,6 +57,7 @@
   Object.assign(ERR, {
     plan: 'That plan cannot be shared (it needs a day or month, made in My year).', shared: 'Someone in the group has shared that activity already: say you are in on theirs.',
     gone: 'That plan is no longer shared. The list has been brought up to date.',
+    text: 'Write something first (up to 800 characters).', message: 'That message is no longer there.',
     'full plans': 'The group has as many shared plans as it can hold (30). Stop sharing one first.', 'full ticks': 'That plan cannot take any more ticks.',
   });
   const errText = r => ERR[r.d && r.d.error] || (r.status === 404 ? 'That group is no longer there.' : 'Something went wrong. Please try again.');
@@ -100,6 +101,7 @@
     });
     sec.append(ul);
     sec.append(plansBox(g));
+    sec.append(talkBox(g));
     if (g.owner) sec.append(inviteBox(g));
     sec.append(changeBox(g));
     return sec;
@@ -210,6 +212,7 @@
     if (!r || r.status !== 200 || !S) { const b = wrap.querySelector('[data-gp-body]'); if (b) b.textContent = 'The shared plans could not load just now. Check your connection and try again.'; return; }
     plansBy[g.id] = r.d;
     drawPlans(g, wrap, focus);
+    if (talks[g.id]) drawTalk(g);   // names of the plans messages are about
   }
 
   function drawPlans(g, wrap, focus) {
@@ -351,6 +354,124 @@
     if (acts.childNodes.length) li.append(acts);
     return li;
   }
+
+  /* ---------- rows 13-14: messages ----------
+     Newest at the bottom, like any messaging app. New ones are added underneath as they arrive (asked for every 30 seconds
+     while this page is in view), so nothing already on the page moves. Text is always textContent; only links to this site
+     are made into links. Report, hide and delete sit behind "More" on each message. */
+  const talks = {};   // group id → { msgs, more, blocked, open }
+  const clock = s => { const d = new Date(s * 1000), t = d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); return d.toDateString() === new Date().toDateString() ? t : d.toLocaleDateString([], { day: 'numeric', month: 'short' }) + ', ' + t; };
+  const planName = (g, pid) => { const p = pid && plansBy[g.id] && plansBy[g.id].plans.find(x => x.pid === pid), a = p && byId[p.plan.cid]; return a ? a.title : ''; };
+  function rich(text) {   // links to our own pages only; everything else stays as typed
+    const out = document.createDocumentFragment(), re = /https:\/\/(?:www\.)?dontdieretired\.com(\/[A-Za-z0-9\/_#=-]*)?(?![A-Za-z0-9.@:])/g;
+    let i = 0, m;
+    while ((m = re.exec(text))) { out.append(text.slice(i, m.index), el('a', { href: m[1] || '/', text: m[0] })); i = m.index + m[0].length; }
+    out.append(text.slice(i)); return out;
+  }
+  function talkBox(g) {
+    const wrap = el('div', { class: 'grp-talk', 'data-gt': g.id }), hid = 'grp-t-' + g.id, id = 'grp-say-' + g.id;
+    wrap.append(el('h4', { class: 'h5', id: hid, tabindex: '-1', text: 'Messages' + (g.fresh ? ' (' + g.fresh + ' new)' : '') }));
+    wrap.append(el('p', { class: 'meta', 'data-gt-body': '', text: 'Loading the messages…' }));
+    wrap.append(el('ol', { class: 'grp-msgs', 'aria-labelledby': hid, tabindex: '0', hidden: '' }));
+    const f = el('form', { class: 'grp-form', novalidate: '', hidden: '' });
+    const ta = el('textarea', { id, class: 'grp-in', rows: '2', maxlength: '800' });
+    const about = el('select', { class: 'grp-in', id: id + '-p' });
+    f.append(el('label', { for: id, text: 'Write to the group' }), ta, el('div', { class: 'grp-about' }, el('label', { for: id + '-p', text: 'About' }), about), el('p', {}, el('button', { type: 'submit', class: 'btn', text: 'Send' })));
+    f.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      if (!ta.value.trim()) { say(ERR.text); ta.focus(); return; }
+      const b = f.querySelector('button'); b.disabled = true;
+      const r = await safe('/group/say', { group: g.id, text: ta.value, plan: about.value });
+      b.disabled = false;
+      if (r.status === 200) { ta.value = ''; await moreTalk(g); toEnd(g); say('Sent.'); ta.focus(); } else say(planErr(r));
+    });
+    wrap.append(f);
+    const rules = el('details', { class: 'grp-rules' });
+    rules.append(el('summary', { text: 'Being kind, and who can see this' }), el('p', { text: 'Only the people in this group can see its messages, and we do not read them unless someone reports one. Write as you would to someone’s face. Never send passwords, bank details or card numbers, and be wary of anyone who asks for money. Under “More” on a message you can delete it if it is yours, stop seeing messages from someone, or report it to us. We keep the newest 500 messages. If you leave, yours are deleted.' }));
+    wrap.append(rules);
+    startTalk(g);
+    return wrap;
+  }
+  const tbox = g => $(`[data-gt="${g.id}"]`);
+  const toEnd = g => { const o = tbox(g) && tbox(g).querySelector('.grp-msgs'); if (o) o.scrollTop = o.scrollHeight; };
+  async function ask(g, o) { let r; try { r = await call('/group/talk', Object.assign({ group: g.id }, o)); } catch (e) { r = null; } return r && r.status === 200 ? r.d : null; }
+  async function startTalk(g) {
+    const [d] = await Promise.all([ask(g, {}), data().catch(() => null)]), w = tbox(g); if (!w) return;
+    if (!d) { w.querySelector('[data-gt-body]').textContent = 'The messages could not load just now. Check your connection and reload the page.'; return; }
+    talks[g.id] = { msgs: d.messages, more: d.more, blocked: d.blocked, open: d.open };
+    drawTalk(g); toEnd(g);
+  }
+  function abouts(g) {   // "About": the group, or one of its shared plans; what is chosen stays chosen
+    const w = tbox(g), sel = w && w.querySelector('.grp-about select'); if (!sel) return;
+    const v = sel.value; sel.textContent = ''; sel.append(el('option', { value: '', text: 'Anything' }));
+    ((plansBy[g.id] || {}).plans || []).forEach(p => { if (byId[p.plan.cid]) sel.append(el('option', { value: p.pid, text: byId[p.plan.cid].title })); });
+    sel.value = v; if (sel.selectedIndex < 0) sel.value = '';
+    w.querySelector('.grp-about').hidden = sel.options.length < 2;
+  }
+  function drawTalk(g) {
+    const w = tbox(g), t = talks[g.id]; if (!w || !t) return;
+    const o = w.querySelector('.grp-msgs'), b = w.querySelector('[data-gt-body]');
+    o.textContent = '';
+    if (t.more) {
+      const old = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Earlier messages' });
+      old.addEventListener('click', async () => { const d = await ask(g, { before: t.msgs[0].n }); if (!d) return; const h = o.scrollHeight; t.msgs = d.messages.concat(t.msgs); t.more = d.more; drawTalk(g); o.scrollTop = o.scrollHeight - h; o.focus({ preventScroll: true }); });
+      o.append(el('li', { class: 'grp-older' }, old));
+    }
+    t.msgs.forEach(m => o.append(msgItem(g, m)));
+    o.hidden = !t.msgs.length; b.hidden = !!t.msgs.length; b.textContent = 'No messages yet. Say hello, or ask who is free.';
+    w.querySelector('form').hidden = !t.open; abouts(g);
+    const old = w.querySelector('.grp-hid'); if (old) old.remove();
+    if (t.blocked.length) {
+      const p = el('p', { class: 'meta grp-hid', text: 'You are not shown messages from: ' });
+      t.blocked.forEach(mid => { const who = g.members.find(m => m.mid === mid); if (!who) return;
+        const x = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: who.name + ': show again' }); x.addEventListener('click', () => block(g, mid, who.name, false)); p.append(x, ' '); });
+      w.querySelector('.grp-rules').before(p);
+    }
+  }
+  function msgItem(g, m) {
+    const li = el('li', { class: 'grp-msg' + (m.you ? ' is-you' : ''), 'data-m': m.id }), about = planName(g, m.plan);
+    li.append(el('p', { class: 'grp-msg-h' }, el('strong', { text: m.you ? 'You' : m.by }), el('time', { datetime: new Date(m.at * 1000).toISOString(), text: ' ' + clock(m.at) })));
+    if (about) li.append(el('p', { class: 'grp-msg-about', text: 'About ' + about }));
+    const p = el('p', { class: 'grp-msg-t' }); p.append(rich(m.text)); li.append(p);
+    const d = el('details', { class: 'grp-msg-more' }), s = el('summary', { text: 'More' }); s.append(el('span', { class: 'sr-only', text: ' for the message from ' + (m.you ? 'you' : m.by) + ', ' + clock(m.at) })); d.append(s);
+    const add = (t, fn) => { const b = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: t }); b.addEventListener('click', fn); d.append(b, ' '); };
+    if (m.can_delete) add('Delete', async () => { if (!window.confirm('Delete this message for everyone in the group?')) return; const r = await safe('/group/unsay', { group: g.id, id: m.id }); if (r.status === 200) { drop(g, [m.id]); say('Deleted.'); } else say(planErr(r)); });
+    if (!m.you) {
+      add('Report', async () => { if (!window.confirm('Report this message to Don’t Die Retired? We will be sent what it says. ' + m.by + ' is not told.')) return; const r = await safe('/group/report', { group: g.id, id: m.id, reason: 'other' }); say(r.status === 200 ? 'Reported. Thank you: we will look at it.' : planErr(r)); });
+      add('Stop seeing messages from ' + m.by, () => block(g, m.member, m.by, true));
+    }
+    li.append(d); return li;
+  }
+  function drop(g, ids) { const t = talks[g.id]; t.msgs = t.msgs.filter(m => !ids.includes(m.id)); drawTalk(g); const o = tbox(g).querySelector('.grp-msgs'); if (!o.hidden) o.focus({ preventScroll: true }); }
+  async function block(g, mid, name, on) {
+    if (on && !window.confirm('Stop seeing messages from ' + name + ' in this group? They are not told, and you can undo it here.')) return;
+    const r = await safe('/group/block', { group: g.id, member: mid, on });
+    if (r.status === 200) { say(on ? 'You will not see messages from ' + name + '.' : 'You will see messages from ' + name + ' again.'); await startTalk(g); } else say(planErr(r));
+  }
+  let asking = false;
+  async function moreTalk(g) {
+    const t = talks[g.id]; if (!t) return;
+    const last = t.msgs.length ? t.msgs[t.msgs.length - 1].n : 0, d = await ask(g, last ? { after: last, from: t.msgs[0].n } : {});
+    if (!d) return;
+    const here = new Set(t.msgs.map(m => m.id)), fresh = d.messages.filter(m => !here.has(m.id));
+    const gone = d.ids ? t.msgs.filter(m => !d.ids.includes(m.id)).map(m => m.id) : [];
+    t.open = d.open; if (!last) t.more = d.more;
+    const w = tbox(g), o = w && w.querySelector('.grp-msgs'); if (!w) return;
+    if (!gone.length && !fresh.length) return;
+    const atEnd = o.scrollHeight - o.scrollTop - o.clientHeight < 60, was = t.msgs.length;
+    t.msgs = t.msgs.filter(m => !gone.includes(m.id)).concat(fresh);
+    if (gone.length || !was) { const y = o.scrollTop; drawTalk(g); o.scrollTop = y; } else fresh.forEach(m => o.append(msgItem(g, m)));   // added underneath: nothing moves
+    if (atEnd) toEnd(g);
+    const others = fresh.filter(m => !m.you); if (others.length) say(others.length === 1 ? 'New message from ' + others[0].by + '.' : others.length + ' new messages.');
+    if (last && d.more) await moreTalk(g);
+  }
+  async function pollTalk() {
+    if (asking || document.visibilityState !== 'visible' || !state || $('[data-grp-in]').hidden) return;
+    asking = true; try { for (const g of state.groups) await moreTalk(g); } finally { asking = false; }
+  }
+  setInterval(pollTalk, 30000);
+  document.addEventListener('visibilitychange', pollTalk);
+
   const planErr = r => (r.d && r.d.error === 'not open' ? 'Plan together is being tried out and this group cannot be changed just now.'
     : r.d && r.d.error === 'owner' ? 'Only the person who shared it, or who started the group, can do that.' : errText(r));
   async function safe(path, body) {

@@ -30,6 +30,11 @@ export const MAX_OWN = 5;              // groups one account can start
 export const MAX_IN = 20;              // groups one account can be in
 export const INVITE_DAYS = 14;
 export const MAX_PLANS = 30;          // shared plans in one group
+export const MAX_TALK = 500;          // messages kept in one group: the oldest go first
+export const TEXT_MAX = 800;          // characters in one message (fits the 4 KB request limit whatever the script)
+export const REPORT_DAYS = 90;
+const TALK_PAGE = 50, LIMIT_SAY_HOUR = 60, LIMIT_TALK_HOUR = 900, LIMIT_REPORT_HOUR = 10;
+const REASONS = ['unkind', 'unwanted', 'scam', 'other'];
 const NAME_MAX = 60, DISPLAY_MAX = 40;
 const LIMIT_PLAN_HOUR = 300;           // shares, "I'm in" and ticks per account per hour
 const LIMIT_READ_HOUR = 600;           // looks at a group's shared plans per account per hour (review)
@@ -50,6 +55,14 @@ export function cleanName(v, max) {
   return s && [...s].length <= max ? s : null;
 }
 
+// a message: plain text, line breaks kept (at most two together), no control or direction characters
+export function cleanText(v) {
+  if (typeof v !== 'string') return null;
+  const s = v.replace(/\r\n?|\u2028|\u2029/g, '\n').replace(/[^\P{C}\n\u200d]|(?<!\p{Extended_Pictographic}\ufe0f?|\p{Emoji_Modifier})\u200d/gu, ' ')
+    .replace(/[^\S\n]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  return s && [...s].length <= TEXT_MAX ? s : null;
+}
+
 // May this account start groups? The trial or live gate, then Planner Plus.
 export function gateOpen(env, email) { return env.GROUPS_LIVE === '1' || tryList(env).includes(String(email || '').toLowerCase()); }
 async function mayStart(env, s) { return gateOpen(env, s.email) && (await Feed.feedOk(env, s.id)); }
@@ -57,8 +70,16 @@ async function mayStart(env, s) { return gateOpen(env, s.email) && (await Feed.f
 // /auth/me → groups: { open: may start one now, trial: the gate is open for this address, n: groups this account is in }
 export async function state(env, s) {
   const n = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM group_members WHERE user_id = ?`).bind(s.id).first()).n;
-  const trial = gateOpen(env, s.email);
-  return { open: trial && (await Feed.feedOk(env, s.id)), trial, n };
+  const trial = gateOpen(env, s.email), fresh = n ? await unread(env, s) : 0;
+  return { open: trial && (await Feed.feedOk(env, s.id)), trial, n, ...(fresh ? { fresh } : {}) };
+}
+
+// messages this account has not been shown yet, in one group or all of them (not its own, nor anyone's it has blocked)
+async function unread(env, s, gid) {
+  const r = await env.DB.prepare(`SELECT COUNT(*) AS n FROM group_messages g JOIN group_members m ON m.group_id = g.group_id
+      WHERE m.user_id = ?1 AND (?2 = '' OR m.group_id = ?2) AND g.n > m.seen AND g.mid <> m.mid
+        AND NOT EXISTS (SELECT 1 FROM group_blocks b WHERE b.mid = m.mid AND b.blocked = g.mid)`).bind(s.id, gid || '').first();
+  return r ? r.n : 0;
 }
 
 // the caller's membership of a group, or null
@@ -75,6 +96,7 @@ async function mine(env, s, h) {
   for (const g of gs) {
     const ms = (await env.DB.prepare(`SELECT mid, name, owner, joined FROM group_members WHERE group_id = ? ORDER BY owner DESC, joined, mid`).bind(g.id).all()).results || [];
     const row = { id: g.id, name: g.name, owner: !!g.owner, me: g.mid, members: ms.map(m => ({ mid: m.mid, name: m.name, owner: !!m.owner, you: m.mid === g.mid })) };
+    row.fresh = await unread(env, s, g.id);
     if (g.owner) {
       const inv = await env.DB.prepare(`SELECT COUNT(*) AS n, MIN(expires) AS first FROM group_invites WHERE group_id = ? AND expires > ?`).bind(g.id, now()).first();
       row.invites = inv.n; row.invites_until = inv.n ? inv.first : null;
@@ -237,7 +259,10 @@ async function edit(env, s, route, body, h) {
 // statements that delete the groups `sel` picks, with their members and invitations (members and invitations first)
 function dropGroups(env, sel, args) {
   const plans = `SELECT pid FROM group_plans WHERE group_id IN (${sel})`;
+  const mids = `SELECT mid FROM group_members WHERE group_id IN (${sel})`;
   return [
+    env.DB.prepare(`DELETE FROM group_blocks WHERE mid IN (${mids})`).bind(...args),
+    env.DB.prepare(`DELETE FROM group_messages WHERE group_id IN (${sel})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plan_ticks WHERE pid IN (${plans})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plan_in WHERE pid IN (${plans})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plans WHERE group_id IN (${sel})`).bind(...args),
@@ -260,6 +285,11 @@ export function forget(env, userId) {
 function membersGone(env, sel, args) {
   const plans = `SELECT pid FROM group_plans WHERE mid IN (${sel})`;
   return [
+    // messages go with their writer; messages others wrote about their plans stay, as messages to the group
+    env.DB.prepare(`DELETE FROM group_blocks WHERE mid IN (${sel})`).bind(...args),
+    env.DB.prepare(`DELETE FROM group_blocks WHERE blocked IN (${sel})`).bind(...args),
+    env.DB.prepare(`DELETE FROM group_messages WHERE mid IN (${sel})`).bind(...args),
+    env.DB.prepare(`UPDATE group_messages SET pid = '' WHERE pid IN (${plans})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plan_ticks WHERE pid IN (${plans})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plan_in WHERE pid IN (${plans})`).bind(...args),
     env.DB.prepare(`DELETE FROM group_plans WHERE mid IN (${sel})`).bind(...args),
@@ -280,6 +310,11 @@ export async function tidy(env) {
     env.DB.prepare(`DELETE FROM group_plan_in WHERE pid NOT IN (SELECT pid FROM group_plans) OR mid NOT IN (SELECT mid FROM group_members)`),
     env.DB.prepare(`DELETE FROM group_plan_ticks WHERE pid NOT IN (SELECT pid FROM group_plans)`),
     env.DB.prepare(`UPDATE group_plan_ticks SET mid = '' WHERE mid <> '' AND mid NOT IN (SELECT mid FROM group_members)`),
+    // rows 13-14: messages and blocks of a membership that is gone; reports past their day
+    env.DB.prepare(`DELETE FROM group_messages WHERE mid NOT IN (SELECT mid FROM group_members)`),
+    env.DB.prepare(`DELETE FROM group_blocks WHERE mid NOT IN (SELECT mid FROM group_members) OR blocked NOT IN (SELECT mid FROM group_members)`),
+    env.DB.prepare(`UPDATE group_messages SET pid = '' WHERE pid <> '' AND pid NOT IN (SELECT pid FROM group_plans)`),
+    env.DB.prepare(`DELETE FROM group_reports WHERE at < ?`).bind(now() - REPORT_DAYS * 86400),
   ]);
 }
 
@@ -379,6 +414,7 @@ async function unshare(env, s, body, h) {
   await env.DB.batch([
     env.DB.prepare(`DELETE FROM group_plan_ticks WHERE pid = ?`).bind(pid),
     env.DB.prepare(`DELETE FROM group_plan_in WHERE pid = ?`).bind(pid),
+    env.DB.prepare(`UPDATE group_messages SET pid = '' WHERE pid = ? AND group_id = ?`).bind(pid, gid),
     env.DB.prepare(`DELETE FROM group_plans WHERE pid = ? AND group_id = ?`).bind(pid, gid),
   ]);
   return h.json(env, { ok: true });
@@ -421,8 +457,102 @@ async function tick(env, s, body, h) {
   return h.json(env, { ok: true, done: body.done });
 }
 
+/* ---------- rows 13-14: messages ---------- */
+// POST /group/talk {group, after, before}: the newest messages, or those after / before one (by n). Marks them as seen.
+async function talk(env, s, body, h) {
+  const gid = String(body.group || '');
+  if (!ID.test(gid)) return h.json(env, { error: 'group' }, 400);
+  const me = await myRow(env, s, gid);
+  if (!me) return h.json(env, { error: 'group' }, 404);
+  if (await h.over(env, 'gtalk', s.id, LIMIT_TALK_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+  const num = v => (Number.isSafeInteger(v) && v > 0 ? v : 0), after = num(body.after), before = num(body.before);
+  const cols = `g.n, g.id, g.mid, g.pid, g.text, g.at, m.name FROM group_messages g JOIN group_members m ON m.mid = g.mid
+      WHERE g.group_id = ?1 AND NOT EXISTS (SELECT 1 FROM group_blocks b WHERE b.mid = ?2 AND b.blocked = g.mid)`;
+  // after: oldest first, so nothing between two looks can be skipped; otherwise the newest page
+  const q = after ? env.DB.prepare(`SELECT ${cols} AND g.n > ?3 ORDER BY g.n LIMIT ?4`).bind(gid, me.mid, after, TALK_PAGE + 1)
+    : env.DB.prepare(`SELECT ${cols} AND (?3 = 0 OR g.n < ?3) ORDER BY g.n DESC LIMIT ?4`).bind(gid, me.mid, before, TALK_PAGE + 1);
+  const rows = (await q.all()).results || [], more = rows.length > TALK_PAGE;
+  const page = rows.slice(0, TALK_PAGE); if (!after) page.reverse();
+  const top = page.length && !before ? page[page.length - 1].n : 0;
+  if (top) await env.DB.prepare(`UPDATE group_members SET seen = ? WHERE mid = ? AND seen < ?`).bind(top, me.mid, top).run();
+  const blocked = ((await env.DB.prepare(`SELECT blocked FROM group_blocks WHERE mid = ?`).bind(me.mid).all()).results || []).map(b => b.blocked);
+  // ids still there from the oldest one the page holds, so a message deleted on another phone disappears here too
+  const from = num(body.from);
+  const ids = from ? ((await env.DB.prepare(`SELECT id FROM group_messages WHERE group_id = ? AND n >= ? ORDER BY n`).bind(gid, from).all()).results || []).map(x => x.id) : null;
+  return h.json(env, { ok: true, open: await groupOpen(env, gid), more, blocked, ...(ids ? { ids } : {}),
+    messages: page.map(m => ({ n: m.n, id: m.id, by: m.name, member: m.mid, you: m.mid === me.mid, plan: m.pid, text: m.text, at: m.at, can_delete: m.mid === me.mid || !!me.owner })) });
+}
+
+// POST /group/say {group, text, plan}: write to the group, or about one of its shared plans
+async function sayIt(env, s, body, h) {
+  const gid = String(body.group || ''), pid = String(body.plan || ''), text = cleanText(body.text);
+  if (!text) return h.json(env, { error: 'text' }, 400);
+  if (!ID.test(gid)) return h.json(env, { error: 'group' }, 400);
+  const me = await myRow(env, s, gid);
+  if (!me) return h.json(env, { error: 'group' }, 404);
+  if (!(await groupOpen(env, gid))) return h.json(env, { error: 'not open' }, 403);
+  if (await h.over(env, 'gsay', s.id, LIMIT_SAY_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+  if (pid && !(await planRow(env, gid, pid))) return h.json(env, { error: 'gone' }, 404);
+  const id = crypto.randomUUID();
+  // written only while the writer is still in the group (they may have been removed a moment ago)
+  const r = await env.DB.prepare(`INSERT INTO group_messages (id, group_id, mid, pid, text, at) SELECT ?1, ?2, ?3, ?4, ?5, ?6
+      WHERE EXISTS (SELECT 1 FROM group_members WHERE mid = ?3 AND group_id = ?2) RETURNING n`).bind(id, gid, me.mid, pid, text, now()).first();
+  if (!r) return h.json(env, { error: 'group' }, 404);
+  await env.DB.prepare(`DELETE FROM group_messages WHERE group_id = ?1 AND n <= COALESCE((SELECT n FROM group_messages WHERE group_id = ?1 ORDER BY n DESC LIMIT 1 OFFSET ?2), 0)`).bind(gid, MAX_TALK).run();
+  return h.json(env, { ok: true, id, n: r.n });
+}
+
+const MSG = (env, gid, id) => (ID.test(id) ? env.DB.prepare(`SELECT g.n, g.mid, g.text, m.user_id FROM group_messages g JOIN group_members m ON m.mid = g.mid WHERE g.id = ? AND g.group_id = ?`).bind(id, gid).first() : null);
+
+// unsay (my own, or any as the owner), report, block: always allowed, even while the group cannot otherwise be changed
+async function talkEdit(env, s, route, body, h) {
+  const gid = String(body.group || '');
+  if (!ID.test(gid)) return h.json(env, { error: 'group' }, 400);
+  const me = await myRow(env, s, gid);
+  if (!me) return h.json(env, { error: 'group' }, 404);
+  if (route === '/group/block') {
+    const mid = String(body.member || '');
+    if (typeof body.on !== 'boolean') return h.json(env, { error: 'on' }, 400);
+    if (await h.over(env, 'gedit', s.id, LIMIT_EDIT_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+    if (!ID.test(mid) || mid === me.mid || !(await env.DB.prepare(`SELECT 1 AS x FROM group_members WHERE mid = ? AND group_id = ?`).bind(mid, gid).first())) return h.json(env, { error: 'member' }, 404);
+    if (body.on) await env.DB.prepare(`INSERT INTO group_blocks (mid, blocked) VALUES (?, ?) ON CONFLICT DO NOTHING`).bind(me.mid, mid).run();
+    else await env.DB.prepare(`DELETE FROM group_blocks WHERE mid = ? AND blocked = ?`).bind(me.mid, mid).run();
+    return h.json(env, { ok: true, on: body.on });
+  }
+  const id = String(body.id || '');
+  if (route === '/group/unsay') {
+    if (await h.over(env, 'gplan', s.id, LIMIT_PLAN_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+    const m = await MSG(env, gid, id);
+    if (!m) return h.json(env, { ok: true, gone: true });
+    if (m.mid !== me.mid && !me.owner) return h.json(env, { error: 'owner' }, 403);
+    await env.DB.prepare(`DELETE FROM group_messages WHERE id = ? AND group_id = ?`).bind(id, gid).run();
+    return h.json(env, { ok: true });
+  }
+  // report: a copy is kept and hello@ is told. The writer is not told.
+  const reason = REASONS.includes(body.reason) ? body.reason : 'other';
+  if (await h.over(env, 'greport', s.id, LIMIT_REPORT_HOUR)) return h.json(env, { error: 'slow down' }, 429);
+  const m = await MSG(env, gid, id);
+  if (!m) return h.json(env, { error: 'message' }, 404);
+  if (m.mid === me.mid) return h.json(env, { error: 'own' }, 400);
+  const rid = crypto.randomUUID();
+  const r = await env.DB.prepare(`INSERT INTO group_reports (id, message_id, group_id, text, writer_id, reporter_id, reason, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING RETURNING id`)
+    .bind(rid, id, gid, m.text, m.user_id, s.id, reason, now()).first();
+  if (r) await tellUs(env, `Report ${rid}\nReason: ${reason}\nGroup: ${gid}\nMessage: ${id}\n\nWhat was written:\n${m.text}\n\nThe accounts are in the group_reports table (D1, ddr-accounts). Reports are deleted after ${REPORT_DAYS} days.`);
+  return h.json(env, { ok: true, already: !r });
+}
+// best effort: the report is already kept, so a failed email loses nothing. Plain text only; no names or addresses.
+async function tellUs(env, text) {
+  if (!env.RESEND_API_KEY || !env.REMIND_FROM || !env.REMIND_REPLY) return;
+  try {
+    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ from: env.REMIND_FROM, to: [env.REMIND_REPLY], subject: 'Plan together: a message was reported', text }) });
+    if (!r.ok) console.error('report email not sent', r.status);
+  } catch (e) { console.error('report email not sent'); }
+}
+
 export const ROUTES = ['/group/mine', '/group/make', '/group/invite', '/group/peek', '/group/join', '/group/display', '/group/leave', '/group/rename', '/group/remove', '/group/uninvite', '/group/delete',
-  '/group/plans', '/group/share', '/group/unshare', '/group/in', '/group/tick'];
+  '/group/plans', '/group/share', '/group/unshare', '/group/in', '/group/tick',
+  '/group/talk', '/group/say', '/group/unsay', '/group/report', '/group/block'];
 export function route(env, req, s, route, body, h) {
   if (route === '/group/mine') return mine(env, s, h);
   if (route === '/group/make') return make(env, s, body, h);
@@ -434,5 +564,8 @@ export function route(env, req, s, route, body, h) {
   if (route === '/group/unshare') return unshare(env, s, body, h);
   if (route === '/group/in') return imIn(env, s, body, h);
   if (route === '/group/tick') return tick(env, s, body, h);
+  if (route === '/group/talk') return talk(env, s, body, h);
+  if (route === '/group/say') return sayIt(env, s, body, h);
+  if (route === '/group/unsay' || route === '/group/report' || route === '/group/block') return talkEdit(env, s, route, body, h);
   return edit(env, s, route, body, h);
 }

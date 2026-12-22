@@ -1,0 +1,413 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: more hubs that feed the planner). Every entry is made from an activity already on the
+# site (its own sourced `why`, first step, months, link and checked date), so nothing here is a new claim. `see` is the rough cost.
+# Runs may deepen it: new entries follow the same rules as the other phenomenon hubs, and give `activity` where we have a page.
+id: great-train-rides
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: great-train-rides
+category: travel
+label: Great train rides
+h1: 'Great train rides: scenic, steam and coast to coast'
+seo_title: 'Great train rides of the world: scenic railways, steam trains and sleepers'
+description: 'Scenic railways, steam trains and long-distance journeys to plan: the West Highland Line, the Canadian, the Ghan, the Glacier Express and more, by rough cost.'
+lead: 'From a morning behind a steam engine to four nights across a continent: where each ride goes, roughly what it costs and what to do first.'
+intro:
+- The trip is the point here. Some of these take an hour or two and cost less than lunch; others are several days with a bed and a dining car. Filter by kind of ride, region, month or rough cost.
+- Every entry comes from our own page about that ride, written from the railway's or tourist board's page on the date shown. Timetables and seasons change, so check with the operator before you book.
+activities:
+- ride-a-heritage-railway
+- sleeper-train-journey
+- interrail-pass-trip
+- drive-a-steam-locomotive
+- volunteer-on-a-heritage-railway
+- build-a-model-railway
+- join-a-model-railway-club
+tags:
+- train
+- trains
+- railway
+- railroad
+- steam train
+- scenic railway
+- sleeper train
+- rail journey
+finder_title: Train ride finder
+search_hint: Name, place or country
+noun_one: a train ride
+noun_many: train rides
+none_text: Nothing matches those choices yet. Try any month or any kind.
+button_text: Open the train ride finder
+chip_text: finder
+back_text: Find another in the train ride finder
+review_text: not run by, or checked with, the railways themselves.
+kit_text: Kit to compare before you buy
+about: We list a ride only when we have a full page about it, written from the railway's, operator's or tourist board's own page. Timetables, seasons and fares change, so the operator's page is the one to trust. Being listed does not mean any railway endorses this site.
+facets:
+  continent:
+    europe: Europe
+    north-america: North America
+    asia: Asia
+    africa: Africa
+    oceania: Oceania
+    south-america: South America
+  type:
+    scenic: Scenic lines
+    long: Long-distance journeys
+    steam: Steam railways
+    mountain: Mountain railways
+    luxury: Luxury trains
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: california-zephyr
+  name: California Zephyr
+  type: long
+  place: Chicago to Emeryville, near San Francisco
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Read Amtrak's California Zephyr page and decide whether to ride the whole route or break the journey at a stop such as Denver.
+  note: Amtrak's California Zephyr runs daily between Chicago and Emeryville, near San Francisco, crossing the Rockies and the Sierra Nevada on the way. The journey takes more than two days, with a Sightseer Lounge for the views and a choice of coach seats or private sleeping rooms.
+  activity: cross-america-by-train
+  link:
+    label: Amtrak California Zephyr route page (official operator)
+    url: https://www.amtrak.com/california-zephyr-train
+    checked: '2026-10-07'
+- id: empire-builder
+  name: Empire Builder
+  type: long
+  place: Chicago to Seattle or Portland
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Decide whether to ride straight through or break the trip at Glacier, getting off at West Glacier, Essex or, in season, East Glacier Park.
+  note: Amtrak's Empire Builder leaves Chicago every day and takes about 46 hours to reach the Pacific Northwest; from Spokane you go on either to Seattle or down the Columbia River Gorge to Portland. On the way it crosses the North Dakota plains and the Gassman Coulee Trestle and passes Glacier National Park, where it stops at West Glacier and Essex all year and at East Glacier Park in season.
+  activity: ride-the-empire-builder
+  link:
+    label: Amtrak, Empire Builder route page
+    url: https://www.amtrak.com/empire-builder-train
+    checked: '2026-11-28'
+- id: the-canadian
+  name: The Canadian
+  type: long
+  place: Toronto to Vancouver
+  country: Canada
+  continent: north-america
+  see:
+  - high
+  see_note: Decide on your class; economy is a reclining seat, Sleeper Plus an upper berth or a cabin for two with meals, and Prestige a cabin for two with a shower.
+  note: VIA Rail's Canadian crosses Canada from Toronto to Vancouver by way of Winnipeg, Edmonton and Jasper in the Rockies, and you can ride it in a reclining seat or a private cabin with its own shower. The rail guide The Man in Seat 61 puts the route at 4,466 km (2,775 miles) over four nights, twice a week all year.
+  activity: ride-the-trans-canada-train
+  link:
+    label: VIA Rail, The Canadian, compare fares by class
+    url: https://www.viarail.ca/en/explore-our-destinations/trains/rockies-and-pacific/toronto-vancouver-canadian/compare-fares-by-class
+    checked: '2026-11-20'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: alaska-railroad
+  name: Alaska Railroad
+  type: scenic
+  place: Seward, Anchorage, Denali and Fairbanks, Alaska
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Choose a route; the Denali Star from Anchorage to Denali and the Coastal Classic from Anchorage to Seward were the two busiest of the railroad's own trains in 2025.
+  note: The Alaska Railroad runs from Seward on the coast through Anchorage to Denali and Fairbanks, and in summer one train stops on request to drop people in roadless country. Its Denali Star runs daily in summer, in a standard Adventure Class carriage or the pricier GoldStar service with meals.
+  activity: ride-the-alaska-railroad
+  link:
+    label: Alaska Railroad, fares
+    url: https://alaskarailroad.com/ride-a-train/fares
+    checked: '2026-11-20'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+- id: the-ghan
+  name: The Ghan
+  type: long
+  place: Adelaide to Darwin
+  country: Australia
+  continent: oceania
+  see:
+  - high
+  see_note: Choose a direction; Journey Beyond runs The Legendary Ghan from Adelaide to Darwin and The Ghan Expedition from Darwin to Adelaide.
+  note: The Ghan crosses the middle of Australia between Adelaide on the south coast and Darwin in the tropical north, over four days and three nights, with stops for walks, tours and meals off the train. Northbound you dine in a woolshed in the Clare Valley and take a lunch in the Flinders Ranges; southbound you have lunch underground at Coober Pedy. Both ways stop at Alice Springs and at Katherine, near Nitmiluk Gorge.
+  activity: ride-the-ghan
+  link:
+    label: Journey Beyond, The Legendary Ghan 2027 (Adelaide to Darwin)
+    url: https://www.journeybeyondrail.com.au/?p=18463
+    checked: '2026-11-28'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+- id: indian-pacific
+  name: Indian Pacific
+  type: long
+  place: Sydney to Perth
+  country: Australia
+  continent: oceania
+  see:
+  - high
+  see_note: Choose a direction; Coast to Coast runs Sydney to Perth in four days and three nights, and The Mighty Nullarbor runs Perth to Sydney in five days and four nights.
+  note: The Indian Pacific runs from the Pacific coast at Sydney to the Indian Ocean at Perth, and on the way crosses the Nullarbor Plain on what Journey Beyond calls the world's longest stretch of straight railway track. Westbound it stops at the mining city of Broken Hill, at Adelaide, and at Cook, a railway town that is now nearly empty, before a dinner under the stars at Rawlinna.
+  activity: ride-the-indian-pacific
+  link:
+    label: Journey Beyond, Coast to Coast 2027 (Sydney to Perth)
+    url: https://www.journeybeyondrail.com.au/?p=18470
+    checked: '2026-11-28'
+- id: rovos-rail
+  name: Rovos Rail
+  type: luxury
+  place: Pretoria to Cape Town
+  country: South Africa
+  continent: africa
+  see:
+  - high
+  see_note: Choose a route; Pretoria to Cape Town and Pretoria to Victoria Falls are the three-night trips (Victoria Falls can also be four), and longer trips run 11 to 15 nights, some across several countries.
+  note: Rovos Rail runs a train with its own dining, lounge and observation cars between Pretoria and Cape Town, about 994 miles (1,600 km) over three nights, stopping at Matjiesfontein, a Victorian village founded as a refreshment stop in 1890, and at Kimberley's Big Hole diamond mine. Another route heads north for three or four nights to Victoria Falls, with a game drive in Hwange National Park on the way. There are no radios or televisions on board, the observation car has an open-air balcony, and dinner is formal.
+  activity: ride-rovos-rail
+  link:
+    label: Rovos Rail, Pretoria and Cape Town journey
+    url: https://rovos.com/journeys/cape-town/
+    checked: '2026-11-28'
+- id: venice-simplon-orient-express
+  name: Venice Simplon-Orient-Express
+  type: luxury
+  place: Paris to Venice
+  country: France and Italy
+  continent: europe
+  see:
+  - high
+  see_note: Decide on a route and cabin; the cheapest is a Historic Cabin with a washbasin and shared toilets at the end of the carriage.
+  note: Belmond's train runs overnight between Paris and Venice, with a four-course dinner, lunch and breakfast on board and a steward on call around the clock.
+  activity: ride-the-venice-simplon-orient-express
+  link:
+    label: Belmond, Venice Simplon-Orient-Express cabins
+    url: https://www.belmond.com/en/trains/europe/venice-simplon-orient-express/accommodation
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: glacier-express
+  name: Glacier Express
+  type: scenic
+  place: Zermatt to St. Moritz
+  country: Switzerland
+  continent: europe
+  see:
+  - mid
+  see_note: Choose a direction and class, and check the timetable; the train does not run from mid-October to early December.
+  note: The Glacier Express takes about eight hours to cross the Swiss Alps from Zermatt to St. Moritz, over 291 bridges and through 91 tunnels. Every class, from second to Excellence, has the same panoramic windows.
+  activity: ride-the-glacier-express
+  link:
+    label: Glacier Express, timetable
+    url: https://www.glacierexpress.ch/en/timetable
+    checked: '2026-11-20'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 12
+- id: west-highland-line
+  name: West Highland Line
+  type: scenic
+  place: Glasgow to Oban, Fort William and Mallaig
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Read ScotRail's West Highland Line page and choose between the Oban and the Mallaig branch.
+  note: The West Highland Line leaves Glasgow Queen Street and splits at Crianlarich, one arm running to Oban and the other climbing over Rannoch Moor to Fort William and Mallaig. It passes Corrour, the highest railway station in the UK, and crosses the curved Glenfinnan Viaduct.
+  activity: ride-west-highland-line
+  link:
+    label: 'ScotRail: West Highland Line scenic rail journey guide'
+    url: https://www.scotrail.co.uk/scotland-by-rail/great-scenic-rail-journeys/west-highland-line-glasgow-oban-and-fort-williammallaig
+    checked: '2026-11-19'
+- id: settle-carlisle-railway
+  name: Settle-Carlisle Railway
+  type: scenic
+  place: Settle, North Yorkshire, to Carlisle, Cumbria
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Plan a Leeds to Carlisle run, about 2 hours 40 minutes each way, on Northern's timetable; there are around eight trains a day each way and six on Sundays.
+  note: This 72-mile (116 km) railway was built almost entirely by hand from 1869, came close to closure in the 1980s, and still carries ordinary passenger trains over the 24 arches of the Ribblehead Viaduct. Its stations, among them Settle, Dent and Appleby, are starting points for walks, so the ride can be a day out in itself.
+  activity: ride-the-settle-carlisle
+  link:
+    label: 'Settle-Carlisle Railway: things to see and do'
+    url: https://settle-carlisle.co.uk/things-see-do
+    checked: '2026-11-17'
+- id: snowdon-mountain-railway
+  name: Snowdon Mountain Railway
+  type: mountain
+  place: Llanberis, Wales
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Arrive in Llanberis at least an hour before departure, as trains cannot be held for latecomers.
+  note: Visit Wales says travelers have ridden from Llanberis towards the summit of Yr Wyddfa (Snowdon) since 1896, and the visitor center at the top stands 1,085 m (3,560 ft) up. You can ride a diesel train, or pay more for a heritage steam service on selected dates.
+  activity: ride-the-snowdon-mountain-railway
+  link:
+    label: Snowdon Mountain Railway, times and prices
+    url: https://snowdonrailway.co.uk/faqs/
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: pikes-peak-cog-railway
+  name: Pikes Peak Cog Railway
+  type: mountain
+  place: Manitou Springs, Colorado
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a reserved seat online, which costs less than buying at the depot.
+  note: The Broadmoor Manitou and Pikes Peak Cog Railway climbs from Manitou Springs to the 14,115-foot (4,302 m) summit of Pikes Peak in Colorado. The round trip takes about three hours, with around 40 minutes at the top.
+  activity: ride-the-pikes-peak-cog-railway
+  link:
+    label: Pikes Peak Cog Railway, rates
+    url: https://www.cograilway.com/ride/rates/
+    checked: '2026-11-20'
+- id: cass-scenic-railroad
+  name: Cass Scenic Railroad
+  type: steam
+  place: Cass, West Virginia
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Go to Cass Scenic Railroad State Park, 12363 Cass Road, Cass, WV 24927; trains run on selected days from May to October, so check the operator's booking calendar.
+  note: Cass was founded in 1901 by the West Virginia Pulp and Paper Company as a company town for loggers, and its railroad hauled lumber down to the mill. The mill and railroad shut in July 1960 as the timber industry declined; the line joined the state parks system in 1961 and the town in 1977. Trains still climb 11 miles (18 km) to Bald Knob, at 4,842 feet (1,476 m), rising 2,390 feet (728 m) from Cass with switchbacks where engines alternately push and pull.
+  activity: ride-the-cass-scenic-railroad
+  link:
+    label: Mountain Rail WV, Cass Scenic Bald Knob Trip
+    url: https://mountainrailwv.com/train-rides/cass-scenic-bald-knob-trip/
+    checked: '2026-12-05'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: essex-steam-train-riverboat
+  name: Essex Steam Train & Riverboat
+  type: steam
+  place: Essex, Connecticut
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Check the operating schedule on essexsteamtrain.com; the 2026 regular season ran from May 9 to October 25, with departures at 11 a.m., 12:30 p.m. and 2 p.m.
+  note: The Valley Railroad was chartered in 1868, and its first ceremonial train ran the 45-mile (72 km) line from Hartford toward Saybrook Point on July 29, 1871. A century of mergers and decline followed, and the last train ran in March 1968. Volunteers moved quickly.
+  activity: ride-the-essex-steam-train-and-riverboat
+  link:
+    label: Essex Steam Train & Riverboat, Schedules and Fares
+    url: https://essexsteamtrain.com/train-boat/schedules-fares/
+    checked: '2026-12-09'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: cumbres-and-toltec-scenic-railroad
+  name: Cumbres and Toltec Scenic Railroad
+  type: steam
+  place: Chama, New Mexico, to Antonito, Colorado
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Pick a date in the 2027 season, which runs May 29 to October 17, and choose a trip and class on the railroad's booking calendar or by phone on 1-888-286-2737.
+  note: The Cumbres and Toltec Scenic Railroad runs steam trains over 64 miles (103 km) of track between Chama, New Mexico, and Antonito, Colorado, crossing the state line 11 times. From Chama the line climbs a 4 percent grade to Cumbres Pass at 10,015 feet (3,053 m). It goes through two tunnels, over the 137-foot (42 m) Cascade Trestle and along the 800-foot (244 m) drop of Toltec Gorge.
+  activity: ride-the-cumbres-and-toltec-steam-train
+  link:
+    label: Cumbres and Toltec Scenic Railroad, All Aboard Chama
+    url: https://cumbrestoltec.com/chama-nm/all-aboard-chama
+    checked: '2026-12-15'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: virginia-truckee-railroad
+  name: Virginia & Truckee Railroad
+  type: steam
+  place: Virginia City, Nevada
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Drive up to Virginia City, about 40 minutes southeast of Reno over the Geiger Grade, which climbs almost 2,000 feet (610 m), or 25 minutes from Carson City, and find the depot at 166 F Street.
+  note: The Comstock Lode silver strike of 1859 turned Virginia City into a town of about 25,000 people, and its mining wealth helped fund the Union Army and the early growth of San Francisco. The Virginia & Truckee Railroad began running in 1869 to carry ore, freight and passengers; its last original train ran in 1950. Today a 35-minute round trip leaves the original 1870 depot for Gold Hill, and the whole town is a National Historic Landmark.
+  activity: ride-the-virginia-and-truckee-railroad
+  link:
+    label: Virginia & Truckee Railroad, schedule and fares
+    url: https://virginiatruckee.com/schedule-fares
+    checked: '2026-11-28'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10

@@ -43,6 +43,15 @@
   <ul class="fl-grid">{% for c in home.season %}{{ act(c) }}{% endfor %}</ul>
 </section>{% endif %}
 
+<section class="home-acts" aria-labelledby="plan-h">
+  <div class="section-head"><h2 id="plan-h">Three ways to plan something good</h2></div>
+  <ul class="lv-cards">
+    <li class="lv-card"><a href="/when-its-right/"><strong>When it's right</strong><span>Dark skies, meteor showers, the lowest tides and dry days near you, and what to do with them.</span></a></li>
+    <li class="lv-card"><a href="/long-view/"><strong>The long view</strong><span>An eclipse, a book, the Camino: big things worked back into something small to begin with.</span></a></li>
+    <li class="lv-card"><a href="/my-year/#build"><strong>Build my year for me</strong><span>Tell it what you enjoy, what you can spend and when you are free, and get a suggestion for each month.</span></a></li>
+  </ul>
+</section>
+
 {% if home.deep %}<section class="home-acts" aria-labelledby="deep-h" data-home>
   <div class="section-head"><h2 id="deep-h">Read up before you go</h2><a href="/list/">Find more</a></div>
   <p class="section-blurb">In-depth pages: what it is really like, what it costs, where to start and the questions people ask.</p>
@@ -50,8 +59,8 @@
 </section>{% endif %}
 
 {% if finders %}<section class="home-finders" aria-labelledby="finders-h">
-  <div class="section-head"><h2 id="finders-h">Races, routes and spectacles</h2><a href="/finders/">All finders</a></div>
-  <p class="section-blurb">Filter by where, when and how hard, with how you actually get a place, each checked against the official page.</p>
+  <div class="section-head"><h2 id="finders-h">Festivals, train rides, races and spectacles</h2><a href="/finders/">All finders</a></div>
+  <p class="section-blurb">Filter by where and when, with what to do first, each from a source page we opened.</p>
   <div class="cats finder-row">{% for hb in finders %}<a class="cat cat-{{ hb.category }}" href="/{{ hb.slug }}/"><strong>{{ hb.label }}</strong><span>{{ hb.finder_title or "Race finder" }} and guides</span></a>{% endfor %}</div>
 </section>{% endif %}
 

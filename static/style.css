@@ -1752,8 +1752,8 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .grp-inv{margin:0 0 1em}.grp-inv .h5{font-size:1.05rem;margin:.2em 0 .4em}
 .grp-in{width:100%;min-height:44px;padding:.7em 1em;border:1px solid #8a8f99;border-radius:12px;font:inherit;background:#fff;box-sizing:border-box}
 .grp-link .acct-row input{font-size:.9em}
-.grp-change{margin:0 0 1em}.grp-change summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
-.grp-change summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.grp-change{margin:0 0 1em}.grp-change summary,.grp-rules summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+.grp-change summary:focus-visible,.grp-rules summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 .grp-form{margin:.4em 0 1em}.grp-form label{font-weight:600}
 .grp-page .btn[disabled]{opacity:.55;cursor:not-allowed}
 .grp-page .btn-small{min-height:44px}
@@ -1781,3 +1781,43 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .my-rev .pl-acts{display:flex;flex-wrap:wrap;gap:.5em}.my-rev .btn{min-height:44px}
 .my-catch-help{margin:.4em 0 .2em}
 [data-my-review],[data-my-catch]{min-height:44px}
+
+/* Plan together: messages (RUNBOOK 6x rows 13-14, 22 Dec 2026) */
+.grp-talk{margin:0 0 1.2em}
+.grp-msgs{list-style:none;padding:.6em;margin:0 0 .8em;max-height:26rem;overflow-y:auto;background:#f6f2ea;border-radius:12px;overscroll-behavior:contain}
+.grp-msgs:focus-visible,.grp-msg-more summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.grp-msg{background:#fff;border-radius:12px;padding:.5em .8em 0;margin:0 auto .6em 0;max-width:92%;width:fit-content;min-width:11rem}
+.grp-msg.is-you{margin:0 0 .6em auto;background:#fbeeee}
+.grp-msg p{margin:0}.grp-msg-h time,.grp-msg-about{color:#5b5f66;font-size:.9em}.grp-msg-about{font-weight:600}
+.grp-msg .grp-msg-t{white-space:pre-wrap;overflow-wrap:anywhere;margin:.15em 0 0}
+.grp-msg-more summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:.9em;color:#5b5f66;width:fit-content;padding-right:1em}
+.grp-msg-more[open]{padding-bottom:.6em}.grp-older{text-align:center;margin:0 0 .6em}
+.grp-about{margin:.6em 0}.grp-talk textarea{resize:vertical;margin:.3em 0 0}
+
+/* When it's right (RUNBOOK 6x row 23) */
+.rt-place{background:#f6f2ea;border-radius:12px;padding:.9em 1em;margin:0 0 1.4em}.rt-place label{font-weight:600}
+.rt-row{display:flex;flex-wrap:wrap;gap:.6em;margin:.4em 0 0}.rt-row select{flex:1 1 13rem;width:auto;min-width:0}.rt-row .btn-small{min-height:48px}
+.rt-place .meta{margin:.4em 0 0}.rt-place .meta:empty{display:none}
+.rt-list{list-style:none;margin:12px 0 1.6em;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.rt-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;min-width:0}
+.rt-card h3{margin:0 0 .2em;overflow-wrap:anywhere}.rt-card p{margin:.3em 0}.rt-when{padding-left:1.1em;margin:.4em 0}.rt-when li{margin:0 0 .4em}
+.rt-card .pl-acts{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:8px}.rt-card .btn-small{min-height:44px}
+.rt-safe{border-left:4px solid var(--brand);padding-left:.7em;font-size:.95em}
+
+/* The long view (RUNBOOK 6x row 24) */
+.lv-cards{list-style:none;margin:0 0 2em;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.lv-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.lv-card a{display:block;text-decoration:none;color:var(--ink)}.lv-card strong{display:block;font-family:Fraunces,Georgia,serif;font-size:1.25rem;line-height:1.25;margin:0 0 .3em}.lv-card a:hover strong,.lv-card a:focus-visible strong{text-decoration:underline}
+.lv-card .meta{margin:.6em 0 0}
+.lv{max-width:44rem}.lv select{width:100%}
+.lv-steps{list-style:none;margin:0 0 2em;padding:0 0 0 1.4rem;border-left:3px solid var(--line)}
+.lv-step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 14px}
+.lv-step::before{content:"";position:absolute;left:calc(-1.4rem - 9px);top:20px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-sizing:border-box}
+.lv-step.is-goal{border-color:var(--brand);border-width:2px}.lv-step.is-goal::before{background:var(--brand)}
+.lv-step h2{margin:.1em 0 .3em}.lv-step p{margin:.3em 0}.lv-when{font-weight:600;color:var(--brand)}.lv-in{font-weight:600}.lv-in:empty{display:none}
+.lv-step .btn-small{min-height:44px}
+
+.my-felt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:.4em 0 .6em;flex-basis:100%}.my-felt .chip{font-size:.95rem;padding:.35em .9em}.my-felt .chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.yb-say{background:#f6f2ea;border-radius:12px;padding:.9em 1em;margin:0 0 1.2em}.yb-say label{font-weight:600}.yb-say textarea{margin:.4em 0;resize:vertical}.yb-say [data-yb-sayout] p{margin:.3em 0}
+.fl-ways{list-style:none;margin:.6em 0;padding:0}.fl-ways li{margin:.3em 0}.fl-ways a{font-weight:600}
+.my-grp{margin:0 0 1em}.my-grp a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}

@@ -17,6 +17,7 @@ import * as Gifts from './gifts.js';                   // day 16: gift codes (bu
 import * as Feed from './feed.js';                     // day 17: the member's live calendar feed
 import * as Count from './count.js';                   // §6x row 7: the anonymous planner counter (no account, no address)
 import * as Remind from './remind.js';                 // §6x rows 8-9: email reminders (opt-in, Plus)
+import * as Sky from './sky.js';                       // §6x row 23: When it's right, the forecast for a place (no account)
 import * as Groups from './groups.js';                 // §6x row 11: Plan together, groups and invitations
 
 export const LINK_MINUTES = 30;            // a sign-in link works once, for this long
@@ -268,6 +269,9 @@ export async function handle(req, env) {
 
   // §6x row 7: an anonymous count. Answered before any session is looked at, so it can never be tied to an account.
   if (route === '/count') return Count.count(env, req, body, { json, over, netKey });
+
+  // §6x row 23: the forecast for a rounded place. Answered before any session is looked at, like the count.
+  if (route === '/sky') return Sky.sky(env, req, body, { json, over, netKey });
 
   if (route === '/auth/start') return start(env, req, body);
   if (route === '/auth/verify') return verify(env, req, body);

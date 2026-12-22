@@ -47,7 +47,9 @@
       <details class="topics" data-topics>
         <summary>Topics</summary>
         <div class="dd">
-          {% if finders %}<a href="/finders/" class="dd-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}><strong>Finders</strong><span>Marathons, ultras, long walks, bike rides, swims, nature's spectacles and lists to tick off.</span></a>{% endif %}
+          {% if finders %}<a href="/finders/" class="dd-finders" {% if path.startswith('/finders/') %}aria-current="page"{% endif %}><strong>Finders</strong><span>Festivals, great train rides, courses, races, long walks, nature's spectacles and lists to tick off.</span></a>{% endif %}
+          <a href="/when-its-right/" {% if path.startswith('/when-its-right/') %}aria-current="page"{% endif %}><strong>When it's right</strong><span>Dark skies, low tides and dry days near you.</span></a>
+          <a href="/long-view/" {% if path.startswith('/long-view/') %}aria-current="page"{% endif %}><strong>The long view</strong><span>Big things to do, worked back into small steps.</span></a>
           {% for cid, c in categories.items() %}<a href="/{{ cid }}/" data-cat="{{ cid }}" {% if path.startswith('/' ~ cid ~ '/') %}aria-current="page"{% endif %}><strong>{{ c.label }}</strong><span>{{ c.blurb }}</span></a>{% endfor %}
           <a href="/scam-help/" class="dd-scam" {% if path.startswith('/scam-help/') %}aria-current="page"{% endif %}><strong>Scam checker</strong><span>Got a suspicious text, email, call or visitor? Check it before you act.</span></a>
         </div>
@@ -116,6 +118,8 @@
       <a href="/editorial-policy/">Editorial policy &amp; corrections</a>
       <a href="/photo-credits/">Photo and film credits</a>
       <a href="/privacy/">Privacy &amp; cookies</a>
+      <a href="/when-its-right/">When it's right</a>
+      <a href="/long-view/">The long view</a>
       {% if plus_paywall %}<a href="/my-year/">Planner (my year)</a>
       <a href="/account/">Your account and gifts</a>
       <a href="/planner-plus/">Planner Plus</a>

@@ -31,6 +31,11 @@
       <p class="fl-choice-help">No date: keep it on your list for some day. <a class="fl-mine-link" href="/list/#mine" data-fl-minelink hidden>See my list</a></p>
     </div>
     <p class="fl-inyear" data-fl-inyear hidden><span class="fl-inyear-t">In my year: <strong data-fl-inyear-when></strong></span> <a class="btn btn-small" href="/my-year/" data-fl-inyear-see>See it<span class="sr-only"> in My year</span></a> <a class="btn btn-small btn-ghost" href="#plan" data-pl-open2 hidden>See the plan</a></p>
+    {% if c.right or c.path_to or c.paths_in %}<ul class="fl-ways">
+      {% if c.right %}<li>Waits for {{ c.right }}: <a href="/when-its-right/">see when it's right near you</a></li>{% endif %}
+      {% if c.path_to %}<li>Work up to it: <a href="/long-view/{{ c.path_to.id }}/">{{ c.path_to.title }}</a></li>{% endif %}
+      {% for q in (c.paths_in or [])[:2] %}<li>A step toward: <a href="/long-view/{{ q.id }}/">{{ q.title }}</a></li>{% endfor %}
+    </ul>{% endif %}
     {{ share_button(cfg.site.url ~ '/list/' ~ c.id ~ '/', c.title, 'challenge') }}
   </div>
 

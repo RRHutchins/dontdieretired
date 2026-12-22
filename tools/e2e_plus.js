@@ -486,6 +486,24 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     assert.match(await laptop.textContent('.grp-who-in'), /In: Alex, Bea/);
     await look(laptop, 'groups-plan');
     await phone.goto(SITE + '/groups/'); await vis(phone, '.grp-plan h5'); await look(phone, 'groups');
+    // §6x rows 13-14: messages. Bea writes, Alex sees it as new, answers about the plan, hides and reports; Bea deletes hers
+    await friend.fill('.grp-talk textarea', 'Shall we go early? <b>x</b> https://dontdieretired.com/list/');
+    await friend.locator('.grp-talk form button').click();
+    await friend.waitForFunction(() => document.querySelectorAll('.grp-msg.is-you').length === 1, null, { timeout: 15000 });
+    assert.strictEqual(await friend.locator('.grp-msg b').count(), 0, 'shown as text'); assert.strictEqual(await friend.locator('.grp-msg-t a').getAttribute('href'), '/list/');
+    await laptop.goto(SITE + '/my-year/'); await laptop.waitForFunction(() => /1 new message in your groups/.test((document.querySelector('[data-my-grp]') || {}).textContent || ''), null, { timeout: 15000 });
+    await laptop.click('[data-my-grp] a'); await vis(laptop, '.grp-msg'); assert.match(await laptop.textContent('.grp-talk h4'), /1 new/);
+    await laptop.locator('.grp-about select').selectOption({ index: 1 }); await laptop.fill('.grp-talk textarea', 'Yes, eight o\'clock'); await laptop.locator('.grp-talk form button').click();
+    await laptop.waitForFunction(() => /About /.test((document.querySelector('.grp-msg.is-you') || {}).textContent || ''), null, { timeout: 15000 });
+    await look(laptop, 'groups-talk');
+    await friend.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+    await friend.waitForFunction(() => /eight o.clock/.test((document.querySelector('.grp-msgs') || {}).textContent || ''), null, { timeout: 15000 }); await look(friend, 'groups-talk-m');
+    await laptop.locator('.grp-msg:not(.is-you) summary').click(); laptop.once('dialog', d => d.accept()); await laptop.locator('.grp-msg button', { hasText: 'Report' }).click();
+    await laptop.waitForFunction(() => /Reported/.test(document.querySelector('[data-grp-say]').textContent), null, { timeout: 15000 });
+    laptop.once('dialog', d => d.accept()); await laptop.locator('.grp-msg button', { hasText: 'Stop seeing' }).click(); await vis(laptop, '.grp-hid'); assert.strictEqual(await laptop.locator('.grp-msg').count(), 1);
+    await laptop.locator('.grp-hid button').click(); await laptop.waitForFunction(() => document.querySelectorAll('.grp-msg').length === 2, null, { timeout: 15000 });
+    await friend.locator('.grp-msg.is-you summary').click(); friend.once('dialog', d => d.accept()); await friend.locator('.grp-msg.is-you button', { hasText: 'Delete' }).click();
+    await friend.waitForFunction(() => document.querySelectorAll('.grp-msg').length === 1, null, { timeout: 15000 });
     // the same link again: used
     await friend.goto(link); await vis(friend, '[data-grp-bad]');
     // Bea leaves

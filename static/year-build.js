@@ -91,6 +91,7 @@
     if (w.includes('fixed')) out.push(fill(W.why_fixed, { date: P.longDate(p.when.date) }));
     else if (w.includes('season')) out.push(fill(W.why_season, { months: P.monthsText((a.dates && a.dates.months) || a.when) }));
     else if (w.includes('any') && !w.includes('habit')) out.push(W.why_any);
+    if (w.includes('more')) out.push(W.why_more);
     if (w.includes('near')) out.push(W.why_near);
     return out.join(' ');
   }
@@ -159,6 +160,29 @@
     const r = $$('[data-yb-row]').find(x => x.dataset.ybRow === key); if (!r) return;
     const f = r.querySelector('.yb-acts button, [data-yb-swap], [data-yb-near], .yb-kept a, .yb-t a'); if (f) f.focus();
   }
+
+  /* ---------- say it in your own words (§6x row 26): fills in the form, says what it took and what it did not ---------- */
+  function sayIt() {
+    const box = $('[data-yb-sayout]'), r = window.DDRSay.parse($('#yb-say').value, { strip }), S_ = r.set; box.textContent = '';
+    const p = t => { const e = document.createElement('p'); e.textContent = t; box.append(e); };
+    if (!r.got.length) p('Nothing in that matched a question below. Try naming a month, what you enjoy, or how far you would like to go.');
+    else {
+      S_.interests.forEach(k => { const x = $('input[name="yb-int"][value="' + k + '"]'); if (x) x.checked = true; });
+      const set = (n, v) => { const x = v && $('input[name="' + n + '"][value="' + v + '"]'); if (x) x.checked = true; };
+      set('yb-pace', S_.pace); set('yb-goal', S_.goal);
+      Object.keys(S_.months).forEach(m => { months[m] = P.monthSet(Object.assign({}, months[m], S_.months[m])); });
+      drawStrip(); loadSet();
+      const bits = S_.interests.map(topic), by = {};
+      Object.keys(S_.months).sort().forEach(m => { const s = P.monthSet(S_.months[m]), w = s.off ? 'nothing planned' : low(setWords(s)); (by[w] = by[w] || []).push(m); });
+      if (bits.length) p('What interests you: ' + and(bits) + '.');
+      if (S_.goal) p('One big goal: ' + low(W['goal_' + S_.goal]) + '.');
+      Object.keys(by).forEach(w => p((by[w].length === 12 ? 'All year' : and(by[w].map(monthName))) + ': ' + w + '.'));
+      p('It is filled in below. Change anything that is not right, then press ' + W.build + '.');
+    }
+    if (r.health) p('We cannot plan around anything to do with health. Each activity says how demanding it is; check with a health professional if you are not sure one is right for you.');
+    const left = r.missed.filter(x => !/^(hi|hello|please|thanks)/i.test(x)); if (left.length && r.got.length) p('Not used: “' + left.join('”, “') + '”.');
+  }
+  if (window.DDRSay) { $('[data-yb-saybox]').hidden = false; $('[data-yb-saygo]').addEventListener('click', sayIt); }
 
   root.addEventListener('click', e => {
     const m = e.target.closest('[data-yb-m]');

@@ -1531,4 +1531,17 @@ t('§6x row 17: reminders() asks "Did it happen?" only the morning after a plan\
   const mo = Object.assign({}, it, { date: '', month: '2027-03' });
   assert.strictEqual(P.reminders([mo], S8, byId, { today: '2027-04-01', after: true }).after.length, 1, 'a month: on the 1st of the next');
 });
+t('how it went (§6x row 25): "more" brings what goes with it, "not for me" takes it away, one surprise, nothing else changes', () => {
+  const src = acts.find(a => (a.goes || []).length >= 4 && a.effort === 'gentle' && a.category === 'explore'), it = f => [{ id: src.id, cid: src.id, status: 'done', felt: f }];
+  assert.ok(P.ideas(acts, it('more'), { today: TODAY, n: 6 }).some(x => x.with === src.id));
+  assert.ok(P.ideas(acts, it(''), { today: TODAY, n: 6 }).every(x => x.kind === 'season'), 'a done thing with nothing said is not followed');
+  const no = P.taste(acts, it('no')), more = P.taste(acts, it('more')); assert.ok(no.near[src.goes[0]] < 0 && more.near[src.goes[0]] > 0 && no.cat.explore === -1);
+  assert.deepStrictEqual(P.taste(acts, it('glad')), { near: {}, cat: {} });
+  const want = acts.filter(a => a.category === 'explore' && a.effort === 'gentle' && (a.goes || []).length >= 4).slice(0, 3).map(a => ({ id: a.id, cid: a.id, status: 'want' })), s = P.ideas(acts, want, { today: TODAY, n: 6 });
+  assert.strictEqual(s.filter(x => x.kind === 'surprise').length, 1); const by = Object.fromEntries(acts.map(a => [a.id, a]));
+  assert.ok(s[s.length - 1].kind === 'surprise' && by[s[s.length - 1].id].category !== src.category && by[s[s.length - 1].id].effort !== 'demanding');
+  const A = { country: 'GB', pace: 'most' }, y0 = P.suggestYear(acts, A, { today: TODAY, seed: 'x', items: [] }), y1 = P.suggestYear(acts, A, { today: TODAY, seed: 'x', items: it('more') });
+  const hits = y => y.months.filter(m => m.pick && src.goes.includes(m.pick.id)).length; assert.ok(hits(y1) >= hits(y0)); y1.months.forEach(m => { if (m.pick && m.pick.why.includes('more')) assert.ok(src.goes.includes(m.pick.id)); });
+});
+
 console.log(n + ' tests passed');

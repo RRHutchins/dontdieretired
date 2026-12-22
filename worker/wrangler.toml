@@ -27,6 +27,9 @@ REMINDERS_LIVE = "0"
 # REMINDERS_TRY_TO) may start groups. The workflow makes it "1" only when Robin sets the repository variable PLUS_GROUPS
 # to live. Never edit it by hand.
 GROUPS_LIVE = "0"
+# When it's right (RUNBOOK §6x row 23): forecasts outside the US from MET Norway, whose terms a person must accept first.
+# Always "0" here; the workflow makes it "1" only when Robin sets the repository variable PLUS_WEATHER to met.
+WEATHER_MET = "0"
 REMIND_FROM = "Don't Die Retired <plans@dontdieretired.com>"
 REMIND_REPLY = "hello@dontdieretired.com"
 API_ORIGIN = "https://api.dontdieretired.com"

@@ -25,6 +25,14 @@
     <details class="yb-wrap" data-yb-wrap>
       <summary class="yb-sum"><span id="yb-h" class="yb-h">{{ yw.head }}</span> <span class="pl-tag pl-tag-free">Free</span></summary>
       <p class="yb-intro">{{ yw.intro }}</p>
+      {# Say it in your own words (§6x row 26): static/year-say.js fills in the form below; nothing is sent or kept #}
+      <div class="yb-say" data-yb-saybox hidden>
+        <label for="yb-say">Say it in your own words <span class="meta">(or skip to the questions)</span></label>
+        <textarea id="yb-say" class="grp-in" rows="3" maxlength="1000" aria-describedby="yb-say-h" placeholder="My daughter is here in May, and money is tight until April. In summer we’d like to go away. I love birds and I’d like to learn to paint."></textarea>
+        <p class="meta" id="yb-say-h">It picks out months, money, how far you want to go and what you enjoy, and fills in the form for you to check. It looks for plain words and is not an AI. Nothing you type leaves your browser.</p>
+        <p class="pl-acts"><button type="button" class="btn btn-small" data-yb-saygo>Fill in the form</button></p>
+        <div data-yb-sayout role="status" aria-live="polite"></div>
+      </div>
       <form class="yb-form" data-yb-form novalidate>
         <fieldset class="yb-f"><legend>{{ yw.q_interests }}</legend>
           <p class="meta">{{ yw.q_interests_help }}</p>
@@ -73,6 +81,8 @@
     </details>
   </section>
 
+  <p class="my-grp" data-my-grp hidden><a href="/groups/"></a></p>
+
   <div data-my-main hidden>
     {# This week (RUNBOOK §6x row 3, 17 Dec 2026): each plan's next thing to do, with why now (DDRPlan.thisWeek) #}
     <section class="my-week" data-my-week hidden aria-labelledby="my-w-h">
@@ -118,6 +128,14 @@
     <details class="my-done-last" data-my-done-lastwrap hidden><summary data-my-done-lastsum></summary><ul class="my-done-list" data-my-done-last></ul></details>
   </section>
 
+  {# When it's right (RUNBOOK §6x row 23): things saved for later that wait for the sky, the tide or the weather (static/right.js) #}
+  <section class="my-sec rt" data-rt="mine" data-api="{{ accounts_api }}" hidden aria-labelledby="my-r-h">
+    <h2 id="my-r-h">When it's right</h2>
+    <p class="meta">Things you have saved that wait for the sky, the tide or the weather, and when each looks right next. <a href="/when-its-right/">See everything that waits for its moment</a></p>
+    {% include "_right-place.html" %}
+    <ul class="rt-list" data-rt-list></ul>
+    <p class="meta" data-rt-src></p>
+  </section>
   {# Robin, 25 Nov 2026: the planner in three parts: what you are doing (the calendar above), what you are interested in
      (your list, each with a time it could fit), and what we suggest (goes well with your list, or in season soon). #}
   <section class="my-sec" data-my-list hidden aria-labelledby="my-l-h">
@@ -179,4 +197,4 @@
   </div>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/year-review.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-say.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/year-review.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script><script src="/static/sky.js?v={{ asset_v }}" defer></script><script src="/static/right.js?v={{ asset_v }}" defer></script>{% endblock %}

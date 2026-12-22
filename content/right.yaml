@@ -1,0 +1,45 @@
+# When it's right (RUNBOOK §6x row 23; Robin, 22 Dec 2026): activities with no date of their own, and what they wait for.
+# static/sky.js works out the Moon, darkness, sunrise and tides itself (no service, no cost); a forecast is used where the
+# accounts Worker has one (worker/src/sky.js). The limits for "a clear night" or "a still day" are ours, and the page says so.
+#   id: an activity in challenges.yaml.  kind: stars | meteors | fullmoon | lowtide | day | dusk | dawn
+#   months: only in these (1 = January); leave out for any.  need: clear, dry, calm, breeze (what the forecast is judged on)
+#   at: a fixed place, for an activity that happens at one.  wait: what it waits for, in the reader's words.  tip: one line.
+# RULES: nothing where a wrong call could hurt someone (mountains, open water, ice). Shore activities carry `tide_note`.
+# Never "safe", never "you will see". `tip` only says what the activity's own sourced page says.
+showers:   # 2027 peaks, from the International Meteor Organization's calendar; `night` is the evening the night begins
+  source: {label: "International Meteor Organization, 2027 meteor shower calendar", url: "https://imo.net/files/meteor-shower/cal2027.pdf", checked: "2026-12-22"}
+  list:
+  - {id: quadrantids, name: Quadrantids, night: "2027-01-03"}
+  - {id: lyrids, name: Lyrids, night: "2027-04-22"}
+  - {id: eta-aquariids, name: Eta Aquariids, night: "2027-05-05"}
+  - {id: perseids, name: Perseids, night: "2027-08-12"}
+  - {id: orionids, name: Orionids, night: "2027-10-21"}
+  - {id: leonids, name: Leonids, night: "2027-11-17"}
+  - {id: geminids, name: Geminids, night: "2027-12-14"}
+  - {id: ursids, name: Ursids, night: "2027-12-22"}
+tide_source: {label: "NOAA: what are spring and neap tides?", url: "https://oceanservice.noaa.gov/facts/springtide.html", checked: "2026-12-22"}
+activities:
+- {id: watch-a-meteor-shower, kind: meteors, need: {clear: true}, wait: a shower's peak night, tip: "Lie back somewhere dark with a wide view, and let your eyes adjust."}
+- {id: learn-the-constellations, kind: stars, need: {clear: true}, wait: a clear night with no Moon, tip: "Start with the Plough (the Big Dipper) and add one new constellation each clear night."}
+- {id: dark-sky-place, kind: stars, need: {clear: true}, wait: a clear night with no Moon, tip: "Take warm layers and a red flashlight, and give your eyes time to adjust."}
+- {id: sleep-under-the-stars, kind: stars, months: [5, 6, 7, 8, 9], need: {clear: true, dry: true}, wait: a dry summer night with no Moon, tip: "Try your tent, sleeping bag and mat out at home first."}
+- {id: see-the-moonbow-at-cumberland-falls, kind: fullmoon, need: {clear: true}, at: {lat: 36.8, lon: -84.3, name: "Cumberland Falls, Kentucky"}, wait: a clear night around the full Moon, tip: "Call the park desk for the best viewing times before you set off."}
+- {id: stargaze-at-lowell-observatory-in-flagstaff, kind: stars, need: {clear: true}, at: {lat: 35.2, lon: -111.7, name: "Flagstaff, Arizona"}, wait: a clear night with no Moon, tip: "Check the observatory's own opening nights as well as the sky."}
+- {id: hike-and-stargaze-in-badlands-national-park, kind: stars, months: [5, 6, 7, 8, 9], need: {clear: true}, at: {lat: 43.8, lon: -101.9, name: "Badlands National Park, South Dakota"}, wait: a clear night with no Moon, tip: "Look up the park's night sky programs for your dates."}
+- {id: stargaze-in-kejimkujik-dark-sky-preserve, kind: stars, months: [5, 6, 7, 8, 9, 10], need: {clear: true}, at: {lat: 44.4, lon: -65.2, name: "Kejimkujik, Nova Scotia"}, wait: a clear night with no Moon, tip: "Check the park's season and campground before you plan the night."}
+- {id: go-rockpooling, kind: lowtide, need: {dry: true}, tide_note: true, wait: the lower low tides, tip: "Look up the day's low tide, arrive before low water and keep an eye on the turn."}
+- {id: hunt-for-sea-glass, kind: lowtide, need: {dry: true}, tide_note: true, wait: the lower low tides, tip: "Look as the tide goes out, on shingle and pebbly beaches."}
+- {id: walk-a-bluebell-wood, kind: day, months: [4, 5], need: {dry: true}, wait: a dry day in the few weeks they flower, tip: "Earlier in the south of England, later as you go north."}
+- {id: watch-a-starling-murmuration, kind: dusk, months: [11, 12, 1, 2], need: {dry: true}, wait: a dry winter dusk, tip: "Be there well before sunset, and check which reserve the birds are using."}
+- {id: go-on-a-dawn-chorus-walk, kind: dawn, months: [4, 5], need: {dry: true, calm: true}, wait: a still spring dawn, tip: "Guided walks are small and some fill up, so look for one early."}
+- {id: run-a-moth-trap, kind: dusk, months: [5, 6, 7, 8, 9], need: {dry: true, calm: true}, wait: a calm summer night, tip: "Try it free first: leave an outside light on and check the wall after dark."}
+- {id: go-on-a-bat-walk, kind: dusk, months: [5, 6, 7, 8, 9], need: {dry: true, calm: true}, wait: a still summer dusk, tip: "Find your local bat group and see whether it has a walk coming up."}
+- {id: go-on-a-glow-worm-walk, kind: dusk, months: [6, 7], need: {dry: true}, wait: a dry night in June or July, tip: "Grassland or a woodland edge, well away from street lights."}
+- {id: try-plein-air-painting, kind: day, need: {dry: true, calm: true}, wait: a dry day without much wind, tip: "Dress in layers, and take something to sit on."}
+- {id: join-an-urban-sketchers-meet, kind: day, need: {dry: true}, wait: a dry day, tip: "Find your nearest chapter and the place of its next sketch session."}
+- {id: visit-an-open-garden, kind: day, months: [4, 5, 6, 7, 8, 9], need: {dry: true}, wait: a dry day in the open garden season, tip: "Pick a garden that is open on your day; some ask for a ticket in advance."}
+- {id: join-a-beach-clean, kind: day, need: {dry: true, calm: true}, wait: a dry day without much wind, tip: "Find an organized clean near you, and wear sturdy footwear."}
+places:   # towns to choose from: position to one decimal place (about 7 miles), all that is ever used
+  GB: [[London, 51.5, -0.1], [Birmingham, 52.5, -1.9], [Bristol, 51.5, -2.6], [Brighton, 50.8, -0.1], [Exeter, 50.7, -3.5], [Penzance, 50.1, -5.5], [Milton Keynes, 52.0, -0.8], [Norwich, 52.6, 1.3], [Nottingham, 53.0, -1.2], [Manchester, 53.5, -2.2], [Leeds, 53.8, -1.5], [Kendal, 54.3, -2.7], [Newcastle, 55.0, -1.6], [Cardiff, 51.5, -3.2], [Aberystwyth, 52.4, -4.1], [Llandudno, 53.3, -3.8], [Edinburgh, 56.0, -3.2], [Glasgow, 55.9, -4.3], [Aberdeen, 57.1, -2.1], [Inverness, 57.5, -4.2], [Lerwick, 60.2, -1.1], [Belfast, 54.6, -5.9]]
+  US: [[Atlanta, 33.7, -84.4], [Boston, 42.4, -71.1], [Charlotte, 35.2, -80.8], [Chicago, 41.9, -87.6], [Dallas, 32.8, -96.8], [Denver, 39.7, -105.0], [Detroit, 42.3, -83.0], [Houston, 29.8, -95.4], [Kansas City, 39.1, -94.6], [Las Vegas, 36.2, -115.1], [Los Angeles, 34.1, -118.2], [Miami, 25.8, -80.2], [Minneapolis, 45.0, -93.3], [Nashville, 36.2, -86.8], [New Orleans, 30.0, -90.1], [New York, 40.7, -74.0], [Orlando, 28.5, -81.4], [Philadelphia, 40.0, -75.2], [Phoenix, 33.4, -112.1], [Pittsburgh, 40.4, -80.0], [Portland (Maine), 43.7, -70.3], [Portland (Oregon), 45.5, -122.7], [Salt Lake City, 40.8, -111.9], [San Diego, 32.7, -117.2], [San Francisco, 37.8, -122.4], [Santa Fe, 35.7, -105.9], [Seattle, 47.6, -122.3], [St. Louis, 38.6, -90.2], [Washington DC, 38.9, -77.0]]
+  CA: [[Calgary, 51.0, -114.1], [Halifax, 44.6, -63.6], [Montreal, 45.5, -73.6], [Ottawa, 45.4, -75.7], [Toronto, 43.7, -79.4], [Vancouver, 49.3, -123.1]]

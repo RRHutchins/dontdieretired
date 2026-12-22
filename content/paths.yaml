@@ -1,0 +1,136 @@
+# The long view (RUNBOOK §6x row 24; Robin, 22 Dec 2026): something big, worked back into the smaller things that lead to it.
+# Every step is an activity already in challenges.yaml, so every fact, price and safety line stays on its own sourced page.
+#   goal: the activity.  days: fixed days it can happen (YYYY-MM-DD), else months: the months it suits ([] = any).
+#   lead: months the whole thing needs.  steps: act = activity id, before = months before the goal, why = one line of ours.
+# RULES: `why` says why this step leads to the goal and states no fact of its own (no dates, prices or claims about places).
+# Never an age, never "before it's too late". Training for a physical event comes only from its own plan (§6r), never here.
+paths:
+- id: see-a-total-eclipse
+  goal: see-a-total-solar-eclipse
+  title: Stand under a total eclipse
+  lead: 7
+  days: ["2027-08-02", "2028-07-22", "2030-11-25"]
+  blurb: A few minutes of darkness in the middle of the day. Getting to know the sky first makes them count for more.
+  steps:
+  - {act: join-an-astronomy-society, before: 7, why: "Some members will have chased eclipses before, and a club night is the easiest way to ask them how."}
+  - {act: take-an-astronomy-course, before: 6, why: "Knowing what the Sun and Moon are doing turns a strange sight into one you understand."}
+  - {act: dark-sky-place, before: 4, why: "A night away for the sky alone is good practice for traveling to see it."}
+  - {act: learn-smartphone-photography, before: 2, why: "Practice early, so that on the day you can take one picture and put the phone down."}
+- id: see-the-aurora
+  goal: see-the-northern-lights
+  title: See the northern lights, and know the sky they hang in
+  lead: 9
+  months: [10, 11, 1, 2, 3]
+  blurb: The lights come when they like. What you can do is be ready, know where to look and enjoy the nights they stay away.
+  steps:
+  - {act: learn-the-constellations, before: 9, why: "If you know the stars, a night without the lights is still a good night."}
+  - {act: join-an-astronomy-society, before: 7, why: "Other people who go out at night will tell you where it is really dark near home."}
+  - {act: learn-landscape-photography, before: 5, why: "Long exposures and a tripod are easier to learn at home than in the cold."}
+  - {act: dark-sky-place, before: 2, why: "A rehearsal: the warm layers, the flask and the waiting."}
+- id: write-the-book
+  goal: write-a-book
+  title: Write the book you keep talking about
+  lead: 12
+  months: []
+  blurb: Few people sit down and write a whole book. Most get there by writing something small, showing it to someone and carrying on.
+  steps:
+  - {act: take-a-creative-writing-course, before: 12, why: "It gives you deadlines and readers before you have to find your own."}
+  - {act: write-flash-fiction, before: 10, why: "Finishing something tiny is still finishing, and that is the habit you need."}
+  - {act: join-a-writers-group, before: 8, why: "A group that expects pages from you will get pages from you."}
+  - {act: read-at-a-poetry-open-mic, before: 5, why: "Reading your own words aloud shows you which ones to cut."}
+- id: walk-the-camino
+  goal: walk-the-camino-to-santiago
+  title: Walk into Santiago
+  lead: 9
+  months: [4, 5, 6, 9, 10]
+  blurb: Days of walking, one after another, with a cathedral at the end. The walking is only half of it; the people and the language are the rest.
+  steps:
+  - {act: join-a-language-conversation-group, before: 9, why: "A little Spanish, spoken badly and often, changes every café stop."}
+  - {act: walk-south-west-coast-path, before: 6, why: "Or any long path near you: a few days on one shows you what your boots and your pack are really like."}
+  - {act: take-a-spanish-cookery-class, before: 3, why: "Learn a few dishes now, and know what you are ordering later."}
+  - {act: learn-map-and-compass, before: 7, why: "Knowing where you are is a pleasure of its own, on any path."}
+- id: blossom-in-japan
+  goal: see-the-cherry-blossom-in-japan
+  title: See Japan in blossom, ready for it
+  lead: 10
+  months: [3, 4]
+  blurb: The blossom lasts days. A year of small Japanese things beforehand makes the trip last much longer.
+  steps:
+  - {act: take-a-japanese-cookery-class, before: 10, why: "The easiest way in is through the kitchen."}
+  - {act: learn-japanese-calligraphy, before: 8, why: "Slow work with a brush, and your first few characters."}
+  - {act: learn-the-japanese-tea-ceremony, before: 5, why: "Learn how to be a guest before you are one."}
+  - {act: write-haiku, before: 2, why: "Three lines a day is a travel diary you will actually keep."}
+- id: sell-what-you-make
+  goal: sell-at-a-craft-fair
+  title: Sell a table of your own pots
+  lead: 12
+  months: [5, 6, 9, 11, 12]
+  blurb: From your first lopsided bowl to a stranger paying for one.
+  steps:
+  - {act: try-hand-building-with-clay, before: 12, why: "Start with your hands: no wheel, no rush, and something to take home."}
+  - {act: try-pottery-on-the-wheel, before: 10, why: "The wheel takes longer to learn, so give it time."}
+  - {act: join-a-community-pottery-studio, before: 7, why: "Regular time, a kiln and people who know more than you do."}
+  - {act: enter-a-village-show, before: 3, why: "Let a judge and the neighbors see your work before the customers do."}
+- id: galapagos
+  goal: see-wildlife-in-the-galapagos
+  title: Meet the Galápagos on equal terms
+  lead: 12
+  months: []
+  blurb: A trip people save for. A year of looking properly at the wildlife at home teaches you how to see it when you get there.
+  steps:
+  - {act: go-on-a-guided-bird-walk, before: 12, why: "An hour with someone who knows teaches you how to look."}
+  - {act: first-ebird-checklist, before: 11, why: "Writing down what you see is how the looking becomes a habit."}
+  - {act: learn-to-snorkel, before: 6, why: "Get used to the mask in easy water, well before the ocean."}
+  - {act: learn-wildlife-photography, before: 4, why: "Patience and distance are the whole skill, and both can be practiced in a park."}
+- id: sail-a-tall-ship
+  goal: sail-on-a-tall-ship
+  title: Sail on a tall ship as crew, not cargo
+  lead: 10
+  months: [5, 6, 7, 8, 9]
+  blurb: Turn up knowing a few knots, a few stars and all the choruses.
+  steps:
+  - {act: learn-ropework-and-knots, before: 10, why: "An evening skill, and useful from the first hour on board."}
+  - {act: sing-sea-shanties, before: 8, why: "They were work songs. Learn them with a room full of people."}
+  - {act: learn-celestial-navigation, before: 5, why: "Find out how anyone ever knew where they were."}
+  - {act: learn-to-sail, before: 1, why: "A small boat teaches you what the wind is doing faster than a big one."}
+- id: opera-in-verona
+  goal: see-opera-at-the-arena-di-verona
+  title: Opera under the stars in Verona
+  lead: 9
+  months: [7, 8]
+  blurb: A Roman arena, a summer night, and enough Italian to follow the row in front.
+  steps:
+  - {act: learn-italian-before-a-trip, before: 9, why: "Start early and a little goes a long way."}
+  - {act: get-rush-tickets-at-the-met-opera, before: 7, why: "Or any opera house near you: see one indoors first, cheaply, and find out what you like."}
+  - {act: learn-to-make-pasta, before: 4, why: "Because it would be rude not to."}
+  - {act: take-an-italian-cookery-class, before: 2, why: "Learn the names of the dishes with your hands."}
+- id: sing-messiah
+  goal: sing-messiah-from-scratch
+  title: Sing Messiah in a full hall
+  lead: 9
+  months: [11, 12]
+  blurb: You do not need to have sung since school. You need a choir, a score and a few months.
+  steps:
+  - {act: join-rock-choir, before: 9, why: "A choir that teaches by ear is a friendly way to find your voice again."}
+  - {act: join-a-gospel-choir, before: 6, why: "Learn to hold a part by ear while others sing something else."}
+  - {act: sing-in-a-church-choir, before: 3, why: "Now the same thing with a score in your hand."}
+- id: tell-your-familys-story
+  goal: write-your-life-story
+  title: Write down your family's story, with the evidence
+  lead: 10
+  months: []
+  blurb: Ask the people who remember, find the papers that prove it, then write it for whoever comes next.
+  steps:
+  - {act: record-a-life-story, before: 10, why: "Start with a voice. The papers will wait."}
+  - {act: join-a-family-history-society, before: 9, why: "Someone there has already solved the problem you are about to have."}
+  - {act: learn-to-read-old-handwriting, before: 6, why: "The best documents are the ones you cannot read yet."}
+- id: play-in-the-session
+  goal: play-in-a-folk-session
+  title: Take an instrument to the pub and join in
+  lead: 12
+  months: []
+  blurb: A small instrument, a handful of tunes and the nerve to sit down in the circle.
+  steps:
+  - {act: learn-the-tin-whistle, before: 12, why: "Small, cheap and quick to get a tune out of."}
+  - {act: join-a-drumming-circle, before: 8, why: "Playing with other people is a separate skill from playing."}
+  - {act: play-at-an-open-mic-night, before: 3, why: "Do the frightening one first, and the session will feel like a rest."}

@@ -343,7 +343,7 @@
     $('[data-my-ideas-help]').textContent = id.length && id[0].kind === 'goes' ? 'Picked because they go well with things on your list, at times that fit around your plans.' : 'In season in the next few months. Save one for later or add it to your year.';
     $('[data-my-idea-items]').innerHTML = id.map(x => {
       const a = byId[x.id], w = x.with && byId[x.with];
-      return ideaHtml(a, { date: x.when.date, month: x.when.month, why: x.why, free: x.free, soon: x.soon }, w ? 'Goes well with ' + w.title + '.' : '', true);
+      return ideaHtml(a, { date: x.when.date, month: x.when.month, why: x.why, free: x.free, soon: x.soon }, w ? 'Goes well with ' + w.title + '.' : x.kind === 'surprise' ? S.notes.idea_surprise : '', true);
     }).join('');
   }
 
@@ -429,7 +429,8 @@
     const on = /^\d{4}-\d{2}$/.test(x.on) ? P.monthYear(x.on) : dayText(x.on);
     return '<li class="my-done-i"><span class="my-done-on"><time datetime="' + esc(x.on) + '">' + esc(on) + '</time>' + (x.planned ? ' <span class="meta">(' + esc(S.notes.done_planned) + ')</span>' : '') + '</span> '
       + (it.cid ? '<a href="/list/' + encodeURIComponent(it.cid) + '/">' + esc(t) + '</a>' : '<span>' + esc(t) + '</span>')
-      + ' <button type="button" class="linklike my-undo" data-my-undone="' + esc(it.id) + '">' + esc(S.notes.done_undo) + '<span class="sr-only">: ' + esc(t) + '</span></button></li>';
+      + ' <button type="button" class="linklike my-undo" data-my-undone="' + esc(it.id) + '">' + esc(S.notes.done_undo) + '<span class="sr-only">: ' + esc(t) + '</span></button>'
+      + (it.cid ? '<div class="my-felt" role="group" aria-label="' + esc(S.notes.felt_q + ' ' + t) + '"><span aria-hidden="true">' + esc(S.notes.felt_q) + '</span> ' + ['more', 'glad', 'no'].map(k => '<button type="button" class="chip" data-my-felt="' + k + '" data-id="' + esc(it.id) + '" aria-pressed="' + (it.felt === k) + '">' + esc(S.notes['felt_' + k]) + '</button>').join('') + '</div>' : '') + '</li>';
   }
   function drawDone() {
     const box = $('[data-my-done]'); if (!box) return;
@@ -543,6 +544,12 @@
       const h = $('[data-my-done]:not([hidden]) [data-my-done-h]') || $('[data-my-week-h]'); if (h) h.focus();
       say('Marked done: ' + t + '. It is in Done this year.'); return;
     }
+    const fe = e.target.closest('[data-my-felt]');
+    if (fe) {   // How it went (§6x row 25): pressing the same one again takes it back
+      const id = fe.dataset.id, k = fe.dataset.myFelt, off = (L.get(id) || {}).felt === k; L.update(id, { felt: off ? '' : k }); draw();
+      const b = $$('[data-my-felt="' + k + '"]').find(x => x.dataset.id === id); if (b) b.focus();
+      say(off ? S.notes.felt_off : S.notes['felt_said_' + k]); return;
+    }
     const un = e.target.closest('[data-my-undone]');
     if (un) {   // Done this year: "Not done after all" puts it back as planned (or on the list if it has no date)
       const id = un.dataset.myUndone, it = L.get(id); if (!it) return;
@@ -655,7 +662,9 @@
         // Build my year for me (§6x rows 4-5): open by itself when nothing is planned yet
         if (window.DDRYearBuild) DDRYearBuild.init(S, byId, { today, draw: () => draw(), country: country(), empty: !all.plans.length });
         // the plans first; the membership answer (it may need the network) only changes the foot
-        return (window.DDRPlus ? DDRPlus.access() : Promise.resolve('open')).then(m => { plus = m === 'guest' || m === 'member' ? m : 'open'; savedLine(); });
+        return (window.DDRPlus ? DDRPlus.access() : Promise.resolve('open')).then(m => { plus = m === 'guest' || m === 'member' ? m : 'open'; savedLine();
+          const g = window.DDRPlus && DDRPlus.groups && DDRPlus.groups(), gp = $('[data-my-grp]');   // a way in to the groups, for someone who is in one
+          if (gp && g && g.n) { gp.hidden = false; gp.firstChild.textContent = g.fresh ? g.fresh + (g.fresh === 1 ? ' new message' : ' new messages') + ' in your groups' : g.n === 1 ? 'Your group' : 'Your groups'; } });
       });
   }).catch(() => { root.removeAttribute('aria-busy'); $('[data-my-loading]').hidden = true; $('[data-my-fail]').hidden = false; });
 })();

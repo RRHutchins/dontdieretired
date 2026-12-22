@@ -395,6 +395,83 @@ globalThis.fetch = async (url, init = {}) => {
     assert.strictEqual((await J(await as(e, robin, '/group/plans', { group: gid }))).status, 200, 'reading is not held up');
   });
 
+  await t('messages: members only, plain text, newest page, new-message count, about a plan', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const bob = await signIn(e, 'bob@example.com');
+    const say = (who, text, plan) => as(e, who, '/group/say', { group: gid, text, ...(plan ? { plan } : {}) }).then(J);
+    const talk = (who, o = {}) => as(e, who, '/group/talk', { group: gid, ...o }).then(J);
+    assert.strictEqual((await say(bob, 'hi')).status, 404, 'not a member'); assert.strictEqual((await talk(bob)).status, 404);
+    for (const bad of ['', '  \n ', 'x'.repeat(G.TEXT_MAX + 1), 4, null, ['a']]) assert.strictEqual((await say(ann, bad)).status, 400);
+    assert.strictEqual((await say(ann, 'Shall we go\r\non Saturday? <b>\u202e')).status, 200);
+    let d = (await talk(robin)).d;
+    assert.strictEqual(d.messages.length, 1); assert.strictEqual(d.messages[0].text, 'Shall we go\non Saturday? <b>');
+    assert.ok(!JSON.stringify(d).includes('@') && !JSON.stringify(d).includes(ann.id), 'no email address or account id');
+    assert.ok(d.messages[0].can_delete && !d.messages[0].you, 'the owner may delete it');
+    await say(ann, 'And bring cake');
+    assert.strictEqual((await mine(e, robin)).groups[0].fresh, 1); assert.strictEqual((await me(e, robin)).groups.fresh, 1);
+    assert.strictEqual((await mine(e, ann)).groups[0].fresh, 0, 'my own are not new');
+    d = (await talk(robin, { after: d.messages[0].n })).d; assert.deepStrictEqual(d.messages.map(m => m.text), ['And bring cake']);
+    assert.strictEqual((await me(e, robin)).groups.fresh, undefined, 'seen');
+    const pid = (await J(await as(e, robin, '/group/share', { group: gid, plan: PLAN }))).d.pid;
+    assert.strictEqual((await say(ann, 'I can book', pid)).status, 200);
+    assert.strictEqual((await say(ann, 'x', '00000000-0000-4000-8000-000000000000')).d.error, 'gone');
+    assert.strictEqual((await talk(ann)).d.messages.pop().plan, pid);
+    await as(e, robin, '/group/unshare', { group: gid, plan: pid });
+    assert.strictEqual((await talk(ann)).d.messages.pop().plan, '', 'the message stays when the plan is no longer shared');
+  });
+
+  await t('messages: pages forwards and back, the oldest go first, deletions reach other phones, throttled', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const mid = e.DB.raw.prepare(`SELECT mid FROM group_members WHERE user_id = ?`).get(ann.id).mid;
+    const ins = e.DB.raw.prepare(`INSERT INTO group_messages (id, group_id, mid, text, at) VALUES (?, ?, ?, ?, 1)`);
+    for (let i = 0; i < G.MAX_TALK + 3; i++) ins.run(crypto.randomUUID(), gid, mid, 'm' + i);
+    assert.strictEqual((await J(await as(e, ann, '/group/say', { group: gid, text: 'last' }))).status, 200);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_messages`).get().n, G.MAX_TALK);
+    const p1 = (await J(await as(e, robin, '/group/talk', { group: gid }))).d;
+    assert.ok(p1.more && p1.messages.length === 50 && p1.messages[49].text === 'last');
+    const p0 = (await J(await as(e, robin, '/group/talk', { group: gid, before: p1.messages[0].n }))).d;
+    assert.strictEqual(p0.messages[49].n, p1.messages[0].n - 1);
+    const gone = p1.messages[10].id;
+    await as(e, robin, '/group/unsay', { group: gid, id: gone });
+    const d = (await J(await as(e, ann, '/group/talk', { group: gid, after: p1.messages[49].n, from: p1.messages[0].n }))).d;
+    assert.ok(!d.ids.includes(gone) && d.ids.length === 49);
+    let r; for (let i = 0; i < 60; i++) r = await J(await as(e, ann, '/group/say', { group: gid, text: 't' })); assert.strictEqual(r.status, 429);
+  });
+
+  await t('messages: delete, report and block; leaving takes your messages; the closed gate still lets you withdraw', async () => {
+    const { e, robin, ann, gid } = await withAnn();
+    const id1 = (await J(await as(e, ann, '/group/say', { group: gid, text: 'unkind thing' }))).d.id;
+    const id2 = (await J(await as(e, robin, '/group/say', { group: gid, text: 'hello' }))).d.id;
+    assert.strictEqual((await J(await as(e, ann, '/group/unsay', { group: gid, id: id2 }))).status, 403, "not someone else's");
+    assert.strictEqual((await J(await as(e, ann, '/group/report', { group: gid, id: id1 }))).d.error, 'own');
+    e.REMIND_FROM = 'DDR <plans@x>'; e.REMIND_REPLY = 'hello@x';
+    assert.strictEqual((await J(await as(e, robin, '/group/report', { group: gid, id: id1, reason: 'unkind' }))).d.already, false);
+    assert.strictEqual((await J(await as(e, robin, '/group/report', { group: gid, id: id1, reason: 'unkind' }))).d.already, true);
+    assert.strictEqual(mails.length, 1); assert.ok(mails[0].text.includes('unkind thing') && !mails[0].text.includes('example.com') && mails[0].to[0] === 'hello@x'); mails.length = 0;
+    const amid = (await mine(e, robin)).groups[0].members.find(m => !m.you).mid;
+    assert.strictEqual((await J(await as(e, robin, '/group/block', { group: gid, member: amid, on: true }))).status, 200);
+    let d = (await J(await as(e, robin, '/group/talk', { group: gid }))).d;
+    assert.deepStrictEqual([d.messages.map(m => m.text), d.blocked], [['hello'], [amid]]);
+    await as(e, ann, '/group/say', { group: gid, text: 'again' }); assert.strictEqual((await mine(e, robin)).groups[0].fresh, 0, 'blocked: not counted');
+    await as(e, robin, '/group/block', { group: gid, member: amid, on: false });
+    assert.strictEqual((await J(await as(e, robin, '/group/talk', { group: gid }))).d.messages.length, 3);
+    e.REMINDERS_TRY_TO = '';   // the trial closes
+    assert.strictEqual((await J(await as(e, ann, '/group/say', { group: gid, text: 'x' }))).d.error, 'not open');
+    assert.strictEqual((await J(await as(e, ann, '/group/unsay', { group: gid, id: id1 }))).status, 200);
+    await as(e, ann, '/group/leave', { group: gid });
+    d = (await J(await as(e, robin, '/group/talk', { group: gid }))).d; assert.deepStrictEqual(d.messages.map(m => m.text), ['hello']);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_reports`).get().n, 1, 'deleting does not undo a report');
+    e.DB.raw.prepare(`UPDATE group_reports SET at = 1`).run(); await W.tidy(e);
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_reports`).get().n, 0);
+    await as(e, robin, '/group/delete', { group: gid, confirm: true });
+    assert.strictEqual(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM group_messages`).get().n, 0);
+  });
+
+  await t('cleanText(): line breaks kept, direction marks and controls out, family emoji whole', () => {
+    assert.strictEqual(G.cleanText('a\n\n\n\nb \t c\u0007'), 'a\n\nb c');
+    assert.strictEqual(G.cleanText('👩‍👧 hi'), '👩‍👧 hi'); assert.strictEqual(G.cleanText('a\u200db'), 'a b');
+  });
+
   await t('cleanName(): one line, no control or direction characters, length in characters', () => {
     assert.strictEqual(G.cleanName('  a\r\n b  ', 10), 'a b');
     assert.strictEqual(G.cleanName('\u2066x\u2069', 10), 'x');

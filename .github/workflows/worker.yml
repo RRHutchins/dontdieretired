@@ -13,7 +13,7 @@ name: Accounts worker
 on:
   push:
     branches: [main]
-    paths: ["worker/**", "static/list-store.js", "tools/test_accounts.js", "tools/test_plus.js", "tools/test_gifts.js", "tools/test_feed.js", "tools/test_remind.js", "tools/test_groups.js", "tools/d1_stub.js", "static/planner.js", "tools/planner.py", ".github/workflows/worker.yml"]
+    paths: ["worker/**", "static/list-store.js", "tools/test_accounts.js", "tools/test_plus.js", "tools/test_gifts.js", "tools/test_feed.js", "tools/test_remind.js", "tools/test_groups.js", "tools/test_sky.js", "tools/test_weather.js", "static/sky.js", "tools/d1_stub.js", "static/planner.js", "tools/planner.py", ".github/workflows/worker.yml"]
   workflow_dispatch:
     inputs:
       rotate_webhook:
@@ -44,6 +44,8 @@ jobs:
       - run: node tools/test_feed.js
       - run: node tools/test_remind.js
       - run: node tools/test_groups.js
+      - run: node tools/test_sky.js
+      - run: node tools/test_weather.js
   deploy:
     needs: test
     runs-on: ubuntu-latest
@@ -62,6 +64,7 @@ jobs:
           MODE_VAR: ${{ vars.PLUS_STRIPE_MODE }}
           REMIND_VAR: ${{ vars.PLUS_REMINDERS }}
           GROUPS_VAR: ${{ vars.PLUS_GROUPS }}
+          WEATHER_VAR: ${{ vars.PLUS_WEATHER }}
         run: |
           missing=""
           [ -n "$CLOUDFLARE_API_TOKEN" ] || missing="$missing CLOUDFLARE_API_TOKEN"
@@ -94,6 +97,12 @@ jobs:
             ""|try) echo "groups=try" >> "$GITHUB_OUTPUT";;
             *) echo "::error::PLUS_GROUPS must be live or try (or not set): nothing deployed"; exit 1;;
           esac
+          # §6x row 23: forecasts outside the US (MET Norway) only once Robin has accepted its terms and set PLUS_WEATHER to met
+          case "$WEATHER_VAR" in
+            met) echo "::notice::MET Norway forecasts ON (PLUS_WEATHER=met)"; echo "weather=met" >> "$GITHUB_OUTPUT";;
+            ""|us) echo "weather=us" >> "$GITHUB_OUTPUT";;
+            *) echo "::error::PLUS_WEATHER must be met or us (or not set): nothing deployed"; exit 1;;
+          esac
       - if: steps.ready.outputs.go == 'yes'
         uses: actions/setup-node@v4
         with:
@@ -107,6 +116,7 @@ jobs:
           MODE: ${{ steps.ready.outputs.mode }}
           REMIND: ${{ steps.ready.outputs.remind }}
           GROUPS: ${{ steps.ready.outputs.groups }}
+          WEATHER: ${{ steps.ready.outputs.weather }}
         run: |
           echo "$D1_DATABASE_ID" | grep -Eq '^[0-9a-f-]{36}$' || { echo "::error::D1_DATABASE_ID is not a database id"; exit 1; }
           sed -i "s/00000000-0000-0000-0000-000000000000/$D1_DATABASE_ID/" wrangler.toml
@@ -117,6 +127,8 @@ jobs:
           grep -q '^REMINDERS_LIVE = "0"$' wrangler.toml || { echo "::error::wrangler.toml must say REMINDERS_LIVE = \"0\""; exit 1; }
           if [ "$REMIND" = "live" ]; then sed -i 's/^REMINDERS_LIVE = "0"$/REMINDERS_LIVE = "1"/' wrangler.toml; fi
           grep '^REMINDERS_LIVE = ' wrangler.toml
+          grep -q '^WEATHER_MET = "0"$' wrangler.toml || { echo "::error::wrangler.toml must say WEATHER_MET = \"0\""; exit 1; }
+          if [ "$WEATHER" = "met" ]; then sed -i 's/^WEATHER_MET = "0"$/WEATHER_MET = "1"/' wrangler.toml; fi
           grep -q '^GROUPS_LIVE = "0"$' wrangler.toml || { echo "::error::wrangler.toml must say GROUPS_LIVE = \"0\""; exit 1; }
           if [ "$GROUPS" = "live" ]; then sed -i 's/^GROUPS_LIVE = "0"$/GROUPS_LIVE = "1"/' wrangler.toml; fi
           grep '^GROUPS_LIVE = ' wrangler.toml

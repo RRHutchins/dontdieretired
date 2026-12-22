@@ -332,6 +332,8 @@
     const R = raceOf(urlRace);
     if (/^\d{4}-\d{2}-\d{2}$/.test(on) && P.parse(on) && on >= today) { setWhen({ date: on }); sug.textContent = (R ? 'For ' + R.name + ': the' : 'The') + ' race day from the race page you came from: ' + dayText(on) + ' ' + on.slice(0, 4) + '. Check it on the organiser\'s page before you book.'; }
     else if (R) sug.textContent = 'For ' + R.name + ': choose its day from the organiser\'s page. The plan adds the entry dates the organiser has posted, or a step to check them.';
+    // "Plan it" on When it's right (§6x row 23) arrives with ?on=…&from=right; one of the site's own suggested days
+    if (/[?&]from=right(&|$)/.test(location.search) && !R && on >= today && P.parse(on)) sug.textContent = 'The day When it’s right picked out: ' + dayText(on) + ' ' + on.slice(0, 4) + '. Change it if another suits you better.';
   }
   function paintList() {   // the page's own Save for later / In my year line (static/list.js), drawn before the plan was saved
     if (window.DDRListPaint) window.DDRListPaint();

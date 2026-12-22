@@ -54,6 +54,9 @@
      ballot dates. Only with a date or month and a saved plan; same shape as a catalogue id. It belongs to the plan, like
      `with`: a new plan without it, or removing the plan, clears it; changing the date on the list keeps it. Not part of the
      plan's identity. Newest wins in a merge, like the rest of the item.
+   - How it went (RUNBOOK §6x row 25, 22 Dec 2026; additive, still version 1, FIELDS 10): `felt` ('more' | 'glad' | 'no', or ''
+     for not said) on a done item only: the reader's one tap after doing it, used by static/planner.js to choose better
+     suggestions. Leaving 'done' clears it. Never shared with a group. Newest wins in a merge, like the rest of the item.
    - Plan together (RUNBOOK §6x row 12, 21 Dec 2026): no change to the stored list and no FIELDS change. A member can share
      one of their saved plans with a group; what is shared is a copy of the plan's identity only, made by sharedPlan(item):
      { cid, date | month, until, plan_made, level, race } (cleaned exactly as clean() cleans an item, so the Worker and the
@@ -66,9 +69,9 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   const KEY = 'ddr_list', VERSION = 1;
   // FIELDS counts the additive changes made inside version 1 (My year, ticks and moves, training level, where, until,
-  // with, done_on, year, race). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
+  // with, done_on, year, race, felt). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
   // than drop a field it does not know (day 13 review).
-  const FIELDS = 9;
+  const FIELDS = 10;
   const STATUSES = ['want', 'planned', 'doing', 'done'];
   const now = () => new Date().toISOString();
   const localDay = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
@@ -76,7 +79,7 @@
   const str = (v, n) => (typeof v === 'string' ? v : '').slice(0, n);
   const DAY = /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, MONTH = /^\d{4}-(0[1-9]|1[0-2])$/;
   const CID = /^[a-z0-9-]{1,80}$/;
-  const STEP = /^[a-z0-9-]{1,40}$/, MAX_STEPS = 300, LEVELS = ['starter', 'active', 'advanced'];
+  const STEP = /^[a-z0-9-]{1,40}$/, MAX_STEPS = 300, LEVELS = ['starter', 'active', 'advanced'], FELT = ['more', 'glad', 'no'];
   // per-step marks on a saved plan: { stepId: { done: bool, at } } or { stepId: { date: 'YYYY-MM-DD' | '', at } }
   function cleanMarks(m, field) {
     const out = {};
@@ -141,9 +144,10 @@
       o.with = (o.date || o.month) && o.plan_made && typeof it.with === 'string' && CID.test(it.with) && it.with !== o.id ? it.with : '';
       o.race = (o.date || o.month) && o.plan_made && typeof it.race === 'string' && CID.test(it.race) ? it.race : '';
       o.done_on = o.status === 'done' && typeof it.done_on === 'string' && DAY.test(it.done_on) ? it.done_on : '';
+      o.felt = o.status === 'done' && FELT.includes(it.felt) ? it.felt : '';
       // a removed item keeps only what a merge needs (so the removal reaches other devices); its plan, notes and
       // place go, so removed things never pile up in an account (Planner Plus day 13 review)
-      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', race: '', done_on: '' });
+      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', race: '', done_on: '', felt: '' });
     });
     return out;
   }
@@ -218,7 +222,8 @@
     ['status', 'date', 'note', 'title'].forEach(k => { if (k in changes) it[k] = changes[k]; });
     // Done this year (§6x row 3): the reader's own day it was marked done; kept if it was done already, gone if not done now
     if (it.status === 'done' && !wasDone) count('item_done');
-    if (it.status === 'done') { if (!wasDone) it.done_on = DAY.test(changes.done_on || '') ? changes.done_on : localDay(); } else it.done_on = '';
+    if (it.status === 'done') { if (!wasDone) it.done_on = DAY.test(changes.done_on || '') ? changes.done_on : localDay(); } else { it.done_on = ''; it.felt = ''; }
+    if ('felt' in changes && it.status === 'done') it.felt = FELT.includes(changes.felt) ? changes.felt : '';
     if (changes.date) it.month = '';   // a day chosen on the list replaces a month
     if (!spanOk(it.date, it.until)) it.until = '';   // a last day must still follow the first
     if (planKey(it) !== key) { it.ticks = {}; it.moves = {}; }   // a new date is a new plan: old ticks and moves do not carry over
@@ -410,7 +415,7 @@
     return sync({ replace: how === 'replace' });
   }
   // "Sign out and remove my list from this browser": the copy on the account is untouched
-  function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_c_made'); localStorage.removeItem(KEY + '_c_ret'); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
+  function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_c_made'); localStorage.removeItem(KEY + '_c_ret'); localStorage.removeItem('ddr_place'); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
 
   return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, MAX_STEPS, empty, clean, merge, mergeMarks, sharedPlan, sameShared, okStep, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
 });
