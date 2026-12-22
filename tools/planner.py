@@ -299,6 +299,10 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         assert "kit_early" not in c or (c["kit_early"] is True and c.get("kit")), f"challenge {cid}: kit_early is true, and only with a kit list"
         if "start_at" in c:
             assert isinstance(c["start_at"], list) and len(c["start_at"]) == len(c["start"]) and all(x in START_AT for x in c["start_at"]), f"challenge {cid}: start_at needs one of {START_AT} per start step"
+        # §6x row 18 (22 Dec 2026): `start_pick`, the start steps that are about choosing an event ("Pick a race in our
+        # finder…"). A plan made from one event's page ("Plan this race / ride / swim") leaves them out: the reader has chosen.
+        if "start_pick" in c:
+            assert isinstance(c["start_pick"], list) and c["start_pick"] and all(isinstance(i, int) and 0 <= i < len(c["start"]) for i in c["start_pick"]), f"challenge {cid}: start_pick lists start step numbers (from 0)"
         where = None
         if "where" in c:   # the activity's own place (Planner Plus day 8), from its official page
             w = c["where"]
@@ -356,7 +360,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),
             "where": where, "country": country, "area": c.get("place_label", ""),
-            "start": c["start"], "start_at": c.get("start_at"), "kit_early": bool(c.get("kit_early")), "safety": c.get("safety", ""),
+            "start": c["start"], "start_at": c.get("start_at"), "start_pick": c.get("start_pick") or [], "kit_early": bool(c.get("kit_early")), "safety": c.get("safety", ""),
             "links": [{"label": l["label"], "url": l["url"], "region": l.get("region", "any")} for l in c["links"] if l["url"].lower().rstrip("/") not in fnd],
             "finders": finders,
             "book": [{"label": b["label"], "why": b["why"], "url": b["url"], "aff": b.get("aff")} for b in c.get("book") or []],

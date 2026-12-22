@@ -49,6 +49,11 @@ facets:
   entry: {open: Open entry (first come), ballot: Ballot or lottery, charity: Charity or donation place, qualifier: Qualifying slot from another race, license: Race license or federation membership needed, application: Application or exemption}
   series: {ironman: IRONMAN, ironman-70-3: IRONMAN 70.3, challenge: Challenge Family, xterra: XTERRA (off-road), extreme: Extreme triathlon, independent: Independent race}
 activities: [first-triathlon, do-a-duathlon, try-aquathlon]
+# §6x row 18 (22 Dec 2026): "Plan this {word}" for single-day events with a distance in range, trained by the engine.
+plans:
+- activity: first-triathlon
+  km: [23, 30]
+  note: Our training plan is for a first sprint triathlon (about a 750 m swim, 20 km ride and 5 km run), close to the sprint distance this race offers, and it is written for people who can already swim 400 metres without stopping.
 events:
 - id: challenge-roth
   name: DATEV Challenge Roth
@@ -224,6 +229,8 @@ events:
   more:
   - {label: 'St. Anthony''s Triathlon: Olympic Triathlon', url: 'https://satriathlon.com/olympic-triathlon/', checked: '2026-12-22'}
   - {label: 'St. Anthony''s Triathlon: Sprint Triathlon', url: 'https://satriathlon.com/sprint-triathlon/', checked: '2026-12-22'}
+  entry_dates:
+  - {date: '2027-04-24', what: 'Registration closes (3:30PM)', url: 'https://satriathlon.com/', checked: '2026-12-22'}
 - id: xterra-world-championship
   name: XTERRA World Championship
   series: xterra

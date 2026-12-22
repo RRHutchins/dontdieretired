@@ -1100,6 +1100,22 @@ t('races: every race a plan can be for has an id, a name, the organiser\'s https
     }
   }
 });
+t('§6x row 18: rides, swims and sprint triathlons offer plans; a plan for one event leaves out the "pick an event" start steps, a plan without one keeps them', () => {
+  for (const id of ['ride-a-sportive', 'open-water-swim', 'first-triathlon', 'run-a-marathon']) {
+    const a = acts.find(x => x.id === id);
+    assert.ok(a && (a.races || []).length && (a.start_pick || []).length, `${id}: races to plan for and start_pick`);
+    const r = a.races[0], day = '2027-10-16';   // a day far enough off for any engine plan; the race need not be on it
+    const withRace = P.build(a, data, { date: day, level: 'active', today: RACEDAY, race: r.id });
+    const plain = P.build(a, data, { date: day, level: 'active', today: RACEDAY });
+    assert.ok(withRace.status === "ok" && plain.status === "ok", `${id}: plans build for ${r.id} on ${day}`);
+    for (const i of a.start_pick) {
+      assert.ok(!withRace.steps.some(s => s.id === 'start-' + i), `${id}: start-${i} left out for ${r.id}`);
+      if (!(a.event && i > 0)) assert.ok(plain.steps.some(s => s.id === 'start-' + i), `${id}: start-${i} kept with no event chosen`);
+    }
+    const bad = P.build(a, data, { date: day, level: 'active', today: RACEDAY, race: 'no-such-race' });
+    if (bad.status === 'ok') assert.deepStrictEqual(bad.steps.map(s => s.id).filter(x => x.startsWith('start-')), plain.steps.map(s => s.id).filter(x => x.startsWith('start-')), `${id}: an unknown race changes nothing`);
+  }
+});
 t('races: a plan that keeps its race gets that race\'s dated steps (with when we checked) on any day, or one "check the entry dates" step; never another race\'s', () => {
   let dated = 0, checks = 0, months = 0;
   for (const a of raceHubs) for (const r of a.races) {

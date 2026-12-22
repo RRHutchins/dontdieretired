@@ -47,6 +47,11 @@ facets:
   entry: {open: Open entry (first come), register: Register with the organiser (see its rules), ballot: Ballot or lottery, charity: Charity place, qualifier: Qualifying swim or proof of experience, application: 'Application, selection or pilot booking'}
   series: {mass: Mass-participation event, crossing: Crossing or point-to-point swim, solo: Solo or relay channel swim, independent: Other}
 activities: [open-water-swim, swim-the-great-north-swim, swim-the-channel-in-a-relay]
+# §6x row 18 (22 Dec 2026): "Plan this {word}" for single-day events with a distance in range, trained by the engine.
+plans:
+- activity: open-water-swim
+  km: [1.4, 1.9]
+  note: Our training plan is for a first open water swim of about a mile (1.6 km), close to one of the distances this swim offers, and it is written for swimmers who can already swim 400 metres without stopping.
 events:
 - id: great-north-swim
   name: Great North Swim
@@ -712,6 +717,9 @@ events:
   link: {label: 'RunSignup: Great Chesapeake Bay 4.4 Mile Swim & 1 Mile Bay Challenge', url: 'https://runsignup.com/Race/MD/StevensvilleLibbysCoastalKitchen/2021GreatChesapeakeBay44MileSwim1MileBayChallenge', checked: '2026-12-14'}
   more:
   - {label: 'RunSignup: 4.4 Mile Swim Doc Instructions', url: 'https://runsignup.com/Race/2021GreatChesapeakeBay44MileSwim1MileBayChallenge/Page/4-4-Mile-Swim-Doc-Instructions', checked: '2026-12-14'}
+  entry_dates:
+  - {date: '2027-01-01', what: '1 Mile Bay Challenge registration opens (12:00am EST)', url: 'https://runsignup.com/greatchesapeakebayswim', checked: '2026-12-22'}
+  - {date: '2027-06-10', what: '1 Mile Bay Challenge registration ends (11:59pm EDT)', url: 'https://runsignup.com/Race/Events/MD/StevensvilleLibbysCoastalKitchen/2021GreatChesapeakeBay44MileSwim1MileBayChallenge', checked: '2026-12-22'}
 - id: boston-light-swim
   name: Boston Light Swim
   series: crossing
@@ -1159,6 +1167,9 @@ events:
     label: 'Oceans 8: Home'
     url: https://oceans8swim.co.za/
     checked: '2026-12-20'
+  entry_dates:
+  - {date: '2026-12-31', what: 'Early bird entries close (all distances)', url: 'https://oceans8swim.co.za/', checked: '2026-12-22'}
+  - {date: '2027-05-25', what: 'Regular entries for the 1 Mile close', url: 'https://oceans8swim.co.za/', checked: '2026-12-22'}
 - id: cole-classic
   name: Cole Classic
   series: mass
@@ -1191,6 +1202,8 @@ events:
   link: {label: 'Race Roster: Portsea Swim Classic - Saturday 16 January 2027', url: 'https://raceroster.com/events/2027/165192/portsea-swim-classic-2027', checked: '2026-12-22'}
   more:
   - {label: 'Portsea SLSC: Schedule & Overview of the Day', url: 'https://portseasurf.com.au/portsea-swim-classic/schedule-overview-of-the-day', checked: '2026-12-22'}
+  entry_dates:
+  - {date: '2027-01-10', what: 'Online registration closes', url: 'https://portseasurf.com.au/portsea-swim-classic/', checked: '2026-12-22'}
 - id: roberton-island-hop
   name: Roberton Island Hop
   series: crossing

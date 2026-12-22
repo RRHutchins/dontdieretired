@@ -625,7 +625,10 @@
     const startStrand = t => (strands.has('book') && BOOKISH.test(t) ? 'book' : 'learn');
     let dayDetail = '', travelOwn = false;
     const trainNotes = [];
+    // §6x row 18 (22 Dec 2026): a plan made from one event's page leaves out the start steps about choosing an event (start_pick)
+    const forRace = !!(opts.race && (a.races || []).some(r => r.id === opts.race));
     st.forEach((t, i) => {
+      if (forRace && (a.start_pick || []).indexOf(i) >= 0) return;
       if (a.event && i > 0 && TRAINING.test(t)) { trainNotes.push(t); return; }   // kept, with the engine's training step
       const last = i === st.length - 1;
       const name = a.start_at ? a.start_at[i] : i === 0 ? 'first' : i === 1 ? 'second' : last && lastOnDay ? 'day' : last && lastAfter ? 'after_start' : 'ongoing';

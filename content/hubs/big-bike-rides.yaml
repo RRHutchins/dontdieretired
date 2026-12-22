@@ -47,6 +47,11 @@ facets:
   entry: {open: Open entry (first come), register: Register with the organiser (see its rules), ballot: Ballot or lottery, charity: Charity place, tour: Travel package or tour operator, qualifier: Qualifying rides needed}
   series: {sportive: Sportive or challenge ride, gran-fondo: Gran fondo (timed and ranked), charity: Charity ride, tour: Multi-day ride, audax: Audax or randonnée, independent: Other}
 activities: [ride-a-sportive, ride-the-etape-du-tour, ride-the-fred-whitton-challenge]
+# §6x row 18 (22 Dec 2026): "Plan this {word}" for single-day events with a distance in range, trained by the engine.
+plans:
+- activity: ride-a-sportive
+  km: [90, 112]
+  note: Our training plan is for a first ride of about 100 km (62 miles), close to one of the distances this ride offers, and it is written for riders who can already ride for an hour comfortably.
 events:
 - id: etape-du-tour
   name: L'Étape du Tour de France
@@ -86,6 +91,8 @@ events:
   more:
   - {label: 'Maratona dles Dolomites: Maratona course 138km', url: 'https://www.maratona.it/en/138km', checked: '2026-11-20'}
   - {label: 'Maratona dles Dolomites: Conditions of entry', url: 'https://www.maratona.it/en/conditionsofentry-2027', checked: '2026-11-20'}
+  entry_dates:
+  - {date: '2027-03-18', what: 'Sale of a further 200 charity registrations opens at 6 p.m. (Italian time)', url: 'https://www.maratona.it/en/deadlines2027', checked: '2026-12-22'}
 - id: marmotte-granfondo-alpes
   name: Marmotte Granfondo Alpes
   series: gran-fondo
@@ -1420,6 +1427,9 @@ events:
   link: {label: 'Organizer: Golden Homes Le Race', url: 'https://lerace.co.nz', checked: '2026-12-22'}
   more:
   - {label: 'Le Race: event information', url: 'https://lerace.co.nz/?p=205', checked: '2026-12-22'}
+  entry_dates:
+  - {date: '2027-03-05', what: 'Entries must be received by 11.59 pm; entries after this pay a late fee', url: 'https://lerace.co.nz/?p=205', checked: '2026-12-22'}
+  - {date: '2027-03-19', what: 'Entries close at 6pm (the day before the ride, in the programme)', url: 'https://www.lerace.co.nz/event/programme', checked: '2026-12-22'}
 guides:
 - slug: your-first-sportive
   title: 'Your first sportive: how big organised bike rides work'
