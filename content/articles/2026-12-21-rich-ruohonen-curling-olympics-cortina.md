@@ -23,7 +23,10 @@ social_text: |-
 
   Would you give curling a try?
 social_reviewed: "2026-12-21, Claude Sonnet (writer: Claude Opus)"
-photo_social: false  # no photo yet; queued for the Photos workflow on 21 Dec 2026, and today's pack goes out before one can be checked (§6l)
+photo_file: "File:Curling in East York.jpg"
+photo_caption: "Curling stones in the house at the East York Curling Club in Toronto, 2009. The picture is not from Cortina."
+photo_alt: "Four granite curling stones, two with blue handles and two with red, resting on the ice around the red and blue rings of the house."
+photo_social: false  # photo chosen 22 Dec 2026, after the 21 Dec pack was in the Buffer window (§6d)
 lesson: "Staying in the game through the near-misses is what puts you on the ice when the chance finally comes."
 standfirst: "Rich Ruohonen, 54, a personal injury lawyer from Minnesota, first chased an Olympic place in 1988. In February he threw two stones in Cortina, the oldest American to compete at a Winter Games, and in the spring he won a world title."
 summary: "How Rich Ruohonen kept curling through six Olympic near-misses, found a new role on a team of curlers in their twenties, threw two stones at the 2026 Winter Olympics and then won the World Senior Men's Championship, how he trains for it, and how to try curling yourself at a Learn to Curl session in the US or the UK."
