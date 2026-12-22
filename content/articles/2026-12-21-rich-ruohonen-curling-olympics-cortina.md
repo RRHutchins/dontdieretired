@@ -26,6 +26,7 @@ social_reviewed: "2026-12-21, Claude Sonnet (writer: Claude Opus)"
 photo_file: "File:Curling in East York.jpg"
 photo_caption: "Curling stones in the house at the East York Curling Club in Toronto, 2009. The picture is not from Cortina."
 photo_alt: "Four granite curling stones, two with blue handles and two with red, resting on the ice around the red and blue rings of the house."
+photo_checked: 2026-12-22
 photo_social: false  # photo chosen 22 Dec 2026, after the 21 Dec pack was in the Buffer window (§6d)
 lesson: "Staying in the game through the near-misses is what puts you on the ice when the chance finally comes."
 standfirst: "Rich Ruohonen, 54, a personal injury lawyer from Minnesota, first chased an Olympic place in 1988. In February he threw two stones in Cortina, the oldest American to compete at a Winter Games, and in the spring he won a world title."
