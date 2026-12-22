@@ -1,10 +1,12 @@
-# Guidance engine report (2026-12-21)
+# Guidance engine report (2026-12-22)
 
-194 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+196 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
 **5. Official health body or international consensus**
+- NHS, *Osteoporosis - Prevention (page last reviewed 13 October 2022)* (2022). Opened 2026-12-22.
+- National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health, *Exercise for Your Bone Health* (2026). Opened 2026-12-22.
 - UK Chief Medical Officers (Department of Health and Social Care), *UK Chief Medical Officers' physical activity guidelines* (2019). Opened 2026-10-27.
 - NHS (Better Health), *Couch to 5K running plan* (2026). Opened 2026-10-27.
 - NHS, *Blisters (last reviewed 22 November 2023)* (2023). Opened 2026-10-27.
@@ -226,6 +228,7 @@
 | core | 17 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k, cleveland-clinic-tri-beginner |
 | core | 17 | taper | In the final two weeks, cut your training volume by roughly 40 to 60 per cent while keeping the same number of sessions and some of the same effort, so you arrive fresh. | bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner, lme-bighalf-medical, higdon-half-novice1 |
 | core | 16 | key session | Before a multi-day trip, practise long days back to back, such as a long walk on Saturday and another on Sunday, so you know how your body copes with the second day. | bmc-long-distance, ldwa-trailwalker, cicerone-hill-fit, cyclinguk-first-touring, rtc-first-long-ride, apoc-what-to-expect |
+| core | 15 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019, nhs-osteoporosis-prevention, niams-exercise-bones |
 | core | 15 | altitude | See your GP or a travel clinic before a high-altitude trip, especially if you have a health condition or have had altitude sickness before; they can discuss preventive medicine. Make sure your insurance covers evacuation. | nhs-altitude, nathnac-altitude, cdc-altitude |
 | core | 15 | on the day | Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, swimeng-hot-weather, swt-snorkel-safety, nps-buis-safety, swimeng-ow-tips, rnli-cold-water-dipping |
 | core | 14 | warning signs | In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. | rnli-cold-water-2025, swimeng-stay-safe, rnli-float, swimeng-hot-weather, oss-cold-water, rnli-cold-water-dipping, nws-cold-water, british-rowing-cold-water |
@@ -315,7 +318,6 @@
 | core | 6 | before you start | Galicia's public pilgrim hostels cannot be booked; beds are given out on arrival, for one night only, with priority to pilgrims with physical limitations and then to walkers. Most private albergues and hotels take reservations, and popular routes get busy from May to September, so book ahead if you need a bed. | xunta-public-hostels, apoc-where-to-sleep |
 | core | 6 | before you start | Step up through shorter ultras before a 100 km. Vert.run's guide sets the starting point at one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, with four to seven hours of running a week and a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2, cts-new-ultrarunner |
 | core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
-| core | 5 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019 |
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
 | core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |

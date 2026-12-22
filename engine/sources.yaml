@@ -8,6 +8,22 @@
 #   1  general media, commercial or personal sites (used only to find better sources; never enough on its own)
 # `independent` groups sources that are really one voice (e.g. two NHS pages): agreement counts once per group.
 sources:
+  - id: nhs-osteoporosis-prevention
+    tier: 5
+    group: nhs
+    publisher: NHS
+    title: Osteoporosis - Prevention (page last reviewed 13 October 2022)
+    year: 2022
+    url: https://www.nhs.uk/conditions/osteoporosis/prevention/
+    opened: '2026-12-22'
+  - id: niams-exercise-bones
+    tier: 5
+    group: nih-niams
+    publisher: National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health
+    title: Exercise for Your Bone Health
+    year: 2026
+    url: https://www.niams.nih.gov/health-topics/exercise-your-bone-health
+    opened: '2026-12-22'
   - id: cmo-2019
     tier: 5
     group: uk-cmo
