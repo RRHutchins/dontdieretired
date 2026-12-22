@@ -11,7 +11,7 @@ category: think
 label: Courses and creative holidays
 h1: "Courses and creative holidays: learn a craft, an art or a skill"
 seo_title: 'Craft courses and creative holidays: course finder'
-description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling and cookery, in the UK and US, from providers' own pages.
+description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling, music and cookery, in the UK, Ireland, the US, Canada and Europe, from providers' own pages.
 lead: A day at the wheel, a weekend of letter carving or a week in a craft school's studios with your meals cooked for you. Here is what each provider runs, who it is for and, where they list it, what it costs, from their own pages.
 gift_text: A place on a course is a present that lasts. Several providers here sell gift vouchers or gift cards on their own sites; the finder says what each runs and what the fee covers.
 intro:
@@ -37,6 +37,173 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: rick-stein-cookery-school-padstow
+  name: Seafood and cookery courses in Padstow
+  provider: Rick Stein's Cookery School
+  place: Padstow, Cornwall
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  - weekend
+  stay:
+  - non-residential
+  offer: Cookery courses in Padstow, from half a day to two days. Courses listed include Two-Day Kitchen Skills, One-Day Unusual Species of the Sea and an Oyster & Champagne Masterclass marked new for 2027; professional courses are due to launch in 2027.
+  price: 'Two-Day Kitchen Skills £400; One-Day Unusual Species of the Sea £220; Oyster & Champagne Masterclass (half day) £125.'
+  note: The course page lists courses with prices but, on the day we looked, no dates; check the school's site for dates and booking.
+  link:
+    label: "Rick Stein's Cookery School: Courses"
+    url: https://rickstein.com/school/courses
+    checked: '2026-12-22'
+  activity: go-to-cookery-school
+  price_checked: '2026-12-22'
+- id: bread-ahead-bread-bakery-workshop
+  name: Bread Bakery Workshop
+  provider: Bread Ahead
+  place: Borough Market and Wembley, London
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Bread Ahead says this workshop is suitable for all levels of experience.
+  offer: A full-day bread workshop (10am to 4.30pm, six and a half hours, lunch included) in which you make four breads, ciabatta, soda bread, focaccia and a white country loaf, at Bread Ahead's Borough Market or Wembley school. Dates are listed for January and February 2027.
+  price: '£240 per person (dates in January and February 2027; some already sold out).'
+  note: Children under 12 cannot attend, and under-18s must come with a paying adult. Cancellation terms are in Bread Ahead's full terms and conditions, not on the course page.
+  link:
+    label: 'Bread Ahead: Bread Bakery Workshop'
+    url: https://www.breadahead.com/product/bbw
+    checked: '2026-12-22'
+  activity: take-a-bread-making-class
+  price_checked: '2026-12-22'
+- id: light-and-land-photography-tours
+  name: Photography tours with a tutor
+  provider: Light & Land
+  place: The Lake District (England) and the Outer Hebrides (Scotland), among other destinations
+  country: UK
+  continent: uk
+  subject:
+  - photography
+  - outdoor
+  length:
+  - week
+  stay:
+  - residential
+  offer: Photography tours with tuition from the photographers who lead them. For example, The Lake District in Spring (20 to 24 April 2027, four nights) is tutored by Verity Milligan, limited to six places, and covers lakes from Ullswater to Wastwater.
+  price: 'The Lake District in Spring, 20 to 24 April 2027: £2,199 (deposit £400); fully booked with a waiting list when we looked.'
+  note: On that tour the price covers single-occupancy rooms, breakfasts, transport during the tour and tuition; travel to the hotel, other meals and insurance are extra. It is graded Moderate (Light & Land recommends a reasonable level of mobility and comfort walking for extended periods), and Light & Land asks you to contact it first about any fitness or mobility concerns. Each tour page gives its own grade, inclusions and places left.
+  link:
+    label: 'Light & Land: The Lake District in Spring Photography Tour'
+    url: https://www.lightandland.co.uk/photography-tours/the-lake-district-photography-tour-apr-27
+    checked: '2026-12-22'
+  more:
+  - label: 'Light & Land: The Outer Hebrides Photography Tour (April 2027)'
+    url: https://www.lightandland.co.uk/photography-tours/the-outer-hebrides-photography-tour-apr-2027
+    checked: '2026-12-22'
+  activity: learn-landscape-photography
+  price_checked: '2026-12-22'
+- id: cambridge-creative-writing-retreat-madingley
+  name: Creative Writing Retreat at Madingley Hall
+  provider: University of Cambridge Professional and Continuing Education (PACE)
+  place: Madingley Hall, near Cambridge
+  country: England
+  continent: uk
+  subject:
+  - writing
+  length:
+  - weekend
+  stay:
+  - residential
+  - non-residential
+  offer: A weekend writing retreat that balances tutor-led sessions with time to work on your own project, small-group workshops, discussion and sharing your work with the group. The next retreat listed is 30 April to 2 May 2027 (apply by 11 April 2027).
+  price: 'Home fee for 30 April to 2 May 2027: £475.'
+  note: Participants may have different amounts of writing experience and be at different stages of a project. PACE's weekend courses run from Friday evening to Sunday lunchtime; you can book a room at Madingley Hall, or stay elsewhere and come to the sessions, with lunch and dinner included in the course price.
+  link:
+    label: 'Cambridge PACE: Creative Writing Retreat'
+    url: https://www.pace.cam.ac.uk/courses/creative-writing-retreat
+    checked: '2026-12-22'
+  more:
+  - label: 'Cambridge PACE: Weekend courses'
+    url: https://www.pace.cam.ac.uk/course-type/weekend-courses
+    checked: '2026-12-22'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-22'
+- id: music-summer-school-and-festival-holt
+  name: Residential music summer school
+  provider: The Music Summer School and Festival (Summer School Foundation)
+  place: Gresham's School, Holt, Norfolk
+  country: England
+  continent: uk
+  subject:
+  - music
+  stay:
+  - residential
+  offer: A music summer school and festival, presented by the Summer School Foundation (formerly the Dartington International Summer School Foundation), with courses in choir and vocal ensembles, opera scenes, jazz and improvisation, chamber music, baroque and early music, wind and string ensembles, folk, composition, dance and tango music, instrumental and vocal workshops and masterclasses, plus concerts, talks and events every day. In 2027 it runs from 31 July to 14 August.
+  note: The school says participants come at all ages and stages of experience, and there is residential accommodation at Gresham's. Fees and the 2027 booking date were not on the page we opened; the booking link still pointed to 2026 registration.
+  link:
+    label: 'The Music Summer School and Festival: About'
+    url: https://www.mssf.org.uk/about-us/
+    checked: '2026-12-22'
+  activity: play-chamber-music
+- id: sitka-center-art-and-ecology-workshops
+  name: Art, craft, writing and nature workshops on the Oregon coast
+  provider: Sitka Center for Art and Ecology
+  place: Otis, on the Oregon coast
+  country: USA
+  continent: us
+  subject:
+  - painting
+  - wood-metal
+  - textiles
+  - jewellery
+  - photography
+  - music
+  - writing
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Sitka says its workshop program welcomes people of all experience levels and backgrounds.
+  offer: Workshops on the Oregon coast that its home page says are taught by professional instructors, in painting, drawing, music, nature, woodworking, sculpture, fiber arts, jewelry, metalwork, photography, printmaking and writing, in a season that its visitor page says runs from June to September. For 2027, members-first registration opens on 23 February and public registration on 9 March.
+  note: Sitka cannot put workshop participants up overnight; its visitor page points to lodging in Neskowin, Lincoln City and Pacific City. Bring your own lunch (coffee and tea are free). Cancel 21 or more days ahead for a full refund less an administrative fee, 14 to 20 days ahead for half; under 14 days, no refund.
+  link:
+    label: 'Sitka Center: Workshops'
+    url: https://www.sitkacenter.org/workshops
+    checked: '2026-12-22'
+  more:
+  - label: 'Sitka Center for Art and Ecology'
+    url: https://sitkacenter.org/
+    checked: '2026-12-22'
+  - label: 'Sitka Center: Plan Your Visit'
+    url: https://sitkacenter.org/plan-your-trip/
+    checked: '2026-12-22'
+  activity: learn-to-draw
+- id: sewanee-writers-conference
+  name: Twelve-day writers' conference
+  provider: Sewanee Writers' Conference
+  place: Sewanee
+  country: USA
+  continent: us
+  subject:
+  - writing
+  length:
+  - longer
+  stay:
+  - residential
+  offer: A twelve-day conference in fiction, poetry, nonfiction and playwriting, 13 to 25 July 2027. You apply to take part; once accepted, you can submit a manuscript for workshop and list your choices of faculty reader. You must attend the whole conference and be 21 or over by its start.
+  price: '2027: tuition, room and board $3,000 for every participant (the conference says this is 40% of the actual cost); some need-based aid on request.'
+  note: Applications close on 1 March and decisions are emailed on 15 April (the page does not give the year); it said no calls were open when we looked.
+  link:
+    label: "Sewanee Writers' Conference (Submittable)"
+    url: https://sewaneewritersconference.submittable.com
+    checked: '2026-12-22'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-22'
 - id: west-dean-college-short-courses
   name: West Dean College short courses
   provider: West Dean College of Arts and Conservation
@@ -571,6 +738,905 @@ events:
     checked: '2026-12-17'
   activity: go-to-cookery-school
   price_checked: '2026-12-17'
+- id: haliburton-school-of-art-and-design
+  name: Weeklong courses and single-day workshops
+  provider: Haliburton School of Art + Design (Fleming College)
+  place: Haliburton, Ontario
+  country: Canada
+  continent: canada
+  subject:
+  - pottery
+  - painting
+  - textiles
+  - glass
+  - jewellery
+  length:
+  - day
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: Weeklong courses and single-day workshops at Fleming College's campus in Haliburton, Ontario, in subjects that include ceramics, drawing and painting, fibre arts, glassblowing and jewelry. The school also runs certificate and diploma programs.
+  note: The school says that for the first time students can stay in on-campus housing. Its course calendar lists winter courses for January 2027, and a sneak peek of the 2027 calendar is posted; check the calendar for dates and fees.
+  link:
+    label: 'Fleming College: Haliburton School of Art + Design'
+    url: https://flemingcollege.ca/school/haliburton-school-of-art-and-design
+    checked: '2026-12-18'
+  activity: go-on-a-residential-craft-course
+- id: north-house-folk-school
+  name: Traditional northern craft courses
+  provider: North House Folk School
+  place: Grand Marais, Minnesota
+  country: USA
+  continent: us
+  subject:
+  - wood-metal
+  - textiles
+  - heritage
+  - food
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The school says that for the vast majority of its courses no previous experience is required; the few exceptions are marked in the class description.
+  offer: Hands-on courses in traditional northern crafts in Grand Marais, across themes that include boatbuilding, blacksmithing and toolmaking, fiber art, timber framing, woodworking, basketry, leatherwork and foods. Its winter and spring 2027 courses are listed on its site.
+  note: Tuition and materials fees are paid in full when you register (where a materials fee varies, you pay the instructor on the first day), and payment plans are available on request. Cancel more than 21 days before the course for a refund less a cancellation fee; 21 days or less, no refund. Classes are for adults (18 and up) unless stated, and are kept small. For somewhere to stay, its site points to local lodging partners.
+  link:
+    label: 'North House Folk School: Registration Info'
+    url: https://northhouse.org/courses/registration-info
+    checked: '2026-12-18'
+  more:
+  - label: 'North House Folk School: Courses'
+    url: https://northhouse.org/courses/overview
+    checked: '2026-12-18'
+  - label: 'North House Folk School'
+    url: https://www.northhouse.org/
+    checked: '2026-12-18'
+  activity: take-a-craft-class-at-north-house-folk-school
+- id: ballymaloe-cookery-school-short-courses
+  name: Short cookery courses
+  provider: Ballymaloe Cookery School
+  place: Shanagarry, County Cork
+  country: Ireland
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  - weekend
+  - week
+  - longer
+  stay:
+  - residential
+  - non-residential
+  offer: Short courses from half a day to two and a half days or a week, in cooking, gardening and food business, plus five-week and twelve-week courses. Any afternoon you can also join the full-time students for the daily cookery demonstration.
+  price: 'Examples for 2027: Just Cook It (half day, January) €265; Modern Entertaining (two and a half days, March) €975; Intensive Introductory Course Part 4 (one week, April) €2,335; 5 Week Summer Cookery Course (August) €8,750.'
+  note: The school has self-catering student accommodation on site.
+  link:
+    label: 'Ballymaloe Cookery School: Short Courses'
+    url: https://www.ballymaloecookeryschool.ie/cookery-courses/about-our-short-courses
+    checked: '2026-12-18'
+  activity: go-to-cookery-school
+  price_checked: '2026-12-18'
+- id: mendocino-art-center-workshops
+  name: Weekend and short workshops
+  provider: Mendocino Art Center
+  place: Mendocino, California
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - painting
+  - textiles
+  - jewellery
+  - glass
+  - heritage
+  length:
+  - day
+  - weekend
+  - longer
+  stay:
+  - residential
+  - non-residential
+  offer: One- to four-day workshops on the Northern California coast, including watercolor, plein air painting, handbuilding, bottle throwing on the wheel, indigo dyeing, weaving, sewing, mosaic, stained glass, jewelry and basket making, plus one handbuilding class that meets weekly.
+  price: 'Examples for 2027: Bold & Glow in Watercolor (19 to 21 February) $330; Earthpainting: Plein Air Painting with Natural Pigments (27 and 28 February) $265.'
+  note: You can stay at the center while you take a workshop. Cancel in writing at least 14 days before the first class for a refund less a fee; after that, no refunds. Members get 10% off.
+  link:
+    label: 'Mendocino Art Center: Workshops'
+    url: https://www.mendocinoartcenter.org/workshops
+    checked: '2026-12-18'
+  more:
+  - label: 'Mendocino Art Center'
+    url: https://www.mendocinoartcenter.org/
+    checked: '2026-12-18'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-18'
+- id: benslow-music-courses
+  name: Residential and day music courses
+  provider: Benslow Music
+  place: Hitchin, Hertfordshire
+  country: England
+  continent: uk
+  subject:
+  - music
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: Short courses for musicians at all levels of ability, in Hitchin, in classical, early, folk and jazz music, from one-day courses to residential courses of two to six nights. Courses new for 2027 include baroque flute, a folk fiddle weekend, recorder consorts and gypsy jazz.
+  price: 'Course fees from 6 July 2026: two nights £426 residential, £310 non-residential; five nights £886 / £700; one-day course £125 (non-residential). Supplements for en-suite and single rooms.'
+  note: Each course states its level; for example, the Klezmer Kapelye weekend (21 to 23 May 2027) is for improvers and above, at Grade 4 or equivalent, and asks you to read music.
+  link:
+    label: 'Benslow Music: Changes to course pricing'
+    url: https://www.benslowmusic.org/news/changes-to-course-pricing/
+    checked: '2026-12-18'
+  more:
+  - label: 'Benslow Music'
+    url: https://benslowmusic.org
+    checked: '2026-12-18'
+  - label: 'Benslow Music: January-June 2027 courses now online'
+    url: https://www.benslowmusic.org/news/january-june-2027-courses-now-online/
+    checked: '2026-12-18'
+  - label: 'Benslow Music: Klezmer Kapelye'
+    url: https://www.benslowmusic.org/courses/klezmer-kapelye-2/
+    checked: '2026-12-18'
+  activity: play-chamber-music
+  price_checked: '2026-12-18'
+- id: art-students-league-of-new-york
+  name: Monthly classes and short workshops
+  provider: Art Students League of New York
+  place: West 57th Street, New York, New York
+  country: USA
+  continent: us
+  subject:
+  - painting
+  length:
+  - weekend
+  - week
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The League says there are no entrance requirements or examinations and no previous art experience is needed to begin taking classes.
+  offer: Atelier-style classes in painting, drawing, printmaking, sculpture and mixed media that run month by month, so you can start at any time, plus short workshops of a weekend or up to a week and online classes.
+  price: Tuition is paid by the month, in full when you register; there is also an annual registration fee of $100 (subject to change).
+  note: If you start partway through a month, that month's tuition is prorated.
+  link:
+    label: 'Art Students League of New York: How to get started'
+    url: https://www.artstudentsleague.org/resources/how-to-get-started
+    checked: '2026-12-18'
+  activity: learn-to-draw
+  price_checked: '2026-12-18'
+- id: snow-farm-new-england-craft-program
+  name: Three- to six-day craft workshops
+  provider: 'Snow Farm: The New England Craft Program'
+  place: Williamsburg, Massachusetts
+  country: USA
+  continent: us
+  subject:
+  - pottery
+  - glass
+  - jewellery
+  - textiles
+  - wood-metal
+  length:
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: The school says its adult workshops are a mix of beginner, all-levels and "some experience required" classes; check each workshop's level.
+  offer: Three- to six-day workshops from May to October on a converted dairy farm in the foothills of the Berkshires, in studios for ceramics, flameworking, flat glass and mosaics, metalsmithing and jewelry, textiles, woodworking and 2D and 3D mixed media.
+  note: Campus rooms are priced per person with meals; in the standard rooms you bring your own sheets and towels. The 2027 catalog can be previewed now, and registration opens on 14 January.
+  link:
+    label: 'Snow Farm: The New England Craft Program'
+    url: https://snowfarm.org
+    checked: '2026-12-18'
+  more:
+  - label: 'Snow Farm: Housing'
+    url: https://www.snowfarm.org/visit/housing
+    checked: '2026-12-18'
+  activity: go-on-a-residential-craft-course
+- id: ashburton-cookery-school
+  name: Cookery classes, weekends and weeks
+  provider: Ashburton Cookery School
+  place: Ashburton, Devon
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: The school runs a Beginners Cookery Week and a Beginners Weekend.
+  offer: Hands-on cookery courses in Ashburton, from three-hour "Cook-To-Go" classes and half-day and one-day courses to weekend courses and five-day weeks at beginner, intermediate and advanced level.
+  price: 'Prices shown against each course type: three-hour class £110, half day £110, one day £215, weekend £399, five days £949.'
+  note: The school's weekend courses include a stay at Ashburton Court B&B on the Friday and Saturday nights.
+  link:
+    label: 'Ashburton Cookery School: Course Categories'
+    url: https://ashburtoncookeryschool.co.uk/cookerycourses/category/all
+    checked: '2026-12-18'
+  activity: go-to-cookery-school
+  price_checked: '2026-12-18'
+- id: flavours-painting-holidays-umbria
+  name: Painting holiday in Umbria
+  provider: Flavours Holidays
+  place: Villa Tesoro, where Tuscany, Lazio and Umbria meet
+  country: Italy
+  continent: europe
+  subject:
+  - painting
+  length:
+  - week
+  stay:
+  - residential
+  beginners: true
+  beginners_note: The company says its painting holidays welcome all skill levels.
+  offer: A Saturday-to-Saturday painting holiday at a family-run farm, with five days of painting tuition on and off site, en-suite rooms with a pool, all meals and wine (two of them at local restaurants), visits to local towns and minibus transport.
+  price: 'From £1,999 per person; 2027 weeks listed: 28 August and 2 October at £1,999 (4 September sold out). Deposit £599. No single supplement. Flights and travel insurance not included.'
+  note: Group airport transfers are included. Flavours is a UK holiday company; the villa is in Italy.
+  link:
+    label: 'Flavours Holidays: Painting Holidays in Umbria'
+    url: https://www.flavoursholidays.co.uk/painting-holidays/umbria-italy/
+    checked: '2026-12-18'
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-18'
+- id: hf-holidays-next-step-photography-lake-district
+  name: Next Step Photography in the Northern Lake District
+  provider: HF Holidays
+  place: Derwent Bank, Keswick, Cumbria
+  country: England
+  continent: uk
+  subject:
+  - photography
+  length:
+  - weekend
+  stay:
+  - residential
+  offer: Three nights at an HF country house with expert photography tuition, for keen photographers who want to take their skills to the next level.
+  price: '26 to 29 March 2027: £709 per person sharing (£679 for HF members); single rooms: call to enquire. 29 October to 1 November 2027: call to enquire.'
+  note: Full board with en-suite rooms, packed lunches and transport to walks where needed. Groups are at most 10 people in 2027. Bring a camera with extra lenses, spare memory cards and battery, and walking boots and waterproofs.
+  link:
+    label: 'HF Holidays: Next Step Photography in the Northern Lake District'
+    url: https://www.hfholidays.co.uk/holidays-and-tours/next-step-photography-in-the-northern-lake-district
+    checked: '2026-12-18'
+  activity: take-a-photography-course
+  price_checked: '2026-12-18'
+- id: ty-newydd-writing-centre
+  name: Residential creative writing courses
+  provider: Tŷ Newydd Writing Centre (Literature Wales)
+  place: Llanystumdwy, near Criccieth, Gwynedd
+  country: Wales
+  continent: uk
+  subject:
+  - writing
+  length:
+  - week
+  stay:
+  - residential
+  offer: The National Writing Centre of Wales runs residential writing courses and retreats, in English and in Welsh, at its house in Llanystumdwy. Courses for 2027 listed on its site include Beginning Your Novel (8 to 12 March), a Welsh-language cynghanedd course (22 to 26 March) and Romantasy Fiction (5 to 9 April), each with two tutors and a guest reader or two.
+  note: Residential courses usually run from Monday evening to Friday morning, with workshops in the mornings, afternoons for writing and one-to-one sessions with the tutors, a guest reader on Wednesday evening and a reading of your work on the last evening. Rooms are priced differently; 75% of the course fee is due before you arrive, and instalments are possible apart from a non-refundable deposit. Literature Wales offers a small number of fully funded places for writers aged 18 or over who live in Wales and cannot afford the fee; apply before booking, as funding is not guaranteed.
+  link:
+    label: 'Tŷ Newydd: What to Expect'
+    url: https://tynewydd.wales/courses-retreats/what-to-expect/
+    checked: '2026-12-19'
+  more:
+  - label: 'Tŷ Newydd'
+    url: https://tynewydd.wales/ty-newydd/
+    checked: '2026-12-19'
+  - label: 'Tŷ Newydd: Financial Support'
+    url: https://tynewydd.wales/courses-retreats/financial-support/
+    checked: '2026-12-19'
+  activity: take-a-creative-writing-course
+- id: moniack-mhor-writing-courses
+  name: Tutored writing courses and retreats
+  provider: Moniack Mhor
+  place: Kiltarlity, near Beauly, Inverness-shire
+  country: Scotland
+  continent: uk
+  subject:
+  - writing
+  length:
+  - day
+  - week
+  - longer
+  stay:
+  - residential
+  beginners: true
+  beginners_note: Moniack Mhor says most of its courses suit people at the beginning of their writing journey, and that more experienced writers may get more from a tutored retreat.
+  offer: Scotland's creative writing centre, in the Highlands, runs tutored courses (two tutors, five nights; some shorter courses run for three nights), retreats of one or two weeks, day workshops and online courses.
+  note: Food is included in the price of all its courses and retreats. Its 2027 programme had not been listed when we looked; check its site for dates and fees.
+  link:
+    label: 'Moniack Mhor: About our programme'
+    url: https://www.moniackmhor.org.uk/courses/about-the-courses/
+    checked: '2026-12-19'
+  more:
+  - label: 'Moniack Mhor'
+    url: https://www.moniackmhor.org.uk
+    checked: '2026-12-19'
+  activity: take-a-creative-writing-course
+- id: halsway-manor-folk-courses
+  name: Residential folk music, song and dance courses
+  provider: Halsway Manor (National Centre for Folk Arts)
+  place: Near Crowcombe, Quantock Hills, Somerset
+  country: England
+  continent: uk
+  subject:
+  - music
+  length:
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: Residential weekend (Friday to Sunday) and midweek (Monday to Friday) courses all year in folk music, song, dance, musicianship, art, storytelling, wellbeing and instrument making, at a listed medieval manor in the Quantocks.
+  price: 'Example for 2027: Folk Woodwind Week (3 to 7 May, for intermediate and advanced players) £390 to £470 full board depending on the room, £345 in a dormitory-style room, £300 camping, £240 non-resident.'
+  note: Full board covers accommodation, tuition and meals. A deposit reserves your place and the balance is due six weeks before the course. Each course page gives its level.
+  link:
+    label: 'Halsway Manor: Residential Courses'
+    url: https://halswaymanor.org.uk/courses
+    checked: '2026-12-19'
+  more:
+  - label: 'Halsway Manor: Folk Woodwind Week'
+    url: https://www.halswaymanor.org.uk/event/folk-woodwind-2027
+    checked: '2026-12-19'
+  activity: play-in-a-folk-session
+  price_checked: '2026-12-19'
+- id: school-of-artisan-food-short-courses
+  name: Artisan food short courses
+  provider: The School of Artisan Food
+  place: Welbeck Estate, near Worksop, Nottinghamshire
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Some courses say so; for example, its chocolate truffles and tempering class is described as perfect for beginners. Check each course page.
+  offer: Hands-on courses from half a day to a week in bread baking, patisserie, dairy, chocolate, butchery, charcuterie, pie making, ice cream, fermentation and pickling, on the Welbeck Estate in Nottinghamshire.
+  price: 'Examples for January 2027: chocolate truffles and seed tempering (half day, 15 January) £125; Introduction to British Breads (one day, 23 January) £215; Introduction to Artisan Bread and Viennoiserie (two days, 22 and 23 January) £430; Butchery Fundamentals (six days, 18 to 23 January) £1,625.'
+  note: The school's site has a "Where to stay" section for accommodation nearby.
+  link:
+    label: 'The School of Artisan Food: Artisan Short Courses'
+    url: https://www.schoolofartisanfood.org/courses/short-courses
+    checked: '2026-12-19'
+  activity: take-a-bread-making-class
+  price_checked: '2026-12-19'
+- id: watermill-at-posara-painting-holidays
+  name: Week-long painting holidays in Tuscany
+  provider: The Watermill at Posara
+  place: Posara, near Fivizzano, Lunigiana, Tuscany
+  country: Italy
+  continent: europe
+  subject:
+  - painting
+  length:
+  - week
+  stay:
+  - residential
+  beginners: true
+  beginners_note: Some weeks say so; for example, Pamme Turner's watercolour and gouache week (15 to 22 May 2027) is for beginners through to professional painters. Check each tutor's page.
+  offer: Saturday-to-Saturday painting holidays at a watermill by the river Rosaro, each led by a visiting tutor, painting in the gardens, the studio and on location. Its 2027 programme runs from late April to early October, mostly in watercolour, with ink, gouache, acrylics and oils on some weeks.
+  price: 'All-inclusive week, per person, as shown on its painting holidays page: from £2,500 sharing a standard double to £2,850 for single occupancy of a superior double; £250 off for a non-painting partner.'
+  note: The price covers tuition, a room with linen and towels, all meals and aperitifs, local transport, an excursion, and transfers from Pisa airport at set times on the first and last Saturday (other times by a taxi you pay for).
+  link:
+    label: 'The Watermill at Posara: Painting courses'
+    url: https://watermill.net/?p=34
+    checked: '2026-12-19'
+  more:
+  - label: 'The Watermill at Posara: Pamme Turner 2027'
+    url: https://watermill.net/holiday-programme/pamme-turner-2027/
+    checked: '2026-12-19'
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-19'
+- id: pilchuck-glass-school-sessions
+  name: Glass workshops in residential sessions
+  provider: Pilchuck Glass School
+  place: Stanwood, Washington
+  country: USA
+  continent: us
+  subject:
+  - glass
+  length:
+  - longer
+  stay:
+  - residential
+  beginners: true
+  beginners_note: Each workshop states a level; some are marked All Levels, which Pilchuck defines as all are welcome, from beginners (up to a year of practice) to advanced.
+  offer: An international center for glass art education in the Cascade foothills, running sessions of 8 to 17 days from late April to September 2027. Session 1 (29 April to 8 May) offers several workshops taught by guest artists.
+  note: Everyone eats, works and sleeps on campus for the whole session, in rustic housing a short walk through fields and forest from the studios. You apply rather than book; the Session 1 workshops were already full and closed to applications when we looked. Tuition and fees are on its site.
+  link:
+    label: 'Pilchuck Glass School: Gather & Build (Session 1, 2027)'
+    url: https://www.pilchuck.org/programs/sessions/gather-and-build
+    checked: '2026-12-19'
+  activity: try-glassblowing
+- id: la-cuisine-paris-cooking-classes
+  name: Cooking and pastry classes in English
+  provider: La Cuisine Paris
+  place: Quai de l'Hôtel de Ville, Paris
+  country: France
+  continent: europe
+  subject:
+  - food
+  length:
+  - day
+  stay:
+  - non-residential
+  offer: Hands-on French cooking and pastry classes taught in English, two to four hours long, in three kitchens across the Seine from Notre-Dame, including market tours with cooking, technical classes such as classic French sauces, and evening classes.
+  note: Each class's booking page gives its fee and dates.
+  link:
+    label: 'La Cuisine Paris: Paris Cooking Classes'
+    url: https://lacuisineparis.com/paris-cooking-classes
+    checked: '2026-12-19'
+  more:
+  - label: 'La Cuisine Paris: Pastry and Baking Classes'
+    url: https://lacuisineparis.com/paris-baking-pastry-classes
+    checked: '2026-12-19'
+  activity: take-a-french-cookery-class
+- id: sievers-school-of-fiber-arts
+  name: Two- to seven-day fiber arts classes
+  provider: Sievers School of Fiber Arts
+  place: Washington Island, Wisconsin
+  country: USA
+  continent: us
+  subject:
+  - textiles
+  length:
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: Classes of two to seven days for adults (16 and over) in fiber arts on Washington Island, with housing that you can book and pay for with your class.
+  price: 'Class fees on its enrollment page (season not stated): 2 days $320, 3 days $440, 4 days $540, 5 days $620, 7 days $790. Materials fees are paid to the instructor.'
+  note: Fees are paid in full when you register. Cancel at least a month before the first day for a refund less a processing fee; after that you lose half the class fee, and there is no refund once the class has begun. The enrollment page linked only the 2026 schedule when we looked, and says registration opens on 1 February.
+  link:
+    label: 'Sievers School of Fiber Arts: Specifics of Enrollment'
+    url: https://sieversschool.com/specifics
+    checked: '2026-12-19'
+  activity: learn-to-weave-on-a-loom
+  price_checked: '2026-12-19'
+- id: penart-workshops-door-county
+  name: One- to five-day art workshops and three-hour Try It classes
+  provider: PenArt (Peninsula School of Art)
+  place: Fish Creek, Door County, Wisconsin
+  country: USA
+  continent: us
+  subject:
+  - painting
+  - pottery
+  - jewellery
+  - photography
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Workshops are graded Levels 1 to 4; Level 1 is for people trying a medium for the first time, and All Level workshops are open to everyone.
+  offer: Summer and fall workshops of one to five days for adults in drawing, painting, printmaking, metals, ceramics and digital photography, led by visiting faculty; one-day weekend sessions in winter and spring; and three-hour Try It classes all year in different media.
+  price: 'Optional meal plan for summer and fall workshops: $20 a day (a deli sandwich, two snacks and a drink). Workshop tuition is on each workshop page.'
+  note: There is no student housing; the school points to local lodging, and some Fish Creek hotels offer students a discount. Full tuition reserves your place, and 25% of tuition is non-refundable. The nearest airport is Green Bay, about an hour and a half away. Its 2027 workshops were not listed on the page we opened.
+  link:
+    label: 'PenArt: Adult Workshop FAQs'
+    url: https://penart.org/adult-workshop-faqs
+    checked: '2026-12-20'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-20'
+- id: putney-school-summer-arts-adult-workshops
+  name: One-week intensive arts workshops for adults
+  provider: Putney School Summer Arts
+  place: Elm Lea Farm, Putney, Vermont
+  country: USA
+  continent: us
+  subject:
+  - textiles
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: One-week intensive arts workshops for adults (21 and over) on a working dairy farm in southern Vermont, with morning and afternoon workshop blocks, open studio time in the late afternoon, and meals in a central dining hall with vegetarian and vegan choices. Weaving and fiber arts is one of the workshops it names.
+  price: '1 to 7 August 2027: single room $1,725, shared room $1,425, shared cabin $1,325, commuter $1,075.'
+  note: Rooms are single or double in dorms with shared bathrooms and no air conditioning, or cabins with solar-powered batteries and no running water; bring your own bed linens and towels. Full tuition is paid when you register. Before 1 June you can withdraw for a refund less a processing fee; after 1 June there are no refunds. The individual 2027 workshops were not named on the pages we opened.
+  link:
+    label: 'Putney School Summer Arts: Adult Dates & Rates'
+    url: https://summer.putneyschool.org/?p=4835
+    checked: '2026-12-20'
+  more:
+  - label: 'Putney School Summer Arts: Adult Program Overview'
+    url: https://summer.putneyschool.org/adult-program-overview/
+    checked: '2026-12-20'
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-20'
+- id: strawbery-banke-traditional-craft-workshops
+  name: Traditional craft workshops
+  provider: Strawbery Banke Museum
+  place: Portsmouth, New Hampshire
+  country: USA
+  continent: us
+  subject:
+  - textiles
+  - heritage
+  length:
+  - day
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Each workshop gives its level, and most in the winter and spring 2027 programme are marked Beginner.
+  offer: Small, hands-on workshops at a history museum in traditional crafts, including drop and wheel spinning, textile and rag rug weaving, knitting, crochet, basket making and 18th-century quill writing. Most last from an hour and a half to five hours; the weaving courses run over four days.
+  price: 'Winter and spring 2027 examples (members / nonmembers): Introduction to Drop Spinning (9 January) $55 / $65; Bread Basket (6 February) $65 / $75; 18th-Century Quill Writing (6 March) $35 / $45; Introduction to Textile Weaving (four Saturdays from 9 January) $400 / $450.'
+  note: Classes take 6 to 12 people. Most workshops are for ages 16 and over (the weaving courses are 18 and over). Cancel 14 or more days before for a full refund; 7 to 13 days before, you get a credit for another workshop within 12 months; under 7 days, no refund or credit, though you can pass your place to someone else. For courses of several sessions, the deadlines count from the first session.
+  link:
+    label: 'Strawbery Banke Museum: Traditional Craft Workshops'
+    url: https://www.strawberybanke.org/traditional-craft-workshops
+    checked: '2026-12-20'
+  activity: learn-to-weave-on-a-loom
+  price_checked: '2026-12-20'
+- id: harbourfront-centre-craft-design-workshops
+  name: Craft and Design workshops
+  provider: Harbourfront Centre
+  place: Queens Quay West, Toronto, Ontario
+  country: Canada
+  continent: canada
+  subject:
+  - pottery
+  - glass
+  - jewellery
+  - textiles
+  length:
+  - day
+  - weekend
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The centre says its workshops are for beginners and intermediates, and some are marked beginner-friendly or for all skill levels.
+  offer: Beginner and intermediate workshops for adults (18 and over) taught by the centre's Craft and Design artists-in-residence in its ceramics, glass, metal and textile studios, from single sessions to a weekend or six weeks. Classes listed for early 2027 include an introduction to glass blowing weekend, glass fusing, a six-week introduction to ceramics, silver rings and pendants, and crochet.
+  note: Prices vary with the length of the class and the materials. Cancel five or more business days before the start for a refund. There are no make-up classes.
+  link:
+    label: 'Harbourfront Centre: Craft & Design Workshops'
+    url: https://harbourfrontcentre.com/?p=11093
+    checked: '2026-12-20'
+  activity: try-glassblowing
+- id: slade-short-courses
+  name: Short courses in drawing and painting
+  provider: Slade School of Fine Art, UCL
+  place: Gower Street, London
+  country: England
+  continent: uk
+  subject:
+  - painting
+  length:
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Its life drawing course says it suits everyone from complete beginners up, and its colour course is open to anyone interested in developing their skills.
+  offer: Short courses for adults taught by practising artists at the Slade on Gower Street, and online. Spring 2027 has an eight-week online Colour Theory and Practice course (Monday mornings from 25 January) and a six-week Life Drawing course (Saturday afternoons from 13 February). The summer 2027 programme is due to be announced on its website.
+  price: 'Spring 2027: Colour Theory and Practice (online, eight sessions) £360; Life Drawing (in person, six sessions) £275. Materials not included.'
+  note: You bring your own materials and get a list before the course. Cancel up to a month before the start for a refund less a small fee; with less notice, no refund.
+  link:
+    label: 'Slade School of Fine Art: Short Courses'
+    url: https://www.ucl.ac.uk/slade/study/summer-school/about-summer/
+    checked: '2026-12-20'
+  activity: go-to-a-life-drawing-class
+  price_checked: '2026-12-20'
+- id: wilderness-scotland-skye-photography
+  name: Skye and the West Highlands photography holiday
+  provider: Wilderness Scotland
+  place: Isle of Skye and the West Highlands, from Inverness
+  country: Scotland
+  continent: uk
+  subject:
+  - photography
+  - outdoor
+  length:
+  - week
+  stay:
+  - residential
+  offer: A five-day, four-night photography holiday created and guided by the landscape photographer Colin Prior, who helps you develop your photography as the group explores Skye, Kintail, Applecross and Torridon.
+  price: '6 to 10 April 2027: £3,100 per person; deposit from £798.'
+  note: You stay four nights in a single room at a hotel on Skye's Sleat Peninsula, with meals and transport from and back to Inverness railway station included. The trip runs once four people have booked. It is graded for reasonably fit travellers who enjoy moderate hikes of five to six hours a day.
+  link:
+    label: 'Wilderness Scotland: Skye and the West Highlands photography holiday'
+    url: https://www.wildernessscotland.com/adventure-holidays/photography/skye-west-highlands/
+    checked: '2026-12-20'
+  activity: learn-landscape-photography
+  price_checked: '2026-12-20'
+- id: brightwater-knitting-in-shetland
+  name: Knitting in Shetland
+  provider: Brightwater Holidays
+  place: Shetland, by ferry from Aberdeen
+  country: Scotland
+  continent: uk
+  subject:
+  - textiles
+  length:
+  - week
+  stay:
+  - residential
+  offer: A six-day holiday to Shetland with a tour manager, with three tutored knitting workshops led by local tutors, and visits to textile galleries, museums and woollen mills, including the Nielanell design studio at Sandwick, Jarlshof, Sumburgh Head and Scalloway.
+  price: '11 September 2027: from £2,095 per person.'
+  note: The price includes accommodation, a tour manager, coach travel from pick-up points in Scotland, ferry crossings and meals as listed in the itinerary. The activity level is graded gentle.
+  link:
+    label: 'Brightwater Holidays: Knitting in Shetland, 11 September 2027'
+    url: https://www.brightwaterholidays.com/tours/knitting-in-shetland/scotland-knitting-in-shetland-11-sep-2027
+    checked: '2026-12-20'
+  activity: learn-fair-isle-knitting
+  price_checked: '2026-12-20'
+- id: organic-tuscany-cooking-week
+  name: Week-long cooking holiday in a Tuscan villa
+  provider: Organic Tuscany
+  place: Certaldo, near Florence, Tuscany
+  country: Italy
+  continent: europe
+  subject:
+  - food
+  length:
+  - week
+  stay:
+  - residential
+  offer: Seven nights in a Tuscan villa with en-suite rooms, four hands-on cooking classes taught in English, breakfast every day, welcome, wine-tasting, olive-oil-tasting and farewell dinners, a guided walking tour of Florence and a visit to an organic winery with lunch.
+  price: '2027: €2,500 per person sharing (€1,900 for a non-cooking guest; €900 supplement for a solo traveller, two per week). A 25% deposit is non-refundable.'
+  note: Weeks in 2027 run in May and early June and from late August to early October; when we looked, several were full and a few still had places. You arrange your own flights and car hire, and a few meals, among them lunch and dinner on the day in Florence. The balance is due 120 days before you arrive.
+  link:
+    label: 'Organic Tuscany: Prices and calendar'
+    url: https://organictuscany.org/prices-cooking-holidays/
+    checked: '2026-12-20'
+  activity: take-an-italian-cookery-class
+  price_checked: '2026-12-20'
+- id: marc-adams-school-of-woodworking
+  name: One-day, weekend and weeklong woodworking classes
+  provider: Marc Adams School of Woodworking
+  place: Franklin, Indiana
+  country: USA
+  continent: us
+  subject:
+  - wood-metal
+  length:
+  - day
+  - weekend
+  - week
+  - longer
+  stay:
+  - non-residential
+  offer: Woodworking classes of one day, a weekend, five to seven days and two-week apprenticeships, at the school in Franklin, Indiana. Online sign-up for 2027 classes began on 1 December 2026.
+  price: '2027 fees: five-day class $1,150, six-day $1,425, seven-day $1,725, two-week apprenticeship $2,300; most weekend classes $275 to $575. Deposits: one-day $100, weekend $200, five-day $400, classes longer than five days $500. Cancellation fee $50 per class. Annual registration fee $45 (nonrefundable).'
+  note: Weekend classes include a simple lunch, and full-week classes include lunch every day. The billing page lists places to stay (Hotel MASW, The Maples and The Adams Duplex) but does not say rooms are included in the fee. Each cancelled registration carries a fee; withdraw more than 60 days ahead and the deposit is refunded less that fee; 30 to 59 days ahead, half the deposit less the fee; within 29 days, no refund.
+  link:
+    label: 'Marc Adams School of Woodworking: 2027 Tuition & Billing Policies'
+    url: https://www.marcadams.com/billing-policies/
+    checked: '2026-12-21'
+  activity: learn-woodworking
+  price_checked: '2026-12-21'
+- id: king-arthur-baking-school-vermont
+  name: Hands-on baking classes
+  provider: King Arthur Baking School
+  place: Norwich, Vermont
+  country: USA
+  continent: us
+  subject:
+  - food
+  length:
+  - day
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The school says it welcomes all bakers, no matter their skill level; each class gives its own level (Introduction to Sourdough, for example, is marked intermediate).
+  offer: Baking classes at King Arthur Baking's original location in Norwich, Vermont, in subjects from bread, sourdough, bagels and pizza to pastry, pies, cakes and cookies, plus multi-day classes. The school also teaches in Skagit Valley, Washington, and Alexandria, Virginia, and online.
+  price: 'Example: Introduction to Sourdough (five hours, Vermont dates in January 2027 and later) $170.'
+  note: Classes are hands-on and interactive, and some recipes may need you to work in pairs. Course dates on the class page show the month and day; the booking links give the year.
+  link:
+    label: 'King Arthur Baking: Introduction to Sourdough'
+    url: https://www.kingarthurbaking.com/baking-school/classes/introduction-to-sourdough
+    checked: '2026-12-21'
+  more:
+  - label: 'King Arthur Baking School in Norwich, Vermont'
+    url: https://www.kingarthurbaking.com/visit/school.html
+    checked: '2026-12-21'
+  activity: take-a-bread-making-class
+  price_checked: '2026-12-21'
+- id: field-studies-council-flatford-mill-art-courses
+  name: Art and craft courses at Flatford Mill
+  provider: Field Studies Council
+  place: Flatford Mill
+  country: England
+  continent: uk
+  subject:
+  - painting
+  - heritage
+  - glass
+  length:
+  - day
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Each course gives its level; Introduction to Watercolours and Introduction to Acrylics are marked Beginner, many others are open to all, and Introduction to Watercolours is for anyone who wants to learn to paint in watercolour from scratch.
+  offer: Painting, drawing and craft courses at the Field Studies Council's centre at Flatford Mill, from two-and-a-half-hour and one-day workshops to three-day (Friday evening to Sunday) and five-day courses. Courses listed for February to April 2027 include Introduction to Watercolours, Oil Painting for Beginners, Medieval Lettering, Bookbinding for Beginners and Improvers, and a Stained Glass Candle Lantern weekend.
+  price: 'Examples for 2027: Introduction to Watercolours (12 to 14 February, Friday evening to Sunday) £235 to £360 across its occupancy options (non-resident, shared or single room, en-suite); Bookbinding for Beginners and Improvers (15 to 19 February) £405 to £660; Drawing from Nature (one day, 16 February) £100.'
+  note: On Introduction to Watercolours, for example, resident places include full board and a picnic lunch, non-residents get refreshments and are asked to bring lunch, rooms are in the centre's historic Grade I listed buildings, the course is for ages 18 and over, and you bring your own paints, brushes and paper (the centre provides drawing boards). Check each course page for its own terms.
+  link:
+    label: 'Field Studies Council: Art and Leisure Courses'
+    url: https://www.field-studies-council.org/courses-and-experiences/art-and-leisure-courses/
+    checked: '2026-12-21'
+  more:
+  - label: 'Field Studies Council: Introduction to Watercolours'
+    url: https://www.field-studies-council.org/courses-and-experiences/static-courses/introduction-to-watercolours/
+    checked: '2026-12-21'
+  activity: paint-in-watercolour
+  price_checked: '2026-12-21'
+- id: higham-hall-residential-courses
+  name: Residential courses in arts, crafts and music
+  provider: Higham Hall College
+  place: Bassenthwaite Lake, near Cockermouth, Cumbria
+  country: England
+  continent: uk
+  subject:
+  - jewellery
+  - painting
+  length:
+  - weekend
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: An educational trust for lifelong learning in the arts, humanities and natural history, running residential and day courses at Higham Hall by Bassenthwaite Lake. Courses listed for January 2027 include Silver Jewellery (rings, pendants and earrings), an Enamelling Weekend and an Enamelling Week, Botanical Illustration in Winter, Portraiture with clothed live models, Mozart in Vienna, Brahms Concertos and Winter Birds.
+  note: On residential courses you arrive between 4 and 6pm on the first day, dinner is at 6.30pm, and courses usually end with lunch on the last day. A non-refundable deposit reserves a residential place, and the rest is due at least a month before the course; you book by phone (or by post with a booking form). If you cancel, there is no refund unless you took the college's optional cancellation cover (a partial refund for illness, injury or bereavement), so travel insurance is strongly advised; if the college cancels, you get a full refund or credit. Assisted places and bursaries are available for some people. Course fees were not shown on the pages we opened.
+  link:
+    label: 'Higham Hall: Courses'
+    url: https://www.highamhall.com/courses/list
+    checked: '2026-12-21'
+  more:
+  - label: 'Higham Hall: FAQs'
+    url: https://highamhall.com/faqs
+    checked: '2026-12-21'
+  activity: make-silver-jewellery
+- id: clark-centre-for-the-arts-toronto
+  name: Weekly art classes and one-day workshops
+  provider: Clark Centre for the Arts (City of Toronto)
+  place: Guildwood Parkway, Toronto, Ontario
+  country: Canada
+  continent: canada
+  subject:
+  - textiles
+  - painting
+  - writing
+  - photography
+  - glass
+  length:
+  - day
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Several classes are for beginners, such as Painting for Absolute Beginners and World of Weaving, Beginner, and some say no experience is necessary.
+  offer: City-run art classes and workshops for adults in fibre arts (sewing, weaving, machine knitting, crochet and batik), drawing and painting, printmaking, writing, photography and fusing glass, from one-day workshops and two-day intensives to weekly classes of three to nine weeks.
+  price: 'Winter 2027 examples (fees as listed, Canadian dollars): Painting the Landscape, Acrylic (nine Wednesdays from 13 January) $172.92; The Art of Batik (four Tuesdays from 12 January) $85.43 plus a $30 cash material fee; Fusing Glass, Earrings (one morning, 14 February) $33.80 plus a $35 cash material fee.'
+  note: Materials are not included in adult course fees; you get a list by email a week before the start. Registration for the winter term has opened (residents of Toronto could book before non-residents). You can withdraw online up to the day before the start, or through staff before the third class, with prorated refunds less an administration fee.
+  link:
+    label: 'City of Toronto: Clark Centre for the Arts, Winter 2027 brochure'
+    url: https://www.toronto.ca/wp-content/uploads/2026/11/8f1a-CS-26-340ClarkCentreWinte2027BrochureFinal.pdf
+    checked: '2026-12-21'
+  activity: paint-in-acrylics
+  price_checked: '2026-12-21'
+- id: burren-college-of-art-summer-workshops
+  name: Summer painting and drawing workshops
+  provider: Burren College of Art
+  place: Newtown Castle, Ballyvaughan, County Clare
+  country: Ireland
+  continent: uk
+  subject:
+  - painting
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: Its Oil Painting for Beginners workshop says previous painting experience is not required.
+  offer: Summer workshops in painting, drawing, printmaking and more at an art college in the Burren, on the Wild Atlantic Way. Its summer workshops page announces the 2027 programme; Oil Painting for Beginners with Tiffani Love, a five-day introduction, is listed for 9 to 13 August.
+  price: 'Oil Painting for Beginners (five days, 9 to 13 August) €400. Campus accommodation for that week (8 to 13 August): €275 single, €190 shared. Nightly rates on the summer page: €55 single, €38 per person twin sharing.'
+  note: Self-catering rooms are in the college's lodge, cottage and house, and homemade lunches are served at the on-campus café. All tuition and fees are due at least four weeks before the start, and the college does not undertake to refund fees after that date.
+  link:
+    label: 'Burren College of Art: Summer Workshops'
+    url: https://www.burrencollege.ie/programmes/summer-workshops/overview/
+    checked: '2026-12-21'
+  more:
+  - label: 'Burren College of Art: Oil painting for beginners'
+    url: https://www.burrencollege.ie/programmes/summer-workshops/overview/oil-painting-beginners-tiffani-love/
+    checked: '2026-12-21'
+  activity: learn-oil-painting
+  price_checked: '2026-12-21'
+- id: flavours-cooking-holiday-seville
+  name: Cooking holiday in Andalusia
+  provider: Flavours Holidays
+  place: A villa on a farm estate in the Jabugo area, with a day in Seville
+  country: Spain
+  continent: europe
+  subject:
+  - food
+  length:
+  - week
+  stay:
+  - residential
+  offer: A Saturday-to-Saturday cooking holiday at a villa described as a family retreat on a large farm estate, with cooking lessons with a local chef (five in the list of what is included), all meals and wine (some at local restaurants), a day in Seville, visits to local towns and a bodega, and private transport throughout.
+  price: '2027 weeks at £1,999: 10 April, 1 May (limited), 18 September; 24 April, 15 May, 2 October and 16 October sold out. Deposit £599. No single supplement. Flights and travel insurance not included.'
+  note: Group airport transfers are included. Flavours Holidays is run by Flavours of Italy Ltd, with an Edinburgh address.
+  link:
+    label: 'Flavours Holidays: Cooking Holiday in Seville'
+    url: https://www.flavoursholidays.co.uk/?p=22302
+    checked: '2026-12-21'
+  activity: take-a-spanish-cookery-class
+  price_checked: '2026-12-21'
+- id: santa-fe-workshops-photography
+  name: Photography workshops in Santa Fe
+  provider: Santa Fe Workshops
+  place: Mt. Carmel Road, Santa Fe, New Mexico
+  country: USA
+  continent: us
+  subject:
+  - photography
+  length:
+  - weekend
+  - week
+  stay:
+  - non-residential
+  offer: Three- to five-day photography workshops in Santa Fe's high desert, running since 1990. The 2027 programme runs from March to August and includes landscape, black-and-white printing, iPhone photography, lighting portraits, infrared, documentary storytelling, botanical prints, photobooks and encaustic.
+  price: 'Examples for 2027: Letting the Light In, The Complete Digital Photography Workshop (12 to 16 July) tuition $1,695 plus a $220 fee; Landscapes of the American West (9 to 11 April) package $1,595; The Language of Black and White (2 to 6 August) tuition $2,095 plus a $360 fee.'
+  note: Some 2027 workshops were already down to a few seats or had waiting lists when we looked. The workshop page does not say what the separate fee covers or mention lodging; its registration policies are on a separate page.
+  link:
+    label: 'Santa Fe Workshops: Santa Fe'
+    url: https://santafeworkshops.com/workshops/santa-fe
+    checked: '2026-12-21'
+  activity: take-a-photography-course
+  price_checked: '2026-12-21'
+- id: ual-short-courses-jewellery
+  name: Jewellery short courses in London
+  provider: UAL Short Courses (University of the Arts London)
+  place: London
+  country: England
+  continent: uk
+  subject:
+  - jewellery
+  length:
+  - week
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Jewellery Making For Beginners is open to anyone aged 18 or over, with or without experience, and UAL says no prior experience is needed for most of its short courses.
+  offer: On-campus jewellery short courses in London, including a Monday-to-Friday Jewellery Making For Beginners course at Central Saint Martins (tutors include Victoria Smith, Paul Wells and Sarah King) and a five-week Monday Enamelling for Jewellery course. UAL short courses run on campus in London, live online and self-paced.
+  price: 'Jewellery Making For Beginners (5 to 9 April 2027, Monday to Friday) £860; Enamelling for Jewellery (Mondays, 15 February to 15 March 2027) £540.'
+  note: Bring an apron, a sketchbook, pencils and sensible shoes (no open-toed sandals), and tie back long hair. The course page says you get advice on sourcing tools and materials.
+  link:
+    label: 'UAL: Jewellery and accessories short courses'
+    url: https://www.arts.ac.uk/study-at-ual/short-courses/jewellery-and-accessories
+    checked: '2026-12-21'
+  more:
+  - label: 'UAL: Jewellery Making For Beginners Short Course'
+    url: https://www.arts.ac.uk/subjects/accessories-footwear-and-jewellery/short-courses/jewellery/jewellery-making-for-beginners-csm
+    checked: '2026-12-21'
+  activity: make-silver-jewellery
+  price_checked: '2026-12-21'
 guides:
 - slug: how-to-choose-a-craft-course
   title: How to choose a craft course or creative holiday
