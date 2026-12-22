@@ -449,6 +449,57 @@
     diyOut.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-pl-diy-in]')) { e.preventDefault(); diySet(e.target.value); } });
   }
 
+  /* ---------- §6x row 19: Tell me when the dates are out (Planner Plus, inside the email reminders) ----------
+     Drawn only for a member whose account may have email reminders (/auth/me → remind.ready; until Robin switches reminders
+     on for everyone, only his trial address), on an activity whose dates we keep or a race it plans (DDRPlan.watchable).
+     The watch is kept in the list through DDRList.watch(), with the date values on show now (DDRPlan.watchKnown), so a date
+     the reader can already see is never sent as news. The email itself: worker/src/remind.js. */
+  const watchBox = $('[data-pl-watch]');
+  let remindState = null, watchIn = null, watchMsg = null;
+  if (watchBox) {   // review: the words go in a live region that stays put, so a redraw never cuts them off
+    watchBox.innerHTML = '<div data-pl-watch-in></div><p class="meta" data-pl-watch-msg role="status"></p>';
+    watchIn = $('[data-pl-watch-in]', watchBox); watchMsg = $('[data-pl-watch-msg]', watchBox);
+  }
+  const toldDay = (w, cid) => { const k = cid + '|' + (w.race || '') + '|' + w.on, t = ((remindState && remindState.told) || []).find(x => x.k === k); return t ? t.day : ''; };
+  function watchDraw(msg, focus) {
+    if (!watchBox) return;
+    const it = L.get(id), w = (it && it.watch) || null, race = urlRace || (it && it.race) || '';
+    const R = race && P.watchable(A, race) ? raceOf(race) : null;
+    const ok = !!(remindState && remindState.ready && plus === 'member' && (R || P.watchable(A, '')) && !(it && it.status === 'done'));
+    watchBox.hidden = !ok; if (!ok) { watchIn.innerHTML = ''; watchMsg.textContent = ''; return; }
+    const name = R ? R.name : A.title, wr = w && w.race ? raceOf(w.race) : null, wname = w ? (wr ? wr.name : A.title) : '';
+    const same = !!w && (w.race || '') === (R ? R.id : ''), told = same ? toldDay(w, id) : '';
+    let h = '<h3 class="pl-wayh" tabindex="-1" data-pl-watch-h>' + esc(PP.watch_head) + ' <span class="pl-tag">Planner Plus</span></h3>';
+    if (same && told) h += '<p>' + esc(fill(PP.watch_told, { name, day: P.longDate(told) })) + '</p>';
+    else if (same) h += '<p>' + esc(fill(PP.watch_on, { name, day: P.longDate(w.on) })) + '</p>';
+    else {
+      h += '<p>' + esc(fill(PP.watch_help, { name })) + '</p>';
+      if (w) h += '<p class="meta">' + esc(fill(PP.watch_other, { other: wname, name })) + '</p>';
+    }
+    if (!remindState.watch) h += '<p class="meta">' + esc(PP.watch_needs) + ' <a href="/account/">' + esc(PP.watch_needs_link) + '</a></p>';
+    const btns = [];
+    if (remindState.watch && (!same || (told && w.on !== today))) btns.push('<button type="button" class="btn btn-small" data-pl-watch-go>' + esc(same ? PP.watch_again : w ? fill(PP.watch_switch, { name }) : PP.watch_btn) + '</button>');
+    if (w) btns.push('<button type="button" class="btn btn-small btn-ghost" data-pl-watch-stop>' + esc(PP.watch_stop) + (same ? '' : '<span class="sr-only">: ' + esc(wname) + '</span>') + '</button>');
+    if (btns.length) h += '<p class="pl-acts">' + btns.join(' ') + '</p>';
+    watchIn.innerHTML = h;
+    if (msg !== undefined) watchMsg.textContent = msg;
+    if (focus) { const f = $(focus, watchBox) || $('[data-pl-watch-h]', watchBox); if (f) f.focus(); }
+  }
+  if (watchBox) watchBox.addEventListener('click', e => {
+    const it = L.get(id), race = urlRace || (it && it.race) || '', R = race && P.watchable(A, race) ? raceOf(race) : null;
+    if (e.target.closest('[data-pl-watch-go]')) {
+      const r = R ? R.id : '';
+      L.watch(id, { race: r, known: P.watchKnown(A, r) }, today); paintList();
+      watchDraw(fill(PP.watch_done, { name: R ? R.name : A.title }), '[data-pl-watch-stop]');
+    } else if (e.target.closest('[data-pl-watch-stop]')) {
+      const w = it && it.watch, wr = w && w.race ? raceOf(w.race) : null;
+      L.watch(id, null);
+      watchDraw(fill(PP.watch_stopped, { name: wr ? wr.name : A.title }), '[data-pl-watch-go]');
+    }
+  });
+  window.addEventListener('storage', ev => { if (ev.key === L.KEY) watchDraw(); });
+  document.addEventListener('ddr:list', () => watchDraw());
+
   box.hidden = false;
   // "Add to my year" and "See the plan" at the top of the page jump to this box
   document.querySelectorAll('[data-pl-open],[data-pl-open2]').forEach(open => { open.hidden = false; open.addEventListener('click', e => { e.preventDefault(); box.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); box.focus({ preventScroll: true }); try { history.replaceState(null, '', '#plan'); } catch (x) {} }); });
@@ -472,6 +523,8 @@
     gate.then(m => {
       plus = m === 'guest' || m === 'member' ? m : 'open';
       plusWords();
+      remindState = window.DDRPlus && DDRPlus.remind ? DDRPlus.remind() : null;
+      watchDraw();
     });
   });
 })();

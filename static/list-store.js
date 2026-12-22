@@ -5,7 +5,7 @@
 
    Stored shape, version 1:
    { version: 1, title, target, settings_updated_at,
-     items: [ { id, cid, title, status, date, until, month, plan_made, level, ticks, moves, where, with, race, note, pos, added_at, updated_at, deleted } ] }
+     items: [ { id, cid, title, status, date, until, month, plan_made, level, ticks, moves, where, with, race, watch, note, pos, added_at, updated_at, deleted } ] }
    - id: for a catalogue challenge it IS the challenge id (so two devices adding the same challenge
      merge into one); for a reader's own challenge it is "x-" + random.
    - cid: the catalogue id, or null for the reader's own. title is kept only for the reader's own.
@@ -57,6 +57,13 @@
    - How it went (RUNBOOK §6x row 25, 22 Dec 2026; additive, still version 1, FIELDS 10): `felt` ('more' | 'glad' | 'no', or ''
      for not said) on a done item only: the reader's one tap after doing it, used by static/planner.js to choose better
      suggestions. Leaving 'done' clears it. Never shared with a group. Newest wins in a merge, like the rest of the item.
+   - Tell me when the dates are out (RUNBOOK §6x row 19, 22 Dec 2026; additive, still version 1, FIELDS 11): `watch`
+     { on: 'YYYY-MM-DD' (the reader's day they asked), race: a hub race id or '' (the race's entry dates rather than the
+     activity's own dates), known: [the date values they could already see then, at most 12] } or null, on a catalogue item
+     that is not done. A Planner Plus member with reminders on is emailed once when a date we checked on or after `on`, not
+     in `known`, appears (static/planner.js → watched(), worker/src/remind.js). Marking it done, removing it, or watch(id,
+     null) clears it. Not part of a plan: making, changing or removing a plan keeps it. Newest wins in a merge, like the
+     rest of the item.
    - Plan together (RUNBOOK §6x row 12, 21 Dec 2026): no change to the stored list and no FIELDS change. A member can share
      one of their saved plans with a group; what is shared is a copy of the plan's identity only, made by sharedPlan(item):
      { cid, date | month, until, plan_made, level, race } (cleaned exactly as clean() cleans an item, so the Worker and the
@@ -69,9 +76,9 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   const KEY = 'ddr_list', VERSION = 1;
   // FIELDS counts the additive changes made inside version 1 (My year, ticks and moves, training level, where, until,
-  // with, done_on, year, race, felt). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
+  // with, done_on, year, race, felt, watch). Raise it whenever a field is added: an accounts Worker older than the page refuses to merge (409) rather
   // than drop a field it does not know (day 13 review).
-  const FIELDS = 10;
+  const FIELDS = 11;
   const STATUSES = ['want', 'planned', 'doing', 'done'];
   const now = () => new Date().toISOString();
   const localDay = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
@@ -91,6 +98,13 @@
       else if (v.date === '' || DAY.test(v.date || '')) out[k] = { date: v.date, at: str(v.at, 30) };
     });
     return out;
+  }
+  // §6x row 19: a watch for dates ({ on, race, known }) or null; known values are days, months or "from..to" windows
+  const KNOWN = /^\d{4}-\d\d(-\d\d)?(\.\.\d{4}-\d\d(-\d\d)?)?$/;
+  function cleanWatch(w) {
+    if (!w || typeof w !== 'object' || Array.isArray(w) || typeof w.on !== 'string' || !DAY.test(w.on)) return null;
+    return { on: w.on, race: typeof w.race === 'string' && CID.test(w.race) ? w.race : '',
+      known: [...new Set((Array.isArray(w.known) ? w.known : []).filter(k => typeof k === 'string' && KNOWN.test(k)))].slice(0, 12) };
   }
   const cleanPlace = t => (typeof t === 'string' ? t : '').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
   const MAX_SPAN = 30;
@@ -145,9 +159,10 @@
       o.race = (o.date || o.month) && o.plan_made && typeof it.race === 'string' && CID.test(it.race) ? it.race : '';
       o.done_on = o.status === 'done' && typeof it.done_on === 'string' && DAY.test(it.done_on) ? it.done_on : '';
       o.felt = o.status === 'done' && FELT.includes(it.felt) ? it.felt : '';
+      o.watch = o.cid && CID.test(o.cid) && o.status !== 'done' ? cleanWatch(it.watch) : null;
       // a removed item keeps only what a merge needs (so the removal reaches other devices); its plan, notes and
       // place go, so removed things never pile up in an account (Planner Plus day 13 review)
-      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', race: '', done_on: '', felt: '' });
+      if (o.deleted) Object.assign(o, { title: '', status: 'want', date: '', until: '', month: '', plan_made: '', level: '', note: '', ticks: {}, moves: {}, where: '', with: '', race: '', done_on: '', felt: '', watch: null });
     });
     return out;
   }
@@ -213,7 +228,7 @@
     const id = cid || 'x-' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
     const cur = find(d, id), pos = d.items.reduce((m, it) => Math.max(m, it.pos), -1) + 1;
     if (cur) Object.assign(cur, { deleted: false, status: cur.deleted ? 'want' : cur.status, updated_at: t, pos: cur.deleted ? pos : cur.pos });
-    else d.items.push({ id, cid: cid || null, title: cid ? '' : str(customTitle, 120), status: 'want', date: '', until: '', month: '', plan_made: '', level: '', ticks: {}, moves: {}, where: '', with: '', race: '', note: '', pos, added_at: t, updated_at: t, deleted: false });
+    else d.items.push({ id, cid: cid || null, title: cid ? '' : str(customTitle, 120), status: 'want', date: '', until: '', month: '', plan_made: '', level: '', ticks: {}, moves: {}, where: '', with: '', race: '', watch: null, note: '', pos, added_at: t, updated_at: t, deleted: false });
     save(d); return d;
   }
   function update(id, changes) {
@@ -290,6 +305,17 @@
     if (i < 0 || j < 0 || j >= l.length) return d;
     const t = now(), p = l[i].pos; l[i].pos = l[j].pos; l[j].pos = p; l[i].updated_at = t; l[j].updated_at = t;
     save(d); return load();
+  }
+  /* §6x row 19, Tell me when the dates are out: watch a catalogue activity (adding it to the list if needed) for new dates,
+     or one race it plans (race = the hub race id), or stop watching with w = null. w = { race, known }: known is the date
+     values on show when they asked (DDRPlan.watchKnown); today = the reader's day. */
+  function watch(cid, w, today) {
+    if (typeof cid !== 'string' || !CID.test(cid)) return load();
+    if (w && !has(cid)) add(cid);
+    const d = load(), it = find(d, cid); if (!it || it.deleted) return d;
+    if (w && it.status === 'done') return d;
+    it.watch = w ? cleanWatch({ on: DAY.test(today || '') ? today : localDay(), race: w.race, known: w.known }) : null;
+    it.updated_at = now(); save(d); return load();
   }
   /* Build my year for me: keep the reader's answers (null clears them on this device only: a merge keeps any copy elsewhere) */
   function year(answers) { const d = load(); d.year = answers ? cleanYear(Object.assign({}, answers, { at: now() })) : null; save(d); return load(); }
@@ -417,5 +443,5 @@
   // "Sign out and remove my list from this browser": the copy on the account is untouched
   function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_c_made'); localStorage.removeItem(KEY + '_c_ret'); localStorage.removeItem('ddr_place'); } catch (e) {} flag('acct', ''); flag('acct_owner', ''); clearTimeout(timer); }
 
-  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, MAX_STEPS, empty, clean, merge, mergeMarks, sharedPlan, sameShared, okStep, load, save, live, add, update, remove, reinstate, move, settings, year, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
+  return { KEY, VERSION, STATUSES, LEVELS, MAX_SPAN, MAX_STEPS, empty, clean, merge, mergeMarks, sharedPlan, sameShared, okStep, load, save, live, add, update, remove, reinstate, move, settings, year, watch, restore, has, flag, plan, get, tick, shift, where, cleanPlace, sync, account, forget, count, FIELDS };
 });

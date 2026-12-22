@@ -1560,4 +1560,27 @@ t('how it went (§6x row 25): "more" brings what goes with it, "not for me" take
   const hits = y => y.months.filter(m => m.pick && src.goes.includes(m.pick.id)).length; assert.ok(hits(y1) >= hits(y0)); y1.months.forEach(m => { if (m.pick && m.pick.why.includes('more')) assert.ok(src.goes.includes(m.pick.id)); });
 });
 
+t('watch (§6x row 19): watched() tells only dates checked since asking, recent, still to come and not already on show; once per watch key', () => {
+  const a = { id: 'act', title: 'Act', dates: { next: '2027-09-12', note: 'The 2027 day is 12 September.', next_src: { url: 'https://example.org/next', checked: '2027-01-10' },
+    book: { from: '2027-01-01', from_month: true, by: '', note: 'A ballot in January.', source: { url: 'https://example.org/book', checked: '2027-01-12' } } },
+    races: [{ id: 'r1', name: 'Race One', word: 'ride', dates: [{ date: '2027-03-05', what: 'Entries close', url: 'https://example.org/r1', checked: '2027-01-11' }, { month: '2027-02', what: 'Late fee', url: 'https://example.org/r1', checked: '2026-11-01' }] }] };
+  const by = { act: a }, w = (o = {}) => ({ id: 'act', cid: 'act', status: 'want', watch: Object.assign({ on: '2027-01-05', race: '', known: [] }, o) });
+  assert.ok(P.watchable(a, '') && P.watchable(a, 'r1') && !P.watchable(a, 'r2') && !P.watchable({ id: 'z' }, ''));
+  assert.deepStrictEqual(P.watchKnown(a, ''), ['2027-09-12', '2027-01']); assert.deepStrictEqual(P.watchKnown(a, 'r1'), ['2027-03-05', '2027-02']);
+  const r = P.watched([w()], by, { today: '2027-01-20' });
+  assert.strictEqual(r.length, 1); assert.strictEqual(r[0].key, 'act||2027-01-05');
+  assert.deepStrictEqual(r[0].facts.map(f => [f.kind, f.value, f.on, f.month, f.text]), [['next', '2027-09-12', '2027-09-12', '', 'The 2027 day is 12 September.'], ['book', '2027-01', '', '2027-01', 'A ballot in January.']]);
+  assert.deepStrictEqual(P.watched([w({ known: ['2027-09-12', '2027-01'] })], by, { today: '2027-01-20' }), [], 'already on show when they asked: not new');
+  assert.deepStrictEqual(P.watched([w({ on: '2027-01-15', known: ['2027-09-12'] })], by, { today: '2027-01-20' })[0].facts.map(f => f.kind), ['book'], 'checked before they asked but not on show then (not in known): told');
+  assert.deepStrictEqual(P.watched([w()], by, { today: '2027-03-05' })[0].facts.map(f => f.kind), ['next'], 'a January window gone by: not told');
+  assert.deepStrictEqual(P.watched([w()], by, { today: '2027-03-20' }), [], 'checked over 60 days ago: not told');
+  const rr = P.watched([w({ race: 'r1' })], by, { today: '2027-01-20' });
+  assert.deepStrictEqual(rr[0].facts.map(f => [f.kind, f.on, f.text]), [['entry', '2027-03-05', 'Entries close']], 'the race\'s dates only; one checked over 60 days ago is left out');
+  assert.ok(rr[0].race_name === 'Race One' && rr[0].word === 'ride' && rr[0].key === 'act|r1|2027-01-05');
+  assert.deepStrictEqual(P.watched([Object.assign(w(), { status: 'done' }), Object.assign(w(), { deleted: true }), Object.assign(w(), { cid: null }), { id: 'act', cid: 'act', status: 'want', watch: null }, Object.assign(w(), { cid: 'gone' })], by, { today: '2027-01-20' }), []);
+  // the real data: every activity with dates.yaml dates can be watched, and its facts carry a page and a checked day
+  acts.filter(x => x.dates).forEach(x => { assert.ok(P.watchable(x, '')); P.watchFacts(x, '').forEach(f => assert.ok(/^https:/.test(f.url) && /^\d{4}-\d\d-\d\d$/.test(f.checked) && f.text, x.id)); });
+  acts.filter(x => (x.races || []).length).forEach(x => x.races.forEach(rc => P.watchFacts(x, rc.id).forEach(f => assert.ok(/^https:/.test(f.url) && f.checked && f.text, x.id + ' ' + rc.id))));
+});
+
 console.log(n + ' tests passed');

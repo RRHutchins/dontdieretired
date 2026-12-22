@@ -122,7 +122,7 @@
       <form class="acct-remind-form" data-acct-remind-form novalidate>
         <fieldset>
           <legend class="sr-only">Which reminders to send</legend>
-          <label class="acct-check"><input type="checkbox" data-acct-remind-steps> <span><strong>Dates, first steps and the morning after:</strong> an organiser's entry, ballot or booking date in your plans, 14 days and again 3 days before it; each plan's first step, on its day; and the morning after a plan's day, if you have not marked it done, a short note asking whether it happened.</span></label>
+          <label class="acct-check"><input type="checkbox" data-acct-remind-steps> <span><strong>Dates, first steps and the morning after:</strong> an organiser's entry, ballot or booking date in your plans, 14 days and again 3 days before it; each plan's first step, on its day; the morning after a plan's day, if you have not marked it done, a short note asking whether it happened; and, for anything you ask us to watch, one email when we add new dates for it.</span></label>
           <label class="acct-check"><input type="checkbox" data-acct-remind-weekly> <span><strong>Your week ahead:</strong> on Monday mornings, what is coming up in My year that week.</span></label>
         </fieldset>
         <p class="meta">Sent to <strong data-acct-remind-to></strong> in the morning, UK time, only on days when something is due, and only while you have Planner Plus. A date is given only if we checked it on the organiser's page in the two months before; otherwise the email asks you to check it there. We use these choices to send the emails and for nothing else (<a href="/privacy/">privacy</a>).</p>
@@ -131,6 +131,14 @@
       </form>
       <p data-acct-remind-trywrap hidden><button type="button" class="btn btn-ghost btn-small" data-acct-remind-try>Send me today's email now</button></p>
       <p class="meta" data-acct-remind-trynote hidden>To see what you will get: it sends today's reminders, with the week ahead whatever the day, to your own address. If nothing in your plans is due, nothing is sent.</p>
+      {# §6x row 19: the things this member asked us to watch for new dates (kept in their list: DDRList.watch), with Stop #}
+      <div class="acct-watch" data-acct-watch hidden>
+        <h4 class="h5">Watching for new dates</h4>
+        <p class="meta">We email you once when we add a new date for any of these from the organiser's page. To watch something, use "Tell me when the dates are out" under Add to my year on its page.</p>
+        <p class="meta" data-acct-watch-needs hidden>These emails need "Dates, first steps and the morning after" ticked and saved above.</p>
+        <ul class="acct-watch-list" data-acct-watch-list></ul>
+        <p data-acct-watch-state role="status" aria-live="polite"></p>
+      </div>
     </section>
     {# §6x row 11 (21 Dec 2026): Plan together, being tried out. Shown only to an account that is in a group or may start
        one (the Worker's /auth/me → groups), or when this browser holds an invitation from /groups/. #}

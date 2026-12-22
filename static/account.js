@@ -146,7 +146,8 @@
   let remindKeep = false;   // keep the section on show after turning reminders off, so its message has somewhere to be
   function remindClear() {
     const sec = $('[data-acct-remind]'); if (!sec) return;
-    remindKeep = false; sec.hidden = true;
+    remindKeep = false; sec.hidden = true; watchOk = false;
+    const wb = $('[data-acct-watch]'); if (wb) { wb.hidden = true; $('[data-acct-watch-list]').innerHTML = ''; $('[data-acct-watch-state]').textContent = ''; }
     $('[data-acct-remind-to]').textContent = ''; $('[data-acct-remind-state]').textContent = '';
     $('[data-acct-remind-steps]').checked = false; $('[data-acct-remind-weekly]').checked = false;
   }
@@ -162,7 +163,39 @@
     if (on && !r.plus) state.textContent = 'Reminders are paused because Planner Plus has ended on this account. They start again if you join again, or untick both and save to turn them off.';
     else if (on && !r.open) state.textContent = 'Reminders are not being sent just now. Your choices are kept; untick both and save to turn them off.';
     else state.textContent = on && r.sent ? 'The last reminder was sent on ' + new Date(r.sent + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.' : '';
+    watchOk = !!r.watch; watchTold = Array.isArray(r.told) ? r.told : []; watchShow();
   }
+  // §6x row 19: what this member asked us to watch for new dates (their list, through DDRList), each with Stop watching.
+  // Titles come from the planner data, fetched only when there is something to show.
+  let watchOk = false, watchTold = [], acts = null, actsP = null;
+  const esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function watchShow(focusAfter) {
+    const box2 = $('[data-acct-watch]'); if (!box2 || !L) return;
+    const sec = $('[data-acct-remind]'), ws = L.live(L.load()).filter(it => it.watch && it.cid);
+    box2.hidden = !sec || sec.hidden || !ws.length;
+    if (box2.hidden) return;
+    $('[data-acct-watch-needs]').hidden = watchOk;
+    if (!acts && !actsP) actsP = fetch('/planner/activities.json').then(r => (r.ok ? r.json() : null)).then(d => { acts = {}; ((d && d.activities) || []).forEach(a => { acts[a.id] = a; }); watchShow(); }).catch(() => { acts = {}; watchShow(); });
+    const told = it => { const k = it.cid + '|' + (it.watch.race || '') + '|' + it.watch.on, t = watchTold.find(x => x.k === k); return t ? t.day : ''; };
+    const day = s => new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    $('[data-acct-watch-list]').innerHTML = ws.map(it => {
+      const a = acts && acts[it.cid], r = a && it.watch.race ? (a.races || []).find(x => x.id === it.watch.race) : null;
+      const name = r ? r.name : a ? a.title : it.cid.replace(/-/g, ' ');
+      return '<li><a href="/list/' + encodeURIComponent(it.cid) + '/' + (r ? '?race=' + encodeURIComponent(r.id) : '') + '#plan">' + esc(name) + '</a>' + (r && a ? ' <span class="meta">(' + esc(a.title) + ')</span>' : '')
+        + ' <span class="meta">' + (told(it) ? 'we emailed you on ' + esc(day(told(it))) : 'since ' + esc(day(it.watch.on))) + '</span> <button type="button" class="btn btn-small btn-ghost" data-acct-watch-stop="' + esc(it.cid) + '">Stop watching<span class="sr-only">: ' + esc(name) + '</span></button></li>';
+    }).join('');
+    if (focusAfter) { const b = $('[data-acct-watch-stop]'); if (b) b.focus(); }
+  }
+  const watchList = $('[data-acct-watch-list]');
+  if (watchList) watchList.addEventListener('click', e => {
+    const b = e.target.closest('[data-acct-watch-stop]'); if (!b) return;
+    L.watch(b.dataset.acctWatchStop, null);
+    const left = L.live(L.load()).some(it => it.watch);
+    watchShow(true);
+    const st = $('[data-acct-watch-state]'); if (st) st.textContent = 'Stopped. We will not email you about new dates for that.';
+    if (!left) { const sec = $('[data-acct-remind-h]'); if (sec) { sec.tabIndex = -1; sec.focus(); } }
+  });
+  window.addEventListener('storage', ev => { if (L && ev.key === L.KEY) watchShow(); });
   const remindForm = $('[data-acct-remind-form]');
   if (remindForm) {
     remindForm.addEventListener('submit', async ev => {
@@ -177,6 +210,7 @@
           state.textContent = r.d.steps || r.d.weekly ? 'Saved: ' + [r.d.steps ? 'dates and first steps' : '', r.d.weekly ? 'your week ahead on Mondays' : ''].filter(Boolean).join(', and ') + '. The first email comes on a morning when something is due.' : 'Saved: no reminders. We will not email you about your plans.';
           const on = !!(r.d.steps || r.d.weekly);
           $('[data-acct-remind-trywrap]').hidden = $('[data-acct-remind-trynote]').hidden = !on;
+          watchOk = !!r.d.steps; watchShow();   // saved now with today's wording, so watches are emailed while dates are on
         } else if (r.status === 401) { state.textContent = 'You have been signed out. Sign in again to change your reminders.'; }
         else if (r.status === 403 && r.d.error === 'plus') state.textContent = 'Reminders need Planner Plus on this account, so nothing has changed.';
         else if (r.status === 403) state.textContent = 'Reminders are not open on this account yet, so nothing has changed.';

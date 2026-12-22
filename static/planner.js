@@ -1288,6 +1288,54 @@
     return out;
   }
 
+  /* ---------------- Tell me when the dates are out (Planner Plus, inside reminders; RUNBOOK §6x row 19, 22 Dec 2026) ----------------
+     A member may watch an activity whose dates we keep (content/dates.yaml: its next date and booking window), or one race
+     it plans (a hub race's entry dates). The list keeps { on, race, known } (static/list-store.js → watch()). watched() finds
+     the dates to tell them about, once: checked on the organiser's page within `fresh` days (60) of today, still to come,
+     and not among the `known` values they could already see when they asked (review: not "checked on or after `on`", since
+     a date checked before someone asked may only have reached the site after they asked). Every word is the sourced
+     data's own (dates.yaml's note, the booking note, the race's entry wording); nothing is estimated.   PURE. */
+  function watchFacts(a, race) {
+    if (!a) return [];
+    if (race) {
+      const r = (a.races || []).find(x => x.id === race); if (!r) return [];
+      return (r.dates || []).filter(d => d.date || d.month).map(d => ({ kind: 'entry', value: d.date || d.month, on: d.date || '', month: d.date ? '' : d.month,
+        last: d.date || iso(new Date(Date.UTC(+d.month.slice(0, 4), +d.month.slice(5, 7), 0))), text: d.what || '', url: d.url || '', checked: d.checked || '' }));
+    }
+    const D = a.dates, out = []; if (!D) return out;
+    if (D.next && D.next_src) out.push({ kind: 'next', value: D.next, on: D.next, month: '', last: D.next, text: D.note || '', url: D.next_src.url || '', checked: D.next_src.checked || '' });
+    const b = D.book;
+    if (b && (b.from || b.by) && b.source) {
+      const from = b.from ? (b.from_month ? b.from.slice(0, 7) : b.from) : '';
+      const last = b.by || (b.from_month ? iso(new Date(Date.UTC(+b.from.slice(0, 4), +b.from.slice(5, 7), 0))) : b.from);
+      out.push({ kind: 'book', value: [from, b.by].filter(Boolean).join('..'), on: b.by || (b.from_month ? '' : b.from), month: !b.by && b.from_month ? from : '', from, by: b.by || '',
+        last, text: b.note || '', url: b.source.url || '', checked: b.source.checked || '' });
+    }
+    return out;
+  }
+  // may this activity (or this race of it) be watched? Only where dates can come: dates.yaml keeps it, or the race is one it plans
+  const watchable = (a, race) => !!a && (race ? (a.races || []).some(x => x.id === race) : !!a.dates);
+  // the date values on show now, kept with the watch so a date the reader could already see is never "new"
+  const watchKnown = (a, race) => watchFacts(a, race).map(f => f.value).slice(0, 12);
+  function watched(items, byId, opts) {
+    opts = opts || {};
+    const today = iso(todayUTC(opts.today)), fresh = opts.fresh == null ? 60 : opts.fresh, out = [];
+    (items || []).forEach(it => {
+      const w = it && it.watch; if (!w || it.deleted || it.status === 'done' || !it.cid || !parse(w.on)) return;
+      const a = byId[it.cid]; if (!a) return;
+      const known = new Set(w.known || []);
+      const facts = watchFacts(a, w.race).filter(f => {
+        const ck = parse(f.checked);
+        return ck && diffDays(ck, parse(today)) <= fresh && f.last >= today && !known.has(f.value);
+      });
+      if (!facts.length) return;
+      const r = w.race ? (a.races || []).find(x => x.id === w.race) : null;
+      out.push({ id: it.id, cid: it.cid, race: w.race || '', title: a.title, race_name: r ? r.name : '', word: r ? r.word || 'race' : '', on: w.on,
+        key: it.cid + '|' + (w.race || '') + '|' + w.on, facts });
+    });
+    return out;
+  }
+
   /* A long plan on the page (Planner Plus day 21, checkpoint item 8): the next n training weeks that still have a session
      on or after today are drawn in full; later ones as one line each. Weeks wholly gone by are not "later". */
   function openWeeks(plan, today, n) {
@@ -1313,5 +1361,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

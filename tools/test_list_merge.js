@@ -46,8 +46,21 @@ t('felt (§6x row 25): only on a done item, only known words, gone when it is no
   assert.strictEqual(L.merge(list([neu]), list([old])).items[0].felt, 'no');
   assert.ok(!('felt' in (L.sharedPlan({ cid: 'a', status: 'done', felt: 'no', date: '2026-12-17', plan_made: '2026-12-01' }) || {})));
 });
+t('watch (§6x row 19): cleaned, only on a catalogue item that is not done, gone when removed or done, newest wins, never shared', () => {
+  const w = { on: '2026-12-22', race: 'le-race', known: ['2027-03-05', '2027-01', '2027-01-15..2027-02-01', '2027-01', 'soon', 7, '<x>'], extra: 1 };
+  const c = L.clean(list([item('a', { watch: w }), item('x-own', { watch: w }), item('b', { status: 'done', watch: w }), item('d', { watch: w, deleted: true }),
+    item('e', { watch: { on: 'today' } }), item('f', { watch: { on: '2026-12-22', race: 'Bad Race', known: 'x' } }), item('g', { watch: ['2026-12-22'] })]));
+  assert.deepStrictEqual(c.items[0].watch, { on: '2026-12-22', race: 'le-race', known: ['2027-03-05', '2027-01', '2027-01-15..2027-02-01'] }, 'only date values, once each');
+  assert.deepStrictEqual(c.items.slice(1).map(i => i.watch), [null, null, null, null, { on: '2026-12-22', race: '', known: [] }, null]);
+  const old = item('a', { watch: w, updated_at: '2026-12-22T10:00:00.000Z' }), neu = item('a', { watch: null, updated_at: '2026-12-23T10:00:00.000Z' });
+  assert.strictEqual(L.merge(list([old]), list([neu])).items[0].watch, null, 'stopped on another device: stopped');
+  assert.ok(L.merge(list([old]), list([item('a', { updated_at: '2026-12-21T10:00:00.000Z' })])).items[0].watch, 'an older copy without it keeps it');
+  assert.ok(!('watch' in (L.sharedPlan(item('a', { watch: w, status: 'planned', date: '2027-03-13', plan_made: '2026-12-21' })) || {})));
+  const known = Array.from({ length: 20 }, (_, i) => '2027-' + String(i % 12 + 1).padStart(2, '0') + '-' + String(i + 1).padStart(2, '0'));
+  assert.strictEqual(L.clean(list([item('a', { watch: { on: '2026-12-22', known } })])).items[0].watch.known.length, 12, 'at most 12');
+});
 t('year (§6x rows 4-5): Build my year answers cleaned, kept, newest wins as a whole, never mixed with items', () => {
-  assert.strictEqual(L.FIELDS, 10, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
+  assert.strictEqual(L.FIELDS, 11, 'a new field: FIELDS raised so an older Worker refuses rather than drops it');
   assert.strictEqual(L.clean(list([])).year, null, 'a list without answers has year: null');
   assert.strictEqual(L.clean(list([], { year: 'x' })).year, null);
   const y = L.clean(list([], { year: { interests: ['move', 'x y', 'move', 7], country: 'FR', area: '<script>', pace: 'loads', goal: 'skill', start: '2027-01', name: 'Robin',
@@ -533,6 +546,20 @@ t('merge settles: merging the result again with either side changes nothing', ()
     assert.deepStrictEqual(names(), ['plan_add', 'step_done', 'item_done']);
     assert.strictEqual(c.D.count('nonsense'), false); assert.strictEqual(c.D.count('plus_start'), false, 'plus_start is counted by the Worker only');
     assert.strictEqual(counted.length, 3);
+  });
+  await at('watch(): adds the activity if needed, keeps the day asked and the race; a plan or a new day keeps it; done or null clears it', async () => {
+    const c = device(); c.use();
+    c.D.watch('Bad Id', { race: '' }, '2026-12-22'); assert.strictEqual(c.D.load().items.length, 0);
+    c.D.watch('le-tour', { race: 'le-race', known: ['2027-03-05'] }, '2026-12-22');
+    let it = c.D.get('le-tour');
+    assert.ok(it && it.status === 'want'); assert.deepStrictEqual(it.watch, { on: '2026-12-22', race: 'le-race', known: ['2027-03-05'] });
+    c.D.plan('le-tour', { month: '2027-03' }, '2026-12-23'); assert.strictEqual(c.D.get('le-tour').watch.on, '2026-12-22', 'a plan keeps it');
+    c.D.plan('le-tour', null); assert.ok(c.D.get('le-tour').watch, 'removing the plan keeps it');
+    c.D.watch('le-tour', null); assert.strictEqual(c.D.get('le-tour').watch, null);
+    c.D.watch('le-tour', { race: '' }, '2026-12-24'); c.D.update('le-tour', { status: 'done' }); assert.strictEqual(c.D.get('le-tour').watch, null, 'done: no more watching');
+    c.D.watch('le-tour', { race: '' }, '2026-12-25'); assert.strictEqual(c.D.get('le-tour').watch, null, 'not on a done thing');
+    c.D.watch('kayak', null); assert.strictEqual(c.D.get('kayak'), null, 'stopping never adds anything');
+    laptop.use();
   });
   await at('counts: never when the browser asks not to be tracked, and nothing without an accounts address', async () => {
     const c = device(); c.use(); counted.length = 0;

@@ -181,6 +181,9 @@
       <p class="pl-acts"><button type="submit" class="btn">Show my plan</button></p>
     </form>
     <div class="pl-out" data-pl-out aria-live="polite"></div>
+    {# §6x row 19: "Tell me when the dates are out", drawn by static/plan-page.js only for a Planner Plus member who may have
+       email reminders (the Worker's /auth/me → remind.ready), on an activity or race whose dates we keep #}
+    <div class="pl-watch" data-pl-watch hidden></div>
     </div>
     {# Planner Plus day 15: the free links (they can earn through disclosed affiliate links), now after the dated plan (24a) #}
     <div class="pl-way pl-diy" data-pl-diy>

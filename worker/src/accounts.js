@@ -104,6 +104,7 @@ export async function tidy(env) {
     env.DB.prepare(`DELETE FROM lists WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`DELETE FROM feeds WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`DELETE FROM reminders WHERE user_id NOT IN (SELECT id FROM users)`),
+    env.DB.prepare(`DELETE FROM watch_told WHERE user_id NOT IN (SELECT user_id FROM reminders)`),   // §6x row 19: gone with reminders or the account
     env.DB.prepare(`DELETE FROM memberships WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET buyer_id = NULL, code_box = NULL WHERE buyer_id IS NOT NULL AND buyer_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by IS NOT NULL AND redeemed_by NOT IN (SELECT id FROM users)`),
@@ -330,6 +331,7 @@ export async function handle(req, env) {
       env.DB.prepare(`DELETE FROM lists WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM feeds WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(s.id),
+      Remind.forgetTold(env, s.id),
       ...Groups.forget(env, s.id),
       env.DB.prepare(`DELETE FROM sessions WHERE user_id = ?`).bind(s.id),
       env.DB.prepare(`DELETE FROM signin WHERE email = ?`).bind(s.email),

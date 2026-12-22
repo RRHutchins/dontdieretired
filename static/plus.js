@@ -20,7 +20,7 @@
     if (o.me && typeof o.me === 'object') return o.me.signed_in && o.me.plus && o.me.plus.member === true ? 'member' : 'guest';
     return o.last === '1' ? 'member' : 'guest';   // offline: what this device last heard, so a member is not locked out of their plans
   }
-  let pending = null, groups = null;   // groups: the Worker's /auth/me → groups for this account (§6x rows 11-14), or null
+  let pending = null, groups = null, remind = null;   // remind: /auth/me → remind (§6x rows 8-9, 19), or null   // groups: the Worker's /auth/me → groups for this account (§6x rows 11-14), or null
   function access() {
     if (pending) return pending;
     pending = (async () => {
@@ -38,11 +38,12 @@
           if (r.ok) me = await r.json();
         } catch (e) { me = null; }
         groups = (me && me.signed_in && me.groups) || null;
+        remind = (me && me.signed_in && me.remind) || null;
         if (me && L && L.flag) L.flag('plus', me.signed_in && me.plus && me.plus.member ? '1' : '');
       }
       return decide({ paywall, api, known, me, last: flag('plus') });
     })();
     return pending;
   }
-  return { decide, access, groups: () => groups };
+  return { decide, access, groups: () => groups, remind: () => remind };
 });

@@ -19,10 +19,14 @@ import DDRList from '../../static/list-store.js';
 import DDRPlan from '../../static/planner.js';
 import * as Feed from './feed.js';
 
-export const CONSENT = 'r2';   // raise when the wording on the account page (templates/account.html → data-acct-remind) changes
+export const CONSENT = 'r3';   // raise when the wording on the account page (templates/account.html → data-acct-remind) changes
 // r2 (21 Dec 2026, §6x row 17): "Dates and first steps" also covers a note the morning after a plan's day. Members who
 // agreed to r1 wording are not sent that note until they save their choices again (they then see the new wording).
 export const AFTER_FROM = 'r2';
+// r3 (22 Dec 2026, §6x row 19): "Dates and first steps" also covers dates coming out for things the member asked us to
+// watch. Members who agreed to earlier wording are not sent those until they save their choices again.
+export const WATCH_FROM = 'r3';
+export const WATCH_MAX = 40;   // watches looked at per account per day (a list could hold more; the oldest asked first)
 const consentNo = v => { const m = /^r(\d+)$/.exec(String(v || '')); return m ? +m[1] : 0; };   // review: r10 is after r2
 export const BATCH = 60;       // accounts looked at per hourly run (five runs a day: up to 300 accounts; raise with care)
 export const HOURS = [7, 12];  // UK hours: from 07:00, before 12:00
@@ -66,14 +70,34 @@ const LINKS = 3;   // links shown with a step (never affiliate ones: an email ca
    wording here; dates are shown only when the day we checked them is recent (r.deadlines[i].stale is false). */
 export function mail(r, o) {
   const site = String(o.site || 'https://dontdieretired.com').replace(/\/$/, '');
-  const D = r.deadlines || [], F = r.first || [], W = r.week || [], A = r.after || [];
-  if (!D.length && !F.length && !W.length && !A.length) return null;
+  const D = r.deadlines || [], F = r.first || [], W = r.week || [], A = r.after || [], Wt = r.watch || [];
+  if (!D.length && !F.length && !W.length && !A.length && !Wt.length) return null;
   const T = [], H = [];
   const para = (t, h) => { T.push(t, ''); H.push('<p style="margin:0 0 14px">' + (h == null ? esc(t) : h) + '</p>'); };
   const head = t => { T.push(t.toUpperCase(), ''); H.push('<h2 style="font-size:20px;margin:26px 0 10px">' + esc(t) + '</h2>'); };
   const link = (label, url) => { const u = httpsOnly(url); return u ? { t: label + ': ' + u, h: '<a href="' + esc(u) + '">' + esc(label) + '</a>' } : null; };
   para('Hello,');
-  para(W.length && !D.length && !F.length && !A.length ? "Here is your week ahead, from the plans in My year." : 'A reminder from the plans in My year.');
+  para(Wt.length && !D.length && !F.length && !A.length && !W.length ? 'Dates are out for something you asked us to watch.'
+    : W.length && !D.length && !F.length && !A.length ? "Here is your week ahead, from the plans in My year." : 'A reminder from the plans in My year.');
+  // §6x row 19: dates out for a watched activity or race. Every line is the sourced data's own words, the date, the day we
+  // checked it and the organiser's page; told once per watch (the caller records it).
+  if (Wt.length) {
+    head('Dates are out');
+    Wt.forEach(x => {
+      const name = plainLine(x.race_name ? x.race_name + ' (' + x.title + ')' : x.title);
+      para(name + ': you asked us on ' + DDRPlan.longDate(x.on) + ' to tell you when dates were out. Here is what the organiser\'s page showed when we checked.',
+        '<strong>' + esc(name) + '</strong>: you asked us on ' + esc(DDRPlan.longDate(x.on)) + ' to tell you when dates were out. Here is what the organiser\'s page showed when we checked.');
+      (x.facts || []).forEach(f => {
+        const when = f.on ? fullDate(f.on) : f.month ? 'Some time in ' + DDRPlan.monthYear(f.month) + ' (no day given yet)' : '';
+        const lead = f.kind === 'next' ? 'The next date' : f.kind === 'book' ? 'Booking or ballot' : 'Entry';
+        para(lead + (when ? ', ' + when : '') + ': ' + plainLine(f.text) + ' (checked ' + DDRPlan.longDate(f.checked) + ')');
+        const org = link("The organiser's page", f.url); if (org) para(org.t, org.h);
+      });
+      para('Dates can change, so check the organiser\'s page before you enter or book. We will not email you about this watch again.');
+      const pl = /^[a-z0-9-]{1,80}$/.test(x.cid || '') ? link('Plan it in My year', site + '/list/' + x.cid + '/' + (/^[a-z0-9-]{1,80}$/.test(x.race || '') ? '?race=' + x.race : '') + '#plan') : null;
+      if (pl) para(pl.t, pl.h);
+    });
+  }
   if (A.length) {
     head('Did it happen?');
     A.forEach(a => {
@@ -127,12 +151,19 @@ export function mail(r, o) {
     'Stop these emails: ' + o.stop, "Don't Die Retired · " + site);
   H.push('<hr style="border:0;border-top:1px solid #ddd;margin:28px 0 14px"><p style="margin:0 0 10px;font-size:14px;color:#555">You get this because you turned on plan reminders on your Don\'t Die Retired account (' + esc(plainLine(o.email)) + '). Change them on your <a href="' + esc(acc) + '">account page</a>, or <a href="' + esc(o.stop) + '">stop these emails</a>.</p>'
     + '<p style="margin:0;font-size:14px;color:#555">Don\'t Die Retired · <a href="' + esc(site) + '">dontdieretired.com</a></p>');
-  const subject = A.length && !D.length && !F.length ? (A.length > 1 ? 'Did they happen? Your recent plans' : 'Did it happen? ' + plainLine(A[0].title)) : D.length ? (D.length > 1 ? 'Dates coming up in your plans' : 'Coming up: ' + plainLine(D[0].title))
+  const subject = Wt.length && !A.length && !D.length && !F.length ? (Wt.length > 1 ? 'Dates are out for things you are watching' : 'Dates are out: ' + plainLine(Wt[0].race_name || Wt[0].title))
+    : A.length && !D.length && !F.length ? (A.length > 1 ? 'Did they happen? Your recent plans' : 'Did it happen? ' + plainLine(A[0].title)) : D.length ? (D.length > 1 ? 'Dates coming up in your plans' : 'Coming up: ' + plainLine(D[0].title))
     : F.length ? (F.length > 1 ? 'Today: first steps in your plans' : 'Today: a first step for ' + plainLine(F[0].title)) : 'Your week ahead';
   const html = '<!doctype html><html lang="en-GB"><body style="margin:0;padding:24px 16px;background:#fff;color:#1b1b1f;font:17px/1.5 Georgia,serif">'
     + '<div style="max-width:560px;margin:0 auto">' + H.join('') + '</div></body></html>';
   return { subject: subject.slice(0, 150), text: T.join('\n') + '\n', html };
 }
+
+// §6x row 19: the watches an email is about to tell, noted before it goes (review: a failed note after a send would mean
+// the same news again tomorrow), and taken back if the email could not be sent
+const markTold = (env, userId, keys, today) => env.DB.batch(keys.map(k => env.DB.prepare(`INSERT OR IGNORE INTO watch_told (user_id, wkey, day) VALUES (?, ?, ?)`).bind(userId, k, today)));
+const unmarkTold = (env, userId, keys, today) => env.DB.batch(keys.map(k => env.DB.prepare(`DELETE FROM watch_told WHERE user_id = ? AND wkey = ? AND day = ?`).bind(userId, k, today)));
+export const forgetTold = (env, userId) => env.DB.prepare(`DELETE FROM watch_told WHERE user_id = ?`).bind(userId);
 
 async function sendMail(env, to, m, stop, again = true) {
   try {
@@ -154,17 +185,30 @@ async function sendMail(env, to, m, stop, again = true) {
 async function build(env, row, today, opts = {}) {
   const l = await env.DB.prepare(`SELECT data FROM lists WHERE user_id = ?`).bind(row.user_id).first();
   let stored = null; if (l) { try { stored = JSON.parse(l.data); } catch { stored = null; } }
-  const items = DDRList.live(DDRList.merge(stored, null)).filter(it => it.date || it.month);
-  if (!items.length) return { mail: null };
+  const all = DDRList.live(DDRList.merge(stored, null)), items = all.filter(it => it.date || it.month);
+  // §6x row 19: watches count only with "Dates and first steps" on and the r3 wording agreed
+  const watching = row.steps && consentNo(row.consent) >= consentNo(WATCH_FROM)
+    ? all.filter(it => it.watch).sort((a, b) => (a.watch.on < b.watch.on ? -1 : a.watch.on > b.watch.on ? 1 : 0)).slice(0, WATCH_MAX) : [];
+  // review: the told notes for watches no longer on the list are dropped every time the account is looked at (all its
+  // watches, whatever the consent, so turning dates off for a while never makes old news new again)
+  const allKeys = new Set(all.filter(it => it.watch).map(it => it.cid + '|' + (it.watch.race || '') + '|' + it.watch.on));
+  const toldRows = ((await env.DB.prepare(`SELECT wkey FROM watch_told WHERE user_id = ?`).bind(row.user_id).all()).results || []).map(x => x.wkey);
+  const gone = toldRows.filter(k => !allKeys.has(k));
+  if (gone.length) await env.DB.batch(gone.map(k => env.DB.prepare(`DELETE FROM watch_told WHERE user_id = ? AND wkey = ?`).bind(row.user_id, k)));
+  if (!items.length && !watching.length) return { mail: null };
   const P = await Feed.plannerFor(env, items);
   const r = DDRPlan.reminders(items, P.settings, P.byId, { today, steps: !!row.steps, weekly: !!row.weekly, anyDay: !!opts.anyDay,
     after: !!row.steps && consentNo(row.consent) >= consentNo(AFTER_FROM) });
+  // the watches with dates to tell, less those already told (watch_told)
+  const told = new Set(toldRows);
+  const fresh = DDRPlan.watched(watching, P.byId, { today }).filter(x => !told.has(x.key));
+  r.watch = fresh;
   const tok = await stopToken(env, row.user_id, row.gen), stop = api(env) + '/remind/stop/' + tok;
   // review: if SALT has ever changed, the stop link worked out now differs from the one stored: store the new one, so the
   // link in this email works (links in older emails then lead to a page that says to use the account page)
   const hash = await sha256(tok);
   if (row.unsub !== hash) await env.DB.prepare(`UPDATE reminders SET unsub = ? WHERE user_id = ?`).bind(hash, row.user_id).run();
-  return { mail: mail(r, { site: env.SITE_ORIGIN, stop, email: row.email, today }), stop };
+  return { mail: mail(r, { site: env.SITE_ORIGIN, stop, email: row.email, today }), stop, told: fresh.map(x => x.key) };
 }
 
 // ---- the daily run (from the hourly cron) ----
@@ -189,10 +233,11 @@ export async function run(env, at = new Date()) {
     let b;
     try { b = await build(env, row, today); } catch (e) { console.error('reminders: plans could not be read today', e && e.message); continue; }
     if (!b.mail) continue;
+    if (b.told.length) { try { await markTold(env, row.user_id, b.told, today); } catch (e) { console.error('reminders: watch not noted, not sent', e && e.message); continue; } }
     if (await sendMail(env, row.email, b.mail, b.stop)) {
       sent++;
       await env.DB.prepare(`UPDATE reminders SET sent_day = ? WHERE user_id = ?`).bind(today, row.user_id).run();
-    }
+    } else if (b.told.length) { try { await unmarkTold(env, row.user_id, b.told, today); } catch (e) { console.error('reminders: watch note not taken back', e && e.message); } }
   }
   return { looked, sent };
 }
@@ -200,11 +245,15 @@ export async function run(env, at = new Date()) {
 // ---- the account page ----
 // for /auth/me: whether this account may turn reminders on, and what it has on. Never the stop link.
 export async function state(env, s, plusOk) {
-  const r = await env.DB.prepare(`SELECT steps, weekly, sent_day FROM reminders WHERE user_id = ?`).bind(s.id).first();
+  const r = await env.DB.prepare(`SELECT steps, weekly, consent, sent_day FROM reminders WHERE user_id = ?`).bind(s.id).first();
+  // §6x row 19 (review): the watches already told about, so the pages say "we emailed you on …" rather than promise again
+  const told = r ? ((await env.DB.prepare(`SELECT wkey, day FROM watch_told WHERE user_id = ? ORDER BY day DESC LIMIT 50`).bind(s.id).all()).results || []).map(x => ({ k: x.wkey, day: x.day })) : [];
   // ready: may turn them on now; open: reminders are being sent to this address; plus: the account has Plus (review: the
   // page words each case on its own)
   const open = sendable(env, s.email);
-  return { ready: open && plusOk, open, plus: !!plusOk, steps: !!(r && r.steps), weekly: !!(r && r.weekly), sent: (r && r.sent_day) || null };
+  // watch: watches are emailed (dates and first steps on, with the r3 wording agreed: §6x row 19)
+  return { ready: open && plusOk, open, plus: !!plusOk, steps: !!(r && r.steps), weekly: !!(r && r.weekly), sent: (r && r.sent_day) || null,
+    watch: !!(r && r.steps) && consentNo(r.consent) >= consentNo(WATCH_FROM), told };
 }
 
 // POST /remind/set {steps: bool, weekly: bool}: the member's choice, with the consent wording's version and time
@@ -212,7 +261,7 @@ export async function set(env, s, body, h) {
   if (!body || typeof body.steps !== 'boolean' || typeof body.weekly !== 'boolean' || Object.keys(body).length !== 2) return h.json(env, { error: 'choice' }, 400);
   if (await h.over(env, 'remindset', s.id, LIMIT_SET_HOUR)) return h.json(env, { error: 'slow down' }, 429);
   if (!body.steps && !body.weekly) {
-    await env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(s.id).run();
+    await env.DB.batch([env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(s.id), forgetTold(env, s.id)]);
     return h.json(env, { ok: true, steps: false, weekly: false });
   }
   if (!sendable(env, s.email)) return h.json(env, { error: 'not open' }, 403);
@@ -239,9 +288,10 @@ export async function trial(env, s, h) {
   try { b = await build(env, Object.assign({}, row, { email: s.email }), Feed.ukToday(), { anyDay: true }); } catch (e) { return h.json(env, { error: 'busy' }, 503); }
   if (!b.mail) return h.json(env, { ok: true, empty: true });
   if (devMail(env)) return h.json(env, { ok: true, dev_mail: b.mail });
-  if (!(await sendMail(env, s.email, b.mail, b.stop))) return h.json(env, { error: 'send' }, 502);
-  // review: this was today's email, so the morning run does not send it again (at most one a day)
   const today = Feed.ukToday();
+  if (b.told.length) { try { await markTold(env, s.id, b.told, today); } catch (e) { return h.json(env, { error: 'busy' }, 503); } }
+  if (!(await sendMail(env, s.email, b.mail, b.stop))) { if (b.told.length) { try { await unmarkTold(env, s.id, b.told, today); } catch (e) { /* logged by D1 */ } } return h.json(env, { error: 'send' }, 502); }
+  // review: this was today's email, so the morning run does not send it again (at most one a day)
   await env.DB.prepare(`UPDATE reminders SET last_day = ?, sent_day = ? WHERE user_id = ?`).bind(today, today, s.id).run();
   return h.json(env, { ok: true });
 }
@@ -267,9 +317,9 @@ export async function stop(env, req, tok, h) {
     return gone();
   }
   if (req.method === 'POST') {
-    await env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(row.user_id).run();
+    await env.DB.batch([env.DB.prepare(`DELETE FROM reminders WHERE user_id = ?`).bind(row.user_id), forgetTold(env, row.user_id)]);
     return page(200, 'Plan reminders are off', '<p>We will not send you any more plan reminders. Your plans are as they were. You can turn reminders on again on your <a href="' + esc(site) + '/account/">account page</a>.</p>');
   }
-  return page(200, 'Stop plan reminders?', '<p>This turns off all plan reminders by email for your account: dates coming up, first steps and the Monday note. Your plans stay as they are.</p>'
+  return page(200, 'Stop plan reminders?', '<p>This turns off all plan reminders by email for your account: dates coming up, first steps, dates out for things you are watching, and the Monday note. Your plans stay as they are.</p>'
     + '<form method="post"><button type="submit">Stop plan reminders</button></form><p>Or change them on your <a href="' + esc(site) + '/account/">account page</a>.</p>');
 }

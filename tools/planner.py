@@ -262,7 +262,13 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             # §6x rows 8-9 (20 Dec 2026): `checked` and whether `from` is only a month, for email reminders (planner.js → reminders())
             if nxt: bk = {"step": b["step"], "from": fr, "by": by, "for": fo, "note": b["note"], "from_month": bool(b.get("from")) and len(str(b["from"])) == 7,
                           "source": {"label": bs["label"], "url": bs["url"], "checked": str(bs["checked"])}}
-        dates[a] = {"months": d["months"], "note": d.get("note", ""), "next": nxt, "source": {"label": s["label"], "url": s["url"]}, "book": bk}
+        # §6x row 19 (22 Dec 2026): where the `next` date was read and the day we checked it, so a "watch" can tell a member
+        # once when a date checked after they asked appears (planner.js → watched()); "" when the page gave no checked day
+        nsrc = None
+        if nxt:
+            ns = d.get("next_source") or s
+            nsrc = {"label": ns.get("label") or s["label"], "url": ns["url"], "checked": str(ns.get("checked") or "")}
+        dates[a] = {"months": d["months"], "note": d.get("note", ""), "next": nxt, "next_src": nsrc, "source": {"label": s["label"], "url": s["url"]}, "book": bk}
 
     out = []
     for c in chs:

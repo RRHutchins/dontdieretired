@@ -87,7 +87,7 @@ globalThis.fetch = async (url, init = {}) => {
 
   await t('the account page: only trial addresses see reminders before Robin switches them on; consent kept; both off deletes the row', async () => {
     const e = env(), robin = await signIn(e, ROBIN), other = await signIn(e, OTHER);
-    assert.deepStrictEqual((await me(e, robin)).remind, { ready: true, open: true, plus: true, steps: false, weekly: false, sent: null });
+    assert.deepStrictEqual((await me(e, robin)).remind, { ready: true, open: true, plus: true, steps: false, weekly: false, sent: null, watch: false, told: [] });
     assert.strictEqual((await me(e, other)).remind.ready, false, 'not shown to anyone else');
     const no = await turnOn(e, other); assert.strictEqual(no.status, 403); assert.strictEqual((await no.json()).error, 'not open');
     assert.strictEqual((await turnOn(e, other, false, false)).status, 200, 'turning off always works');
@@ -162,7 +162,7 @@ globalThis.fetch = async (url, init = {}) => {
     const dayPlan = Object.assign({}, beeItem, { month: '', date: later(TODAY, 40) });
     await sync(e, robin, listWith([dayPlan]));
     await turnOn(e, robin);
-    assert.strictEqual(e.DB.raw.prepare(`SELECT consent FROM reminders`).get().consent, 'r2');
+    assert.strictEqual(e.DB.raw.prepare(`SELECT consent FROM reminders`).get().consent, 'r3');
     const after = later(dayPlan.date, 1);
     mails.length = 0;
     assert.deepStrictEqual(await R.run(e, morning(after)), { looked: 1, sent: 1 });
@@ -214,7 +214,7 @@ globalThis.fetch = async (url, init = {}) => {
     // one-click from the mail provider: form body, no origin, no cookie
     const p = await W.handle(new Request(url, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: 'List-Unsubscribe=One-Click' }), e);
     assert.strictEqual(p.status, 200); assert.ok((await p.text()).includes('Plan reminders are off'));
-    assert.deepStrictEqual((await me(e, robin)).remind, { ready: true, open: true, plus: true, steps: false, weekly: false, sent: null });
+    assert.deepStrictEqual((await me(e, robin)).remind, { ready: true, open: true, plus: true, steps: false, weekly: false, sent: null, watch: false, told: [] });
     const again = await W.handle(new Request(url, { method: 'POST' }), e);
     assert.strictEqual(again.status, 404);
     assert.strictEqual((await W.handle(new Request(API + '/remind/stop/short'), e)).status, 404);
@@ -278,7 +278,66 @@ globalThis.fetch = async (url, init = {}) => {
     e2.DB.raw.prepare(`INSERT INTO reminders (user_id, steps, weekly, consent, consent_at, gen, unsub) VALUES (?, 1, 1, 'r1', 0, 'g', 'u')`).run(o.id);
     assert.deepStrictEqual(await R.run(e2, morning(firstDay)), { looked: 0, sent: 0 });
     assert.strictEqual(e2.DB.raw.prepare('SELECT last_day FROM reminders').get().last_day, null);
-    assert.deepStrictEqual((await me(e2, o)).remind, { ready: false, open: false, plus: true, steps: true, weekly: true, sent: null });
+    assert.deepStrictEqual((await me(e2, o)).remind, { ready: false, open: false, plus: true, steps: true, weekly: true, sent: null, watch: false, told: [] });
+  });
+  await t('§6x row 19: a watch is told once when dates checked since asking appear; only with r3 wording and dates on; kept tidy; gone with reminders', async () => {
+    // the site's data with one activity's dates checked today (so the test does not age) and a far next date
+    const gnr = JSON.parse(JSON.stringify(byId['run-great-north-run']));
+    const next = later(TODAY, 200);
+    gnr.dates.next = next; gnr.dates.next_src = { label: 'Organiser', url: 'https://example.org/gnr', checked: TODAY }; gnr.dates.book = null;
+    const pub = JSON.parse(site.body); pub.activities = pub.activities.map(a => (a.id === gnr.id ? gnr : a));
+    const keep = site.body; site.body = JSON.stringify(pub);
+    try {
+      const e = env(), robin = await signIn(e, ROBIN);
+      const yday = later(TODAY, -1);
+      const watching = { id: gnr.id, cid: gnr.id, status: 'want', added_at: new Date().toISOString(), updated_at: new Date().toISOString(), pos: 0, watch: { on: yday, race: '', known: [] } };
+      await sync(e, robin, listWith([watching]));
+      await turnOn(e, robin, true, false);
+      assert.strictEqual((await me(e, robin)).remind.watch, true);
+      mails.length = 0;
+      assert.deepStrictEqual(await R.run(e, morning(TODAY)), { looked: 1, sent: 1 });
+      const m = mails[0];
+      assert.strictEqual(m.subject, 'Dates are out: ' + gnr.title);
+      assert.ok(m.text.includes('The next date, ' + new Intl.DateTimeFormat('en-GB', { weekday: 'long', timeZone: 'UTC' }).format(new Date(next + 'T00:00:00Z'))) && m.text.includes(gnr.dates.note) && m.text.includes('https://example.org/gnr'));
+      assert.ok(m.text.includes('We will not email you about this watch again') && m.text.includes(SITE + '/list/' + gnr.id + '/#plan'));
+      assert.ok(!/amazon|tag=/.test(m.text + m.html), 'no affiliate links');
+      assert.strictEqual(e.DB.raw.prepare('SELECT wkey FROM watch_told').get().wkey, gnr.id + '||' + yday);
+      assert.deepStrictEqual((await me(e, robin)).remind.told, [{ k: gnr.id + '||' + yday, day: TODAY }], 'the pages can say when it was told');
+      // the next morning: not again
+      assert.deepStrictEqual(await R.run(e, morning(later(TODAY, 1))), { looked: 1, sent: 0 });
+      // the date was already on show when they asked: nothing
+      const e2 = env(), r2 = await signIn(e2, ROBIN);
+      await sync(e2, r2, listWith([Object.assign({}, watching, { watch: { on: yday, race: '', known: [next] } })])); await turnOn(e2, r2);
+      assert.deepStrictEqual(await R.run(e2, morning(TODAY)), { looked: 1, sent: 0 });
+      // a failed send: the note is taken back, so it is told the next day
+      const e5 = env(), r5 = await signIn(e5, ROBIN);
+      await sync(e5, r5, listWith([watching])); await turnOn(e5, r5);
+      resendOk = false;
+      assert.deepStrictEqual(await R.run(e5, morning(TODAY)), { looked: 1, sent: 0 });
+      assert.strictEqual(e5.DB.raw.prepare('SELECT COUNT(*) AS c FROM watch_told').get().c, 0);
+      resendOk = true;
+      assert.deepStrictEqual(await R.run(e5, morning(later(TODAY, 1))), { looked: 1, sent: 1 });
+      // the r2 wording, or only the week ahead on: no watch emails
+      const e4 = env(), r4 = await signIn(e4, ROBIN);
+      await sync(e4, r4, listWith([watching])); await turnOn(e4, r4, false, true);
+      assert.strictEqual((await me(e4, r4)).remind.watch, false);
+      assert.deepStrictEqual(await R.run(e4, morning(TODAY)), { looked: 1, sent: 0 });
+      await turnOn(e4, r4, true, false); e4.DB.raw.prepare(`UPDATE reminders SET consent = 'r2', last_day = NULL`).run();
+      assert.strictEqual((await me(e4, r4)).remind.watch, false);
+      assert.deepStrictEqual(await R.run(e4, morning(TODAY)), { looked: 1, sent: 0 });
+      // watch stopped and asked again: a new key; the old row is tidied when the account is next looked at
+      await sync(e, robin, listWith([Object.assign({}, watching, { updated_at: new Date(Date.now() + 5000).toISOString(), watch: { on: TODAY, race: '', known: [] } })]));
+      e.DB.raw.prepare('UPDATE reminders SET last_day = NULL').run(); mails.length = 0;
+      assert.deepStrictEqual(await R.run(e, morning(later(TODAY, 2))), { looked: 1, sent: 1 });
+      assert.deepStrictEqual(e.DB.raw.prepare('SELECT wkey FROM watch_told').all().map(x => x.wkey), [gnr.id + '||' + TODAY]);
+      // turning reminders off, the stop link, or deleting the account removes the record
+      await turnOn(e, robin, false, false);
+      assert.strictEqual(e.DB.raw.prepare('SELECT COUNT(*) AS c FROM watch_told').get().c, 0);
+      e.DB.raw.prepare(`INSERT INTO watch_told (user_id, wkey, day) VALUES (?, 'x||2026-01-01', '2026-01-01'), ('gone', 'y||2026-01-01', '2026-01-01')`).run(robin.id);
+      await W.tidy(e); assert.strictEqual(e.DB.raw.prepare('SELECT COUNT(*) AS c FROM watch_told').get().c, 0, 'tidy: no reminders, no told notes');
+      assert.strictEqual((await post(e, '/auth/delete', { confirm: true }, { cookie: robin.cookie })).status, 200);
+      assert.strictEqual(e.DB.raw.prepare('SELECT COUNT(*) AS c FROM watch_told').get().c, 0);
+    } finally { site.body = keep; }
   });
   console.log(n + ' reminder tests passed');
 })().catch(e => { console.error(e); process.exit(1); });

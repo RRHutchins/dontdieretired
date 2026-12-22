@@ -251,6 +251,8 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await look(guest, 'guest-plan-saved');
     const [dl] = await Promise.all([guest.waitForEvent('download'), guest.click('[data-pl-ics]')]);
     assert.match(dl.suggestedFilename(), /\.ics$/, 'the calendar file is free');
+    await guest.goto(SITE + '/list/run-great-north-run/#plan'); await vis(guest, '[data-pl-form]'); await guest.waitForTimeout(600);
+    assert.ok(await guest.locator('[data-pl-watch]').isHidden(), '§6x row 19: no watch offered to someone without Plus and reminders');
     await myYearHas(guest, 'beekeeping');
     await guest.goto(SITE + '/my-year/#2027-03'); await vis(guest, '[data-my-tick]');   // the month of the day itself
     await guest.locator('[data-my-tick]:visible').first().check();
@@ -343,13 +345,35 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await laptop.click('[data-acct-remind-form] button[type=submit]');
     await laptop.waitForFunction(() => /^Saved: dates and first steps, and your week ahead on Mondays/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 15000 });
     const row = env.DB.raw.prepare('SELECT steps, weekly, consent FROM reminders').get();
-    assert.deepStrictEqual({ ...row }, { steps: 1, weekly: 1, consent: 'r2' });
+    assert.deepStrictEqual({ ...row }, { steps: 1, weekly: 1, consent: 'r3' });
     await laptop.locator('[data-acct-remind]').scrollIntoViewIfNeeded(); await look(laptop, 'account-reminders');
     await laptop.click('[data-acct-remind-try]');
     await laptop.waitForFunction(() => /Local test: the email was not sent|Nothing in your plans is due today/.test(document.querySelector('[data-acct-remind-state]').textContent), null, { timeout: 20000 });
     await phone.goto(SITE + '/account/'); await vis(phone, '[data-acct-remind]');
     assert.ok(await phone.isChecked('[data-acct-remind-steps]') && await phone.isChecked('[data-acct-remind-weekly]'), 'the phone shows the same choices');
     await phone.locator('[data-acct-remind]').scrollIntoViewIfNeeded(); await look(phone, 'account-reminders');
+  });
+  await step('§6x row 19: Tell me when the dates are out: offered to the trial member on an activity with kept dates, saved to the account, listed and stopped on the account page', async () => {
+    await laptop.goto(SITE + '/list/run-great-north-run/#plan');
+    await vis(laptop, '[data-pl-watch-go]');
+    assert.ok((await laptop.textContent('[data-pl-watch]')).includes('Tell me when the dates are out'));
+    await laptop.locator('[data-pl-watch]').scrollIntoViewIfNeeded(); await look(laptop, 'plan-watch');
+    await laptop.click('[data-pl-watch-go]');
+    await vis(laptop, '[data-pl-watch-stop]');
+    await laptop.waitForFunction(() => /^Done\. We will email you once/.test(document.querySelector('[data-pl-watch-msg]').textContent), null, { timeout: 5000 });
+    assert.ok(await laptop.evaluate(() => document.activeElement && document.activeElement.hasAttribute('data-pl-watch-stop')), 'focus on Stop watching');
+    await laptop.waitForTimeout(2500);   // the list goes to the account a moment after a change
+    const stored = JSON.parse(env.DB.raw.prepare('SELECT data FROM lists').get().data).items.find(i => i.id === 'run-great-north-run');
+    assert.ok(stored && stored.watch && /^\d{4}-\d\d-\d\d$/.test(stored.watch.on) && stored.watch.race === '' && stored.watch.known.length >= 1, 'kept on the account with what was on show');
+    await look(laptop, 'plan-watching');
+    await phone.goto(SITE + '/account/'); await vis(phone, '[data-acct-watch]');
+    await phone.waitForFunction(() => /Great North Run/.test(document.querySelector('[data-acct-watch-list]').textContent), null, { timeout: 15000 });
+    assert.ok(await phone.locator('[data-acct-watch-needs]').isHidden(), 'dates and first steps are on, with today\'s wording');
+    await phone.locator('[data-acct-watch]').scrollIntoViewIfNeeded(); await look(phone, 'account-watch');
+    await phone.click('[data-acct-watch-stop]');
+    await phone.waitForFunction(() => document.querySelector('[data-acct-watch]').hidden, null, { timeout: 5000 });
+    await phone.goto(SITE + '/list/run-great-north-run/#plan'); await vis(phone, '[data-pl-watch-go]');
+    await look(phone, 'plan-watch');
   });
   await step('laptop: cancel in the portal keeps Plus to the end of the paid year and says it will not renew', async () => {
     await laptop.goto(SITE + '/account/');
