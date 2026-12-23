@@ -1,10 +1,12 @@
-# Guidance engine report (2026-12-22)
+# Guidance engine report (2026-12-23)
 
-196 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+198 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
 **5. Official health body or international consensus**
+- Centers for Disease Control and Prevention, *How to Measure Physical Activity Intensity (last reviewed 4 December 2025)* (2025). Opened 2026-12-23.
+- Centers for Disease Control and Prevention, *About Heart Attack Symptoms, Risk, and Recovery (last reviewed 26 October 2023)* (2023). Opened 2026-12-23.
 - NHS, *Osteoporosis - Prevention (page last reviewed 13 October 2022)* (2022). Opened 2026-12-22.
 - National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health, *Exercise for Your Bone Health* (2026). Opened 2026-12-22.
 - UK Chief Medical Officers (Department of Health and Social Care), *UK Chief Medical Officers' physical activity guidelines* (2019). Opened 2026-10-27.
@@ -254,6 +256,8 @@
 | core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness, cdc-heat-athletes |
 | core | 10 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. | afmed-rhabdo, cdc-niosh-rhabdo-signs |
 | core | 10 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage, paras10-tab-plan |
+| core | 10 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack, cdc-heart-attack |
+| core | 10 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking, cdc-intensity |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
@@ -319,8 +323,6 @@
 | core | 6 | before you start | Step up through shorter ultras before a 100 km. Vert.run's guide sets the starting point at one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, with four to seven hours of running a week and a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2, cts-new-ultrarunner |
 | core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
 | core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
-| core | 5 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack |
-| core | 5 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |
 
 ## Coverage by kind of challenge

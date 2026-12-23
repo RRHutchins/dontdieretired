@@ -348,7 +348,8 @@ guidance:
     applies: [all]
     use: safety
     text: Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital.
-    for: [nhs-heart-attack]
+    for: [nhs-heart-attack, cdc-heart-attack]
+    note: The CDC's About Heart Attack Symptoms, Risk, and Recovery (last reviewed 26 October 2023, opened 23 Dec 2026) lists chest pain or discomfort, pain or discomfort in the jaw, neck or back and in one or both arms or shoulders, shortness of breath and feeling weak, light-headed or faint, and says to call 9-1-1 immediately; it does not mention driving, so the last sentence rests on the NHS alone.
   - id: stop-if-wrong
     topic: warning signs
     applies: [all]
@@ -686,7 +687,8 @@ guidance:
     applies: [walking]
     use: advice
     text: For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually.
-    for: [nhs-walking]
+    for: [nhs-walking, cdc-intensity]
+    note: The CDC's How to Measure Physical Activity Intensity (last reviewed 4 December 2025, opened 23 Dec 2026) lists walking briskly, at 2.5 miles an hour or faster, as moderate intensity and says a person doing moderate-intensity activity can talk, but not sing; it backs the brisk pace and the talk test, while the 3 miles an hour figure and the 10-minute walk remain the NHS's.
   - id: hill-kit-layers
     topic: kit
     applies: [hill]

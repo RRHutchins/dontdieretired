@@ -8,6 +8,22 @@
 #   1  general media, commercial or personal sites (used only to find better sources; never enough on its own)
 # `independent` groups sources that are really one voice (e.g. two NHS pages): agreement counts once per group.
 sources:
+  - id: cdc-intensity
+    tier: 5
+    group: cdc
+    publisher: Centers for Disease Control and Prevention
+    title: How to Measure Physical Activity Intensity (last reviewed 4 December 2025)
+    year: 2025
+    url: https://www.cdc.gov/physical-activity-basics/measuring/
+    opened: '2026-12-23'
+  - id: cdc-heart-attack
+    tier: 5
+    group: cdc
+    publisher: Centers for Disease Control and Prevention
+    title: About Heart Attack Symptoms, Risk, and Recovery (last reviewed 26 October 2023)
+    year: 2023
+    url: https://cdc.gov/heart-disease/about/heart-attack.html
+    opened: '2026-12-23'
   - id: nhs-osteoporosis-prevention
     tier: 5
     group: nhs
