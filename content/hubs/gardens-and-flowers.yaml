@@ -1,0 +1,633 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; first of the breadth list). Every entry is made
+# from an activity already on the site (its own sourced `why`, first step, months, link and checked date), so nothing here is a new claim.
+# `see` is the activity's rough cost. Runs may deepen it: new entries follow the same rules and give `activity` where we have a page.
+id: gardens-and-flowers
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: gardens-and-flowers
+category: explore
+label: Gardens and flowers
+h1: 'Gardens and flowers through the year: blossom, bulbs, shows and great gardens'
+seo_title: 'Gardens and flowers by month: bluebells, tulips, lavender, blossom and flower shows'
+description: When and where to see snowdrops, bluebells, cherry blossom, tulips and lavender, the big flower shows and great gardens to visit, by month and rough cost.
+lead: 'From snowdrops in January to fall color in October: what flowers when, where to see it and what to do first.'
+intro:
+- Choose a month and see what is in flower, then filter by kind (blossom and wild flowers, tulips and bulb fields, flower shows, open garden days or great gardens), by region or by roughly what it will cost you.
+- Every entry comes from our own page about that place or event, written from its garden's, organizer's or tourist board's page on the date shown. Flowers keep to the weather, not the calendar, so check the latest bloom news before you travel.
+activities:
+- grow-a-wildflower-patch
+- grow-cut-flowers
+- learn-wildflower-identification
+- learn-garden-design
+- join-a-gardening-club
+- learn-flower-arranging
+- learn-botanical-illustration
+- take-rhs-level-2
+- become-a-master-gardener
+tags:
+- garden
+- gardens
+- flowers
+- flower show
+- bluebells
+- snowdrops
+- tulips
+- lavender
+- cherry blossom
+- blossom
+- botanical garden
+- open gardens
+finder_title: Garden and flower finder
+search_hint: Name, place or country
+noun_one: a garden or flower trip
+noun_many: gardens and flower trips
+none_text: Nothing matches those choices yet. Try any month or any kind.
+button_text: Open the garden and flower finder
+chip_text: finder
+back_text: Find another in the garden and flower finder
+review_text: not run by, or checked with, the gardens or organizers themselves.
+kit_text: Kit to compare before you buy
+about: We list a garden, show or flower spectacle only when we have a full page about it, written from the garden's, organizer's or tourist board's own page. Opening times, bloom dates and prices change, so their page is the one to trust. Being listed does not mean any garden or organizer endorses this site.
+facets:
+  continent:
+    europe: Europe
+    north-america: North America
+    asia: Asia
+  type:
+    seasonal: Blossom, wild flowers and fall color
+    bulbs: Tulips and bulb fields
+    shows: Flower shows
+    open: Open garden days
+    gardens: Great gardens to visit
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: snowdrops
+  name: Snowdrops in winter gardens
+  type: seasonal
+  place: Gardens and woods across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Browse the National Garden Scheme's snowdrop gardens page and its garden map to find a garden opening near you.
+  note: Snowdrops flower in pastures, woods, gardens and orchards across the UK from January to early March, the National Trust says, and it names Acorn Bank in Cumbria, Anglesey Abbey in Cambridgeshire and Plas yn Rhiw in Wales among its places to see them. The National Garden Scheme opens private snowdrop gardens to visitors for charity.
+  activity: see-snowdrops-in-winter
+  link:
+    label: 'National Garden Scheme: Snowdrop gardens'
+    url: https://ngs.org.uk/snowdrops/
+    checked: '2026-12-23'
+  month:
+  - 1
+  - 2
+  - 3
+  more:
+  - label: 'National Trust: Where to see snowdrops'
+    url: https://www.nationaltrust.org.uk/visit/gardens-parks/where-to-see-snowdrops
+    checked: '2026-12-23'
+  - label: 'National Trust: Snowdrops at Anglesey Abbey'
+    url: https://nationaltrust.org.uk/visit/cambridgeshire/anglesey-abbey-gardens-and-lode-mill/snowdrops-at-anglesey-abbey
+    checked: '2026-12-23'
+- id: bluebell-woods
+  name: Bluebell woods
+  type: seasonal
+  place: Woods across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Pick a wood from the Woodland Trust's bluebell list, such as Hackfall in North Yorkshire or Brede High Woods in East Sussex.
+  note: More than half the world's bluebells grow in the UK, and the native ones flower for a few weeks each spring, with a strong, sweet scent.
+  activity: walk-a-bluebell-wood
+  link:
+    label: Woodland Trust, bluebell woods in England
+    url: https://www.woodlandtrust.org.uk/visiting-woods/things-to-do/walking/bluebell-woods/bluebell-woods-england
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  more:
+  - label: Woodland Trust, when do bluebells flower
+    url: https://woodlandtrust.org.uk/blog/2026/02/when-do-bluebells-flower/
+    checked: '2026-11-19'
+- id: virginia-bluebells
+  name: Virginia bluebells
+  type: seasonal
+  place: Manassas National Battlefield Park, Virginia
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Stay on the paths, take photos rather than flowers, and leave the bulbs where they are.
+  note: In Virginia, native bluebells open pink and turn blue along river banks at about the same time of year.
+  activity: walk-a-bluebell-wood
+  link:
+    label: NPS, Virginia bluebells at Manassas National Battlefield Park
+    url: https://www.nps.gov/mana/learn/nature/bluebells.htm
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+- id: cherry-blossom-japan
+  name: Cherry blossom in Japan
+  type: seasonal
+  place: From Kyushu in March to Hokkaido in May
+  country: Japan
+  continent: asia
+  see:
+  - high
+  see_note: Check the Japan National Tourism Organization's cherry blossom forecast, which starts daily updates in March, and pick a region whose first bloom fits your dates.
+  note: Japan's cherry blossom moves north like a slow wave, starting in Kyushu in March and reaching Hokkaido as late as May, so a single trip can be timed to catch it. The national tourist board publishes a first-bloom forecast each spring, built on Japan Weather Association data.
+  activity: see-the-cherry-blossom-in-japan
+  link:
+    label: Japan National Tourism Organization, cherry blossom forecast
+    url: https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+  more:
+  - label: JNTO, hanami manners and what to bring
+    url: https://www.japan.travel/en/sg/story/time-japans-favourite-spring-activity-hanami-manners-and-what-br/
+    checked: '2026-11-20'
+- id: cherry-blossom-washington-dc
+  name: Cherry blossom in Washington, D.C.
+  type: seasonal
+  place: Tidal Basin and East Potomac Park, Washington, D.C.
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Pick a window from late March to early April and keep your dates flexible, as peak bloom has fallen between 17 March and 1 April in recent years.
+  note: About 3,800 cherry trees ring the Tidal Basin and fill East Potomac Park, and the first of them were a gift from Tokyo planted in March 1912. Peak bloom lasts only a few days and moves by weeks from year to year, so catching it takes a little planning and a flexible ticket.
+  activity: see-the-cherry-blossom-in-dc
+  link:
+    label: 'US National Park Service: Cherry Blossom Festival'
+    url: https://www.nps.gov/subjects/cherryblossom/index.htm
+    checked: '2026-10-08'
+  month:
+  - 3
+  - 4
+  more:
+  - label: 'NPS: Bloom Watch'
+    url: https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm
+    checked: '2026-11-18'
+  - label: 'National Cherry Blossom Festival: FAQs and dates'
+    url: https://nationalcherryblossomfestival.org/faqs/
+    checked: '2026-11-18'
+- id: lavender-provence
+  name: Lavender fields of Provence
+  type: seasonal
+  place: Valensole plateau, Apt and the Plateau de Sault
+  country: France
+  continent: europe
+  see:
+  - low
+  see_note: Aim for mid-June to early July on the Valensole plateau or around Apt, or late June into July on the higher Plateau de Sault.
+  note: Lavender starts flowering in mid-June on the low plateaus of Provence and lasts into late July and early August higher up. The regional tourist board says the Valensole plateau alone has more than 800 km² (310 sq miles) of lavender and wheat.
+  activity: see-the-lavender-fields-of-provence
+  link:
+    label: Provence-Alpes-Côte d'Azur Tourism, spots to admire lavender in bloom
+    url: https://provence-alpes-cotedazur.com/en/provence/things-to-do/outdoor-activities/5-spots-to-admire-lavender-in-bloom/
+    checked: '2026-11-20'
+  month:
+  - 6
+  - 7
+  - 8
+  more:
+  - label: Routes de la Lavande, when lavender flowers in Provence
+    url: https://routes-lavande.com/en/la-floraison-de-la-lavande/
+    checked: '2026-11-20'
+- id: fall-color-new-england
+  name: Fall color in New England
+  type: seasonal
+  place: Maine, New Hampshire and Vermont
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Sign up to Maine's weekly foliage report by email (in 2026 it came out every Wednesday from 9 September), or watch New Hampshire's weekly foliage tracker.
+  note: Every autumn the forests of northern New England change colour, and the peak moves from north to south over several weeks. Maine publishes a weekly foliage report and New Hampshire runs a weekly colour tracker, so you can chase the peak rather than guess.
+  activity: see-the-fall-colours-in-new-england
+  link:
+    label: Maine DACF, fall foliage report
+    url: https://www.maine.gov/dacf/mfs/projects/fall_foliage/report/
+    checked: '2026-11-20'
+  month:
+  - 9
+  - 10
+  more:
+  - label: Visit NH, fall foliage road trip guide
+    url: https://www.visitnh.gov/blog/ultimate-nh-fall-foliage-road-trip-guide
+    checked: '2026-11-20'
+  - label: Vermont Tourism, fall foliage chairlift rides
+    url: https://www.vermontvacation.com/fall-foliage
+    checked: '2026-11-20'
+- id: keukenhof
+  name: Keukenhof
+  type: bulbs
+  place: The Netherlands
+  country: Netherlands
+  continent: europe
+  see:
+  - mid
+  see_note: Note the season dates on Keukenhof's official site (18 March to 9 May in 2027) and buy tickets only there, as it warns about fake ticket sites.
+  note: Keukenhof, a spring garden in the Netherlands, plants about 7 million bulbs each autumn across 32 hectares and opens for less than two months a year. What you see depends on the week, from crocuses and early tulips to the big late tulips.
+  activity: see-the-tulips-at-keukenhof
+  link:
+    label: Keukenhof, frequently asked questions
+    url: https://keukenhof.nl/en/frequently-asked-questions/
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+- id: tulip-time-holland-michigan
+  name: Tulip Time
+  type: bulbs
+  place: Holland, Michigan
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a room early for 2027's April 30 to May 9 dates, and pick the days from the published Festival Guide; the Volksparade is on May 6 at 2 p.m.
+  note: Holland's Tulip Time Festival began in 1929, when the city celebrated the blooming of its first 100,000 tulips, and the 2027 festival runs from April 30 to May 9. Visit Holland says the town bursts into bloom each spring with millions of tulips, and Dutch dancers in wooden shoes perform in the parades and across downtown. There is no single festival ticket; parades, concerts and tours are ticketed one by one, and many dance performances and the fireworks are free.
+  activity: see-tulip-time-in-holland-michigan
+  link:
+    label: Tulip Time Festival, Visit
+    url: https://tuliptime.com/visit
+    checked: '2026-12-07'
+  month:
+  - 4
+  - 5
+  more:
+  - label: Visit Holland, Tulip Time Festival
+    url: https://www.holland.org/tulip-festival/
+    checked: '2026-12-07'
+- id: skagit-valley-tulip-festival
+  name: Skagit Valley Tulip Festival
+  type: bulbs
+  place: Mount Vernon, Washington
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Watch the festival's bloom status page from late March, since the festival says tulips typically bloom between late March and late April.
+  note: What began as a two-day celebration in 1984 is now a month-long, countywide festival around Mount Vernon, Washington, usually from April 1 to 30, though the tulips bloom when the weather lets them. There are four gardens at four separate addresses, RoozenGaarde, Tulip Town, Garden Rosalyn and Tulip Valley Farms, each with its own tickets and hours, and tulips are also grown as crops in big fields.
+  activity: see-the-skagit-valley-tulip-festival
+  link:
+    label: Skagit Valley Tulip Festival
+    url: https://tulipfestival.org/
+    checked: '2026-12-23'
+  month:
+  - 4
+  more:
+  - label: Skagit Valley Tulip Festival, garden tickets
+    url: https://tulipfestival.org/garden-tickets/
+    checked: '2026-12-23'
+  - label: Skagit Valley Tulip Festival, FAQs
+    url: https://tulipfestival.org/faqs/
+    checked: '2026-12-23'
+- id: rhs-chelsea-flower-show
+  name: RHS Chelsea Flower Show
+  type: shows
+  place: Royal Hospital Chelsea, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Choose a day: 18 and 19 May 2027 are for RHS members, and the public days are 20 to 22 May.'
+  note: For five days each May the Royal Horticultural Society fills the grounds of the Royal Hospital Chelsea, beside the Thames, with show gardens and plant displays; the RHS calls it its most important fundraiser. The last day ends with the Great Plant Sell Off.
+  activity: see-the-chelsea-flower-show
+  link:
+    label: RHS Chelsea Flower Show
+    url: https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show
+    checked: '2026-11-19'
+  month:
+  - 5
+  more:
+  - label: RHS, flower shows in 2027
+    url: https://www.rhs.org.uk/shows-events/news/rhs-shows-2027
+    checked: '2026-11-19'
+- id: philadelphia-flower-show
+  name: Philadelphia Flower Show
+  type: shows
+  place: Pennsylvania Convention Center, Philadelphia
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: 'Pick your day: tickets are sold for a specific date (an Any Day Flex Ticket is also offered), and the show is open 10 a.m. to 8 p.m. from March 13 to 20 and 10 a.m. to 6 p.m. on March 21, 2027.'
+  note: First held in 1829, the PHS Philadelphia Flower Show is, its organizer says, the largest in the nation and the longest-running in the world. The 2027 show, called ICONIC, runs from March 13 to 21 at the Pennsylvania Convention Center, 1101 Arch Street, Philadelphia.
+  activity: see-the-philadelphia-flower-show
+  link:
+    label: PHS Philadelphia Flower Show
+    url: https://phsonline.org/the-flower-show
+    checked: '2026-12-23'
+  month:
+  - 3
+  more:
+  - label: PHS, 2027 ticket pricing
+    url: https://phsonline.org/the-flower-show/buy-tickets/2027-ticket-pricing/
+    checked: '2026-12-23'
+  - label: PHS, Flower Show FAQ
+    url: https://phsonline.org/the-flower-show/plan-your-visit/faq
+    checked: '2026-12-23'
+- id: ngs-open-gardens
+  name: National Garden Scheme open gardens
+  type: open
+  place: Private gardens across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick a garden that is open on your day and register or buy a ticket in advance if the listing asks for it.
+  note: Private gardens that are closed all year open their gates for a day or two, from small back gardens to large estates, and the person who made the garden is often there to answer questions. The National Garden Scheme runs the openings in the UK for charity.
+  activity: visit-an-open-garden
+  link:
+    label: National Garden Scheme, visit an open garden (UK)
+    url: https://ngs.org.uk/find-a-garden/
+    checked: '2026-10-07'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: garden-conservancy-open-days
+  name: Garden Conservancy Open Days
+  type: open
+  place: Private gardens across the United States
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick a garden that is open on your day and register or buy a ticket in advance if the listing asks for it.
+  note: Private gardens that are closed all year open their gates for a day or two, from small back gardens to large estates, and the person who made the garden is often there to answer questions.
+  activity: visit-an-open-garden
+  link:
+    label: The Garden Conservancy, Open Days (US garden-visiting programme)
+    url: https://www.gardenconservancy.org/open-days
+    checked: '2026-10-07'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: kew-gardens
+  name: Kew Gardens
+  type: gardens
+  place: Kew, south-west London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check current prices and book a day ticket through Kew's own tickets page, looking for the concession that fits you.
+  note: Kew Gardens in south-west London is a 132-hectare (326-acre) site and has been a UNESCO World Heritage Site since 2003. In one visit you can walk through a rainforest glasshouse and then look down on the woodland from a walkway 18 metres up.
+  activity: visit-kew-gardens
+  link:
+    label: Kew Gardens, visit Kew Gardens
+    url: https://www.kew.org/kew-gardens/visit-kew-gardens
+    checked: '2026-11-20'
+  more:
+  - label: Kew Gardens, tickets and prices
+    url: https://www.kew.org/kew-gardens/visit-kew-gardens/tickets
+    checked: '2026-11-20'
+- id: rhs-gardens
+  name: The five RHS gardens
+  type: gardens
+  place: Wisley, Bridgewater, Harlow Carr, Hyde Hall and Rosemoor, England
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick the nearest RHS garden and check its opening times and what is on.
+  note: The Royal Horticultural Society runs five big gardens, at Wisley in Surrey, Bridgewater in Greater Manchester, Harlow Carr in Yorkshire, Hyde Hall in Essex and Rosemoor in Devon. A ticket to Wisley includes its Glasshouse, Alpine Houses and RHS Hilltop, the society's home of gardening science.
+  activity: visit-an-rhs-garden
+  link:
+    label: RHS, gardens to visit
+    url: https://www.rhs.org.uk/gardens
+    checked: '2026-11-20'
+  more:
+  - label: RHS Garden Wisley, plan your visit
+    url: https://www.rhs.org.uk/gardens/wisley/plan-your-visit
+    checked: '2026-11-20'
+- id: tregothnan
+  name: Tregothnan tea garden
+  type: gardens
+  place: Near Falmouth, Cornwall
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book ahead, as Tregothnan's River Garden Tea Tour closes online booking 24 hours before; wear walking boots, as the tour covers nearly 2 miles (3 km) of uneven, steep ground.
+  note: Tea (Camellia sinensis) grows in both Britain and America; at Tregothnan in Cornwall the first bushes went into the kitchen garden in 1999 and the first harvest, in 2005, came to just 28 grams.
+  activity: visit-a-tea-garden
+  link:
+    label: Tregothnan, River Garden Tea Tour and tasting
+    url: https://tregothnan.co.uk/products/river-garden-tea-tour
+    checked: '2026-11-27'
+- id: charleston-tea-garden
+  name: Charleston Tea Garden
+  type: gardens
+  place: Wadmalaw Island, South Carolina
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Charleston Tea Garden is a short drive from Charleston, South Carolina; its free trolley rides for children 3 and under must be booked 24 hours ahead.
+  note: At Charleston Tea Garden on Wadmalaw Island, South Carolina, a 127-acre estate, you can ride a trolley through the fields and watch tea being made on a free factory tour.
+  activity: visit-a-tea-garden
+  link:
+    label: Charleston Tea Garden, visitor highlights
+    url: https://charlestonteagarden.com/pages/ctg-visitor-highlights
+    checked: '2026-11-27'
+- id: longwood-gardens
+  name: Longwood Gardens
+  type: gardens
+  place: Kennett Square, Pennsylvania
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Buy a timed ticket online for your date; the gardens limit daily numbers, and peak Christmas days cost more than weekdays.
+  note: The Main Fountain Garden at Longwood has more than 1,700 jets that can throw water up to 175 feet (53 m), with shows choreographed to music, according to Visit Philadelphia. Today the gardens cover more than 1,100 acres and grow over 10,000 kinds of plants. The displays change with the seasons, from spring bulbs to chrysanthemums to a Christmas show of hundreds of thousands of lights.
+  activity: visit-longwood-gardens-in-kennett-square
+  link:
+    label: Longwood Gardens, Visit
+    url: https://longwoodgardens.org/visit
+    checked: '2026-12-23'
+  more:
+  - label: Longwood Gardens, A Longwood Christmas
+    url: https://longwoodgardens.org/events-performances/longwood-christmas
+    checked: '2026-12-23'
+- id: winterthur
+  name: Winterthur
+  type: gardens
+  place: Brandywine Valley, Delaware
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Check the seasonal hours; parts of Winterthur close in early winter.
+  note: In Delaware's Brandywine Valley, Henry Francis du Pont turned his family estate into a museum of American decorative arts and laid out a 60-acre naturalistic garden that is still kept to his design. A narrated tram carries you through it, and the house tour reveals the rooms he filled with antiques.
+  activity: tour-winterthur-museum-and-garden
+  link:
+    label: Winterthur, Visit
+    url: https://winterthur.org/visit/
+    checked: '2026-11-22'
+  more:
+  - label: Winterthur, Garden tram tour
+    url: https://www.winterthur.org/garden-tram/
+    checked: '2026-11-22'
+- id: biltmore
+  name: Biltmore
+  type: gardens
+  place: Asheville, North Carolina
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Buy tickets online, which Biltmore says costs less than at the gate, ideally at least seven days ahead; every visit to Biltmore House needs a timed reservation.
+  note: Biltmore House is a 250-room French Renaissance chateau of about 175,000 square feet (16,000 m²). Building began in 1889, took six years and about 1,000 workers, and George Vanderbilt opened it to friends and family on Christmas Eve 1895. Richard Morris Hunt designed the house and Frederick Law Olmsted the grounds. The estate, once about 125,000 acres, now covers more than 8,000 acres (3,240 hectares), and the Cecil family first opened the house to limited public tours in 1930.
+  activity: tour-the-biltmore-estate-in-asheville
+  link:
+    label: Biltmore, Tickets and pricing
+    url: https://www.biltmore.com/visit/tickets-pricing/
+    checked: '2026-11-30'
+  more:
+  - label: Biltmore, Visitor information
+    url: https://www.biltmore.com/visit/visitor-information
+    checked: '2026-11-30'
+- id: brookgreen-gardens
+  name: Brookgreen Gardens
+  type: gardens
+  place: Murrells Inlet, South Carolina
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Check the hours on Brookgreen's home page before you go; daytime gates close at 4:30 p.m.
+  note: Archer and Anna Hyatt Huntington bought the land at Murrells Inlet in 1930 and incorporated Brookgreen Gardens on July 13, 1931, to collect, show and preserve American figurative sculpture alongside the plants and animals of the Southeast. Brookgreen says it became the first public sculpture garden in America.
+  activity: walk-the-sculpture-gardens-at-brookgreen
+  link:
+    label: Brookgreen Gardens, home page
+    url: https://www.brookgreen.org/
+    checked: '2026-12-07'
+  more:
+  - label: Brookgreen Gardens, Tickets
+    url: https://brookgreen.org/tickets
+    checked: '2026-12-07'
+- id: jungle-gardens-avery-island
+  name: Jungle Gardens, Avery Island
+  type: gardens
+  place: Avery Island, Louisiana
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: 'Leave time for the gardens: Lafayette Travel says a self-led phone tour covers a 3-mile (5 km) loop with 15 stops, which you can drive in hot weather.'
+  note: A TABASCO factory tour ticket also covers Jungle Gardens, 170 acres (69 ha) of oaks, bamboo and water. Here in the 1890s, alarmed by plume hunters, E. A. "Mr. Ned" McIlhenny raised eight young snowy egrets and set them free; six came back to nest, and by 1911 he estimated about 100,000 birds were nesting in his Bird City rookery.
+  activity: tour-the-tabasco-factory-and-jungle-gardens-on-avery-island
+  link:
+    label: Jungle Gardens, Attractions
+    url: https://www.junglegardens.org/attractions
+    checked: '2026-12-21'
+  more:
+  - label: TABASCO, Avery Island Tour
+    url: https://www.tabasco.com/visit-avery-island/tabasco-tour
+    checked: '2026-12-21'
+- id: international-peace-garden
+  name: International Peace Garden
+  type: gardens
+  place: North Dakota and Manitoba border
+  country: US and Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Bring a passport or other accepted ID for everyone; you leave through customs.
+  note: Straddling the border between North Dakota and Manitoba, the International Peace Garden was dedicated in 1932 to peace between the United States and Canada, and its formal gardens mirror each other on either side of a water feature that runs along the line. North Dakota's nickname, the Peace Garden State, comes from it.
+  activity: visit-the-international-peace-garden
+  link:
+    label: International Peace Garden, Visit
+    url: https://peacegarden.com/?p=101
+    checked: '2026-11-22'
+  more:
+  - label: Travel Manitoba, International Peace Garden
+    url: https://www.travelmanitoba.com/directory/international-peace-garden/
+    checked: '2026-11-22'
+- id: butchart-gardens
+  name: The Butchart Gardens
+  type: gardens
+  place: Saanich Peninsula, British Columbia
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Pick your season on the gardens' rates page; hours, prices and displays change through the year, and the gates close for a staff holiday from January 18 to 31, 2027.
+  note: In 1904 Jennie Butchart began turning an abandoned limestone quarry on the Saanich Peninsula into a garden. The result, the Sunken Garden, sits about 15 m (50 feet) below the surrounding ground and is reached by a switchback staircase. Parks Canada made the gardens a national historic site in 2004, and they now run down to the shoreline with Rose, Japanese, Italian and Mediterranean gardens alongside.
+  activity: visit-the-butchart-gardens
+  link:
+    label: The Butchart Gardens, Rates and hours
+    url: https://butchartgardens.com/rates
+    checked: '2026-11-26'
+  more:
+  - label: The Butchart Gardens, Frequently asked questions
+    url: https://www.butchartgardens.com/plan-your-visit/
+    checked: '2026-11-26'
+- id: montreal-botanical-garden
+  name: Montréal Botanical Garden
+  type: gardens
+  place: Montréal, Quebec
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Take the metro to Pie-IX station (or buses 97, 139, 185 or 197) to 4101 rue Sherbrooke Est, in the east of the city.
+  note: The Jardin botanique de Montréal, founded in 1931, covers 75 hectares (185 acres) in the east of the city and holds 22,000 plant species and cultivars, Tourisme Montréal says. There are 10 exhibition greenhouses, the Frédéric Back Tree Pavilion and some 30 thematic gardens, among them a Chinese Garden and a Japanese Garden. Each autumn the Chinese Garden, the Japanese Garden and the Indigenous Peoples Garden are lit after dark for Gardens of Light.
+  activity: visit-the-montreal-botanical-garden
+  link:
+    label: Tourisme Montréal, Reconnect with nature at the Jardin botanique
+    url: https://www.mtl.org/en/experience/reconnect-nature-botanical-garden
+    checked: '2026-12-21'
+  more:
+  - label: Espace pour la vie, Gardens of Light
+    url: https://calendrier.espacepourlavie.ca/gardens-of-light
+    checked: '2026-12-21'
+- id: annapolis-royal-historic-gardens
+  name: Annapolis Royal Historic Gardens
+  type: gardens
+  place: Annapolis Royal, Nova Scotia
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Drive to 441 St. George Street in Annapolis Royal; the closest exit from Highway 101 is Exit 22.
+  note: In Annapolis Royal, in Nova Scotia's Bay of Fundy and Annapolis Valley region, about 7 hectares (17 acres) of gardens show gardening methods, designs and materials from across Canadian history. Tourism Nova Scotia lists an Acadian house and garden, a Governor's Garden, a Victorian Garden, a pine forest and native plant garden and a modern Innovative Garden, and says the roses make up the largest rose collection in Eastern Canada.
+  activity: visit-the-annapolis-royal-historic-gardens
+  link:
+    label: Annapolis Royal Historic Gardens, Plan your visit
+    url: https://historicgardens.com/pages/plan-your-visit
+    checked: '2026-12-19'
+  more:
+  - label: Annapolis Royal Historic Gardens, Frequently asked questions
+    url: https://historicgardens.com/pages/frequently-asked-questions
+    checked: '2026-12-19'
