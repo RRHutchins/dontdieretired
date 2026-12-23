@@ -1609,4 +1609,57 @@ t('Give a plan (§6x row 20): giftPlan keeps only the choices, giftYear makes th
   r.months.filter(m => m.pick).forEach(m => { const a = byId[m.pick.id]; assert.ok(m.set.taster && (a.time === 'afternoon' || a.time === 'days'), m.month + ' ' + a.id); });
 });
 
+t('Print my year (§6x row 21): wall() puts each plan in every month it touches, with its first step not ticked off', () => {
+  const W = 'walk-yorkshire-three-peaks', w = byId[W];
+  const stay = acts.find(x => !x.event && x.kind === 'experience' && x.id !== W && x.start.length);
+  const mon = acts.find(x => !x.event && x.id !== W && x.id !== stay.id && x.start.length);
+  const es = [
+    entry(W, { date: '2027-06-19' }),
+    entry(stay.id, { date: '2027-03-30', until: '2027-04-02' }),
+    entry(mon.id, { month: '2027-09' }),
+    { id: 'own', title: 'Paint the shed', item: { status: 'planned', date: '2027-08-01' }, activity: null },
+    { id: 'old', title: 'Last year', item: { status: 'planned', date: '2026-05-01' }, activity: null },
+    { id: 'next', title: 'Year after', item: { status: 'planned', date: '2028-02-01' }, activity: null },
+  ];
+  const c = P.combine(es, data, { today: TODAY });
+  const r = P.wall(c, { year: 2027, today: TODAY });
+  assert.strictEqual(r.year, '2027'); assert.strictEqual(r.months.length, 12); assert.strictEqual(r.months[0].month, '2027-01');
+  assert.deepStrictEqual(r.list.map(x => x.id), [stay.id, W, 'own', mon.id], 'only plans in 2027, in date order');
+  const at = id => r.months.filter(m => m.plans.some(p => p.row.id === id)).map(m => m.month);
+  assert.deepStrictEqual(at(stay.id), ['2027-03', '2027-04'], 'a stay over a month end is in both months');
+  assert.ok(r.months[2].plans.find(p => p.row.id === stay.id).from && !r.months[3].plans.find(p => p.row.id === stay.id).from);
+  assert.deepStrictEqual(at(mon.id), ['2027-09']);
+  const wr = r.list.find(x => x.id === W), own = c.steps.filter(s => s.pid === W && s.strand !== 'day' && !s.week);
+  assert.ok(wr.step && wr.step.text === own[0].text && wr.step.date === own[0].date, 'the first get-ready step, in combine()\'s own words');
+  assert.strictEqual(wr.label, c.plans.find(p => p.id === W).label);
+  const sh = r.list.find(x => x.id === 'own'); assert.ok(sh.bare && !sh.step && !sh.ready, 'a day with no saved steps is the day only');
+  // prep counts: every get-ready step not ticked, dated in 2027, for plans not done
+  const want = c.steps.filter(s => s.strand !== 'day' && !s.bare && !s.week && !s.done && s.date.slice(0, 4) === '2027').length;
+  assert.strictEqual(r.months.reduce((n, m) => n + m.prep, 0), want);
+  // ticking the first step moves the first step on; ticking all makes it ready; marking done clears it
+  const ticks = Object.fromEntries(own.slice(0, 1).map(s => [s.id, { done: true, at: TODAY }]));
+  const c2 = P.combine([entry(W, { date: '2027-06-19', ticks })], data, { today: TODAY });
+  const r2 = P.wall(c2, { year: 2027, today: TODAY }).list[0];
+  assert.ok(!r2.step || r2.step.text !== own[0].text || r2.step.date !== own[0].date, 'a ticked step is not the first step any more');
+  const all = Object.fromEntries(own.map(s => [s.id, { done: true, at: TODAY }]));
+  const r3 = P.wall(P.combine([entry(W, { date: '2027-06-19', ticks: all })], data, { today: TODAY }), { year: 2027, today: TODAY }).list[0];
+  assert.ok(!r3.step && r3.ready, 'every get-ready step ticked: ready');
+  const r4 = P.wall(P.combine([entry(W, { date: '2027-06-19', status: 'done' })], data, { today: TODAY }), { year: 2027, today: TODAY });
+  assert.ok(r4.list[0].done && !r4.list[0].step && !r4.list[0].ready && r4.months.every(m => !m.prep), 'done: no steps to do');
+  assert.strictEqual(P.wall(null, { year: 2027, today: TODAY }).n, 0);
+  // a training plan: sessions from today not ticked
+  const M = byId['run-a-marathon'];
+  if (M && M.event) {
+    const rm = P.wall(P.combine([entry(M.id, { date: '2027-10-03', level: 'starter' })], data, { today: TODAY }), { year: 2027, today: TODAY }).list[0];
+    assert.ok(rm.sessions > 0 && rm.train >= TODAY, 'training sessions are counted, not listed');
+  }
+  // which years: this year always, later years with plans; next year first from 1 December when it has plans
+  assert.deepStrictEqual(P.wallYears(c, { today: '2026-11-02' }), { years: [2026, 2027, 2028], pick: 2026 });
+  assert.deepStrictEqual(P.wallYears(c, { today: '2026-12-01' }), { years: [2026, 2027, 2028], pick: 2027 });
+  assert.deepStrictEqual(P.wallYears(P.combine([es[3]], data, { today: TODAY }), { today: '2027-12-20' }), { years: [2027], pick: 2027 });
+  const span = P.combine([{ id: 'nye', title: 'New Year away', item: { status: 'planned', date: '2027-12-30', until: '2028-01-02' }, activity: null }], data, { today: TODAY });
+  assert.deepStrictEqual(P.wallYears(span, { today: '2027-12-02' }).years, [2027, 2028], 'a stay over New Year counts in both years');
+  assert.deepStrictEqual(P.wall(span, { year: 2028, today: TODAY }).months[0].plans.map(p => p.from), [false]);
+});
+
 console.log(n + ' tests passed');

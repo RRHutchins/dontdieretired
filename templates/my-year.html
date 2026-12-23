@@ -183,6 +183,14 @@
       <p class="disclosure" data-my-kit-aff></p>
     </section>
 
+    {# Print my year (RUNBOOK §6x row 21, 23 Dec 2026): a wall planner made in the browser (static/year-print.js) #}
+    <section class="pl-cal my-print" data-my-print hidden aria-labelledby="my-pr-h">
+      <h2 id="my-pr-h" class="h3">{{ pnotes.print_head }} <span class="pl-tag pl-tag-free">Free</span></h2>
+      <p class="meta">{{ pnotes.print_help }}</p>
+      <p class="pl-acts"><label class="my-pr-yl" data-my-pr-ywrap hidden>{{ pnotes.print_year }} <select data-my-pr-year></select></label> <button type="button" class="btn btn-small" data-my-pr>{{ pnotes.print_head }}</button></p>
+      <p class="meta" data-my-pr-msg role="status" aria-live="polite"></p>
+    </section>
+
     <section class="pl-cal my-cal" aria-labelledby="my-cal-h">
       <h2 id="my-cal-h" class="h3">Add to my calendar</h2>
       <p class="pl-acts"><button type="button" class="btn btn-small" data-my-ics>Add every plan to my calendar</button></p>
@@ -198,4 +206,4 @@
   </div>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-say.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/year-review.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script><script src="/static/sky.js?v={{ asset_v }}" defer></script><script src="/static/right.js?v={{ asset_v }}" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/plus.js?v={{ asset_v }}" defer></script><script src="/static/year-say.js?v={{ asset_v }}" defer></script><script src="/static/year-build.js?v={{ asset_v }}" defer></script><script src="/static/year-review.js?v={{ asset_v }}" defer></script><script src="/static/year-print.js?v={{ asset_v }}" defer></script><script src="/static/my-year.js?v={{ asset_v }}" defer></script><script src="/static/sky.js?v={{ asset_v }}" defer></script><script src="/static/right.js?v={{ asset_v }}" defer></script>{% endblock %}

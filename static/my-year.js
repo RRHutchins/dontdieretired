@@ -347,6 +347,17 @@
     }).join('');
   }
 
+  /* ---------- Print my year (§6x row 21): the years with plans in them, this year or next first ---------- */
+  function drawPrint() {
+    const box = $('[data-my-print]'); if (!box) return;
+    const wy = P.wallYears(all, { today }), years = wy.years.filter(y => P.wall(all, { year: y, today }).n);
+    box.hidden = !years.length || !window.DDRYearPrint; if (box.hidden) return;
+    const sel = $('[data-my-pr-year]'), was = +sel.value;
+    const pick = years.includes(was) ? was : years.includes(wy.pick) ? wy.pick : years[0];
+    sel.innerHTML = years.map(y => '<option value="' + y + '"' + (y === pick ? ' selected' : '') + '>' + y + '</option>').join('');
+    $('[data-my-pr-ywrap]').hidden = years.length < 2;
+    $('[data-my-pr]').textContent = fill(S.notes.print_btn, { year: pick });
+  }
   /* ---------- the whole page ---------- */
   function draw(focus) {
     gather();
@@ -366,6 +377,7 @@
     drawCal();
     drawClashes();
     drawKit();
+    drawPrint();
     $$('[data-my-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.myView === view)));
     $('[data-my-year]').hidden = view !== 'year'; $('[data-my-month]').hidden = view !== 'month';
     if (view === 'year') drawYear(); else drawMonth(focus);
@@ -530,6 +542,12 @@
       const f = r && (r.querySelector('[data-my-wtick]') || r.querySelector('a')); if (f) f.focus(); else { const hh = $('[data-my-week-h]'); if (hh) hh.focus(); }
       say(p.title + ': ' + msg.join(' ')); return;
     }
+    if (e.target.closest('[data-my-pr]') && window.DDRYearPrint) {   // Print my year (§6x row 21)
+      const y = +$('[data-my-pr-year]').value || +today.slice(0, 4);
+      $('[data-my-pr-msg]').textContent = S.notes.print_said;
+      DDRYearPrint.print(P.wall(all, { year: y, today }), { words: S.notes, fill, today, plans: Object.fromEntries(all.plans.map(p => [p.id, p])) });
+      return;
+    }
     const rv = e.target.closest('[data-my-review]');
     if (rv && window.DDRYearReview) {   // Your year on one page (§6x row 15)
       const y = +today.slice(0, 4), labels = {};
@@ -599,6 +617,7 @@
     const t = $('[data-cal-day="' + nd + '"]'); if (t) t.focus();
   });
   root.addEventListener('change', e => {
+    if (e.target.matches('[data-my-pr-year]')) { $('[data-my-pr]').textContent = fill(S.notes.print_btn, { year: e.target.value }); $('[data-my-pr-msg]').textContent = ''; return; }
     const g = !ro && e.target.closest('[data-kit-got]');
     if (g) {   // a kit item got (or not): in every plan still to come that needs it, else just this plan
       const key = g.dataset.kitGot, k = (all.kit || []).find(x => x.key === key), inList = !!g.closest('[data-my-kit]');

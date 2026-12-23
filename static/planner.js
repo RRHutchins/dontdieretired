@@ -1179,6 +1179,63 @@
     return { year: String(y), n: list.length, list, cats: Object.keys(cats).map(id => ({ id, n: cats[id] })).sort((p, q) => q.n - p.n || (p.id < q.id ? -1 : 1)), months: months.size };
   }
 
+  /* wall(combined, { year, today }) → { year, n, months, list }   PURE. Print my year (RUNBOOK §6x row 21, 23 Dec 2026):
+     a wall planner of one calendar year from what combine() gives (so the same days and steps My year shows).
+     list: every plan whose day (or stay, or month) touches the year, in date order, each with
+       id, cid, title, label (combine()'s own), first (its first day), start ('YYYY-MM'), done (marked done),
+       step: its first get-ready step not ticked off ({ text, date, strand }, combine()'s own words, never reworded), or null;
+       ready: it had get-ready steps and every one is ticked; sessions: training sessions from today not ticked, and
+       train: the first of their days; bare: a day on the list with no saved steps.
+     months: twelve { month: 'YYYY-MM', plans: [{ row, from }], prep } — a plan sits in every month its day, stay or month
+       touches (`from` true in the month it starts); prep: get-ready steps (not training) dated that month and not
+       ticked, for plans not marked done. Nothing is estimated: a plan with no steps is shown as its day only. */
+  function wall(c, opts) {
+    opts = opts || {};
+    const y = String(opts.year || ''), today = iso(todayUTC(opts.today));
+    const plans = (c && c.plans) || [], steps = (c && c.steps) || [];
+    const ms = Array.from({ length: 12 }, (_, i) => ({ month: y + '-' + String(i + 1).padStart(2, '0'), plans: [], prep: 0 }));
+    const endOfMonth = m => iso(new Date(Date.UTC(+m.slice(0, 4), +m.slice(5, 7), 0)));
+    const list = [];
+    plans.forEach(p => {
+      const first = p.date || (p.month ? p.month + '-01' : '');
+      if (!first) return;
+      const last = p.date ? (p.until || p.date) : endOfMonth(p.month);
+      if (last.slice(0, 4) < y || first.slice(0, 4) > y) return;
+      const own = steps.filter(s => s.pid === p.id && s.strand !== 'day' && !s.bare);
+      const prep = own.filter(s => !s.week), done = p.status === 'done';
+      const next = done ? null : prep.find(s => !s.done) || null;
+      const ses = done ? [] : own.filter(s => s.week && !s.done && s.date >= today);
+      const row = { id: p.id, cid: p.cid || '', title: p.title, label: p.label, first, start: first.slice(0, 7), done,
+        step: next ? { text: next.text, date: next.date, strand: next.strand } : null, ready: !done && !next && prep.length > 0,
+        sessions: ses.length, train: ses.length ? ses[0].date : '', bare: !own.length };
+      list.push(row);
+      ms.forEach(m => { if (m.month >= first.slice(0, 7) && m.month <= last.slice(0, 7)) m.plans.push({ row, from: m.month === row.start }); });
+    });
+    const live = new Set(plans.filter(p => p.status !== 'done').map(p => p.id));
+    steps.forEach(s => {
+      if (s.strand === 'day' || s.bare || s.week || s.done || !live.has(s.pid) || s.date.slice(0, 4) !== y) return;
+      ms[+s.date.slice(5, 7) - 1].prep++;
+    });
+    list.sort((a, b) => (a.first < b.first ? -1 : a.first > b.first ? 1 : a.id < b.id ? -1 : 1));
+    ms.forEach(m => m.plans.sort((a, b) => (a.row.first < b.row.first ? -1 : a.row.first > b.row.first ? 1 : a.row.id < b.row.id ? -1 : 1)));
+    return { year: y, n: list.length, months: ms, list };
+  }
+
+  /* wallYears(combined, { today }) → { years, pick }   PURE. Which years Print my year offers: this year and each later
+     year with a plan in it (at most three), and the one to show first: next year from 1 December when it has plans,
+     else this year. */
+  function wallYears(c, opts) {
+    const today = iso(todayUTC(opts && opts.today)), y = +today.slice(0, 4), has = {};
+    ((c && c.plans) || []).forEach(p => {
+      const first = p.date || (p.month ? p.month + '-01' : ''); if (!first) return;
+      const last = p.date ? (p.until || p.date) : first;
+      for (let k = +first.slice(0, 4); k <= +last.slice(0, 4); k++) has[k] = true;
+    });
+    const years = [y].concat(Object.keys(has).map(Number).filter(k => k > y).sort((a, b) => a - b)).slice(0, 3);
+    const pick = today.slice(5) >= '12-01' && has[y + 1] ? y + 1 : y;
+    return { years, pick };
+  }
+
   /* ---------------- Add to my calendar (RUNBOOK §6s, day 5) ----------------
      ics(groups, settings, { today, stamp, site, name }) → the text of an iCalendar (.ics) file.   PURE.
      groups: [{ id, cid, title, by_month, label, steps }], one per plan (steps as build/applyMarks/combine give them).
@@ -1386,5 +1443,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, wall, wallYears, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

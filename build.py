@@ -1138,7 +1138,7 @@ def build(make_social=True):
         urls.append(out("/long-view/", "paths.html", paths=PATHS, path_items=[{"@type": "ListItem", "position": i + 1, "url": f"{cfg['site']['url']}/long-view/{q['id']}/", "name": q["title"]} for i, q in enumerate(PATHS)]))
         for _i, _p in enumerate(PATHS):
             urls.append(out(f"/long-view/{_p['id']}/", "path.html", p=_p, L=LBL, others=[PATHS[(_i + k) % len(PATHS)] for k in range(1, 5)]))
-        out("/my-year/", "my-year.html", yb_areas=yb_areas, yw=_pdata["year"])   # My year (RUNBOOK §6s): not in the sitemap until the planner launches (day 14)
+        out("/my-year/", "my-year.html", yb_areas=yb_areas, yw=_pdata["year"], pnotes=_pdata["notes"])   # My year (RUNBOOK §6s): not in the sitemap until the planner launches (day 14)
         # the Planner Plus sales, gift and terms pages (RUNBOOK §6t day 19): noindex and out of the sitemap until launch (plus.paywall)
         for _pu, _pt in (("/planner-plus/", "plus.html"), ("/planner-plus/gift/", "plus-gift.html"), ("/planner-plus/terms/", "plus-terms.html")):
             _u = out(_pu, _pt)
