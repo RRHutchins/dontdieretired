@@ -459,5 +459,93 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) { return `
     e2.STRIPE_SECRET_KEY = 'sk_live_abc'; e2.STRIPE_LIVE = '1'; e2.STRIPE_WEBHOOK_SECRET_LIVE = 'whsec_live_gifts'; P.clearCache();
     assert.strictEqual((await me(e2, d.cookie)).plus.member, false, 'a test-mode gift year is not a real one');
   });
+  await t('§6x row 20: a ready-made year with a gift: only its buyer, only while unused, only the choices; opened by whoever used it', async () => {
+    const e = env(), a = await login(e, 'giver@example.com'), b = await login(e, 'given@example.com'), x = await login(e, 'other@example.com');
+    const g = await buy(e, a), ref = (await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].ref;
+    assert.strictEqual((await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].plan, null, 'none until chosen');
+    assert.strictEqual((await post(e, '/gift/plan', { ref, plan: { each: 'taster' } })).status, 401);
+    assert.strictEqual((await post(e, '/gift/plan', { ref, plan: { each: 'taster' } }, { cookie: x.cookie })).status, 404, 'not their gift');
+    assert.strictEqual((await post(e, '/gift/plan', { ref: 'nothex!!', plan: {} }, { cookie: a.cookie })).status, 400);
+    assert.strictEqual((await post(e, '/gift/plan', { ref: "' OR 1=1", plan: {} }, { cookie: a.cookie })).status, 400);
+    const raw = { interests: ['explore', 'curious', 'london', 'NOPE', 'x'.repeat(40)], pace: 'few', goal: 'skill', each: 'taster', name: 'Alex Smith', email: 'given@example.com', area: 'london', note: 'Happy birthday' };
+    const r = await post(e, '/gift/plan', { ref, plan: raw }, { cookie: a.cookie }); const d = await r.json();
+    assert.strictEqual(r.status, 200, JSON.stringify(d));
+    const want = { interests: ['explore', 'curious'], pace: 'few', goal: 'skill', each: 'taster' };
+    assert.deepStrictEqual(d.plan, want);
+    const stored = e.DB.raw.prepare('SELECT plan FROM gifts').get().plan;
+    assert.deepStrictEqual(JSON.parse(stored), want, 'only the choices are kept');
+    assert.ok(!/Alex|given@|london|birthday/i.test(stored));
+    const Pl = require('../static/planner.js');
+    const cats = JSON.parse(require('child_process').execFileSync('python3', ['-c', 'import yaml,json;print(json.dumps([k for k in yaml.safe_load(open("site.yaml"))["categories"] if k!="stories"]))'], { cwd: require('path').join(__dirname, '..') }).toString());
+    assert.deepStrictEqual([...G.PLAN_TOPICS].sort(), [...cats].sort(), 'the Worker keeps exactly the site\'s topics');
+    assert.deepStrictEqual(Pl.giftPlan({ interests: cats }).interests, cats, 'and so does the page');
+    assert.strictEqual(G.cleanPlan({ interests: ['london', 'alex'] }), null, 'no names or places hidden as topics');
+    assert.deepStrictEqual(G.cleanPlan(raw), Pl.giftPlan(raw), 'the Worker and the page keep the same shape');
+    for (const v of [null, {}, [], 'x', { pace: 'most', each: 'any' }, { each: 'toString' }, { interests: 'move' }, { interests: ['move'], pace: 'weekly', goal: 'trip', each: 'away' }]) assert.deepStrictEqual(G.cleanPlan(v), Pl.giftPlan(v), JSON.stringify(v));
+    assert.deepStrictEqual((await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].plan, want, 'the buyer sees what they chose');
+    // the person given it: the redeem answer carries the plan, and /gift/received has it on any device; never who gave it
+    const rd = await (await redeem(e, b, g.code)).json();
+    assert.deepStrictEqual(rd.plan, want);
+    const rc = await (await post(e, '/gift/received', {}, { cookie: b.cookie })).json();
+    assert.deepStrictEqual(rc.plans.map(p => p.plan), [want]); assert.ok(!JSON.stringify(rc).includes(a.id) && !JSON.stringify(rc).includes('giver'));
+    assert.deepStrictEqual((await (await post(e, '/gift/received', {}, { cookie: a.cookie })).json()).plans, [], 'the buyer did not receive it');
+    assert.deepStrictEqual((await (await post(e, '/gift/received', {}, { cookie: x.cookie })).json()).plans, []);
+    assert.strictEqual((await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].plan, null, 'once used, the buyer is not shown it');
+    // 60 days after it was used, it is no longer offered, and the hourly tidy deletes it
+    e.DB.raw.prepare('UPDATE gifts SET redeemed_at = redeemed_at - ?').run(61 * 86400);
+    assert.deepStrictEqual((await (await post(e, '/gift/received', {}, { cookie: b.cookie })).json()).plans, [], 'not offered after 60 days');
+    await W.tidy(e);
+    assert.strictEqual(e.DB.raw.prepare('SELECT plan FROM gifts').get().plan, null, 'the tidy deletes it');
+    e.DB.raw.prepare('UPDATE gifts SET plan = ?, redeemed_at = redeemed_at + ?').run(JSON.stringify(want), 61 * 86400);
+    await W.tidy(e);
+    assert.ok(e.DB.raw.prepare('SELECT plan FROM gifts').get().plan, 'kept within the 60 days');
+    // once used, the buyer cannot change it
+    assert.strictEqual((await post(e, '/gift/plan', { ref, plan: { each: 'free' } }, { cookie: a.cookie })).status, 409);
+    assert.strictEqual((await post(e, '/gift/plan', { ref, plan: null }, { cookie: a.cookie })).status, 409);
+    assert.deepStrictEqual(JSON.parse(e.DB.raw.prepare('SELECT plan FROM gifts').get().plan), want);
+    // the buyer deleting their account leaves it with the person given it; that person deleting theirs takes it
+    assert.strictEqual((await post(e, '/auth/delete', { confirm: true }, { cookie: a.cookie })).status, 200);
+    assert.ok(e.DB.raw.prepare('SELECT plan FROM gifts').get().plan);
+    assert.strictEqual((await post(e, '/auth/delete', { confirm: true }, { cookie: b.cookie })).status, 200);
+    assert.strictEqual(e.DB.raw.prepare('SELECT plan FROM gifts').get().plan, null);
+  });
+  await t('§6x row 20: changing and taking off a ready-made year; a gift without one redeems as before; refunded unused takes it', async () => {
+    const e = env(), a = await login(e, 'giver2@example.com'), b = await login(e, 'given2@example.com');
+    const g1 = await buy(e, a), g2 = await buy(e, a);
+    const gifts = (await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts;
+    const [r1, r2] = gifts.map(x => x.ref);
+    await post(e, '/gift/plan', { ref: r1, plan: { each: 'free' } }, { cookie: a.cookie });
+    await post(e, '/gift/plan', { ref: r1, plan: { each: 'home', pace: 'weekly' } }, { cookie: a.cookie });
+    assert.deepStrictEqual((await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts.find(x => x.ref === r1).plan, { interests: [], pace: 'weekly', goal: '', each: 'home' }, 'changed');
+    const off = await (await post(e, '/gift/plan', { ref: r1, plan: { pace: 'most', each: 'any' } }, { cookie: a.cookie })).json();
+    assert.strictEqual(off.plan, null, 'nothing chosen is the same as none');
+    await post(e, '/gift/plan', { ref: r2, plan: { each: 'u20' } }, { cookie: a.cookie });
+    await post(e, '/gift/plan', { ref: r2, plan: null }, { cookie: a.cookie });
+    assert.strictEqual((await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts.find(x => x.ref === r2).plan, null, 'taken off');
+    const code1 = gifts.find(x => x.ref === r1).code, rd = await (await redeem(e, b, code1)).json();
+    assert.strictEqual(rd.ok, true); assert.strictEqual(rd.plan, null, 'no plan: redeemed as before');
+    assert.deepStrictEqual((await (await post(e, '/gift/received', {}, { cookie: b.cookie })).json()).plans, []);
+    // a refund of the unused second gift clears its plan
+    await post(e, '/gift/plan', { ref: r2, plan: { each: 'taster' } }, { cookie: a.cookie });
+    const pi = e.DB.raw.prepare("SELECT payment_intent FROM gifts WHERE substr(id,1,8) = ?").get(r2).payment_intent;
+    S.charges.ch_r20 = { id: 'ch_r20', object: 'charge', payment_intent: pi, refunded: true };
+    assert.strictEqual((await hook(e, evt('charge.refunded', { id: 'ch_r20', object: 'charge' }))).status, 200);
+    const row = e.DB.raw.prepare("SELECT status, plan FROM gifts WHERE substr(id,1,8) = ?").get(r2);
+    assert.deepStrictEqual([row.status, row.plan], ['refunded', null]);
+    assert.strictEqual((await post(e, '/gift/plan', { ref: r2, plan: { each: 'taster' } }, { cookie: a.cookie })).status, 409, 'refunded: no plan');
+    // a dispute on an unused gift clears it too; an unused gift's plan stays through the tidy (someone may have the card)
+    const g3 = await buy(e, a), r3 = (await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].ref;
+    await post(e, '/gift/plan', { ref: r3, plan: { each: 'free' } }, { cookie: a.cookie });
+    await W.tidy(e);
+    assert.ok(e.DB.raw.prepare("SELECT plan FROM gifts WHERE substr(id,1,8) = ?").get(r3).plan, 'unused: kept');
+    S.disputes.du_r20 = { id: 'du_r20', object: 'dispute', payment_intent: g3.pi };
+    assert.strictEqual((await hook(e, evt('charge.dispute.created', { id: 'du_r20', object: 'dispute' }))).status, 200);
+    assert.deepStrictEqual(Object.values(e.DB.raw.prepare("SELECT status, plan FROM gifts WHERE substr(id,1,8) = ?").get(r3)), ['disputed', null]);
+    // a test-mode gift cannot be given a plan once the key is live
+    const g4 = await buy(e, a), r4 = (await (await post(e, '/gift/mine', {}, { cookie: a.cookie })).json()).gifts[0].ref; void g4;
+    e.STRIPE_SECRET_KEY = 'sk_live_abc'; e.STRIPE_LIVE = '1'; e.STRIPE_WEBHOOK_SECRET_LIVE = 'whsec_live_gifts'; P.clearCache();
+    assert.strictEqual((await post(e, '/gift/plan', { ref: r4, plan: { each: 'free' } }, { cookie: a.cookie })).status, 404, 'other mode: no such gift');
+    void g1; void g2;
+  });
   console.log(`\n${n} tests passed`);
 })().catch(e => { console.error(e); process.exit(1); });

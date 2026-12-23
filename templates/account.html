@@ -169,6 +169,12 @@
         <p class="meta" data-acct-stop-state role="status"></p>
       </div>
       <p data-acct-code-ok role="status" hidden></p>
+      <div class="acct-gy-got" data-acct-gy-got hidden>
+        <p><strong>{{ gy.got_head }}</strong> <span data-acct-gy-got-sum></span></p>
+        <p>{{ gy.got_help }}</p>
+        <p class="meta" data-acct-gy-got-replace hidden>{{ gy.got_replace }}</p>
+        <p><button type="button" class="btn" data-acct-gy-open>{{ gy.got_open }}</button></p>
+      </div>
     </section>
     <section class="acct-plus acct-gifts" data-acct-gifts hidden aria-labelledby="acct-gifts-h">
       <h3 id="acct-gifts-h" class="h4">Give Planner Plus</h3>
@@ -191,6 +197,25 @@
     </details>
   </section>
 
+  {# §6x row 20: Give a plan. The giver's choices for the gift's ready-made year (static/account.js copies this for each unused gift; N is the gift's number on the page) #}
+  <template data-gy-tpl>
+    <details class="acct-gy">
+      <summary>{{ gy.add }}</summary>
+      <p class="meta" id="gy-help-N">{{ gy.help }}</p>
+      <fieldset class="yb-f"><legend>{{ gy.q_interests }}</legend>
+        <div class="yb-opts">{% for cid, c in cfg.categories.items() if cid != 'stories' %}<label class="yb-o"><input type="checkbox" name="gy-int-N" value="{{ cid }}"> {{ c.label }}</label>{% endfor %}</div></fieldset>
+      <fieldset class="yb-f"><legend>{{ gy.q_each }}</legend>
+        <div class="yb-opts yb-col">{% for k in ('any', 'taster', 'free', 'u20', 'home', 'away') %}<label class="yb-o"><input type="radio" name="gy-each-N" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ gy['each_' ~ k] }}</label>{% endfor %}</div></fieldset>
+      <fieldset class="yb-f"><legend>{{ yw.q_pace }}</legend>
+        <div class="yb-opts yb-col">{% for k in ('few', 'most', 'weekly') %}<label class="yb-o"><input type="radio" name="gy-pace-N" value="{{ k }}"{% if k == 'most' %} checked{% endif %}> {{ yw['pace_' ~ k] }}</label>{% endfor %}</div></fieldset>
+      <fieldset class="yb-f"><legend>{{ yw.q_goal }}</legend>
+        <div class="yb-opts yb-col">{% for k in ('', 'challenge', 'trip', 'skill') %}<label class="yb-o"><input type="radio" name="gy-goal-N" value="{{ k }}"{% if not k %} checked{% endif %}> {{ yw['goal_' ~ (k or 'none')] }}</label>{% endfor %}</div></fieldset>
+      <p class="pl-acts"><button type="button" class="btn btn-small" data-gy-save>{{ gy.save }}</button> <button type="button" class="btn btn-small btn-ghost" data-gy-off hidden>{{ gy.take_off }}</button></p>
+      <p class="meta" data-gy-state role="status"></p>
+    </details>
+  </template>
+  <script type="application/json" data-gy-words>{{ {'topics': gy_topics, 'pace': {'few': yw.pace_few, 'most': yw.pace_most, 'weekly': yw.pace_weekly}, 'goal': {'challenge': yw.goal_challenge, 'trip': yw.goal_trip, 'skill': yw.goal_skill}, 'each': gy_each, 'w': gy}|tojson }}</script>
+
   <div class="gift-card" data-gift-card aria-hidden="true">
     <div class="gift-card-in">
       <p class="gift-card-brand"><img src="/static/logo-mark.svg" alt="" width="56" height="56"> <span>Don't Die Retired</span></p>
@@ -199,6 +224,7 @@
       <p>Your plans for the year ahead kept on your account, the same on every device where you sign in, and My year in your own calendar app through an address that keeps itself up to date.</p>
       <p class="gift-card-code" data-gc-code></p>
       <p><strong>To use it:</strong> go to <a class="gift-card-link" href="https://dontdieretired.com/redeem/">dontdieretired.com/redeem</a>, sign in with your email address (there is no password) and type the code. The twelve months start when you use it. It does not renew, so you will never be charged.</p>
+      <p class="gift-card-plan" data-gc-plan hidden></p>
       <p class="gift-card-from" data-gc-from hidden></p>
     </div>
   </div>
@@ -207,4 +233,4 @@
 {% endif %}
 </div>
 {% endblock %}
-{% block scripts %}{% if accounts_api %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/account.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}
+{% block scripts %}{% if accounts_api %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/account.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}

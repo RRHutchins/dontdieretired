@@ -421,6 +421,15 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     // the names sit beside the code (21 Nov 2026)
     await friend.locator('[data-acct-gift-list] li').first().locator('input[data-gift-to]').fill('Alex');
     await friend.locator('[data-acct-gift-list] li').first().locator('input[data-gift-from]').fill('Bea');
+    // §6x row 20: Give a plan. She adds a ready-made year under the code (keyboard for the save button)
+    const li0 = friend.locator('[data-acct-gift-list] li').first();
+    await li0.locator('.acct-gy summary').click();
+    await li0.locator('input[name^="gy-int-"][value="explore"]').check();
+    await li0.locator('input[name^="gy-each-"][value="taster"]').check();
+    await li0.locator('[data-gy-save]').focus(); await friend.keyboard.press('Enter');
+    await friend.waitForFunction(() => /Saved/.test((document.querySelector('[data-gy-state]') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.match(await li0.locator('.acct-gy-sum').textContent(), /Explore; each month, a taster/);
+    assert.deepStrictEqual(JSON.parse(env.DB.raw.prepare('SELECT plan FROM gifts').get().plan), { interests: ['explore'], pace: 'most', goal: '', each: 'taster' });
     await look(friend, 'gift-bought');
     await friend.emulateMedia({ media: 'print' });
     await friend.evaluate(() => { window.print = () => {}; });
@@ -429,6 +438,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     if (SHOTS) await friend.screenshot({ path: path.join(SHOTS, String(++shot).padStart(2, '0') + '-friend-gift-card-print.png') });
     assert.strictEqual((await friend.textContent('.gift-card-print [data-gc-to]')).trim(), 'For Alex', 'the To name is on the card');
     assert.match(await friend.textContent('.gift-card-print [data-gc-from]'), /Bea/);
+    assert.match(await friend.textContent('.gift-card-print [data-gc-plan]'), /a year to start from: Explore; each month, a taster/, 'the ready-made year is on the card');
     await friend.emulateMedia({ media: 'screen' });
     const g = env.DB.raw.prepare('SELECT code_hash, code_box FROM gifts').get();
     assert.ok(!g.code_box.includes(giftCode.replace(/-/g, '')), 'the code is not stored as plain text');
@@ -442,6 +452,24 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
     await vis(phone, '[data-acct-code-ok]');
     assert.match(await phone.textContent('[data-acct-code-ok]'), /until .*2027/);
     await look(phone, 'gift-redeemed');
+    // §6x row 20: the gift came with a ready-made year; opening it fills in Build my year with tasters every month
+    await vis(phone, '[data-acct-gy-got]');
+    assert.match(await phone.textContent('[data-acct-gy-got-sum]'), /Explore; each month, a taster/);
+    assert.ok(!(await phone.textContent('[data-acct-gy-got]')).includes('Bea'), 'never who gave it');
+    await phone.click('[data-acct-gy-open]');
+    await phone.waitForURL(SITE + '/my-year/#gift');
+    await vis(phone, '[data-yb-giftnote]');
+    assert.ok(await phone.locator('input[name="yb-int"][value="explore"]').isChecked());
+    const yr = await phone.evaluate(() => window.DDRList.load().year);
+    assert.strictEqual(Object.keys(yr.months).length, 12); assert.ok(Object.values(yr.months).every(m => m.taster));
+    await look(phone, 'gift-year-opened');
+    await phone.click('[data-yb-form] button[type=submit]');
+    await vis(phone, '[data-yb-out]');
+    await look(phone, 'gift-year-built');
+    await phone.goto(SITE + '/account/'); await vis(phone, '[data-acct-redeem]'); await phone.waitForTimeout(1500);
+    assert.ok(await phone.locator('[data-acct-gy-got]').isHidden(), 'opened in this browser: not offered again here');
+    await phone.evaluate(() => localStorage.removeItem('ddr-gift-year-opened')); await phone.reload();
+    await vis(phone, '[data-acct-gy-got]');   // still there from /gift/received (another browser would see it)
     await planOn(phone, 'learn-the-ukulele', '2027-07-04');
     await phone.waitForTimeout(2500);
     const row = env.DB.raw.prepare('SELECT data FROM lists').all().map(r => r.data).find(d => d.includes('take-up-beekeeping'));

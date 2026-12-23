@@ -239,8 +239,11 @@
       if (!saved && !opts.country) { const x = $('input[name="yb-c"][value=""]'); if (x) x.checked = true; }
       drawStrip(); loadSet();
       root.hidden = false;
-      if (opts.empty || location.hash === '#build') $('[data-yb-wrap]').open = true;
-      if (location.hash === '#build') root.scrollIntoView({ block: 'start' });
+      // §6x row 20: from a gift's ready-made year (the account page saved its choices as the answers, through DDRList.year)
+      const gift = location.hash === '#gift' && !!saved && !!(data.gift_year && data.gift_year.opened);
+      if (gift) { const nt = $('[data-yb-giftnote]'); nt.textContent = data.gift_year.opened; nt.hidden = false; }
+      if (opts.empty || location.hash === '#build' || gift) $('[data-yb-wrap]').open = true;
+      if (location.hash === '#build' || gift) root.scrollIntoView({ block: 'start' });
     },
   };
 })();

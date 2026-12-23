@@ -108,6 +108,7 @@ export async function tidy(env) {
     env.DB.prepare(`DELETE FROM memberships WHERE user_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET buyer_id = NULL, code_box = NULL WHERE buyer_id IS NOT NULL AND buyer_id NOT IN (SELECT id FROM users)`),
     env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by IS NOT NULL AND redeemed_by NOT IN (SELECT id FROM users)`),
+    env.DB.prepare(`UPDATE gifts SET plan = NULL WHERE plan IS NOT NULL AND (redeemed_by IS NULL AND status != 'paid' OR status = 'redeemed' AND redeemed_at < ?)`).bind(t - 60 * 86400),   // §6x row 20: a ready-made year goes 60 days after the code is used (Gifts.PLAN_DAYS)
   ]);
   await Count.tidy(env);   // §6x row 7: on its own, so it can never hold up the clean-up above
   await Groups.tidy(env);  // §6x row 11: spent and expired invitations, groups and memberships of deleted accounts
@@ -291,12 +292,14 @@ export async function handle(req, env) {
     if (r.status === 200 && !Count.optedOut(req)) await Count.bump(env, 'plus_start');   // §6x row 7: a checkout opened (the total only, nothing about who)
     return r;
   }
-  if (route === '/gift/checkout' || route === '/gift/mine' || route === '/gift/redeem') {
+  if (route === '/gift/checkout' || route === '/gift/mine' || route === '/gift/redeem' || route === '/gift/plan' || route === '/gift/received') {
     const s = await session(env, req);
     if (!s) return json(env, { error: 'signed out' }, 401);
     const h = { json, over, netKey };
     if (route === '/gift/checkout') return Gifts.checkout(env, s, h);
     if (route === '/gift/mine') return Gifts.mine(env, s, h);
+    if (route === '/gift/plan') return Gifts.setPlan(env, s, body, h);         // §6x row 20: a ready-made year with a gift
+    if (route === '/gift/received') return Gifts.received(env, s, h);
     return Gifts.redeem(env, req, s, body, h);
   }
   if (route === '/feed/make' || route === '/feed/stop') {

@@ -62,6 +62,25 @@ const FPRINT = `(SELECT COALESCE(group_concat(f, ','), '') FROM (SELECT subscrip
 // Twelve calendar months on from a moment (29 February runs to 1 March).
 export function yearOn(t) { const d = new Date(t * 1000); d.setUTCFullYear(d.getUTCFullYear() + 1); return Math.floor(d.getTime() / 1000); }
 
+// §6x row 20 (23 Dec 2026): Give a plan. A gift may carry a ready-made year, the giver's choices for Build my year. The
+// same shape as DDRPlan.giftPlan() in static/planner.js (tools/test_gifts.js checks they agree): topic ids, how busy, one
+// big goal and what every month should be like. Nothing else is kept: no names, place, dates or free text. null = none.
+// the site's topics (site.yaml → categories, all but stories; tools/test_gifts.js checks they match): nothing else is kept
+export const PLAN_TOPICS = ['move', 'eat', 'think', 'money', 'earn', 'connect', 'travel', 'tech', 'ai', 'explore', 'curious'];
+export const PLAN_DAYS = 60;   // the person given it can open it for 60 days after using the code; then the tidy clears it
+const PLAN_PACE = ['few', 'most', 'weekly'], PLAN_GOAL = ['', 'challenge', 'trip', 'skill'], PLAN_EACH = ['any', 'taster', 'free', 'u20', 'home', 'away'];
+export function cleanPlan(raw) {
+  const r = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+  const out = {
+    interests: [...new Set((Array.isArray(r.interests) ? r.interests : []).filter(x => PLAN_TOPICS.includes(x)))].slice(0, 12),
+    pace: PLAN_PACE.includes(r.pace) ? r.pace : 'most', goal: PLAN_GOAL.includes(r.goal) ? r.goal : '',
+    each: PLAN_EACH.includes(r.each) ? r.each : 'any',
+  };
+  return out.interests.length || out.pace !== 'most' || out.goal || out.each !== 'any' ? out : null;
+}
+const readPlan = s => { if (!s) return null; try { return cleanPlan(JSON.parse(s)); } catch { return null; } };
+const LIMIT_PLAN = 60;   // changes an hour per account
+
 // POST /gift/checkout: a signed-in account pays £20 on Stripe's own page for one gift.
 export async function checkout(env, s, h) {
   if (!giftReady(env)) return h.json(env, { error: 'gifts closed' }, 503);
@@ -132,7 +151,7 @@ export async function fromRefund(env, chargeId) {
   if (!r.ok || !r.data || r.data.object !== 'charge') return false;
   const ch = r.data, pi = typeof ch.payment_intent === 'string' ? ch.payment_intent : (ch.payment_intent && ch.payment_intent.id);
   if (!pi || ch.refunded !== true) return true;              // partly refunded: the gift stands
-  await env.DB.prepare(`UPDATE gifts SET status = 'refunded', code_box = NULL WHERE payment_intent = ? AND status = 'paid'`).bind(pi).run();
+  await env.DB.prepare(`UPDATE gifts SET status = 'refunded', code_box = NULL, plan = NULL WHERE payment_intent = ? AND status = 'paid'`).bind(pi).run();
   return true;
 }
 
@@ -145,19 +164,42 @@ export async function fromDispute(env, disputeId) {
   if (!r.ok || !r.data || r.data.object !== 'dispute') return false;
   const pi = typeof r.data.payment_intent === 'string' ? r.data.payment_intent : (r.data.payment_intent && r.data.payment_intent.id);
   if (!pi) return true;
-  await env.DB.prepare(`UPDATE gifts SET status = 'disputed', code_box = NULL WHERE payment_intent = ? AND status = 'paid'`).bind(pi).run();
+  await env.DB.prepare(`UPDATE gifts SET status = 'disputed', code_box = NULL, plan = NULL WHERE payment_intent = ? AND status = 'paid'`).bind(pi).run();
   return true;
 }
 
 // POST /gift/mine: the gifts this account has bought, newest first, with the code while it is unused.
 export async function mine(env, s, h) {
-  const rows = (await env.DB.prepare(`SELECT id, code_box, status, created, redeemed_at FROM gifts WHERE buyer_id = ? AND mode = ? ORDER BY created DESC, rowid DESC LIMIT ?`).bind(s.id, modeNow(env), LIMIT_GIFTS_LISTED).all()).results || [];
+  const rows = (await env.DB.prepare(`SELECT id, code_box, status, created, redeemed_at, plan FROM gifts WHERE buyer_id = ? AND mode = ? ORDER BY created DESC, rowid DESC LIMIT ?`).bind(s.id, modeNow(env), LIMIT_GIFTS_LISTED).all()).results || [];
   const out = [];
   for (const g of rows) {
     const code = g.status === 'paid' && giftReady(env) ? await open(env, g.id, g.code_box) : null;
-    out.push({ ref: g.id.slice(0, 8), status: g.status, bought: g.created, used: g.redeemed_at || null, code: code ? showCode(code) : null });
+    out.push({ ref: g.id.slice(0, 8), status: g.status, bought: g.created, used: g.redeemed_at || null, code: code ? showCode(code) : null, plan: g.status === 'paid' ? readPlan(g.plan) : null });   // once used, the buyer is not shown it (it goes with the account that used it)
   }
   return h.json(env, { ok: true, gifts: out, open: giftReady(env) });
+}
+
+// POST /gift/plan {ref, plan}: the buyer adds, changes or (plan null) takes off the ready-made year of one of their gifts,
+// only while its code is unused. ref is the gift's short reference from /gift/mine; it must match exactly one of this
+// buyer's gifts in this mode.
+export async function setPlan(env, s, body, h) {
+  if (await h.over(env, 'gift-plan', s.id, LIMIT_PLAN)) return h.json(env, { error: 'slow down' }, 429);
+  const ref = String(body.ref || '');
+  if (!/^[0-9a-f]{8}$/.test(ref)) return h.json(env, { error: 'ref' }, 400);
+  const plan = body.plan == null ? null : cleanPlan(body.plan);
+  const rows = (await env.DB.prepare(`SELECT id, status FROM gifts WHERE buyer_id = ? AND mode = ? AND substr(id, 1, 8) = ?`).bind(s.id, modeNow(env), ref).all()).results || [];
+  if (rows.length !== 1) return h.json(env, { error: 'ref' }, 404);
+  if (rows[0].status !== 'paid') return h.json(env, { error: rows[0].status === 'redeemed' ? 'used' : 'void' }, 409);
+  const r = await env.DB.prepare(`UPDATE gifts SET plan = ? WHERE id = ? AND buyer_id = ? AND status = 'paid'`).bind(plan ? JSON.stringify(plan) : null, rows[0].id, s.id).run();
+  if (!r || !r.meta || r.meta.changes !== 1) return h.json(env, { error: 'used' }, 409);   // used (or refunded) a moment ago: nothing changed
+  return h.json(env, { ok: true, plan });
+}
+
+// POST /gift/received: the ready-made years that came with gifts this account has used (newest first), so they can be
+// opened again on any device. Only the choices: nothing about who gave them.
+export async function received(env, s, h) {
+  const rows = (await env.DB.prepare(`SELECT redeemed_at, plan FROM gifts WHERE redeemed_by = ? AND mode = ? AND status = 'redeemed' AND plan IS NOT NULL AND redeemed_at > ? ORDER BY redeemed_at DESC LIMIT 10`).bind(s.id, modeNow(env), now() - PLAN_DAYS * 86400).all()).results || [];
+  return h.json(env, { ok: true, plans: rows.map(g => ({ used: g.redeemed_at, plan: readPlan(g.plan) })).filter(g => g.plan) });
 }
 
 // POST /gift/redeem {code}: twelve months of Plus for this account, starting now, or when Plus it already has ends.
@@ -204,8 +246,8 @@ export async function redeem(env, req, s, body, h) {
     ]);
     const won = await env.DB.prepare(`SELECT period_end FROM memberships WHERE subscription = ? AND user_id = ?`).bind('gift_' + g.id, s.id).first();
     if (won) {
-      const m = await membership(env, s.id);
-      return h.json(env, { ok: true, from: start, until: won.period_end, plus: { member: m.member, plan: m.plan || null, until: m.until || null, ending: !!m.ending } });
+      const m = await membership(env, s.id), pl = await env.DB.prepare(`SELECT plan FROM gifts WHERE id = ?`).bind(g.id).first();
+      return h.json(env, { ok: true, from: start, until: won.period_end, plan: readPlan(pl && pl.plan), plus: { member: m.member, plan: m.plan || null, until: m.until || null, ending: !!m.ending } });
     }
     const st = await env.DB.prepare(`SELECT status FROM gifts WHERE id = ?`).bind(g.id).first();
     if (!st || st.status !== 'paid') return h.json(env, st && st.status !== 'redeemed' ? { error: 'void' } : { error: 'used' }, st && st.status !== 'redeemed' ? 410 : 409);
@@ -213,11 +255,11 @@ export async function redeem(env, req, s, body, h) {
   return h.json(env, { error: 'busy' }, 503);   // the membership kept changing: nothing spent, try again
 }
 
-// Deleting an account: gifts it bought keep working (someone may have the card), but its copy of the codes goes;
-// gifts it used stay used. Only our account ids are touched.
+// Deleting an account: gifts it bought keep working (someone may have the card), with any ready-made year the buyer
+// chose, but its copy of the codes goes; gifts it used stay used, and the ready-made years that came with them go. Only our account ids are touched.
 export function forget(env, userId) {
   return [
     env.DB.prepare(`UPDATE gifts SET buyer_id = NULL, code_box = NULL WHERE buyer_id = ?`).bind(userId),
-    env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL WHERE redeemed_by = ?`).bind(userId),
+    env.DB.prepare(`UPDATE gifts SET redeemed_by = NULL, plan = NULL WHERE redeemed_by = ?`).bind(userId),
   ];
 }

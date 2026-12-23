@@ -1094,8 +1094,10 @@ def build(make_social=True):
         area_n = {}
         for c in chs:
             for pl in c.get("places") or []: area_n[pl] = area_n.get(pl, 0) + 1
-        out("/account/", "account.html", pset={"plus": _pdata["plus"]})   # sign-in for Planner Plus (RUNBOOK §6t day 12): noindex, not in the sitemap, linked from nowhere yet
-        out("/redeem/", "account.html", redeem=True, pset={"plus": _pdata["plus"]})   # the address on the gift card (day 16): the account page with "Use a gift code" first
+        _gy = _pdata["gift_year"]   # §6x row 20: Give a plan (the gift's ready-made year), words from content/planner.yaml
+        _gyx = dict(yw=_pdata["year"], gy=_gy, gy_topics={k: v["label"] for k, v in cfg["categories"].items() if k != "stories"}, gy_each={k: _gy["each_" + k] for k in ("any", "taster", "free", "u20", "home", "away")})
+        out("/account/", "account.html", pset={"plus": _pdata["plus"]}, **_gyx)   # sign-in for Planner Plus (RUNBOOK §6t day 12): noindex, not in the sitemap, linked from nowhere yet
+        out("/redeem/", "account.html", redeem=True, pset={"plus": _pdata["plus"]}, **_gyx)   # the address on the gift card (day 16): the account page with "Use a gift code" first
         out("/groups/", "groups.html")   # Plan together (RUNBOOK §6x row 11): being tried out; noindex, not in the sitemap, linked only from the account page
         # Build my year for me (§6x rows 4-5): the areas a reader can pick are the map's UK and US areas with at least one
         # activity tied to them (the only thing "your area" is used for), by name

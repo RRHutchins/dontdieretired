@@ -634,6 +634,35 @@ year:
   saved: "Your answers are kept in this browser, so you can come back and build again."
   again: "Build it again"
 
+# Give a plan (RUNBOOK §6x row 20, 23 Dec 2026): a Planner Plus gift can carry a ready-made year, the giver's choices for
+# Build my year (topics, what each month should be like, how busy, one big goal). Shown on the account page (the giver's
+# form under each unused gift, the card, and the box for whoever used the code) and /my-year/#gift. Nothing here may
+# promise more than Build my year does: real activities, suggested, kept only if the person chooses.
+gift_year:
+  add: "Add a ready-made year (optional)"
+  help: "Choose what they enjoy and what each month should be like. Once they use the code, they can open your choices in Build my year for me, which suggests real things to do, month by month, each with its first step. They keep what they like and can change anything. We keep these choices with the gift, with no names; you can change them until the code is used. Save before you print, and the card shows them."
+  q_interests: "What do they enjoy?"
+  q_each: "Each month"
+  each_any: "Anything that suits them"
+  each_taster: "A taster: something new to try once"
+  each_free: "Something free"
+  each_u20: "Free, or a taster under £20 / $25"
+  each_home: "Close to home"
+  each_away: "An away adventure"
+  save: "Save the ready-made year"
+  take_off: "Take it off"
+  saved: "Saved. It is printed on the card, and it opens for whoever uses the code."
+  taken_off: "Taken off. The gift is Planner Plus on its own."
+  used_cannot: "This code has been used, so its ready-made year can no longer be changed."
+  came_with: "With a ready-made year:"
+  card: "It comes with a year to start from: {summary}. For 60 days after the code is used, open it from the account page; Build my year for me then suggests things to do, month by month."
+  got_head: "Your gift comes with a ready-made year:"
+  got_help: "The person who gave it chose these. Open it in My year, press Build my year, and it suggests real things to do, month by month, each with its first step. Keep what you like, swap the rest, and change anything. It is here for 60 days after you used the code."
+  got_replace: "This replaces the answers you last gave in Build my year."
+  got_open: "Open my ready-made year"
+  opened: "These choices came with your gift. Change anything that is not right for you, then press Build my year."
+  sum_each: "each month, {each}"
+
 # Where it is and getting there (RUNBOOK §6t, Planner Plus day 8). static/planner.js trip() builds these links from the
 # place: an activity's sourced `where:` (content/challenges.yaml), or the town, venue or postcode the member types.
 # The same links serve the free "plan it yourself" box and the paid plan. Each link is a search the reader runs

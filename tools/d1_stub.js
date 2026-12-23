@@ -10,7 +10,7 @@ function d1() {
   const stmt = (sql, args = []) => ({
     bind: (...a) => stmt(sql, a),
     first: async () => db.prepare(sql).get(...args) || null,
-    run: async () => (db.prepare(sql).run(...args), { success: true }),
+    run: async () => { const r = db.prepare(sql).run(...args); return { success: true, meta: { changes: Number(r.changes) } }; },
     all: async () => ({ results: db.prepare(sql).all(...args) }),
     _exec: () => db.prepare(sql).run(...args),
   });

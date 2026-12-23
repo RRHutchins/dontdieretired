@@ -354,11 +354,12 @@
   });
 
   // Gifts (day 16): buy on Stripe's page; the code then shows here with a card to print. Use a code: twelve months of Plus.
-  let giftsOpen = false, giftsLoaded = false;
+  let giftsOpen = false, giftsLoaded = false, gyAsked = false;
   function giftsShow(me) {
     $('[data-acct-redeem]').hidden = !me.payments;
     giftsOpen = !!me.gifts; $('[data-acct-gifts]').hidden = !giftsOpen;
     if (giftsOpen && !giftsLoaded) { giftsLoaded = true; loadGifts(); }
+    if (me.payments && !gyAsked) { gyAsked = true; gyReceived(); }
     if ('redeemFirst' in box.dataset && me.payments && !redeemMoved) {   // /redeem/: the code box comes first
       redeemMoved = true;
       const r = $('[data-acct-redeem]'), first = $('[data-acct-keep]'); first.parentNode.insertBefore(r, first);
@@ -366,6 +367,86 @@
     }
   }
   let redeemMoved = false;
+
+  /* ---------- Give a plan (RUNBOOK §6x row 20, 23 Dec 2026) ----------
+     The buyer of an unused gift can add a ready-made year: their choices for Build my year (topics, what each month
+     should be like, how busy, one big goal), kept with the gift by the Worker (/gift/plan) and printed on the card.
+     Whoever uses the code is offered it here (from /gift/redeem, and from /gift/received on any device): opening it saves
+     the choices as their Build my year answers through DDRList.year() (DDRPlan.giftYear makes the months their own,
+     from today) and opens My year at #gift, where Build my year suggests the year. Nothing else is sent or kept. */
+  const GY = (() => { try { return JSON.parse(document.querySelector('[data-gy-words]').textContent); } catch (e) { return null; } })();
+  const lowc = t => t.charAt(0).toLowerCase() + t.slice(1);
+  const andW = xs => (xs.length < 3 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]);
+  function gySummary(plan) {
+    const p = [], tops = (plan.interests || []).map(k => GY.topics[k]).filter(Boolean);
+    if (tops.length) p.push(andW(tops));
+    if (plan.each && plan.each !== 'any' && GY.each[plan.each]) p.push(GY.w.sum_each.replace('{each}', lowc(GY.each[plan.each].split(':')[0])));
+    if (GY.pace[plan.pace]) p.push(lowc(GY.pace[plan.pace].split(':')[0]));
+    if (plan.goal && GY.goal[plan.goal]) p.push('one big goal: ' + lowc(GY.goal[plan.goal]));
+    return p.join('; ');
+  }
+  function gyRead(el, n) {
+    const r = k => { const x = el.querySelector('input[name="gy-' + k + '-' + n + '"]:checked'); return x ? x.value : ''; };
+    return { interests: [...el.querySelectorAll('input[name="gy-int-' + n + '"]:checked')].map(x => x.value), each: r('each') || 'any', pace: r('pace') || 'most', goal: r('goal') };
+  }
+  function gyForm(g, n) {
+    const tpl = document.querySelector('[data-gy-tpl]'); if (!GY || !tpl || !g.ref) return null;
+    const el = tpl.content.firstElementChild.cloneNode(true);
+    el.querySelectorAll('input').forEach(x => { x.name = x.name.replace(/-N$/, '-' + n); });
+    const help = el.querySelector('#gy-help-N'); help.id = 'gy-help-' + n; el.querySelector('summary').setAttribute('aria-describedby', help.id);
+    const state = el.querySelector('[data-gy-state]'), off = el.querySelector('[data-gy-off]'), save = el.querySelector('[data-gy-save]');
+    const line = document.createElement('p'); line.className = 'meta acct-gy-sum';
+    const paint = () => { line.textContent = g.plan ? GY.w.came_with + ' ' + gySummary(g.plan) + '.' : ''; line.hidden = !g.plan; off.hidden = !g.plan; };
+    if (g.plan) {
+      el.querySelectorAll('input[name="gy-int-' + n + '"]').forEach(x => { x.checked = g.plan.interests.includes(x.value); });
+      ['each', 'pace', 'goal'].forEach(k => { const x = el.querySelector('input[name="gy-' + k + '-' + n + '"][value="' + (g.plan[k] || '') + '"]'); if (x) x.checked = true; });
+    }
+    const send = async (plan, btn) => {
+      btn.disabled = true; state.textContent = '';
+      try {
+        const r = await call('/gift/plan', { ref: g.ref, plan });
+        if (r.status === 200 && r.d.ok) { g.plan = r.d.plan || null; paint(); state.textContent = g.plan ? GY.w.saved : GY.w.taken_off; btn.disabled = false; return true; }
+        else if (r.status === 401) { show('out'); return false; }
+        else if (r.status === 409) { state.textContent = GY.w.used_cannot; save.disabled = true; off.disabled = true; return false; }
+        else state.textContent = r.status === 429 ? 'Too many changes in the last hour. Please wait a little and try again.' : 'We could not save that just now. Please try again in a few minutes.';
+      } catch (e) { state.textContent = 'We could not reach your account. Check your connection and try again.'; }
+      btn.disabled = false; return false;
+    };
+    save.addEventListener('click', () => send(gyRead(el, n), save));
+    off.addEventListener('click', () => send(null, off).then(ok => { if (!ok) return; el.querySelectorAll('input[type=checkbox]').forEach(x => { x.checked = false; }); ['each', 'pace', 'goal'].forEach(k => { const x = el.querySelector('input[name="gy-' + k + '-' + n + '"]' + (k === 'goal' ? '[value=""]' : k === 'pace' ? '[value="most"]' : '[value="any"]')); if (x) x.checked = true; }); save.focus(); }));
+    paint();
+    const wrap = document.createElement('div'); wrap.append(line, el); return wrap;
+  }
+  // whoever used a code: the ready-made year it came with, offered on this page for 60 days after the code was used (the
+  // Worker keeps it that long, Gifts.PLAN_DAYS). Once opened in this browser it is not offered here again (a light
+  // convenience: GY_SEEN in localStorage, the day it was used), so a second press cannot overwrite answers changed since.
+  const GY_SEEN = 'ddr-gift-year-opened';
+  const gySeen = used => { try { return !!used && localStorage.getItem(GY_SEEN) === String(used); } catch (e) { return false; } };
+  function gyGot(plan, used) {
+    const b = $('[data-acct-gy-got]'); if (!b || !GY || !plan || !window.DDRPlan || !L) return;
+    $('[data-acct-gy-got-sum]').textContent = gySummary(plan) + '.';
+    $('[data-acct-gy-got-replace]').hidden = !(L.load().year);
+    b.dataset.plan = JSON.stringify(plan); b.dataset.used = used ? String(used) : ''; b.hidden = false;
+  }
+  async function gyReceived() {
+    try {
+      const r = await call('/gift/received', {});
+      const p = r.status === 200 && Array.isArray(r.d.plans) ? r.d.plans.find(x => x.plan && x.used) : null;
+      if (p && !gySeen(p.used)) gyGot(p.plan, p.used);
+    } catch (e) { /* offered again next time */ }
+  }
+  { const ob = $('[data-acct-gy-open]'); if (ob) ob.addEventListener('click', () => {
+    let plan = null; try { plan = JSON.parse($('[data-acct-gy-got]').dataset.plan || 'null'); } catch (e) { /* none */ }
+    if (!plan) return;
+    const d = new Date(), today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* none */ }
+    const country = tz === 'Europe/London' ? 'GB' : /^America\/(New_York|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Detroit|Boise|Indiana|Kentucky|North_Dakota)|^Pacific\/Honolulu/.test(tz) ? 'US' : '';
+    const mine = L.load().year || {};
+    L.year(window.DDRPlan.giftYear(plan, { today, country, keep: { country: mine.country, area: mine.area } }));
+    try { localStorage.setItem(GY_SEEN, $('[data-acct-gy-got]').dataset.used || String(Math.floor(Date.now() / 1000))); } catch (e) { /* offered again next time */ }
+    location.assign('/my-year/#gift');
+  }); }
+
   function giftLine(g) {
     const li = document.createElement('li');
     const head = document.createElement('p'); head.className = 'meta';
@@ -390,12 +471,14 @@
       };
       names.appendChild(help);
       const to = field('to', 'To (who it is for)'), from = field('from', 'From');
-      b.addEventListener('click', () => printCard(g.code, to.value, from.value));
+      b.addEventListener('click', () => printCard(g.code, to.value, from.value, g.plan));
       const go = document.createElement('p'); go.className = 'acct-gift-print'; go.appendChild(b);
       row.append(left, names); li.append(row, go);   // code, then names (beside it on a wider screen), then print
+      const gy = gyForm(g, n); if (gy) li.appendChild(gy);   // §6x row 20: a ready-made year with the gift
     } else if (g.status === 'paid') {
       const x = document.createElement('p'); x.textContent = 'The code cannot be shown just now. Please contact us and we will help.'; li.appendChild(x);
     }
+    if (g.plan && GY && !(g.status === 'paid' && g.code)) { const x = document.createElement('p'); x.className = 'meta'; x.textContent = GY.w.came_with + ' ' + gySummary(g.plan) + '.'; li.insertBefore(x, head.nextSibling); }
     return li;
   }
   async function loadGifts(waitFor) {   // waitFor: keep asking until there is a gift bought since then
@@ -414,9 +497,11 @@
     }
     return null;
   }
-  function printCard(code, toName, fromName) {
+  function printCard(code, toName, fromName, plan) {
     const card = $('[data-gift-card]');
     card.querySelector('[data-gc-code]').textContent = code;
+    const pl = card.querySelector('[data-gc-plan]'), sum = plan && GY ? gySummary(plan) : '';
+    pl.textContent = sum ? GY.w.card.replace('{summary}', sum) : ''; pl.hidden = !sum;
     const to = (toName || '').trim(), from = (fromName || '').trim();
     const t = card.querySelector('[data-gc-to]'), f = card.querySelector('[data-gc-from]');
     t.textContent = to ? 'For ' + to : ''; t.hidden = !to;
@@ -494,6 +579,7 @@
         codeOk.textContent = later ? 'Done. Your gift starts on ' + day(r.d.from) + ', when the Planner Plus you already have ends, and runs until ' + day(r.d.until) + '.'
           : 'Done. You have Planner Plus until ' + day(r.d.until) + '. It does not renew, so you will not be charged.';
         codeOk.hidden = false; codeOk.scrollIntoView({ block: 'nearest' });   // day 20: it could land below the fold on a phone
+        if (r.d.plan) gyGot(r.d.plan, null);   // §6x row 20: it came with a ready-made year
         await refreshPlus(); syncNow();
       } else if (r.status === 401) show('out');
       else if (r.status === 409 && r.d.error === 'renewing') stopAsk(code, r.d.until);

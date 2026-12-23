@@ -1583,4 +1583,30 @@ t('watch (§6x row 19): watched() tells only dates checked since asking, recent,
   acts.filter(x => (x.races || []).length).forEach(x => x.races.forEach(rc => P.watchFacts(x, rc.id).forEach(f => assert.ok(/^https:/.test(f.url) && f.checked && f.text, x.id + ' ' + rc.id))));
 });
 
+t('Give a plan (§6x row 20): giftPlan keeps only the choices, giftYear makes them the receiver\'s own year', () => {
+  assert.strictEqual(P.giftPlan(null), null, 'nothing chosen: no plan');
+  assert.strictEqual(P.giftPlan({ pace: 'most', each: 'any', interests: [] }), null, 'only the defaults: no plan');
+  assert.strictEqual(P.giftPlan([1, 2]), null);
+  assert.strictEqual(P.giftPlan({ interests: ['london', 'alex', 'happybday'] }), null, 'only the site\'s topics: no names or places hidden as topics');
+  const g = P.giftPlan({ interests: ['move', 'explore', 'move', 'london', 'BAD', 'x', 7, 'a-b'], pace: 'weekly', goal: 'trip', each: 'taster', name: 'Alex', area: 'london', months: { '2027-01': { off: true } } });
+  assert.deepStrictEqual(g, { interests: ['move', 'explore'], pace: 'weekly', goal: 'trip', each: 'taster' }, 'no names, place or months kept');
+  assert.deepStrictEqual(P.giftPlan({ pace: 'fast', goal: 'win', each: 'toString' }), null, 'unknown values fall back to the defaults');
+  const K = P.giftYear(g, { today: '2027-03-20', country: 'US', keep: { country: 'GB', area: 'london' } });
+  assert.deepStrictEqual([K.country, K.area], ['GB', P.yearAnswers({ country: 'GB', area: 'london' }).area], 'the receiver\'s own country and area are kept');
+  const A = P.giftYear(g, { today: '2027-03-20', country: 'US' });
+  assert.strictEqual(A.start, '2027-04', 'after the 15th the year starts next month, as on My year');
+  assert.strictEqual(A.country, 'US'); assert.strictEqual(A.area, '');
+  assert.deepStrictEqual(Object.keys(A.months), ['2027-04', '2027-05', '2027-06', '2027-07', '2027-08', '2027-09', '2027-10', '2027-11', '2027-12', '2028-01', '2028-02', '2028-03']);
+  Object.values(A.months).forEach(m => assert.deepStrictEqual(m, { where: 'any', spend: 'any', time: 'any', taster: true, off: false }));
+  assert.deepStrictEqual(P.yearAnswers(A, { today: '2027-03-20' }), A, 'already clean answers');
+  const each = { free: { spend: 'free' }, u20: { spend: 'u20' }, home: { where: 'home' }, away: { where: 'away' } };
+  Object.entries(each).forEach(([k, v]) => { const m = P.giftYear({ each: k }, { today: '2027-01-02' }).months['2027-01']; Object.entries(v).forEach(([f, x]) => assert.strictEqual(m[f], x, k)); });
+  assert.deepStrictEqual(P.giftYear({ interests: ['curious'] }, { today: '2027-01-02' }).months, {}, '"anything" leaves every month as it is');
+  assert.deepStrictEqual(P.giftYear(null, { today: '2027-01-02' }).interests, [], 'no plan: an empty form');
+  // a real year comes out of it, every month a taster or honestly empty, with the giver's topics first
+  const r = P.suggestYear(acts, P.giftYear({ interests: ['explore'], each: 'taster' }, { today: TODAY, country: 'GB' }), { today: TODAY, seed: 'g' });
+  assert.ok(r.months.filter(m => m.pick).length >= 6, 'most months find a taster');
+  r.months.filter(m => m.pick).forEach(m => { const a = byId[m.pick.id]; assert.ok(m.set.taster && (a.time === 'afternoon' || a.time === 'days'), m.month + ' ' + a.id); });
+});
+
 console.log(n + ' tests passed');

@@ -252,6 +252,31 @@
       pace: YPACE.includes(r.pace) ? r.pace : 'most', goal: YGOAL.includes(r.goal) ? r.goal : '', start, months,
     };
   }
+  /* ---------- Give a plan (RUNBOOK §6x row 20, 23 Dec 2026) ----------
+     PURE. A gift of Planner Plus can carry a ready-made year: the giver's choices for Build my year, kept with the gift in
+     the accounts Worker (worker/src/gifts.js cleanPlan() keeps exactly this shape) and opened by whoever uses the code.
+     giftPlan(raw) → { interests: [topic ids], pace, goal, each } or null when nothing was chosen. `each` is what every month
+     should be like: any | taster | free | u20 | home | away. No names, place or dates: the months are the receiver's own,
+     from the day they open it, and their country is their own.
+     giftYear(plan, { today, country, keep }) → Build my year answers (yearAnswers' shape) with all twelve months set to `each`. */
+  const GIFT_TOPICS = ['move', 'eat', 'think', 'money', 'earn', 'connect', 'travel', 'tech', 'ai', 'explore', 'curious'];   // site.yaml → categories but stories (tests check)
+  const GIFT_EACH = { any: {}, taster: { taster: true }, free: { spend: 'free' }, u20: { spend: 'u20' }, home: { where: 'home' }, away: { where: 'away' } };
+  function giftPlan(raw) {
+    const r = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
+    const out = {
+      interests: [...new Set((Array.isArray(r.interests) ? r.interests : []).filter(x => GIFT_TOPICS.includes(x)))].slice(0, 12),
+      pace: YPACE.includes(r.pace) ? r.pace : 'most', goal: YGOAL.includes(r.goal) ? r.goal : '',
+      each: typeof r.each === 'string' && Object.prototype.hasOwnProperty.call(GIFT_EACH, r.each) ? r.each : 'any',
+    };
+    return out.interests.length || out.pace !== 'most' || out.goal || out.each !== 'any' ? out : null;
+  }
+  // opts.keep: the receiver's own saved answers, whose country and area are kept (the giver's choices never set a place)
+  function giftYear(plan, opts) {
+    const g = giftPlan(plan) || { interests: [], pace: 'most', goal: '', each: 'any' }, k = (opts && opts.keep) || {};
+    const base = yearAnswers({ interests: g.interests, pace: g.pace, goal: g.goal, country: k.country || (opts && opts.country), area: k.country ? k.area : '' }, opts), months = {};
+    if (g.each !== 'any') for (let i = 0; i < 12; i++) months[addMonth(base.start, i)] = monthSet(GIFT_EACH[g.each]);
+    return Object.assign(base, { months });
+  }
   const tied = a => (a.places || []).length > 0 || !!a.where;
   const inArea = (a, A) => !!A.area && (a.places || []).includes(A.area);
   const homeRegion = (a, C) => !C || (a.regions || []).some(r => r === 'anywhere' || r === (C === 'GB' ? 'uk' : 'us'));
@@ -1361,5 +1386,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });
