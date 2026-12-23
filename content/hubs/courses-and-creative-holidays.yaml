@@ -11,7 +11,7 @@ category: think
 label: Courses and creative holidays
 h1: "Courses and creative holidays: learn a craft, an art or a skill"
 seo_title: 'Craft courses and creative holidays: course finder'
-description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling, music and cookery, in the UK, Ireland, the US, Canada and Europe, from providers' own pages.
+description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling, music and cookery, in the UK, Ireland, the US, Canada, Europe and Australia, from providers' own pages.
 lead: A day at the wheel, a weekend of letter carving or a week in a craft school's studios with your meals cooked for you. Here is what each provider runs, who it is for and, where they list it, what it costs, from their own pages.
 gift_text: A place on a course is a present that lasts. Several providers here sell gift vouchers or gift cards on their own sites; the finder says what each runs and what the fee covers.
 intro:
@@ -37,6 +37,301 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: weald-and-downland-heritage-courses
+  name: Heritage craft and building courses
+  provider: Weald & Downland Living Museum
+  place: Singleton, near Chichester, West Sussex
+  country: England
+  continent: uk
+  subject: [heritage, wood-metal, glass, textiles]
+  length: [day, weekend, week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Letter Carving in Stone is for people new to stone carving, Spoon Carving for Beginners says so in its title, and the five-day Jowl Posts timber framing course is open to everybody from complete beginners to experienced carpenters.
+  offer: Day schools and longer courses in historic building conservation and traditional rural trades and crafts. The 2027 list includes spoon carving, pole lathe bowl turning, gate hurdle making, letter carving in stone, calligraphy, signwriting, copper foil stained glass, rush weaving, driving heavy horses, a coracle making weekend and five-day oak timber framing courses.
+  price: 'Examples for 2027: Spoon Carving for Beginners (18 March) £100; Letter Carving in Stone (13 March) £115; Coracle Making Weekend (26 to 27 June) £340; Oak Timber Framing: Jowl Posts (8 to 12 March) £650.'
+  note: Participants must be 18 or over unless the course says otherwise (16- and 17-year-olds may come with a paying adult). Cancel more than 30 days ahead for a full refund less an administration fee, or 14 to 30 days ahead for half less the fee; under 14 days there is no refund except in exceptional circumstances. The timber framing course requires steel-toe safety boots.
+  link:
+    label: 'Weald & Downland Living Museum: Courses'
+    url: https://www.wealddown.co.uk/courses/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Weald & Downland: Spoon Carving for Beginners', url: 'https://www.wealddown.co.uk/events/spoon-carving-for-beginners/', checked: '2026-12-23'}
+  - {label: 'Weald & Downland: Letter Carving in Stone', url: 'https://www.wealddown.co.uk/events/letter-carving-in-stone/', checked: '2026-12-23'}
+  - {label: 'Weald & Downland: Coracle Making Weekend', url: 'https://www.wealddown.co.uk/events/coracle-making-weekend/', checked: '2026-12-23'}
+  - {label: 'Weald & Downland: Oak Timber Framing, Jowl Posts', url: 'https://www.wealddown.co.uk/events/oak-timber-framing-jowl-posts/', checked: '2026-12-23'}
+  - {label: 'Weald & Downland: Terms and conditions', url: 'https://www.wealddown.co.uk/resources/terms-and-conditions/', checked: '2026-12-23'}
+  activity: learn-timber-framing
+  price_checked: '2026-12-23'
+- id: bettys-cookery-school-harrogate
+  name: Day courses in baking, pastry and chocolate
+  provider: Bettys Cookery School
+  place: Hookstone Park, Harrogate, North Yorkshire
+  country: England
+  continent: uk
+  subject: [food]
+  length: [day]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Bettys says its courses suit everyone from kitchen novices to accomplished cooks.
+  offer: Practical cookery courses that run over a full day. On Perfect Your Pastry you make a quiche and two pies using flaky and shortcrust pastry; on A Passion for Chocolate you go home with boxes of filled chocolates.
+  price: 'Perfect Your Pastry (2 April or 6 August 2027) £225; A Passion for Chocolate (3 April or 28 August 2027) £225.'
+  note: Both days run from 10am to 4.30pm and include breakfast on arrival, a two-course lunch with wine, and all ingredients and equipment. Bettys suggests its courses as gifts. The course pages link to general terms of sale rather than giving cancellation terms.
+  link:
+    label: 'Bettys: Cookery School'
+    url: https://www.bettys.co.uk/cookery-school
+    checked: '2026-12-23'
+  more:
+  - {label: 'Bettys: Perfect Your Pastry', url: 'https://www.bettys.co.uk/perfect-your-pastry-1', checked: '2026-12-23'}
+  - {label: 'Bettys: A Passion for Chocolate', url: 'https://www.bettys.co.uk/a-passion-for-chocolate', checked: '2026-12-23'}
+  - {label: 'Bettys: How to get to the Cookery School', url: 'https://help.bettys.co.uk/hc/en-gb/articles/4411255693329-How-do-I-get-to-Bettys-Cookery-School', checked: '2026-12-23'}
+  activity: learn-chocolate-making
+  price_checked: '2026-12-23'
+- id: jackdaws-music-weekend-courses
+  name: Weekend music courses for adults
+  provider: Jackdaws
+  place: Great Elm, near Frome, Somerset
+  country: England
+  continent: uk
+  subject: [music]
+  length: [weekend, week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Piano Pathways is for adult amateurs of all levels, including people who have recently started. Other courses set a level; the klezmer weekend asks for roughly grade 5.
+  offer: Short courses for singers, pianists and instrumentalists, mostly from Friday evening to Sunday afternoon. The 2027 list includes piano, solo singing, opera, musicals, klezmer, guitar ensemble, viol consorts, clarinet, oboe, bassoon and chamber music, plus piano summer schools in July, two of them four days long.
+  price: 'Examples for 2027: Piano Pathways (2 to 4 April) £375; Klezmer Weekend (26 to 28 February) £390. A £100 deposit holds a place.'
+  note: Lunch, supper and refreshments are included, cooked at Jackdaws. Bed and breakfast, including rooms with local hosts, can be arranged at extra cost. The balance is due three weeks before the course starts.
+  link:
+    label: 'Jackdaws: Courses'
+    url: https://www.jackdaws.org.uk/courses/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Jackdaws: About our courses', url: 'https://www.jackdaws.org.uk/course-information/about-our-courses/', checked: '2026-12-23'}
+  - {label: 'Jackdaws: Piano Pathways', url: 'https://www.jackdaws.org.uk/events/3780/', checked: '2026-12-23'}
+  - {label: 'Jackdaws: Klezmer Weekend', url: 'https://www.jackdaws.org.uk/events/3776/', checked: '2026-12-23'}
+  activity: join-a-klezmer-band
+  price_checked: '2026-12-23'
+- id: chethams-international-piano-summer-school
+  name: International Piano Summer School
+  provider: Chetham's International Piano Summer School
+  place: Chetham's School of Music, Manchester
+  country: England
+  continent: uk
+  subject: [music]
+  length: [week, longer]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The school says it is open to pianists of all ages and abilities, from beginners and intermediate players to adult returners, and you can also come as an observer.
+  offer: A piano summer school in two parts, 16 to 21 August and 21 to 26 August 2027. Choose one part or both, with 15 course options in each, workshops, performance classes, lectures and evening recitals. Booking opens on 9 January 2027.
+  price: '2027, one part, aged 26 and over: resident with full board from £1,080 (shared facilities, limited rooms) or £1,235 (en suite); non-resident £765; non-resident observer £475. Deposit £350 a part, not refundable.'
+  note: Resident fees cover full board, one main course, workshops, a practice room, and lecture and concert tickets. Not every course runs in both parts, and extra lessons cost more.
+  link:
+    label: "Chetham's International Piano Summer School"
+    url: https://pianosummerschool.com/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Piano Summer School: Fees', url: 'https://pianosummerschool.com/fees/', checked: '2026-12-23'}
+  - {label: 'Piano Summer School: Enrolment', url: 'https://pianosummerschool.com/enrolment/', checked: '2026-12-23'}
+  activity: learn-the-piano
+  price_checked: '2026-12-23'
+- id: zingermans-bake-ann-arbor
+  name: Hands-on baking classes and baking weekends
+  provider: BAKE! (Zingerman's Bakehouse)
+  place: 3723 Plaza Drive, Ann Arbor, Michigan
+  country: USA
+  continent: us
+  subject: [food]
+  length: [day, weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The school says you do not need any previous experience to bake with it.
+  offer: Four-hour baking classes in Ann Arbor, some also taught online, plus two-day BAKE!-cation weekends. January 2027 classes include German breads, brioche, coffee cake and naturally gluten-free cookies.
+  price: 'In-person classes listed for January 2027 $140; online class $85; Bread BAKE!-cation Weekend (22 to 23 May 2027) $700.'
+  note: Aprons, ingredients and tools are provided, and the weekends include breakfast and lunch each day. Most classes are for ages 17 and up. With at least three days' notice you can cancel a regular class for a refund or credit; BAKE!-cations have longer notice periods. The February and March 2027 weekends were already sold out when we looked.
+  link:
+    label: "BAKE! at Zingerman's Bakehouse"
+    url: https://www.bakewithzing.com/
+    checked: '2026-12-23'
+  more:
+  - {label: 'BAKE!: BAKE!-cations', url: 'https://www.bakewithzing.com/bake-cations', checked: '2026-12-23'}
+  - {label: 'BAKE!: Frequently asked questions', url: 'https://www.bakewithzing.com/faq', checked: '2026-12-23'}
+  activity: take-a-bread-making-class
+  price_checked: '2026-12-23'
+- id: sanborn-mills-farm-workshops
+  name: Traditional craft and farm workshops
+  provider: Sanborn Mills Farm
+  place: Loudon, New Hampshire
+  country: USA
+  continent: us
+  subject: [heritage, wood-metal, textiles]
+  length: [day, weekend, week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: Most workshops are open to all levels unless the description says otherwise, and Blacksmithing Basics says no experience is needed.
+  offer: Workshops in restored barns, studios, fields and gardens from April to November 2027, in blacksmithing, tinsmithing, woodworking, weaving and other fiber arts, basketry, and farm and garden skills.
+  price: 'Examples for 2027: Blacksmithing Basics (three days, several dates) $528; 5 Warps in 5 Days, a weaving course (5 to 9 May, already full) $795; Windsor Fan Back Chair (2 to 7 June) $1,080. Housing before tax: shared room $65 a night, private room $130 a night, camping free.'
+  note: You choose a meal plan when you register, and many workshops add a materials fee. Cancel at least 30 days ahead for a tuition refund less a set fee; later than that only housing is refunded. Workshops are for ages 16 and up.
+  link:
+    label: 'Sanborn Mills Farm: Workshops'
+    url: https://sanbornmills.org/workshops
+    checked: '2026-12-23'
+  more:
+  - {label: 'Sanborn Mills Farm: Plan your workshop (housing, meals, policies)', url: 'https://sanbornmills.org/workshops/plan/', checked: '2026-12-23'}
+  - {label: 'Sanborn Mills Farm: Blacksmithing Basics', url: 'https://sanbornmills.org/workshops/blacksmithing-basics/', checked: '2026-12-23'}
+  activity: try-blacksmithing
+  price_checked: '2026-12-23'
+- id: idyllwild-arts-native-american-arts-workshops
+  name: Native American arts workshops
+  provider: Idyllwild Arts
+  place: Idyllwild, California
+  country: USA
+  continent: us
+  subject: [pottery, textiles, heritage]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: Hopi-Tewa Pottery, Navajo Weaving I and Cahuilla Basketry are all listed for all levels, and the weaving page tells beginners to start there.
+  offer: Week-long summer workshops for adults taught by Native artists, each for up to 12 students. In June 2027 they include Navajo Weaving I with Barbara Jean Teller Ornelas and Lynda Teller Pete (Diné), Hopi-Tewa Pottery with Dorothy Ami and Emerson Ami, and Cahuilla Basketry with Rose Ann Hamilton.
+  price: 'Tuition, room and board (day student price in brackets): Navajo Weaving I, 7 to 11 June 2027, $2,050 ($1,110); Hopi-Tewa Pottery, 14 to 19 June 2027, $2,000 ($1,150); Cahuilla Basketry, 14 to 18 June 2027, $2,050 ($1,110). Lab fees of $120, $100 and $70 in turn, and a $50 application fee, are extra.'
+  note: Cancel 90 or more days ahead for a full refund less a service charge and the application fee, or 30 to 89 days ahead for 80 percent of the program cost; after that there is no refund.
+  link:
+    label: 'Idyllwild Arts: Navajo Weaving I'
+    url: https://idyllwildarts.org/programs/navajo-weaving-i/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Idyllwild Arts: Hopi-Tewa Pottery', url: 'https://idyllwildarts.org/programs/hopi-tewa-pottery/', checked: '2026-12-23'}
+  - {label: 'Idyllwild Arts: Cahuilla Basketry', url: 'https://idyllwildarts.org/programs/cahuilla-basketry/', checked: '2026-12-23'}
+  - {label: 'Idyllwild Arts: Adult registration and refunds', url: 'https://idyllwildarts.org/adult-registration/', checked: '2026-12-23'}
+  activity: learn-tapestry-weaving
+  price_checked: '2026-12-23'
+- id: kenyon-review-adult-writers-workshops
+  name: Residential Adult Writers Workshops
+  provider: The Kenyon Review
+  place: Kenyon College, Gambier, Ohio
+  country: USA
+  continent: us
+  subject: [writing]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: Anyone 18 or older may apply, and participants range from experienced writers to people fairly new to writing, but places are selective and you send a writing sample.
+  offer: Week-long summer workshops in fiction, creative nonfiction and poetry on a college campus, in classes of no more than 12. The 2027 sessions are 13 to 19 June and 11 to 17 July.
+  price: '2027 tuition $2,545, including a single room and all meals; $150 less if you arrange your own housing. A $500 deposit is due when you enroll.'
+  note: You have to apply; applications close on 7 February 2027. The included room is private with a shared bathroom. Some partial scholarships are offered, on merit and financial need.
+  link:
+    label: 'The Kenyon Review: Residential Adult Writers Workshops'
+    url: https://kenyonreview.org/event/summer-residential-writers-workshops/
+    checked: '2026-12-23'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-23'
+- id: maine-media-black-and-white-film-photography
+  name: 'Black & White Film Photography I: An Introduction'
+  provider: Maine Media Workshops + College
+  place: Rockport, Maine
+  country: USA
+  continent: us
+  subject: [photography]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The workshop is listed for beginner and intermediate levels.
+  offer: A one-week introduction to 35mm black-and-white film, from using the camera to developing film and printing in the darkroom, with Jon Tobiasz, 19 to 23 July 2027. The class size is 10.
+  price: 'Workshop fee $1,695. Campus residence $1,490 for one person or $2,010 for a couple, for six nights with a full meal plan (the lodging page does not say which year its rates are for).'
+  note: Campus stays run from Sunday evening to Saturday morning. The lodging page also lists motels nearby, which you book yourself.
+  link:
+    label: 'Maine Media: Black & White Film Photography I'
+    url: https://www.mainemedia.edu/workshops/item/black-and-white-film-photography-i-an-introduction/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Maine Media: Lodging', url: 'https://www.mainemedia.edu/workshops/registration-info/lodging/', checked: '2026-12-23'}
+  activity: learn-film-photography
+  price_checked: '2026-12-23'
+- id: deanne-fitzpatrick-rug-hooking-studio
+  name: Rug hooking studio workshops
+  provider: Deanne Fitzpatrick Rug Hooking Studio
+  place: Amherst, Nova Scotia
+  country: Canada
+  continent: canada
+  subject: [textiles]
+  stay: [non-residential]
+  offer: Rug hooking workshops at the artist Deanne Fitzpatrick's studio, including a different design each month in the 2027 Studio Workshop Series and Blending and Colour with Deanne on 19 March 2027.
+  price: 'In Canadian dollars: 2027 Studio Workshop Series $199 each; Blending and Colour (19 March 2027) $295 plus tax.'
+  note: The studio also lists a free beginner class and hook-in on the last Saturday of every month. Nova Scotia's tourism site describes the day with Deanne as teaching intermediate techniques. The studio's list does not say which workshops still have places, so ask before you travel.
+  link:
+    label: 'Deanne Fitzpatrick Studio: In-studio workshops'
+    url: https://hookingrugs.com/collections/in-studio
+    checked: '2026-12-23'
+  more:
+  - {label: 'Deanne Fitzpatrick Studio: Workshops', url: 'https://hookingrugs.com/collections/workshops', checked: '2026-12-23'}
+  - {label: 'Tourism Nova Scotia: Rug Hooking with Deanne Fitzpatrick', url: 'https://novascotia.com/package/rug-hooking-with-deanne-fitzpatrick/', checked: '2026-12-23'}
+  activity: make-a-rag-rug
+  price_checked: '2026-12-23'
+- id: les-caulins-cookery-weekends
+  name: Three-night cookery weekends
+  provider: Les Caulins
+  place: Near Sainte-Foy-la-Grande, southwest France
+  country: France
+  continent: europe
+  subject: [food]
+  length: [weekend]
+  stay: [residential]
+  offer: Three-night cookery breaks for three to six people in southwest France, with spring and fall dates in 2027. The one starting on 1 October 2027 is built around French classics.
+  price: '1 October 2027 cookery weekend: £1,950 a room for two people sharing, or £1,450 for one person.'
+  note: The price covers the room, all meals, wine with meals, ingredients, pick-up at Bergerac airport and transport during the weekend, but not flights. Les Caulins also runs "gourmet weekends", where the hosts cook for you, so check which kind you are booking. Some 2027 dates were already full when we looked.
+  link:
+    label: 'Les Caulins: French classics cookery weekend'
+    url: https://www.lescaulins.com/cookery-weekend-dive-into-the-delicious-world-of-french-classics-2/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Les Caulins: 2027 schedule', url: 'https://www.lescaulins.com/?p=6396', checked: '2026-12-23'}
+  - {label: 'Les Caulins: 18 June 2027 weekend (beef Wellington)', url: 'https://www.lescaulins.com/spring-summer-gourmet-weekend-friday-18th-june-2027/', checked: '2026-12-23'}
+  activity: take-a-french-cookery-class
+  price_checked: '2026-12-23'
+- id: chateau-de-gudanes-cooking-stay
+  name: Cooking in the Cuisine, a five-night château stay
+  provider: Château de Gudanes
+  place: Château-Verdun, Ariège
+  country: France
+  continent: europe
+  subject: [food]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: The château says the classes start from the beginning, and every one is optional.
+  offer: Five nights in a château in the Ariège, 25 to 30 June 2027, with cooking classes, a wine tasting, a tour of the château and outings to Foix, Mirepoix and Ax-les-Thermes.
+  price: '25 to 30 June 2027: €3,800 a person sharing a room; €1,900 more for a private single room.'
+  note: Meals, wine and transfers from a hotel in central Toulouse are included; flights are not. Guests share three bathrooms. A 10 percent deposit holds the place and the balance is due 30 days before. Cancellation terms are on a separate page we did not open.
+  link:
+    label: 'Château de Gudanes: Cooking in the Cuisine 2027'
+    url: https://www.chateaugudanes.com/chateau-ateliers/p/cooking-in-the-cuisine-2027
+    checked: '2026-12-23'
+  activity: take-a-french-cookery-class
+  price_checked: '2026-12-23'
+- id: camp-creative-bellingen
+  name: Five-day summer school of creative workshops
+  provider: Camp Creative
+  place: Bellingen, New South Wales
+  country: Australia
+  continent: oceania
+  subject: [painting, pottery, textiles, wood-metal, jewellery, music, writing]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Some courses are marked for beginners, such as Fun Ukulele for Beginners and an acrylic painting course; others are for intermediate or advanced students, so check the course page.
+  offer: A summer school held in Bellingen every January, with more than 80 workshops for ages 5 to adult. The next runs from 11 to 15 January 2027 and includes painting, linocut, ceramic handbuilding, bowl turning, silversmithing, basketry, ukulele, singing and fiction writing.
+  price: 'Adult fees in Australian dollars until 15 January 2027: five-day course $507, three-day $312, two-day $208, half-day $279 (less for some pension card holders; the fees page says which). Some tutors charge extra for materials.'
+  note: More than 50 of the January 2027 courses were already sold out when we looked, including most of the painting and craft ones, so this may be one to plan for a later year. Tickets are not refunded, but you can swap yours for a voucher for a future year. You find your own bed; the organizers' page covers camping at the showground, nearby towns and rooms with local hosts, which it says are very short this year.
+  link:
+    label: 'Camp Creative'
+    url: https://www.campcreative.com.au/
+    checked: '2026-12-23'
+  more:
+  - {label: 'Camp Creative: 2027 course program', url: 'https://www.campcreative.com.au/2027-course-program', checked: '2026-12-23'}
+  - {label: 'Camp Creative: Fees', url: 'https://www.campcreative.com.au/course-fees', checked: '2026-12-23'}
+  - {label: 'Camp Creative: Accommodation', url: 'https://www.campcreative.com.au/accommodation', checked: '2026-12-23'}
+  - {label: 'Camp Creative: Acrylic Painting for Beginners', url: 'https://www.campcreative.com.au/2027-course-program/p/acrylic-painting-for-beginners', checked: '2026-12-23'}
+  activity: paint-in-acrylics
+  price_checked: '2026-12-23'
 - id: rick-stein-cookery-school-padstow
   name: Seafood and cookery courses in Padstow
   provider: Rick Stein's Cookery School
