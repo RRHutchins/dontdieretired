@@ -1,10 +1,13 @@
-# Guidance engine report (2026-12-23)
+# Guidance engine report (2026-12-24)
 
-198 sources, 108 statements, 15 event profiles. Core 107, supported 1, thin 0, contested 0.
+202 sources, 109 statements, 15 event profiles. Core 108, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
 **5. Official health body or international consensus**
+- Centers for Disease Control and Prevention, *Preventing Tick Bites (last reviewed 10 December 2026)* (2026). Opened 2026-12-24.
+- Centers for Disease Control and Prevention, *What to Do After a Tick Bite (last reviewed 9 June 2026)* (2026). Opened 2026-12-24.
+- NHS, *Lyme disease (last reviewed 3 June 2025)* (2025). Opened 2026-12-24.
 - Centers for Disease Control and Prevention, *How to Measure Physical Activity Intensity (last reviewed 4 December 2025)* (2025). Opened 2026-12-23.
 - Centers for Disease Control and Prevention, *About Heart Attack Symptoms, Risk, and Recovery (last reviewed 26 October 2023)* (2023). Opened 2026-12-23.
 - NHS, *Osteoporosis - Prevention (page last reviewed 13 October 2022)* (2022). Opened 2026-12-22.
@@ -60,6 +63,7 @@
 - Medicine & Science in Sports & Exercise 41(7) (American College of Sports Medicine; Chodzko-Zajko, Proctor, Fiatarone Singh, Minson, Nigg, Salem and Skinner; copy hosted by NESCON, Universidade Federal de Minas Gerais), *American College of Sports Medicine position stand: Exercise and Physical Activity for Older Adults* (2009). Opened 2026-12-11.
 
 **3. Governing body or route authority**
+- U.S. National Park Service (Shenandoah National Park), *Tick Safety* (2026). Opened 2026-12-24.
 - England Athletics (Tom Craggs, National Endurance Manager), *Simplifying the running jargon, training pace* (2024). Opened 2026-10-27.
 - Yorkshire Dales National Park Authority, *Walking the Yorkshire Three Peaks* (2026). Opened 2026-10-27.
 - Tanzania National Parks, Kilimanjaro National Park, *Visitor guide* (2026). Opened 2026-10-27.
@@ -235,6 +239,7 @@
 | core | 15 | on the day | Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, swimeng-hot-weather, swt-snorkel-safety, nps-buis-safety, swimeng-ow-tips, rnli-cold-water-dipping |
 | core | 14 | warning signs | In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. | rnli-cold-water-2025, swimeng-stay-safe, rnli-float, swimeng-hot-weather, oss-cold-water, rnli-cold-water-dipping, nws-cold-water, british-rowing-cold-water |
 | core | 13 | progression | Increase your training a little at a time. Big week-to-week jumps (more than about 30 per cent) were linked with more overuse injuries in a study of 874 new runners; the familiar 10 per cent rule is a sensible cap but is not firmly proven. | nielsen-2014, nhs-c25k, greatrun-how-to-half, rei-first-triathlon |
+| core | 13 | on the day | Where ticks live (long grass, brush and woodland), keep to the middle of paths, cover your skin, and use an insect repellent on skin and clothes. After the walk, check your whole body, and any dog with you, for ticks. Remove one as soon as you can with fine-tipped tweezers or a tick-removal tool, gripping it close to the skin and pulling it out slowly and steadily without crushing it, then clean the bite. If you get a rash, fever or flu-like symptoms in the weeks after a bite, see a doctor and mention the bite; in the UK the NHS says to ask for an urgent GP (family doctor) appointment or call NHS 111 within 3 months of a bite. | cdc-tick-prevention, cdc-tick-bite, nhs-lyme, nps-shen-ticks |
 | core | 13 | altitude | Being fit does not protect you from altitude sickness. Choose an itinerary with acclimatisation days and climb slowly however strong you feel. | nathnac-altitude, tanapa-kili, cdc-altitude |
 | core | 13 | altitude | If you fly or drive straight to a high town, rest there for a day or two before you walk any higher, drink enough water, and avoid alcohol for the first two days. | nhs-altitude, cdc-altitude, promperu-inca |
 | core | 13 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon, lme-bighalf-medical, atc-peachtree-eas-2026 |
@@ -330,11 +335,11 @@
 - altitude: 5 usable statements of its own
 - cycling: 6 usable statements of its own
 - endurance: 16 usable statements of its own
-- hill: 15 usable statements of its own
-- multiday: 14 usable statements of its own
+- hill: 16 usable statements of its own
+- multiday: 15 usable statements of its own
 - running: 19 usable statements of its own
 - swimming: 20 usable statements of its own
-- walking: 12 usable statements of its own
+- walking: 13 usable statements of its own
 
 ## Disagreements and how they were resolved
 

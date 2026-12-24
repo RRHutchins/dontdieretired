@@ -8,6 +8,38 @@
 #   1  general media, commercial or personal sites (used only to find better sources; never enough on its own)
 # `independent` groups sources that are really one voice (e.g. two NHS pages): agreement counts once per group.
 sources:
+  - id: cdc-tick-prevention
+    tier: 5
+    group: cdc
+    publisher: Centers for Disease Control and Prevention
+    title: Preventing Tick Bites (last reviewed 10 December 2026)
+    year: 2026
+    url: https://cdc.gov/ticks/prevention/index.html
+    opened: '2026-12-24'
+  - id: cdc-tick-bite
+    tier: 5
+    group: cdc
+    publisher: Centers for Disease Control and Prevention
+    title: What to Do After a Tick Bite (last reviewed 9 June 2026)
+    year: 2026
+    url: https://www.cdc.gov/lyme/removal/
+    opened: '2026-12-24'
+  - id: nhs-lyme
+    tier: 5
+    group: nhs
+    publisher: NHS
+    title: Lyme disease (last reviewed 3 June 2025)
+    year: 2025
+    url: https://www.nhs.uk/conditions/lyme-disease/
+    opened: '2026-12-24'
+  - id: nps-shen-ticks
+    tier: 3
+    group: nps
+    publisher: U.S. National Park Service (Shenandoah National Park)
+    title: Tick Safety
+    year: 2026
+    url: https://www.nps.gov/shen/planyourvisit/tick-safety.htm
+    opened: '2026-12-24'
   - id: cdc-intensity
     tier: 5
     group: cdc
