@@ -227,7 +227,7 @@
      What the reader said about things they have done (taste(), above) nudges the choice; `why` says 'more' when it did.
      → { start, months: [{ month, set, off, rest, pick, none, nearest, relaxed, seen }], goal, habit }
        pick = { id, when: { date } | { month }, why: [codes] } with codes list | interest | fixed | season | any | near | asked
-       | goal | habit | try. Same input, same output: ties are broken by a hash of seed, id and month. */
+       | goal | habit | try | other (a topic the reader did not pick, chosen for variety). Same input, same output: ties are broken by a hash of seed, id and month. */
   const YW = { where: ['any', 'home', 'daytrip', 'away', 'abroad'], spend: ['any', 'free', 'u20', 'low', 'mid'], time: ['any', 'afternoon', 'weekend'] };
   const YPACE = ['few', 'most', 'weekly'], YGOAL = ['', 'challenge', 'trip', 'skill'];
   const YNICHE = ['money', 'tech', 'earn', 'ai'];   // useful, but not "things to look forward to" unless asked for
@@ -345,7 +345,7 @@
       const why = [], liked = A.interests.includes(a.category);
       let sc = 0;
       if (ctx.want.has(a.id)) { sc += 4; why.push('list'); }
-      if (liked) { sc += 5; why.push('interest'); }
+      if (liked) { sc += 5; why.push('interest'); } else if (nInt && mode === 'month') why.push('other');   // a topic not picked, there for variety
       why.push(w.why);
       if (w.why === 'fixed') sc += 3; else if (w.why === 'season' && ((a.dates && a.dates.months) || a.when).length <= 6) sc += 2;
       if (inArea(a, A)) { sc += 2; why.push('near'); }

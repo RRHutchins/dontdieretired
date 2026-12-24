@@ -88,6 +88,7 @@
     if (w.includes('asked') && row) out.push(fill(W.why_asked, { settings: setWords(row.set), month: monthName(row.month) }));
     if (w.includes('list')) out.push(W.why_list);
     if (w.includes('interest')) out.push(fill(W.why_interest, { topic: topic(a.category) }));
+    else if (w.includes('other') && !w.includes('list')) out.push(fill(W.why_other, { topic: topic(a.category) }));
     if (w.includes('fixed')) out.push(fill(W.why_fixed, { date: P.longDate(p.when.date) }));
     else if (w.includes('season')) out.push(fill(W.why_season, { months: P.monthsText((a.dates && a.dates.months) || a.when) }));
     else if (w.includes('any') && !w.includes('habit')) out.push(W.why_any);

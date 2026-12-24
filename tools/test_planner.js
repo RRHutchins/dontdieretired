@@ -1309,6 +1309,9 @@ t('suggestYear: real picks that fit each month, in season, with the run-up, neve
         } else {
           assert.ok(a.kind !== 'habit' && a.time !== 'year' && a.effort !== 'demanding' && !a.event, `${a.id}: month picks are gentle or moderate, not a habit, year-long or engine event`);
           assert.ok(!['money', 'tech', 'earn', 'ai'].includes(a.category) || A.interests.includes(a.category), 'money, tech, work and AI only when asked for');
+          // every month pick says why its topic is there: one the reader picked, or one for a change (none when no topics were given)
+          if (!p.why.includes('habit')) assert.strictEqual(p.why.includes('interest') + p.why.includes('other'), A.interests.length ? 1 : 0, `${a.id}: interest or other, once`);
+          if (p.why.includes('other')) assert.ok(!A.interests.includes(a.category), 'other only for a topic not picked');
           if (!isNear && a.category === 'move') move++;
         }
         if (isNear) return;   // the nearest fit is offered because it does NOT fit every setting
