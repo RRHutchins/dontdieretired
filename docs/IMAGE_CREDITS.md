@@ -11,6 +11,7 @@ Each photo is resized for the web and not otherwise changed.
 | angi-mariani-biomedical-science | File:RS1497 Waterfront location (32)-lpr.jpg | We1980U0 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:RS1497_Waterfront_location_(32)-lpr.jpg | 2026-11-08 |
 | anna-hudick-engineer-silver-jewelry | File:Silversmith's bench.jpg | Thomas Farley | CC0 | https://commons.wikimedia.org/wiki/File:Silversmith%27s_bench.jpg | 2026-12-03 |
 | anna-troup-winter-spine-race | File:The Pennine Way at Millstone Edge - geograph.org.uk - 2791242.jpg | Michael Fox | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:The_Pennine_Way_at_Millstone_Edge_-_geograph.org.uk_-_2791242.jpg | 2026-12-19 |
+| apollo-8-earthrise-bill-anders | File:NASA-Apollo8-Dec24-Earthrise.jpg | NASA/Bill Anders | Public domain | https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg | 2026-12-24 |
 | barbara-odonnell-mountain-leader | File:Comeragh Mountains Lake.jpg | Mik Herman | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Comeragh_Mountains_Lake.jpg | 2026-10-14 |
 | betty-brussel-99-three-world-records | File:Swimming pool with lane ropes in place.jpg | Xander from Yellowknife, NT, Canada | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Swimming_pool_with_lane_ropes_in_place.jpg | 2026-10-07 |
 | bill-horne-first-birkie-cross-country-ski-race | File:Cross Country Ski Trail Grooming with a snowmobile and a roller.jpg | David Haile | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cross_Country_Ski_Trail_Grooming_with_a_snowmobile_and_a_roller.jpg | 2026-12-08 |
@@ -242,6 +243,7 @@ Each photo is resized for the web and not otherwise changed.
 | masahiro-hara-qr-code | File:QR Code Preparation Derbyshire.jpg | Roger from Derby, UK | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:QR_Code_Preparation_Derbyshire.jpg | 2026-11-17 |
 | maurice-newman-skating-at-80 | File:Berlin inlinemarathon riesengrppe.JPG | Dirk Ingo Franke | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Berlin_inlinemarathon_riesengrppe.JPG | 2026-10-07 |
 | melanie-harris-mom-a-vibez-dj | File:Turntables and mixer.jpg | Baskoner | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Turntables_and_mixer.jpg | 2026-11-17 |
+| michael-okelly-newgrange-winter-solstice | File:NewgrangeTombEntrance.jpg | Allen Karsina | Public domain | https://commons.wikimedia.org/wiki/File:NewgrangeTombEntrance.jpg | 2026-12-24 |
 | mike-barnes-three-marathons-74 | File:The bridge at Goosnargh Mill - geograph.org.uk - 4516969.jpg | Ian Greig | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:The_bridge_at_Goosnargh_Mill_-_geograph.org.uk_-_4516969.jpg | 2026-10-07 |
 | nancy-zelick-pacific-crest-trail | File:Ives Peak and Cispus River basin.jpg | U.S. Forest Service- Pacific Northwest Region | Public domain | https://commons.wikimedia.org/wiki/File:Ives_Peak_and_Cispus_River_basin.jpg | 2026-11-02 |
 | natalie-brock-flower-farm-at-51 | File:Renmark South Australia Vineyard.jpg | Feral Arts | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Renmark_South_Australia_Vineyard.jpg | 2026-10-07 |
