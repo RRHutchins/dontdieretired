@@ -37,6 +37,249 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: st-ives-school-of-painting-beginners
+  name: Beginners' painting courses in watercolor and acrylics
+  provider: St Ives School of Painting
+  place: Porthmeor Studios, St Ives, Cornwall
+  country: England
+  continent: uk
+  subject: [painting]
+  length: [weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The school says it offers courses for all levels, including complete beginners, and calls its Beginners Watercolour course an ideal first step to watercolor painting.
+  offer: Three-day studio courses for new painters. Beginners Watercolour, Landscape runs from 19 to 21 March 2027; Discover Painting, in acrylics with Ilker Cinarel, runs from 12 to 14 February 2027 and covers color, tone, texture and composition.
+  price: 'Beginners Watercolour, Landscape (19 to 21 March 2027) £465; Discover Painting (12 to 14 February 2027) £465.'
+  note: Materials are provided and studio groups are around 10 to 12 people. The first day runs from 10am to 4.30pm, later days from 9.30am to 4pm, with an hour for lunch.
+  link:
+    label: 'St Ives School of Painting: Beginners Watercolour, Landscape'
+    url: https://www.schoolofpainting.co.uk/courses/beginners-watercolour/
+    checked: '2026-12-24'
+  more:
+  - {label: 'St Ives School of Painting: Discover Painting', url: 'https://www.schoolofpainting.co.uk/courses/discover-painting/', checked: '2026-12-24'}
+  activity: paint-in-watercolour
+  price_checked: '2026-12-24'
+- id: boat-building-academy-short-courses
+  name: Short courses in woodworking and boat building
+  provider: Boat Building Academy
+  place: Monmouth Beach, Lyme Regis, Dorset
+  country: England
+  continent: uk
+  subject: [wood-metal, heritage]
+  length: [day, weekend, week, longer]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The academy says there is a short course for everyone, including complete beginners, and runs a five-day Beginner's Woodwork course.
+  offer: Courses from one day to ten. The 2027 list includes spoon carving, letter carving, dovetails, marquetry, making a stool, making a paddle, rope splicing, traditional sailmaking, antique furniture restoration and building a skiff. Beginner's Woodwork covers basic joints such as miters, halvings and mortise and tenon.
+  price: "Examples for 2027: Introduction to Boat Building (two days, 1 to 2 July) £195; Beginner's Woodwork (14 to 18 June) £775. A room at the academy on a short course is £45 a night."
+  note: Introduction to Boat Building is mostly classroom-based, with walks around the workshop and a visit to the gig shed. The academy has basic rooms for nine students, given out first come, first served with priority to longer courses.
+  link:
+    label: 'Boat Building Academy: Short courses'
+    url: https://boatbuildingacademy.com/short-courses/
+    checked: '2026-12-24'
+  more:
+  - {label: "Boat Building Academy: Beginner's Woodwork", url: 'https://boatbuildingacademy.com/product/beginners-woodwork/', checked: '2026-12-24'}
+  - {label: 'Boat Building Academy: Introduction to Boat Building', url: 'https://boatbuildingacademy.com/product/introduction-to-boat-building/', checked: '2026-12-24'}
+  - {label: 'Boat Building Academy: Accommodation', url: 'https://boatbuildingacademy.com/accommodation/', checked: '2026-12-24'}
+  activity: learn-woodworking
+  price_checked: '2026-12-24'
+- id: sabhal-mor-ostaig-easter-short-courses
+  name: Gaelic song and language courses at Easter
+  provider: Sabhal Mòr Ostaig
+  place: Sleat, Isle of Skye
+  country: Scotland
+  continent: uk
+  subject: [music, heritage]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: Gaelic Level 1 is for beginners with no Gaelic. The song course is aimed at Gaelic learners and open to anyone interested in Gaelic song.
+  offer: Five-day courses on campus in two weeks, 29 March to 2 April and 5 to 9 April 2027. Christine Primrose teaches Gaelic song in the first week, from lullabies and waulking songs to puirt-à-beul (mouth music), and members of the band Session A9 teach tunes in the second. Gaelic language levels 1 to 7 are split between the two weeks.
+  price: 'Gaelic Song with Christine Primrose (29 March to 2 April 2027) £335 standard, £235 student, not including accommodation.'
+  note: Rooms on campus are offered at Easter, subject to availability and at extra cost. In the copy of the song course page we opened, dated November 2026, tickets were marked sold out although it also showed eight places, so check with the college before you plan a trip.
+  link:
+    label: 'Sabhal Mòr Ostaig: Easter Short Courses 2027'
+    url: https://www.smo.uhi.ac.uk/cg-na-caisge-2027/?lang=en
+    checked: '2026-12-24'
+  more:
+  - {label: 'Sabhal Mòr Ostaig: Gaelic Song with Christine Primrose', url: 'https://www.smo.uhi.ac.uk/events-courses/c1-smcgocp-2027-03-29/?lang=en', checked: '2026-12-24'}
+  activity: learn-scottish-gaelic
+  price_checked: '2026-12-24'
+- id: london-glassblowing-half-day-experience
+  name: Half-day glassblowing experience
+  provider: London Glassblowing
+  place: 62-66 Bermondsey Street, London
+  country: England
+  continent: uk
+  subject: [glass]
+  length: [day]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The studio says no previous experience is needed.
+  offer: A three-hour weekend session for no more than two people. You make a solid glass paperweight and a blown piece, such as a drinking glass or small vase.
+  price: '£500 per person, paid in full when you book.'
+  note: Sessions run at weekends, 10am to 1pm or 2pm to 5pm, for ages 18 and up. The studio says places are usually booked four to six months ahead, and it sells gift vouchers. No dates were listed when we looked.
+  link:
+    label: 'London Glassblowing: Glassblowing classes'
+    url: https://londonglassblowing.co.uk/pages/glassblowing-classes
+    checked: '2026-12-24'
+  activity: try-glassblowing
+  price_checked: '2026-12-24'
+- id: ghost-ranch-art-workshops
+  name: Art and craft workshops in the high desert
+  provider: Ghost Ranch
+  place: Abiquiú, New Mexico
+  country: USA
+  continent: us
+  subject: [pottery, jewellery, painting, textiles, writing]
+  length: [weekend, week, longer]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: "The 2027 list includes Handcrafted Silver: A Beginner's Workshop, along with Intro to Silversmithing and Watercolor I."
+  offer: Workshops about 65 miles (105 km) northwest of Santa Fe, many of them running from Sunday to Saturday, with 2027 dates listed from January to August when we looked. They cover wheel throwing, smoke and raku firing, silversmithing, Chimayo weaving, plein air painting, watercolor and writing, plus some weekends and a three-week painting intensive.
+  price: "Tuition for 2027, not including room and board: Watercolor I (18 to 24 July) $675; Wheel-Throwing & Hand-Building (22 to 28 August) $725; Handcrafted Silver: A Beginner's Workshop (4 to 10 July) $735."
+  note: You can book a workshop and lodging online. In July, overnight stays are only for guests registered for a program.
+  link:
+    label: 'Ghost Ranch: Programs'
+    url: https://www.ghostranch.org/programs/
+    checked: '2026-12-24'
+  activity: make-silver-jewellery
+  price_checked: '2026-12-24'
+- id: vesterheim-folk-art-school
+  name: Norwegian and Scandinavian folk art classes
+  provider: Vesterheim Folk Art School
+  place: 520 W. Water Street, Decorah, Iowa
+  country: USA
+  continent: us
+  subject: [heritage, wood-metal]
+  length: [weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The kolrosing weekend is labeled Beginner Friendly.
+  offer: Classes at the Vesterheim Norwegian-American Museum and Folk Art School. On 13 and 14 March 2027 you can learn kolrosing, the craft of cutting fine lines into wood and rubbing in ground bark or coffee to bring out the pattern, using Viking, Celtic and Sámi designs.
+  price: 'Learn Kolrosing through Viking, Celtic and Sámi Designs (13 to 14 March 2027) from $195 (member and non-member rates differ), plus a $30 woodenware fee paid to the instructor. A kolrosing knife is $27 if you do not have one.'
+  note: The class runs from 9am to 5pm Central Time on both days. You bring a few things yourself, including sandpaper, graphite paper, a pencil and an awl or stippler. The page shows an enrollment deadline of 19 February.
+  link:
+    label: 'Vesterheim: Learn Kolrosing through Viking, Celtic and Sámi Designs'
+    url: https://store.vesterheim.org/collections/all/products/2027-03-13-learn-kolrosing-through-viking-celtic-and-sami-designs
+    checked: '2026-12-24'
+  activity: learn-woodcarving
+  price_checked: '2026-12-24'
+- id: interlochen-adult-band-and-chamber-music-camps
+  name: Adult band and chamber music camps
+  provider: Interlochen College of Creative Arts
+  place: Interlochen, Michigan
+  country: USA
+  continent: us
+  subject: [music]
+  length: [week]
+  stay: [residential, non-residential]
+  offer: Two August weeks for musicians on the Interlochen Center for the Arts campus. The Symphonic Band Camp, 10 to 15 August 2027, ends with a public performance in Corson Auditorium. The Chamber Music Camp, 16 to 21 August 2027, has coached rehearsals, master classes, reading ensembles and participant performances, and you can come with a group or without one.
+  price: 'Early registration fee for 2027 $679 for each camp; the pages say tuition goes up on 15 January 2027.'
+  note: Chamber players who need placing in a group send a short recording by 15 May, which the page says is for matching players and is not an audition. Rooms are not in the fee; participants get 10 percent off at the Stone Hotel and Cottages on campus.
+  link:
+    label: 'Interlochen: Symphonic Band Camp'
+    url: https://www.interlochen.org/college-creative-arts/programs/adult-band-camp
+    checked: '2026-12-24'
+  more:
+  - {label: 'Interlochen: Chamber Music Camp', url: 'https://www.interlochen.org/college-creative-arts/programs/chamber-music-camp', checked: '2026-12-24'}
+  activity: join-community-orchestra-or-band
+  price_checked: '2026-12-24'
+- id: university-of-saskatchewan-community-arts
+  name: Community arts classes for adults
+  provider: University of Saskatchewan
+  place: RJD Williams Building, 221 Cumberland Avenue North, Saskatoon, Saskatchewan
+  country: Canada
+  continent: canada
+  subject: [painting, textiles, glass, photography]
+  length: [day, weekend, longer]
+  stay: [non-residential]
+  offer: Winter 2027 classes from one day to a full term. Term classes include watercolor, acrylics, drawing and sculpture. Half courses include stained glass and mosaics, and one- and two-day classes include drop spindle spinning, cyanotype, pen and ink, and resist dyeing. Some classes, including Photography I and the first two acrylics levels, are online.
+  note: Withdraw at least two weeks before the start for a refund less an administration fee; after that there is no refund. The class list does not show fees.
+  link:
+    label: 'University of Saskatchewan: Winter Term Adult Classes'
+    url: https://artsandscience.usask.ca/noncredit/communityarts/classes/adultclasses-winter.php
+    checked: '2026-12-24'
+  activity: learn-to-draw
+- id: clos-mirabel-improvisational-garden-quilt-retreat
+  name: Improvisational Garden quilt retreat
+  provider: Carolina Oneto at Clos Mirabel
+  place: Clos Mirabel, near Pau, southwest France
+  country: France
+  continent: europe
+  subject: [textiles]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: The page says all levels are welcome.
+  offer: A week's stay with the textile artist Carolina Oneto, 14 to 21 August 2027, making expressive quilts, with 25 hours of teaching and no more than 15 places.
+  price: "Tutor's fee $900 ($250 deposit, the rest due in May 2027), plus full board at Clos Mirabel from €1,895 to €2,995 for the week, depending on the room and whether you share."
+  note: Sewing machines, a large cutting mat and ironing stations are there to use at no extra charge. The page says there are no refunds unless someone else takes your place, and the room deposit is not refundable, so arrange travel insurance.
+  link:
+    label: 'Carolina Oneto: Improvisational Garden Retreat, August 2027'
+    url: https://carolinaoneto.com/?p=17099
+    checked: '2026-12-24'
+  activity: make-a-patchwork-quilt
+  price_checked: '2026-12-24'
+- id: irinicooks-crete-food-and-culture-journey
+  name: Crete food and culture week
+  provider: Irini Cooks
+  place: Koutouloufari, Crete
+  country: Greece
+  continent: europe
+  subject: [food]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: The host says her guests range from complete beginners to passionate home cooks.
+  offer: Seven nights in a hill village above Hersonissos, 11 to 18 May 2027, with four cooking classes, olive oil and honey tastings, a pottery session, and visits to a farm, a winery and a Byzantine church and museum.
+  price: 'For 11 to 18 May 2027, per person: from £2,350 sharing a one-bedroom apartment to £2,750 for one person with a one-bedroom apartment to themselves. A 25 percent deposit holds a place.'
+  note: Breakfast, some meals, airport transfers and transport for the outings are included; flights, travel insurance and other meals are not. If you cancel you still owe the full fee, though you can suggest someone to take your place if the host agrees.
+  link:
+    label: 'Irini Cooks: Crete Food & Culture Journey'
+    url: https://irinicooks.com/portfolio/crete-food-culture-journey/
+    checked: '2026-12-24'
+  more:
+  - {label: 'Irini Cooks: Frequently asked questions', url: 'https://irinicooks.com/retreats/faqs/', checked: '2026-12-24'}
+  - {label: 'Irini Cooks: Terms and conditions', url: 'https://irinicooks.com/retreats/tcs/', checked: '2026-12-24'}
+  activity: go-to-cookery-school
+  price_checked: '2026-12-24'
+- id: writers-digest-tuscany-writing-retreat
+  name: Tuscany writing retreat
+  provider: Writer's Digest
+  place: Florence and Tenuta di Spannocchia, near Siena
+  country: Italy
+  continent: europe
+  subject: [writing]
+  length: [week]
+  stay: [residential]
+  offer: A week from 11 to 18 April 2027, with five nights at a farm and retreat center near Siena and a night in Florence at each end. It includes writing time, one-to-one coaching, a pasta-making class and an optional day trip to Siena. The leaders are Amy Jones, editor-in-chief of Writer's Digest, and the literary agent Jessica Berg.
+  price: '$5,699 per person sharing a room, or $6,299 for a room of your own. The deposit is $1,500.'
+  note: All breakfasts, five lunches and five dinners are included. The trip goes ahead once at least 12 people have booked. You can cancel for a full refund until 17 January 2027; after that you lose the deposit, and after 31 January nothing is refunded.
+  link:
+    label: "Writer's Digest: Writing Retreat, Tuscany 2027"
+    url: https://writersdigestshop.com/pages/tour/writingretreat-2027apr-italy
+    checked: '2026-12-24'
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-24'
+- id: ncma-classical-guitar-summer-school-nelson
+  name: Classical Guitar Summer School
+  provider: Nelson Centre of Musical Arts
+  place: 48 Nile Street, Nelson
+  country: New Zealand
+  continent: oceania
+  subject: [music]
+  length: [week]
+  stay: [residential, non-residential]
+  offer: A summer week for guitarists, 10 to 16 January 2027, with daily ensemble playing and coaching, workshops, informal performances and evening concerts. It is designed for intermediate to advanced players, and around 30 to 40 people take part.
+  price: 'In New Zealand dollars, including tax: tuition $950; accommodation $495; lunch and dinner $345; breakfast $125.'
+  note: The accommodation is dormitory-style, about five minutes' walk from the venue, with linen provided. The page gives no closing date for registration, so ask whether there is still room.
+  link:
+    label: 'NCMA: Classical Guitar Summer School 2027'
+    url: https://ncma.nz/festivals/guitar-festival/
+    checked: '2026-12-24'
+  activity: learn-the-guitar
+  price_checked: '2026-12-24'
 - id: weald-and-downland-heritage-courses
   name: Heritage craft and building courses
   provider: Weald & Downland Living Museum
