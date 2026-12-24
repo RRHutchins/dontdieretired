@@ -7,7 +7,10 @@ tags: [newgrange, winter-solstice, archaeology, ireland, passage-tomb, bru-na-bo
 segments: [learner]
 level: any
 art: hills
-photo_social: false  # no photo yet; queued for the Photos workflow on 22 Dec 2026, and today's pack goes out before one can be checked (§6l)
+photo_file: "File:NewgrangeTombEntrance.jpg"
+photo_caption: "The entrance to the passage tomb at Newgrange, with the roof-box above the doorway that lets in the midwinter sun, and the carved entrance stone in front. Photographed in October 2006."
+photo_alt: "A dark doorway in a wall of gray stones, with a smaller stone-lined opening above it and a large boulder carved with spirals in the foreground."
+photo_social: false  # photo chosen 24 Dec 2026; the 22 Dec pack has gone out and is not rewritten (§6d)
 social_reviewed: "2026-12-22, Claude Sonnet"
 hook: "In 1967 Michael O'Kelly waited in Newgrange's dark chamber and watched the midwinter sunrise creep across the floor."
 social_card: "On a December morning in 1967, an archaeologist watched the midwinter sun shine into a tomb older than Stonehenge."
