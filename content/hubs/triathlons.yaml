@@ -372,6 +372,219 @@ events:
   entry_note: 'Register through the organizer, Unlimited Sports; the first 2026 entry tier sold out, and the page has a Register button for the 2027 race. The page links to the race regulation and to a World Championship page.'
   note: 'The 2027 race is on 24 October 2027 (listed as "October, 24th | 2027"). After six editions at Praia dos Ingleses, the organizer says the race "will now take place at the same venue as the traditional IRONMAN Brazil."'
   link: {label: 'Unlimited Sports: IRONMAN 70.3 Florianópolis', url: 'https://unlimitedsports.com.br/en/ironman-70-3-florianopolis-en/', checked: '2026-12-22'}
+- id: calling-cape-town-challenge
+  name: Calling Cape Town Challenge
+  series: extreme
+  place: Cape Town, swimming from Robben Island, then riding and climbing Devil's Peak, Table Mountain and Lion's Head
+  country: South Africa
+  continent: africa
+  km: [167]
+  distances: 'Full: 8 km swim (5 miles) across the Atlantic from Robben Island, 109 km bike (68 miles) on the Cape Town Cycle Tour route, 50 km run (31 miles) over Devil''s Peak, Table Mountain and Lion''s Head'
+  climb: 'Bike 1,100 m (3,600 ft); run 3,000 m (9,800 ft) of ascent'
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [application, charity]
+  entry_note: 'Register interest through the application link on the page; the organizer says 2027 entries "open soon". Each entrant commits to a fundraising target for Calling Education. You can do all 167 km, choose legs, or split it across a relay team, and the organizer says you do not need to be an elite athlete. The cut-off is under 24 hours, non-stop.'
+  note: The 2027 race is on Sunday 14 March 2027 and starts before dawn with what the organizer calls "the notorious opening leg," a cold open-water Atlantic swim.
+  link: {label: 'Calling Cape Town: The Extreme Triathlon for Education', url: 'https://www.callingcpt.com/', checked: '2026-12-24'}
+- id: vipingo-ridge-triathlon
+  name: Vipingo Ridge Triathlon
+  series: independent
+  place: Vipingo Ridge Beach Club, Kilifi, on the Kenya coast
+  country: Kenya
+  continent: africa
+  km: [25.75]
+  distances: 'Sprint: 750 m swim (0.5 miles) in the sea, 20 km bike (12.4 miles), 5 km run (3.1 miles)'
+  climb: 'Bike about 200 m (660 ft); run about 30 m (100 ft)'
+  terrain: [sea]
+  format: single
+  month: [12]
+  entry: [open]
+  entry_note: 'Enter in advance through the organizer''s online form; there is no registration on the day. Individuals or relay teams. Minimum age 8, and under-11s must be accompanied by an adult on the route. Wetsuits are allowed but not mandatory, and a fastened helmet is mandatory on the bike.'
+  note: 'Only 2026 details were published: the race is on Sunday 27 December 2026. The resort says "Every December we call on budding athletes to try out our sprint triathlon."'
+  link: {label: 'Vipingo Ridge: The Vipingo Ridge Triathlon', url: 'https://www.vipingoridge.com/triathlon', checked: '2026-12-24'}
+- id: jozi-triathlon
+  name: JOZI Triathlon
+  series: independent
+  place: Ebotse Country Estate on the CR Swart Dam, Benoni, Gauteng
+  country: South Africa
+  continent: africa
+  km: [12.2, 25.75, 51.5]
+  distances: 'Super Sprint: 200 m swim (0.1 miles), 10 km bike (6.2 miles), 2 km run (1.2 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Standard: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [open]
+  entry_note: 'Online entry as an individual, a team, or in the School Challenge.'
+  note: The 2027 race is on 18 September 2027 at 7 am, the event's fifth year on the South African multisport calendar.
+  link: {label: 'JOZI Triathlon: Home', url: 'https://jozitriathlon.co.za/', checked: '2026-12-24'}
+- id: royal-windsor-triathlon
+  name: Royal Windsor Triathlon
+  series: independent
+  place: Windsor, Berkshire, from Alexandra Gardens on the River Thames, with the run in Windsor Great Park
+  country: England
+  continent: europe
+  km: [27.75, 51.5]
+  distances: 'Sprint: 750 m swim (0.5 miles) in the River Thames, 22 km bike (13.7 miles), 5 km run (3.1 miles). Standard: 1.5 km swim (0.9 miles) in the River Thames, 40 km bike (24.9 miles), 10 km run (6.2 miles) including the Long Walk below Windsor Castle'
+  terrain: [river]
+  format: single
+  month: [6]
+  entry: [open, charity, license]
+  entry_note: 'Minimum age 15 for the Sprint and 17 for the Standard. A British Triathlon race day pass is not included and must be bought separately. Relay teams of three can enter either distance. Charity places are available with Macmillan Cancer Support, with a minimum fundraising pledge. The bike is on open roads under the Highway Code.'
+  note: The 2027 race is on Sunday 13 June 2027. The swim starts downstream and then turns upstream, and the organizer says the event has been "Awarded BTF's 'Event of the Year' an incredible seven times."
+  link: {label: 'RunThrough: Royal Windsor Triathlon June 2027', url: 'https://www.runthrough.co.uk/event/royal-windsor-triathlon-june-2027', checked: '2026-12-24'}
+- id: hever-castle-triathlon
+  name: Hever Castle Triathlon and Multisport Weekend
+  series: independent
+  place: Hever Castle, Kent, swimming in the castle's private lake
+  country: England
+  continent: europe
+  km: [14.7, 24.4, 25.75, 48.8, 52, 112.9]
+  distances: 'Starter: 200 m swim (0.1 miles), 12 km bike (7.5 miles), 2.5 km run (1.6 miles). Super Sprint: 400 m swim (0.25 miles), 20 km bike (12.4 miles), 4 km run (2.5 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Sprint Plus: 800 m swim (0.5 miles), 40 km bike (24.9 miles), 8 km run (5 miles). Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10.5 km run (6.5 miles). Gauntlet: 1.9 km swim (1.2 miles), 90 km bike (56 miles), 21 km run (13 miles)'
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [open, charity, license]
+  entry_note: 'A British Triathlon permitted event: you need a British Triathlon Core or Ultimate annual membership or a single-use Day Pass; overseas residents should read the organizer''s overseas section. Charity places are available with Alzheimer''s Research UK. The organizer says the water is typically in the mid-teens °C, and wetsuits can be hired in advance. Junior races for ages 9 to 16 are also offered.'
+  note: The 2027 weekend is 25 to 26 September 2027, with the Gauntlet and Olympic on Sunday. The run "winds through landscaped gardens, woodland trails, and past the castle itself."
+  link: {label: 'Castle Race Series: Hever Castle', url: 'https://www.castleraceseries.com/events/hever-castle/', checked: '2026-12-24'}
+  more:
+  - {label: 'Castle Race Series: About Hever Castle', url: 'https://www.castleraceseries.com/events/hever-castle/hever-castle-about/', checked: '2026-12-24'}
+- id: challenge-almere-amsterdam
+  name: Challenge Almere-Amsterdam
+  series: challenge
+  place: Almere, Flevoland, swimming in the Weerwater lake and riding the dikes and polders below sea level
+  country: Netherlands
+  continent: europe
+  km: [117, 226]
+  distances: 'Middle: 1.9 km swim (1.2 miles), 94 km bike (58.4 miles), 21.1 km run (13.1 miles). Long: 3.8 km swim (2.4 miles) in the Weerwater, 180 km bike (112 miles) over dikes and polders, 42.2 km run (26.2 miles) around the Weerwater'
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [open, license]
+  entry_note: 'Online entry, closing on 5 September 2027 or earlier if full. If you are not a member of your national triathlon federation, or have only a basic membership, you must buy a day license. Relay and aquabike options are offered at both distances.'
+  note: The 2027 race is on 11 September 2027. The organizer says "after Hawaii, Almere-Amsterdam is the oldest triathlon in the world" and that "you race entirely below sea-level."
+  link: {label: 'Challenge Almere-Amsterdam: Long Distance', url: 'https://challenge-almere.com/races/long-distance/', checked: '2026-12-24'}
+  more:
+  - {label: 'Challenge Almere-Amsterdam: Middle Distance', url: 'https://challenge-almere.com/races/middle-distance/', checked: '2026-12-24'}
+  - {label: 'Challenge Almere-Amsterdam: Entry 2027', url: 'https://challenge-almere.com/race-information/entry/', checked: '2026-12-24'}
+- id: wildflower-triathlon
+  name: Wildflower Triathlon
+  series: independent
+  place: Lake San Antonio (South Shore), Bradley, California
+  country: United States
+  continent: north-america
+  km: [19.7, 25.5, 51.5, 113]
+  distances: 'Off Road Gravel Sprint: 500 m swim (0.3 miles), 16 km bike (10 miles) on gravel roads, dirt double-track and singletrack, 3.2 km run (2 miles). On Road Sprint: 500 m swim (0.3 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.8 miles), 10 km run (6.2 miles). Long Course: 1.9 km swim (1.2 miles), 90 km bike (56 miles) including "Nasty Grade" at mile 40, 21.1 km run (13.1 miles) by the lake and into Long Valley'
+  terrain: [lake, off-road]
+  format: single
+  month: [5]
+  entry: [open, license]
+  entry_note: 'Cut-offs from your wave start: Long Course swim 1 h 10 min, bike 5 h 30 min, finish 8 h 30 min; Olympic swim 1 h, bike 3 h 15 min, finish 4 h 30 min; Sprint swim 30 min, bike 2 h, finish 3 h. Annual USA Triathlon members show their card at packet pickup; relay members provide or buy a USA Triathlon membership. The organizer gives the lake as 65 to 68°F (18 to 20°C).'
+  note: 'Only 2026 details were published: the festival ran 1 to 3 May 2026. The race weekend also has camping, an open-water swim, a 20K trail run and 5K and 10K fun runs.'
+  link: {label: 'Wildflower Experience: Distances', url: 'https://www.wildflowerexperience.com/race/distances/', checked: '2026-12-24'}
+  more:
+  - {label: 'Wildflower Experience: Race Info', url: 'https://www.wildflowerexperience.com/race/race-info/', checked: '2026-12-24'}
+  - {label: 'Wildflower Experience: Home', url: 'https://www.wildflowerexperience.com/', checked: '2026-12-24'}
+- id: zuma-beach-triathlon
+  name: Zuma Beach Triathlon
+  series: independent
+  place: Zuma Beach, Malibu, California
+  country: United States
+  continent: north-america
+  km: [32.9, 51.5]
+  distances: 'Zuma Distance: 0.8 km swim (0.5 miles) in the Pacific off Zuma Beach, 25.7 km bike (16 miles) along Pacific Coast Highway, 6.4 km run (4 miles) past the cliffs of Point Dume. Olympic: 1.5 km swim (0.9 miles), 40 km bike (24.8 miles), 10 km run (6.2 miles)'
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [open, license]
+  entry_note: 'Adult races are for ages 15 and up. The Zuma Distance is open to everyone; the Olympic is described as advanced and limited to 500 athletes. The race is USA Triathlon sanctioned, and non-members buy a one-day pass. Wetsuits are not required (the organizer says the water is usually 65 to 69°F, 18 to 21°C).'
+  note: 'Only 2026 details were published: the race weekend was 19 to 20 September 2026, and the FAQ mentions deferrals to the 2027 race. It is run by the Zuma Foundation, a Malibu nonprofit, and includes a kids race for ages 9 to 14.'
+  link: {label: 'Zuma Beach Triathlon: Home', url: 'https://zumabeachtriathlon.org/', checked: '2026-12-24'}
+  more:
+  - {label: 'Zuma Beach Triathlon: FAQ', url: 'https://zumabeachtriathlon.org/faq/', checked: '2026-12-24'}
+- id: big-apple-triathlon
+  name: Big Apple Triathlon
+  series: independent
+  place: West Side of Manhattan, New York City, swimming in the Hudson River and finishing in Central Park
+  country: United States
+  continent: north-america
+  km: [51.5]
+  distances: 'Olympic: 1.5 km swim (0.9 miles) in the Hudson River, 40 km bike (24.8 miles) on the West Side Highway, 10 km run (6.2 miles) finishing in Central Park. A sprint, a sprint duathlon and an aquabike are also listed'
+  terrain: [river]
+  format: single
+  month: [10]
+  entry: [open, license]
+  entry_note: 'You need a USA Triathlon membership or a one-day license bought at registration. Wetsuits are allowed below 78°F (25.6°C) under USA Triathlon rules. Olympic cut-offs are clock times: swim 8:30 am, Gunhill Road bike turnaround 10:30 am, bike 11:00 am, run 1:00 pm.'
+  note: 'The race page header gives Saturday 9 October 2027, while the race-info page still describes the 10 October 2026 race. The organizer, Alpha Win Racing, says its events are "for everyone, from triathlon veterans to first-timers."'
+  link: {label: 'Big Apple Triathlon: Swim, Bike, Run NYC', url: 'https://bigappletriathlon.com/big-apple', checked: '2026-12-24'}
+  more:
+  - {label: 'Big Apple Triathlon: Race Info', url: 'https://bigappletriathlon.com/info', checked: '2026-12-24'}
+- id: supertri-toronto-triathlon
+  name: Supertri Toronto Triathlon
+  series: independent
+  place: Toronto, Ontario, swimming at Ontario Place on Lake Ontario
+  country: Canada
+  continent: north-america
+  km: [25.75, 51.5]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles) in the West Channel and Inner Harbour of Ontario Place, 40 km bike (24.8 miles), 10 km run (6.2 miles). The Gardiner Expressway and Don Valley Parkway close to traffic for the bike'
+  terrain: [lake]
+  format: single
+  month: [7]
+  entry: [open]
+  entry_note: 'Individual or relay, under Triathlon Ontario rules. Wetsuits are allowed at 24.6°C (76.3°F) or below, measured one hour before the start. You enter the water feet-first from a floating dock, with no diving. Approved helmet required; cut-offs will be confirmed closer to race day.'
+  note: The 2027 race is on Sunday 25 July 2027, with the Olympic start at 7:30 am and the Sprint at 9:30 am, and the bike uses about 20 km of closed expressway.
+  link: {label: 'Supertri: Toronto Sprint Triathlon', url: 'https://supertri.com/toronto-triathlon/sprint/', checked: '2026-12-24'}
+- id: all-japan-triathlon-miyakojima
+  name: All Japan Triathlon Miyakojima (Strongman)
+  series: independent
+  place: Miyakojima, Okinawa, starting at Yonaha Maehama Beach and finishing at the Miyakojima City Athletics Stadium
+  country: Japan
+  continent: asia
+  km: [168.2]
+  distances: 'Full: 3 km swim (1.9 miles) from Yonaha Maehama Beach, 123 km bike (76.5 miles) via Ikema Bridge and Higashi-Hennazaki, 42.2 km run (26.2 miles) starting and finishing at the stadium'
+  terrain: [sea]
+  format: single
+  month: [4]
+  entry: [application]
+  entry_note: 'For healthy men and women aged 19 to 65 on race day who have finished a triathlon of at least 51.5 km in the past 3 years, with a 1.5 km swim in under 40 minutes. A signed pledge, a face photo and health insurance details are required, and the pre-race briefing is mandatory. 1,550 places, including 100 for residents of Miyakojima City and Tarama Village. Applications for 2027 ran from 1 to 31 October 2026, with selection notices due on 20 November 2026. Cut-offs: swim 1 h 50 min, bike 7 h, finish 13 h (8:00 pm).'
+  note: The 41st edition is on Sunday 25 April 2027, from 7:00 am to 8:00 pm, with the bike crossing Ikema Bridge.
+  link: {label: 'All Japan Triathlon Miyakojima: 大会要項 (Race guidelines)', url: 'https://tri-miyako.com/guidelines/', checked: '2026-12-24'}
+  more:
+  - {label: 'All Japan Triathlon Miyakojima: コースマップ (Course map)', url: 'https://tri-miyako.com/coursemap/', checked: '2026-12-24'}
+- id: tauranga-half
+  name: Oceanside Tauranga Half
+  series: independent
+  place: Mount Maunganui, Tauranga, starting at Pilot Bay Beach
+  country: New Zealand
+  continent: oceania
+  km: [113.1]
+  distances: 'Half: 2 km swim (1.2 miles), 90 km bike (56 miles), 21.1 km run (13.1 miles) on a course the organizer calls "fast, flat"'
+  terrain: [sea]
+  format: single
+  month: [1]
+  entry: [open, license]
+  entry_note: 'You must be a Triathlon New Zealand member or buy a one-day membership, and the race runs under Tri NZ rules. Age groups run from 18-19 to 80+; under-18s apply by email. Teams of 2 or 3 are allowed. The 2027 race manual is still to come.'
+  note: The 2027 race is on Saturday 23 January 2027, starting at 6:00 am at Pilot Bay Beach. It is part of the Mount Festival of Multisport and has been held since 1990.
+  link: {label: 'Mount Festival of Multisport: Tauranga Half', url: 'https://mountfestival.kiwi/events/tauranga-half/', checked: '2026-12-24'}
+  more:
+  - {label: 'Race Roster: Loan Market Oceanside Tauranga Half 2027', url: 'https://raceroster.com/events/2027/119331/loan-market-oceanside-tauranga-half-2027', checked: '2026-12-24'}
+- id: challenge-xiamen
+  name: Challenge Xiamen
+  series: challenge
+  place: Xiamen, on the Huandong coast of Tong'an Bay, starting from the beach of Meifeng Sports Park
+  country: China
+  continent: asia
+  km: [113]
+  distances: 'Middle: 1.9 km swim (1.2 miles) in two laps in the sea, 90 km bike (56 miles) in three laps on the coastal road, 21.1 km run (13.1 miles) in four laps on a coastal path. Olympic, sprint and duathlon races are also listed without distances'
+  terrain: [sea]
+  format: single
+  month: [11]
+  entry: [open]
+  entry_note: 'The Challenge Family page gives no entry requirements; sign-up is through the local organizer''s site linked from it.'
+  note: 'Only 2026 details were published: the race was on 7 November 2026. Every leg is a lap course on the coast.'
+  link: {label: 'Challenge Family: Challenge Xiamen', url: 'https://www.challenge-family.com/challenge-family/races/challenge-xiamen/', checked: '2026-12-24'}
 guides:
 - slug: triathlon-distances-licenses-and-race-rules
   title: 'How a triathlon works: distances, licenses and the rules on race day'
@@ -425,3 +638,61 @@ guides:
   - {label: 'CELTMAN!: Extreme Scottish Triathlon', url: 'https://cxtri.com', checked: '2026-12-22'}
   - {label: 'Escape From Alcatraz Triathlon: Home', url: 'https://www.escapealcatraztri.com', checked: '2026-12-22'}
   - {label: 'Challenge Roth: Information about Registration for 2027', url: 'https://www.challenge-roth.com/en/news-area/infos-zur-anmeldung-2027-kopie.html', checked: '2026-12-22'}
+- slug: first-triathlon-transition-and-race-morning
+  title: 'Your first triathlon: transition, race morning and the step from pool to open water'
+  short: Transition, race morning and open water
+  seo_title: 'First triathlon: transition setup, race morning and open-water starts'
+  description: 'How to set up your transition spot, the helmet and mount-line rules, what to do the day before and on race morning, how swim starts work, and how to move from the pool to open water, from British Triathlon, USA Triathlon, Triathlon Scotland, Welsh Triathlon, Swim England and the RNLI.'
+  standfirst: 'Most first-timers worry about the swim, but the changeovers and the morning itself trip up more people. Here is what the governing bodies and water-safety charities say, from pages we opened on 24 December 2026.'
+  detail:
+  - h: What transition is
+    p: ['British Triathlon describes T1 as the change from swim to bike and T2 as the change from bike to run. Both happen in a transition area where you set out your kit and rack your bike by your race number. It calls transition "often described as the fourth discipline in triathlon," and says to practice switching between the sports before an event.', 'Non-racers, family and friends included, are not allowed in transition, British Triathlon says, so plan to do it all yourself.']
+  - h: Setting up your spot
+    p: ['British Triathlon''s advice is to bring "everything in there which you want during the race, but nothing more!" Its list: bike, helmet, shoes, a race belt with your number, sunglasses, socks, a towel, food and drink, and, if you like, a bag for wet swim kit. Lay things out in the order you will use them, with socks in your shoes and cycling shoes in front of running shoes, leave the bike in the right gear, and keep your kit beside or beneath your bike rather than in other people''s space.', 'The bodies differ on small things. British Triathlon says to leave your helmet open with sunglasses on it and not to mark your spot with bright clothing, because your race number identifies it. A USA Triathlon coach''s article suggests a bright or unusual towel to find your spot, and keeping the helmet and sunglasses off the bike so they cannot fall. Follow your race''s own instructions where they say anything.']
+    list:
+    - 'Kit for a first race can be simple: Triathlon Scotland says no specialist kit is needed (swimsuit and goggles, a wetsuit for open water, a roadworthy bike, a helmet, shorts, socks, a T-shirt and trainers).'
+    - 'Triathlon Scotland defines roadworthy as two inflated tires, working brakes and handlebar end plugs, and says a bike shop or a Dr Bike session can check it.'
+    - 'British Triathlon says to zip your trisuit all the way up: there is no nudity in transition, and USA Triathlon''s rules ban deliberate nudity in public view.'
+  - h: The rules in transition
+    p: ['The rule that catches most beginners is the helmet. British Triathlon says your helmet "must be fastened before you move your bike" and cannot come off until the bike is racked again. USA Triathlon''s rules say helmets "must be worn and securely fastened at all times while in possession of your bike," and a December 2023 USA Triathlon article on what its officials want athletes to know says officials may now remind athletes rather than penalize them straight away.', 'Get on the bike only after the mount line and off before the dismount line, British Triathlon says. A USA Triathlon coach''s article says to stop safely before the line with your shoes on, and notes that some race directors ban flying mounts for safety. Rules vary between races, so British Triathlon''s advice is to read the race pack, because breaking them can bring time penalties.']
+  - h: The day before and race morning
+    p: ['A USA Triathlon checklist for the days before a race suggests picking up your packet a day or two early, laying out your race clothes, number, timing chip, food and watch, taking a short ride to check the gears, and agreeing a meeting place with family, because you probably will not have your phone.', 'On the morning, arrive early. USA Triathlon''s getting-started article says to eat at least 90 minutes before the start and not to adjust your bike or put air in the tires that morning. British Triathlon says to get your bearings: where your bike is relative to the transition entrance and exit, landmarks to find it, and where the mount and dismount lines are. A USA Triathlon article adds that race directors may offer a practice swim the day before or a warm-up swim on race morning, and to "take advantage of these opportunities."']
+  - h: How the swim starts
+    p: ['USA Triathlon describes two common starts. In a wave start, age and gender groups go together, sometimes running in from the shore or treading water first; in a rolling start, athletes enter the water one at a time. Find out which your race uses early.', 'A Swim England coach says the main start for swim events is a deep-water start, and that triathlons may use a beach start. For a deep-water start, lie flat with your hands forward and scull gently to hold your place; for a beach start, lift your knees through the shallows and dive forward once the water is thigh-deep. If the start worries you, advice differs: a Swim England coach suggests starting at the side of the pack for room, and an open-water safety leaflet hosted by British Triathlon suggests the back.']
+  - h: From the pool to open water
+    p: ['Welsh Triathlon says open-water swimming "is very different to swimming in your local swimming pool": there are no walls to push off, and pool swimmers often struggle to swim straight. Practice in open water before race day, in the wetsuit you will race in, because its buoyancy feels strange at first.', 'Swim England''s seven steps for starting are to go with a friend or group, try open-water skills in the pool first, choose a venue that suits you rather than simply the nearest one, bring all your kit and allow plenty of time, tell the venue staff it is your first time, and, if you panic, slow your breathing, turn onto your back and relax, or signal a lifeguard. The RNLI says to speak to a health professional before a first cold-water swim, always go with a buddy, enter slowly rather than jumping in, and wear a bright hat and a tow float.', 'If cold water shock hits, the RNLI''s Float to Live advice is to lean back with your ears under the water, breathe steadily until it passes, then call for help or swim to safety. The RNLI says that in an emergency you should call 999 or 112 and ask for the Coastguard. In the US, call 911.']
+    table:
+      head: [Rule, What it says]
+      rows:
+      - [British Triathlon (beginner advice), 'Wetsuits "are mandatory in water below 14 degrees and forbidden above 22 degrees"']
+      - [World Triathlon (age-group rules), 'Mandatory at 15.9°C and below; for ages up to 55-59, forbidden from 22°C on swims up to 1,500 m and from 24.6°C on longer swims; for 60-64 and older, forbidden from 24.6°C; 5 mm maximum']
+    after: Races set their own wetsuit rules within these, and the water temperature is usually announced on the day, so check your athlete guide.
+  - h: Training for the changeovers
+    p: ['A brick is a bike session followed straight away by a run. A USA Triathlon article says bricks help with pacing off the bike, fueling, transition practice and the "numb" legs at the start of the run, and gives a beginner brick of 10 minutes easy riding, 15 minutes moderate and 5 minutes a little harder, a transition of under a minute, then a 10-minute easy run. British Triathlon says "Practising the back-to-back elements is crucial in your training," and suggests a few practice transitions in training, including taking your wetsuit off when it is wet.', 'Triathlon Scotland''s first-triathlon FAQ says to see your GP (family doctor) first and recommends joining a club with qualified coaches. British Triathlon says to "start small and build up to the longer distances," and that many clubs offer free taster sessions. In the US, USA Triathlon''s Find a Club and Find a Coach tools do the same job, and one of its articles suggests volunteering at a race first to see how athletes arrive and set up.']
+  faq:
+  - {q: 'Can I take my helmet off in transition?', a: 'Not while you are with your bike. British Triathlon says your helmet must be fastened before you move your bike and stay on until it is racked again, and USA Triathlon''s rules say the same.'}
+  - {q: 'Do I need a wetsuit for my first triathlon?', a: 'For an open-water swim, usually yes in cooler water: British Triathlon''s beginner advice says wetsuits are mandatory below 14°C and forbidden above 22°C. Check your race''s own rules.'}
+  - {q: 'How do I practice for open water if I only swim in a pool?', a: 'Swim England suggests trying open-water technique in the pool first (some pools offer adult open-water coaching), then going to an organized venue with a friend or group and telling the staff it is your first time.'}
+  kit:
+  - {name: Bright swim cap, why: 'Check that it is a bright color that is easy to see; the RNLI suggests a bright hat for open-water swimming.', url: 'https://www.amazon.co.uk/s?k=bright+swim+cap'}
+  - {name: Tow float, why: 'Check that it is bright, clips on with a waist belt and stays out of your stroke; the RNLI suggests one for open-water swimming.', url: 'https://www.amazon.co.uk/s?k=swim+tow+float'}
+  - {name: Transition towel or mat, why: 'Check the size fits beside a bike on a rack without spreading into the next spot.', url: 'https://www.amazon.co.uk/s?k=triathlon+transition+towel'}
+  sources:
+  - {label: 'British Triathlon: Triathlon Transition Tips', url: 'https://www.britishtriathlon.org/tips-and-advice/beginner-tips-and-advice/triathlon-transition-top-tips', checked: '2026-12-24'}
+  - {label: 'British Triathlon: Triathlon Tips for Beginners', url: 'https://www.britishtriathlon.org/tips-and-advice/beginner-tips-and-advice/triathlon-tips-for-beginners', checked: '2026-12-24'}
+  - {label: 'British Triathlon: What Is Triathlon?', url: 'https://www.britishtriathlon.org/get-involved/what-is-triathlon', checked: '2026-12-24'}
+  - {label: 'British Triathlon: Safe Open Water Swimming Advice (SH2OUT leaflet, PDF)', url: 'https://www.britishtriathlon.org/britain/documents/events/sh2out-safe-open-water-swimming-advice.pdf', checked: '2026-12-24'}
+  - {label: 'Triathlon Scotland: Your First Triathlon – FAQ', url: 'https://www.triathlonscotland.org/events/your-first-triathlon-faq/', checked: '2026-12-24'}
+  - {label: 'Welsh Triathlon: Top tips for Open Water Swimming', url: 'https://www.welshtriathlon.org/news/a-guide-to-open-water-swimming_5707', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: Tips & Tricks for a Smooth Transition (Peter Lohrmann, 25 April 2022)', url: 'https://www.usatriathlon.org/articles/training-tips/tips-and-tricks-for-a-smooth-transition', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: How Do I Get Started in Triathlon? (Allie Burdick, 29 July 2025)', url: 'https://www.usatriathlon.org/training-tips/how-do-i-get-started-in-triathlon', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: Ready Set Race: Essential Checklist for 1-2 Days Before Your Race (Courtney Kutler, 3 August 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/ready-set-race-essentials-for-the-week-of-your-race', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: Feel good about open water swimming (Beatrice Black, 17 May 2023)', url: 'https://www.usatriathlon.org/articles/training-tips/feel-good-about-open-water-swimming', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: How to Use Brick Workouts in Triathlon Training (John Hansen, 13 April 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/how-to-use-brick-workouts-in-triathlon-training', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: How to Not Be Embarrassed at Your First Triathlon (Will Murray, 1 July 2025)', url: 'https://www.usatriathlon.org/training-tips/how-to-not-be-embarrassed-at-your-first-triathlon', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: Multisport Rules', url: 'https://www.usatriathlon.org/multisport/rules', checked: '2026-12-24'}
+  - {label: 'USA Triathlon: What USA Triathlon Officials Really Want You to Know (Kelly O''Mara, 20 December 2023)', url: 'https://www.usatriathlon.org/articles/features/what-usa-triathlon-officials-really-want-you-to-know', checked: '2026-12-24'}
+  - {label: 'World Triathlon: Triathlon FAQs', url: 'https://triathlon.org/faqs', checked: '2026-12-24'}
+  - {label: 'Swim England: Seven steps for starting open water swimming', url: 'https://www.swimming.org/openwater/seven-steps-starting-open-water-swimming/', checked: '2026-12-24'}
+  - {label: 'Swim England: Open water coach offers top tips to improve race starts (John Wood, 29 June 2019)', url: 'https://www.swimming.org/openwater/improving-open-water-swim-starts/', checked: '2026-12-24'}
+  - {label: 'RNLI: Open Water Swimming Safety Advice And Tips', url: 'https://rnli.org/water-safety/choose-your-activity/open-water-swimming', checked: '2026-12-24'}
