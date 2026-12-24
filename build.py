@@ -760,6 +760,8 @@ def build(make_social=True):
     _chs = load_yaml(CONTENT / "challenges.yaml") if (CONTENT / "challenges.yaml").exists() else []
     for a in arts:
         a["challenges"] = [c for c in _chs if a["slug"] in (c.get("guide"), c.get("story"))]
+    # Do what they did (§6x row 22): the box's words for the story pages, from content/planner.yaml → story
+    env.globals.update(SW=(load_yaml(CONTENT / "planner.yaml") or {}).get("story") or {})
     env.globals.update(list_total=len(_chs))
     # Groups for Things to do (Robin, 20 Nov 2026: "make it clearer there are so many activities", "easy and obvious there are
     # groups to navigate"). content/groups.yaml holds rules, so new activities file themselves. Counts are worked out here at
@@ -1090,6 +1092,15 @@ def build(make_social=True):
             (DIST / "planner" / "training" / f"{_eid}.json").write_text(json.dumps(_tr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         _pby = {a["id"]: a for a in _pdata["activities"]}
         for c in chs: c["plan"] = _pby[c["id"]]
+        # Do what they did (RUNBOOK §6x row 22): the activities tied to a story, with only what DDRPlan.storyPlan() needs
+        # to give its one-press day (static/story-plan.js), and the words; one small file rather than activities.json
+        _sty = {c["id"] for x in arts if x.get("kind") != "guide" for c in (x.get("challenges") or [])[:2] if c["id"] in _pby}
+        _spa = {i: {k: _pby[i][k] for k in ("id", "title", "kind", "lead_weeks", "when")} for i in sorted(_sty)}
+        for i in _spa:
+            _d, _e = _pby[i].get("dates"), _pby[i].get("event")
+            _spa[i]["dates"] = {"next": _d.get("next"), "months": _d.get("months")} if _d else None
+            _spa[i]["event"] = {"id": _e["id"], "min_weeks": _e["min_weeks"]} if _e else None
+        (DIST / "planner" / "story.json").write_text(json.dumps({"w": _pdata["story"], "a": _spa}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         colls = [dict(v, id=k, acts=[c for c in chs if c.get("collection") == k]) for k, v in COLLECTIONS.items()]
         colls = [v for v in colls if v["acts"]]
         area_n = {}

@@ -1662,4 +1662,32 @@ t('Print my year (§6x row 21): wall() puts each plan in every month it touches,
   assert.deepStrictEqual(P.wall(span, { year: 2028, today: TODAY }).months[0].plans.map(p => p.from), [false]);
 });
 
+t('Do what they did (row 22): one press saves the same day the activity page suggests; done, planned and training are left alone', () => {
+  let plans = 0;
+  for (const a of acts) {
+    const r = P.storyPlan(a, null, { today: TODAY });
+    if (a.event) { assert.deepStrictEqual(r, { state: 'train' }, `${a.id}: an engine event is planned on its own page`); continue; }
+    const s = P.suggest(a, { today: TODAY });
+    assert.strictEqual(r.state, 'plan'); assert.strictEqual(r.why, s.why); assert.strictEqual(r.soon, !!s.soon);
+    assert.deepStrictEqual(r.when, s.date ? { date: s.date } : { month: s.month }, `${a.id}: not suggest()'s answer`);
+    // what is saved makes a real plan, not a past or too-soon one
+    const plan = P.build(a, data, Object.assign({ today: TODAY }, r.when));
+    assert.strictEqual(plan.status, 'ok', `${a.id}: the one-press plan is ${plan.status}`);
+    assert.strictEqual(r.label, plan.label, `${a.id}: the label is the plan's own`);
+    plans++;
+  }
+  assert.ok(plans > 1000);
+  const a = acts.find(x => !x.event);
+  assert.deepStrictEqual(P.storyPlan(a, { status: 'done', date: '2026-10-01' }, { today: TODAY }), { state: 'done' });
+  assert.deepStrictEqual(P.storyPlan(a, { status: 'planned', month: '2027-03' }, { today: TODAY }), { state: 'in', when: { month: '2027-03' }, label: 'March 2027', past: false });
+  const st = P.storyPlan(a, { status: 'planned', date: '2026-10-30', until: '2026-11-03' }, { today: TODAY });
+  assert.ok(st.state === 'in' && !st.past && st.label === '30 October to 3 November 2026', 'a stay still under way has not gone by');
+  assert.strictEqual(P.storyPlan(a, { status: 'planned', date: '2026-11-01' }, { today: TODAY }).past, true);
+  assert.strictEqual(P.storyPlan(a, { status: 'planned', month: '2026-11' }, { today: TODAY }).past, false, 'this month has not gone by');
+  assert.strictEqual(P.storyPlan(a, { status: 'want', date: '', month: '' }, { today: TODAY }).state, 'plan', 'saved for later, no date: offer the plan');
+  const ev = acts.find(x => x.event);
+  assert.strictEqual(P.storyPlan(ev, { status: 'planned', date: '2027-06-01' }, { today: TODAY }).state, 'in', 'a race already planned shows its day');
+  assert.strictEqual(P.storyPlan(null), null);
+});
+
 console.log(n + ' tests passed');

@@ -511,6 +511,25 @@
     if (it.date) { const u = okUntil(it.date, it.until); return u ? spanLabel(parse(it.date), parse(u)) : longDate(parse(it.date)); }
     return it.month ? monthYear(parse(it.month + '-01')) : '';
   }
+  /* Do what they did (RUNBOOK §6x row 22). PURE. storyPlan(activity, listItem, { today }) → what a story page offers for
+     the activity tied to it (its "Have a go yourself" activity, `story:`/`guide:` in challenges.yaml), in one press:
+     state 'done'  marked done on the reader's list: nothing to plan;
+           'in'    already has a day or month (when, label; past: true once it has gone by): shown, never replaced;
+           'train' an engine event: its training depends on how active the reader is, which only its own page asks, so the
+                   story links there instead of guessing a level;
+           'plan'  one press saves suggest()'s answer, the same day or month the activity's own "Plan this" fills in
+                   (why fixed | season | any, soon as suggest() gives it). Nothing is stored here. */
+  function storyPlan(a, item, opts) {
+    if (!a) return null;
+    if (item && item.status === 'done') return { state: 'done' };
+    if (item && (parse(item.date) || /^\d{4}-\d{2}$/.test(item.month || ''))) {
+      const today = todayUTC(opts && opts.today), last = item.date ? parse(okUntil(item.date, item.until) || item.date) : new Date(Date.UTC(+item.month.slice(0, 4), +item.month.slice(5, 7), 0));
+      return { state: 'in', when: item.date ? { date: item.date } : { month: item.month }, label: whenLabel(item), past: diffDays(today, last) < 0 };
+    }
+    if (a.event) return { state: 'train' };
+    const s = suggest(a, opts), when = s.date ? { date: s.date } : { month: s.month };
+    return { state: 'plan', when, why: s.why, soon: !!s.soon, label: s.date ? longDate(parse(s.date)) : monthYear(parse(s.month + '-01')) };
+  }
   function tripWhen(plan, items, self, target, after) {
     if (plan.by_month) return { month: plan.date.slice(0, 7) };
     const taken = new Set();
@@ -1443,5 +1462,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, wall, wallYears, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, storyPlan, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, wall, wallYears, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });

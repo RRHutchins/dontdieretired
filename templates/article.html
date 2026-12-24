@@ -41,9 +41,25 @@
   </aside>
   {% endif %}
 
+  {# Do what they did (RUNBOOK §6x row 22): the activities tied to this story as a plan in one press. Without script, or
+     until static/story-plan.js has its data, each links to its own page's "Plan this". #}
+  {% set dwtd = (a.challenges or [])[:2] if a.kind != 'guide' and SW else [] %}
+  {% if dwtd %}
+  <section class="dwtd" data-dwtd data-src="/planner/story.json?v={{ asset_v }}" aria-labelledby="dwtd-h">
+    <h2 class="h3" id="dwtd-h">{{ SW.head }}</h2>
+    <p class="dwtd-help" data-dwtd-help hidden>{{ SW.help }}</p>
+    <ul class="dwtd-list">{% for c in dwtd %}<li class="dwtd-item" data-dwtd-id="{{ c.id }}" data-cat="{{ c.category }}">
+      <p class="kicker">{{ categories[c.category].label }}</p><h3><a href="/list/{{ c.id }}/">{{ c.title }}</a></h3>
+      <div class="dwtd-out" data-dwtd-out><p><a class="btn btn-small" href="/list/{{ c.id }}/#plan">{{ SW.plan_link }}<span class="sr-only">: {{ c.title }}</span></a></p></div>
+    </li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% set dwtd_ids = dwtd | map(attribute='id') | list %}
+  {% set things = things | rejectattr('id', 'in', dwtd_ids) | list if things else things %}
+
   {% if things %}
   <section class="next-acts" aria-labelledby="next-acts-h">
-    <h2 class="h3" id="next-acts-h">Try it yourself</h2>
+    <h2 class="h3" id="next-acts-h">{{ "More to try" if dwtd else "Try it yourself" }}</h2>
     <ul class="fl-grid fl-grid-mini">{% for c in things %}<li data-cat="{{ c.category }}"><p class="kicker">{{ categories[c.category].label }}</p><h3><a href="/list/{{ c.id }}/">{{ c.title }}</a></h3><p class="fl-go" aria-hidden="true">How to start and where to go <span>→</span></p></li>{% endfor %}</ul>
     <p class="meta"><a href="/list/?topic={{ a.category }}">More things to do in {{ categories[a.category].label }} →</a></p>
   </section>
@@ -111,3 +127,4 @@
 {% endif %}
 {{ ad('footer') }}
 {% endblock %}
+{% block scripts %}{% if (a.challenges and a.kind != 'guide' and SW) %}<script src="/static/list-store.js?v={{ asset_v }}" defer></script><script src="/static/planner.js?v={{ asset_v }}" defer></script><script src="/static/story-plan.js?v={{ asset_v }}" defer></script>{% endif %}{% endblock %}

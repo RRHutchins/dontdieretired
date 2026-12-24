@@ -35,6 +35,8 @@ NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_
 # Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
 GIFT_YEAR_KEYS = ("add", "help", "q_each", "each_any", "each_taster", "each_free", "each_u20", "each_home", "each_away", "save", "take_off", "saved", "taken_off",
                   "used_cannot", "came_with", "card", "got_head", "got_help", "got_replace", "got_open", "opened", "sum_each", "q_interests")   # §6x row 20: Give a plan
+STORY_KEYS = ("head", "help", "why_fixed", "why_fixed_soon", "why_season", "why_season_soon", "why_any", "add", "added", "see", "change", "undo", "undone",
+              "in_year", "in_past", "done", "train", "plan_link", "saved", "saved_account")   # §6x row 22: Do what they did
 YEAR_KEYS = ("head", "intro", "q_interests", "q_interests_help", "q_country", "q_country_uk", "q_country_us", "q_country_other", "q_area", "q_area_none", "q_area_help",
              "q_pace", "pace_few", "pace_most", "pace_weekly", "q_goal", "goal_none", "goal_challenge", "goal_trip", "goal_skill",
              "strip_head", "strip_help", "strip_from", "strip_to", "q_where", "where_any", "where_home", "where_daytrip", "where_away", "where_abroad",
@@ -199,6 +201,8 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     for k in YEAR_KEYS: assert isinstance(yw.get(k), str) and yw[k].strip(), f"planner year.{k}: missing"
     gy = cfg.get("gift_year") or {}   # §6x row 20: Give a plan, the words round a gift's ready-made year
     for k in GIFT_YEAR_KEYS: assert isinstance(gy.get(k), str) and gy[k].strip(), f"planner gift_year.{k}: missing"
+    sw = cfg.get("story") or {}   # §6x row 22: Do what they did, the words round a story's one-press plan
+    for k in STORY_KEYS: assert isinstance(sw.get(k), str) and sw[k].strip(), f"planner story.{k}: missing"
     plus = cfg.get("plus") or {}   # Planner Plus day 15: the two ways to plan, the paywall and the sample plan
     for k in PLUS_KEYS: assert isinstance(plus.get(k), str) and plus[k].strip(), f"planner plus.{k}: missing"
     sp = plus.get("sample_plan") or {}
@@ -414,7 +418,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         else: warn.append(f"race entry dates point at activity {act}, which is not in the catalogue")
     data = {"version": 1, "built": today.isoformat(),
             "kinds": {k: {"label": v["label"], "why": v["why"], "why_train": v.get("why_train", ""), "lead_weeks": v["lead_weeks"], "strands": v["strands"]} for k, v in kinds.items()},
-            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "year": {k: yw[k] for k in YEAR_KEYS}, "gift_year": {k: gy[k] for k in GIFT_YEAR_KEYS}, "events": events, "activities": out}
+            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "year": {k: yw[k] for k in YEAR_KEYS}, "gift_year": {k: gy[k] for k in GIFT_YEAR_KEYS}, "story": {k: sw[k] for k in STORY_KEYS}, "events": events, "activities": out}
     return data, warn
 
 

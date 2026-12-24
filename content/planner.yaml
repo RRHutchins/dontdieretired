@@ -684,6 +684,32 @@ gift_year:
   opened: "These choices came with your gift. Change anything that is not right for you, then press Build my year."
   sum_each: "each month, {each}"
 
+# Do what they did (RUNBOOK §6x row 22): on a story page, the activity tied to the story (challenges.yaml `story:` or
+# `guide:`) as a plan in one press, on DDRPlan.storyPlan()'s day: the same day or month the activity's own "Plan this"
+# fills in. static/story-plan.js shows these; build.py writes them with the activities to dist/planner/story.json.
+# {title} the activity, {when} the day or month. The "why" lines say only what suggest() worked out, nothing else.
+story:
+  head: "Do what they did"
+  help: "Make it a plan in one press. We fill in a good time and the steps to get ready, and you can change the day whenever you like. Free, no account needed."
+  why_fixed: "The next date we found published. Check it on the organiser's own website before you book anything."
+  why_fixed_soon: "The next date we found published. It is closer than the usual time to get ready, so start soon, and check the date on the organiser's own website before you book anything."
+  why_season: "One of its best months, leaving the usual time to get ready."
+  why_season_soon: "Its best time is coming round, so this season rather than next. The steps to get ready are closer together."
+  why_any: "Any time of year suits this, so a day that leaves the usual time to get ready."
+  add: "Add it to my year"
+  added: "In your year: {when}. The first step to get ready is waiting in My year."
+  see: "See it in My year"
+  change: "Change the day"
+  undo: "Take it out again"
+  undone: "Taken out of your year."
+  in_year: "In your year: {when}."
+  in_past: "Your day, {when}, has gone by. Mark it done in My year, or pick a new day."
+  done: "Done, and in your Done this year list."
+  train: "This one comes with a training plan, and how it starts depends on how active you are now, so choose that on its own page."
+  plan_link: "Plan it on its page"
+  saved: "Saved in this browser, with your list."
+  saved_account: "Saved in this browser and on your Planner Plus account."
+
 # Where it is and getting there (RUNBOOK §6t, Planner Plus day 8). static/planner.js trip() builds these links from the
 # place: an activity's sourced `where:` (content/challenges.yaml), or the town, venue or postcode the member types.
 # The same links serve the free "plan it yourself" box and the paid plan. Each link is a search the reader runs

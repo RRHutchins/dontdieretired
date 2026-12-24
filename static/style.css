@@ -936,6 +936,22 @@ h1{line-height:1.04}
 .fl-grid-mini .fl-go{margin:0;font-size:.92rem}
 .next-acts{margin:28px 0}
 .next-acts .meta a{font-weight:600}
+/* Do what they did (RUNBOOK §6x row 22): a story's own activity as a plan in one press */
+.dwtd{margin:28px 0;padding:20px 22px;border:1px solid var(--line,#e6e1d8);border-left:6px solid var(--brand);border-radius:var(--r);background:var(--card,#fff)}
+.dwtd>h2{margin-top:0}
+.dwtd-help{margin:.2em 0 .8em;color:var(--muted,#55525a)}
+.dwtd-list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.dwtd-item{padding-top:12px;border-top:1px solid var(--line,#e6e1d8)}
+.dwtd-item:first-child{border-top:0;padding-top:0}
+.dwtd-item .kicker{margin:0}
+.dwtd-item h3{margin:.15em 0 .4em;font-size:1.2rem}
+.dwtd-out p{margin:.3em 0}
+.dwtd-when{font-size:1.05rem}
+.dwtd-why{color:var(--muted,#55525a);font-size:.97rem}
+.dwtd-acts{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.dwtd-acts .btn,.dwtd-link{min-height:44px;display:inline-flex;align-items:center}
+.dwtd-link{font-weight:600}
+.dwtd-said{font-weight:600}
 .auto-link{text-decoration-thickness:1px;text-underline-offset:3px}
 .fl-map-world svg{display:block;width:100%;height:auto}
 .fl-map path.jump{fill:var(--think)}
