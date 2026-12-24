@@ -578,7 +578,8 @@ def social_pack(a, cfg):
     }
     if a.get("photo_social") and sdate >= PHOTO_SOCIAL_FROM:
         p_ = a["photo"]
-        credit = f"Photo: {p_['author']}, {p_['licence']} ({p_['licence_url']}), via Wikimedia Commons ({p_['page']}). Cropped."
+        _lic = f"{p_['licence']} ({p_['licence_url']})" if p_.get('licence_url') else p_['licence']
+        credit = f"Photo: {p_['author']}, {_lic}, via Wikimedia Commons ({p_['page']}). Cropped."
         posts["facebook"] += f"\n\n{credit}"
         posts["instagram"] = posts["instagram"].replace(f"\n\n{ig_tags}", f"\n\n{credit}\n\n{ig_tags}")
     if sdate >= HASHTAGS_FROM:

@@ -10,7 +10,8 @@ art: fields
 photo_file: "File:NASA-Apollo8-Dec24-Earthrise.jpg"
 photo_caption: "Earthrise: the Earth above the Moon's horizon, photographed by Bill Anders from Apollo 8 in lunar orbit on December 24, 1968. NASA photograph."
 photo_alt: "The Earth, half lit, blue with white cloud, hanging in a black sky above the gray, cratered horizon of the Moon."
-photo_social: false  # set after the downloaded file is checked (§6l)
+photo_checked: 2026-12-24
+photo_social: true  # checked 24 Dec 2026: NASA, public domain; the Earth and the Moon only, no person, logo or artwork
 social_card: "On Christmas Eve 1968, an astronaut looked out the window and saw Earth rising over the Moon."
 social_text: |-
   On December 24, 1968, a NASA spacecraft called Apollo 8 was circling the Moon. On board were Frank Borman, Jim Lovell and Bill Anders, the first people ever to orbit the Moon.
