@@ -37,6 +37,241 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: woodlore-introduction-to-bushcraft
+  name: Introduction to Bushcraft
+  provider: Woodlore (Ray Mears)
+  place: Expedition-style camp in East Sussex
+  country: England
+  continent: uk
+  subject: [outdoor]
+  length: [weekend]
+  stay: [residential]
+  beginners: true
+  beginners_note: Aimed at people with no bushcraft experience, or more experienced people who prefer a shorter course.
+  offer: Two nights in an expedition-style camp, from 4pm on Friday 16 July to 4pm on Sunday 18 July 2027. You learn shelter building, fire lighting and management, cooking over a fire, useful trees and plants, and get an introduction to navigation and tracking.
+  price: '£325 including VAT (16 to 18 July 2027). A 20 percent deposit holds the place, with the rest due 14 weeks before the start.'
+  note: All meals are provided. You sleep under a tarp the school supplies, in a shelter you build, or in your own tent. There are no shower or toilet blocks, only a canvas bag shower and a trench latrine. You must be over 17, unless the company agrees to a younger person coming with an adult.
+  link: {label: 'Ray Mears: Introduction to Bushcraft', url: 'https://raymears.com/products/introduction-to-bushcraft', checked: '2026-12-25'}
+  activity: go-on-a-bushcraft-course
+  price_checked: '2026-12-25'
+- id: whichford-pottery-intensive-foundation
+  name: Intensive Foundation in throwing
+  provider: Whichford Pottery
+  place: The Kiln Shed, Whichford Pottery
+  country: England
+  continent: uk
+  subject: [pottery]
+  length: [weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Listed as beginner level, a workshop for beginner throwers.
+  offer: Two days at the wheel for eight people. You learn to center the clay, the basics of the three-pull technique and how to throw a small form. The spring 2027 course is sold out; the summer one, on 6 and 7 August 2027, was open for booking when we looked.
+  price: '£395 for the two-day course (6 and 7 August 2027).'
+  note: The clay, firing, tools and apron are included, and so is lunch each day at the pottery's café, The Straw Kitchen. You can keep up to five pieces, glazed and fired for you to collect about three weeks later. No rooms are included, but the pottery lists places to stay.
+  link: {label: 'Whichford Pottery: Intensive Foundation', url: 'https://www.whichfordpottery.com/intensive-foundation', checked: '2026-12-25'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-25'
+- id: city-and-guilds-art-school-stone-carving
+  name: Stone Carving for Beginners
+  provider: City & Guilds of London Art School
+  place: Kennington, London
+  country: England
+  continent: uk
+  subject: [heritage]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The course is written for beginners, as its title says.
+  offer: A week of stone carving in the art school's summer program, from 10am to 5pm each day. The page lists two weeks, 5 to 9 July and 12 to 16 July 2027.
+  price: '£614 for the week (July 2027).'
+  note: The fee covers teaching, tools and materials. The same page still mentions Summer School 2026 in one line, so confirm the dates and fee with the school when you book.
+  link: {label: 'City & Guilds of London Art School: Stone Carving for Beginners', url: 'https://www.cityandguildsartschool.ac.uk/stone-carving-for-beginners/', checked: '2026-12-25'}
+  activity: try-stone-carving
+  price_checked: '2026-12-25'
+- id: sustainability-centre-hampshire-craft-days
+  name: Basketry, woodworking and rural skills days
+  provider: The Sustainability Centre
+  place: East Meon, Hampshire
+  country: England
+  continent: uk
+  subject: [heritage, textiles, wood-metal, outdoor]
+  length: [day, weekend]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The rush basket day is for beginners and people who want to practice their weaving skills.
+  offer: Mostly one-day courses in the South Downs. The 2027 diary includes a rush basket (5 March), a two-day Devon stave basket (1 and 2 April), willow garden obelisks (30 April), woodworking skills for women (7 or 8 May), natural ink making (9 May) and hedge laying (18 February).
+  price: 'Rush Basket (5 March 2027) £115; Devon Stave Basket (1 and 2 April) £260; Woodworking Skills for Women (7 or 8 May) £135; Hedgelaying (18 February) £125.'
+  note: The rush basket day runs from 10am to 4pm with all tools provided; bring a packed lunch or buy one at the café. The off-loom weaving day in January and the willow frame basket day in February were already sold out. The center also has a bed and breakfast, a hostel, yurts and camping, booked separately.
+  link: {label: 'The Sustainability Centre: Adult courses diary', url: 'https://www.sustainability-centre.org/courses-diary.html', checked: '2026-12-25'}
+  more:
+  - {label: 'The Sustainability Centre (Ticket Tailor): Rush Basket', url: 'https://www.tickettailor.com/events/sustainabilitycentre/2432350?date=2027-03-05', checked: '2026-12-25'}
+  - {label: 'The Sustainability Centre (Ticket Tailor): Willow Frame Basket', url: 'https://www.tickettailor.com/events/sustainabilitycentre/2397619', checked: '2026-12-25'}
+  activity: weave-a-willow-basket
+  price_checked: '2026-12-25'
+- id: pittsburgh-glass-center-classes
+  name: Glass workshops and summer intensives
+  provider: Pittsburgh Glass Center
+  place: Pittsburgh, Pennsylvania
+  country: USA
+  continent: us
+  subject: [glass]
+  length: [day, week, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The center labels each class by level. Beginner classes include short workshops and week-long intensives such as A Beginner's Journey into Glassblowing.
+  offer: Short workshops in glassblowing, flameworking, fused glass and engraving, multi-week classes, and summer intensives from May to August 2027. Beginner weeks include A Beginner's Journey into Glassblowing (19 to 23 July) and Foundations of Fusing (2 to 6 August).
+  price: 'Blown Glass Garden Floats (28 February 2027) $135; Fused Glass Dish (28 February) $115. One-week summer intensives $950 before 1 February 2027, $1,000 from 1 February to 14 April and $1,050 from 15 April, including a $250 deposit that is not refundable.'
+  note: The garden floats workshop lasts two and a half hours. Summer intensives are for ages 17 and up. Wear natural fibers and flat, closed-toe shoes. The center has a partner hotel about half a mile away. For a one-week intensive a deposit is not refundable, there are no cash refunds within 30 days of the start, and nothing back at all in the last week.
+  link: {label: 'Pittsburgh Glass Center: Summer Intensives', url: 'https://www.pittsburghglasscenter.org/summer-intensives/', checked: '2026-12-25'}
+  more:
+  - {label: 'Pittsburgh Glass Center: Beginner classes', url: 'https://pittsburghglasscenter.coursestorm.com/category/beginner?page=17', checked: '2026-12-25'}
+  - {label: 'Pittsburgh Glass Center: Blown Glass Garden Floats', url: 'https://pittsburghglasscenter.coursestorm.com/course/blown-glass-garden-floats7?page=17', checked: '2026-12-25'}
+  - {label: 'Pittsburgh Glass Center: Class policies', url: 'https://www.pittsburghglasscenter.org/class-policies/', checked: '2026-12-25'}
+  activity: try-glassblowing
+  price_checked: '2026-12-25'
+- id: san-francisco-center-for-the-book-workshops
+  name: Introductory letterpress and bookbinding workshops
+  provider: San Francisco Center for the Book
+  place: San Francisco, California
+  country: USA
+  continent: us
+  subject: [heritage]
+  length: [day]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The introductory workshops we opened list no prerequisite.
+  offer: Evening and one-day workshops in letterpress, bookbinding, paper marbling and risograph printing. In Introduction to Letterpress you set type, ink it, lock it up and pull a print by hand on a cylinder proof press.
+  price: 'Introduction to Letterpress (10 March 2027) $95; Introduction to Bookbinding (3 March) $95; Introduction to Western Paper Marbling (7 March) $265.'
+  note: Letterpress runs from 6.30pm to 9.30pm. Places go early. On 25 December 2026 the 10 March letterpress evening had two seats left, while the bookbinding and marbling dates here were full. The full classes offer a wait list.
+  link: {label: 'San Francisco Center for the Book: Introductory workshops', url: 'https://sfcb.coursestorm.com/category/introductory-workshops?page=4', checked: '2026-12-25'}
+  more:
+  - {label: 'San Francisco Center for the Book: Introduction to Letterpress', url: 'https://sfcb.coursestorm.com/course/introduction-to-letterpress18?page=4', checked: '2026-12-25'}
+  - {label: 'San Francisco Center for the Book: Introduction to Bookbinding (January session)', url: 'https://sfcb.coursestorm.com/course/introduction-to-bookbinding23?page=2', checked: '2026-12-25'}
+  - {label: 'San Francisco Center for the Book: Introduction to Western Paper Marbling (February session)', url: 'https://sfcb.coursestorm.com/course/introduction-to-western-paper-marbling12?page=2', checked: '2026-12-25'}
+  activity: try-letterpress-printing
+  price_checked: '2026-12-25'
+- id: ashokan-music-and-dance-camps
+  name: Music and dance camps
+  provider: The Ashokan Center
+  place: Olivebridge, New York
+  country: USA
+  continent: us
+  subject: [music]
+  length: [weekend, week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: You do not need to be good at your instrument, the center says, and everyone is welcome. The exception is its Scottish String Fling, for intermediate and advanced players.
+  offer: Weekends and weeks of classes and playing together. The 2027 list includes Old Time Rollick (21 to 23 May), a Ukulele Weekend (28 to 31 May), Western & Swing Week (27 June to 3 July), Northern Week (18 to 24 July), Acoustic Guitar Camp (26 to 30 July), Bluegrass Camp (2 to 6 August), Southern Week (15 to 21 August) and a Banjo Weekend (5 to 7 November).
+  note: Meals are included. You sleep in shared bunk rooms, a private room reserved in advance or your own tent, or stay elsewhere. Bring your own instrument if you have one (some can be borrowed), and your own sheets and towel, plus blankets for a bunk. Fees come in three tiers, which are not on the pages we opened. If you cancel within two weeks of camp, the center keeps the whole fee.
+  link: {label: 'The Ashokan Center: Music and Dance', url: 'https://ashokancenter.org/camps/', checked: '2026-12-25'}
+  more:
+  - {label: "The Ashokan Center: Music & Dance Camps FAQs", url: 'https://ashokancenter.org/music-dance-camps-faqs/', checked: '2026-12-25'}
+  activity: learn-the-banjo
+- id: stitchin-heaven-quiltworx-experience
+  name: Quiltworx Experience quilting retreat
+  provider: Stitchin' Heaven
+  place: Quitman, Texas
+  country: USA
+  continent: us
+  subject: [textiles]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: Billed as suitable for beginners and experienced quilters, with the instructors walking new paper piecers through each technique.
+  offer: Five days of teaching in foundation paper piecing, using Judy Niemeyer's methods, with two certified Quiltworx instructors. Check-in is on 11 April 2027 and classes run from 12 to 16 April.
+  price: '$995 a student plus taxes and fees (11 to 16 April 2027), with a $150 deposit and the balance due on 15 January 2027. Optional cutting workshop, 9 to 11 April, $195 plus taxes.'
+  note: The fee covers five nights of lodging, your own sewing space, dinner on the first night, brunch and dinner from Monday to Thursday, and brunch on Friday. The cutting workshop includes two nights of lodging but no meals. Kits and patterns are bought separately, and you arrive with your fabric already cut. The retreat has 34 seats. The page gives no refund terms, so ask before you pay.
+  link: {label: "Stitchin' Heaven: Quiltworx Experience", url: 'https://stitchinheaven.com/pages/quiltworx-experience', checked: '2026-12-25'}
+  activity: make-a-patchwork-quilt
+  price_checked: '2026-12-25'
+- id: wintergreen-studios-poetry-retreat
+  name: Poetry writing retreat with Lorna Crozier
+  provider: Wintergreen Studios
+  place: South Frontenac, Ontario
+  country: Canada
+  continent: canada
+  subject: [writing]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The page says everyone is welcome, beginners and published poets alike.
+  offer: Six nights from 23 to 29 May 2027. From Monday to Wednesday the mornings are for instruction and the afternoons for silent writing; later in the week there is more time to write on your own, and on Friday evening participants share their poems.
+  price: 'From $2,000 without a bed or $2,100 camping to $2,300 for a shared lodge room and $2,750 for most private lodge rooms, plus HST (23 to 29 May 2027; an Ontario provider, so we read these as Canadian dollars). A $300 deposit is not refundable.'
+  note: The fee covers teaching, 17 meals and a printed chapbook. Cancel by 28 March 2027 and you get back all but the deposit; from 29 March to 1 May, 60 percent; after that, nothing. Some rooms are upstairs, reached only by stairs or a ladder, so ask if that matters to you.
+  link: {label: 'Wintergreen Studios: Poetry Writing Retreat with Lorna Crozier', url: 'https://www.wintergreenstudios.com/events/lorna-crozier-retreat', checked: '2026-12-25'}
+  activity: take-a-poetry-workshop
+  price_checked: '2026-12-25'
+- id: cedar-ridge-creative-centre-toronto
+  name: Pottery, painting and fiber arts classes
+  provider: Cedar Ridge Creative Centre (City of Toronto)
+  place: Scarborough, Toronto, Ontario
+  country: Canada
+  continent: canada
+  subject: [pottery, painting, textiles]
+  length: [day, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The winter 2027 brochure lists beginner pottery classes, an introduction to weaving and all-levels sculpture and mosaics.
+  offer: City-run classes for adults. Most winter 2027 courses run weekly for nine weeks from the first days of January; shorter ones include charcoal drawing (four weeks from 10 February), airbrush (two Saturdays from 20 February) and a one-day punch needle rug hooking class (6 March).
+  price: 'Nine-week courses, including Beginner pottery and Intro to Weaving, $172.92; Charcoal Drawing (from 10 February 2027) $87.14; Intro to Punch Needle Rug Hooking (6 March) $45.97, with a further $30 for materials. All plus HST, in Canadian dollars. Pottery clay is $50 a bag.'
+  note: Registration opened on 9 December 2026 and full classes have a waitlist. Some classes add a materials fee, paid to the instructor. If you withdraw there is an administration fee, refunds are in proportion to what is left, and there are none after the third class.
+  link: {label: 'City of Toronto: Cedar Ridge Creative Centre winter 2027 brochure (PDF)', url: 'https://www.toronto.ca/wp-content/uploads/2026/11/980c-CedarRidgeWinter2027-BrochureAODA.pdf', checked: '2026-12-25'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-25'
+- id: domaine-de-la-ribiere-art-holidays
+  name: Watercolor and drawing holidays in Limousin
+  provider: Domaine de la Ribière
+  place: Périgord-Limousin park, near Limoges
+  country: France
+  continent: europe
+  subject: [painting]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: The page says the holidays suit you whatever your artistic level.
+  offer: Seven nights with six full days led by an artist, for up to eight people. In 2027 the wildlife artist Shelly Perkins teaches from 3 to 10 April, and Kirstie Trobe, who works in watercolor and pastel, from 29 May to 5 June.
+  price: '€1,700 for the week with full board; €1,100 for a friend or partner who is not painting. No single supplement.'
+  note: The price covers your own en suite room, teaching, full board and transfers from the airport or train station. Travel, art materials and meals out on some excursions are extra.
+  link: {label: 'Domaine de la Ribière: Art holidays', url: 'https://www.domainedelaribiere.com/art-holidays', checked: '2026-12-25'}
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-25'
+- id: artists-atelier-roussillon-painting-week
+  name: Landscape painting week in Provence
+  provider: Adam Cope, Artists Atelier
+  place: La Madone, near Roussillon, Provence
+  country: France
+  continent: europe
+  subject: [painting]
+  length: [week]
+  stay: [residential]
+  offer: Six full days of outdoor landscape painting with Adam Cope, in watercolor or oils, among the ocher country of the Luberon. The 2027 weeks are 24 April to 1 May and 18 to 25 September, with no more than ten students.
+  price: '€2,050 a painter, based on two sharing (2027 weeks); €1,315 for a partner who is not painting. Single supplement €350 or €450. Deposit €450.'
+  note: Seven nights with full board, easels and a visit to the village and its color museum are included; travel, your own paints and the museum ticket are not. The page says the week suits strong beginners with some recent experience, and advanced painters. If you cancel and your place cannot be filled, the terms give no refund, and there is none in the last month.
+  link: {label: 'Artists Atelier: Roussillon les Ocres', url: 'https://www.artists-atelier.com/roussillon-les-ocres/', checked: '2026-12-25'}
+  more:
+  - {label: 'Artists Atelier: Terms and conditions', url: 'https://www.artists-atelier.com/business/terms-conditions-for-adam-cope-painting-courses/', checked: '2026-12-25'}
+  activity: try-plein-air-painting
+  price_checked: '2026-12-25'
+- id: write-away-europe-retreats
+  name: Writing retreats in France and Italy
+  provider: Write Away Europe
+  place: Cordes-sur-Ciel, France, and near Todi, Umbria
+  country: France and Italy
+  continent: europe
+  subject: [writing]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: The site says all writing levels are welcome, from people starting a first manuscript to established writers.
+  offer: Six-night retreats with a morning round table, free afternoons and an evening workshop where writers share their work. In 2027 the France weeks are 18 to 24 April and 17 to 23 October, and the Umbria week near Todi is 30 May to 5 June. Another Italian retreat runs from 19 to 25 September.
+  price: '€3,950 for a single room with its own bathroom (the France weeks and the Umbria week in May and June 2027).'
+  note: Meals cooked by a private chef, one local excursion and transfers from the station are included; you meet at Montauban station in France or Orte station in Italy. The pages do not name the tutors or give cancellation terms, so ask about both before you book.
+  link: {label: 'Write Away Europe: France writing retreats', url: 'https://writeawayeurope.com/france-writing-retreats.htm', checked: '2026-12-25'}
+  more:
+  - {label: 'Write Away Europe: Italy writing retreat', url: 'https://writeawayeurope.com/ItalyWritingRetreat.html', checked: '2026-12-25'}
+  - {label: 'Write Away Europe: 2027 retreats', url: 'https://writeawayeurope.com/', checked: '2026-12-25'}
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-25'
 - id: st-ives-school-of-painting-beginners
   name: Beginners' painting courses in watercolor and acrylics
   provider: St Ives School of Painting
