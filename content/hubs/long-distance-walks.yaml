@@ -42,6 +42,10 @@ about: We list a route only after opening its official page (a trail authority, 
 safety: Walk within your fitness and experience, carry a map and know your route, check the forecast, and tell someone where you are going. In an emergency call 999 or 112 in the UK (911 in the US); in the UK mountains ask for the police, then mountain rescue. High-altitude treks carry a risk of altitude sickness; see your GP (family doctor) before you book if you have a heart or lung condition.
 bands_def: [[short, Under 100 km, 0, 99.9], [mid, 100 to 249 km, 100, 249.9], [long, 250 to 999 km, 250, 999.9], [epic, '1,000 km or more', 1000, 99999]]
 event_pages: true
+# §6u step 6 (25 Dec 2026): "Plan this route" on rows that set their own plan_activity (an activity the engine trains for);
+# these two replace the race wording on the route page.
+plan_day_text: the day you set off
+plan_check_text: a step to check the official route page for closures, diversions and what you must book
 landing_seo_tail: route list and how to plan
 landing_desc_tail: checked on official trail pages, with length, season, terrain and what you must book.
 landing_entry_lead: What you must book
@@ -341,6 +345,8 @@ events:
   entry_note: Open all year, though some high-level sections may be difficult in winter or bad weather; low-level options avoid some of them. Waymarked with the acorn or trail name (some signs show 'AW'), but in the Lake District National Park waymarking usually stops above the fell wall. Most people walk west to east.
   note: Officially launched as England's newest National Trail on 26 March 2026; the route was first imagined by Alfred Wainwright in 1973. It goes through the Lake District, Yorkshire Dales and North York Moors national parks. Patterdale to Shap is one of the most challenging sections. In March 2026 GOV.UK said a stone marker would be installed permanently at Keld to mark halfway.
   activity: walk-coast-to-coast
+  plan_activity: walk-coast-to-coast
+  plan_note: Our training plan is a build-up of about 16 weeks for walking the whole route on consecutive days with a pack, starting from how active you are now.
   link: {label: 'GOV.UK: Coast to Coast Path National Trail', url: 'https://www.gov.uk/government/publications/visit-a-national-trail-in-england/coast-to-coast-path-national-trail', checked: '2026-11-20'}
   more:
   - {label: 'GOV.UK: ''Wainwright way'' becomes England''s newest National Trail', url: 'https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail', checked: '2026-11-20'}
@@ -480,6 +486,8 @@ events:
   entry_note: No permit. Spain.info says hostel beds cannot be booked and are given out first come, first served, with walkers first. For the Compostela certificate, the Pilgrim's Office asks for at least 100 continuous km on foot or horseback on the same route, ending at the Cathedral (200 km by bike), shown by a stamped Credencial del Peregrino. Spain.info adds that the Camino must be done for a spiritual or religious reason.
   note: The Xunta de Galicia says three of the four French routes enter Spain at Roncesvalles and the fourth crosses the Somport Pass to Jaca. Spain.info says more than 150,000 pilgrims follow it each year. You can get the credential and stamps at pilgrim hostels, parish churches and post offices.
   activity: walk-the-camino-to-santiago
+  plan_activity: walk-the-camino-to-santiago
+  plan_note: Our training plan is for walking the last 100 km (about 62 miles) to Santiago on consecutive days, not for the whole route from the Pyrenees.
   link: {label: 'Spain.info: The French Way of Saint James', url: 'https://www.spain.info/en/camino-santiago/french-way-camino-santiago/', checked: '2026-11-20'}
   more:
   - {label: 'Pilgrim''s Reception Office: The Compostela', url: 'https://oficinadelperegrino.com/en/pilgrimage/the-compostela/', checked: '2026-11-20'}
@@ -1073,6 +1081,8 @@ events:
   entry: [any]
   entry_note: 'No permit. Galicia''s public hostels cannot be reserved: places go to pilgrims as they arrive, for one night only, with walkers ahead of cyclists. To receive the Compostela you must cover at least 100 km on foot and have your pilgrim credential stamped at least twice a day over the final 100 km.'
   note: 'Rated medium-low difficulty by the official Galician site. Six stages: Tui, O Porriño, Redondela, Pontevedra, Caldas de Reis, Padrón, Santiago de Compostela. A coastal variant crosses the Miño at A Guarda and follows the coastline.'
+  plan_activity: walk-the-camino-to-santiago
+  plan_note: Our training plan is for walking the last 100 km (about 62 miles) to Santiago on consecutive days; the route from Tui is 118.8 km, a little longer.
   link: {label: 'Xunta de Galicia (Way of Saint James official web): Portuguese Way', url: 'https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-way', checked: '2026-12-21'}
   more:
   - {label: 'Xunta de Galicia: The network of public hostels', url: 'https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels', checked: '2026-12-21'}
@@ -1377,6 +1387,191 @@ events:
   more:
   - {label: 'Namibia Wildlife Resorts: Activities', url: 'https://www.nwr.com.na/activities/', checked: '2026-12-23'}
   - {label: 'Namibia Wildlife Resorts: Update on Fish River Canyon Hiking Season', url: 'https://www.nwr.com.na/update-on-fish-river-canyon-hiking-season/', checked: '2026-12-23'}
+- id: kintyre-way
+  name: Kintyre Way
+  series: great-trail
+  place: Tarbert to Machrihanish, Argyll
+  country: Scotland
+  continent: europe
+  km: [161]
+  distances: '161 km (about 100 miles), usually walked in 7 to 8 days, per Scotland''s Great Trails'
+  climb: 'About 3,140 m (about 10,300 feet) of ascent'
+  terrain: [coast, hills]
+  format: single
+  entry: [any]
+  entry_note: 'Fully waymarked, with distance markers every mile (1.6 km); about a quarter of the route is on tarmac roads. Citylink coaches run from Glasgow (booking advised), and CalMac sails from Ardrossan to Campbeltown in summer only. Accommodation and services are thin in places, especially at Claonaig, so carry enough food and drink.'
+  note: 'Runs the length of the Kintyre peninsula from the fishing port of Tarbert, past 13th-century Skipness Castle, seals between Clachan and Tayinloan, views of Gigha, Carradale and the Campbeltown distilleries. The 16-mile Southend to Machrihanish section is strenuous, with steep gradients, boggy stretches and no facilities.'
+  link: {label: 'Scotland''s Great Trails: Kintyre Way', url: 'https://www.scotlandsgreattrails.com/trail/kintyre-way/', checked: '2026-12-25'}
+- id: arran-coastal-way
+  name: Arran Coastal Way
+  series: great-trail
+  place: Round the Isle of Arran, usually from Brodick
+  country: Scotland
+  continent: europe
+  km: [107]
+  distances: '107 km (about 66 miles) round the island, usually walked in 6 to 8 days, per Scotland''s Great Trails'
+  terrain: [coast]
+  format: single
+  entry: [any]
+  entry_note: 'Usually started in Brodick, where the CalMac ferry from Ardrossan docks after 55 minutes. Bennan Head and part of the route between Kingscross and Lamlash are impassable at high tide, so check the tides before you set out. The island has hotels, guest houses, B&Bs, bunkhouses, a youth hostel and campsites.'
+  note: 'A walk round the island''s coast; the terrain is challenging in places, with wet sections and boulder fields. Passes Brodick Castle, Lochranza Castle and the Lochranza distillery.'
+  link: {label: 'Scotland''s Great Trails: Arran Coastal Way', url: 'https://www.scotlandsgreattrails.com/trail/arran-coastal-way/', checked: '2026-12-25'}
+- id: fife-pilgrim-way
+  name: Fife Pilgrim Way
+  series: pilgrim
+  place: Culross or North Queensferry to St Andrews, Fife
+  country: Scotland
+  continent: europe
+  km: [103]
+  distances: '64 miles (about 103 km), expected to take five or six days, per the Fife Coast and Countryside Trust'
+  terrain: [lowland]
+  format: single
+  entry: [any]
+  entry_note: 'Two starting sections, from Culross and from North Queensferry, both run to Dunfermline; the trust then lists sections via Lochore Meadows, Kinglassie, Markinch and Ceres to St Andrews. It also suggests shorter walks along the way. The toilets at Craigmead, including the overnight facility, are closed.'
+  note: 'Follows the footsteps of medieval pilgrims through the heart of Fife to St Andrews, past medieval landmarks and villages, with views of the Forth, the Tay, Perthshire and the Lomond Hills.'
+  link: {label: 'Fife Coast and Countryside Trust: Fife Pilgrim Way', url: 'https://fifecoastandcountrysidetrust.co.uk/fife-pilgrim-way/', checked: '2026-12-25'}
+  more:
+  - {label: 'Fife Coast and Countryside Trust: Fife Pilgrim Way unveiled', url: 'https://fifecoastandcountrysidetrust.co.uk/fife-pilgrim-way-unveiled/', checked: '2026-12-25'}
+- id: barrow-way
+  name: Barrow Way
+  series: independent
+  place: Robertstown, County Kildare to St Mullins, County Carlow
+  country: Ireland
+  continent: europe
+  km: [116.9]
+  distances: '116.9 km (about 73 miles) in about 4 days, per Sport Ireland''s trail details; the same page''s description gives 114 km (about 71 miles)'
+  terrain: [lowland]
+  format: single
+  entry: [any]
+  entry_note: 'Graded easy. Waymarked with a yellow arrow on a black background. There is a bus to Robertstown at the start and, the page says, no public transport at the St Mullins end at present. Dogs are allowed on a lead, under effective control.'
+  note: 'Follows the River Barrow on grassy towpaths, tracks and quiet roads (about 9 km on local roads), by way of Rathangan, Athy, Carlow, Borris and Graiguenamanagh.'
+  link: {label: 'Sport Ireland: Barrow Way', url: 'https://www.sportireland.ie/outdoors/walking/trails/barrow-way', checked: '2026-12-25'}
+- id: camino-primitivo
+  name: Camino Primitivo (the Galician section)
+  series: pilgrim
+  place: Alto do Acevo pass to Santiago de Compostela, Galicia (the whole Way starts in Oviedo)
+  country: Spain
+  continent: europe
+  km: [166.9, 168.1]
+  distances: '166.9 km (about 104 miles) through San Xoán de Padrón or 168.1 km through A Proba de Burón, in stages via Lugo and Melide, per the Xunta de Galicia; its first stage page gives 171 km from the pass to Santiago. The Xunta gives no total from Oviedo'
+  terrain: [hills]
+  format: single
+  entry: [any]
+  entry_note: 'The Xunta rates both variants'' difficulty as low. The Way enters Galicia over the O Acevo mountain pass (1,030 m, about 3,380 feet), which can be covered in snow in the harsh seasons. For the pilgrim''s credential and the Compostela, see our guide to walking a Camino.'
+  note: 'Links Oviedo with Santiago, mainly along the line of Roman roads, and was listed as a UNESCO World Heritage Site in 2015 with the Northern Way. The Galician stages run through Paradavella, Castroverde, Lugo, San Romao da Retorta, Melide, Arzúa and Arca (O Pino) to Santiago.'
+  plan_activity: walk-the-camino-to-santiago
+  plan_note: Our training plan is for walking the last 100 km (about 62 miles) to Santiago on consecutive days, not for the whole of this section.
+  link: {label: 'Xunta de Galicia (Way of Saint James official web): The Primitive Way', url: 'https://www.caminodesantiago.gal/en/make-plans/the-ways/primitive-way', checked: '2026-12-25'}
+  more:
+  - {label: 'Xunta de Galicia: Stage Alto do Acevo to Paradavella', url: 'https://www.caminodesantiago.gal/en/make-plans/the-ways/primitive-way/stage-alto-do-acevo-paradavella', checked: '2026-12-25'}
+- id: alpe-adria-trail
+  name: Alpe-Adria-Trail
+  series: independent
+  place: Foot of the Grossglockner, Carinthia to Muggia, Italy
+  country: Austria, Slovenia and Italy
+  continent: europe
+  km: [750]
+  distances: 'About 750 km (about 466 miles) in 43 stages of around 20 km (about 12 miles, around 6 hours) each, per the official Alpe-Adria-Trail site'
+  terrain: [hills, mountain]
+  format: single
+  entry: [any]
+  entry_note: 'The stages are consistently signposted, and each one ends where there is somewhere to stay the night. The official site has its own booking center.'
+  note: 'Runs from glacier to sea through Carinthia, Slovenia and Friuli-Venezia Giulia. The site says it was designed mainly for leisure hikers and runs mainly through the non-Alpine area. Passes the Hohe Tauern National Park, the Nockberge mountains, the Carinthian lakes, vineyards and the Lipizzaner horses of Lipica.'
+  link: {label: 'Alpe-Adria-Trail: The trail', url: 'https://www.alpe-adria-trail.com/en/the-trail/', checked: '2026-12-25'}
+- id: lost-coast-trail
+  name: Lost Coast Trail
+  series: independent
+  place: Mattole to Black Sands Beach, King Range National Conservation Area, California
+  country: USA
+  continent: north-america
+  km: [39.6]
+  distances: '24.6 miles (about 40 km), allowing at least three days, per the Bureau of Land Management'
+  terrain: [coast]
+  format: single
+  entry: [permit]
+  entry_note: 'Overnight camping needs a Backcountry Permit all year (day use does not): reserve on Recreation.gov, or try the lottery for walk-up permits (up to three people) at the King Range Visitor Center. Overnight trailhead quotas are 60 people a day from May 15 to September 15 and 30 a day from September 16 to May 14; groups of no more than 15. Dogs must be leashed.'
+  note: 'Moderately level, with difficult terrain along the beach. Three stretches are impassable at high tide (Sea Lion Gulch to Randall Creek, Miller Flat to Gitchell Creek, and near Punta Gorda), so plan around the tides. Keep at least 150 feet (about 45 m) from elephant seals and other animals.'
+  link: {label: 'BLM: Lost Coast Trail', url: 'https://www.blm.gov/visit/lost-coast-trail', checked: '2026-12-25'}
+  more:
+  - {label: 'BLM: King Range Wilderness permits', url: 'https://www.blm.gov/visit/king-range-wilderness-permits-lost-coast', checked: '2026-12-25'}
+- id: natchez-trace-trail
+  name: Natchez Trace National Scenic Trail
+  series: us-nst
+  place: Five separate sections beside the Natchez Trace Parkway
+  country: USA
+  continent: north-america
+  km: [97]
+  distances: 'More than 60 miles (about 97 km) in five separate sections, per the National Park Service'
+  terrain: [lowland]
+  format: single
+  entry: [any]
+  entry_note: 'The five sections are not joined, so you walk them one at a time; the NPS hiking page says no reservations are needed; pets are allowed on leashes 6 feet (1.8 m) or shorter, and the trail is shared with horse riders. Check the parkway''s alerts before you go.'
+  note: 'The five sections run roughly parallel to the 444-mile Natchez Trace Parkway, through wetlands, swamps and hardwood forest. The Highland Rim section is about 20 miles; the Yockanookany section is 26 miles. Expect roots, downed trees, slick bridges and stream crossings, though no long steep grades; summers are hot and humid and winters can be very cold.'
+  link: {label: 'NPS: Natchez Trace National Scenic Trail', url: 'https://www.nps.gov/natt/index.htm', checked: '2026-12-25'}
+  more:
+  - {label: 'NPS: Hiking the Natchez Trace National Scenic Trail', url: 'https://www.nps.gov/thingstodo/hiking-the-natchez-trace-national-scenic-trail.htm', checked: '2026-12-25'}
+- id: fundy-footpath
+  name: Fundy Footpath
+  series: independent
+  place: Big Salmon River suspension footbridge near St. Martins to Fundy National Park near Alma, New Brunswick
+  country: Canada
+  continent: north-america
+  km: [64]
+  distances: '64 km (40 miles), 4 to 5 days, per Tourism New Brunswick'
+  terrain: [coast, hills]
+  format: single
+  entry: [permit]
+  entry_note: 'All hikers must register by phone before setting out (the number is on the Tourism New Brunswick page). Camping is primitive, with no designated campsites; water must be treated and fires are not permitted. Registration is also required for parking and camping within Fundy National Park.'
+  note: 'Graded advanced. Hugs the Bay of Fundy coast across a dozen ravines and two tidal rivers that can only be crossed at low tide, between sea level and about 300 m (984 feet).'
+  link: {label: 'Tourism New Brunswick: Fundy Footpath', url: 'https://tourismnewbrunswick.ca/listing/fundy-footpath', checked: '2026-12-25'}
+- id: paparoa-track
+  name: Paparoa Track
+  series: nz-great-walk
+  place: Smoke-ho car park near Blackball to the Pororari River car park near Punakaiki, West Coast
+  country: New Zealand
+  continent: oceania
+  km: [55]
+  distances: '55 km (about 34 miles), 3 days walking, per DOC''s track page; its Great Walks comparison page says 2 to 3 days and its brochure 3 to 4 days'
+  terrain: [mountain]
+  format: single
+  entry: [huts]
+  entry_note: 'All three huts must be booked in advance; without a booking you may be charged a penalty or turned away if the hut is full. The Smoke-ho car park is small and for day use only, and several operators run shuttles. The track is shared with mountain bikers. DOC''s brochure gives the Great Walks season as all year and says no dogs.'
+  note: 'Crosses alpine tops, limestone karst and rainforest to the Pororari River gorge. The weather is changeable and heavy rain can come with little warning; landslides and rock falls can happen without warning, and parts of the Pororari valley can become impassable in very heavy rain. There is no cellphone coverage on most of the track.'
+  link: {label: 'DOC: Paparoa Track', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/paparoa-track/', checked: '2026-12-25'}
+  more:
+  - {label: 'DOC: Compare Great Walks', url: 'https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/', checked: '2026-12-25'}
+  - {label: 'DOC: Paparoa Track brochure (February 2024)', url: 'https://www.doc.govt.nz/documents/parks-and-recreation/tracks-and-walks/west-coast/paparoa-track-brochure.pdf', checked: '2026-12-25'}
+- id: three-capes-track
+  name: Three Capes Track
+  series: independent
+  place: Denmans Cove (by boat from Port Arthur Historic Site) to Fortescue Bay, Tasman National Park, Tasmania
+  country: Australia
+  continent: oceania
+  km: [48]
+  distances: '48 km (about 30 miles) over 4 days and 3 nights, per the Tasmania Parks and Wildlife Service'
+  terrain: [coast]
+  format: single
+  entry: [huts]
+  entry_note: 'Bookings are essential. The package includes three nights in self-catered cabins, a cruise of up to 75 minutes from Port Arthur to the start at Denmans Cove, and a bus from Fortescue Bay back to Port Arthur Historic Site; it also includes park entry for the walk plus a day either side. Expect a short wade ashore at Denmans Cove, knee-high from September to December. Fuel stoves only, all year.'
+  note: 'Tall eucalypt forest, coastal heath and what Parks Tasmania calls Australia''s highest sea cliffs. The track is built to a dry-boot standard on timber boardwalk, gravel and stone steps, wide enough to walk two abreast; graded 3, with short steep hills, a rough surface and many steps.'
+  link: {label: 'Parks Tasmania: Three Capes Track', url: 'https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track', checked: '2026-12-25'}
+  more:
+  - {label: 'Parks Tasmania: Three Capes Track walk notes', url: 'https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track/walk-notes', checked: '2026-12-25'}
+- id: jatbula-trail
+  name: Jatbula Trail
+  series: independent
+  place: Nitmiluk Gorge to Leliyn (Edith Falls), Nitmiluk National Park, Northern Territory
+  country: Australia
+  continent: oceania
+  km: [62]
+  distances: '62 km (about 39 miles) one way, in 5 days and 4 nights or 6 days and 5 nights, per the Northern Territory Government'
+  terrain: [hills]
+  format: single
+  month: [6, 7, 8, 9]
+  entry: [permit]
+  entry_note: 'Bookings for the walking season open in early February each year through the parks online booking system, and no permits are issued from October to March. One night at each campsite, with each site limited to 15 people. The walk starts with a ferry across Nitmiluk Gorge; ground transfers are booked through the Katherine Visitor Information Centre.'
+  note: 'Follows the western edge of the Arnhem Land escarpment over sandstone plateau, through woodland and monsoon forest, past waterholes, creeks and cascades. Graded 4 (moderate to difficult): it needs reasonable fitness and some bushwalking experience. Heat can exceed 40°C (104°F) from October to April.'
+  link: {label: 'NT Government: Jatbula Trail', url: 'https://nt.gov.au/parks/find-a-park/nitmiluk-national-park/nitmiluk-national-park-jatbula-trail', checked: '2026-12-25'}
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
@@ -1691,3 +1886,48 @@ guides:
   - {label: 'Baxter State Park: The AT', url: 'https://baxterstatepark.org/general-info/the-at/', checked: '2026-12-23'}
   - {label: 'NPS Yosemite: John Muir and Pacific Crest Trails', url: 'https://www.nps.gov/yose/planyourvisit/jmt.htm', checked: '2026-12-23'}
   - {label: 'NPS Yosemite: Wilderness Permits', url: 'https://www.nps.gov/yose/planyourvisit/wildpermits.htm', checked: '2026-12-23'}
+- slug: beds-and-bags
+  title: 'Beds and bags: where to sleep and moving your luggage on a long-distance walk'
+  short: Beds and baggage
+  seo_title: 'Long-distance walks: where to sleep and baggage transfer'
+  description: 'Booking beds ahead, baggage transfer on the South West Coast Path, the Cotswold Way and the Camino, wild camping rules in Scotland, England and Wales, and shelters on the Appalachian Trail, from the official pages.'
+  standfirst: 'On a long walk, where you sleep sets the length of each day, and what you carry sets how the day feels. Here is how beds, bags and camping work on some of the best-known routes, from the official trail, park and government pages, checked on 25 December 2026.'
+  detail:
+  - h: Book your beds first
+    p: ['On popular routes the beds, not your legs, often decide your itinerary. The West Highland Way''s official site says some areas have limited availability, that people organize their whole walk around it, and recommends booking ahead as much as possible; where you cannot find a bed, it suggests taking transport back to the previous night''s accommodation.', 'The South West Coast Path''s own site gives the same advice, "book well in advance", and the Wales Coast Path site suggests booking campsites ahead where possible, especially in the busier months.', 'Some stretches have nothing at all. On the Pennine Way, GOV.UK says there are no amenities between Dufton and Garrigill except Greg''s Hut, a bothy (a basic shelter). The National Trails site has a list of Pennine Way accommodation for each section that you can download and print.']
+  - h: Let someone else carry the bag
+    p: ['Baggage transfer means you walk with a day pack while a company takes your main bag to the next night''s stop. On the South West Coast Path, the path''s site says several companies will do this, and you simply arrange to leave the bag with your hotel, B&B or campsite in the morning; one courier listed there says it is the only one covering all 630 miles. Its FAQ puts the case plainly: walking with just a day pack of essentials makes the walking much easier and more enjoyable.', 'On the Cotswold Way, the National Trails site lists bag-only services and self-guided holiday companies that arrange accommodation, baggage transfers and route notes for you. The Wales Coast Path site also mentions companies that book your beds and move your bags.']
+  - h: On the Camino
+    p: ['Spain''s postal service, Correos, runs a backpack transfer called Paq Mochila: it collects your bag first thing in the morning from the lodging you name and leaves it before 3pm at your hostel, hotel or albergue for the next stage. Correos says the bag must weigh no more than 15 kg (33 lb) and the daily distance can be at most 60 km (37 miles). It runs all year from Sarria and from Tui to Santiago, and from Holy Week to 31 October on the main routes.', 'Galicia''s public pilgrim hostels work differently from hotels. The Galician government''s page on them says reservations are not possible, places go to pilgrims as they arrive, and you stay one night only, except in illness or another reason beyond your control. It gives priority to pilgrims with physical limitations, then walkers, then riders and cyclists. Doors open at 1pm and close at 10pm, and you must leave by 8am. For more on the credential and hostels, see our guide to walking a Camino.']
+  - h: 'Wild camping: Scotland is different'
+    p: ['Scotland: the Scottish Outdoor Access Code covers lightweight camping in a tent, in small numbers and for no more than two or three nights in one place, well away from buildings and roads, leaving no trace. The West Highland Way site says wild camping is permitted under the Code.', 'But on part of the West Highland Way it is not that simple. In Loch Lomond and The Trossachs National Park, camping management byelaws apply between March and September: inside the zones, camping is only possible in campsites or with a camping permit. Camping from October to February, and outside the zones, is unaffected.', 'England and Wales: the Wales Coast Path site says wild camping is not allowed in England and Wales unless you have the landowner''s permission before pitching your tent, and the South West Coast Path site says the same for its path. The Lake District National Park says wild camping there is technically not permitted without the landowner''s permission, though camping high on the fells for one night only, above the highest fell wall, pitching late and leaving early, is normally tolerated; landowners can still ask you to move on. Dartmoor publishes a camping map showing where you can backpack camp without the landowner''s prior approval, for one or two nights at most, in groups of no more than six, out of sight of roads and buildings.']
+  - h: 'In the US: shelters and campsites'
+    p: ['On the Appalachian Trail, the Appalachian Trail Conservancy says there are more than 250 backcountry shelters, open to every hiker except large groups and almost all first-come, first-served (some need a permit, registration or fee), so every backpacker should still carry a tent or hammock. Designated campsites are kept by the local trail club; the conservancy says keeping to them in popular areas concentrates use and protects the trail.', 'Wherever you camp, one of Leave No Trace''s seven principles is to travel and camp on durable surfaces, and under it the organization says to camp at least 200 feet (about 60 m) from lakes and streams. On trails that ration overnight stays, such as the Lost Coast, you need an overnight permit: see our guides to treks you must book and permits for America''s long trails.']
+  faq:
+  - {q: 'Do I need to book beds on a long-distance trail in Britain?', a: 'Beds can be scarce. The official sites for the South West Coast Path and the West Highland Way both advise booking well ahead, and GOV.UK says there are no amenities on the Pennine Way between Dufton and Garrigill except a bothy.'}
+  - {q: 'Can I wild camp on a long-distance walk in England or Wales?', a: 'Only with the landowner''s permission, say the Wales Coast Path and South West Coast Path sites. Dartmoor publishes a map of areas where backpack camping is allowed without asking first, and the Lake District says one-night camping high on the fells is normally tolerated.'}
+  - {q: 'Can someone carry my bag on the Camino?', a: 'Yes. Correos, the Spanish postal service, moves bags between lodgings with its Paq Mochila service: up to 15 kg and up to 60 km a day, collected in the morning and delivered before 3pm.'}
+  - {q: 'Can I book Appalachian Trail shelters?', a: 'Almost all are first-come, first-served, the Appalachian Trail Conservancy says; the exception is campsites in Great Smoky Mountains National Park, and some shelters need a permit, registration or fee. Carry your own tent or hammock either way.'}
+  kit:
+  - {name: Day pack (20 to 30 litres), why: 'For days when your main bag travels by van. Check it has room for waterproofs, food and water.', url: 'https://www.amazon.co.uk/s?k=20+litre+day+pack'}
+  - {name: Luggage tags, why: 'Transfer companies need your name and the next night''s address on the bag. Check the tag is weatherproof.', url: 'https://www.amazon.co.uk/s?k=luggage+tags'}
+  - {name: Lightweight backpacking tent, why: 'Only if you plan to camp. Check the packed weight and the pitch footprint.', url: 'https://www.amazon.co.uk/s?k=lightweight+backpacking+tent'}
+  sources:
+  - {label: 'West Highland Way: Suggested itineraries', url: 'https://www.westhighlandway.org/the-route/suggested-itineraries/', checked: '2026-12-25'}
+  - {label: 'West Highland Way: Frequently asked questions', url: 'https://www.westhighlandway.org/getting-started/frequently-asked-questions/', checked: '2026-12-25'}
+  - {label: 'South West Coast Path: Find a place to stay', url: 'https://www.southwestcoastpath.org.uk/walk-coast-path/trip-planning/stay/', checked: '2026-12-25'}
+  - {label: 'South West Coast Path: Baggage transfer', url: 'https://www.southwestcoastpath.org.uk/walk-coast-path/trip-planning/baggage-transfer/', checked: '2026-12-25'}
+  - {label: 'South West Coast Path: FAQ', url: 'https://www.southwestcoastpath.org.uk/about-coast-path/faq/', checked: '2026-12-25'}
+  - {label: 'Natural Resources Wales: Wales Coast Path accommodation', url: 'https://www.walescoastpath.gov.uk/plan-your-visit/accommodation/?lang=en', checked: '2026-12-25'}
+  - {label: 'GOV.UK: Pennine Way National Trail', url: 'https://www.gov.uk/government/publications/visit-a-national-trail-in-england/pennine-way-national-trail', checked: '2026-12-25'}
+  - {label: 'National Trails: Accommodation on the Pennine Way', url: 'https://www.nationaltrail.co.uk/en_GB/trails/pennine-way/accommodation/', checked: '2026-12-25'}
+  - {label: 'National Trails: Cotswold Way walking holidays and baggage transfers', url: 'https://www.nationaltrail.co.uk/en_GB/trails/cotswold-way/walking-holidays/', checked: '2026-12-25'}
+  - {label: 'Correos: Paq Mochila backpack transport (Spanish)', url: 'https://www.correos.es/es/es/particulares/el-camino-con-correos/transporte-de-mochilas', checked: '2026-12-25'}
+  - {label: 'Xunta de Galicia: The network of public hostels', url: 'https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels', checked: '2026-12-25'}
+  - {label: 'Scottish Outdoor Access Code: Camping', url: 'https://www.outdooraccess-scotland.scot/practical-guide-all/camping', checked: '2026-12-25'}
+  - {label: 'Loch Lomond & The Trossachs National Park: Camping management byelaws', url: 'https://www.lochlomond-trossachs.org/things-to-do/camping/campingbyelaws/', checked: '2026-12-25'}
+  - {label: 'Lake District National Park: Wild camping', url: 'https://lakedistrict.gov.uk/explore/where-to-stay/wild-camping/', checked: '2026-12-25'}
+  - {label: 'Dartmoor National Park: Camping', url: 'https://www.dartmoor.gov.uk/enjoy-dartmoor/outdoor-activities/camping', checked: '2026-12-25'}
+  - {label: 'Dartmoor National Park: Backpack camping code', url: 'https://www.dartmoor.gov.uk/enjoy-dartmoor/outdoor-activities/camping/backpack-camping-code', checked: '2026-12-25'}
+  - {label: 'Appalachian Trail Conservancy: Camping and shelters', url: 'https://appalachiantrail.org/experience/hike-the-trail/essential-skills/camping-shelters/', checked: '2026-12-25'}
+  - {label: 'Leave No Trace: The 7 Principles', url: 'https://lnt.org/why/7-principles/', checked: '2026-12-25'}

@@ -724,7 +724,7 @@
       const rs = R ? [R] : sameDay.length === 1 ? sameDay : [];
       let dated = 0, checked = false;
       rs.forEach(r => {
-        const org = { label: fill(N.race_org, { race: r.name }), url: r.url, region: 'any', why: '', aff: null }, seen = {};
+        const org = { label: fill((r.word === 'route' && N.route_org) || N.race_org, { race: r.name }), url: r.url, region: 'any', why: '', aff: null }, seen = {};
         let n = 0;
         (r.dates || []).forEach(d => {
           let date, key, text;
@@ -744,11 +744,11 @@
             deadline: { on: d.date || d.month + '-01', month: d.date ? '' : d.month, checked: d.checked || '', url: d.url } });
         });
         // today, not the start of the run-up: for a race months away, entries can close long before training begins
-        if (!n && R && !a.dates && S.race_check) checked = true, steps.push({ id: 'entry-check', strand: 'book', date: t0, flexible: false, text: fill(S.race_check.text, { race: r.name }), why: fill(S.race_check.why, { word: r.word || 'race' }), links: [org] });
+        if (!n && R && !a.dates && S.race_check) { const RC = (r.word === 'route' && S.route_check) || S.race_check; checked = true; steps.push({ id: 'entry-check', strand: 'book', date: t0, flexible: false, text: fill(RC.text, { race: r.name }), why: fill(RC.why, { word: r.word || 'race' }), links: [org] }); }   // a walk (word 'route') has no entries: check closures and bookings
       });
       if (R) {
         plan.race = { id: R.id, name: R.name, word: R.word || 'race', day: R.day || '' };
-        plan.notes.push(fill(dated ? N.race_for : checked ? N.race_for_check : N.race_for_own, { race: R.name }));
+        plan.notes.push(fill(dated ? N.race_for : checked ? ((R.word === 'route' && N.route_for_check) || N.race_for_check) : N.race_for_own, { race: R.name }));
         if (R.day && (byMonth ? R.day.slice(0, 7) !== iso(anchor).slice(0, 7) : R.day !== iso(anchor))) plan.notes.push(fill(N.race_day_differs, { race: R.name, day: longDate(parse(R.day)) }));
       }
     }

@@ -1381,7 +1381,8 @@ def build(make_social=True):
             # planner trains with an engine event, §6r) and a race may override it; the race page links to that activity's planner,
             # with ?on=<race day> when the note says "... is on <day> <month> <year>" in its first sentence and that day is still to come.
             _pa = e.get("plan_activity") or h.get("plan_activity")
-            e["plan_act"], e["race_day"], e["plan_note"] = None, None, h.get("plan_note", "")
+            # 25 Dec 2026: a row with its own plan_activity may carry its own `plan_note` (walks say which part of a route it is for)
+            e["plan_act"], e["race_day"], e["plan_note"] = None, None, (e.get("plan_note") if e.get("plan_activity") and e.get("plan_note") else h.get("plan_note", ""))
             # A hub may set `plan_km: [min, max]`: only races offering a distance in that range get the hub's plan (the ultra plan is
             # for a first ultra of about 50 km, so a 100-mile race page must not offer it as if it fitted). A race's own plan_activity wins.
             if _pa and not e.get("plan_activity") and h.get("plan_km") and not any(h["plan_km"][0] <= float(k) <= h["plan_km"][1] for k in e["km"]):

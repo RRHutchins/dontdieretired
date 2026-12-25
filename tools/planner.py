@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("race_date", "race_month", "race_check", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window")
+STEP_KEYS = ("race_date", "race_month", "race_check", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window", "route_check")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -31,7 +31,7 @@ NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
-             "done_head", "done_help", "done_planned", "done_last", "done_undo", "felt_q", "felt_more", "felt_glad", "felt_no", "felt_said_more", "felt_said_glad", "felt_said_no", "felt_off", "idea_surprise", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org")
+             "done_head", "done_help", "done_planned", "done_last", "done_undo", "felt_q", "felt_more", "felt_glad", "felt_no", "felt_said_more", "felt_said_glad", "felt_said_no", "felt_off", "idea_surprise", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org", "route_for_check", "route_org")
 # Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
 GIFT_YEAR_KEYS = ("add", "help", "q_each", "each_any", "each_taster", "each_free", "each_u20", "each_home", "each_away", "save", "take_off", "saved", "taken_off",
                   "used_cannot", "came_with", "card", "got_head", "got_help", "got_replace", "got_open", "opened", "sum_each", "q_interests")   # §6x row 20: Give a plan

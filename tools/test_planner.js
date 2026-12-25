@@ -1693,4 +1693,15 @@ t('Do what they did (row 22): one press saves the same day the activity page sug
   assert.strictEqual(P.storyPlan(null), null);
 });
 
+t('routes (25 Dec 2026): Plan this route on a walk uses the route words, not entry or ballot dates', () => {
+  const a = byId['walk-coast-to-coast'], r = (a.races || []).find(x => x.word === 'route');
+  assert.ok(r, 'the Coast to Coast row plans with its activity');
+  const p = P.build(a, data, { date: '2027-06-01', level: 'active', today: RACEDAY, race: r.id });
+  assert.strictEqual(p.status, 'ok');
+  const st = p.steps.find(s => s.id === 'entry-check');
+  assert.ok(st && st.text === P.fillText(data.steps.route_check.text, { race: r.name }) && !/entry/.test(st.text), 'route check step');
+  assert.ok(st.links[0].label === P.fillText(data.notes.route_org, { race: r.name }), 'official route page link');
+  assert.ok(p.notes.includes(P.fillText(data.notes.route_for_check, { race: r.name })), 'route note');
+});
+
 console.log(n + ' tests passed');

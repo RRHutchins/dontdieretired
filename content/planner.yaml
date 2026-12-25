@@ -344,6 +344,11 @@ steps:
     at: "start"
     text: "{race}: check the entry dates on the organiser's page"
     why: "We have no entry or ballot dates from the organiser's page for this {word} that fall between now and this plan's day, and places can go early, so this comes first, on the day you make the plan: then you know how long you have to enter."
+  route_check:
+    # 25 Dec 2026: the same step for a long-distance walk ("Plan this route" on the walks hub), which has no entries or ballots.
+    at: "start"
+    text: "{race}: check the official route page for closures, diversions and what you must book"
+    why: "Routes close for repairs, storms and landslips, and beds, huts or permits on popular routes can go months ahead, so this comes first, on the day you make the plan: then you know what to book and by when."
   book_window:
     why: "Dated by the entry or booking window the organiser has published for this year, not by the run-up: see the note here."
   book:
@@ -412,8 +417,10 @@ notes:
   race_for: "This plan is for {race}. Its entry and ballot dates, as the organiser's page gives them, are in the steps."
   race_for_check: "This plan is for {race}. We have no entry or ballot dates from the organiser's page that fall before this plan's day, so the first step is to check them there."
   race_for_own: "This plan is for {race}."
+  route_for_check: "This plan is for {race}. The first step is to check its official route page for closures, diversions and what you must book."
   race_day_differs: "The organiser's page gives {race} as {day}, which is not the day of this plan. Check the day on its page, then change the plan's date if you need to."
   race_org: "{race}: the organiser's page"
+  route_org: "{race}: the official route page"
   book_closed: "The window we found for \"{step}\" ended on {by}, before today. There may be other ways in: check the organiser's own website."
   # Under the date picker on an activity page (RUNBOOK §6s, day 3): why the date we fill in was chosen.
   suggest_fixed: "We have filled in the next date we found published. Check it on the organiser's own website before you book anything."
