@@ -1,0 +1,938 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; second of the breadth list, built 25 Dec 2026).
+# Every entry is made from an activity on the site (its own sourced `why`, a first step, its months, links and checked dates), so
+# nothing here is a new claim; three activities were written for it on 25 Dec 2026 (Galloway, dark skies festivals, McDonald).
+# `see` is the activity's rough cost. Multi-place activities are split one entry per place, each using only that place's lines.
+id: dark-skies-and-space
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: dark-skies-and-space
+category: explore
+label: Dark skies and space
+h1: 'Dark skies, observatories and space: stargazing, sky events and space centers'
+seo_title: 'Stargazing and space: dark sky parks, observatories, northern lights, meteor showers and space centers'
+description: Where to see a truly dark sky, public observatories and star parties, meteor showers, eclipses and the northern lights, and space centers and launches in the UK, US and Canada.
+lead: 'From a dark sky park on a moonless night to a rocket launch on the Space Coast: what to see, where, and what to do first.'
+intro:
+- Filter by kind (dark sky places, observatories and star parties, sky events, space centers and launches, or learning and taking part), by region, by month or by roughly what it will cost you.
+- Every entry comes from our own page about it, written from the park's, observatory's or organizer's page on the date shown. Stargazing depends on clear skies and a dark Moon, so check the forecast and the place's own page before you travel.
+activities:
+- learn-the-constellations
+- join-an-astronomy-society
+- take-an-astronomy-course
+- learn-astrophotography
+- grind-a-telescope-mirror
+- measure-asteroids-coias
+- launch-a-model-rocket
+tags:
+- stargazing
+- dark sky
+- dark skies
+- astronomy
+- observatory
+- telescope
+- planetarium
+- meteor shower
+- eclipse
+- northern lights
+- aurora
+- space
+- rocket
+finder_title: Stargazing and space finder
+search_hint: Name, place or country
+noun_one: a stargazing or space trip
+noun_many: stargazing and space trips
+none_text: Nothing matches those choices yet. Try any month or any kind.
+button_text: Open the stargazing and space finder
+chip_text: finder
+back_text: Find another in the stargazing and space finder
+review_text: not run by, or checked with, the parks, observatories or organizers themselves.
+kit_text: Kit to compare before you buy
+about: We list a place, sky event or space center only when we have a full page about it, written from the park's, observatory's, space agency's or organizer's own page. Opening times, program dates and prices change, so their page is the one to trust. Being listed does not mean any park, observatory or organizer endorses this site.
+facets:
+  continent:
+    europe: UK and Europe
+    north-america: North America
+    anywhere: Anywhere, online or several places
+  type:
+    skies: Dark sky places
+    observatories: Observatories, star parties and clubs
+    events: Sky events
+    space: Space centers, planetariums and launches
+    learn: Learn and take part
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: dark-sky-places
+  name: International Dark Sky Places
+  type: skies
+  place: Certified places worldwide
+  country: Worldwide
+  continent: anywhere
+  see:
+  - low
+  see_note: Use the DarkSky finder to choose a certified place you can reach.
+  note: Most of us have never seen a properly dark sky, with the Milky Way bright enough to stop you mid-sentence. Certified Dark Sky Places protect that view and many run guided stargazing evenings.
+  activity: dark-sky-place
+  link:
+    label: 'DarkSky International: Dark Sky Place finder'
+    url: https://darksky.org/what-we-do/international-dark-sky-places/all-places/
+    checked: '2026-10-06'
+- id: galloway-forest
+  name: Galloway Forest Dark Sky Park
+  type: skies
+  place: Galloway Forest Park, Scotland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick one of the stargazing spots Forestry and Land Scotland names, Clatteringshaws Loch, Stroan Loch or Glentrool; Kirroughtree, the visitor hub, has information points to help you identify the constellations and planets.
+  note: Galloway Forest Park, in Scotland, became one of the first International Dark Sky Parks in the world in 2009, and Forestry and Land Scotland says it was also awarded Gold Tier status. On a clear night more than 7,000 stars and planets can be seen with the naked eye, and the Milky Way is usually easy to see arching across the sky.
+  activity: stargaze-in-galloway-forest-dark-sky-park
+  link:
+    label: 'Forestry and Land Scotland: Galloway International Dark Sky Park'
+    url: https://forestryandland.gov.scot/visit/forest-parks/galloway-forest-park/dark-skies
+    checked: '2026-12-25'
+- id: bryce-canyon-night-sky
+  name: Bryce Canyon night sky
+  type: skies
+  place: Bryce Canyon National Park, Utah
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: For the sky, plan your stay for the week of the new moon or the week before, and check the park's astronomy program page for evening talks and full moon hike tickets.
+  note: Bryce Canyon's high elevation, clean air and remote location make the night sky very dark, and it was certified an International Dark Sky Park in 2019. Rangers and volunteer astronomers give about 100 astronomy programs a year, there is a four-day Astronomy Festival every summer, and on a moonless night thousands of stars and the band of the Milky Way are visible.
+  activity: hike-the-hoodoos-of-bryce-canyon
+  link:
+    label: NPS, Bryce Canyon, Astronomy and Night Sky Programs
+    url: https://www.nps.gov/brca/planyourvisit/astronomyprograms.htm
+    checked: '2026-12-17'
+  more:
+  - label: NPS, Bryce Canyon, Queens Garden and Navajo Combination
+    url: https://www.nps.gov/brca/planyourvisit/qgnavajocombo.htm
+    checked: '2026-12-17'
+- id: badlands-night-sky
+  name: Badlands night sky
+  type: skies
+  place: Badlands National Park, South Dakota
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Stop at the Ben Reifel Visitor Center to ask which trails suit you and to check this year's night sky program times.
+  note: On a typical night in Badlands National Park, the park says, you can see more than 7,500 stars. In summer, rangers set up telescopes after dark at the Cedar Pass Amphitheater.
+  activity: hike-and-stargaze-in-badlands-national-park
+  link:
+    label: National Park Service, Night Sky Viewing, Badlands National Park
+    url: https://home.nps.gov/thingstodo/night-sky-badl.htm
+    checked: '2026-11-25'
+  more:
+  - label: National Park Service, Hiking in Badlands
+    url: https://www.nps.gov/badl/planyourvisit/hiking-in-badlands.htm
+    checked: '2026-11-25'
+- id: great-basin-night-sky
+  name: Great Basin night sky
+  type: skies
+  place: Great Basin National Park, Nevada
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Stay late for a free ranger-led astronomy program, or come for the park's astronomy festival.
+  note: Great Basin National Park in eastern Nevada runs from sagebrush foothills to the 13,063-foot summit of Wheeler Peak. At night it is an International Dark Sky Park, with some of the darkest skies in the country.
+  activity: tour-lehman-caves-in-great-basin
+  link:
+    label: NPS, Great Basin alerts and conditions
+    url: https://home.nps.gov/grba/planyourvisit/conditions.htm
+    checked: '2026-11-22'
+  more:
+  - label: NPS, Lehman Caves tours
+    url: https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm
+    checked: '2026-11-22'
+- id: kejimkujik-dark-sky
+  name: Kejimkujik Dark-Sky Preserve
+  type: skies
+  place: Kejimkujik National Park, Nova Scotia
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Bring red lights only, a blanket or camp chair and binoculars, and come early to the Sky Circle; there are 40 bench seats plus a grassy field.
+  note: In 2010 the Royal Astronomical Society of Canada named the 404 sq km (156 sq miles) of Kejimkujik National Park a Dark-Sky Preserve, and Parks Canada calls it the province's only one. The focus at night is the Sky Circle at Jeremy's Bay Campground, where in summer Parks Canada presents The Spirit Road Turtle, a Mi'kmaw story told in the round under the stars.
+  activity: stargaze-in-kejimkujik-dark-sky-preserve
+  link:
+    label: Parks Canada, Kejimkujik, The Spirit Road Turtle, a Dark-Sky Experience
+    url: https://parks.canada.ca/pn-np/ns/kejimkujik/activ/decouverte-tours/cercle-celeste-sky-circle
+    checked: '2026-12-09'
+  more:
+  - label: Royal Astronomical Society of Canada, Kejimkujik Dark-Sky Preserve
+    url: https://rasc.ca/node/55646
+    checked: '2026-12-09'
+  - label: Parks Canada, Kejimkujik, Hours of operation
+    url: https://parks.canada.ca/pn-np/ns/kejimkujik/visit/heures-hours
+    checked: '2026-12-09'
+- id: wood-buffalo-dark-sky
+  name: Wood Buffalo Dark Sky Preserve
+  type: skies
+  place: Wood Buffalo National Park, Alberta and Northwest Territories
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: 'Use the three viewing spots Parks Canada names: the Salt River Day Use Area (the most accessible), the Salt Plains Lookout and the Dark Sky Circle at Pine Lake.'
+  note: Parks Canada calls Wood Buffalo National Park, which straddles Alberta and the Northwest Territories, the world's largest Dark Sky Preserve. Lie back on benches at Pine Lake, watch the Milky Way rise over the Salt River, and in August join the dark sky festival in the town of Fort Smith.
+  activity: stargaze-in-wood-buffalo-national-park
+  link:
+    label: Parks Canada, Stargazing and northern lights in Wood Buffalo
+    url: https://parks.canada.ca/pn-np/nt/woodbuffalo/activ/star
+    checked: '2026-11-23'
+  month:
+  - 8
+  - 9
+  - 12
+  - 1
+  - 2
+  more:
+  - label: Town of Fort Smith, Thebacha and Wood Buffalo Dark Sky Festival
+    url: https://www.fortsmith.ca/node/224
+    checked: '2026-11-23'
+- id: grasslands-dark-sky
+  name: Grasslands Dark Sky Preserve
+  type: skies
+  place: Grasslands National Park, Saskatchewan
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Stay overnight, in a campsite or one of the park's oTENTiks, for the dark sky.
+  note: Grasslands National Park in southwest Saskatchewan keeps a piece of the prairie as it was before the plow, with roaming plains bison, Canada's only black-tailed prairie dogs and one of the country's darkest night skies. A gravel scenic drive through the West Block takes you through it all.
+  activity: see-bison-and-dark-skies-in-grasslands-national-park
+  link:
+    label: Parks Canada, Grasslands dark sky preserve
+    url: https://parks.canada.ca/pn-np/sk/grasslands/nature/environnement-environment/etoile-sky
+    checked: '2026-11-22'
+  more:
+  - label: Parks Canada, Grasslands National Park activities
+    url: https://parks.canada.ca/pn-np/sk/grasslands/activ
+    checked: '2026-11-22'
+- id: cumberland-falls-moonbow
+  name: Moonbow at Cumberland Falls
+  type: skies
+  place: Cumberland Falls State Resort Park, Kentucky
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Pick a clear night on or within a couple of nights of the full moon, and call the park desk on 606-528-4121 for the best viewing times.
+  note: On clear nights around the full moon, moonlight shining through the spray of Cumberland Falls makes a lunar rainbow. To the eye it is a white arch at the base of the falls; a long camera exposure brings out its colors. The Cumberland River drops 68 feet (21 m) here over a curtain about 125 feet (38 m) wide, and the state historical marker at the park calls it the only moonbow in the Western Hemisphere.
+  activity: see-the-moonbow-at-cumberland-falls
+  link:
+    label: Kentucky Tourism, Moon, mist and look (moonbow viewing guide)
+    url: https://www.kentuckytourism.com/moon-mist-and-look
+    checked: '2026-11-28'
+  more:
+  - label: Kentucky State Parks, Cumberland Falls State Resort Park
+    url: https://parks.ky.gov/corbin/parks/resort/cumberland-falls-state-resort-park
+    checked: '2026-11-28'
+  - label: Kentucky Historical Society, Cumberland Falls Moonbow marker
+    url: https://history.ky.gov/markers/cumberland-falls-moonbow
+    checked: '2026-11-28'
+- id: sleep-under-the-stars
+  name: A night under the stars
+  type: skies
+  place: National parks in the UK and US
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Check Dartmoor National Park Authority's camping map for where backpack camping is allowed, or read the National Park Service's How to Camp pages.
+  note: A night in a tent keeps you in a national park after the day visitors have gone home, for the dusk, the dark and the dawn. On Dartmoor you may backpack camp on some of the commons for a night or two, and the US National Park Service publishes a guide for first-time campers.
+  activity: sleep-under-the-stars
+  link:
+    label: Dartmoor National Park Authority camping map and rules
+    url: https://www.dartmoor.gov.uk/about-us/about-us-maps/camping-map
+    checked: '2026-10-08'
+  more:
+  - label: 'US National Park Service: camping'
+    url: https://www.nps.gov/subjects/camping/index.htm
+    checked: '2026-10-08'
+- id: kielder-observatory
+  name: Kielder Observatory evenings
+  type: observatories
+  place: Kielder, Northumberland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Book ahead: Kielder sells no tickets on the door. Check the session length and age guidance, and dress for standing outside at night.'
+  note: A public observatory puts a proper telescope and an astronomer in front of you, so you see the Moon's craters or a planet's disc instead of a dot. Kielder in Northumberland runs evening sessions under some of England's darkest skies.
+  activity: go-to-a-public-observatory-night
+  link:
+    label: Kielder Observatory, events and FAQs
+    url: https://kielderobservatory.org/events/faqs
+    checked: '2026-11-19'
+  month: &id001
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+- id: griffith-observatory
+  name: Griffith Observatory public telescopes
+  type: observatories
+  place: Griffith Observatory, Los Angeles
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Go on a clear evening, dress for standing outside at night and take a red-light flashlight.
+  note: Griffith Observatory in Los Angeles lets anyone look through its telescopes for free on clear evenings.
+  activity: go-to-a-public-observatory-night
+  link:
+    label: Griffith Observatory, daily programmes and public telescopes
+    url: https://griffithobservatory.lacity.gov/explore/daily-programs/
+    checked: '2026-11-19'
+  month: *id001
+- id: lowell-observatory
+  name: Lowell Observatory
+  type: observatories
+  place: Flagstaff, Arizona
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Arrive in the afternoon for the historic campus, guided tours and the Astronomy Discovery Center, and stay on for the telescopes, which open around sunset (as early as 4:30 p.m. in winter).
+  note: Percival Lowell chose the hills above Flagstaff for his observatory in 1894, and on February 18, 1930, Clyde Tombaugh found Pluto there. In 2001 Flagstaff became the world's first International Dark Sky City.
+  activity: stargaze-at-lowell-observatory-in-flagstaff
+  link:
+    label: Lowell Observatory, Visit FAQs
+    url: https://lowell.edu/visit/plan-your-visit/visit-faqs/
+    checked: '2026-12-09'
+  more:
+  - label: Lowell Observatory, What is a Dark Sky City?
+    url: https://lowell.edu/about-us/dark-skies/
+    checked: '2026-12-09'
+  - label: Lowell Observatory, The Clark Telescope Dome
+    url: https://lowell.edu/?p=27916
+    checked: '2026-12-09'
+- id: mcdonald-observatory
+  name: McDonald Observatory star parties
+  type: observatories
+  place: Near Fort Davis, Texas
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Reserve ahead on the observatory's site, as star parties frequently sell out at busy times such as Spring Break (9 to 20 March 2027) and major holidays.
+  note: Star parties at McDonald Observatory, near Fort Davis, Texas, begin with an introduction in the outdoor amphitheater at the Visitors Center, then a constellation tour and views of objects through several telescopes, in a program of about two hours for all ages. The walking area is about 6,300 feet (1,920 m) up.
+  activity: go-to-a-star-party-at-mcdonald-observatory
+  link:
+    label: 'McDonald Observatory: Star Party'
+    url: https://mcdonaldobservatory.org/visit/star-party/
+    checked: '2026-12-25'
+  more:
+  - label: 'McDonald Observatory: Plan your visit'
+    url: https://mcdonaldobservatory.org/plan
+    checked: '2026-12-25'
+- id: green-bank-observatory
+  name: Green Bank Telescope
+  type: observatories
+  place: Green Bank, West Virginia
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Check the Science Center's open days (Thursday to Monday from mid-August to late May, daily in summer) and buy a guided bus tour online or at the gift shop; tours leave at 10 a.m., noon, 2 p.m. and 4 p.m.
+  note: The Robert C. Byrd Green Bank Telescope in West Virginia is the largest fully steerable telescope in the world, a 330-foot (100 m) dish. It sits in the National Radio Quiet Zone, so near the telescopes visitors switch off their phones.
+  activity: tour-the-green-bank-observatory
+  link:
+    label: Green Bank Observatory, Science Center Hours and Admission
+    url: https://greenbankobservatory.org/visit/science-center-hours-and-admission/
+    checked: '2026-11-27'
+  more:
+  - label: Green Bank Observatory, Visit
+    url: https://greenbankobservatory.org/visit/
+    checked: '2026-11-27'
+- id: jodrell-bank
+  name: Jodrell Bank
+  type: observatories
+  place: Jodrell Bank, Cheshire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Plan for the opening hours (Tuesday to Sunday, last entry 2.30pm) and add a Space Dome show when booking if you want one.
+  note: The Lovell Telescope in Cheshire has been listening to the sky since 1957, and Jodrell Bank became a UNESCO World Heritage Site in 2019.
+  activity: visit-jodrell-bank
+  link:
+    label: Jodrell Bank, ticket prices
+    url: https://www.jodrellbank.net/booking
+    checked: '2026-11-19'
+- id: kelling-heath-star-party
+  name: Kelling Heath Star Party
+  type: observatories
+  place: Kelling Heath, North Norfolk
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'UK: look up the next Kelling Heath Star Party, held in spring and autumn in North Norfolk, which welcomes day and evening visitors as well as campers.'
+  note: At a star party, amateur astronomers set up their telescopes under a dark sky and many will let you look through them. Kelling Heath in Norfolk hosts what is billed as the UK's largest.
+  activity: go-to-a-star-party
+  link:
+    label: Go Stargazing, Kelling Heath Star Party spring 2027
+    url: https://gostargazing.co.uk/events/kelling-heath-star-party-spring-2027/
+    checked: '2026-11-19'
+  month: &id002
+  - 3
+  - 9
+  - 10
+- id: night-sky-network-star-parties
+  name: Club star parties in the US
+  type: observatories
+  place: Astronomy clubs across the US
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: 'US: put your zip code into NASA''s Night Sky Network search to find clubs and public observing events near you.'
+  note: At a star party, amateur astronomers set up their telescopes under a dark sky and many will let you look through them. In the US, amateur astronomy clubs list public events through NASA's Night Sky Network.
+  activity: go-to-a-star-party
+  link:
+    label: NASA Night Sky Network, find a club
+    url: https://nightsky.jpl.nasa.gov/clubs
+    checked: '2026-11-19'
+  month: *id002
+  more:
+  - label: Green Bank Observatory Science Center, star parties and tours
+    url: https://greenbankobservatory.org/visit/science-center/
+    checked: '2026-11-19'
+- id: astronomy-society-uk
+  name: Astronomy society meetings (UK)
+  type: observatories
+  place: Societies across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look up your county in the Federation of Astronomical Societies' member list, then check the society's own website for a beginners' meeting or public observing night.
+  note: Saturn's rings and the craters along the Moon's shadow line look quite different through an eyepiece than on a screen, because the light reaching you is the real thing. Amateur astronomy societies exist to share their telescopes and know-how, and many welcome visitors and complete beginners to meetings and observing evenings.
+  activity: join-an-astronomy-society
+  link:
+    label: Federation of Astronomical Societies, member societies by county (UK)
+    url: https://fedastro.org.uk/fas/members/members-location-by-county/
+    checked: '2026-12-03'
+  month: &id003
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  more:
+  - label: 'Newbury Astronomical Society: beginners'' meetings (Berkshire, UK)'
+    url: https://sites.google.com/newburyastro.org.uk/newburyastro/meetings/beginners-meetings
+    checked: '2026-12-03'
+  - label: Society for Popular Astronomy, join (UK, national)
+    url: https://www.popastro.com/join-the-spa/
+    checked: '2026-12-03'
+- id: astronomy-club-us
+  name: Astronomy club observing nights (US)
+  type: observatories
+  place: Clubs across the US
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Search the club list and event calendar on NASA's Night Sky Network, then check the club's own website for a public observing night.
+  note: Saturn's rings and the craters along the Moon's shadow line look quite different through an eyepiece than on a screen, because the light reaching you is the real thing. Amateur astronomy societies exist to share their telescopes and know-how, and many welcome visitors and complete beginners to meetings and observing evenings.
+  activity: join-an-astronomy-society
+  link:
+    label: 'NASA Night Sky Network: find a US astronomy club or event'
+    url: https://science.nasa.gov/skywatching/night-sky-network/
+    checked: '2026-12-03'
+  month: *id003
+  more:
+  - label: 'Milwaukee Astronomical Society: public observing nights (Wisconsin, US)'
+    url: https://milwaukeeastro.org/aboutmas/observingNights.asp
+    checked: '2026-12-03'
+- id: saturns-rings
+  name: Saturn's rings through a telescope
+  type: observatories
+  place: Public observatories and clubs
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Find Saturn with a free sky app first, so you know where it is in your own sky.
+  note: To the naked eye Saturn is a slightly yellowish point that does not twinkle like a star; through a modest telescope the rings are plain to see. Public observatories run evenings where astronomers point the telescopes for you, and some are free.
+  activity: see-saturns-rings
+  link:
+    label: Free public telescopes, Griffith Observatory, Los Angeles (US)
+    url: https://griffithobservatory.lacity.gov/explore/daily-programs/
+    checked: '2026-11-28'
+  more:
+  - label: Find a club, NASA Night Sky Network (US)
+    url: https://nightsky.jpl.nasa.gov/clubs/
+    checked: '2026-11-28'
+  - label: Amateur astronomy societies in the UK and Ireland, BBC Sky at Night Magazine (UK)
+    url: https://www.skyatnightmagazine.com/advice/amateur-astronomy-societies-uk-ireland
+    checked: '2026-11-28'
+- id: meteor-showers
+  name: Meteor showers
+  type: events
+  place: Anywhere with a dark, open sky
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: Find an open spot away from street lights, with a wide view of the sky.
+  note: The Royal Observatory predicts up to 120 meteors an hour at the Geminid peak in ideal conditions, and you need nothing but your eyes to see them. It calls the December shower the one major shower with good activity before midnight.
+  activity: watch-a-meteor-shower
+  link:
+    label: Royal Museums Greenwich, meteor shower guide 2026
+    url: https://www.rmg.co.uk/stories/space-astronomy/meteor-shower-guide-2026
+    checked: '2026-11-19'
+  month:
+  - 8
+  - 12
+  more:
+  - label: Royal Museums Greenwich, Geminid meteor shower
+    url: https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see
+    checked: '2026-11-19'
+  - label: NASA, Perseids
+    url: https://science.nasa.gov/solar-system/meteors-meteorites/perseids/
+    checked: '2026-11-19'
+- id: total-solar-eclipse
+  name: Total solar eclipse
+  type: events
+  place: Along the track of totality
+  country: Worldwide
+  continent: anywhere
+  see:
+  - high
+  see_note: Open NASA's future eclipses page and pick the next total solar eclipse whose track you could travel to; the next is on 2 August 2027.
+  note: For a few minutes the Moon covers the Sun completely, day turns to twilight and the corona, the Sun's outer atmosphere, becomes visible to the naked eye. Totality falls only along a narrow band of the Earth each time, so seeing one usually means travelling to meet it.
+  activity: see-a-total-solar-eclipse
+  link:
+    label: 'NASA Science: future eclipses'
+    url: https://science.nasa.gov/eclipses/future-eclipses
+    checked: '2026-11-16'
+  more:
+  - label: NASA Science eclipses pages (types, safety and future eclipses)
+    url: https://science.nasa.gov/eclipses/
+    checked: '2026-10-07'
+  - label: 'NASA eclipse website (Fred Espenak): solar eclipses 2021 to 2030'
+    url: https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html?lv=true
+    checked: '2026-11-16'
+  when: The next total solar eclipse is on 2 August 2027.
+- id: northern-lights-uk
+  name: Northern lights in the UK
+  type: events
+  place: Dark spots with a clear view north
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Follow AuroraWatch UK's alerts, pick a dark spot with a clear view to the north, and go out when an amber or red alert coincides with a clear sky.
+  note: The aurora is charged particles from the Sun lighting up the upper atmosphere, and during strong activity it reaches far further south than its Arctic reputation suggests. The skill lies in watching the alerts and being ready to go.
+  activity: see-the-northern-lights
+  link:
+    label: AuroraWatch UK alerts (Lancaster University)
+    url: https://aurorawatch.lancs.ac.uk/alerts/
+    checked: '2026-10-07'
+  month: *id001
+  more:
+  - label: 'VisitScotland: the northern lights in Scotland'
+    url: https://www.visitscotland.com/things-to-do/nature-outdoors/northern-lights
+    checked: '2026-11-04'
+- id: northern-lights-alaska
+  name: Northern lights in Alaska
+  type: events
+  place: Fairbanks, Alaska
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Bookmark the NOAA aurora forecast map, pick a dark spot with a clear view to the north, and go out when the forecast and a clear sky coincide.
+  note: The aurora is charged particles from the Sun lighting up the upper atmosphere. Explore Fairbanks publishes a guide to aurora season in Alaska.
+  activity: see-the-northern-lights
+  link:
+    label: 'Explore Fairbanks: aurora season in Alaska'
+    url: https://www.explorefairbanks.com/aurora
+    checked: '2026-11-04'
+  month: *id001
+  more:
+  - label: Aurora 30-minute forecast (NOAA Space Weather Prediction Center)
+    url: https://www.spaceweather.gov/products/aurora-30-minute-forecast
+    checked: '2026-10-07'
+- id: northern-lights-yellowknife
+  name: Northern lights in Yellowknife
+  type: events
+  place: Yellowknife, Northwest Territories
+  country: Canada
+  continent: north-america
+  see:
+  - high
+  see_note: Plan three or more nights to give yourself several chances at clear skies.
+  note: Yellowknife, capital of Canada's Northwest Territories, sits directly under the auroral oval, and the territory's tourism body says the lights show on up to 240 nights a year. Long, dark, clear nights away from city light give you a good chance over just a few days.
+  activity: see-the-northern-lights-in-yellowknife
+  link:
+    label: Spectacular Northwest Territories, Aurora
+    url: https://spectacularnwt.com/aurora
+    checked: '2026-11-22'
+  month:
+  - 8
+  - 9
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  more:
+  - label: Destination Canada, Best time to see the aurora in Yellowknife
+    url: https://travel.destinationcanada.com/en-us/things-to-do/the-best-time-to-see-the-aurora-in-yellowknife-a-month-by-month-guide
+    checked: '2026-11-22'
+- id: svalbard-polar-night
+  name: Northern lights in Svalbard
+  type: events
+  place: Longyearbyen, Svalbard
+  country: Norway
+  continent: europe
+  see:
+  - high
+  see_note: Pick your season; Visit Svalbard's northern lights winter runs from October 1 to February 28, and the midnight sun lasts from April 19 to August 23.
+  note: Longyearbyen, on Norway's Svalbard archipelago, sits so far north that the sun does not rise at all from mid-November to late January and does not set from mid-April to late August. In the dark months the northern lights can show at midday. Polar bears are fully protected here, and anyone going beyond the settlements must carry a means of scaring them off, unless they are on an organized tour whose guides carry it.
+  activity: visit-svalbard
+  link:
+    label: Visit Svalbard, Northern lights winter
+    url: https://en.visitsvalbard.com/visitor-information/seasons/northern-lights-winter
+    checked: '2026-11-28'
+  month:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  more:
+  - label: Visit Svalbard, Everything you need to know before departure
+    url: https://en.visitsvalbard.com/visitor-information/travel-information/everything-you-need-to-know-before-departure
+    checked: '2026-11-28'
+  - label: Governor of Svalbard (Sysselmesteren), Travel in Svalbard
+    url: https://www.sysselmesteren.no/en/travel-in-svalbard/
+    checked: '2026-11-28'
+- id: space-station
+  name: The International Space Station passing over
+  type: events
+  place: From your own garden or yard
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: Install NASA's Spot the Station app, set your location and turn on notifications.
+  note: The International Space Station circles Earth about every 90 minutes at roughly 17,500 mph (28,000 km/h), and from your garden it shows as a fast-moving point of light. NASA's free Spot the Station app tells you when and where to look.
+  activity: spot-the-space-station
+  link:
+    label: NASA, Spot the Station FAQ
+    url: https://www.nasa.gov/general/spot-the-station-frequently-asked-questions/
+    checked: '2026-11-19'
+  more:
+  - label: Spot the Station app (App Store)
+    url: https://apps.apple.com/us/app/apple-store/id6449235044
+    checked: '2026-11-19'
+- id: dark-skies-festivals
+  name: Dark skies festivals
+  type: events
+  place: North Yorkshire, England, and Bryce Canyon, Utah
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: 'UK: browse the North York Moors Dark Skies page, which suggests the National Park Centres at Sutton Bank and Danby for simply enjoying the night sky and lists stargazing at the Nature & Star Hub at Sutton Bank and at the Dark Skies Station observatory at Danby Lodge; book early where an event asks for it (booking is essential for Astro Dog''s stargazing).'
+  note: The North York Moors and Yorkshire Dales National Park Authorities run a Dark Skies Festival each February, and Visit North Yorkshire lists the 2027 festival from 5 to 21 February, with stargazing safaris, astrophotography workshops, night runs, canoeing and night navigation. The North York Moors is an International Dark Sky Reserve designated by DarkSky. In Utah, Bryce Canyon National Park holds an annual Astronomy Festival with solar telescopes by day and telescope stargazing at night; the 2026 festival ran from 11 to 13 June.
+  activity: go-to-a-dark-skies-festival
+  link:
+    label: 'North York Moors National Park: Dark Skies activities'
+    url: https://www.northyorkmoors.org.uk/darkskiesevents
+    checked: '2026-12-25'
+  month:
+  - 2
+  - 6
+  more:
+  - label: 'Visit North Yorkshire: North York Moors and Yorkshire Dales Dark Skies Festival'
+    url: https://visitnorthyorkshire.com/events/north-york-moors-and-yorkshire-dales-dark-skies-festival
+    checked: '2026-12-25'
+  - label: 'NPS, Bryce Canyon: Annual Astronomy Festival'
+    url: https://www.nps.gov/brca/planyourvisit/astrofest.htm
+    checked: '2026-12-25'
+  when: 'North York Moors and Yorkshire Dales festival: 5 to 21 February 2027.'
+- id: kennedy-space-center
+  name: Kennedy Space Center Visitor Complex
+  type: space
+  place: Florida
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Buy a one-day ticket on the Kennedy Space Center website and check its alerts page for any closures before you travel.
+  note: At the Kennedy Space Center Visitor Complex in Florida, one ticket covers Space Shuttle Atlantis, a bus tour to the Apollo/Saturn V Center and the Rocket Garden.
+  activity: visit-kennedy-space-center
+  link:
+    label: Kennedy Space Center Visitor Complex, tickets
+    url: https://www.kennedyspacecenter.com/info/tickets?r=66350947
+    checked: '2026-11-19'
+- id: rocket-launch
+  name: A rocket launch from the Space Coast
+  type: space
+  place: Florida's Space Coast
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Plan for a scrub (a postponed launch). Read your ticket's scrub policy before you buy, and allow at least one spare day.
+  note: You hear and feel a launch as much as you see it. Kennedy Space Center Visitor Complex says it offers the closest public viewing of launches from the Cape, with live commentary from space experts. Launches move with weather and technical checks, so the trip works best with spare days built in.
+  activity: watch-a-rocket-launch
+  link:
+    label: 'Kennedy Space Center Visitor Complex: launch viewing information'
+    url: https://kennedyspacecenter.com/launch-info/launch-viewing-info
+    checked: '2026-11-20'
+  more:
+  - label: 'Kennedy Space Center Visitor Complex: how to watch a rocket launch'
+    url: https://www.kennedyspacecenter.com/blog/03/how-to-watch-a-rocket-launch
+    checked: '2026-11-20'
+- id: space-center-houston
+  name: Space Center Houston and the NASA tram tours
+  type: space
+  place: Houston, Texas
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: If you want Historic Mission Control, add it when you buy; it cannot be bought on its own, places are very limited, and the center suggests booking at least two weeks ahead.
+  note: Space Center Houston is the visitor center for NASA's Johnson Space Center, and its open-air trams run onto the working NASA site. One stops at Rocket Park, where one of only three remaining actual Saturn V rockets lies on display, and the extra-cost tour goes into the Historic Mission Control Center that ran all the Apollo lunar missions.
+  activity: tour-space-center-houston-and-nasa-johnson
+  link:
+    label: Space Center Houston, NASA Tram Tours
+    url: https://spacecenter.org/exhibits-and-experiences/nasa-tram-tour/
+    checked: '2026-12-17'
+  more:
+  - label: Space Center Houston, Plan Your Visit
+    url: https://spacecenter.org/visitor-information/guide/
+    checked: '2026-12-17'
+  - label: Space Center Houston, Hours of Operation
+    url: https://spacecenter.org/hours/
+    checked: '2026-12-17'
+- id: adult-space-camp
+  name: Adult Space Camp
+  type: space
+  place: Huntsville, Alabama
+  country: US
+  continent: north-america
+  see:
+  - high
+  see_note: Pick a date for Adult Space Academy, a three-day, two-night program for people 18 and over.
+  note: In Huntsville, Alabama, beside NASA's Marshall Space Flight Center, the U.S. Space & Rocket Center runs Space Camp for grown-ups. Over a weekend you take on roles in hands-on simulated space missions, build and launch a model rocket, and learn what it takes to train as an astronaut.
+  activity: go-to-adult-space-camp-in-huntsville
+  link:
+    label: Space Camp, Adult Space Academy
+    url: https://www.spacecamp.com/SpaceCamp/Adult/Academy
+    checked: '2026-11-22'
+  more:
+  - label: Space Camp, Adult program FAQ
+    url: https://www.spacecamp.com/help/faq/adults
+    checked: '2026-11-22'
+- id: cosmosphere
+  name: Cosmosphere
+  type: space
+  place: Hutchinson, Kansas
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Buy an All-Access Mission Pass online for an automatic 10% discount, and allow at least four hours to see everything it covers.
+  note: The Cosmosphere in Hutchinson, Kansas, displays the flown Apollo 13 command module Odyssey, the flown Liberty Bell 7 and Gemini X spacecraft and a flown Soviet Vostok capsule. Its Hall of Space Museum tells the story of the US and Soviet Space Race.
+  activity: explore-the-cosmosphere-space-museum-in-hutchinson
+  link:
+    label: Cosmosphere, Plan your visit
+    url: https://cosmo.org/visit/plan-your-visit/
+    checked: '2026-11-24'
+  more:
+  - label: Cosmosphere, Hall of Space Museum
+    url: https://cosmo.org/explore/attractions/hall-of-space-museum/
+    checked: '2026-11-24'
+- id: national-space-centre
+  name: National Space Centre planetarium
+  type: space
+  place: Leicester
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check how tickets work on the National Space Centre's site, and arrive early for a show time.
+  note: A planetarium shows you a clear, dark sky on any day of the year, whatever the weather. The National Space Centre in Leicester includes what it calls the UK's largest planetarium in its entry ticket.
+  activity: go-to-a-planetarium-show
+  link:
+    label: National Space Centre, tickets and passes
+    url: https://www.spacecentre.co.uk/tickets-passes/
+    checked: '2026-11-19'
+- id: griffith-planetarium
+  name: Planetarium shows in New York and Los Angeles
+  type: space
+  place: Hayden Planetarium, New York, and Griffith Observatory, Los Angeles
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Check how tickets work; Griffith sells shows only on the day, at the building.
+  note: A planetarium shows you a clear, dark sky on any day of the year, whatever the weather. Griffith Observatory's shows have a live presenter under a Zeiss star projector.
+  activity: go-to-a-planetarium-show
+  link:
+    label: Griffith Observatory, Samuel Oschin Planetarium
+    url: https://griffithobservatory.lacity.gov/exhibits/samuel-oschin-planetarium/
+    checked: '2026-11-19'
+  more:
+  - label: American Museum of Natural History, space show
+    url: https://www.amnh.org/exhibitions/space-show
+    checked: '2026-11-19'
+- id: model-rocket
+  name: Model rocket launch days
+  type: space
+  place: Club fields in the UK and US
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Find a club launch near you through the National Association of Rocketry (US) or, in the UK, a club such as the East Anglian Rocketry Society.
+  note: A rocket of paper, wood or plastic and a small certified motor will fly up and come back down on a streamer or parachute. Clubs on both sides of the Atlantic run launch days with the field, launch equipment and safety officers ready, so you bring your rocket, motors and flight supplies.
+  activity: launch-a-model-rocket
+  link:
+    label: 'National Association of Rocketry: find a launch'
+    url: https://nar.org/FindALaunch
+    checked: '2026-12-17'
+  more:
+  - label: 'UK Rocketry Association: about UKRA'
+    url: https://ukra.org.uk/info/about/
+    checked: '2026-12-17'
+  - label: 'East Anglian Rocketry Society: launches near Cambridge'
+    url: https://ears.org.uk
+    checked: '2026-12-17'
+- id: constellations
+  name: Learn the constellations
+  type: learn
+  place: Anywhere with a dark sky
+  country: Worldwide
+  continent: anywhere
+  see:
+  - low
+  see_note: Find the Plough (the Big Dipper in the US) and follow its two end stars to Polaris, then on to the W of Cassiopeia.
+  note: Once you can find the Plough and Cassiopeia, you can hop from star pattern to star pattern until the night sky becomes a map you can read without an app. It needs only a sky chart, a planisphere and a few clear evenings a month.
+  activity: learn-the-constellations
+  link:
+    label: Society for Popular Astronomy, learning the constellations step by step
+    url: https://www.popastro.com/?p=3309
+    checked: '2026-11-19'
+  month: *id001
+  more:
+  - label: Astronomical League, Constellation Hunter observing program
+    url: https://www.astroleague.org/?p=8372
+    checked: '2026-11-19'
+- id: astronomy-course
+  name: An astronomy course
+  type: learn
+  place: Online, and colleges in the UK and US
+  country: Worldwide
+  continent: anywhere
+  see:
+  - low
+  see_note: Try a free introduction first, such as the Open University's OpenLearn course or a free-to-join Coursera course.
+  note: An astronomy course turns the night sky from a scatter of lights into planets, stars at different stages of their lives and galaxies far beyond our own. Courses range from a free online course that lets you use a robotic telescope in Tenerife to evening classes at the Royal Observatory and a GCSE you can sit by distance learning.
+  activity: take-an-astronomy-course
+  link:
+    label: 'Open University OpenLearn: Astronomy with an online telescope (free)'
+    url: https://www.open.edu/openlearn/course/info.php?id=6919
+    checked: '2026-12-07'
+  more:
+  - label: 'University of Utah Continuing Education: Foundations of Astronomy (noncredit)'
+    url: https://continue.utah.edu/noncredit/class/astr_307_foundations_of_astronomy
+    checked: '2026-12-07'
+  - label: 'University of Arizona on Coursera: Astronomy: Exploring Time and Space'
+    url: https://www.coursera.org/learn/astro/
+    checked: '2026-12-07'
+- id: astrophotography
+  name: Astrophotography
+  type: learn
+  place: Courses and dark-sky workshops
+  country: UK and US
+  continent: anywhere
+  see:
+  - mid
+  see_note: Book a beginners' course, an evening at a dark-sky observatory or a ranger-led workshop in a national park.
+  note: A camera on a tripod, left open for long enough, records stars and the Milky Way that your eyes can barely make out. You do not need a telescope to begin, and beginners' courses teach the settings, the targets and how to process the pictures afterwards.
+  activity: learn-astrophotography
+  link:
+    label: 'Royal Observatory Greenwich: Introduction to Astrophotography (online)'
+    url: https://www.rmg.co.uk/whats-on/astronomy-courses/introduction-astrophotography
+    checked: '2026-11-17'
+  more:
+  - label: 'Cedar Breaks National Monument: Night Sky Photo Workshop (Utah)'
+    url: https://www.nps.gov/cebr/planyourvisit/night-photo-workshop.htm
+    checked: '2026-11-17'
+  - label: 'Astronomical League: member astronomy clubs'
+    url: https://www.astroleague.org/societies/all/
+    checked: '2026-11-17'
+- id: asteroid-search
+  name: Search telescope images for asteroids
+  type: learn
+  place: Online
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: Work through the COIAS walk-through before measuring anything.
+  note: COIAS lets anyone search archive images from the Subaru Telescope on Maunakea for small bodies that have never been recorded. By July 2026 more than 3,000 people had taken part, and a handful of volunteers' finds have been officially named.
+  activity: measure-asteroids-coias
+  link:
+    label: 'Subaru Telescope: search for new objects in Subaru Telescope images using COIAS'
+    url: https://subarutelescope.org/en/news/topics/2024/05/09/3400.html
+    checked: '2026-12-17'
+  more:
+  - label: 'Subaru Telescope: asteroid discovered through COIAS receives Hawaiian name'
+    url: https://subarutelescope.org/en/news/topics/2026/08/05/3747.html
+    checked: '2026-12-17'
+  - label: 'NASA: International Astronomical Search Collaboration (IASC)'
+    url: https://science.nasa.gov/citizen-science/international-astronomical-search-collaboration
+    checked: '2026-12-17'
+- id: telescope-mirror
+  name: Grind your own telescope mirror
+  type: learn
+  place: Telescope makers' groups in the UK and US
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Read Stellafane's online mirror-making guide to see the stages before you buy anything.
+  note: You turn a flat glass disc into a precise curve by hand, working through coarser to finer grits and then polishing, and check the shape with a simple optical test. Telescope makers' groups lend the know-how and testing gear, and the free Stellafane class in Vermont has run since 1995.
+  activity: grind-a-telescope-mirror
+  link:
+    label: 'Stellafane: mirror making class (Springfield, Vermont)'
+    url: https://stellafane.org/tm/mc/index.html
+    checked: '2026-12-17'
+  more:
+  - label: 'Stellafane: telescope making guides and world mirror class list'
+    url: https://stellafane.org/tm
+    checked: '2026-12-17'
+  - label: 'Astronomy Clubs UK: Amateur Telescope Makers of London'
+    url: https://www.astronomyclubs.co.uk/Clubs/Details.aspx?ClubId=416
+    checked: '2026-12-17'

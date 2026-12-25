@@ -800,7 +800,7 @@ def build(make_social=True):
             HUBS[_h["id"]] = _h
     env.globals.update(hubs=HUBS)
     # The order finders are shown in (menus, home, /finders/): the broadest first; hubs not named here follow in file order
-    _f_order = ["festivals", "great-train-rides", "gardens-and-flowers", "marathons", "courses-and-creative-holidays", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "triathlons", "natures-spectacles", "tick-off-lists"]
+    _f_order = ["festivals", "great-train-rides", "gardens-and-flowers", "dark-skies-and-space", "marathons", "courses-and-creative-holidays", "ultra-running", "long-distance-walks", "big-bike-rides", "open-water-swims", "triathlons", "natures-spectacles", "tick-off-lists"]
     FINDERS = sorted(HUBS.values(), key=lambda h: (_f_order.index(h["id"]) if h["id"] in _f_order else 99))
     env.globals.update(finders=FINDERS)
     # Gift ideas (RUNBOOK §6v, Robin 19 Nov 2026): content/gifts.yaml. Loaded here so activity pages can link to their gift page;
