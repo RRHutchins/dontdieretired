@@ -1328,6 +1328,7 @@ t('suggestYear: real picks that fit each month, in season, with the run-up, neve
         if (s.where === 'away') assert.ok(tiedA && !near && (!C || pcs.includes(C)), `${a.id}: away in the country`);
         if (s.where === 'abroad') assert.ok(tiedA && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US')), `${a.id}: abroad`);
         if (s.where === 'any' && C && tiedA) assert.ok(pcs.includes(C), `${a.id}: anywhere means in my country`);
+        if (s.where === 'any' && !isGoal && (s.time === 'afternoon' || s.taster)) assert.ok(near || !tiedA, `${a.id}: an afternoon or a taster is close enough to do in that time`);
         if (!isGoal) assert.strictEqual(p.why.includes('asked'), !(s.where === 'any' && s.spend === 'any' && s.time === 'any' && !s.taster), 'says "as you asked" only for a set month');
       });
       if (m.none) assert.ok(!m.pick);
@@ -1371,6 +1372,20 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   // a day trip with no area: nothing fits, and the nearest fit is close to home
   const d = P.suggestYear(acts, { country: 'GB', months: { '2027-04': { where: 'daytrip' } } }, { today: T }).months.find(x => x.month === '2027-04');
   assert.ok(d.none && d.nearest && d.relaxed === 'where');
+  // an afternoon or a taster with "anywhere in my country" is something reachable: not tied to a place, or in my area;
+  // asked for away or abroad, a far one stays (RUNBOOK §6x log, 25 Dec 2026)
+  const far = acts.find(a => a.time === 'afternoon' && a.kind === 'experience' && ['free', 'low'].includes(a.cost) && a.effort !== 'demanding' && !a.event && a.places.includes('CA') && a.pcs.includes('US') && !a.dates);
+  const loose = Object.assign({}, far, { id: 'z-anywhere', places: [], where: null, pcs: [], regions: ['us'] });
+  const one = (pool, set, area) => { const r = P.suggestYear(pool, { country: 'US', area: area || '', pace: 'most', months: Object.assign({}, offs, { '2027-03': set }) }, { today: T }).months.find(x => x.month === '2027-03'); return r.pick ? r.pick.id : null; };
+  const wide = Object.assign({}, far, { when: [] }), loose2 = Object.assign({}, loose, { when: [] });
+  for (const set of [{ time: 'afternoon' }, { taster: true }]) {
+    assert.strictEqual(one([wide], set), null, JSON.stringify(set) + ': tied to California, so not for someone with no area');
+    assert.strictEqual(one([wide], set, 'CA'), far.id, JSON.stringify(set) + ': fine for someone in California');
+    assert.strictEqual(one([wide, loose2], set, 'TX'), 'z-anywhere', JSON.stringify(set) + ': something you can do anywhere instead');
+  }
+  assert.strictEqual(one([wide], { time: 'afternoon', where: 'away' }, 'TX'), null, 'away needs a few days or more, as before');
+  assert.strictEqual(one([wide], {}), far.id, 'with no month settings, anywhere in my country as before');
+  assert.strictEqual(one([wide], { time: 'weekend' }), far.id, 'a weekend can go further');
   // something saved for later comes first when it fits
   const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });

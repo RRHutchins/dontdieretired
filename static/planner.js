@@ -217,7 +217,8 @@
          months, at most £20 for the UK / $25 for the US, both for elsewhere) | low (cost free or low: under £100 / $130) |
          mid (anything up to £500 / $650)
        time: any | afternoon | weekend (an afternoon or a few days);  taster: one-off, an afternoon or a day, a first try
-       (an experience or skill with a `try:` price or cost free or low);  off: nothing that month.
+       (an experience or skill with a `try:` price or cost free or low);  off: nothing that month. An afternoon or a taster
+       with where "any" must also be untied or in the reader's area (reach()), since it has to be done in that time.
      Every pick has a season that includes its month (or none), a run-up that fits before it (an engine event never below its
      minimum training), and is not already planned or done on the list. Month picks are gentle or moderate, never a habit,
      a year-long thing or an engine event: those come only as the big goal (challenge: an engine event, else a demanding
@@ -300,6 +301,10 @@
     if (sp === 'mid') return (BAND[a.cost] ?? 3) <= 2;
     return true;
   }
+  // An afternoon, or a taster, has to be reachable in that time: with "anywhere in my country" it means something not tied
+  // to a place, or tied to the reader's own area (as "close to home"); a day trip, an away adventure or abroad, asked for,
+  // stay as asked (RUNBOOK §6x log, 25 Dec 2026: a Texan's afternoon taster was a concert in California)
+  const reach = (s, mode) => s.where === 'any' && mode !== 'habit' && (s.time === 'afternoon' || (s.taster && mode === 'month'));
   const timeOk = (a, tm) => tm === 'afternoon' ? a.time === 'afternoon' : tm === 'weekend' ? (a.time === 'afternoon' || a.time === 'days') : true;
   const tasterOk = a => (a.time === 'afternoon' || a.time === 'days') && (a.kind === 'experience' || a.kind === 'skill') && (!!a.try || a.cost === 'free' || a.cost === 'low');
   // when it could happen in month M: its published date if that falls in M, else "some time in" M when M is one of its
@@ -340,7 +345,7 @@
       } else if (mode === 'habit') {
         if (a.kind !== 'habit' || a.effort === 'demanding' || (YNICHE.includes(a.category) && !A.interests.includes(a.category))) continue;
       } else if (!goalOk(a, mode)) continue;
-      if (!whereOk(a, s.where, A) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
+      if (!whereOk(a, s.where, A) || (reach(s, mode) && tied(a) && !inArea(a, A)) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
       const w = inMonth(a, M, t); if (!w) continue;
       const why = [], liked = A.interests.includes(a.category);
       let sc = 0;
