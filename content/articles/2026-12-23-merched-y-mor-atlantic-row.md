@@ -22,6 +22,10 @@ social_text: |-
 
   Would you spend Christmas on the ocean?
 social_reviewed: "2026-12-23, Claude Sonnet (writer: Claude Opus)"
+photo_file: "File:Queensland Maritime Museum - Joy of Museums - Freedom - Atlantic Rowing Race Boat.jpg"
+photo_caption: "Freedom, a boat built for the Atlantic rowing race, on display at the Queensland Maritime Museum in Brisbane, Australia, 2014. It is not Cariad."
+photo_alt: "A bright orange ocean rowing boat on a trailer, with a small enclosed cabin at the back, oars resting along the deck and the name Freedom painted on the hull beside a large blue star."
+photo_social: false  # photo chosen 25 Dec 2026; the 23 Dec pack has gone out and is not rewritten (§6d); the hull also carries names and lettering
 lesson: "A huge goal becomes possible when you find the right people, give it years rather than months, and then take it one shift at a time."
 standfirst: "Merched y Môr, four friends with jobs in teaching, early years, schools and social work, rowed from La Gomera to Antigua in 50 days, 14 hours and 43 minutes, the first all-Welsh women's crew to finish the World's Toughest Row. It took them three and a half years to get to the start."
 summary: "How Denise Leonard, Helen Heaton, Liz Collyer and Heledd Williams, four friends from west Wales, spent three and a half years training and fundraising, then rowed 3,000 miles across the Atlantic from December 2025 to February 2026; and how to start rowing at sea yourself, from a first coastal session to an ocean crew's training plan."
