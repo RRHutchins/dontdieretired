@@ -14,11 +14,11 @@ category: travel
 label: Great train rides
 h1: 'Great train rides: scenic, steam and coast to coast'
 seo_title: 'Great train rides of the world: scenic railways, steam trains and sleepers'
-description: 'Scenic railways, steam trains and long-distance journeys to plan: the West Highland Line, the Canadian, the Ghan, the Glacier Express and more, by rough cost.'
+description: 'Scenic railways, steam trains and sleepers to plan: the West Highland Line, the Canadian, the Ghan, the Flåm Railway, the TranzAlpine and more, by rough cost.'
 lead: 'From a morning behind a steam engine to four nights across a continent: where each ride goes, roughly what it costs and what to do first.'
 intro:
 - The trip is the point here. Some of these take an hour or two and cost less than lunch; others are several days with a bed and a dining car. Filter by kind of ride, region, month or rough cost.
-- Every entry comes from our own page about that ride, written from the railway's or tourist board's page on the date shown. Timetables and seasons change, so check with the operator before you book.
+- Every entry comes from our own page about that ride, or about that kind of ride (sleeper trains, heritage railways), written from the railway's or tourist board's page on the date shown. Timetables and seasons change, so check with the operator before you book.
 activities:
 - ride-a-heritage-railway
 - sleeper-train-journey
@@ -46,7 +46,7 @@ chip_text: finder
 back_text: Find another in the train ride finder
 review_text: not run by, or checked with, the railways themselves.
 kit_text: Kit to compare before you buy
-about: We list a ride only when we have a full page about it, written from the railway's, operator's or tourist board's own page. Timetables, seasons and fares change, so the operator's page is the one to trust. Being listed does not mean any railway endorses this site.
+about: We list a ride only when we have a full page about it or about its kind of ride, written from the railway's, operator's or tourist board's own page. Timetables, seasons and fares change, so the operator's page is the one to trust. Being listed does not mean any railway endorses this site.
 facets:
   continent:
     europe: Europe
@@ -411,3 +411,204 @@ events:
   - 8
   - 9
   - 10
+- id: durango-silverton
+  name: Durango & Silverton Narrow Gauge Railroad
+  type: steam
+  place: Durango to Silverton, Colorado
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a Durango-to-Silverton round trip on the railroad's website; in 2026 the 9 a.m. steam train ran May 2 to November 1, reaching Silverton at 12:30 p.m. and getting back to Durango at 6:15 p.m.
+  note: The Denver & Rio Grande Railway finished its tracks from Durango to Silverton by July 1882 to haul gold and silver ore out of the San Juan Mountains. Steam locomotives dating from 1923 to 1925 still pull the cars alongside the Animas River, climbing from 6,512 feet (1,985 m) to 9,305 feet (2,836 m), with nearly two hours in Silverton.
+  activity: ride-the-durango-and-silverton
+  link:
+    label: Durango & Silverton Narrow Gauge Railroad, round trip Silverton train (official operator)
+    url: https://www.durangotrain.com/round-trip-silverton-train-tour
+    checked: '2026-12-26'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+- id: white-pass-yukon
+  name: White Pass & Yukon Route
+  type: mountain
+  place: Skagway, Alaska, to White Pass Summit (longer trips to Bennett, BC, and Carcross, Yukon)
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Get to Skagway by the 45-minute commuter flight from Juneau, the Alaska Marine Highway ferry, which ends its northbound run here, or the South Klondike Highway, 110 miles (177 km) from Whitehorse and open all year.
+  note: Construction of the White Pass & Yukon Route began on May 28, 1898, and the narrow gauge line climbs from sea level in Skagway to almost 3,000 feet (about 900 m) at the summit in just 20 miles (32 km). The summit trip follows the original Klondike Trail of '98 past Bridal Veil Falls, Inspiration Point and Dead Horse Gulch.
+  activity: ride-the-white-pass-and-yukon-route
+  link:
+    label: White Pass & Yukon Route, White Pass Summit Excursion (official operator)
+    url: https://wpyr.com/excursions/product/summit-excursion/
+    checked: '2026-12-26'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: north-yorkshire-moors
+  name: North Yorkshire Moors Railway
+  type: steam
+  place: Pickering to Whitby, North Yorkshire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the railway's Book Tickets page; the main 2026 season has closed, Winter Steamer trains were listed from 27 December 2026 to 3 January 2027, and the 2027 main-season dates were not on the pages we opened at last check.
+  note: The Whitby & Pickering Railway opened throughout on 26 May 1836, after George Stephenson reported in favor of a horse-worked line to Pickering. Today the North Yorkshire Moors Railway runs heritage steam and diesel trains along a 24-mile (39 km) route from Pickering to Whitby through the North York Moors National Park.
+  activity: ride-the-north-yorkshire-moors-railway
+  link:
+    label: North Yorkshire Moors Railway, Book tickets (official operator)
+    url: https://www.nymr.co.uk/pages/category/book-tickets
+    checked: '2026-12-26'
+  month:
+  - 1
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: flam-railway
+  name: Flåm Railway
+  type: mountain
+  place: Flåm to Myrdal
+  country: Norway
+  continent: europe
+  see:
+  - low
+  see_note: Get to either end of the line; Flåm is at the bottom, and Myrdal, at the top, is a station on the Bergen Line, so you can change onto the Flåm train there.
+  note: The Flåm Railway climbs about 12 miles (20 km) from Flåm to Myrdal station, 2,844 feet (867 m) up on the Bergen Line, and it is one of the steepest standard-gauge railways in the world. It took from 1923 to 1940 to build, and 18 of its 20 tunnels were dug by hand. The ride takes about an hour each way, with a five-minute photo stop at the Kjosfossen waterfall.
+  activity: ride-the-flam-railway
+  link:
+    label: Norway's Best, Flåm Railway timetable and fares
+    url: https://www.norwaysbest.com/en/flam/flam-railway-timetable-and-fares
+    checked: '2026-12-26'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: tranzalpine
+  name: TranzAlpine
+  type: mountain
+  place: Christchurch to Greymouth
+  country: New Zealand
+  continent: oceania
+  see:
+  - mid
+  see_note: Board at Christchurch Railway Station in Addington in the morning (an undated operator fact sheet showed an 8:15 a.m. departure, reaching Greymouth about 1 p.m.), or start in Greymouth, where the train leaves in the early afternoon.
+  note: The TranzAlpine crosses New Zealand's South Island from coast to coast, about 139 miles (223.8 km) from Christchurch to Greymouth in just under five hours. It runs across the farmland of the Canterbury Plains, through the gorges and river valleys of the Waimakariri River, and into the Southern Alps at Arthur's Pass National Park.
+  activity: ride-the-tranzalpine
+  link:
+    label: Great Journeys New Zealand, Greymouth Railway Station
+    url: https://www.greatjourneysnz.com/destinations/greymouth/greymouth-railway-station/
+    checked: '2026-12-26'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: caledonian-sleeper
+  name: Caledonian Sleeper
+  type: long
+  place: London Euston to Edinburgh, Glasgow, Inverness, Aberdeen and Fort William
+  country: UK
+  continent: europe
+  see:
+  - low
+  - mid
+  see_note: Book early, as cabins are limited and fares rise as the date nears; the Caledonian Sleeper sells up to 12 months ahead.
+  note: 'A sleeper is a hotel room that moves: you board late in the evening, sleep in a bunk or a bed, and arrive early the next morning. The Caledonian Sleeper runs from London Euston to Scotland six nights a week, with no Saturday train: the Lowland train to Edinburgh and Glasgow, and the Highland train to Inverness, Aberdeen and Fort William, with stops such as Aviemore, Dundee and Corrour. Rooms range from a seat to Classic twin rooms, Club en-suites and the Caledonian Double.'
+  activity: sleeper-train-journey
+  link:
+    label: 'Caledonian Sleeper: rooms and seats'
+    url: https://www.sleeper.scot/accommodation/
+    checked: '2026-11-17'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: night-riviera
+  name: Night Riviera Sleeper
+  type: long
+  place: London Paddington to Penzance, Cornwall
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book early, as cabins are limited and fares rise as the date nears; GWR says cabins are popular.
+  note: Great Western Railway's Night Riviera runs Sunday to Friday nights from London Paddington to Penzance, by way of Exeter, Plymouth and Truro, leaving about 11.45pm and arriving about 7.50am. You sleep in a single or twin cabin with bunks, a washbasin and sockets, and breakfast is served to the cabin; airline-style seats cost nothing extra.
+  activity: sleeper-train-journey
+  link:
+    label: 'GWR: Night Riviera Sleeper'
+    url: https://www.gwr.com/travelling-with-us/night-riviera-sleeper
+    checked: '2026-11-17'
+  month:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+- id: severn-valley-railway
+  name: Severn Valley Railway
+  type: steam
+  place: Kidderminster to Bridgnorth, Worcestershire and Shropshire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the railway's own website for its running days, fares and whether steam or diesel is hauling the train.
+  note: Heritage railways are working museums, where restored locomotives haul passengers along lines that would otherwise have been lifted for scrap. The Severn Valley Railway lists about 70 minutes from Kidderminster to Bridgnorth through six stations, along the Severn valley, and sells a Freedom of the Line day ticket that costs less booked three or more days ahead.
+  activity: ride-a-heritage-railway
+  link:
+    label: 'Severn Valley Railway: ticket prices'
+    url: https://svr.co.uk/plan-your-visit/ticket-prices/
+    checked: '2026-11-19'
