@@ -40,7 +40,7 @@ STORY_KEYS = ("head", "help", "why_fixed", "why_fixed_soon", "why_season", "why_
 YEAR_KEYS = ("head", "intro", "q_interests", "q_interests_help", "q_country", "q_country_uk", "q_country_us", "q_country_other", "q_area", "q_area_none", "q_area_help",
              "q_pace", "pace_few", "pace_most", "pace_weekly", "q_goal", "goal_none", "goal_challenge", "goal_trip", "goal_skill",
              "strip_head", "strip_help", "strip_from", "strip_to", "q_where", "where_any", "where_home", "where_daytrip", "where_away", "where_abroad",
-             "q_spend", "spend_any", "spend_free", "spend_u20", "spend_low", "spend_mid", "spend_u20_help", "q_time", "time_any", "time_afternoon", "time_weekend", "time_help",
+             "q_spend", "spend_any", "spend_free", "spend_u20", "spend_low", "spend_mid", "spend_u20_help", "daytrip_help", "q_time", "time_any", "time_afternoon", "time_weekend", "time_help",
              "q_taster", "taster_help", "taster_list", "q_off", "set", "clear_set", "month_default", "build", "result_head", "result_help",
              "why_asked", "why_fixed", "why_season", "why_any", "why_list", "why_interest", "why_other", "why_near", "why_more", "why_goal", "why_habit", "why_try", "first_step", "carry_on",
              "month_off", "rest", "none_fit", "none_area", "nearest", "use_nearest", "keep", "kept", "swap", "swap_none", "remove", "removed", "keep_all", "kept_all", "mix", "mix_free", "mix_low", "mix_mid", "mix_high", "sum_taster", "mix_away", "mix_abroad", "saved", "again")
@@ -352,6 +352,13 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # The cheapest way to try it once (RUNBOOK §6x, Robin 17 Dec 2026: "under £20 etc. One off tasters"): the price exactly
         # as the provider's own page shows it, with that page and the day it was read. Never estimated. "Under £20 / $25" in
         # Build my year uses only these prices and cost: free; an activity without one is never shown there.
+        # The fewest days in a row the activity itself takes, from its own text (a 6-day trail, a 2-day course, a stay with a
+        # night away). Build my year leaves anything over 1 out of "A day trip" and tasters, and anything over 3 out of "A
+        # weekend at most" (RUNBOOK §6x, 26 Dec 2026). Only for things that take some days; no shorter way may be on the page.
+        md = c.get("min_days")
+        if md is not None:
+            assert isinstance(md, int) and not isinstance(md, bool) and 2 <= md <= 60, f"challenge {cid}: min_days is a whole number of days, 2 to 60"
+            assert c["time"] in ("days", "weeks"), f"challenge {cid}: min_days goes only with time: days or weeks"
         tr = None
         if "try" in c:
             t_ = c["try"]
@@ -369,7 +376,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
         pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}),
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),

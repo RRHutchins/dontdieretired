@@ -58,7 +58,8 @@
           <ol class="yb-months" data-yb-months></ol>
           <div class="yb-set">
             <p class="yb-range"><label>{{ yw.strip_from }} <select data-yb-from></select></label> <label>{{ yw.strip_to }} <select data-yb-to></select></label></p>
-            <fieldset class="yb-sub"><legend>{{ yw.q_where }}</legend><div class="yb-opts">{% for k in ('any', 'home', 'daytrip', 'away', 'abroad') %}<label class="yb-o"><input type="radio" name="yb-where" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['where_' ~ k] }}</label>{% endfor %}</div></fieldset>
+            <fieldset class="yb-sub"><legend>{{ yw.q_where }}</legend><div class="yb-opts">{% for k in ('any', 'home', 'daytrip', 'away', 'abroad') %}<label class="yb-o"><input type="radio" name="yb-where" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['where_' ~ k] }}</label>{% endfor %}</div>
+              <p class="meta">{{ yw.daytrip_help }}</p></fieldset>
             <fieldset class="yb-sub"><legend>{{ yw.q_spend }}</legend><div class="yb-opts">{% for k in ('any', 'free', 'u20', 'low', 'mid') %}<label class="yb-o"><input type="radio" name="yb-spend" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['spend_' ~ k] }}</label>{% endfor %}</div>
               <p class="meta">{{ yw.spend_u20_help }}</p></fieldset>
             <fieldset class="yb-sub"><legend>{{ yw.q_time }}</legend><div class="yb-opts">{% for k in ('any', 'afternoon', 'weekend') %}<label class="yb-o"><input type="radio" name="yb-time" value="{{ k }}"{% if k == 'any' %} checked{% endif %}> {{ yw['time_' ~ k] }}</label>{% endfor %}</div>

@@ -1321,10 +1321,10 @@ t('suggestYear: real picks that fit each month, in season, with the run-up, neve
         if (s.spend === 'low') assert.ok(['free', 'low'].includes(a.cost));
         if (s.spend === 'mid') assert.ok(a.cost !== 'high');
         if (s.time === 'afternoon' && !isGoal) assert.strictEqual(a.time, 'afternoon');
-        if (s.time === 'weekend' && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time));
-        if (s.taster && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && ['experience', 'skill'].includes(a.kind));
+        if (s.time === 'weekend' && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && !(a.min_days > 3), `${a.id}: fits a weekend`);
+        if (s.taster && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && !(a.min_days > 1) && ['experience', 'skill'].includes(a.kind), `${a.id}: a taster is one day at most`);
         if (s.where === 'home') assert.ok(near || !tiedA, `${a.id}: close to home`);
-        if (s.where === 'daytrip') assert.ok(near && ['afternoon', 'days'].includes(a.time), `${a.id}: a day trip in the area`);
+        if (s.where === 'daytrip') assert.ok(near && ['afternoon', 'days'].includes(a.time) && !(a.min_days > 1), `${a.id}: a day trip in the area, done in a day`);
         if (s.where === 'away') assert.ok(tiedA && !near && (!C || pcs.includes(C)), `${a.id}: away in the country`);
         if (s.where === 'abroad') assert.ok(tiedA && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US')), `${a.id}: abroad`);
         if (s.where === 'any' && C && tiedA) assert.ok(pcs.includes(C), `${a.id}: anywhere means in my country`);
@@ -1386,6 +1386,19 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   assert.strictEqual(one([wide], { time: 'afternoon', where: 'away' }, 'TX'), null, 'away needs a few days or more, as before');
   assert.strictEqual(one([wide], {}), far.id, 'with no month settings, anywhere in my country as before');
   assert.strictEqual(one([wide], { time: 'weekend' }), far.id, 'a weekend can go further');
+  // a day trip, a taster or a weekend is never something that takes more days in a row than that (RUNBOOK §6x log,
+  // 26 Dec 2026: the Great Glen Way came up as a Scot's day trip, Queen Mary 2's seven nights as a New Yorker's)
+  const glen = byId['walk-the-great-glen-way'], qm2 = byId['cross-the-atlantic-on-queen-mary-2'];
+  assert.ok(glen.min_days === 5 && qm2.min_days === 8, 'min_days reaches the planner data');
+  const scot = (pool, set) => { const r = P.suggestYear(pool, { country: 'GB', area: 'scotland', pace: 'most', months: Object.assign({}, offs, { '2027-05': set }) }, { today: T }).months.find(x => x.month === '2027-05'); return r.pick ? r.pick.id : null; };
+  const g2 = Object.assign({}, glen, { when: [], dates: null });
+  assert.strictEqual(scot([g2], { where: 'daytrip' }), null, 'a five-day walk is not a day trip');
+  assert.strictEqual(scot([g2], { where: 'home' }), glen.id, 'close to home it still fits');
+  assert.strictEqual(scot([g2], { time: 'weekend' }), null, 'nor a weekend at most');
+  assert.strictEqual(scot([Object.assign({}, g2, { min_days: 2 })], { where: 'daytrip' }), null, 'two days in a row is not a day trip');
+  assert.strictEqual(scot([Object.assign({}, g2, { min_days: 3 })], { time: 'weekend' }), glen.id, 'three days fits a weekend');
+  assert.strictEqual(scot([Object.assign({}, g2, { min_days: undefined })], { where: 'daytrip' }), glen.id, 'without min_days it was offered (the old bug)');
+  for (const a of acts.filter(x => x.min_days)) assert.ok(['days', 'weeks'].includes(a.time) && a.min_days >= 2, `${a.id}: min_days only on things that take days`);
   // something saved for later comes first when it fits
   const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });

@@ -19,7 +19,7 @@
     <p class="kicker">{{ L.effort[c.effort] }}{% if c.region_label %} · {{ c.region_label }}{% endif %}</p>
     <{{ hn }} class="h3"><a href="/list/{{ c.id }}/">{{ c.title }}</a></{{ hn }}>
     <p class="fl-why">{{ c.why_short }}</p>
-    <p class="fl-meta">{{ L.cost[c.cost] }} · {{ L.time[c.time] }}</p>
+    <p class="fl-meta">{{ L.cost[c.cost] }} · {{ ('At least %d days' % c.min_days) if c.min_days else L.time[c.time] }}</p>
     <p class="fl-go" aria-hidden="true">How to start and where to go <span>→</span></p>
     {{ year_acts(c.id) }}
   </li>

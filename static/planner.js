@@ -216,7 +216,7 @@
        spend: any | free (cost: free) | u20 (cost: free, or a `try:` price read on the provider's page in the last six
          months, at most £20 for the UK / $25 for the US, both for elsewhere) | low (cost free or low: under £100 / $130) |
          mid (anything up to £500 / $650)
-       time: any | afternoon | weekend (an afternoon or a few days);  taster: one-off, an afternoon or a day, a first try
+       time: any | afternoon | weekend (an afternoon or a few days, min_days 3 at most);  taster: one-off, an afternoon or a day, a first try
        (an experience or skill with a `try:` price or cost free or low);  off: nothing that month. An afternoon or a taster
        with where "any" must also be untied or in the reader's area (reach()), since it has to be done in that time.
      Every pick has a season that includes its month (or none), a run-up that fits before it (an engine event never below its
@@ -279,12 +279,16 @@
     return Object.assign(base, { months });
   }
   const tied = a => (a.places || []).length > 0 || !!a.where;
+  // min_days: the fewest days in a row the activity itself takes, from its own text (a 6-day trail, a 2-day course, a stay).
+  // Over 1 is never a day trip or a taster; over 3 is not "a weekend at most" (RUNBOOK §6x log, 26 Dec 2026: the Great Glen
+  // Way, five days at least, came up as a Scot's day trip, and Queen Mary 2's seven nights as a New Yorker's)
+  const oneDay = a => !(a.min_days > 1), weekendFits = a => !(a.min_days > 3);
   const inArea = (a, A) => !!A.area && (a.places || []).includes(A.area);
   const homeRegion = (a, C) => !C || (a.regions || []).some(r => r === 'anywhere' || r === (C === 'GB' ? 'uk' : 'us'));
   function whereOk(a, w, A) {
     const C = A.country, pcs = a.pcs || [];
     if (w === 'home') return inArea(a, A) || (!tied(a) && homeRegion(a, C));
-    if (w === 'daytrip') return inArea(a, A) && (a.time === 'afternoon' || a.time === 'days');
+    if (w === 'daytrip') return inArea(a, A) && (a.time === 'afternoon' || a.time === 'days') && oneDay(a);
     if (w === 'away') return tied(a) && !inArea(a, A) && (!C || pcs.includes(C)) && (a.time === 'days' || a.time === 'weeks');
     if (w === 'abroad') return tied(a) && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US'));
     return tied(a) ? (!C || pcs.includes(C)) : homeRegion(a, C);
@@ -305,8 +309,8 @@
   // to a place, or tied to the reader's own area (as "close to home"); a day trip, an away adventure or abroad, asked for,
   // stay as asked (RUNBOOK §6x log, 25 Dec 2026: a Texan's afternoon taster was a concert in California)
   const reach = (s, mode) => s.where === 'any' && mode !== 'habit' && (s.time === 'afternoon' || (s.taster && mode === 'month'));
-  const timeOk = (a, tm) => tm === 'afternoon' ? a.time === 'afternoon' : tm === 'weekend' ? (a.time === 'afternoon' || a.time === 'days') : true;
-  const tasterOk = a => (a.time === 'afternoon' || a.time === 'days') && (a.kind === 'experience' || a.kind === 'skill') && (!!a.try || a.cost === 'free' || a.cost === 'low');
+  const timeOk = (a, tm) => tm === 'afternoon' ? a.time === 'afternoon' : tm === 'weekend' ? (a.time === 'afternoon' || a.time === 'days') && weekendFits(a) : true;
+  const tasterOk = a => (a.time === 'afternoon' || a.time === 'days') && oneDay(a) && (a.kind === 'experience' || a.kind === 'skill') && (!!a.try || a.cost === 'free' || a.cost === 'low');
   // when it could happen in month M: its published date if that falls in M, else "some time in" M when M is one of its
   // months (or it has none); null if M is out of season or the run-up does not fit before it
   function inMonth(a, M, t) {
