@@ -26,6 +26,10 @@ social_reviewed: "2026-12-25, Claude Sonnet (writer: Claude Opus)"
 lesson: "The skills from one career often carry straight into the next: Theresa Corderi found that feeding people and caring for them are the same job in a different form."
 standfirst: "Theresa Corderi, 57, was the New York Mets' chef for three decades. She retired at 52, found she missed the pace, trained as a medical assistant and in May graduated from Rutgers with a nursing degree, honors and a student award."
 summary: "How Theresa Corderi went from running the Mets' clubhouse kitchen to a Rutgers nursing degree after retiring at 52, why she calls cooking and caring the same thing, and the routes into nursing and healthcare work in the US and the UK, including starting as a medical assistant or healthcare assistant."
+photo_file: "File:2023 Stetoskop.jpg"
+photo_caption: "A stethoscope. The picture shows the instrument only."
+photo_alt: "A black and silver stethoscope lying coiled on a plain gray background."
+photo_social: false  # photo chosen 26 Dec 2026; the 25 Dec pack has gone out and is not rewritten (§6d)
 description: "Former New York Mets chef Theresa Corderi, 57, earned a Rutgers nursing degree with honors. How she changed career, and the routes into nursing."
 try_this:
   - "Read one official job profile tonight: the BLS Occupational Outlook Handbook pages for registered nurses and medical assistants in the US, or the National Careers Service profiles for nurse and healthcare assistant in England. Note the routes in and the hours."
