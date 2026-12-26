@@ -26269,17 +26269,47 @@
   company: either
   regions:
   - uk
-  why: Bikeability, the cycle training programme run for the Department for Transport, is best known in schools but also teaches adults, one to one or in a small group. Its instructors say they can get even very nervous riders pedalling in under an hour.
+  - us
+  why: Bikeability, the cycle training program run for the Department for Transport, is best known in schools but also teaches adults, one to one or in a small group. Its instructors say they can get even
+    very nervous riders pedaling in under an hour.
   start:
-  - Enter your postcode on the Bikeability Find Cycle Training page to find a provider in England.
+  - Enter your postcode on the Bikeability Find Cycle Training page to find a provider in England (in London, your borough; in Wales, Scotland or the US, see the links below).
   - Ask the provider for an adult session and say whether you are a complete beginner or want to ride on roads.
   - Borrow or hire a bike for the lesson if you do not own one, and bring a helmet.
   links:
   - label: Bikeability cycle training for adults (The Bikeability Trust, England)
     url: https://www.bikeability.org.uk/get-cycling/cycle-training-for-adults/
     region: uk
-    checked: '2026-10-07'
-  safety: Practise away from traffic until your instructor judges you ready for the road.
+    checked: '2026-12-26'
+  - label: 'Bikeability: Find Cycle Training (postcode search, England)'
+    url: https://www.bikeability.org.uk/find-cycle-training/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'TfL: free Cycle Skills lessons through your London borough'
+    url: https://www.tfl.gov.uk/cycle-skills
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cycling Scotland: absolute beginners training for adults'
+    url: https://cycling.scot/cycle-training/new-to-cycling/absolute-beginners-training
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cycling Scotland: all training for adults'
+    url: https://cycling.scot/cycle-training/training-for-adults
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cardiff Council: free adult cycle training (an example from Wales)'
+    url: https://cardiff.gov.uk/adultcycletraining
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Bike New York: Bike Skills 101, Learn to Ride (adults), free'
+    url: https://www.bike.nyc/education/classes/learn-to-ride-adults-2/
+    region: us
+    checked: '2026-12-26'
+  - label: 'League of American Bicyclists Learning Center: Smart Cycling FAQs and how to find an instructor'
+    url: https://learn.bikeleague.org/faqs
+    region: us
+    checked: '2026-12-26'
+  safety: Practice away from traffic until your instructor judges you ready for the road, and stop the session when you are tired rather than pushing on. If anyone is badly hurt, call 999 (911 in the US).
   kit:
   - name: Cycle helmet
     why: check it fits snugly and sits level, two fingers above your eyebrows
@@ -26290,6 +26320,194 @@
   - name: Bike lock
     why: for café stops on the way; check its security rating
     url: https://www.amazon.co.uk/s?k=bike+lock+d+lock
+  seo_title: 'Adult cycling lessons: learn to ride a bike as an adult'
+  description: 'How adult cycling lessons work in the UK and US: free and paid options, what a first lesson is like, the levels from car park to busy road, what to bring.'
+  detail:
+  - h: What a first lesson is really like
+    p:
+    - 'The adult methods we found start with balance, not pedals. Cycling UK''s guide to teaching an adult begins in a flat, paved, traffic-free place such as a park or empty car park, with the saddle at
+      its lowest so your feet reach the ground. You practice getting on and off while holding both brakes, walk with the bike, then scoot along and lift your feet before you start to pedal. Bicycle Colorado''s
+      adult class uses a similar balance-first method: when learners can glide confidently for 10 seconds or more, they "graduate" to pedals. Anya Bruhin, education programs manager at a Northwest Arkansas
+      nonprofit, told PeopleForBikes: "It''s the balancing that''s difficult, pedaling is easy."'
+    - Sessions are short. Bike New York's free adult class runs for 2 hours, and the council-run lessons we found in England are typically 1 to 2 hours. Cardiff's trainers start by assessing what you can
+      already do and asking what you want to achieve, then tailor the session to you.
+    - 'The honest part: not everyone rides away on day one. Bicycle Colorado says about 85% of adults in its classes are pedaling by the end, and those who are not get a follow-up lesson and tips to practice
+      at home. Cycling UK advises ending each session after some progress, before frustration sets in. Riding in traffic is a separate step, and the trainers we found treat it as one.'
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Bikeability local providers
+        - England
+        - One to one or a small group of adults, never with children
+        - Adult training is not currently funded; costs vary, so ask the provider
+      - - London borough Cycle Skills (TfL)
+        - London
+        - One to one or in a group; Basic, Urban and Advanced levels
+        - Free
+      - - Merton Council (one London example)
+        - Merton residents
+        - Saturday morning group sessions (bike, helmet and high-vis provided) or one to one for improvers
+        - Free
+      - - West Sussex County Council
+        - West Sussex; instructor comes to you
+        - One to one, 1 to 2 hours; bring your own bike, helmet and high-vis
+        - £48 (about $61) for 1 hour, £53 (about $68) for 1.5 hours, £59 (about $76) for 2 hours
+      - - BCP Council
+        - Bournemouth, Christchurch and Poole
+        - One to one or small group, 1 to 2 hours
+        - No council funding at present; you fund it yourself and the instructor confirms the cost
+      - - Cycling Scotland trainers
+        - Scotland
+        - Individual or small-group sessions, from absolute beginners to busier roads
+        - Not stated; find a trainer on Cycling Scotland's map or a course on the Cycling Hub
+      - - Cardiff Council
+        - People who live, work or study in Cardiff
+        - Tailored sessions at National Standard Levels 1 to 3
+        - Free
+      - - Bike New York, Bike Skills 101
+        - New York City, at a traffic-free education center
+        - 2-hour class; bike and helmet provided if you register
+        - Free
+      - - League Cycling Instructors (Smart Cycling)
+        - Across the US
+        - In-class and on-bike Smart Cycling classes
+        - Online Learning Center free; class fees not stated, so ask the instructor
+    after: Bikeability is not available in Wales, and Scotland runs its own program through Cycling Scotland, so in Wales start with your council (Cardiff is one example). We did not find a current official
+      adult program page for Northern Ireland. In the US, the League says that if no class is listed near you, contact a local advocacy group or club, or a League Cycling Instructor on its map.
+  - h: 'From car park to busy road: the levels side by side'
+    table:
+      head:
+      - Stage
+      - Cardiff (National Standard)
+      - London (TfL Cycle Skills)
+      - Cycling Scotland
+      - What you practice
+      rows:
+      - - First rides, off road
+        - Level 1, Beginners
+        - Basic
+        - Absolute beginners
+        - Checking your bike, fitting a helmet, getting on and off, starting, stopping, and keeping control while you signal and look behind
+      - - Quiet roads
+        - Level 2, Intermediate
+        - Urban
+        - Introduction to on-road cycling
+        - Junctions and roads with traffic, including turning left and right
+      - - Busy roads
+        - Level 3, Experienced
+        - Advanced
+        - Advanced on-road cycling
+        - Busy roads, roundabouts, traffic lights in heavy traffic, complex junctions; TfL adds night riding
+    after: 'This lining-up of the levels is our own, from each provider''s descriptions. Bikeability''s Level 3 course (described for teenagers) covers the same ground: riding position for every situation,
+      riding alongside others, cycle lanes, traffic lights, multi-lane roads and reacting when a vehicle pulls out. In the US, the League''s Smart Cycling Complete class (once called Traffic Skills 101)
+      covers basic to advanced topics, bike handling, avoidance maneuvers and riding in traffic, with an on-bike part taught in person.'
+  - h: What you need
+    list:
+    - A bike that fits. Start with the saddle low enough to put your feet down; Cycling UK says to raise it once you pedal confidently, until there is a slight bend in your leg at the bottom of the stroke.
+    - 'A roadworthy bike. Bikeability''s checklist: tyres "as hard as an apple," two working brakes, a well-oiled chain, and the saddle and handlebars fixed on tight.'
+    - No bike? Some lessons lend one. Merton's group sessions and Bike New York's class provide bikes, TfL says your borough cycling team may lend you one, and Bikeability learners get free minutes on Beryl
+      hire bikes where they run.
+    - A helmet. The Highway Code (rule 59) says to wear one that meets current regulations, is the right size and is securely fastened; Cycling UK treats it as optional, and if worn the straps should be
+      tight enough and it should cover your forehead.
+    - Normal, comfortable clothes and sturdy shoes; Cycling UK suggests checking that trouser legs will not catch in the chain.
+  - h: Highway Code rules worth knowing before your first road ride
+    list:
+    - You must not cycle on the pavement (rule 64), and you must obey all traffic signs and lights (rule 69), including not crossing the stop line on red (rule 71).
+    - At night you must have a white front light, a red rear light and a red rear reflector (rule 60).
+    - Cycle lanes and tracks are there to use where they make your journey safer and easier, but you are not obliged to (rule 61).
+    - On quiet roads, in slow traffic and at junctions, ride in the center of your lane "to make yourself as clearly visible as possible"; on busy roads let faster traffic pass, keeping at least 0.5 meters
+      (about 1.6 feet) from the curb (rule 72).
+    - Look around before you move off, turn or stop, and leave about a door's width, or 1 meter (about 3 feet), when you pass parked cars (rule 67).
+    - Going straight ahead, you generally have priority over traffic turning into or out of a side road unless signs say otherwise (rule 76).
+  faq:
+  - q: Can you learn to ride a bike as an adult?
+    a: Yes. Bikeability says its instructors can get the most nervous riders pedaling in under an hour, and Bicycle Colorado says about 85% of adults in its classes are pedaling by the end of one session.
+  - q: Are adult cycling lessons free?
+    a: Sometimes. London boroughs offer free Cycle Skills lessons, Cardiff's are free to people who live, work or study there, and Bike New York's learn-to-ride class is free. Bikeability says adult training
+      in England is not currently funded, so elsewhere you may pay, for example £48 (about $61) an hour in West Sussex as last listed.
+  - q: How long does it take an adult to learn to ride a bike?
+    a: It varies. Cycling UK reports a first-time adult in West Yorkshire riding unaided round a car park within 15 minutes of his first lesson; classes such as Bike New York's last 2 hours, and Bicycle
+      Colorado invites anyone not yet pedaling back for a follow-up lesson.
+  - q: Do I need my own bike for a cycling lesson?
+    a: Not always. Some group sessions lend bikes and helmets, but many one-to-one lessons, such as West Sussex's, ask you to bring your own. Ask when you book.
+  - q: Is there Bikeability in Wales or Scotland?
+    a: Bikeability is not available in Wales, so ask your council; Cardiff, for example, teaches National Standard Levels 1 to 3. Scotland has Bikeability Scotland for children and adult courses through
+      Cycling Scotland.
+  - q: What is the balance bike method for adults?
+    a: 'You learn to balance before you pedal: saddle low, feet on the ground, scooting and gliding, sometimes with the pedals taken off. Once you can glide confidently, you start pedaling.'
+  sources:
+  - label: Bikeability, Cycle training for adults
+    url: https://www.bikeability.org.uk/get-cycling/cycle-training-for-adults/
+    checked: '2026-12-26'
+  - label: Bikeability, Find Cycle Training
+    url: https://www.bikeability.org.uk/find-cycle-training/
+    checked: '2026-12-26'
+  - label: Bikeability, FAQs (funding, roadworthy bike, Scotland and Wales)
+    url: https://bikeability.org.uk/get-cycling/faqs
+    checked: '2026-12-26'
+  - label: Bikeability, Level 3 CycleNow!
+    url: https://bikeability.org.uk/get-cycling/cycle-training-for-children/bikeability-level-3
+    checked: '2026-12-26'
+  - label: Transport for London, Cycle skills
+    url: https://www.tfl.gov.uk/cycle-skills
+    checked: '2026-12-26'
+  - label: Merton Council, Adult cycle training
+    url: https://merton.gov.uk/streets-parking-transport/road-safety/adult-cycle-training
+    checked: '2026-12-26'
+  - label: West Sussex County Council, One-to-one cycle training
+    url: https://www.westsussex.gov.uk/roads-and-travel/road-safety/one-to-one-cycle-training
+    checked: '2026-12-26'
+  - label: BCP Council, Bikeability cycle training for adults
+    url: https://www.bcpcouncil.gov.uk/roads-and-travel/travel-and-transport/bikeability-courses/bikeability-cycle-training-for-adults
+    checked: '2026-12-26'
+  - label: Cycling Scotland, Absolute beginners training
+    url: https://cycling.scot/cycle-training/new-to-cycling/absolute-beginners-training
+    checked: '2026-12-26'
+  - label: Cycling Scotland, Training for adults
+    url: https://cycling.scot/cycle-training/training-for-adults
+    checked: '2026-12-26'
+  - label: Cardiff Council, Adult cycle training
+    url: https://cardiff.gov.uk/adultcycletraining
+    checked: '2026-12-26'
+  - label: 'Cycling UK, Video guide: How to teach an adult to ride a bike'
+    url: https://www.cyclinguk.org/teaching-adults
+    checked: '2026-12-26'
+  - label: 'PeopleForBikes, First ride: teaching adults to bike'
+    url: https://www.peopleforbikes.org/news/first-ride-teaching-adults-to-bike
+    checked: '2026-12-26'
+  - label: Bicycle Colorado, Adult Learn to Ride class
+    url: https://www.bicyclecolorado.org/bike-news/ltr-adult/
+    checked: '2026-12-26'
+  - label: 'Bike New York, Bike Skills 101: Learn to Ride, Adults'
+    url: https://www.bike.nyc/education/classes/learn-to-ride-adults-2/
+    checked: '2026-12-26'
+  - label: League of American Bicyclists Learning Center, FAQs
+    url: https://learn.bikeleague.org/faqs
+    checked: '2026-12-26'
+  - label: 'GOV.UK, The Highway Code: Rules for cyclists (59 to 82)'
+    url: https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+    checked: '2026-12-26'
+  - label: 'Cycling UK, David: the 40 year old who went from non-rider to cyclist in 15 minutes'
+    url: https://www.cyclinguk.org/case-study/free-cycle-training-in-west-yorkshire
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: David Hall, West Yorkshire
+    line: Had never learned to ride, was riding unaided round a car park within 15 minutes of his first one-to-one lesson, and went on to plan the 170-mile Way of the Roses from Morecambe to Bridlington.
+    title: 'David: the 40 year old who went from non-rider to cyclist in 15 minutes'
+    outlet: Cycling UK
+    url: https://www.cyclinguk.org/case-study/free-cycle-training-in-west-yorkshire
+    checked: '2026-12-26'
+  related:
+  - try-an-e-bike
+  - learn-bike-maintenance
+  - join-a-guided-bike-ride
+  - ride-a-rail-trail
 - id: join-a-guided-bike-ride
   title: Join a guided group bike ride
   category: move
@@ -26301,17 +26519,44 @@
   company: others
   regions:
   - uk
-  why: British Cycling's Guided Rides are free local rides led by trained volunteer Ride Leaders who know the quiet lanes and the good cafe stops. Someone else handles the route and the navigation, which leaves you free to ride and talk.
+  - us
+  why: British Cycling's Guided Rides are free local rides led by trained volunteer Ride Leaders, and the longer ones often stop at a cafe. Someone else handles the route and the navigation, which leaves
+    you free to ride and talk.
   start:
-  - Search Find a Guided Ride on the Let's Ride website for rides near you.
-  - Pick a ride whose distance suits you and book a place online.
+  - Search Find a Guided Ride on the Let's Ride website for rides near you (in the US, look for a club's free group rides, such as Cascade Bicycle Club's Free Group Rides).
+  - Pick a ride whose level and distance suit you and book a place online.
   - Check your tyres and brakes the day before, and take a spare inner tube and water.
   links:
   - label: Let's Ride Guided Rides (British Cycling)
-    url: https://www.letsride.co.uk/guided-rides
+    url: https://letsride.co.uk/guided-rides
     region: uk
-    checked: '2026-10-07'
-  safety: Wear a helmet and follow the Ride Leader's instructions at junctions.
+    checked: '2026-12-26'
+  - label: Let's Ride ride finder (Guided Rides, Breeze and community group rides)
+    url: https://letsride.co.uk/rides
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Let''s Ride: Guided Ride levels (distance, time and speed)'
+    url: https://letsride.co.uk/ride-levels
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Breeze: free group bike rides for women (British Cycling)'
+    url: https://www.letsride.co.uk/thisgirlcan
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cycling UK: find a local group or cycling club'
+    url: https://www.cyclinguk.org/local-groups
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cascade Bicycle Club: Free Group Rides FAQ (no membership needed)'
+    url: https://cascade.org/rides-events/welcome-free-group-rides/free-group-rides-faq
+    region: us
+    checked: '2026-12-26'
+  - label: 'Cascade Bicycle Club: ride classifications (pace, terrain, regroups)'
+    url: https://cascade.org/node/235
+    region: us
+    checked: '2026-12-26'
+  safety: Follow the Ride Leader's instructions, especially at junctions, and tell them about any medical condition before you set off. Wear a helmet; it is compulsory for under-18s on Let's Ride rides
+    and on all Cascade rides. If anyone is badly hurt, call 999 (911 in the US).
   kit:
   - name: Cycle helmet
     why: check it fits snugly and sits level, two fingers above your eyebrows
@@ -26322,6 +26567,176 @@
   - name: Bike lights, front and rear
     why: for dull days and any ride that runs late
     url: https://www.amazon.co.uk/s?k=bike+lights+rechargeable+set
+  seo_title: 'Group bike rides near me: guided rides, levels and etiquette'
+  description: 'Free guided group bike rides in the UK and US: ride levels by distance and speed, who leads, how to book, etiquette and calls, and becoming a ride leader.'
+  detail:
+  - h: What a guided ride is like
+    p:
+    - British Cycling describes its Guided Rides as "free and friendly local rides, led by knowledgeable Ride Leaders," volunteers it trains, and you book them through the Let's Ride website. Its ride guide
+      says everyone rides at the same pace and no one is left behind. Tell the leader if you are new, if you are struggling or if you need to stop, and tell them before you leave the ride if you want to
+      go on ahead.
+    - On an Easygoing ride you need no fitness or group riding experience, and you should be able to get off and walk up any hill. Steady rides take around 2 to 3 hours, with short hills and some road riding
+      as a group, and longer ones often stop at a cafe. You need a bike in roadworthy condition and a helmet, and should dress for the weather; no special kit is required.
+  - h: Ride levels compared
+    table:
+      head:
+      - Level
+      - Distance
+      - Time
+      - Average speed
+      - Who it suits
+      rows:
+      - - Let's Ride Easygoing
+        - 3 to 6 miles (5 to 10 km)
+        - About 1 hour
+        - 5 to 6 mph (8 to 10 km/h)
+        - Complete beginners, returning or anxious riders, first-time group riders
+      - - Let's Ride Steady
+        - 6 to 20 miles (10 to 32 km)
+        - 2 to 2.5 hours
+        - 7 to 10 mph (11 to 16 km/h)
+        - Some bike handling and fitness; mostly quieter roads with occasional hills
+      - - Let's Ride Challenging
+        - 20 to 100 miles (32 to 161 km)
+        - 3.5 to 8.5 hours
+        - 11 to 16 mph (18 to 26 km/h)
+        - Good fitness, some group experience, confident handling; fewer stops
+      - - Cascade Easy / Leisurely
+        - Set by each ride
+        - Set by each ride
+        - Under 10 mph / 10 to 12 mph (under 16 / 16 to 19 km/h)
+        - The gentlest paces on Cascade's scale, measured on level ground
+      - - Cascade Steady / Moderate
+        - Set by each ride
+        - Set by each ride
+        - 12 to 14 mph / 14 to 16 mph (19 to 23 / 23 to 26 km/h)
+        - Roughly where Let's Ride Challenging sits
+      - - Cascade Brisk and faster
+        - Set by each ride
+        - Set by each ride
+        - 16 to 18 mph and up (26 km/h and up)
+        - Experienced riders; scale runs to Super Strenuous at 22+ mph
+    after: Let's Ride figures are from its ride levels page; its classification guide puts Easygoing at around 5 or 6 miles. Lining up the two scales is our own reading of the published speeds, and the
+      metric conversions are our arithmetic. A Let's Ride Easygoing ride is gentler than anything on Cascade's scale except Easy. Cascade also tags rides by terrain (mostly flat to hilly or off-road) and
+      by how often the leader regroups, from none to "stay together," and advises picking one pace slower than usual on a hilly ride.
+  - h: Ways to find a ride
+    table:
+      head:
+      - Program
+      - Where
+      - Who leads
+      - Cost (as last listed)
+      - Worth knowing
+      rows:
+      - - British Cycling Guided Rides
+        - Local rides listed on Let's Ride
+        - Trained volunteer Ride Leaders
+        - Free
+        - Book online; minimum ages range from 5 (Easygoing) to 11 (Challenging)
+      - - Breeze
+        - Via Let's Ride
+        - Volunteer Breeze Champions
+        - Free
+        - For women; Easygoing and Steady rides, plus guided mountain bike rides for 16+
+      - - Let's Ride community group rides
+        - Via the same ride finder
+        - The hosting club or group
+        - Free, as listed
+        - Some are open only to group members
+      - - Cycling UK member and affiliated groups
+        - Over 900 groups across the UK
+        - Group ride leaders
+        - Non-members welcome to try a ride
+        - Affiliated groups may ask you to pre-book or join
+      - - Cascade Bicycle Club Free Group Rides
+        - Rides listed on Cascade's own site
+        - Volunteer ride leaders
+        - Free; no membership needed
+        - Register online and sign a liability release; helmet required, closed-toe shoes advised; no aero bars
+    after: If you already know you want to ride with a club every week, see our page on joining a cycling club.
+  - h: Etiquette and the calls you will hear
+    list:
+    - 'Riding two abreast is allowed. The Highway Code (rule 66) says "you can ride two abreast and it can be safer to do so," but you should let drivers behind you overtake when it is safe. Cycling UK
+      adds: drop into single file on narrow or busy roads unless it would be unsafe.'
+    - Call out what you do. Cycling UK suggests shouting "Passing!" when you pass, and "Slowing!" or "Stopping!" if needed, with smooth, gentle moves rather than sudden ones. Point out potholes and other
+      hazards to the riders behind you. The leader should explain any jargon and hand signals they use.
+    - Leave space. Do not ride too close to other riders, and keep an eye on what those around you are doing.
+    - 'Do not worry about falling behind: Cycling UK says the group should wait for you at the next junction or the top of a climb.'
+    - Carry at least a spare inner tube, pump and tyre levers, a drink and a snack, a spare layer, and lights if you may be riding in the dark or poor visibility.
+    - On Let's Ride rides you must follow the Ride Leader's instructions, follow the Highway Code, and leave earphones and pets at home.
+  - h: Insurance, and becoming a ride leader
+    p:
+    - Let's Ride's terms say you take part at your own risk. Third-party liability cover through British Cycling applies only if you hold an individual Race Gold, Race Silver or Ride membership, so check
+      this before you ride regularly.
+    - Once you know the routine, you can lead rides yourself. An older British Cycling volunteer page (its web address dates it to 2020) described the training as one day for the Ride Leadership Award Level
+      1, plus half a day of online learning and half a day of first aid, for volunteers aged 18 or over who can lead at least eight Guided or Breeze rides a year. Cascade asks its ride leaders to be premium
+      members who have completed at least five of its Free Group Rides.
+  faq:
+  - q: Are British Cycling guided rides free?
+    a: Yes. Let's Ride describes its Guided Rides as free and easy to book, and Breeze rides for women are free too.
+  - q: How fast is a beginner group bike ride?
+    a: A Let's Ride Easygoing ride averages 5 to 6 mph (8 to 10 km/h) over 3 to 6 miles in about an hour. Cascade's Easy pace is under 10 mph (16 km/h) on level ground.
+  - q: Will I get dropped on a group ride?
+    a: Not on a guided ride. Let's Ride says no one is left behind and everyone rides at the same pace, and Cycling UK says the group should wait for you at the next junction or the top of a climb.
+  - q: Do I have to wear a helmet on a group ride?
+    a: On Let's Ride rides, helmets are compulsory for under-18s and strongly recommended for adults, and the Ride Leader has the final say. Cascade requires a helmet on all its rides.
+  - q: Can I go on a Cycling UK group ride without being a member?
+    a: Yes. Cycling UK says non-members are welcome to try riding with its groups, though affiliated groups may ask you to pre-book or join, so check first.
+  - q: Is it legal to ride two abreast in the UK?
+    a: Yes. The Highway Code says you can ride two abreast and it can be safer to do so, but you should let drivers behind overtake when it is safe.
+  sources:
+  - label: Let's Ride, Guided Rides
+    url: https://letsride.co.uk/guided-rides
+    checked: '2026-12-26'
+  - label: Let's Ride, Ride finder
+    url: https://letsride.co.uk/rides
+    checked: '2026-12-26'
+  - label: 'Let''s Ride, Guided Rides: choosing the right ride level'
+    url: https://letsride.co.uk/ride-levels
+    checked: '2026-12-26'
+  - label: Let's Ride, Our ride classification guide
+    url: https://letsride.co.uk/article/cycle-routes/ride-classification-guide
+    checked: '2026-12-26'
+  - label: Let's Ride, Terms and conditions for taking part in rides
+    url: https://letsride.co.uk/terms
+    checked: '2026-12-26'
+  - label: Let's Ride, Free bike rides for women (Breeze)
+    url: https://www.letsride.co.uk/thisgirlcan
+    checked: '2026-12-26'
+  - label: British Cycling, Volunteer for Breeze or Guided Rides
+    url: https://britishcycling.org.uk/coaching/article/20200417-Volunteer-ride-leaders-0
+    checked: '2026-12-26'
+  - label: Cycling UK, Local groups and cycling clubs
+    url: https://www.cyclinguk.org/local-groups
+    checked: '2026-12-26'
+  - label: Cycling UK, How to take part in a group ride
+    url: https://www.cyclinguk.org/article/how-take-part-group-ride
+    checked: '2026-12-26'
+  - label: 'GOV.UK, The Highway Code: Rules for cyclists (59 to 82)'
+    url: https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+    checked: '2026-12-26'
+  - label: Cascade Bicycle Club, Free Group Rides FAQ
+    url: https://cascade.org/rides-events/welcome-free-group-rides/free-group-rides-faq
+    checked: '2026-12-26'
+  - label: Cascade Bicycle Club, Ride classifications
+    url: https://cascade.org/node/235
+    checked: '2026-12-26'
+  - label: British Cycling, Inspirational Yorkshire volunteer Val toasts 1,000th ride - and counting
+    url: https://www.britishcycling.org.uk/article/20240212-womens-cycling-Inspirational-Yorkshire-volunteer-Val-toasts-1-000th-ride---and-counting-0
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: Val French, Yorkshire
+    line: A retired PE teacher who has been a Breeze Champion since the program began in 2011 and became the first Breeze Champion to lead 1,000 rides, supporting almost 5,000 women.
+    title: Inspirational Yorkshire volunteer Val toasts 1,000th ride - and counting
+    outlet: British Cycling
+    url: https://www.britishcycling.org.uk/article/20240212-womens-cycling-Inspirational-Yorkshire-volunteer-Val-toasts-1-000th-ride---and-counting-0
+    checked: '2026-12-26'
+  related:
+  - join-a-cycling-club
+  - cycle-confidence-lesson
+  - try-an-e-bike
+  - ride-a-rail-trail
 - id: tandem-skydive
   title: Make a tandem skydive
   category: move
@@ -26974,7 +27389,8 @@
   regions:
   - uk
   - us
-  why: A good guide hears a bird long before anyone sees it, and an hour beside one teaches more than a season with a field guide. Nature reserves and local bird groups lead walks for beginners, where the pleasure is as much in learning how to look as in what turns up.
+  why: Nature reserves and local bird groups run guided walks where beginners are welcome and someone who knows the birds helps you look, listen and put names to what you see. The RSPB's Exeter group even
+    gives newcomers their first walk free.
   start:
   - Use the RSPB reserve finder in the UK, or the Audubon Near You page in the US, to find a reserve, centre or chapter within reach.
   - Check that reserve's or chapter's own page for its next guided walk and book a place if booking is needed.
@@ -26983,11 +27399,39 @@
   - label: RSPB nature reserve finder (UK)
     url: https://www.rspb.org.uk/days-out/reserves
     region: uk
-    checked: '2026-10-07'
+    checked: '2026-12-26'
   - label: Audubon Near You (National Audubon Society centers, sanctuaries and chapters by state)
     url: https://www.audubon.org/about/audubon-near-you
     region: us
-    checked: '2026-10-07'
+    checked: '2026-12-26'
+  - label: 'RSPB: find a local group near you (UK, by region)'
+    url: https://www.rspb.org.uk/helping-nature/support-the-rspb/find-a-local-group-near-you
+    region: uk
+    checked: '2026-12-26'
+  - label: 'RSPB Arne: Birdwatching for Beginners guided walks (Dorset)'
+    url: https://events.rspb.org.uk/events/69490
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Hampshire County Council: Bird Watching for Beginners at Titchfield Haven'
+    url: https://www.hants.gov.uk/thingstodo/titchfield/things-to-do/whats-on/bird-watching-beginners-2026
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Kent Wildlife Trust: Guided walk, Winter birds (Sevenoaks)'
+    url: https://kentwildlifetrust.org.uk/events/guided-walk-winter-birds
+    region: uk
+    checked: '2026-12-26'
+  - label: 'NYC Bird Alliance (formerly NYC Audubon): outings and classes'
+    url: https://nycbirdalliance.org/events
+    region: us
+    checked: '2026-12-26'
+  - label: 'U.S. Fish and Wildlife Service: Billy Frank Jr. Nisqually National Wildlife Refuge walks and programs (Washington)'
+    url: https://www.fws.gov/locations/billy-frank-jr-nisqually-national-wildlife-refuge/events-walks-programs
+    region: us
+    checked: '2026-12-26'
+  - label: Merlin Bird ID by Cornell Lab (free app)
+    url: https://apps.apple.com/gb/app/id773457673
+    region: uk
+    checked: '2026-12-26'
   kit:
   - name: Binoculars (8x42)
     why: a common all-round size for birds and wildlife; try the weight before you buy
@@ -26995,6 +27439,159 @@
   - name: Bird field guide
     why: a pocket guide with pictures helps you put a name to what you saw
     url: https://www.amazon.co.uk/s?k=bird+field+guide+book
+  seo_title: 'Guided bird walks: what to expect and how to find one'
+  description: What a guided bird walk is like, the early starts, what to bring, which binoculars, the best seasons, and the costs of UK and US walks compared.
+  detail:
+  - h: What it's really like
+    p:
+    - 'A guided bird walk is slow. You stop often, stand still, watch and listen. REI calls it a "necessary slowness", and the advice Mass Audubon collected from experienced birders is to be quiet and patient
+      in one spot. Expect to cover little ground: the beginners'' walks we found last two to three hours, such as Titchfield Haven''s two-hour session (10am to midday) or Kent Wildlife Trust''s three-hour
+      winter walk (9:30am to 12:30pm), and RSPB Minsmere says most of its walks last about two and a half hours.'
+    - 'The hard parts are honest ones. Birds are most active from dawn to late morning, so many walks start early: the RSPB suggests being out around 5am to hear the dawn chorus, and US walks such as the
+      Nisqually refuge''s Wednesday Birding meet at 8am. Paths can be muddy, May mornings can still be cold, and some walks are cancelled at short notice if bad weather is forecast. Wear muted colors and
+      clothes that do not rustle, since REI notes birds may flee from bright colors, including white.'
+    - Beginners are expected. RSPB Arne's Birdwatching for Beginners walks say no previous experience is needed and cover optics and identification tips, and the RSPB's Exeter & District group says birdwatching
+      experience is not needed. One birder told Mass Audubon the birding community is "happy to share their knowledge," and its advice to new birders is that "you will learn the most being with others".
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Typical format
+      - Cost (as last listed)
+      rows:
+      - - RSPB local group (Exeter & District, Devon)
+        - Regular guided walks all year; just turn up unless booking is stated
+        - First walk free for newcomers; non-members then pay a small charge
+      - - RSPB Arne, Dorset
+        - 'Birdwatching for Beginners on Thursdays: optics and ID tips, then coffee and cake in the cafe'
+        - Price not shown; coffee and cake included in the ticket
+      - - RSPB Minsmere, Suffolk
+        - Guided walks of about 2.5 hours, with a hot drink after
+        - Price not shown; ticket includes reserve entry; binocular hire £5 or £7 (about $6 or $9) on the day
+      - - Hampshire County Council, Titchfield Haven
+        - Bird Watching for Beginners, 2 hours, ages 8 and over
+        - £10 (about $13) adult, £5 (about $6) child (March 2026 listing)
+      - - Kent Wildlife Trust, Sevenoaks
+        - Winter birds walk, 3 hours, adults only, beginners and improvers
+        - £8 (about $10) (January 2025 listing)
+      - - NYC Bird Alliance (formerly NYC Audubon), New York
+        - Outings around the city; most bird outings are free
+        - Mostly free; most paid outings $28 (about £22) members, $42 (about £33) non-members
+      - - Billy Frank Jr. Nisqually National Wildlife Refuge, Washington
+        - Wednesday Birding from 8am (join for as long as you like); 4th Saturday Birdwatching at 9am, about 4 hours
+        - Not stated; contact the refuge
+      - - American Museum of Natural History, Central Park
+        - Series of eight weekday walks led by ornithologists
+        - $80 (about £63) for the series (fall 2024 listing, sold out)
+    after: Prices are converted at 1 GBP = 1.28 USD (our arithmetic). Some walks sell out or need booking, and some reserve tickets cannot be refunded or moved, though Minsmere lets you send a friend in
+      your place.
+  - h: What to bring, and which binoculars
+    list:
+    - Binoculars if you have them. Both RSPB Arne and Minsmere let you hire a pair; at Minsmere, hire for early morning and evening walks is only available if pre-booked.
+    - Suitable outdoor clothing and sturdy shoes that can cope with mud, and a drink or snack if you want one.
+    - 'Optional: a small notebook and pen, a field guide or a phone with a free app such as Merlin Bird ID.'
+    - 'Leave the dog at home: Kent Wildlife Trust''s walk allows no dogs, and Minsmere and the Exeter RSPB group allow only assistance dogs.'
+  - h: What the numbers on binoculars mean
+    p:
+    - 'In 8x42, the first number is the magnification and the second is the diameter of the front (objective) lenses in millimeters. The RSPB says 8x or 10x is the best balance for birdwatching: 10x for
+      open country and big stretches of water, 8x for woodland, close views and dawn or dusk, because 8x gives a brighter image and is easier to hold steady. Audubon magazine''s guide goes lower still,
+      recommending six to eight power, and says objectives over 42mm are too heavy for most people to carry all day while under 30mm is not bright enough in poor light.'
+    - The RSPB puts starter binoculars at £50 to £150 (about $64 to $192), mid-level at £150 to £350 (about $192 to $448) and advanced above £350 (about $448). Most RSPB shops have pairs to try with no
+      pressure to buy, and Audubon suggests checking that you can reach the focus knob and see the whole view with your glasses on.
+  - h: The best seasons
+    p:
+    - 'Spring is the loudest season. The RSPB says the dawn chorus runs from mid-March to mid-June, builds from mid-April and peaks in early May, at its best just before and just after sunrise; International
+      Dawn Chorus Day is the first Sunday in May, which is 2 May 2027. Spring and fall bring migrating birds, REI notes, while winter has fewer species, which makes it a good time to learn the residents.
+      Winter wetland walks are worth the cold: Kent Wildlife Trust''s winter walk looks for flocks of siskin, redwing and brambling, and ducks such as shoveler, gadwall and wigeon.'
+    - On any walk, follow the code most groups share. Mass Audubon's Birding Code of Ethics asks birders not to play recordings to lure birds, to keep well back from nests and roosts, to stay on paths,
+      and never to enter private land without permission, and it puts the welfare of birds first.
+  faq:
+  - q: What do you bring on a guided bird walk?
+    a: Binoculars if you have them, outdoor clothing and sturdy shoes that can cope with mud, and a drink or snack. Some RSPB reserves, such as Arne and Minsmere, hire out binoculars.
+  - q: What time do bird walks start?
+    a: Usually in the morning, because birds are most active from dawn to late morning. The RSPB suggests being out around 5am for the spring dawn chorus, and most other walks we found meet between 8am
+      and 10am.
+  - q: Are guided bird walks free?
+    a: Many are. NYC Bird Alliance says most of its bird outings are free, and the RSPB Exeter group gives newcomers their first walk free. Reserve walks often charge, such as £10 (about $13) at Titchfield
+      Haven (March 2026 listing).
+  - q: What binoculars are best for birdwatching beginners?
+    a: The RSPB says 8x or 10x is the best balance, with 8x brighter and easier to hold steady in woodland and at dawn or dusk. It puts starter pairs at £50 to £150 (about $64 to $192).
+  - q: Do I need experience to go on a bird walk?
+    a: No. RSPB Arne's beginners' walks say no previous experience is needed, and the RSPB Exeter group says birdwatching experience is not needed.
+  - q: When is the best time of year for a bird walk?
+    a: Spring for birdsong, with the dawn chorus peaking in early May, and spring and fall for migrants. Winter has fewer species, which makes the year-round residents easier to learn.
+  sources:
+  - label: RSPB, UK nature reserves
+    url: https://www.rspb.org.uk/days-out/reserves
+    checked: '2026-12-26'
+  - label: RSPB, Find a local group near you
+    url: https://www.rspb.org.uk/helping-nature/support-the-rspb/find-a-local-group-near-you
+    checked: '2026-12-26'
+  - label: RSPB Exeter & District Local Group, Get involved
+    url: https://group.rspb.org.uk/exeter/get-involved/
+    checked: '2026-12-26'
+  - label: RSPB Arne, Birdwatching for Beginners
+    url: https://events.rspb.org.uk/events/69490
+    checked: '2026-12-26'
+  - label: RSPB Minsmere, guided walk event page
+    url: https://events.rspb.org.uk/events/98260
+    checked: '2026-12-26'
+  - label: RSPB, The Dawn Chorus 2026
+    url: https://www.rspb.org.uk/whats-happening/news/the-dawn-chorus-all-you-need-to-know-about-natures-big-show
+    checked: '2026-12-26'
+  - label: RSPB Shop, How to choose the best binoculars for bird watching
+    url: https://shopping.rspb.org.uk/page/how-to-choose-binoculars-for-bird-watching
+    checked: '2026-12-26'
+  - label: Hampshire County Council, Bird Watching for Beginners at Titchfield Haven
+    url: https://www.hants.gov.uk/thingstodo/titchfield/things-to-do/whats-on/bird-watching-beginners-2026
+    checked: '2026-12-26'
+  - label: 'Kent Wildlife Trust, Guided walk: Winter birds'
+    url: https://kentwildlifetrust.org.uk/events/guided-walk-winter-birds
+    checked: '2026-12-26'
+  - label: Audubon magazine, How to Choose Your Binoculars
+    url: https://www.audubon.org/magazine/how-choose-your-binoculars
+    checked: '2026-12-26'
+  - label: Mass Audubon, Birding Code of Ethics
+    url: https://www.massaudubon.org/places-to-explore/activities/birds-birding/birding-code-of-ethics
+    checked: '2026-12-26'
+  - label: Mass Audubon, Experienced birders give advice to new birders
+    url: https://www.massaudubon.org/news/latest/experienced-birders-give-advice-to-new-birders
+    checked: '2026-12-26'
+  - label: REI, Bird-Watching for Beginners
+    url: https://www.rei.com/learn/expert-advice/beginner-bird-watching.html
+    checked: '2026-12-26'
+  - label: NYC Bird Alliance, Outings & Classes
+    url: https://nycbirdalliance.org/events
+    checked: '2026-12-26'
+  - label: U.S. Fish and Wildlife Service, Billy Frank Jr. Nisqually NWR events, walks and programs
+    url: https://www.fws.gov/locations/billy-frank-jr-nisqually-national-wildlife-refuge/events-walks-programs
+    checked: '2026-12-26'
+  - label: American Museum of Natural History, Bird Walks in Central Park
+    url: https://www.amnh.org/calendar/bird-walks-central-park
+    checked: '2026-12-26'
+  - label: Audubon Near You (state view)
+    url: https://www.audubon.org/about/audubon-near-you?state=VA
+    checked: '2026-12-26'
+  - label: App Store, Merlin Bird ID by Cornell Lab
+    url: https://apps.apple.com/gb/app/id773457673
+    checked: '2026-12-26'
+  - label: AARP Iowa, Dennis Thompson - AARP Iowa Hidden Gem
+    url: https://local.aarp.org/news/dennis-thompson-aarp-iowa-hidden-gem-ia-2021-05-24.html
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: Dennis "Denny" Thompson, Johnston, Iowa
+    line: Led his first monthly bird walks for the Des Moines Audubon Society nearly 30 years before this 2021 profile and was still leading them, as well as teaching birding classes and mentoring other
+      birders.
+    title: Dennis Thompson - AARP Iowa Hidden Gem
+    outlet: AARP Iowa
+    url: https://local.aarp.org/news/dennis-thompson-aarp-iowa-hidden-gem-ia-2021-05-24.html
+    checked: '2026-12-26'
+  related:
+  - first-ebird-checklist
+  - big-garden-birdwatch
+  - christmas-bird-count
+  - go-on-a-bat-walk
 - id: big-butterfly-count
   title: Count butterflies for the Big Butterfly Count
   category: explore
@@ -27007,7 +27604,9 @@
   season: Summer
   regions:
   - uk
-  why: Fifteen minutes in a sunny spot, counting the butterflies and day-flying moths that pass, becomes a record in a UK-wide survey run by the charity Butterfly Conservation. A garden is not required, since a balcony, park or churchyard will do, and a count of nothing at all counts as useful data.
+  - us
+  why: Fifteen minutes in a sunny spot, counting the butterflies and day-flying moths that pass, becomes a record in a UK-wide survey run by the charity Butterfly Conservation. A garden is not required,
+    since a balcony, park or cemetery will do, and a count of nothing at all counts as useful data.
   start:
   - Read Butterfly Conservation's questions-and-answers page to see how the count works and when it runs.
   - Download the free Big Butterfly Count app or the free identification guide for the target species.
@@ -27016,11 +27615,218 @@
   - label: Butterfly Conservation, Big Butterfly Count questions answered (official organiser)
     url: https://butterfly-conservation.org/news-and-blog/your-big-butterfly-count-questions-answered
     region: uk
-    checked: '2026-10-07'
+    checked: '2026-12-26'
+  - label: 'Butterfly Conservation: Big Butterfly Count results 2026 (and 2027 dates)'
+    url: https://butterfly-conservation.org/news-and-blog/big-butterfly-count-results-2026-heatwaves-help-butterflies-but-could-kill
+    region: uk
+    checked: '2026-12-26'
+  - label: Big Butterfly Count app (free, App Store)
+    url: https://apps.apple.com/app/id658158833
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Butterfly Conservation: Garden Butterfly Survey (year-round) FAQs'
+    url: https://gardenbutterflysurvey.org/faq-page
+    region: uk
+    checked: '2026-12-26'
+  - label: 'North American Butterfly Association: Butterfly Counts'
+    url: https://naba.org/butterfly-counts/
+    region: us
+    checked: '2026-12-26'
+  - label: 'Peggy Notebaert Nature Museum: Illinois Butterfly Monitoring Network'
+    url: https://naturemuseum.org/cas/community-science/butterfly-monitoring
+    region: us
+    checked: '2026-12-26'
+  - label: 'National Park Service: Yosemite Annual Butterfly Count'
+    url: https://www.nps.gov/yose/learn/nature/butterflycount.htm
+    region: us
+    checked: '2026-12-26'
   kit:
   - name: Butterfly field guide
     why: pictures to put a name to what you see
     url: https://www.amazon.co.uk/s?k=butterfly+identification+guide
+  - name: Close-focus binoculars
+    why: for a closer look at a butterfly on a flower without disturbing it
+    url: https://www.amazon.co.uk/s?k=close+focus+binoculars
+  seo_title: 'Big Butterfly Count 2027: dates, how to count, results'
+  description: The Big Butterfly Count 2027 dates, how to do a 15-minute count, the top species of 2026 with numbers, and the US butterfly counts compared.
+  detail:
+  - h: How the count works
+    p:
+    - Butterfly Conservation gives the next count as Friday 9 July to Sunday 1 August 2027, as last listed; the 2026 count ran from 17 July to 9 August. You spend 15 minutes in any sunny outdoor space,
+      a garden, park or patch of countryside, and count the butterflies and day-flying moths you see. You do not need to be an expert, and you log what you saw in the free Big Butterfly Count app or on
+      the Big Butterfly Count website.
+    - How you count depends on whether you sit or walk. Discover Wildlife's guide explains that in a fixed spot you record the most of each species you can see at one time, so three red admirals together
+      on a buddleia count as 3, but one seen several times counts as 1. On a walk, you add up each species seen during the 15 minutes. Most butterflies fly only on sunny, calm days or overcast days above
+      20°C (68°F), and sightings tail off in the late afternoon.
+    - You can do as many counts as you like, on different days and in different places, and a count of nothing is still worth sending in, because it shows where butterflies are scarce.
+  - h: The top 10 species in the 2026 count
+    table:
+      head:
+      - Rank
+      - Species
+      - Counted in 2026
+      - Change on 2025
+      rows:
+      - - '1'
+        - Small White
+        - 281,634
+        - -13%
+      - - '2'
+        - Gatekeeper
+        - 211,029
+        - +17%
+      - - '3'
+        - Large White
+        - 190,295
+        - -39%
+      - - '4'
+        - Red Admiral
+        - 141,178
+        - -13%
+      - - '5'
+        - Meadow Brown
+        - 134,335
+        - -6%
+      - - '6'
+        - Painted Lady
+        - 85,508
+        - +335%
+      - - '7'
+        - Common Blue
+        - 54,430
+        - +17%
+      - - '8'
+        - Peacock
+        - 54,414
+        - -3%
+      - - '9'
+        - Holly Blue
+        - 43,849
+        - +221%
+      - - '10'
+        - Small Tortoiseshell
+        - 33,123
+        - -30%
+    after: Figures from Butterfly Conservation's 2026 results. In all, 101,565 people counted 1,381,447 butterflies and moths, which Butterfly Conservation's Head of Science, Professor Richard Fox, called
+      the second best year in the count's 16-year history. That works out at about 14 butterflies per participant (our arithmetic).
+  - h: What the 2026 results mean for 2027
+    p:
+    - The summer of 2026 was, in Richard Fox's words, "one of the hottest, driest summers on record", and by August more than 70% of England was in drought. Sunshine helped the adults, and no species had
+      its worst year, but Butterfly Conservation warns that drought-stressed caterpillars and their food plants suffered, and that the full effect should show in 2027. Fox points to the droughts of 1976
+      and 1995, after which some species never fully recovered. If you count in 2027, remember that Butterfly Conservation treats even a count of nothing as useful data.
+    - Not all the news was good even in 2026. The Small Tortoiseshell has declined 66% since the count began, and Speckled Wood, Green-veined White and Ringlet had below-average counts, down 44%, 54% and
+      39% since 2011.
+  - h: Telling the look-alikes apart
+    list:
+    - Large White and Small White both have plain creamy underwings; the Large White has more black on its wingtips.
+    - 'Green-veined White: greyish-green lines run along the veins to the wing edge.'
+    - 'Common Blue: males have metallic blue upperwings, and the underwing has orange specks below a clear black edge; Holly Blue is a similar size but its underwing has small black dots.'
+    - 'Meadow Brown: abundant in grassy places, with black dots on its wings. Ringlet: known by its bobbing flight, which it keeps up even in fog.'
+    - 'Size helps: Red Admiral is one of the larger species, at 67 to 72mm (about 2.6 to 2.8 inches) across, while Small Copper is only 32 to 35mm (about 1.3 to 1.4 inches).'
+  - h: The UK count and US butterfly counts compared
+    table:
+      head:
+      - Count
+      - When
+      - How long
+      - Who can join
+      - Cost (as last listed)
+      rows:
+      - - Big Butterfly Count (Butterfly Conservation, UK)
+        - 9 July to 1 August 2027
+        - 15 minutes, as often as you like
+        - 'Anyone, anywhere sunny: garden, park or countryside'
+        - Free
+      - - Garden Butterfly Survey (Butterfly Conservation, UK)
+        - All year
+        - No set schedule; at least monthly helps
+        - Anyone with regular access to a garden or allotment
+        - No cost stated
+      - - NABA 4th of July Butterfly Count (US)
+        - One day between June 1 and July 31 (spring and fall counts too)
+        - One day, inside a circle 15 miles (24 km) across
+        - Open to the public; contact the count compiler
+        - $3 (about £2) per participant, payable to NABA
+      - - Yosemite Annual Butterfly Count (NPS, with NABA)
+        - Monday 26 July 2027
+        - One day, teams in assigned zones, results compiled in the evening
+        - Has included professional lepidopterists and young naturalists
+        - Not stated
+      - - Illinois Butterfly Monitoring Network (US)
+        - Memorial Day to the first week of August
+        - At least six visits to your assigned route a season
+        - Beginners and intermediate volunteers, after a spring training workshop
+        - No fees mentioned
+    after: The UK count is a quick snapshot anyone can do alone; the North American Butterfly Association (NABA) counts are group days out, run in the US, Canada and Mexico since 1993, with about 450 held
+      each year. NABA says the $3 fee is paid to it by each count's compiler for all participants; the Carolina Butterfly Society describes it as $3 per participant, payable to NABA.
+  faq:
+  - q: When is the Big Butterfly Count 2027?
+    a: Butterfly Conservation lists Friday 9 July to Sunday 1 August 2027. Check its site before you plan around those dates.
+  - q: How do you do the Big Butterfly Count?
+    a: Spend 15 minutes in a sunny spot counting the butterflies and day-flying moths you see, then submit your count in the free app or on the website. In one spot, record the most of each species seen
+      at one time.
+  - q: What if I see no butterflies in the Big Butterfly Count?
+    a: Submit the count anyway. A count of nothing shows where butterflies are scarce, which is useful data.
+  - q: Can I do more than one Big Butterfly Count?
+    a: Yes. You can do several counts on different days and in different places during the count period.
+  - q: What was the most common butterfly in the 2026 Big Butterfly Count?
+    a: The Small White, with 281,634 counted, ahead of the Gatekeeper and the Large White. Painted Lady numbers rose 335% on 2025.
+  - q: Is there a butterfly count in the US?
+    a: Yes. The North American Butterfly Association runs one-day counts, including the 4th of July Butterfly Counts held between June 1 and July 31. Find a count near you and contact its compiler to join.
+  sources:
+  - label: Butterfly Conservation, Big Butterfly Count results 2026
+    url: https://butterfly-conservation.org/news-and-blog/big-butterfly-count-results-2026-heatwaves-help-butterflies-but-could-kill
+    checked: '2026-12-26'
+  - label: Butterfly Conservation, Big Butterfly Count 2026 is go!
+    url: https://butterfly-conservation.org/news-and-blog/big-butterfly-count-2026-is-go
+    checked: '2026-12-26'
+  - label: 'Butterfly Conservation, Big Butterfly Count: a written guide to spotting our species'
+    url: https://www.butterfly-conservation.org/news-and-blog/big-butterfly-count-a-written-guide-to-spotting-our-species
+    checked: '2026-12-26'
+  - label: Butterfly Conservation, Keep on counting (more than one count)
+    url: https://www.butterfly-conservation.org/news-and-blog/keep-on-counting
+    checked: '2026-12-26'
+  - label: 'Discover Wildlife, Big Butterfly Count: how to take part and species to spot'
+    url: https://www.discoverwildlife.com/garden-advice/how-to/watch-wildlife/big-butterfly-count-how-to-take-part-and-species-to-spot
+    checked: '2026-12-26'
+  - label: App Store, Big Butterfly Count
+    url: https://apps.apple.com/app/id658158833
+    checked: '2026-12-26'
+  - label: Garden Butterfly Survey, FAQs
+    url: https://gardenbutterflysurvey.org/faq-page
+    checked: '2026-12-26'
+  - label: North American Butterfly Association, Butterfly Counts
+    url: https://naba.org/butterfly-counts/
+    checked: '2026-12-26'
+  - label: North American Butterfly Association, Butterfly Counts Participant Fee
+    url: https://naba.org/support/butterfly-counts-participant-fee/
+    checked: '2026-12-26'
+  - label: Carolina Butterfly Society, NABA Butterfly Counts FAQs
+    url: https://carolinabutterflysociety.org/?p=639
+    checked: '2026-12-26'
+  - label: National Park Service, Yosemite Annual Butterfly Count
+    url: https://www.nps.gov/yose/learn/nature/butterflycount.htm
+    checked: '2026-12-26'
+  - label: Peggy Notebaert Nature Museum, Illinois Butterfly Monitoring Network
+    url: https://naturemuseum.org/cas/community-science/butterfly-monitoring
+    checked: '2026-12-26'
+  - label: 'Butterfly Conservation, North East: National Award For Teesdale Naturalist'
+    url: https://www.butterfly-conservation.org/news-and-blog/north-east-national-award-for-teesdale-naturalist
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: Ian Findlay, Barnard Castle, County Durham
+    line: Had counted and recorded butterflies and moths for more than 40 years when this 2015 article was written, walking the same route once a week from the beginning of April to the end of September,
+      and won an Outstanding Volunteer Award from Butterfly Conservation.
+    title: 'North East: National Award For Teesdale Naturalist'
+    outlet: Butterfly Conservation
+    url: https://www.butterfly-conservation.org/news-and-blog/north-east-national-award-for-teesdale-naturalist
+    checked: '2026-12-26'
+  related:
+  - city-nature-challenge
+  - dig-a-wildlife-pond
+  - go-on-a-guided-bird-walk
+  - wildlife-trust-volunteer
 - id: great-backyard-bird-count
   picks: binoculars
   title: Join the Great Backyard Bird Count
@@ -234120,3 +234926,1408 @@
   - ride-the-glacier-express
   - ride-the-trans-canada-train
   hub: great-train-rides
+- id: learn-kumiko
+  title: Learn kumiko, Japanese wooden lattice work
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Kumiko is the Japanese art of fitting thin strips of wood into delicate lattice patterns without nails or glue. Beginners' classes in the UK and US send you home with a finished piece, such as a
+    trivet, an ornament or a small lamp.
+  start:
+  - Look for a kumiko class at a woodworking school or craft school; one-day and single-evening classes exist for beginners.
+  - Check what you will make and whether tools and wood are included, and whether the class expects you to be comfortable with chisels.
+  - Bring safety glasses and wear closed-toe shoes if the class uses a woodshop.
+  links:
+  - label: 'The Goodlife Centre: Kumiko Woodwork Lamp evening course (London)'
+    url: https://www.thegoodlifecentre.co.uk/kumiko-lamp/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Williams & Cleal: Kumiko One Day Workshop (Somerset), via ClassBento'
+    url: https://classbento.co.uk/kumiko-one-day-workshop?gift_first=1
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Shelburne Craft School: Kumiko Ornament (Vermont)'
+    url: https://shelburnecraftschool.coursestorm.com/course/kumiko-ornament?page=16
+    region: us
+    checked: '2026-12-26'
+  - label: 'Resobox: Kumiko woodworking class (New York City), via ClassBento'
+    url: https://classbento.com/kumiko-woodworking-class-japanese-wood-joinery-new-york-city
+    region: us
+    checked: '2026-12-26'
+  safety: Kumiko classes use chisels, saws and sometimes a table saw. Bainbridge Artisan Resource Network's 2024 class, for example, asks students to wear safety glasses and closed-toe shoes, tie back long
+    hair and avoid dangling clothing and jewelry.
+  seo_title: 'Kumiko classes for beginners: what you make and cost'
+  description: What a beginners' kumiko class teaches, what you take home, which tools are used and what one-day and evening courses cost in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Kumiko is fine, patient work. Resobox in New York describes it as assembling delicate wooden lattices without nails or glue, and its reviews note that the wood is fragile, so a light touch helps.
+      In two hours you practice the asa-no-ha, rindo and goma patterns and make a small two-panel folding screen.
+    - Longer classes go further into the cutting. Williams & Cleal's one-day workshop in Somerset starts with a practice cross-halving frame before you make a kumiko trivet. Shelburne Craft School's ornament
+      class covers jigs and methods for making the patterns and asks that students be comfortable with hand tools and chisels.
+    - The Goodlife Centre's six-evening course in London covers setting out and cutting traditional kumiko designs with traditional Japanese tools, and you make a lamp with a walnut frame and a small basswood
+      screen backed with shoji paper. It is aimed at absolute beginners.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - The Goodlife Centre, London
+        - Six Monday evenings; tools, materials and an LED tea light included; you make a lamp
+        - £390 (about $499)
+      - - Williams & Cleal, Somerset (via ClassBento)
+        - One 8-hour day; you make a trivet; beginners welcome
+        - £210 (about $269)
+      - - Shelburne Craft School, Vermont
+        - One 5-hour Sunday class; you make an ornament
+        - $85 (about £66)
+      - - Resobox, New York City (via ClassBento)
+        - Two hours; all wood, tools and materials provided; you make a folding screen
+        - $169 (about £132)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is kumiko woodworking?
+    a: It is the traditional Japanese art of assembling delicate wooden lattices without nails or glue, used in screens and decorative panels.
+  - q: Do I need woodworking experience for a kumiko class?
+    a: Not for most beginners' classes. Resobox says no experience is needed and the Goodlife Centre's course is aimed at absolute beginners, though Shelburne Craft School asks that students be comfortable
+      with hand tools and chisels.
+  - q: What do you make in a kumiko class?
+    a: Usually one small piece. Classes listed here make a trivet, an ornament, a small folding screen or a lamp.
+  - q: How much does a kumiko class cost?
+    a: As last listed, from $85 (about £66) for a five-hour class in Vermont to £390 (about $499) for a six-evening course in London.
+  sources:
+  - label: The Goodlife Centre, Kumiko Woodwork Lamp
+    url: https://www.thegoodlifecentre.co.uk/kumiko-lamp/
+    checked: '2026-12-26'
+  - label: ClassBento, Kumiko One Day Workshop (Williams & Cleal)
+    url: https://classbento.co.uk/kumiko-one-day-workshop?gift_first=1
+    checked: '2026-12-26'
+  - label: Shelburne Craft School, Kumiko Ornament
+    url: https://shelburnecraftschool.coursestorm.com/course/kumiko-ornament?page=16
+    checked: '2026-12-26'
+  - label: ClassBento, Kumiko Woodworking Class (Resobox)
+    url: https://classbento.com/kumiko-woodworking-class-japanese-wood-joinery-new-york-city
+    checked: '2026-12-26'
+  - label: Bainbridge Artisan Resource Network, Explore Kumiko Woodworking (2024 listing, safety)
+    url: https://create.bainbridgebarn.org/event/explore-kumiko-woodworking-156214
+    checked: '2026-12-26'
+  kit:
+  - name: Japanese pull saw
+    why: for cutting thin strips and halving joints
+    url: https://www.amazon.co.uk/s?k=japanese+pull+saw+fine+cut
+  - name: Kumiko jig
+    why: for cutting the repeat angles that lattice patterns need
+    url: https://www.amazon.co.uk/s?k=kumiko+jig
+  - name: Safety glasses
+    why: eye protection in the woodshop
+    url: https://www.amazon.co.uk/s?k=safety+glasses+woodwork
+  related:
+  - learn-japanese-joinery
+  - learn-marquetry
+  - learn-woodworking
+  - try-woodblock-printing
+- id: learn-sgraffito
+  title: Learn sgraffito, scratching designs through slip on pottery
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Sgraffito means painting colored slip or underglaze onto a leather-hard pot and then carving a design through it, so the contrasting clay beneath shows through. Beginners' evening workshops need
+    no throwing skills; some even start you on a premade bowl.
+  start:
+  - Look for a sgraffito workshop at a pottery studio, arts center or adult education college; some evening classes supply a premade bowl.
+  - Bring a picture or pattern you would like to carve; Sawtooth invites students to bring pictures for design reference.
+  - Ask when you can collect your piece; kiln firing usually takes about three weeks.
+  links:
+  - label: 'The Art House, Wakefield: Sgraffito Plates workshop'
+    url: https://the-arthouse.org.uk/workshops/the-homeware-series-sgraffitoplates/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'City Lit: Ceramics as a canvas, traditional slip decoration (London)'
+    url: https://www.citylit.ac.uk/courses/ceramics-as-a-canvas-traditional-slip-decoration-and-surface-treatments-in-clay
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Wisconsin Union: Satisfying Sgraffito (Madison)'
+    url: https://union.wisc.edu/events-and-activities/event-calendar/event/satisfying-sgraffito
+    region: us
+    checked: '2026-12-26'
+  - label: 'Sawtooth: Sgraffito Workshop with Dodie Campbell'
+    url: https://sawtooth.org/class-detail/2301-sgraffito-workshop-with-dodie-campbell/34881
+    region: us
+    checked: '2026-12-26'
+  seo_title: 'Sgraffito pottery classes: what you learn and cost'
+  description: How sgraffito works, what a beginners' sgraffito workshop includes, when you get your fired piece back, and what UK and US classes cost as last listed.
+  detail:
+  - h: How sgraffito works
+    p:
+    - Glendale Community College's ceramics study guide sets out the steps. Coat a trimmed, leather-hard pot with colored slip, let it dry to the touch, add a second coat, then carve your design, lightly
+      at first with a needle tool. The piece is bisque fired and finished with a clear or semi-transparent glaze so the contrast shows.
+    - Beginners' workshops keep the making simple. At the Art House in Wakefield you shape a plate by hand and carve through colored slips on it, and the studio team glazes and fires it for you to collect
+      within three weeks. At the Wisconsin Union's class you start with a premade leather-hard bowl, apply underglaze and carve through it.
+    - Longer courses teach it alongside other slip work. City Lit's six-week Saturday course lists it (spelled scraffito) among traditional slip decoration techniques, and Sawtooth's workshop asks you to
+      bring one or two leather-hard pieces of your own to decorate.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - The Art House, Wakefield
+        - One 2.5-hour evening; materials, glazing and firing included; for beginners
+        - £45 (about $58)
+      - - City Lit, London
+        - Six Saturdays, slip decoration and surface treatments; clay charged extra
+        - £549, or £439 senior and £357 concession (2024 listing)
+      - - Wisconsin Union, Madison
+        - One 3-hour evening on a premade bowl; return about three weeks later for the fired piece
+        - $65 (about £51) (February 2026 listing, sold out)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD. City Lit charges £2.50 per 500g for clay, and says its course suits people new to ceramics as well as those with some experience.
+  faq:
+  - q: What is sgraffito in pottery?
+    a: A decorating technique in which colored slip or underglaze is applied to a leather-hard pot and a design is carved through it to reveal the clay underneath.
+  - q: Do I need pottery experience for a sgraffito class?
+    a: Not for a beginners' workshop. The Art House says its class suits adults who are complete beginners, and the Wisconsin Union gives you a premade bowl to carve.
+  - q: When do I get my sgraffito piece back?
+    a: After firing, usually about three weeks later. The Art House says to collect within three weeks, and the Wisconsin Union asks students to return about three weeks after the class.
+  - q: What tool do you use for sgraffito?
+    a: Glendale Community College's study guide uses a needle tool for the first light carving.
+  sources:
+  - label: The Art House, The Homeware Series, Sgraffito Plates
+    url: https://the-arthouse.org.uk/workshops/the-homeware-series-sgraffitoplates/
+    checked: '2026-12-26'
+  - label: City Lit, Ceramics as a canvas, traditional slip decoration and surface treatments in clay
+    url: https://www.citylit.ac.uk/courses/ceramics-as-a-canvas-traditional-slip-decoration-and-surface-treatments-in-clay
+    checked: '2026-12-26'
+  - label: Wisconsin Union, Satisfying Sgraffito
+    url: https://union.wisc.edu/events-and-activities/event-calendar/event/satisfying-sgraffito
+    checked: '2026-12-26'
+  - label: Sawtooth, Sgraffito Workshop with Dodie Campbell
+    url: https://sawtooth.org/class-detail/2301-sgraffito-workshop-with-dodie-campbell/34881
+    checked: '2026-12-26'
+  - label: Glendale Community College, Sgraffito study guide
+    url: https://glendale.edu/academics/academic-divisions/visual-performing-arts/ceramics/study-guides/sgraffito.html
+    checked: '2026-12-26'
+  kit:
+  - name: Sgraffito carving tools
+    why: fine loop and needle tools for carving through slip
+    url: https://www.amazon.co.uk/s?k=sgraffito+carving+tools+pottery
+  - name: Underglaze set
+    why: colored layers to carve through on bisque or leather-hard clay
+    url: https://www.amazon.co.uk/s?k=pottery+underglaze+set
+  related:
+  - try-pottery-on-the-wheel
+  - paint-your-own-pottery
+  - join-a-community-pottery-studio
+  - learn-slip-casting
+- id: learn-hand-engraving
+  title: Learn hand engraving on metal
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Hand engravers cut lines, lettering and shading into metal with sharp hand tools called gravers, decorating jewelry, knives, firearms and other precious objects. The Goldsmiths' Centre says a small
+    number of professionals still practice it across the UK, and short courses in London, Birmingham and the US teach beginners to set up and sharpen the tools and make their first cuts.
+  start:
+  - Choose a short course; some are for complete beginners and some expect basic jewelry bench skills.
+  - Check whether tools are provided or whether you must buy gravers and a handle first.
+  - Practice on copper before moving to silver; the UK beginners' courses listed here supply copper.
+  links:
+  - label: 'British Academy of Jewellery (BAJ): Basic Hand Engraving (Birmingham or London)'
+    url: https://baj.ac.uk/product/jewellery-bench-skills-basic-hand-engraving/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'City Lit: Introduction to engraving (London)'
+    url: https://www.citylit.ac.uk/courses/introduction-to-engraving
+    region: uk
+    checked: '2026-12-26'
+  - label: 'West Dean College: Hand engraving and carving on metal with Angus McFadyen'
+    url: https://www.westdean.ac.uk/short-courses/slw40627-hand-engraving-and-carving-on-metal
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Griffin & Howe with GRS: Basic Metal Engraving Class (New Jersey)'
+    url: https://griffinhowe.com/product/basic-metal-engraving-class-with-lee-griffiths/
+    region: us
+    checked: '2026-12-26'
+  - label: 'Marc Adams School: Introduction to Metal Engraving'
+    url: https://www.marcadams.com/workshop/introduction-metal-engraving-michael-dubber/
+    region: us
+    checked: '2026-12-26'
+  safety: Gravers are kept razor sharp, and BAJ's beginners' course covers the health and safety of working with sharp implements. Wear sensible shoes; City Lit bans sandals and open shoes in its jewelry
+    studio.
+  seo_title: 'Hand engraving classes for beginners: UK and US'
+  description: What a beginners' hand engraving course covers, from sharpening gravers to cutting copper, who it suits, and UK and US costs as last listed.
+  detail:
+  - h: What you learn first
+    p:
+    - Most of a first course is setting up and sharpening the tool, then simple cuts. BAJ's beginners' course, listed as two days, covers setting up your engraving tool and keeping it sharp, preparing metal,
+      transferring an image and making basic cuts, and you produce six engraved copper panels. No experience is needed and all tools are provided.
+    - City Lit's three-evening course covers using and sharpening engraving tools, preparing metal, and scribing simple shapes and lettering, but it is aimed at intermediate jewelry students. West Dean's
+      course with silversmith and engraver Angus McFadyen suits beginners and covers setting up a new tool, transferring a design and holding your work.
+    - In the US, some courses teach air-powered engraving. Marc Adams School's two-day course covers the basics of air-powered hand engraving, and Griffin & Howe's five-day class uses GRS equipment, is
+      for first-time engravers and covers equipment setup, tool sharpening and geometry, shading, backgrounds and basic wire inlay.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - BAJ, Birmingham or London
+        - Two days for beginners (the overview also says three); tools and materials provided
+        - £300 to £325 (the page shows both), about $384 to $416
+      - - City Lit, London
+        - Three evenings, June 2027; for intermediate jewelry students
+        - £159, or £127 senior and £103 concession
+      - - Griffin & Howe with GRS, New Jersey
+        - Five days for first-time engravers, GRS equipment
+        - $1,675 (about £1,309) plus sales tax
+      - - Marc Adams School
+        - Two days, air-powered engraving; grind your own gravers (June 2026, completed)
+        - $550 plus $45 materials (about £465 in total)
+    after: Conversions and totals are our arithmetic at 1 GBP = 1.28 USD. West Dean did not show a fee on the page we opened; it lists the gravers it sells in its shop for students.
+  faq:
+  - q: Can a beginner learn hand engraving?
+    a: Yes. BAJ's course needs no previous experience, and Griffin & Howe's class is intended for first-time engravers. City Lit's course is for students who already have some jewelry skills.
+  - q: What is a graver?
+    a: The sharp hand cutting tool used in hand engraving. West Dean lists square gravers and flat and round scorpers among the tools it sells for its course.
+  - q: How much does a hand engraving course cost?
+    a: As last listed, from £159 (about $204) for three evenings at City Lit to $1,675 (about £1,309) for a five-day class in New Jersey.
+  - q: What metal do beginners engrave on?
+    a: Usually copper in the UK. BAJ's beginners make six copper panels, and City Lit and West Dean supply copper, with silver at your own cost. Sam Alfano's beginners' class in Kansas has students engraving
+      brass and steel.
+  sources:
+  - label: British Academy of Jewellery, Jewellery Bench Skills, Basic Hand Engraving
+    url: https://baj.ac.uk/product/jewellery-bench-skills-basic-hand-engraving/
+    checked: '2026-12-26'
+  - label: City Lit, Introduction to engraving
+    url: https://www.citylit.ac.uk/courses/introduction-to-engraving
+    checked: '2026-12-26'
+  - label: West Dean College, Hand engraving and carving on metal with Angus McFadyen
+    url: https://www.westdean.ac.uk/short-courses/slw40627-hand-engraving-and-carving-on-metal
+    checked: '2026-12-26'
+  - label: Griffin & Howe, Basic Metal Engraving Class with Lee Griffiths
+    url: https://griffinhowe.com/product/basic-metal-engraving-class-with-lee-griffiths/
+    checked: '2026-12-26'
+  - label: Marc Adams School, Introduction to Metal Engraving with Michael Dubber
+    url: https://www.marcadams.com/workshop/introduction-metal-engraving-michael-dubber/
+    checked: '2026-12-26'
+  - label: Sam Alfano, Master Engraver, Classes
+    url: https://masterengraver.com/classes.shtml
+    checked: '2026-12-26'
+  - label: The Goldsmiths' Centre, Preserving and Passing On Hand Engraving Skills For The Next Generation
+    url: https://goldsmiths-centre.org/news/preserving-and-passing-hand-engraving-skills-next-generation
+    checked: '2026-12-26'
+  kit:
+  - name: Engraving graver set
+    why: square and flat gravers for line cutting and practice
+    url: https://www.amazon.co.uk/s?k=hand+engraving+graver+set
+  - name: Engraving block or ball vise
+    why: holds the work steady while you cut
+    url: https://www.amazon.co.uk/s?k=engraving+ball+vise
+  - name: Copper practice sheet
+    why: soft metal for first cuts
+    url: https://www.amazon.co.uk/s?k=copper+sheet+0.8mm
+  related:
+  - make-silver-jewellery
+  - learn-wood-engraving
+  - learn-glass-engraving
+  - learn-enamelling
+- id: learn-gourd-art
+  title: Make gourd art
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: days
+  setting: indoors
+  company: either
+  regions:
+  - us
+  collection: arts
+  why: A dried gourd can be carved, burned, painted, dyed or woven, and made into ladles, masks, jewelry and even musical instruments. In the US the American Gourd Society, which traces its roots to 1937,
+    has state chapters, and Pennsylvania's gourd festival has classes and make-and-take booths.
+  start:
+  - Find your state gourd society through the American Gourd Society's chapter list, or look for a class at a library, botanic garden or craft school.
+  - Start with a short class that supplies a cleaned, dried gourd and the tools.
+  - Wear a dust mask when cleaning, cutting or sanding gourds.
+  links:
+  - label: 'American Gourd Society: state chapters'
+    url: https://www.americangourdsociety.org/chapters.html
+    region: us
+    checked: '2026-12-26'
+  - label: 'Austin Public Library: Gourds 101 (free)'
+    url: https://library.austintexas.gov/event/crafty-adult/gourds-101-7782193
+    region: us
+    checked: '2026-12-26'
+  - label: 'Chicago Botanic Garden: ladle gourd carving workshop'
+    url: https://www.chicagobotanic.org/learning/adult-classes/botanical-arts/ladle-gourd-carving-workshop
+    region: us
+    checked: '2026-12-26'
+  - label: 'John C. Campbell Folk School: Gourd Art Works (North Carolina)'
+    url: https://folkschool.configio.com/pd/4593/gourd-art-works
+    region: us
+    checked: '2026-12-26'
+  safety: Cutting and sanding gourds raises dust, so the Folk School's supply list asks for a dust mask, especially if you are allergic to wood dust and mold. Chicago Botanic Garden provides gloves, goggles
+    and face masks for its carving class.
+  seo_title: 'Gourd art classes: how to start carving and burning gourds'
+  description: How to start gourd art in the US, from free library classes to a week at a folk school, what techniques you learn, dust safety, and costs as last listed.
+  detail:
+  - h: What it's really like
+    p:
+    - Gourds take patience before you touch a tool. A Spotlight PA report on the Pennsylvania Gourd Society says gourds stay on the vine well into winter and then dry until they are light, which can take
+      weeks to months, and that you cannot use your regular tools on them.
+    - Short classes skip that stage. At the Austin Public Library's free Gourds 101, led by Rona Thornton of the Texas Gourd Society, you choose a gourd and decorate it with paints and tools provided. Chicago
+      Botanic Garden's day workshop has you carve a food-safe or decorative ladle, with carving tools, gloves, goggles and masks included.
+    - A week at John C. Campbell Folk School covers woodburning, carving, filigree, weaving and basketry, and color with inks, dyes, stains, waxes and paint. It is open to all levels.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Austin Public Library, Texas
+        - 90-minute evening class led by a Texas Gourd Society member; first 25 attendees; adults
+        - Free
+      - - Chicago Botanic Garden, Illinois
+        - Six-hour day; make a ladle; carving tools, gloves, goggles and masks included
+        - $179 or $224 (about £140 or £175); the page does not say which is the member price
+      - - John C. Campbell Folk School, North Carolina
+        - Weeklong class, all levels
+        - $950 tuition plus $100 to $140 materials (about £742 plus £78 to £109)
+      - - Pennsylvania Gourd Society Art Show and Festival, Lebanon
+        - Festival where some booths offer make-and-take; four-hour classes cost extra and need advance registration
+        - $3 donation for visitors over 12 (2026 report)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD. The American Gourd Society traces its roots to 1937 and has around 3,000 members across North America, according to Spotlight PA.
+  faq:
+  - q: How do I get started with gourd art?
+    a: Take a short class that supplies a dried gourd and tools, or contact your state gourd society; the American Gourd Society lists chapters in 20 states.
+  - q: What techniques are used in gourd art?
+    a: Carving, woodburning (pyrography), painting, dyeing, beading and weaving. The Folk School's week covers carving, woodburning, filigree, weaving and basketry.
+  - q: Is gourd dust dangerous?
+    a: Take care with it. The Folk School's supply list asks for a dust mask, especially if you are allergic to wood dust and mold.
+  - q: How long do gourds take to dry?
+    a: Weeks to months after harvest, until the moisture is gone and the gourd is light, according to a Spotlight PA report on the Pennsylvania Gourd Society.
+  sources:
+  - label: American Gourd Society, Chapters
+    url: https://www.americangourdsociety.org/chapters.html
+    checked: '2026-12-26'
+  - label: Austin Public Library, Gourds 101
+    url: https://library.austintexas.gov/event/crafty-adult/gourds-101-7782193
+    checked: '2026-12-26'
+  - label: Chicago Botanic Garden, Ladle gourd carving workshop
+    url: https://www.chicagobotanic.org/learning/adult-classes/botanical-arts/ladle-gourd-carving-workshop
+    checked: '2026-12-26'
+  - label: John C. Campbell Folk School, Gourd Art Works
+    url: https://folkschool.configio.com/pd/4593/gourd-art-works
+    checked: '2026-12-26'
+  - label: Spotlight PA, Gourds aren't just for autumn
+    url: https://www.spotlightpa.org/news/2026/06/gourd-society-lebanon-craft-art-show-festival-pennsylvania-local/
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: Reagan Bitler, York County, Pennsylvania
+    line: Was drawn to gourds nearly 20 years ago, now serves as president of the American Gourd Society and, after retiring from teaching, opened his own gallery.
+    title: Gourds aren't just for autumn. These Pa. artists use the organic vessels as a canvas year-round.
+    outlet: Spotlight PA
+    url: https://www.spotlightpa.org/news/2026/06/gourd-society-lebanon-craft-art-show-festival-pennsylvania-local/
+    checked: '2026-12-26'
+  kit:
+  - name: Dust mask
+    why: for cleaning, cutting and sanding gourds
+    url: https://www.amazon.co.uk/s?k=dust+mask+ffp2+woodworking
+  - name: Pyrography pen
+    why: for burning designs into the shell
+    url: https://www.amazon.co.uk/s?k=pyrography+pen+kit
+  - name: Leather dyes or alcohol inks
+    why: for coloring the gourd surface
+    url: https://www.amazon.co.uk/s?k=alcohol+ink+set
+  related:
+  - try-pyrography
+  - learn-pine-needle-basketry
+  - grow-a-pumpkin-from-seed
+  - learn-woodcarving
+- id: try-packrafting
+  title: Try packrafting
+  category: move
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: A packraft is a small inflatable boat that rolls down into a large backpack, so you can walk to a lake or river, inflate it beside the water and paddle on. A day out can mix a hike and a paddle,
+    then pack the boat away again.
+  start:
+  - 'Book a guided half day or a two-day beginners'' course: Keswick Adventures in the Lake District or Cardiff International White Water in the UK, Alaska Packraft School in the US.'
+  - Check what the price includes before you book, as some US courses expect you to bring your own raft, paddle and buoyancy aid.
+  - Start on sheltered water such as slow rivers, canals and lakes close to shore, and leave rapids until you have had whitewater training.
+  links:
+  - label: 'Keswick Adventures: packrafting in Borrowdale (Lake District)'
+    url: https://keswickadventures.co.uk/outdoor-activities/packrafting/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Cardiff International White Water: Packraft Zero to Hero'
+    url: https://www.ciww.com/courses/packraft-zero-to-hero
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Go Paddling (Paddle UK): what packrafting is and how to start'
+    url: https://gopaddling.info/what-is-packrafting/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'The Mountaineers: packrafting courses (Seattle Branch)'
+    url: https://www.mountaineers.org/activities/course-overviews/packrafting
+    region: us
+    checked: '2026-12-26'
+  - label: 'Alaska Packraft School: Level 1 river travel basics (women''s course)'
+    url: https://www.wetravel.com/trips/women-s-level-1-raft-packing-river-travel-basics-alaska-packraft-school-llc-81488230
+    region: us
+    checked: '2026-12-26'
+  safety: Wear a buoyancy aid (personal flotation device) whenever you are on the water and tell someone on land where you are going and when, as Paddle Scotland advises. Stay on sheltered water until you
+    have trained for moving water; The Mountaineers list their Basic Whitewater Packrafting Course as a prerequisite for their whitewater trips.
+  seo_title: 'Packrafting for beginners: courses and how to start'
+  description: What packrafting is, where beginners start, and what a guided half day or two-day packrafting course costs in the UK and US, with what to bring.
+  detail:
+  - h: What it's really like
+    p:
+    - Go Paddling, a Paddle UK site, describes a packraft as looking more like a mini raft than a kayak, with large buoyancy and storage space. You inflate it beside the water and roll it back into your
+      pack afterward, so a day can mix walking and paddling. Keswick Adventures' full day, for example, paddles through Borrowdale and across Derwentwater, packs the rafts to hike up Catbells, then paddles
+      back across the lake to Keswick.
+    - Beginners start on flat water. Go Paddling suggests slow rivers, canals and lakes close to shore, and spring and summer when river levels are lower. In Seattle, The Mountaineers run an Introduction
+      to Flatwater Packrafting for hikers, backpackers and bikepackers who want to cross water, and a separate Basic Whitewater course for Class II rivers and rescue skills. In England, Go Paddling points
+      out that Paddle UK's "On the Water" membership includes a licence for around 5,000km of waterways and civil liability insurance.
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Keswick Adventures, Lake District
+        - Half day of 3 hours on the Borrowdale rivers and Derwentwater, suitable for beginners; full day of 7 hours adds a hike; 18 and over
+        - £100 (about $128) half day, £200 (about $256) full day, plus booking fees
+      - - Cardiff International White Water, Cardiff Bay
+        - Two-day weekend course, about 5 hours a day; no experience needed; must be able to swim; 16 and over
+        - £150 (about $192)
+      - - Alaska Packraft School, Eagle River, Alaska
+        - Half-day women's Level 1 course on Class I water, with a 2-mile hike to the put-in; raft, paddle, buoyancy aid and drysuit not included
+        - $185 (about £145)
+      - - NOLS, Palmer, Alaska
+        - Ten-day fly-in expedition, flatwater practice up to Class I-III whitewater on the Talkeetna River; for novices or those with experience; 23 and over
+        - From $4,220 (about £3,297), July to August 2027 session
+    after: Keswick Adventures asks half-day clients to bring swimwear, a towel and trainers (sneakers), and Cardiff International White Water asks for a towel, swimwear and a £1 coin for a locker. The Alaska
+      Packraft School course does not cover swimming, self-rescue or throw ropes, so plan a further course before you paddle moving water on your own.
+  faq:
+  - q: What is a packraft?
+    a: A small inflatable boat that rolls down into a large backpack. Go Paddling says it looks more like a mini raft than a kayak and is inflated beside the water.
+  - q: Do I need experience to go packrafting?
+    a: No. Keswick Adventures' half day is suitable for beginners, and Cardiff International White Water's two-day course needs no prior experience, though you must be able to swim.
+  - q: Where should a beginner packraft?
+    a: Go Paddling suggests sheltered water such as slow rivers, canals and lakes close to shore until you are confident. Rapids come later, after a whitewater course.
+  - q: Do I need a licence to packraft in the UK?
+    a: Check the waterway. Go Paddling says Paddle UK's "On the Water" membership includes a licence for around 5,000km of waterways in England, plus civil liability insurance.
+  sources:
+  - label: 'Go Paddling (Paddle UK), Packrafting: what it is and how to do it'
+    url: https://gopaddling.info/what-is-packrafting/
+    checked: '2026-12-26'
+  - label: Paddle Scotland, Safety advice
+    url: https://www.paddlescotland.org.uk/safety-advice
+    checked: '2026-12-26'
+  - label: Keswick Adventures, Packrafting in Borrowdale
+    url: https://keswickadventures.co.uk/outdoor-activities/packrafting/
+    checked: '2026-12-26'
+  - label: Cardiff International White Water, Packraft Zero to Hero
+    url: https://www.ciww.com/courses/packraft-zero-to-hero
+    checked: '2026-12-26'
+  - label: The Mountaineers, Packrafting course overview
+    url: https://www.mountaineers.org/activities/course-overviews/packrafting
+    checked: '2026-12-26'
+  - label: Alaska Packraft School, Women's Level 1 Raft-Packing and River Travel Basics
+    url: https://www.wetravel.com/trips/women-s-level-1-raft-packing-river-travel-basics-alaska-packraft-school-llc-81488230
+    checked: '2026-12-26'
+  - label: NOLS, Alaska Packrafting Fly-In/Float-Out (adult)
+    url: https://www.nols.edu/courses/alaska-packrafting-adult-PAK/
+    checked: '2026-12-26'
+  kit:
+  - name: Roll-top dry bag
+    why: keeps spare clothes and food dry in the raft
+    url: https://www.amazon.co.uk/s?k=roll+top+dry+bag
+  - name: Buoyancy aid
+    why: to wear whenever you are on the water
+    url: https://www.amazon.co.uk/s?k=buoyancy+aid+adult+paddling
+  - name: Neoprene water shoes
+    why: for wading in and out at the water's edge
+    url: https://www.amazon.co.uk/s?k=neoprene+water+shoes
+  related:
+  - learn-to-kayak
+  - go-bikepacking
+  - learn-to-wild-camp
+  - go-canoe-camping
+- id: learn-tinsmithing
+  title: Learn tinsmithing
+  category: think
+  kind: skill
+  effort: moderate
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Tinsmiths turn flat sheets of tinplate into cups, cookie cutters, candle sconces and lanterns by cutting, folding, rolling and soldering, sometimes on hand-cranked machines dating back to the 1800s.
+    Beginners' workshops of one to three days send you home with several pieces you made yourself.
+  start:
+  - Look for a tinsmithing workshop at a craft venue, folk school or living-history museum, such as Stanwick Lakes in the UK or the Somerset Historical Center in the US.
+  - Check whether materials and the use of tools are in the fee or charged separately, and join a waiting list if the class is full.
+  - Wear closed-toe shoes and natural-fiber clothing, and bring leather gloves and safety glasses if the course asks for them.
+  links:
+  - label: 'Stanwick Lakes: one-day tinsmithing workshops with John Wills'
+    url: https://stanwicklakes.org.uk/events/tinsmithing-workshops-2026/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Somerset Historical Center: two-day tinsmithing workshop'
+    url: https://www.somersethistoricalcenter.org/what-we-do/event/2026/03/21/tinsmithing-workshop/550540
+    region: us
+    checked: '2026-12-26'
+  - label: 'Arkansas State Parks: Basic Tinsmithing at the Ozark Folk Center'
+    url: https://www.arkansasstateparks.com/events/basic-tinsmithing
+    region: us
+    checked: '2026-12-26'
+  safety: Cut tinplate has sharp edges and the work involves soldering, so the Ozark Folk Center asks students to bring leather gloves and safety glasses and wear closed-toe shoes and natural-fiber clothing.
+  seo_title: 'Tinsmithing classes for beginners: what you make'
+  description: What a beginners' tinsmithing workshop teaches, what you take home, what it costs in the UK and US, and where to find a class at a craft center or museum.
+  detail:
+  - h: What it's really like
+    p:
+    - You trace a pattern onto tinplate, cut it out with snips and shape it on machines. At North House Folk School the course used the tools and techniques of 19th-century tinsmiths, including pattern
+      layout, hand-crank tinsmith's machines and soldering. A John C. Campbell Folk School student described long machines for cutting and folding sheets, cranked machines with rotating disks for beads
+      and folds, and hand tools from crimpers to punches and wooden and rubber hammers.
+    - First projects are small. Stanwick Lakes' one-day workshop makes a wall-hanging candle sconce plus a pastry cutter, candle holder or cup; the Ozark Folk Center says most students on its three-day
+      class take home 8 to 12 items, from cookie cutters to coffee pots. In the UK the trade is rare. Stanwick Lakes describes its tutor, John Wills, as one of the last three professional tinsmiths in Britain.
+  - h: Workshops compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Stanwick Lakes
+        - One day in a craft barn, up to six people; no experience needed; 16 and over with an adult
+        - £120 (about $154) a day (summer 2026 dates, now past)
+      - - Somerset Historical Center
+        - Two days on 18th- and 19th-century tinning for beginners; candle holder, sconce, punched-tin panel and pint mug; tools and materials included
+        - $200 (about £156), $185 for members, plus an $80 (about £63) materials fee (March 2026 class full; waiting list for 2027)
+      - - Ozark Folk Center, Arkansas
+        - Three days with Robert Stone, extendable to five; all materials and tools included; 16 and over
+        - $385 (about £301); two extra days $170 (about £133) (March 2026 class)
+    after: North House Folk School in Minnesota lists a three-day Beginning Tinsmithing course but has not run it since 2019, so check a school's current schedule before you plan around it.
+  faq:
+  - q: What do you make on a tinsmithing course?
+    a: Small pieces such as cups, cookie or pastry cutters, candle holders and wall sconces. Longer courses add tankards, coffee pots and canteens.
+  - q: Do I need experience to learn tinsmithing?
+    a: No. Stanwick Lakes says no experience is needed, and the Somerset Historical Center workshop is for beginners.
+  - q: Are materials included in a tinsmithing class?
+    a: Often, but check. The Ozark Folk Center includes all materials and use of tools, while the Somerset Historical Center adds an $80 (about £63) materials fee.
+  sources:
+  - label: Stanwick Lakes, Tinsmithing workshops 2026
+    url: https://stanwicklakes.org.uk/events/tinsmithing-workshops-2026/
+    checked: '2026-12-26'
+  - label: Somerset Historical Center, Tinsmithing workshop
+    url: https://www.somersethistoricalcenter.org/what-we-do/event/2026/03/21/tinsmithing-workshop/550540
+    checked: '2026-12-26'
+  - label: Arkansas State Parks, Basic Tinsmithing
+    url: https://www.arkansasstateparks.com/events/basic-tinsmithing
+    checked: '2026-12-26'
+  - label: North House Folk School, Beginning Tinsmithing
+    url: https://northhouse.org/courses/beginning-tinsmithing
+    checked: '2026-12-26'
+  - label: John C. Campbell Folk School, All Hail the Tinsmiths
+    url: https://www.folkschool.org/2021/10/28/all-hail-the-tinsmiths/
+    checked: '2026-12-26'
+  kit:
+  - name: Leather work gloves
+    why: for handling cut tinplate
+    url: https://www.amazon.co.uk/s?k=leather+work+gloves
+  - name: Safety glasses
+    why: some courses ask you to bring your own
+    url: https://www.amazon.co.uk/s?k=safety+glasses+clear
+  - name: Tin snips
+    why: for cutting sheet metal at home after the course
+    url: https://www.amazon.co.uk/s?k=tin+snips
+  related:
+  - try-blacksmithing
+  - learn-metal-raising
+  - learn-tole-painting
+  - learn-a-heritage-craft
+- id: pitch-horseshoes
+  title: Pitch horseshoes in a league
+  category: move
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: outdoors
+  company: others
+  regions:
+  - us
+  why: A ringer, a shoe that comes to rest encircling the stake 40 feet away, scores three points, and the opponent can cancel it with one of their own. Many leagues use handicaps to give everyone an equal
+    chance to win, and some charge just a few dollars.
+  start:
+  - Find a club or league through the National Horseshoe Pitchers Association (NHPA) or your city's parks and recreation department.
+  - Go along on a league night; West Des Moines, Iowa, for example, says just show up and play, and the Arlington Iron Benders in Texas let newcomers pitch free on their first night.
+  - Learn the scoring and the foul lines from the NHPA playing rules before your first game.
+  links:
+  - label: 'National Horseshoe Pitchers Association: sanctioned leagues'
+    url: https://www.horseshoepitching.com/leagues/
+    region: us
+    checked: '2026-12-26'
+  - label: 'National Horseshoe Pitchers Association: membership and charters'
+    url: https://horseshoepitching.com/membership
+    region: us
+    checked: '2026-12-26'
+  - label: 'West Des Moines Parks and Recreation: horseshoe league (Iowa)'
+    url: https://www.wdm.iowa.gov/government/parks-recreation/activities-programs/horseshoe-league
+    region: us
+    checked: '2026-12-26'
+  - label: 'Lower Dales Quoits League: about quoits, a related game in the North of England'
+    url: https://lowerdalesquoits.co.uk/about/about.htm
+    region: uk
+    checked: '2026-12-26'
+  seo_title: Horseshoe pitching rules and leagues for beginners
+  description: How horseshoe pitching works, the official distances and scoring, how to find a league or club near you in the US, and what a league night costs.
+  detail:
+  - h: How the game works
+    p:
+    - The NHPA sets the stakes 40 feet (12.2 m) apart, each 14 to 15 inches (36 to 38 cm) above the pitching platform, and the horseshoe may weigh no more than 2 pounds 10 ounces (about 1.2 kg). Open and
+      senior men pitch from the 37-foot (11.3 m) foul line; women, juniors and elder men pitch from the 27-foot (8.2 m) line, on platforms extended 10 feet forward.
+    - A ringer, a shoe that ends up encircling the stake, scores three points, and a shoe within 6 inches (15 cm) of the stake scores one. Under cancellation scoring, one player's ringers cancel the other's,
+      so only one player scores each inning. The NHPA suggests a game of 40 points, or a limit of 40 or 50 shoes. The NHPA calls sanctioned clubs and leagues its recommended first step into organized pitching,
+      and says beginners will find help from the experienced veterans in a league.
+  - h: Ways in compared
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - West Des Moines Parks and Recreation, Iowa
+        - Wednesday evenings, 6.30 to 8.30pm, at Holiday Park; three games of 30 shoes a night with handicaps; beginners to experts; no advance registration
+        - $3 (about £2), a one-time fee
+      - - Arlington Iron Benders, Arlington, Texas
+        - Tuesday evenings at Meadowbrook Park, on clay pits and sand pits; newcomers welcome
+        - $10 (about £8) a year, plus $3 (about £2) a pitch night; first night free (undated Dallas Observer report)
+      - - NHPA sanctioned leagues
+        - Local leagues with handicap scoring, NHPA insurance and eligibility for NHPA tournaments
+        - Not listed; contact the NHPA's sanctioned club and league director
+    after: The NHPA has 54 charters in the United States, each self-governing with its own clubs. There is no horseshoe pitching body in the UK that we could find, but the North of England has quoits, a
+      related game in which players throw iron rings weighing about 5 1/2 pounds (2.5 kg) at hobs 11 yards (10 m) apart, set in squares of clay.
+  faq:
+  - q: How far apart are horseshoe stakes?
+    a: 40 feet (12.2 m) under NHPA rules. Open and senior men pitch from the 37-foot line; women, juniors and elder men from the 27-foot line.
+  - q: How do you score in horseshoes?
+    a: A ringer scores three points and a shoe within 6 inches (15 cm) of the stake scores one. Under cancellation scoring, ringers cancel each other out.
+  - q: How do I find a horseshoe league near me?
+    a: Ask your city's parks and recreation department or contact the NHPA, a federation of 54 self-governing charters in the US, each with its own club affiliates.
+  - q: Is horseshoe pitching played in the UK?
+    a: We could not find UK horseshoe clubs. The nearest equivalent is quoits, played in leagues in the North of England.
+  sources:
+  - label: National Horseshoe Pitchers Association, Specifications
+    url: https://www.horseshoepitching.com/rules/Specifications.html
+    checked: '2026-12-26'
+  - label: National Horseshoe Pitchers Association, Playing Rules
+    url: https://www.horseshoepitching.com/rules/PlayingRules.html
+    checked: '2026-12-26'
+  - label: National Horseshoe Pitchers Association, League Information
+    url: https://www.horseshoepitching.com/leagues/
+    checked: '2026-12-26'
+  - label: National Horseshoe Pitchers Association, Membership
+    url: https://horseshoepitching.com/membership
+    checked: '2026-12-26'
+  - label: West Des Moines Parks and Recreation, Horseshoe League
+    url: https://www.wdm.iowa.gov/government/parks-recreation/activities-programs/horseshoe-league
+    checked: '2026-12-26'
+  - label: Dallas Observer, Horseshoe Pitching Is Serious Business in Texas
+    url: https://www.dallasobserver.com/arts/horseshoe-pitching-is-serious-business-in-texas-12063391
+    checked: '2026-12-26'
+  - label: Lower Dales Quoits League, About
+    url: https://lowerdalesquoits.co.uk/about/about.htm
+    checked: '2026-12-26'
+  inspire:
+  - kind: read
+    person: Fred Jurik
+    line: President of the Arlington Iron Benders, a horseshoe club that pitches on Tuesday evenings at Meadowbrook Park in Arlington, Texas, which he said was in its 48th year.
+    title: Horseshoe Pitching Is Serious Business in Texas
+    outlet: Dallas Observer
+    url: https://www.dallasobserver.com/arts/horseshoe-pitching-is-serious-business-in-texas-12063391
+    checked: '2026-12-26'
+  kit:
+  - name: Horseshoe pitching set
+    why: shoes and stakes for practice at home
+    url: https://www.amazon.co.uk/s?k=horseshoe+pitching+set
+  - name: Long tape measure
+    why: for setting stakes 40 feet apart
+    url: https://www.amazon.co.uk/s?k=30m+tape+measure
+  related:
+  - play-cornhole
+  - play-petanque
+  - lawn-bowls
+  - play-darts
+- id: try-speed-skating
+  title: Try short track speed skating
+  category: move
+  kind: skill
+  effort: demanding
+  cost: low
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Short track speed skating is raced on a 364-foot (111 m) track marked out on ordinary hockey ice, on skates with extremely sharp fixed blades. Many clubs run try sessions or lend speed skates and
+    safety kit, so you can find out if you like it before buying anything.
+  start:
+  - Make sure you can already stop, glide and do crossovers; if not, take a Learn to Skate course first.
+  - Find a club through British Ice Skating's short track club map or US Speedskating's Find a Club page, and ask about a try session and loan skates.
+  - Wear long pants, long sleeves and full-fingered gloves, and check what safety kit the club lends.
+  links:
+  - label: 'British Ice Skating: short track clubs map'
+    url: https://www.iceskating.org.uk/short-track
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Aldwych Speed Club: try speed skating (Guildford)'
+    url: https://www.aldwychspeedclub.com/tryspeedskating
+    region: uk
+    checked: '2026-12-26'
+  - label: 'US Speedskating: get started and find a club'
+    url: https://www.usspeedskating.org/get-started
+    region: us
+    checked: '2026-12-26'
+  - label: 'Colorado Gold Speedskating: FAQ for new skaters'
+    url: https://coloradogoldspeedskating.org/faq
+    region: us
+    checked: '2026-12-26'
+  safety: The blades are extremely sharp, so British Ice Skating says skaters wear helmets, glasses, knee, shin and neck guards and a cut-resistant suit and gloves. Colorado Gold Speedskating will not let
+    anyone on the ice without a helmet.
+  seo_title: 'Short track speed skating for beginners: how to start'
+  description: How to try short track speed skating, the skating you need first, the safety kit clubs lend, and what try sessions cost in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - US Speedskating explains that short track is raced on a 364-foot (111 m) track on hockey ice using fixed blades, while long track is raced on a 1,312-foot (400 m) oval, of which there are only six
+      in the US. That makes short track the usual way in, with just over 60 clubs in the US and short track clubs in 37 states.
+    - Clubs expect you to skate already. Aldwych Speed Club in Guildford asks for basic proficiency, including stopping, gliding and crossovers, and Colorado Gold Speedskating says its sessions are not
+      the place to take up ice skating for the first time, recommending Learn to Skate USA Basic Skills 3. Both welcome adults, and Potomac Speed Skating Club says most of its skaters start as novices.
+  - h: Try sessions compared
+    table:
+      head:
+      - Club
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Aldwych Speed Club, Guildford Spectrum
+        - Monday and Wednesday evenings, 7.15 to 8.15pm, after an off-ice warm-up; speed skates, gloves, helmet, pads and neck guard lent, subject to availability
+        - £16 (about $20) first session, including kit hire and an 8-session trial membership; then £10 (about $13) a session
+      - - Colorado Gold Speedskating, Colorado
+        - Drop-in sessions; up to five before membership is required; helmet mandatory
+        - $40 (about £31) a session plus $10 (about £8) skate rental; membership $125 (about £98) a year
+      - - Potomac Speed Skating Club
+        - Coaching for members of all ages and abilities; adults encouraged; loan skates subject to size
+        - Not listed
+    after: Colorado Gold Speedskating also requires US Speedskating membership for liability coverage, and asks new skaters to contact a board member for the latest fees. US Speedskating says many clubs
+      have skates to lend; send the club your shoe size.
+  faq:
+  - q: Can adults learn speed skating?
+    a: Yes. Aldwych Speed Club and Potomac Speed Skating Club both welcome adults, and Colorado Gold Speedskating says basic ability matters more than age.
+  - q: Do I need to be able to skate before trying speed skating?
+    a: Yes. Clubs ask that you can stop, glide and do crossovers; Colorado Gold recommends completing Learn to Skate USA Basic Skills 3 first.
+  - q: What do you wear for short track speed skating?
+    a: Long pants, long sleeves and full-fingered gloves, plus a helmet. Some clubs, such as Aldwych, lend speed skates, cut-resistant gloves and pads.
+  - q: What is the difference between short track and long track?
+    a: Short track is raced on a 364-foot (111 m) track on hockey ice with fixed blades; long track uses a 1,312-foot (400 m) oval and clap-blade skates.
+  sources:
+  - label: British Ice Skating, Short track
+    url: https://www.iceskating.org.uk/short-track
+    checked: '2026-12-26'
+  - label: Aldwych Speed Club, Try speed skating
+    url: https://www.aldwychspeedclub.com/tryspeedskating
+    checked: '2026-12-26'
+  - label: US Speedskating, Get started
+    url: https://www.usspeedskating.org/get-started
+    checked: '2026-12-26'
+  - label: Colorado Gold Speedskating, FAQ
+    url: https://coloradogoldspeedskating.org/faq
+    checked: '2026-12-26'
+  - label: Potomac Speed Skating Club
+    url: https://www.potomacspeedskating.org/?p=2243
+    checked: '2026-12-26'
+  kit:
+  - name: Cut-resistant gloves
+    why: protect hands from the sharp blades
+    url: https://www.amazon.co.uk/s?k=cut+resistant+gloves+skating
+  - name: Knee pads
+    why: Colorado Gold Speedskating recommends them
+    url: https://www.amazon.co.uk/s?k=knee+pads+skating+adult
+  - name: Skate blade guards
+    why: protect the blades when walking off the ice
+    url: https://www.amazon.co.uk/s?k=skate+blade+guards
+  related:
+  - learn-to-ice-skate
+  - learn-to-roller-skate
+  - try-curling
+  - skate-the-rideau-canal-skateway
+- id: become-an-indexer
+  title: Train as a book indexer
+  category: earn
+  kind: skill
+  effort: demanding
+  cost: high
+  time: year
+  setting: indoors
+  company: solo
+  regions:
+  - uk
+  - us
+  why: Indexing turns a finished book into headings, subheadings and cross-references that lead readers to what they need, and the indexing societies in both countries teach the craft by distance learning.
+    This page gives general information on training routes and costs, not a promise of work or income.
+  start:
+  - Try a short introduction first, such as the Society of Indexers' online Indexing basics workshop, to see whether the work suits you.
+  - Join the Society of Indexers (UK) or the American Society for Indexing (US); both societies' training courses are open only to members.
+  - Work through the four self-study modules at your own pace, then build contacts; one indexer in a Society of Indexers survey said a steady client base can take months or even years.
+  links:
+  - label: 'Society of Indexers: training course prices and ordering (UK)'
+    url: https://www.indexers.org.uk/training-development/si-training-course/5th-edition-prices-and-ordering/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Society of Indexers: Indexing basics online workshop'
+    url: https://www.indexers.org.uk/product/indexing-basics-online-workshop/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'American Society for Indexing: training course FAQ (US)'
+    url: https://asindexing.org/course-faq
+    region: us
+    checked: '2026-12-26'
+  - label: 'American Society for Indexing: indexing courses and workshops'
+    url: https://asindexing.org/become-an-indexer/indexing-courses-and-workshops/
+    region: us
+    checked: '2026-12-26'
+  seo_title: 'How to become an indexer: training courses and costs'
+  description: How to train as a book indexer in the UK and US, comparing the Society of Indexers and ASI courses, module prices, study hours and time to finish.
+  detail:
+  - h: What training involves
+    p:
+    - Both societies teach indexing through four self-study modules. The American Society for Indexing's course is adapted under licence from the Society of Indexers' course; each ASI module takes 40 to
+      50 hours of study, most students finish in 12 to 18 months, and the limit is four years. The UK course also allows four years and adds tutor feedback on assignments, three online group tutorials and
+      a course adviser who is an experienced professional indexer.
+    - The UK course ends with Accreditation and Professional Membership of the Society, which it describes as a standard "ready for commercial indexing work". The US course ends with a Certificate of Completion
+      in Indexing Training, and its final exam includes an indexing exercise that can serve as a work sample. Indexing software is not essential, but the Society of Indexers says it is very useful in the
+      later stages of its course.
+    - In a Society of Indexers survey of working indexers, many respondents came from librarianship or publishing and others from education, several described the work as lonely, one said building a steady
+      client base can take months or even years, and another said newly qualified indexers may have to accept fees below the Society's recommended rates at first.
+  - h: Training routes compared
+    table:
+      head:
+      - Route
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Society of Indexers, Indexing basics (UK)
+        - Online workshop for absolute beginners and new students on the training course
+        - £164.50 (about $211)
+      - - Society of Indexers training course, Module A (UK)
+        - Self-study, includes the Module A test; non-members may buy Module A only, with one month's access
+        - £274.25 or £282.75 (about $351 or $362); the price page shows two figures under a heading for 2026 prices from 1 January 2027
+      - - Society of Indexers training course, all modules (UK)
+        - Modules A to D with their assignments and tests, up to four years; members only
+        - About £1,870 (about $2,393) from Module A to the D2 practical test, our arithmetic on the lower listed figures, plus £152.25 for the final pre-qualification indexing assignment and £100 for each
+          tutorial
+      - - American Society for Indexing training course (US)
+        - Four self-study modules, 40 to 50 hours each, pass mark 80%; members only
+        - $199, $199, $225 and $269 a module; $892 (about £697) in all, plus membership; reference books recommended, not required
+    after: ASI's course page lists UC Berkeley's online Indexing - Theory and Application course, which carries three college credit hours, as another US route.
+  faq:
+  - q: How long does it take to become an indexer?
+    a: The American Society for Indexing says most students finish its four-module course in 12 to 18 months, with a minimum of five months and a maximum of four years. The Society of Indexers also allows
+      four years.
+  - q: How much does indexing training cost?
+    a: The ASI course costs $892 for the four modules, plus membership. The Society of Indexers prices each module separately, starting at £274.25 for Module A; Module A to the D2 practical test comes to
+      about £1,870, before the £152.25 final assignment and tutorials (our arithmetic).
+  - q: Do I need to be a member to take the indexing course?
+    a: Yes, in both countries. The Society of Indexers lets non-members buy Module A with one month's access, but they must join to continue.
+  - q: Do I need indexing software?
+    a: Not to start. The Society of Indexers says software is not essential but is very useful in the later stages of the course.
+  sources:
+  - label: Society of Indexers, 5th edition prices and ordering
+    url: https://www.indexers.org.uk/training-development/si-training-course/5th-edition-prices-and-ordering/
+    checked: '2026-12-26'
+  - label: Society of Indexers, 5th edition course overview and features
+    url: https://www.indexers.org.uk/training-development/si-training-course/5th-edition-course-overview-features/
+    checked: '2026-12-26'
+  - label: 'Society of Indexers, Becoming an indexer 2: the Society of Indexers training course modules'
+    url: https://www.indexers.org.uk/?p=630872
+    checked: '2026-12-26'
+  - label: Society of Indexers, Indexing basics online workshop
+    url: https://www.indexers.org.uk/product/indexing-basics-online-workshop/
+    checked: '2026-12-26'
+  - label: Society of Indexers, Interviews with professional indexers (2022)
+    url: https://www.indexers.org.uk/wp-content/uploads/2022/06/Interviews-with-professional-indexers-2022.pdf
+    checked: '2026-12-26'
+  - label: American Society for Indexing, Course FAQ
+    url: https://asindexing.org/course-faq
+    checked: '2026-12-26'
+  - label: American Society for Indexing, Indexing courses and workshops
+    url: https://asindexing.org/become-an-indexer/indexing-courses-and-workshops/
+    checked: '2026-12-26'
+  kit:
+  - name: Indexing handbook
+    why: a reference for the conventions the courses teach
+    url: https://www.amazon.co.uk/s?k=indexing+books+handbook
+  - name: Coloured index tabs
+    why: marking pages while you read a proof for indexing
+    url: https://www.amazon.co.uk/s?k=page+marker+index+tabs
+  related:
+  - become-a-proofreader
+  - go-freelance-for-one-client
+  - transcribe-for-an-archive
+  - learn-bookbinding
+- id: volunteer-as-a-digital-champion
+  title: Volunteer as a digital champion and help people get online
+  category: tech
+  kind: habit
+  effort: gentle
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Showing someone how to make a video call to family or shop online for the first time is a small job with a visible result. Volunteer digital champions in the UK and tech helpers in the US do it one-to-one
+    or in groups, and the roles ask for patience more than expert skills.
+  start:
+  - Look for a role near you, at a local Age UK, your council, a library or, in the US, Senior Planet from AARP or your public library's volunteer page.
+  - Watch Age UK's Digital Champion e-learning training video and download its worksheets for assessing skills, setting goals and signposting.
+  - Agree a regular slot; Age UK Solihull asks for about two hours a week for six months, and Hayward Public Library's tutors host a weekly two-hour session.
+  links:
+  - label: 'Age UK: Digital Champion e-learning (training video and worksheets)'
+    url: https://www.ageuk.org.uk/get-involved/volunteer/digital-champion-e-learning/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Age UK Solihull: Digital Champion volunteer'
+    url: https://www.ageuk.org.uk/solihull/get-involved/volunteer/digital-champion/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Stockport Council: become a Digital Champion'
+    url: https://www.stockport.gov.uk/help-other-people-get-online/become-a-digital-champion
+    region: uk
+    checked: '2026-12-26'
+  - label: 'AARP: Senior Planet volunteer roles (in person and virtual)'
+    url: https://www.aarp.org/volunteer/programs/senior-planet/
+    region: us
+    checked: '2026-12-26'
+  - label: 'Hayward Public Library, California: Tech Support Tutoring volunteers'
+    url: https://hayward-ca.gov/public-library/get-involved/techtutor
+    region: us
+    checked: '2026-12-26'
+  seo_title: 'Volunteer as a digital champion: helping people get online'
+  description: What volunteer digital champions and tech tutors do in the UK and US, the skills and hours asked for, free training, and where to find a role near you.
+  detail:
+  - h: What the role involves
+    p:
+    - Age UK Solihull's digital champions help older people with online shopping, video calls, searching for information and learning online, on tablets and computers, at group sessions or on home visits
+      to people who are isolated. Stockport Council asks only for basic digital skills, plus patience, good listening and confidence in sharing what you know, and lets volunteers choose their own hours.
+    - Good Things Foundation says hubs in its National Digital Inclusion Network often rely on digital champions, and it runs free two-part champion training each quarter for network members and their volunteers.
+      Age UK's 2022 to 2026 programme recruited and trained 742 volunteer digital champions, who helped 10,321 older people through digital skills sessions.
+  - h: Ways in compared
+    table:
+      head:
+      - Where
+      - What you do
+      - Cost and time (as last listed)
+      rows:
+      - - Age UK Solihull (UK)
+        - Group sessions and home visits helping with shopping, video calls and searching online
+        - No cost mentioned; about two hours a week for six months
+      - - Stockport Council, DigiKnow (UK)
+        - One-to-one and group sessions in an informal setting; DigiKnow Friends course recommended first
+        - No cost mentioned; you choose your hours
+      - - Senior Planet from AARP (US)
+        - Tech assistant at centers in Denver, New York, Plattsburgh and Miami, virtual roles such as co-hosting online classes, or the phone hotline
+        - No cost mentioned; hotline 1+ hour a week for at least four weeks
+      - - Hayward Public Library, California (US)
+        - Helping adults use borrowed hotspots, tablets and Chromebooks; staff train tutors
+        - No cost mentioned; one two-hour session a week
+    after: For Senior Planet roles, AARP's page asks people to email volunteer@oats.org. Many other councils and public libraries list similar roles on their volunteering pages.
+  faq:
+  - q: What does a digital champion do?
+    a: Digital champions help people learn digital skills, one-to-one or in groups. Age UK Solihull's volunteers help with online shopping, video calls and searching for information.
+  - q: Do I need to be good with computers to be a digital champion?
+    a: No. Stockport Council asks only for basic digital skills, plus patience, good communication and active listening.
+  - q: How much time does volunteering as a digital champion take?
+    a: It varies. Age UK Solihull asks for about two hours a week for six months, and AARP's Senior Planet hotline asks for an hour or more a week for at least four weeks.
+  - q: Is there free training for digital champions?
+    a: Yes. Age UK publishes a training video and worksheets on its website, and Good Things Foundation runs free quarterly training for its network members' volunteers.
+  sources:
+  - label: Age UK, Digital Champion e-learning
+    url: https://www.ageuk.org.uk/get-involved/volunteer/digital-champion-e-learning/
+    checked: '2026-12-26'
+  - label: Age UK, Digital Champion Programme 2022-2026
+    url: https://www.ageuk.org.uk/our-impact/programmes/digital-skills/digital-champions/
+    checked: '2026-12-26'
+  - label: Age UK Solihull, Digital Champion
+    url: https://www.ageuk.org.uk/solihull/get-involved/volunteer/digital-champion/
+    checked: '2026-12-26'
+  - label: Stockport Council, Become a Digital Champion
+    url: https://www.stockport.gov.uk/help-other-people-get-online/become-a-digital-champion
+    checked: '2026-12-26'
+  - label: Good Things Foundation, Why digital champions are vital to digital inclusion delivery
+    url: https://www.goodthingsfoundation.org/discover/digital-inclusion-insights/digital-inclusion-insights-2025/digital-champions-vital-to-digital-inclusion-delivery
+    checked: '2026-12-26'
+  - label: AARP, Senior Planet volunteer programs
+    url: https://www.aarp.org/volunteer/programs/senior-planet/
+    checked: '2026-12-26'
+  - label: Hayward Public Library, Tech Support Tutoring
+    url: https://hayward-ca.gov/public-library/get-involved/techtutor
+    checked: '2026-12-26'
+  kit:
+  - name: Tablet stand
+    why: holding a tablet steady at eye level while you show someone the steps
+    url: https://www.amazon.co.uk/s?k=tablet+stand+adjustable
+  - name: Stylus pen
+    why: for learners who find tapping a touchscreen with a finger awkward
+    url: https://www.amazon.co.uk/s?k=stylus+pen+for+tablet
+  related:
+  - free-digital-skills-course
+  - volunteer-at-your-library
+  - learn-to-spot-a-scam
+  - teach-english-as-a-volunteer
+- id: take-a-fish-and-seafood-cookery-class
+  title: Take a fish and seafood cookery class
+  category: eat
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: days
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Filleting a flat fish, preparing scallops and dealing with a live lobster are skills you can practise at your own station with a chef on hand. Fish and shellfish classes in London, Padstow, New York
+    and Chicago cover preparation and a menu of dishes, and at some you sit down to eat what you have made.
+  start:
+  - Decide whether you want preparation skills, such as filleting and shellfish, or a menu of dishes; Le Cordon Bleu's day focuses on preparing five kinds of fish and shellfish, while Rick Stein's menu
+    course is built around five dishes.
+  - Book a one-day or evening class; menus depend on what the market has, so read the course page close to the date.
+  - Cook one of the dishes again at home within a week, buying the fish whole so you practise the filleting.
+  links:
+  - label: 'Le Cordon Bleu London: Fish and Shellfish one-day course'
+    url: https://www.cordonbleu.edu/london/fish-and-shellfish-cooking-course/en
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Rick Stein''s Cookery School, Padstow: One-Day Fish & Shellfish Menu One'
+    url: https://rickstein.com/course/original-fish-and-shellfish/
+    region: uk
+    checked: '2026-12-26'
+  - label: 'Institute of Culinary Education, New York: All About Technique: Fish Butchery'
+    url: https://recreational.ice.edu/Courses/Detail/15091
+    region: us
+    checked: '2026-12-26'
+  - label: 'The Chopping Block, Chicago: Hands-On Fish Butchery and Cookery'
+    url: https://book.thechoppingblock.com/p/n/8nTpxSKv/v5
+    region: us
+    checked: '2026-12-26'
+  seo_title: 'Fish cookery classes: filleting and seafood courses'
+  description: One-day fish and shellfish cookery classes in the UK and US compared, with what you learn, from filleting to lobster, how long they run and what they cost.
+  detail:
+  - h: What you learn
+    p:
+    - Le Cordon Bleu London's one-day course works through five kinds of seafood, scallops, squid, live lobster, mackerel and lemon sole, with each person at their own station and no more than 16 in the
+      class. No experience is needed, and the ingredients, a recipe booklet, an apron and a tea towel are included.
+    - In New York, the Institute of Culinary Education's three-hour fish butchery class teaches breaking down flat and round fish and cooking them en papillote, sautéed and fried, working in teams and eating
+      together at the end. At The Chopping Block in Chicago each student butchers their own whole round fish.
+  - h: Classes compared
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Le Cordon Bleu, London
+        - Six hours, hands-on, own station; filleting and preparing fish and shellfish, then cooking several dishes
+        - £320 (about $410)
+      - - Rick Stein's Cookery School, Padstow, Cornwall
+        - One day, finishing at 4pm; demonstrations, then cooking in pairs; lunch included; 2027 menu of scallops, mussels, haddock, plaice and hake
+        - £220 (about $282)
+      - - Institute of Culinary Education, New York
+        - Three hours, hands-on in teams; flat and round fish butchery and cooking methods
+        - $150 (about £117)
+      - - The Chopping Block, Chicago
+        - Hands-on; whole round fish butchery, fillets, en papillote and grilled scallops
+        - Price not shown on the booking page
+    after: The Institute of Culinary Education page said class schedules were coming soon, and The Chopping Block page showed no time slots when we looked, so check before planning a trip.
+  faq:
+  - q: Do I need experience for a fish cookery class?
+    a: No. Le Cordon Bleu London says its fish and shellfish day needs no previous experience and suits beginners and more experienced cooks.
+  - q: Will I learn to fillet fish?
+    a: On a preparation course, yes. Le Cordon Bleu London and the Institute of Culinary Education both teach filleting or breaking down flat and round fish.
+  - q: How much does a fish cookery course cost?
+    a: As last listed, £220 (about $282) for a day at Rick Stein's in Padstow, £320 (about $410) at Le Cordon Bleu London, and $150 (about £117) for three hours at the Institute of Culinary Education.
+  - q: Do I eat what I cook?
+    a: At some. Rick Stein's includes lunch at a communal table, and the Institute of Culinary Education class eats the menu together at the end; Le Cordon Bleu London's page does not say.
+  sources:
+  - label: 'Le Cordon Bleu London, Fish and Shellfish: One Day Fish Cookery Course'
+    url: https://www.cordonbleu.edu/london/fish-and-shellfish-cooking-course/en
+    checked: '2026-12-26'
+  - label: Rick Stein, One-Day Fish & Shellfish Menu One
+    url: https://rickstein.com/course/original-fish-and-shellfish/
+    checked: '2026-12-26'
+  - label: 'Institute of Culinary Education, All About Technique: Fish Butchery'
+    url: https://recreational.ice.edu/Courses/Detail/15091
+    checked: '2026-12-26'
+  - label: The Chopping Block, Hands-On Fish Butchery and Cookery
+    url: https://book.thechoppingblock.com/p/n/8nTpxSKv/v5
+    checked: '2026-12-26'
+  kit:
+  - name: Filleting knife
+    why: a thin, flexible blade for taking fillets off the bone
+    url: https://www.amazon.co.uk/s?k=fish+filleting+knife
+  - name: Fish bone tweezers
+    why: pulling pin bones out of fillets
+    url: https://www.amazon.co.uk/s?k=fish+bone+tweezers
+  related:
+  - take-a-knife-skills-class
+  - learn-to-make-sushi
+  - go-to-cookery-school
+  - go-sea-fishing-on-a-charter-boat
+- id: join-an-investment-club
+  title: Join or start an investment club
+  category: money
+  kind: habit
+  effort: gentle
+  cost: low
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: An investment club is a group that pools money, studies companies together and votes on what to buy, so you learn by doing rather than reading alone. This page is general information about how clubs
+    are set up and taxed, not investment advice, and investments can fall as well as rise.
+  start:
+  - In the US, find a club through BetterInvesting's Club Connect matching service (free for its members) or gather a few people and follow its steps for forming one.
+  - In the UK, read HMRC's investment club guidance first; a new club should have a constitution and rules, and HMRC suggests legal advice if you need it.
+  - Agree in writing how money goes in and comes out, who keeps the records and how decisions are made, before anyone pays in.
+  links:
+  - label: 'GOV.UK: investment clubs and tax'
+    url: https://www.gov.uk/tax-sell-shares/investment-clubs
+    region: uk
+    checked: '2026-12-26'
+  - label: 'HMRC: Capital Gains Tax investment club certificate (form 185)'
+    url: https://www.gov.uk/government/publications/capital-gains-tax-investment-club-certificate-185
+    region: uk
+    checked: '2026-12-26'
+  - label: 'BetterInvesting: find an investment club to join (US)'
+    url: https://www.betterinvesting.org/investment-clubs/find-a-club-near-you
+    region: us
+    checked: '2026-12-26'
+  - label: 'Investor.gov (SEC): Investor Bulletin, Investment Clubs'
+    url: https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-investment-clubs
+    region: us
+    checked: '2026-12-26'
+  seo_title: How to join or start an investment club in the UK or US
+  description: How investment clubs work in the UK and US, what HMRC and the SEC say about tax and registration, and what BetterInvesting charges clubs and members.
+  detail:
+  - h: How clubs are set up
+    p:
+    - The SEC's investor bulletin describes an investment club as a group that pools its money to invest together, usually studying investments and deciding by vote. It says the SEC generally does not regulate
+      clubs, but each club must decide whether it has registration requirements; if even one member is passive, the club may be issuing securities. The bulletin is staff guidance, and state rules can differ.
+    - BetterInvesting's steps for forming a club cover finding members, an organizing meeting, a legal structure (new clubs that join usually adopt a general partnership agreement), operating rules, a brokerage
+      account, accounting and monthly meetings. In the UK, HMRC says the club's treasurer or secretary divides income, gains and losses among members under the club's rules, gives each member a written
+      statement at the end of each tax year and keeps records. If you transfer shares you already own into a club, you are treated as selling them.
+  - h: Ways in compared
+    table:
+      head:
+      - Route
+      - What it gives you
+      - Cost (as last listed)
+      rows:
+      - - BetterInvesting club registration (US)
+        - Club mentoring, a free Stock Selection Guide or club operations handbook, reduced-rate fidelity bond insurance against theft of club funds
+        - $1 a week, billed yearly (about $52, about £41), plus $45 (about £35) a year for each member
+      - - BetterInvesting Club Connect (US)
+        - Matching with existing clubs by location and other preferences; clubs contact you, with no obligation to join
+        - Free to BetterInvesting members; membership dues apply, first 30 days free
+      - - HMRC guidance and form 185 (UK)
+        - How members' gains are worked out, the club's record-keeping duties and form 185, which shows each member's share of gains and income
+        - Free
+  faq:
+  - q: How does an investment club work?
+    a: Members pool money, study investments and decide together, often by vote, according to the SEC's investor bulletin. BetterInvesting recommends running monthly meetings like a business, with a social
+      element.
+  - q: Do investment clubs pay tax in the UK?
+    a: HMRC says the club's treasurer or secretary divides income, gains and losses among members under the club's rules and gives each member a written statement at the end of each tax year. HMRC's investment
+      club certificate (form 185), which shows a member's share of the club's gains and income, can be used.
+  - q: Does an investment club have to register with the SEC?
+    a: It depends. The SEC says it generally does not regulate investment clubs, but each club must decide whether membership interests are securities, which is more likely if any member is passive, and
+      points to state securities regulators too.
+  - q: How do I find an investment club near me?
+    a: In the US, BetterInvesting's Club Connect matches its members with clubs looking for new people. We found no UK club-finding service; HMRC's guidance covers starting a club of your own.
+  sources:
+  - label: Investor.gov, Investor Bulletin, Investment Clubs
+    url: https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-investment-clubs
+    checked: '2026-12-26'
+  - label: GOV.UK, Tax when you sell shares, Investment clubs
+    url: https://www.gov.uk/tax-sell-shares/investment-clubs
+    checked: '2026-12-26'
+  - label: HMRC, Capital Gains Tax investment club certificate (185)
+    url: https://www.gov.uk/government/publications/capital-gains-tax-investment-club-certificate-185
+    checked: '2026-12-26'
+  - label: BetterInvesting, How to start an investment club
+    url: https://www.betterinvesting.org/investment-clubs/how-to-start
+    checked: '2026-12-26'
+  - label: BetterInvesting, Form your investment club
+    url: https://www.betterinvesting.org/investment-clubs/how-to-start/form
+    checked: '2026-12-26'
+  - label: BetterInvesting, Register a new club
+    url: https://www.betterinvesting.org/store/membership/club-member/register-a-new-club
+    checked: '2026-12-26'
+  - label: BetterInvesting, Find an investment club to join
+    url: https://www.betterinvesting.org/investment-clubs/find-a-club-near-you
+    checked: '2026-12-26'
+  kit:
+  - name: Investing basics book
+    why: background reading for club members new to shares
+    url: https://www.amazon.co.uk/s?k=beginners+guide+to+investing+book
+  - name: Meeting notebook
+    why: minutes of each vote and decision
+    url: https://www.amazon.co.uk/s?k=minutes+meeting+notebook
+  related:
+  - learn-how-investing-works
+  - take-a-free-personal-finance-course
+  - start-a-club-of-your-own
+  - become-charity-trustee
+- id: train-your-own-ai-model
+  title: Train your own machine learning model
+  category: ai
+  kind: project
+  effort: moderate
+  cost: free
+  time: weeks
+  setting: indoors
+  company: solo
+  regions:
+  - anywhere
+  why: Teaching a computer to tell your cat from your dog, or a clap from a whistle, shows in minutes how machine learning picks up patterns from examples and where it goes wrong. Google's Teachable Machine,
+    which shows no price, does it in a web browser with no coding, and courses take you on from there.
+  start:
+  - Open Teachable Machine in your web browser and train a model on two or three classes of images, sounds or poses from your webcam, microphone or files.
+  - Test it on examples it has not seen, then add more varied examples where it gets things wrong.
+  - Take a course next, such as the Raspberry Pi Foundation's free four-week machine learning course, or Google's Machine Learning Crash Course if you can already program in Python.
+  links:
+  - label: Teachable Machine (Google, no price shown, in your browser)
+    url: https://teachablemachine.withgoogle.com/
+    region: any
+    checked: '2026-12-26'
+  - label: 'Raspberry Pi Foundation on edX: Teach teens computing: Machine learning and AI'
+    url: https://edx.org/es/learn/computer-programming/raspberry-pi-foundation-introduction-to-machine-learning-and-ai
+    region: any
+    checked: '2026-12-26'
+  - label: 'Google: Machine Learning Crash Course, prerequisites and prework'
+    url: https://developers.google.com/machine-learning/crash-course/prereqs-and-prework?authuser=8
+    region: any
+    checked: '2026-12-26'
+  seo_title: 'Train your own AI model: no-code tools and courses'
+  description: Train a machine learning model on your own images, sounds or poses with Google's Teachable Machine, then compare courses that take you further.
+  detail:
+  - h: What you can make
+    p:
+    - Teachable Machine trains a model to recognize images, sounds or poses, such as whether you are standing or sitting, with the click of a button and no coding. Google says the training happens in your
+      browser and your examples stay on your computer unless you choose to save the project to Google Drive. You can export the model, built with the open-source TensorFlow.js library, for use in websites
+      and apps.
+    - The same tool is used in teaching. The Raspberry Pi Foundation's course uses Teachable Machine, Machine Learning for Kids and Scratch, and covers classification, supervised and unsupervised learning,
+      neural networks and the ethics of data, without needing the maths.
+  - h: Routes compared
+    table:
+      head:
+      - Route
+      - Format and level
+      - Cost (as last listed)
+      rows:
+      - - Teachable Machine (Google)
+        - Browser tool; images, sounds or poses; no coding
+        - No price shown on Google's pages
+      - - 'Raspberry Pi Foundation: Teach teens computing: Machine learning and AI (edX)'
+        - Four weeks, two to four hours a week, self-paced; title aimed at teaching teens, no prerequisites listed; one task needs a webcam
+        - Free; optional paid certificate
+      - - Google Machine Learning Crash Course
+        - Browser-based Python exercises in Colab; needs algebra, basic statistics and good programming skills, ideally in Python
+        - About 13.5 hours of modules (our arithmetic from Google's per-module estimates); no price shown
+  faq:
+  - q: Can I train an AI model without coding?
+    a: Yes. Google's Teachable Machine trains models on images, sounds or poses in a web browser with no coding required.
+  - q: Is my data private in Teachable Machine?
+    a: Google says the training happens in your browser and your examples stay on your computer unless you choose to save the project to Google Drive.
+  - q: What do I need for Google's Machine Learning Crash Course?
+    a: Google says you should be a good programmer, ideally in Python, and know some algebra and basic statistics. The exercises run in the browser in Colab with no setup.
+  sources:
+  - label: Google, Teachable Machine 2.0 makes AI easier for everyone
+    url: https://blog.google/technology/ai/teachable-machine
+    checked: '2026-12-26'
+  - label: Experiments with Google, Teachable Machine
+    url: https://experiments.withgoogle.com/teachable-machine
+    checked: '2026-12-26'
+  - label: Teachable Machine
+    url: https://teachablemachine.withgoogle.com/
+    checked: '2026-12-26'
+  - label: Ohio State University, Explore Machine Learning with Google Teachable Machine
+    url: https://it.osu.edu/news/2026/08/27/explore-machine-learning-google-teachable-machine
+    checked: '2026-12-26'
+  - label: 'edX, Raspberry Pi Foundation: Teach teens computing: Machine learning and AI'
+    url: https://edx.org/es/learn/computer-programming/raspberry-pi-foundation-introduction-to-machine-learning-and-ai
+    checked: '2026-12-26'
+  - label: Google, Machine Learning Crash Course prerequisites and prework
+    url: https://developers.google.com/machine-learning/crash-course/prereqs-and-prework?authuser=8
+    checked: '2026-12-26'
+  kit:
+  - name: USB webcam
+    why: capturing image and pose examples if your computer has no camera
+    url: https://www.amazon.co.uk/s?k=usb+webcam+1080p
+  - name: USB microphone
+    why: recording sound examples for an audio model
+    url: https://www.amazon.co.uk/s?k=usb+microphone+desktop
+  related:
+  - elements-of-ai
+  - learn-to-code-first-project
+  - build-a-raspberry-pi-project
+  - learn-to-spot-ai-fakes

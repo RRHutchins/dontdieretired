@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-25)
+# Guidance engine report (2026-12-26)
 
-205 sources, 110 statements, 15 event profiles. Core 109, supported 1, thin 0, contested 0.
+207 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -49,6 +49,8 @@
 - Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services (MyHealthfinder), *Stay Active as You Get Older: Quick Tips (content last updated 2 October 2026)* (2026). Opened 2026-12-21.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for pedestrians (1 to 35) (updated 22 October 2025)* (2025). Opened 2026-12-25.
 - National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Safety Tips for Pedestrians and Drivers (DOT HS 811 785, June 2013)* (2013). Opened 2026-12-25.
+- Department for Transport (GOV.UK), The Highway Code, *Rules for cyclists (59 to 82) (updated 22 October 2025)* (2025). Opened 2026-12-26.
+- National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Bicycle Safety: Bike Safety Tips for Kids and Adults (undated)* (2026). Opened 2026-12-26.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -266,6 +268,7 @@
 | core | 10 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. | afmed-rhabdo, cdc-niosh-rhabdo-signs |
 | core | 10 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage, paras10-tab-plan |
 | core | 10 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack, cdc-heart-attack |
+| core | 10 | on the day | On training rides on the road, ride where drivers can see and expect you, in the same direction as the traffic. Look all around and give a clear signal before you move out, turn or change position, wear bright or light clothing by day and something reflective after dark, and use a white front light and a red rear light at night. In a group you may ride two abreast, but let drivers behind you overtake when it is safe. | dft-highway-code-cyclists, nhtsa-bicycle-safety |
 | core | 10 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking, cdc-intensity |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
@@ -337,7 +340,7 @@
 ## Coverage by kind of challenge
 
 - altitude: 5 usable statements of its own
-- cycling: 6 usable statements of its own
+- cycling: 7 usable statements of its own
 - endurance: 16 usable statements of its own
 - hill: 16 usable statements of its own
 - multiday: 16 usable statements of its own
