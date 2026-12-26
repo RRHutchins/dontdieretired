@@ -37,6 +37,219 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: national-trust-heritage-and-rural-skills-centre
+  name: Blacksmithing, willow, glass and silver workshops
+  provider: National Trust Heritage and Rural Skills Centre
+  place: Coleshill village, near Swindon
+  country: England
+  continent: uk
+  subject: [heritage, wood-metal, jewellery, glass]
+  length: [day, weekend, week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: The introductory blacksmithing day needs no experience. The two-day green wood stool suits people who have done some woodworking.
+  offer: A year of mostly one- and two-day workshops. In 2027 you can forge a candlestick (6 March or 2 September), make a willow trug (1 May or 4 July), learn leaded stained glass over two days (from 17 April), make silver stacker rings in a day (30 January or 27 March) or build a green wood stool (3 and 4 July).
+  price: 'Introduction to Blacksmithing: Make a Candlestick £260 (about $332), or £195 (about $249) for under 25s; 2 Day Make a Green Wood Stool £215 (about $275), or £160 (about $204) for under 25s.'
+  note: Blacksmithing days take six people, from age 14 (under 16s with an adult), and the tools, materials, apron and safety glasses are supplied. The stool course is for over 16s. Bring lunch or buy it at the café. Wear cotton work clothes and sturdy shoes at the forge, not a fleece.
+  link: {label: 'National Trust: Heritage and Rural Skills Centre events', url: 'https://nationaltrust.org.uk/visit/oxfordshire-buckinghamshire-berkshire/heritage-and-rural-skills-centre/events', checked: '2026-12-26'}
+  more:
+  - {label: 'National Trust: Introduction to Blacksmithing, Make a Candlestick', url: 'https://www.nationaltrust.org.uk/visit/oxfordshire-buckinghamshire-berkshire/heritage-and-rural-skills-centre/events/ce6cd6d3-3f6e-4c0c-92d2-f533d9e4943e', checked: '2026-12-26'}
+  - {label: 'National Trust: 2 Day Make a Green Wood Stool', url: 'https://www.nationaltrust.org.uk/visit/oxfordshire-buckinghamshire-berkshire/heritage-and-rural-skills-centre/events/694cf24d-04bf-44e9-8a62-d7c4dbbcef5f', checked: '2026-12-26'}
+  activity: try-blacksmithing
+  price_checked: '2026-12-26'
+- id: leith-school-of-art-weekend-workshops
+  name: Weekend art workshops
+  provider: Leith School of Art
+  place: North Junction Street, Edinburgh
+  country: Scotland
+  continent: uk
+  subject: [painting, textiles, jewellery]
+  length: [day, weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: Drawing for Beginners suits complete beginners as well as people who want to improve their observational drawing.
+  offer: Saturday and Sunday workshops from 10am to 4pm, January to June 2027. The list includes Colour Mixing in Oils (6 March), a silver Möbius pendant (13 March), drypoint printmaking (20 March), Drawing for Beginners (16 May) and Painterly Printmaking (5 June), plus some two-day courses.
+  price: One-day workshops £105 (about $134); two-day workshops £200 or £210 (about $255 or $268).
+  note: The drawing day includes the core materials and equipment, and has lower rates for people on income-assessed benefits. Several January and February workshops already had a waiting list when we looked.
+  link: {label: 'Leith School of Art: Weekend Workshops', url: 'https://www.leithschoolofart.ac.uk/course-list/weekend-workshops', checked: '2026-12-26'}
+  more:
+  - {label: 'Leith School of Art: Drawing for Beginners', url: 'https://www.leithschoolofart.ac.uk/course-info/1442/drawing-for-beginners', checked: '2026-12-26'}
+  activity: learn-to-draw
+  price_checked: '2026-12-26'
+- id: alan-ranger-snowdonia-photography-weekend
+  name: Snowdonia landscape photography weekend
+  provider: Alan Ranger Photography
+  place: Snowdonia National Park (Eryri)
+  country: Wales
+  continent: uk
+  subject: [photography, outdoor]
+  length: [weekend]
+  stay: [residential]
+  beginners: true
+  beginners_note: Listed as beginner to advanced.
+  offer: Two days and one night photographing the mountains of North Wales, on 6 and 7 March 2027, with no more than four people in the group.
+  price: £595 (about $760) for 6 and 7 March 2027.
+  note: The fee covers a night with breakfast and transport between locations in one car. Expect moderate walks of 15 to 30 minutes. You can ask in advance for an extra night beforehand. Two places were left when we looked.
+  link: {label: 'Alan Ranger Photography: Snowdonia landscape photography workshop', url: 'https://www.alanranger.com/photo-workshops-uk/landscape-photography-snowdonia-workshops', checked: '2026-12-26'}
+  activity: learn-landscape-photography
+  price_checked: '2026-12-26'
+- id: arts-university-bournemouth-letterpress-weekend
+  name: Introduction to Letterpress Printing
+  provider: Arts University Bournemouth
+  place: Arts University Bournemouth
+  country: England
+  continent: uk
+  subject: [heritage]
+  length: [day]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: For beginners, and for people with some experience who want to refresh their skills. There are no formal entry requirements.
+  offer: A Saturday in the university's letterpress workshop, from 9am to 4pm. The 2027 dates are 8 May and 22 May.
+  price: £169 (about $216) for the day (May 2027).
+  note: Materials are included. The course is for adults aged 18 and over, and you leave with a certificate of attendance.
+  link: {label: 'Arts University Bournemouth: Introduction to Letterpress Printing', url: 'https://aub.ac.uk/courses/adult-learning-and-short-courses/1-day-workshops-and-masterclasses/introduction-to-letterpress-printing-weekend-workshop', checked: '2026-12-26'}
+  activity: try-letterpress-printing
+  price_checked: '2026-12-26'
+- id: yestermorrow-timber-framing
+  name: Timber framing courses
+  provider: Yestermorrow Design/Build School
+  place: Waitsfield, Vermont
+  country: USA
+  continent: us
+  subject: [wood-metal, heritage]
+  length: [weekend, week, longer]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: The six-day course is labeled beginner and intermediate.
+  offer: Six class days in which you lay out, cut and raise a small timber frame with mortise and tenon joints. The 2027 dates are 18 to 23 April, 11 to 16 July and 12 to 17 September. There is also a two-day introduction on 12 and 13 June and a 20-day certificate course.
+  price: 'Timber Framing (six days) $1,850 (about £1,448); Intro to Timber Framing (two days) $625 (about £489). Campus lodging in 2027, per night: dorm or bunkhouse $100, cabin $80, camping $55.'
+  note: From 2027 the lodging price includes breakfast and dinner. Dorm rooms and cabins are shared, with no single rooms. A deposit of 20 percent is not refundable, and the rest is due 30 days before the course. You must be 18, or 16 with approval and an adult. Bring sturdy boots.
+  link: {label: 'Yestermorrow: Timber Framing', url: 'https://yestermorrow.org/learn/courses/timber-framing', checked: '2026-12-26'}
+  more:
+  - {label: 'Yestermorrow: Lodging', url: 'https://yestermorrow.org/lodging', checked: '2026-12-26'}
+  - {label: 'Yestermorrow: Frequently Asked Questions', url: 'https://yestermorrow.org/frequently-asked-questions', checked: '2026-12-26'}
+  activity: learn-timber-framing
+  price_checked: '2026-12-26'
+- id: center-for-furniture-craftsmanship-workshops
+  name: One- and two-week woodworking workshops
+  provider: Center for Furniture Craftsmanship
+  place: Rockport, Maine
+  country: USA
+  continent: us
+  subject: [wood-metal]
+  length: [week, longer]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: Really Basic Woodworking is for beginners who want to build simple furniture.
+  offer: Workshops from June to October 2027 in furniture making, turning, carving and finishing. In Really Basic Woodworking (23 to 27 August) you build a toolbox and an Adirondack chair. Two-week Basic Woodworking courses start on 7 June, 5 July, 16 August, 13 September and 11 October.
+  price: One-week workshop $1,250 (about £978); two-week workshop $2,275 (about £1,781). Private room in a shared house $405 a week (about £317).
+  note: You pay a deposit for each workshop. Withdraw more than 30 days ahead and the school refunds it, less the registration fee.
+  link: {label: 'Center for Furniture Craftsmanship: 2027 Course Calendar', url: 'https://woodschool.org/2027-course-calendar/', checked: '2026-12-26'}
+  more:
+  - {label: 'Center for Furniture Craftsmanship: Really Basic Woodworking', url: 'https://woodschool.org/courses-programs/woodworking-workshops/really-basic-woodworking/', checked: '2026-12-26'}
+  - {label: 'Center for Furniture Craftsmanship: Registration', url: 'https://woodschool.org/wood-school-registration/', checked: '2026-12-26'}
+  activity: take-a-furniture-making-course
+  price_checked: '2026-12-26'
+- id: quilting-by-the-lake-geneva
+  name: Quilting by the Lake
+  provider: Schweinfurth Art Center
+  place: Hobart and William Smith Colleges, Geneva, New York
+  country: USA
+  continent: us
+  subject: [textiles]
+  length: [week, longer]
+  stay: [residential]
+  offer: Two week-long sessions of traditional, art and modern quilting on a college campus beside Seneca Lake, 18 to 24 July and 25 to 31 July 2027. You take a five-day class with one teacher or work on your own project in the independent studio, with lectures, trunk shows and show and tell around it.
+  price: Five-day class with one teacher $795 (about £622); independent studio $470 (about £368) for five days. Single room with meals $780 (about £611) for five nights.
+  note: Rooms are single, with shared dorm-style bathrooms, and the main dorm has elevators and air conditioning. The deposit is not refundable. Nothing is refunded if you cancel after 17 May 2027, when the balance is due.
+  link: {label: 'Schweinfurth Art Center: Quilting by the Lake 2027', url: 'https://www.schweinfurthartcenter.org/qbl', checked: '2026-12-26'}
+  more:
+  - {label: 'Quilting by the Lake: 2027 registration form', url: 'https://form.jotform.com/262767148412158', checked: '2026-12-26'}
+  - {label: 'Quilting by the Lake: 2027 classes', url: 'https://www.schweinfurthartcenter.org/qbl-2027-classes', checked: '2026-12-26'}
+  - {label: 'Quilting by the Lake: 2027 important information', url: 'https://www.schweinfurthartcenter.org/qbl-2027-important-information', checked: '2026-12-26'}
+  activity: make-a-patchwork-quilt
+  price_checked: '2026-12-26'
+- id: weave-together-with-handwoven-york
+  name: Weave Together weaving retreat
+  provider: Handwoven magazine
+  place: Heritage Hills Resort, York, Pennsylvania
+  country: USA
+  continent: us
+  subject: [textiles]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: Some classes need no experience, including tablet weaving for beginners. Others ask for skills such as warping a multi-shaft loom.
+  offer: A weaving retreat from 21 to 25 March 2027, with three days of classes (22 to 24 March) on multi-shaft, inkle, tablet, pin and rigid-heddle looms. Classes last one, two or three days and are sold only as part of the whole package.
+  note: The ticket covers your room, all meals, classes and evening events; the pages we opened do not show the price. A few classes are at a fiber arts center nearby, and you need your own transport to get there. Several classes were full, with a waitlist. Refunds stop 90 days before the event, and that date has passed for 2027.
+  link: {label: 'Handwoven: Weave Together', url: 'https://weavetogether.handwovenmagazine.com/', checked: '2026-12-26'}
+  more:
+  - {label: 'Handwoven: Weave Together 2027', url: 'https://handwovenmagazine.com/weave-together-2027/', checked: '2026-12-26'}
+  activity: learn-to-weave-on-a-loom
+- id: alison-wearing-memoir-retreat-quebec
+  name: Memoir writing retreat in Old Québec
+  provider: Alison Wearing
+  place: Le Monastère des Augustines, Québec City
+  country: Canada
+  continent: canada
+  subject: [writing]
+  length: [week]
+  stay: [residential]
+  offer: A five-night memoir writing retreat in a monastery in Old Québec, with small-group sessions and coaching. The session from 25 to 30 October 2027 was open for registration. The one from 17 to 22 October is sold out.
+  price: Early rate US$3,500 (about £2,740) or CA$4,600, until the end of February 2027; then US$3,700 (about £2,896) or CA$4,900.
+  note: The fee covers five nights in a private room with its own bathroom, all meals, the writing program and entry to the monastery museum. Travel and airport transfers are extra. A deposit holds the place, with the balance due 90 days before.
+  link: {label: 'Alison Wearing: Memoir in Québec', url: 'https://www.alisonwearing.com/quebec-retreat-details', checked: '2026-12-26'}
+  activity: write-your-life-story
+  price_checked: '2026-12-26'
+- id: highlight-photo-tours-newfoundland
+  name: Newfoundland photo workshop with Reed Hoffmann
+  provider: Highlight Photo Tours
+  place: St. John's, Twillingate, Gros Morne and Trinity, Newfoundland
+  country: Canada
+  continent: canada
+  subject: [photography, outdoor]
+  length: [longer]
+  stay: [residential]
+  beginners: true
+  beginners_note: Open to all levels, from beginners to advanced amateurs.
+  offer: Ten days on the road with a photography instructor and a guide, 8 to 17 June 2027, starting and ending in St. John's. The group is no more than eight, and the trip runs only if at least four people book.
+  price: US$5,600 (about £4,384) a person sharing a room, taxes included; single room US$1,450 (about £1,135) extra.
+  note: The fee covers lodging with breakfast, minivan transport, park fees and a welcome dinner. Flights, airport transfers and most lunches and dinners are extra. You must have travel insurance. There are no refunds after 1 March 2027.
+  link: {label: 'Reed Hoffmann: Newfoundland 2027 information (PDF)', url: 'https://reedhoffmann.com/2027NewfoundlandInfo.pdf', checked: '2026-12-26'}
+  activity: learn-landscape-photography
+  price_checked: '2026-12-26'
+- id: pluck-on-ukulele-orchestra-haliburton
+  name: Pluck On! ukulele orchestra week
+  provider: Eve Goldberg
+  place: St. George's Anglican Church, Haliburton, Ontario
+  country: Canada
+  continent: canada
+  subject: [music]
+  length: [week]
+  stay: [non-residential]
+  offer: A week of playing in a ukulele orchestra, 28 June to 2 July 2027. One class is for players with some experience who are new to written music, and for baritone ukulele. The other is for people who can already play from a score.
+  note: This is not for absolute beginners. Registration and fees for 2027 were marked as coming soon when we looked. Meals and a place to stay are not included.
+  link: {label: 'Eve Goldberg: Pluck On!', url: 'https://evegoldberg.com/pluck-on', checked: '2026-12-26'}
+  activity: learn-the-ukulele
+- id: casa-ana-painting-and-writing-retreats
+  name: Painting holidays and writing retreats in the Alpujarra
+  provider: Casa Ana
+  place: Ferreirola, Andalusia
+  country: Spain
+  continent: europe
+  subject: [painting, writing]
+  length: [week, longer]
+  stay: [residential]
+  beginners: true
+  beginners_note: The writing retreats suit beginner, emerging and published writers.
+  offer: A guesthouse in a mountain village. The 2027 painting weeks with the artist Annabel Keatley are mixed media and acrylics (6 to 12 February) and watercolor (18 to 24 September). Ten-night writing retreats run seven times in the year, with reading and feedback sessions and writing prompts.
+  price: Painting weeks from €1,425 (about $1,524 or £1,193). Ten-night writing retreats from €1,695 (about $1,813 or £1,419) for a single room.
+  note: The writing fee covers the room, breakfasts, nine lunches and seven dinners. One-to-one mentoring, three dinners, flights and airport transfers are extra.
+  link: {label: 'Casa Ana: Painting holidays', url: 'https://casa-ana.squarespace.com/painting-holidays', checked: '2026-12-26'}
+  more:
+  - {label: 'Casa Ana: Creative writing retreats', url: 'https://casa-ana.squarespace.com/creative-writing-retreats', checked: '2026-12-26'}
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-26'
 - id: woodlore-introduction-to-bushcraft
   name: Introduction to Bushcraft
   provider: Woodlore (Ray Mears)
