@@ -3,7 +3,8 @@
 # on its `checked` date and found to be what the label says. No event dates or prices. `why` leads with what is
 # interesting and never mentions age. Optional: guide / story (article slugs), local (content/local.yaml id), season, safety,
 # collection (a named group with its own page: see COLLECTIONS in build.py; today only military),
-# places (only for an activity tied to one place: UK area keys or US postal codes from content/map_shapes.json),
+# places (only for an activity tied to one place, or to the few places its own text names: UK area keys, US postal codes,
+# CA-xx or a country code from content/map_shapes.json; Build my year uses them for close to home, an afternoon and abroad),
 # inspire (real people who have done it: outside articles and YouTube films, each opened on its `checked` date; RUNBOOK §6h).
 # Planner (RUNBOOK §6s): when (best months), lead_weeks, plan_event. A new `season` phrase must also be added to content/planner.yaml.
 - id: paras-10
@@ -30274,6 +30275,10 @@
   season: Mostly summer and early autumn
   regions:
   - us
+  places:
+  - MT
+  - CA
+  - WA
   why: Fire lookouts were built on summits so that a watcher could spot smoke across the forest, which means the view is the entire point of the building. The Forest Service now rents some of them out by
     the night, including lookouts built by the Civilian Conservation Corps.
   start:
@@ -91165,6 +91170,12 @@
   regions:
   - uk
   - us
+  places:
+  - east-midlands
+  - east
+  - north-east
+  - CA
+  lead_weeks: 2
   safety: Stay behind fences and well back from seals; a mother defending a pup can attack a dog, and part of Donna Nook is a bombing range, closed when red flags fly.
   why: Each winter grey seals come ashore on English beaches to give birth, and Blakeney Point in Norfolk alone sees around 9,000 pups a year. Managed viewing areas at reserves such as Donna Nook and Horsey
     let you watch mothers and pups without disturbing them.
@@ -92857,6 +92868,10 @@
   regions:
     - uk
     - us
+  places:
+  - wales
+  - north-east
+  - ME
   why: Visit Wales says puffins stay on Skomer from March to August, so a few months each year are the window to see them on land. Skomer in Wales and the Farne Islands in Northumberland are both short
     boat rides from the mainland, and Maine has puffin boats too.
   start:
@@ -93067,6 +93082,11 @@
   regions:
     - uk
     - us
+  places:
+  - scotland
+  - MA
+  - CA
+  lead_weeks: 2
   why: Minke whales and common dolphins visit the waters off the Isle of Mull in summer, with basking sharks at the end of it, and humpbacks are the main focus of whale watching trips off Massachusetts
     from May to October. A few hours on the right boat gets you out to where they feed.
   start:
@@ -93176,6 +93196,10 @@
   company: either
   regions:
     - uk
+  places:
+  - wales
+  - scotland
+  lead_weeks: 2
   why: At Gigrin Farm in mid-Wales, Visit Mid Wales puts the number of red kites at a feed at around 300 in summer and up to 500 in the colder months. Daily feeds there, near Aberystwyth and near Doune
     in Scotland let you watch from a hide or a field.
   start:
@@ -93365,6 +93389,12 @@
   season: Spring to summer
   regions:
     - uk
+  places:
+  - wales
+  - east-midlands
+  - scotland
+  - north-east
+  lead_weeks: 2
   why: Ospreys make a 3,000-mile (4,800 km) migration between sub-Saharan Africa and Britain, and several reserves have hides, telescopes and cameras trained on their nests. You can watch from an observatory
     in Wales or join an evening osprey cruise on Rutland Water.
   start:
@@ -94637,6 +94667,9 @@
   company: either
   regions:
     - us
+  places:
+  - WY
+  - MT
   safety: The National Park Service says to stay at least 100 yards (91 m) from wolves and bears and 25 yards (23 m) from all other animals; bison and elk have injured people.
   why: The National Park Service calls Yellowstone's northern range one of the best places in the world to watch wolves, and the road through Lamar Valley stays open to cars all year, weather permitting.
     Packs there average about ten wolves, and with a spotting scope and an early start you have a chance of watching one.
@@ -96146,6 +96179,9 @@
   regions:
     - uk
     - us
+  places:
+  - south-east
+  - NM
   why: At Glyndebourne near Lewes and Garsington in the Chilterns, the opera comes with a long interval for a picnic in the gardens, and black tie is the tradition though not a rule. Glyndebourne's 2027
     festival runs from 20 May to 29 August, with a 90-minute interval.
   start:
@@ -117921,6 +117957,10 @@
   regions:
     - us
     - uk
+  places:
+  - NY
+  - london
+  lead_weeks: 2
   why: The Metropolitan Opera in New York releases $25 seats online on the day of the performance, in what it calls prime seating locations. London's Royal Opera House runs its own version, Friday Rush,
     which includes seats for sold-out shows.
   start:
@@ -125520,6 +125560,9 @@
   company: others
   regions:
     - uk
+  places:
+  - london
+  lead_weeks: 2
   why: At low tide the Thames foreshore is London's longest archaeological site, where finds have ranged from Bronze Age swords to Roman glass jewels. The Port of London Authority's permits to search are paused while more than 10,000 people wait, but anyone aged eight or over can walk the foreshore with an archaeologist or a Thames Explorer guide, look for finds and learn what they are.
   start:
     - Book a guided foreshore walk with the Thames Explorer Trust or the Thames Discovery Programme. Booking is essential and groups are capped.
@@ -125708,6 +125751,8 @@
   company: either
   regions:
     - us
+  places:
+  - FL
   why: You hear and feel a launch as much as you see it. Kennedy Space Center Visitor Complex says it offers the closest public viewing of launches from the Cape, with live commentary from space experts. Launches move with weather and technical checks, so the trip works best with spare days built in.
   start:
     - Follow the Kennedy Space Center Visitor Complex events calendar or newsletter; launches are listed only once NASA, the Space Force or the launch company confirms them.
@@ -127516,6 +127561,9 @@
   regions:
   - world
   - us
+  places:
+  - ISL
+  - AK
   why: With crampons on your boots you can walk up a glacier among blue ice, meltwater channels and crevasses, the kind of landscape you otherwise only see from a viewpoint. Guided walks in Iceland and
     Alaska take a few hours and supply the crampons and safety gear.
   start:
@@ -127972,6 +128020,8 @@
   company: others
   regions:
   - world
+  places:
+  - ITA
   why: Rolling out a sheet of egg pasta in a Romagna kitchen, or cooking four lessons in a Tuscan villa and eating what you made, teaches dishes you can take home. The choice runs from a three-hour class
     to a full week with the room, the wine and the day trips arranged.
   start:
@@ -128186,6 +128236,8 @@
   company: either
   regions:
   - world
+  places:
+  - ITA
   why: Standing on the arena floor of the Colosseum, then walking down the Roman Forum and up the Palatine Hill, puts ancient Rome's arena, law courts and palaces within a single ticket. The official park
     sells several tickets, from the standard first-tier ticket to the arena, the underground and the attic.
   start:
@@ -129906,6 +129958,8 @@
   company: others
   regions:
   - world
+  places:
+  - ITA
   why: Etna in Sicily is, in the words of the IUCN's World Heritage Outlook, the highest Mediterranean island mountain and the most active stratovolcano in the world, with at least 2,700 years of recorded
     activity. A cable car and 4x4 bus take you from about 1,900 metres to around 2,800 metres, and from there an authorised guide walks you close to the summit craters as far as the day's rules allow.
   start:
@@ -155094,6 +155148,9 @@
   regions:
   - us
   - world
+  places:
+  - CA
+  - MEX
   why: Western monarchs spend winter in clusters on the California coast, and eastern monarchs gather in fir forests in central Mexico, where up to a billion return each year. Numbers
     have crashed in the West, so a visit can also mean joining the volunteer count that tracks them.
   start:
@@ -164951,6 +165008,8 @@
   company: either
   regions:
   - world
+  places:
+  - ITA
   collection: arts
   why: Venice's mask makers, the mascareri, adopted a rule book for their trade on 10 April 1436, and their masks were made of papier-mâché decorated with precious stones, colors and fabrics. Today some workshops let visitors make a mask from a mold or paint a ready-made blank, in one to two and a half hours, and take it home.
   start:
@@ -169636,6 +169695,10 @@
   regions:
   - us
   - world
+  places:
+  - SC
+  - TX
+  - GRC
   why: At dawn in nesting season, volunteers walk or drive the beach looking for the tracks a sea turtle left overnight, then find, mark and protect the nest. South Carolina alone has more than 30 nest
     protection projects with over 1,100 participants, some run entirely by volunteers.
   start:

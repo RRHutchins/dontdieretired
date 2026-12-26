@@ -1399,6 +1399,20 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   assert.strictEqual(scot([Object.assign({}, g2, { min_days: 3 })], { time: 'weekend' }), glen.id, 'three days fits a weekend');
   assert.strictEqual(scot([Object.assign({}, g2, { min_days: undefined })], { where: 'daytrip' }), glen.id, 'without min_days it was offered (the old bug)');
   for (const a of acts.filter(x => x.min_days)) assert.ok(['days', 'weeks'].includes(a.time) && a.min_days >= 2, `${a.id}: min_days only on things that take days`);
+  // something done only at the places its own page names is tied to them (RUNBOOK §6x log, 26 Dec 2026, evening: grey seal
+  // pups at Donna Nook and Horsey were "close to home" and "an afternoon" for someone in Iowa or Texas; the Colosseum was
+  // never offered for "abroad", because nothing tied it to Italy)
+  const seals = Object.assign({}, byId['see-grey-seal-pups'], { when: [], dates: null });
+  assert.deepStrictEqual(seals.pcs, ['GB', 'US'], 'the seal pups are tied to their named places');
+  const may = (pool, C, area, set) => { const r = P.suggestYear(pool, { country: C, area, pace: 'most', months: Object.assign({}, offs, { '2027-05': set }) }, { today: T }).months.find(x => x.month === '2027-05'); return r.pick ? r.pick.id : null; };
+  for (const st of ['IA', 'TX', '']) for (const set of [{ where: 'home' }, { time: 'afternoon' }, { taster: true }]) assert.strictEqual(may([seals], 'US', st, set), null, `not ${JSON.stringify(set)} for someone in ${st || 'the US'}`);
+  assert.strictEqual(may([seals], 'GB', 'east', { where: 'home' }), seals.id, 'close to home in Norfolk');
+  assert.strictEqual(may([seals], 'US', 'CA', { time: 'afternoon' }), seals.id, 'an afternoon in California (Año Nuevo)');
+  const rome = Object.assign({}, byId['visit-the-colosseum-and-roman-forum'], { when: [], dates: null });
+  assert.deepStrictEqual(rome.pcs, ['ITA']);
+  assert.strictEqual(may([rome], 'GB', 'london', { where: 'abroad' }), rome.id, 'Rome is abroad for a Londoner');
+  assert.strictEqual(may([rome], 'US', 'NY', { where: 'home' }), null, 'and never close to home');
+  for (const a of acts.filter(x => x.places.length)) assert.ok(a.pcs.length, `${a.id}: places give a country`);
   // something saved for later comes first when it fits
   const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });
