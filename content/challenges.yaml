@@ -162923,6 +162923,7 @@
   setting: outdoors
   company: others
   season: New Year's Day
+  story: davey-jones-ice-mile-new-zealand
   regions:
   - uk
   - us
@@ -236331,3 +236332,38 @@
   - learn-to-code-first-project
   - build-a-raspberry-pi-project
   - learn-to-spot-ai-fakes
+- id: swim-an-ice-mile
+  title: Swim an ice mile
+  category: explore
+  kind: event
+  effort: demanding
+  cost: mid
+  time: months
+  setting: outdoors
+  company: others
+  season: Winter
+  regions:
+  - anywhere
+  story: davey-jones-ice-mile-new-zealand
+  why: An ice mile is a mile swum in water of 5°C (41°F) or colder, in a swimsuit, cap and goggles, under the rules of the International Ice Swimming Association. It is one of the hardest swims there is, and most of the work is in the winters of cold-water swimming that come before it.
+  start:
+  - Swim outdoors through at least one full winter with a club, never alone, before you think about ice.
+  - Read the International Ice Swimming Association's ice mile checklist for the medical assessment, safety cover and observers it requires.
+  - Enter shorter ice swimming distances at an organized championship with medical cover before you attempt the mile.
+  links:
+  - label: 'International Ice Swimming Association: ice mile checklist (PDF)'
+    url: https://internationaliceswimming.com/wp-content/uploads/2025/10/Ice-mile-check-list.pdf
+    region: any
+    checked: '2026-12-27'
+  - label: 'RNLI: cold water dipping safety'
+    url: https://rnli.org/safety/choose-your-activity/cold-water-dipping
+    region: uk
+    checked: '2026-12-27'
+  - label: 'National Weather Service: Cold Water Hazards and Safety'
+    url: https://weather.gov/safety/coldwater
+    region: us
+    checked: '2026-12-27'
+  safety: Cold water can make you gasp uncontrollably on entry, and your core temperature can keep falling after you get out (afterdrop). The IISA requires a medical assessment with an ECG signed by a doctor, a medical officer and safety craft for a ratified ice mile; never attempt one alone or unsupported. In an emergency call 999 or 112 and ask for the Coastguard in the UK, or 911 in the US.
+  related:
+  - do-a-new-years-day-dip
+  - wild-swim

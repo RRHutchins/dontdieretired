@@ -7,6 +7,10 @@ tags: [instant-noodles, ramen, momofuku-ando, inventions, japan, osaka, food, te
 segments: [learner, changer]
 level: any
 art: houses
+photo_file: "File:Ham and Mushrooms Ramen noodle with Cheesy Sauce - Snais's Cafe 2026-05-16.jpg"
+photo_caption: "A plate of ramen noodles with ham and mushrooms in a cheese sauce, served at a café in 2026."
+photo_alt: "A white plate of wavy noodles with pieces of ham and mushroom in a creamy sauce, with chopsticks and a napkin beside it on a wooden table."
+photo_social: false  # photo chosen 27 Dec 2026; the 26 Dec pack has gone out and is not rewritten (§6d)
 hook: "A ruined businessman, a backyard shed and a pan of tempura oil gave the world instant noodles."
 social_card: "After losing almost everything, a man invented instant noodles in a shed behind his house in Japan."
 social_text: |-

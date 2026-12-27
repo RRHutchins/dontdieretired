@@ -29,6 +29,7 @@ summary: "How Theresa Corderi went from running the Mets' clubhouse kitchen to a
 photo_file: "File:2023 Stetoskop.jpg"
 photo_caption: "A stethoscope. The picture shows the instrument only."
 photo_alt: "A black and silver stethoscope lying coiled on a plain gray background."
+photo_checked: 2026-12-27
 photo_social: false  # photo chosen 26 Dec 2026; the 25 Dec pack has gone out and is not rewritten (§6d)
 description: "Former New York Mets chef Theresa Corderi, 57, earned a Rutgers nursing degree with honors. How she changed career, and the routes into nursing."
 try_this:
