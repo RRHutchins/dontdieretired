@@ -1331,6 +1331,7 @@ t('suggestYear: real picks that fit each month, in season, with the run-up, neve
         if (s.where === 'away') assert.ok(tiedA && !near && (!C || pcs.includes(C)), `${a.id}: away in the country`);
         if (s.where === 'abroad') assert.ok(tiedA && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US')), `${a.id}: abroad`);
         if (s.where === 'any' && C && tiedA) assert.ok(pcs.includes(C), `${a.id}: anywhere means in my country`);
+        if (s.where === 'abroad' && s.time === 'weekend' && P.NEAR[C]) assert.ok(a.places.some(x => P.NEAR[C].includes(x)), `${a.id}: a weekend abroad is a shorter trip`);
         if (s.where === 'any' && !isGoal && (s.time === 'afternoon' || s.taster)) assert.ok(near || !tiedA, `${a.id}: an afternoon or a taster is close enough to do in that time`);
         if (!isGoal) assert.strictEqual(p.why.includes('asked'), !(s.where === 'any' && s.spend === 'any' && s.time === 'any' && !s.taster), 'says "as you asked" only for a set month');
       });
@@ -1428,6 +1429,22 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   const keys = new Set(['uk', 'us', 'ca'].flatMap(k => shapes[k].areas.map(x => x.id)));
   for (const k of P.INLAND) assert.ok(keys.has(k), `${k}: an area on the map`);
   for (const a of acts.filter(x => x.coast)) assert.ok(!a.places.length && !a.where, `${a.id}: coast only on untied activities`);
+  // "Abroad" with "A weekend at most" is a shorter trip: elsewhere in Europe from the UK, Canada's provinces or Mexico from
+  // the US (RUNBOOK §6x log, 28 Dec 2026: a Londoner's weekends abroad were Mardi Gras and a Door County fish boil)
+  const nola = Object.assign({}, byId['see-mardi-gras-in-new-orleans'], { when: [], dates: null });
+  const nbg = Object.assign({}, byId['visit-nurembergs-christkindlesmarkt'], { when: [], dates: null });
+  const sugar = Object.assign({}, byId['eat-a-sugar-shack-meal-in-quebec'], { when: [], dates: null });
+  const iqa = Object.assign({}, byId['hike-the-tundra-near-iqaluit'], { when: [], dates: null });
+  const wk = { where: 'abroad', time: 'weekend' };
+  assert.strictEqual(may([nola], 'GB', 'london', wk), null, 'New Orleans is not a weekend abroad from London');
+  assert.strictEqual(may([nola], 'GB', 'london', { where: 'abroad' }), nola.id, 'but it is abroad');
+  assert.strictEqual(may([nbg], 'GB', 'london', wk), nbg.id, 'Nuremberg is');
+  assert.strictEqual(may([nbg], 'US', 'NY', wk), null, 'not from New York');
+  assert.strictEqual(may([sugar], 'US', 'NY', wk), sugar.id, 'a Quebec sugar shack is, from New York');
+  assert.strictEqual(may([iqa], 'US', 'NY', wk), null, 'Nunavut is not');
+  assert.strictEqual(may([iqa], '', '', wk), iqa.id, 'with no country given nothing changes');
+  const world = new Set(shapes.world.areas.map(x => x.id).concat(shapes.ca.areas.map(x => x.id)));
+  for (const k of [].concat(P.NEAR.GB, P.NEAR.US)) assert.ok(world.has(k) || ['IMN', 'MLT', 'LUX'].includes(k), `${k}: a place key on the map`);
   // something saved for later comes first when it fits
   const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });
