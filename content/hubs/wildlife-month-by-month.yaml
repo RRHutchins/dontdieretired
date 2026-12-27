@@ -1,0 +1,1733 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; third of the breadth list, built 27 Dec 2026).
+# Every entry is made from an activity on the site (its own sourced `why`, a first step, its months, links and checked dates), so
+# nothing here is a new claim; three activities were written for it on 27 Dec 2026 (WWT swan feeds, salmon leaping, Missouri eagles).
+# `see` is the activity's rough cost. Multi-place activities are split one entry per place, each using only that place's lines.
+# `month` is our planner reading of each activity's own season line (content/planner.yaml), except where an entry sets its own.
+id: wildlife-month-by-month
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: wildlife-month-by-month
+category: explore
+label: Wildlife month by month
+h1: 'Wildlife month by month: where and when to see birds, whales, seals and more'
+seo_title: 'Wildlife by month: when and where to see murmurations, puffins, whales, seals, eagles and bats'
+description: Where and when to see wildlife in the UK, US and Canada, month by month, from starling murmurations and seal pups to puffins, whales, crane migrations, salmon runs and bat flights, plus bird counts you can join.
+lead: Much of the best wildlife watching happens on a timetable. Pick a month and see what is on, where, and what to do first.
+intro:
+- Filter by kind (birds, mammals on land, whales, seals and sea life, small creatures, or counts you can join), by region, by month or by roughly what it will cost you. The month-by-month guide lists them all under their usual months.
+- Every entry comes from our own page about it, written from the reserve's, park's, wildlife charity's or organizer's page on the date shown. Animals do not keep to a calendar, so the months are a guide to when to plan, not a promise; check the place's own page before you travel.
+activities:
+- go-on-a-guided-bird-walk
+- join-a-local-bird-group
+- first-ebird-checklist
+- wildlife-trust-volunteer
+- volunteer-at-a-wildlife-hospital
+- visit-a-national-wildlife-refuge
+- set-up-a-wildlife-trail-camera
+- learn-wildlife-photography
+tags:
+- wildlife
+- wildlife watching
+- birdwatching
+- birding
+- bird migration
+- murmuration
+- puffins
+- seals
+- seal pups
+- whale watching
+- dolphins
+- otters
+- badgers
+- beavers
+- bats
+- eagles
+- cranes
+- salmon run
+- butterflies
+- bird count
+finder_title: Wildlife finder
+search_hint: Name, place or country
+noun_one: a wildlife trip
+noun_many: wildlife trips
+none_text: Nothing matches those choices yet. Try any month or any kind.
+button_text: Open the wildlife finder
+chip_text: finder and month-by-month guide
+back_text: Find another in the wildlife finder
+review_text: not run by, or checked with, the reserves, parks, charities or organizers themselves.
+kit_text: Kit to compare before you buy
+about: We list a place or wildlife event only when we have a full page about it, written from the reserve's, park's, wildlife charity's or organizer's own page. Seasons, opening times and booking rules change, and wild animals come and go, so their page is the one to trust. Being listed does not mean any reserve, park, charity or organizer endorses this site.
+safety: 'Keep your distance from wild animals and follow each site''s rules: in London''s royal parks, use binoculars so you can stay at least 50 metres (164 feet) from rutting deer, and in the Galápagos visitors are asked to stay at least 2 metres (6 feet) from animals. On coasts, rivers and riverbanks, check the tide and the weather, stay on paths and keep back from edges.'
+facets:
+  continent:
+    europe: UK and Europe
+    north-america: US and Canada
+    world: Africa, South America and further
+    anywhere: Anywhere, or several places
+  type:
+    birds: Birds and migrations
+    mammals: Mammals on land
+    sea: Whales, seals and sea life
+    small: Bats, insects, fish and small creatures
+    count: Counts and surveys you can join
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: starling-murmuration
+  name: Starling murmurations
+  type: birds
+  place: RSPB and Wildlife Trust reserves across the UK, such as Ham Wall, Minsmere, Leighton Moss and Brockholes
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: 'Pick a known roost: the RSPB names Ham Wall near Glastonbury and reserves such as Minsmere, Leighton Moss and Newport Wetlands, and the Lancashire Wildlife Trust names Brockholes near Preston.'
+  note: On winter evenings thousands of starlings swirl over reedbeds before dropping in to roost, and the shapes change by the second. It costs nothing to watch, and the flocking is thought to help the birds stay safe from sparrowhawks and peregrines.
+  activity: watch-a-starling-murmuration
+  link:
+    label: 'RSPB Ham Wall: the starling roost (when, where, hotline)'
+    url: https://web-cdn.rspb.org.uk/days-out/reserves/ham-wall/the-starling-roost
+    checked: '2026-11-19'
+  month:
+  - 11
+  - 12
+  - 1
+  - 2
+  more:
+  - label: 'Lancashire Wildlife Trust: where to see starling murmurations'
+    url: https://www.lancswt.org.uk/node/6796
+    checked: '2026-11-19'
+- id: wild-swan-feeds
+  name: Wild swan feeds at Slimbridge and Welney
+  type: birds
+  place: WWT Slimbridge, Gloucestershire, and WWT Welney, Norfolk
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick a centre. WWT Slimbridge lists its commentated wild bird feed on Rushy Lake daily at 4pm from November to February, watched from the heated Peng Observatory, with no feed on Christmas Eve or Christmas Day.
+  note: Each winter wild swans fly in to Wildfowl & Wetlands Trust (WWT) centres in England such as Slimbridge and Welney, and a warden or guide talks you through a feed from a heated hide. At Slimbridge in Gloucestershire the Bewick's swans have flown from arctic Russia, and at Welney in Norfolk the whooper swans come from Iceland, with a floodlit feed on Saturday evenings.
+  activity: watch-the-wild-swan-feeds-at-a-wwt-wetland
+  link:
+    label: 'WWT Slimbridge: wild bird feeds'
+    url: https://wwt.org.uk/wetland-centres/slimbridge/experience/wild-bird-feeds
+    checked: '2026-12-27'
+  month:
+  - 11
+  - 12
+  - 1
+  - 2
+  more:
+  - label: 'WWT Welney: swan feed 3.30pm'
+    url: https://www.wwt.org.uk/wetland-centres/welney/whats-on/events/swan-feed-330pm
+    checked: '2026-12-27'
+  - label: 'WWT Welney: whooper swans return (23 October 2025)'
+    url: https://www.wwt.org.uk/wetland-centres/welney/news/whooper-swans-return-to-wwt-welney
+    checked: '2026-12-27'
+- id: red-kite-feeding
+  name: Red kites at a feeding station
+  type: birds
+  place: Gigrin Farm and Bwlch Nant yr Arian in Wales; Argaty near Doune, Scotland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the feeding time for the season and book online where it is advised.
+  note: At Gigrin Farm in mid-Wales, Visit Mid Wales puts the number of red kites at a feed at around 300 in summer and up to 500 in the colder months. Daily feeds there, near Aberystwyth and near Doune in Scotland let you watch from a hide or a field.
+  activity: watch-red-kites-at-a-feeding-station
+  link:
+    label: Gigrin Farm Red Kite Centre
+    url: https://www.gigrin.co.uk/cart
+    checked: '2026-11-19'
+  more:
+  - label: Natural Resources Wales, Bwlch Nant yr Arian
+    url: https://naturalresourceswales.gov.uk/days-out/places-to-visit/mid-wales/bwlch-nant-yr-arian-visitor-centre/?lang=en
+    checked: '2026-11-19'
+  - label: Argaty Red Kites, FAQs
+    url: https://argatyredkites.co.uk/faqs/
+    checked: '2026-11-19'
+- id: ospreys-on-the-nest
+  name: Ospreys on the nest
+  type: birds
+  place: Cors Dyfi, Rutland Water, Loch Garten and Kielder
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Go between mid-March and the end of summer, when the birds are here, and check the site's opening days.
+  note: Ospreys make a 3,000-mile (4,800 km) migration between sub-Saharan Africa and Britain, and several reserves have hides, telescopes and cameras trained on their nests. You can watch from an observatory in Wales or join an evening osprey cruise on Rutland Water.
+  activity: see-ospreys-on-the-nest
+  link:
+    label: Dyfi Osprey Project, Visit
+    url: https://www.dyfiospreyproject.com/visit
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  more:
+  - label: The Wildlife Trusts, Great places to see ospreys
+    url: https://www.wildlifetrusts.org/ospreys
+    checked: '2026-11-19'
+  - label: RSPB Loch Garten
+    url: https://rspb.org.uk/lochgarten
+    checked: '2026-11-19'
+- id: gannets-bass-rock
+  name: Gannets on the Bass Rock
+  type: birds
+  place: North Berwick, East Lothian, Scotland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book a Three Islands Seabird Seafari or, if you are over 16 and steady on your feet, the Bass Rock landing trip.
+  note: The Bass Rock, 5 km (3 miles) off North Berwick, holds what the Scottish Seabird Centre calls one of the largest northern gannet colonies on the planet. Boats from the harbour pass close to the rock, and one trip lands on it.
+  activity: see-the-gannets-on-bass-rock
+  link:
+    label: Scottish Seabird Centre, Three Islands Seabird Seafari
+    url: https://www.seabird.org/boats/three-islands-seabird-seafari
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Scottish Seabird Centre, Bass Rock landing experience
+    url: https://seabird.org/boats/bass-experience
+    checked: '2026-11-20'
+  - label: Scottish Seabird Centre, Discover the Bass Rock
+    url: https://seabird.org/bass-rock-island-guide
+    checked: '2026-11-20'
+- id: puffins-uk
+  name: Puffins on Skomer and the Farne Islands
+  type: birds
+  place: Skomer, Pembrokeshire, and the Farne Islands, Northumberland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick an island and check the boat operator's season, such as Skomer landings from Martin's Haven or Billy Shiel's trips from Seahouses.
+  note: Visit Wales says puffins stay on Skomer from March to August, so a few months each year are the window to see them on land. Skomer in Wales and the Farne Islands in Northumberland are both short boat rides from the mainland.
+  activity: see-puffins
+  link:
+    label: Pembrokeshire Islands, Land on Skomer
+    url: https://www.pembrokeshire-islands.co.uk/boat-trips/land-on-skomer/
+    checked: '2026-11-19'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  more:
+  - label: Billy Shiel's Farne Islands boat trips
+    url: https://farne-islands.com
+    checked: '2026-11-19'
+- id: sea-eagles-mull
+  name: White-tailed eagles on Mull
+  type: birds
+  place: Ulva Ferry, Isle of Mull, Scotland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book a sea eagle boat trip from Ulva Ferry on Mull's west coast, such as Mull Charters.
+  note: White-tailed eagles were wiped out in Scotland in the early 1900s and brought back from 1975, and NatureScot now puts the population at around 200 breeding pairs. On Mull, boat trips from Ulva Ferry let you watch an eagle take a fish from the water a few metres from the boat.
+  activity: see-sea-eagles-on-mull
+  link:
+    label: Visit Mull and Iona, Mull Charters
+    url: https://visitmullandiona.co.uk/listings/mull-charters/
+    checked: '2026-11-19'
+  more:
+  - label: NatureScot podcast, Scotland's sea eagles
+    url: https://www.nature.scot/scotlands-sea-eagles-balancing-conservation-and-farming
+    checked: '2026-11-19'
+- id: dawn-chorus-uk
+  name: Dawn chorus walks
+  type: birds
+  place: Wildlife trusts, WWT centres and other nature reserves
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look in March or April for dawn chorus walks at a nearby wildlife trust, WWT centre or Audubon chapter.
+  note: The dawn chorus peaks in early May, loudest just before and after sunrise, and the RSPB says birdsong has been shown to carry 20 times further at dawn. Around International Dawn Chorus Day, the first Sunday in May, nature reserves run guided walks, some ending with breakfast.
+  activity: go-on-a-dawn-chorus-walk
+  link:
+    label: RSPB, The dawn chorus
+    url: https://web-cdn.rspb.org.uk/whats-happening/news/the-dawn-chorus-all-you-need-to-know-about-natures-big-show
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  more:
+  - label: WWT Llanelli, Dawn chorus walks
+    url: https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/dawn-chorus-walks
+    checked: '2026-11-19'
+- id: dawn-chorus-us
+  name: Dawn song walks with Audubon
+  type: birds
+  place: Audubon chapters and sanctuaries, such as Mass Audubon
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look in March or April for a dawn birding walk at a nearby Audubon chapter or sanctuary, such as Mass Audubon's Birding by Ear, Dawn Song, and book a place, as many walks are small.
+  note: Guided dawn walks, such as Mass Audubon's Birding by Ear, Dawn Song, take you out at first light to hear the birds singing.
+  activity: go-on-a-dawn-chorus-walk
+  link:
+    label: Mass Audubon, Birding by Ear, Dawn Song
+    url: https://www.massaudubon.org/programs/drumlin-farm/102578-birding-by-ear-dawn-song
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+- id: sandhill-cranes-platte
+  name: Sandhill cranes on the Platte River
+  type: birds
+  place: Audubon Rowe Sanctuary, near Gibbon, Nebraska
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book a sunrise or sunset Guided Crane Experience for a date between 3 March and 6 April 2027.
+  note: Each spring, sandhill cranes gather on the Platte River near Gibbon, Nebraska, in what Audubon's Rowe Sanctuary calls the world's largest gathering of cranes. You watch from a riverside blind at sunrise or sunset as the birds leave or return to the river.
+  activity: see-the-sandhill-crane-migration
+  link:
+    label: Audubon Rowe Sanctuary, crane tour experiences
+    url: https://www.audubon.org/rowe/explore/crane-tour-experiences
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  more:
+  - label: Audubon, 2027 crane season dates
+    url: https://audubon.org/great-plains/news/announcing-2027-crane-season-dates
+    checked: '2026-11-19'
+- id: sandhill-cranes-jasper-pulaski
+  name: Sandhill cranes at Jasper-Pulaski
+  type: birds
+  place: Jasper-Pulaski Fish & Wildlife Area, near Medaryville, Indiana
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Get to the observation platform at the Sandhill Crane Observation Area by about an hour before sunset, when the flocks start flying in, and bring binoculars or a spotting scope, since the cranes are usually several hundred yards away.
+  note: Each fall, thousands of sandhill cranes come to the shallow marshes of Jasper-Pulaski Fish & Wildlife Area, near Medaryville, Indiana. About an hour before sunset they fly in from all directions to the refuge near the observation area. Numbers peak in late November or early December, and the state's weekly counts topped 30,000 in 2022 and 2023.
+  activity: watch-the-sandhill-cranes-at-jasper-pulaski
+  link:
+    label: Indiana DNR, Sandhill cranes at Jasper-Pulaski
+    url: https://www.in.gov/dnr/fish-and-wildlife/properties/jasper-pulaski-fwa/sandhill-cranes/
+    checked: '2026-11-30'
+  month:
+  - 10
+  - 11
+  - 12
+  more:
+  - label: Indiana DNR, Jasper-Pulaski Fish & Wildlife Area
+    url: https://secure.in.gov/dnr/fish-and-wildlife/properties/jasper-pulaski-fwa
+    checked: '2026-11-30'
+- id: hawk-mountain
+  name: Fall hawk migration at Hawk Mountain
+  type: birds
+  place: Hawk Mountain Sanctuary, Pennsylvania
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick a day one or two days after a cold front, ideally with north-west winds, and aim to be at the lookout by about 9:30 am.
+  note: Every autumn, thousands of hawks, eagles, falcons and vultures pass over Hawk Mountain Sanctuary in Pennsylvania, and staff and volunteers count them from a lookout. On a good September day more than 3,000 birds can pass.
+  activity: watch-the-hawk-migration-at-hawk-mountain
+  link:
+    label: Hawk Mountain Sanctuary, autumn hawk migration
+    url: https://www.hawkmountain.org/visit/events/autumn-hawk-migration
+    checked: '2026-11-19'
+  month:
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  more:
+  - label: Hawk Mountain Sanctuary, 2026 autumn migration season
+    url: https://www.hawkmountain.org/news/visitors/hawk-mountain-welcomes-visitors-for-the-2026-autumn-migration-season
+    checked: '2026-11-19'
+- id: cape-may-hawkwatch
+  name: Cape May Hawkwatch
+  type: birds
+  place: Cape May Point State Park, New Jersey
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Come between September 1 and November 30, ideally in October, the peak month, on a day with northwest winds.
+  note: Each fall, migrating hawks, falcons and eagles are funneled down the Cape May peninsula in New Jersey, surrounded by water on three sides, and pass over a viewing platform where an official counter has kept score since 1976. Anyone can join the watchers, and hawks are almost always in view.
+  activity: watch-the-cape-may-hawkwatch
+  link:
+    label: New Jersey Audubon, Cape May Hawkwatch
+    url: https://njaudubon.org/watch/cape-may-hawkwatch/
+    checked: '2026-11-22'
+  month:
+  - 9
+  - 10
+  - 11
+  more:
+  - label: New Jersey Audubon, Migration watches
+    url: https://njaudubon.org/watch/
+    checked: '2026-11-22'
+- id: bald-eagles-missouri
+  name: Wintering bald eagles in Missouri
+  type: birds
+  place: Lakes, refuges and Mississippi River locks and dams across Missouri
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Go on your own to a viewing spot the department names, such as Lock and Dam 24 at Clarksville, Lock and Dam 25 east of Winfield, the Old Chain of Rocks Bridge in St. Louis, Riverlands Migratory Bird Sanctuary or Mingo National Wildlife Refuge.
+  note: Bald eagles were effectively extinct in Missouri in the early 1960s, the Missouri Department of Conservation says, and today the state is the winter home for hundreds of them. Each winter the department runs Eagle Days events, and from late December through early February eagles perch in big trees along the water at lakes, refuges and the Mississippi River locks and dams.
+  activity: see-wintering-bald-eagles-in-missouri
+  link:
+    label: 'Missouri Department of Conservation: Eagle Days'
+    url: https://mdc.mo.gov/events/eagle-days
+    checked: '2026-12-27'
+  month:
+  - 12
+  - 1
+  - 2
+- id: snow-geese-bombay-hook
+  name: Snow geese at Bombay Hook
+  type: birds
+  place: Bombay Hook National Wildlife Refuge, Delaware
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Stay until dusk in November or December to see the geese fly in, since the refuge stays open until 30 minutes after sunset.
+  note: About 100,000 snow geese spend the winter at Bombay Hook National Wildlife Refuge on Delaware Bay. In November and December tens of thousands fly in at dusk from fields to the west to settle on the pools and marsh. In spring and summer the pools are drawn down to expose mud flats for migrating shorebirds.
+  activity: watch-snow-geese-at-bombay-hook
+  link:
+    label: U.S. Fish and Wildlife Service, Visit Bombay Hook
+    url: https://fws.gov/refuge/bombay-hook/visit-us
+    checked: '2026-11-29'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 11
+  - 12
+  more:
+  - label: U.S. Fish and Wildlife Service, Bombay Hook wildlife watching and trails
+    url: https://www.fws.gov/locations/bombay-hook-national-wildlife-refuge/wildlife-watching
+    checked: '2026-11-29'
+- id: prairie-grouse-nebraska
+  name: Prairie grouse dancing on their leks
+  type: birds
+  place: Free viewing blinds across Nebraska
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: 'Pick a blind from the Nebraska Game and Parks bird trail list and call ahead: some are first come, first served, others need a reservation, and several open only from 1 April.'
+  note: Every spring, male prairie grouse gather on leks, the same patches of open ground used year after year, to display for females. Greater prairie-chickens raise earlike head plumes, stomp their feet and make booming sounds from inflated orange air sacs on their necks, and Nebraska Game and Parks lists free viewing blinds from the southeast to the Sandhills.
+  activity: watch-prairie-grouse-display-from-a-nebraska-viewing-blind
+  link:
+    label: Nebraska Game and Parks, Nebraska Birding Trails, Greater Prairie-Chicken
+    url: https://birdtrail.outdoornebraska.gov/greaterprairiechicken
+    checked: '2026-12-07'
+  month:
+  - 3
+  - 4
+  - 5
+  more:
+  - label: Nebraska Game and Parks, Nebraska Birding Trails, Sharp-tailed Grouse
+    url: https://birdtrail.outdoornebraska.gov/sharptailedgrouse
+    checked: '2026-12-07'
+  - label: USDA Forest Service, Nebraska National Forest, Grouse viewing blinds (Bessey)
+    url: https://www.fs.usda.gov/r02/nebraska/recreation/grouse-viewing-blinds-bessey
+    checked: '2026-12-07'
+- id: puffins-maine
+  name: Atlantic puffins off Maine
+  type: birds
+  place: Eastern Egg Rock, Machias Seal Island and other Maine islands
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: 'Go in June or July, which Visit Maine calls the best months (trips run from May through August), and book Machias Seal Island early: 2027 reservations open on Tuesday, March 9, at 9 a.m. EST, and trips often sell out well in advance.'
+  note: Maine's ocean islands are the only places in the United States where Atlantic puffins nest, Visit Maine says, and more than 4,000 of them come ashore each summer on Eastern Egg Rock, Seal Island, Matinicus Rock, Machias Seal Island and Petit Manan Island.
+  activity: see-atlantic-puffins-on-a-maine-puffin-cruise
+  link:
+    label: Visit Maine, Puffin Watching
+    url: https://visitmaine.com/articles/puffin-watching/
+    checked: '2026-12-21'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  more:
+  - label: Bold Coast Charter Company, Machias Seal Island
+    url: https://www.boldcoast.com/msi.htm
+    checked: '2026-12-21'
+- id: puffins-witless-bay
+  name: Puffins and icebergs at Witless Bay
+  type: birds
+  place: Witless Bay Ecological Reserve, Newfoundland
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Book with one of the four operators the province lists as holding 2026 reserve permits, Gatherall's, O'Brien's, Molly Bawn or Great Island Boat Tours, choosing a date between May and September.
+  note: Four small islands off Newfoundland's Avalon Peninsula hold North America's largest Atlantic puffin colony, with more than 260,000 nesting pairs. Licensed tour boats from Bay Bulls and nearby villages take you out to the cliffs, with whales and icebergs possible on the same trip.
+  activity: see-puffins-and-icebergs-in-witless-bay
+  link:
+    label: Government of Newfoundland and Labrador, Witless Bay Ecological Reserve
+    url: https://www.gov.nl.ca/eccm/natural-areas/wer/r-wbe/
+    checked: '2026-11-29'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  more:
+  - label: Newfoundland and Labrador Tourism, Where to see puffins
+    url: https://www.newfoundlandlabrador.com/trip-ideas/travel-stories/where-to-see-puffins-in-newfoundland-and-labrador
+    checked: '2026-11-29'
+  - label: Newfoundland and Labrador Tourism, Complete guide to icebergs
+    url: https://newfoundlandlabrador.com/trip-ideas/travel-stories/complete-guide-to-icebergs
+    checked: '2026-11-29'
+- id: gannets-bonaventure
+  name: Gannets on Bonaventure Island
+  type: birds
+  place: Percé, Gaspé Peninsula, Québec
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Buy a boat ticket at one of the booths in Percé (sold on site only); Les Bateaux de Croisières Julien Cloutier and Les Bateliers de Percé sail from Percé wharf.
+  note: Off Percé on Québec's Gaspé Peninsula, Bonaventure Island holds what the regional tourism board calls the world's most accessible northern gannet colony. Environment and Climate Change Canada says the colony grew from about 8,000 birds in the early 1930s to more than 60,000 pairs by 2009. You cross by boat and walk to the cliffs.
+  activity: see-the-gannets-of-bonaventure-island
+  link:
+    label: Tourisme Gaspésie, Parc national de l'Île-Bonaventure-et-du-Rocher-Percé
+    url: https://www.tourisme-gaspesie.com/en/experiences/mer/parc-national-ile-bonaventure-et-rocher-perce.html
+    checked: '2026-11-23'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Environment and Climate Change Canada, Bonaventure Island and Percé Rock Migratory Bird Sanctuary
+    url: https://www.canada.ca/en/environment-climate-change/services/migratory-bird-sanctuaries/locations/bonaventure-island-perce-rock.html
+    checked: '2026-11-23'
+- id: oak-hammock-marsh
+  name: Migrating waterfowl at Oak Hammock Marsh
+  type: birds
+  place: Near Winnipeg, Manitoba
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Drive about 20 minutes north of Winnipeg to 1 Snow Goose Bay, where Highways 67 and 220 meet; the Discovery Centre opens 10 a.m. to 4:30 p.m. all year.
+  note: Oak Hammock Marsh is a restored prairie marsh about 20 minutes north of Winnipeg. Ducks Unlimited Canada says at the peak of migration more than 100,000 waterfowl can use the marsh in a single day, and in fall the geese leave the marsh at dawn to feed in the surrounding fields.
+  activity: watch-wildlife-at-oak-hammock-marsh
+  link:
+    label: Wetland Discovery Centre at Oak Hammock Marsh, Hours and Admission
+    url: https://www.oakhammockmarsh.ca/visit/hours-admission/
+    checked: '2026-12-09'
+  month:
+  - 3
+  - 4
+  - 5
+  - 9
+  - 10
+  - 11
+  more:
+  - label: Ducks Unlimited Canada, Oak Hammock Marsh
+    url: https://www.ducks.ca/places/manitoba/oak-hammock-marsh/
+    checked: '2026-12-09'
+- id: wetlands-wildlife-byway
+  name: Cheyenne Bottoms and Quivira on the Central Flyway
+  type: birds
+  place: Wetlands and Wildlife National Scenic Byway, Kansas
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Start at the Kansas Wetlands Education Center on K-156 at Cheyenne Bottoms for maps and its Whooper Watch page of recent crane sightings.
+  note: In the middle of Kansas, a 77-mile (124 km) National Scenic Byway between Hoisington and St. John links two big wetlands on the Central Flyway, Cheyenne Bottoms and Quivira National Wildlife Refuge. Travel Kansas speaks of a hundred thousand shorebirds landing in the byway's wetlands.
+  activity: drive-the-wetlands-and-wildlife-scenic-byway
+  link:
+    label: Travel Kansas, Wetlands and Wildlife National Scenic Byway
+    url: https://www.travelks.com/things-to-do/byways-and-highways/byways/wetlands-and-wildlife/
+    checked: '2026-12-11'
+  month:
+  - 3
+  - 4
+  - 5
+  - 9
+  - 10
+  - 11
+  more:
+  - label: US Fish and Wildlife Service, Quivira National Wildlife Refuge, Visit Us
+    url: https://fws.gov/refuge/quivira/visit-us
+    checked: '2026-12-11'
+  - label: Kansas Wetlands Education Center, Whooper Watch
+    url: https://wetlandscenter.fhsu.edu/things-to-do/whooper-watch/index.html
+    checked: '2026-12-11'
+- id: deer-rut-uk
+  name: The deer rut in London's royal parks
+  type: mammals
+  place: Richmond Park and Bushy Park, London
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Take binoculars or a long lens so you can stay at least 50 metres (164 feet) away.
+  note: Every autumn the big male deer roar, bark and clash antlers to fight rivals and attract mates, and you can watch it from a safe distance in London's Richmond and Bushy Parks.
+  activity: watch-the-deer-rut
+  link:
+    label: The Royal Parks, Deer safety advice
+    url: https://www.royalparks.org.uk/deer-safety-advice
+    checked: '2026-11-19'
+  month:
+  - 9
+  - 10
+  - 11
+- id: elk-rut-rocky-mountain
+  name: The elk rut in Rocky Mountain National Park
+  type: mammals
+  place: Rocky Mountain National Park, Colorado
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check the park's notice of meadow closures for the rut, and stay on established roads and trails, keeping your distance with binoculars or a long lens.
+  note: In autumn bull elk compete for mates during the rut, and Rocky Mountain National Park closes key elk meadows from the evening until mid-morning during the rut.
+  activity: watch-the-deer-rut
+  link:
+    label: Rocky Mountain National Park, meadow closures for the elk rut
+    url: https://www.nps.gov/romo/learn/news/beginning-on-september-1-annual-meadow-closures-in-place-for-elk-rut-season-in-rocky-mountain-national-park.htm
+    checked: '2026-11-19'
+  month:
+  - 9
+  - 10
+- id: badger-watch
+  name: Badgers from a hide
+  type: mammals
+  place: Wildlife trust hides, such as Fingringhoe Wick, Essex, and the Falls of Clyde
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a badger watch run by a wildlife trust, such as Essex Wildlife Trust at Fingringhoe Wick or Scottish Wildlife Trust at the Falls of Clyde.
+  note: Badgers come out at dusk to feed, and a hide by a known sett lets you watch them socialise before they head off for the night. Some evenings take no more than four people.
+  activity: watch-badgers-from-a-hide
+  link:
+    label: Essex Wildlife Trust, Badger watching evenings
+    url: https://www.essexwt.org.uk/node/14836
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Badger Trust, Beginner's guide to badger watching
+    url: https://www.badgertrust.org.uk/post/beginner-s-guide-to-badger-watching
+    checked: '2026-11-19'
+  - label: The Wildlife Trusts, Where to see badgers
+    url: https://www.wildlifetrusts.org/node/4242
+    checked: '2026-11-19'
+- id: beaver-walk
+  name: Guided beaver walks
+  type: mammals
+  place: Ham Fen in Kent, the River Otter in Devon and other sites
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a guided walk near you, such as Kent Wildlife Trust at Ham Fen, Devon Wildlife Trust on the River Otter or the Cornwall Beaver Project.
+  note: Beavers are making a return to UK waterways at a number of places, and at Ham Fen in Kent a resident colony is part of the work to restore the fen. A guided walk shows you the signs of their work, and at dusk you may see the animals themselves.
+  activity: go-on-a-beaver-walk
+  link:
+    label: Kent Wildlife Trust, A morning at Ham Fen
+    url: https://kentwildlifetrust.org.uk/events/morning-ham-fen-19-07-2026
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Wanderlust magazine, Nine beaver hotspots to visit in the UK (March 2026)
+    url: https://www.wanderlustmagazine.com/inspiration/nine-beaver-hotspots-to-visit-in-the-uk/
+    checked: '2026-11-19'
+- id: otters-uk
+  name: Otters on rivers and coasts
+  type: mammals
+  place: Wildlife Trust reserves such as Magor Marsh and Barton Broad, and Shetland
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Pick a reserve with a known otter record from the Wildlife Trusts' list, such as Magor Marsh in Gwent or Barton Broad in Norfolk.
+  note: Otters nearly vanished from English rivers, and the Wildlife Trusts now say they have been found on every river catchment in the country, including some waterways in big cities. They are shy and quick, so a sighting takes patience, luck and knowing where to stand.
+  activity: look-for-otters
+  link:
+    label: The Wildlife Trusts, great places to see otters
+    url: https://www.wildlifetrusts.org/otters
+    checked: '2026-11-19'
+  more:
+  - label: Promote Shetland, sea mammals and otters
+    url: https://www.shetland.org/things/explore-nature/sea-mammals
+    checked: '2026-11-19'
+- id: wolves-yellowstone
+  name: Wolves in Lamar Valley
+  type: mammals
+  place: Yellowstone National Park, Wyoming and Montana
+  country: US
+  continent: north-america
+  see:
+  - high
+  see_note: Plan to drive the year-round road from the North Entrance at Gardiner, Montana, through Mammoth Hot Springs and Tower Junction into Lamar Valley.
+  note: The National Park Service calls Yellowstone's northern range one of the best places in the world to watch wolves, and the road through Lamar Valley stays open to cars all year, weather permitting. Packs there average about ten wolves, and with a spotting scope and an early start you have a chance of watching one.
+  activity: watch-wolves-in-yellowstone
+  link:
+    label: NPS, Lamar Valley wolf watching
+    url: https://www.nps.gov/places/000/lamar-valley-wolf-watching.htm
+    checked: '2026-11-19'
+  more:
+  - label: Yellowstone Forever, Lamar Valley Wolf Week 1
+    url: https://www.yellowstone.org/lamar-valley-wolf-week-1/
+    checked: '2026-11-19'
+- id: elk-refuge-sleigh
+  name: Sleigh rides among wintering elk
+  type: mammals
+  place: National Elk Refuge, Jackson, Wyoming
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book through the sleigh ride site linked from the refuge's pages, or buy tickets in person at the National Elk Refuge and Greater Yellowstone Visitor Center, 532 North Cache Street, Jackson.
+  note: The National Elk Refuge was set up in 1912 to keep elk from starving, and its grassland and wetland on the edge of Jackson now hold thousands of wintering elk, usually from mid-December to early April. The Fish and Wildlife Service says most winter visitors take a horse-drawn sleigh out to see them.
+  activity: ride-a-sleigh-among-the-elk-in-jackson-hole
+  link:
+    label: U.S. Fish and Wildlife Service, Winter Sleigh Rides
+    url: https://www.fws.gov/locations/national-elk-refuge-refuge/winter-sleigh-rides
+    checked: '2026-12-17'
+  month:
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  more:
+  - label: U.S. Fish and Wildlife Service, National Elk Refuge
+    url: https://www.fws.gov/locations/national-elk-refuge
+    checked: '2026-12-17'
+- id: brown-bears-katmai
+  name: Brown bears at Brooks Falls
+  type: mammals
+  place: Brooks Camp, Katmai National Park, Alaska
+  country: US
+  continent: north-america
+  see:
+  - high
+  see_note: Aim for July or September, the months the park says are best for bears.
+  note: At Brooks Camp in Alaska's Katmai National Park, brown bears fish for salmon along the Brooks River, and you watch from viewing platforms, one of them at Brooks Falls. No road connects the park to any town; you arrive by floatplane or boat.
+  activity: see-brown-bears-at-katmai
+  link:
+    label: NPS, Bear viewing at Brooks Camp (PDF)
+    url: https://www.nps.gov/katm/planyourvisit/upload/Bear-Viewing-at-Brooks-Camp508x.pdf
+    checked: '2026-11-19'
+  month:
+  - 7
+  - 9
+  more:
+  - label: Travel Alaska, Katmai National Park and Preserve
+    url: https://www.travelalaska.com/destinations/parks-public-lands/katmai-national-park-preserve
+    checked: '2026-11-19'
+- id: polar-bears-churchill
+  name: Polar bears at Churchill
+  type: mammals
+  place: Churchill, Manitoba
+  country: Canada
+  continent: north-america
+  see:
+  - high
+  see_note: Book early for October and early November, when the bears gather.
+  note: Every autumn polar bears wait on the shore of Hudson Bay near Churchill for the sea to freeze so they can go back to hunting seals. Travel Manitoba says about 600 are typically active near the shore in October and November, and purpose-built tundra vehicles take you out among them.
+  activity: see-polar-bears-in-churchill
+  link:
+    label: Travel Manitoba, polar bear viewing
+    url: https://www.travelmanitoba.com/churchill/experiences/polar-bears/
+    checked: '2026-11-20'
+  month:
+  - 10
+  - 11
+- id: serengeti-calving
+  name: Wildebeest calving in the Serengeti
+  type: mammals
+  place: Southern Serengeti, Tanzania
+  country: Tanzania
+  continent: world
+  see:
+  - high
+  see_note: Choose your month by where the herds are likely to be; the south for calving early in the year, the north and the Mara River from about August.
+  note: Between late January and March, wildebeest give birth on the southern plains of Tanzania's Serengeti, up to 9,000 calves in a day, according to the Tanzania Daily News. National Geographic describes a round trip of about 500 miles (800 km) that takes the herds into Kenya and back.
+  activity: see-the-great-migration-in-the-serengeti
+  link:
+    label: National Geographic, how wildebeest reshape the Serengeti
+    url: https://www.nationalgeographic.com/animals/article/wildebeest-great-migration-africa-serengeti
+    checked: '2026-11-20'
+  month:
+  - 1
+  - 2
+  - 3
+  more:
+  - label: Tanzania Daily News via AllAfrica, witnessing the Serengeti calving season
+    url: https://allafrica.com/stories/202602090545.html
+    checked: '2026-11-20'
+- id: mara-river-crossings
+  name: Wildebeest river crossings in the Masai Mara
+  type: mammals
+  place: Masai Mara, Kenya
+  country: Kenya
+  continent: world
+  see:
+  - high
+  see_note: Decide between the busy migration months and the cheaper January to June low season for reserve fees.
+  note: Each year wildebeest pour into Kenya's Masai Mara from Tanzania's Serengeti, and the best-known crossings of the Mara River happen around July to October. Kenya's Nation newspaper reported in July 2026 that reserve fees double in that high season, so timing changes the cost of a trip.
+  activity: go-on-safari-in-the-masai-mara
+  link:
+    label: Mara Triangle (Mara Conservancy), conservation fees
+    url: https://www.maratriangle.org/conservation-fees-1
+    checked: '2026-11-20'
+  month:
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Mara Triangle, park rules
+    url: https://maratriangle.org/visit/park-rules/
+    checked: '2026-11-20'
+- id: mountain-gorillas
+  name: Mountain gorillas in Bwindi
+  type: mammals
+  place: Bwindi Impenetrable National Park, Uganda
+  country: Uganda
+  continent: world
+  see:
+  - high
+  see_note: Book your permit well in advance through a licensed tour operator, as UWA's tariff says foreign visitors, including those from elsewhere in Africa, must book that way, and check the minimum age, which UWA gives as 15.
+  note: Bwindi Impenetrable National Park, a UNESCO World Heritage site in south-west Uganda, is home to roughly half the world's mountain gorillas. After a forest trek that can last from a few hours to a whole day, you spend one hour with a habituated gorilla family.
+  activity: track-mountain-gorillas-in-bwindi
+  link:
+    label: 'Uganda Wildlife Authority: Bwindi Impenetrable National Park'
+    url: https://ugandawildlife.org/national-parks/bwindi-impenetrable-national-park/
+    checked: '2026-11-08'
+  more:
+  - label: 'Uganda Wildlife Authority: rates and tariffs'
+    url: https://ugandawildlife.org/uwa-rates/
+    checked: '2026-11-08'
+- id: grey-seal-pups
+  name: Grey seal pups on English beaches
+  type: sea
+  place: Donna Nook, Lincolnshire, and Horsey, Norfolk
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Leave the dog at home (Donna Nook bans them) and take binoculars rather than trying to get close.
+  note: Each winter grey seals come ashore on English beaches to give birth, and Blakeney Point in Norfolk alone sees around 9,000 pups a year. Managed viewing areas at reserves such as Donna Nook and Horsey let you watch mothers and pups without disturbing them.
+  activity: see-grey-seal-pups
+  link:
+    label: Lincolnshire Wildlife Trust, Donna Nook
+    url: https://www.lincstrust.org.uk/get-involved/top-reserves/donna-nook
+    checked: '2026-11-19'
+  month:
+  - 11
+  - 12
+  - 1
+  more:
+  - label: Friends of Horsey Seals, visiting the seals
+    url: https://www.friendsofhorseyseals.co.uk/visit/
+    checked: '2026-11-19'
+- id: elephant-seals
+  name: Northern elephant seals in California
+  type: sea
+  place: Piedras Blancas, Año Nuevo and Point Reyes, California
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick a site; Piedras Blancas near San Simeon is free with no booking, while Año Nuevo needs a guided walk booked through ReserveCalifornia or by phone from 15 December to 31 March.
+  note: A bull northern elephant seal can weigh about 4,500 lb (2,000 kg), and in winter the bulls fight for dominance on the same beaches where the females give birth. The species was once cut to an estimated 100 animals, and today sites such as Piedras Blancas, Año Nuevo and Point Reyes let you watch a colony from the shore.
+  activity: see-elephant-seals
+  link:
+    label: Friends of the Elephant Seal, Piedras Blancas
+    url: https://elephantseal.org/page/2
+    checked: '2026-11-20'
+  month:
+  - 12
+  - 1
+  - 2
+  - 3
+  more:
+  - label: California State Parks, Año Nuevo breeding season guided walks
+    url: https://parks.ca.gov/?page_id=27613
+    checked: '2026-11-20'
+  - label: National Park Service, where and when to see elephant seals at Point Reyes
+    url: https://www.nps.gov/articles/where-when-elephant-seals-point-reyes.htm
+    checked: '2026-11-20'
+- id: harbor-seals-newport
+  name: Harbor seals in Narragansett Bay
+  type: sea
+  place: Newport, Rhode Island
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a Newport tour with Save The Bay, which runs them from November through April; tickets are sold online, or call 401-203-SEAL (7325).
+  note: Harbor seals, Rhode Island's state marine mammal, migrate into Narragansett Bay and are there only from fall to early spring. One of the busiest haul-out sites is Citing Rock, off Rose Island near the Newport Bridge, and that is where Save The Bay's tours from Newport go.
+  activity: take-a-winter-seal-tour-from-newport
+  link:
+    label: Save The Bay, Seal Watch Tours
+    url: https://savebay.org/family-fun/seals/
+    checked: '2026-12-07'
+  month:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  more:
+  - label: Save The Bay, Seal Watch FAQ
+    url: https://savebay.org/education/teacher-portal/seal-watch-tour-faqs/
+    checked: '2026-12-07'
+- id: chanonry-dolphins
+  name: Bottlenose dolphins at Chanonry Point
+  type: sea
+  place: Black Isle, Moray Firth, Scotland
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Check the tide times for the Moray Firth and plan to arrive from low tide onwards.
+  note: Bottlenose dolphins in the Moray Firth often come in on the rising tide to hunt salmon off Chanonry Point, and you watch them from the shore. It costs nothing, and the WDC Scottish Dolphin Centre at Spey Bay is free too.
+  activity: watch-dolphins-at-chanonry-point
+  link:
+    label: Black Isle, Our dolphins, birds and other wildlife
+    url: https://black-isle.info/wildlife
+    checked: '2026-11-19'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  more:
+  - label: WDC Scottish Dolphin Centre, Spey Bay
+    url: https://dolphincentre.whales.org/
+    checked: '2026-11-19'
+- id: whales-mull
+  name: Whale and dolphin trips off Mull
+  type: sea
+  place: Tobermory, Isle of Mull, Scotland
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Ask the operator whether it follows local guidelines and joins a recognised scheme, such as the Whale Track Scheme in the Hebrides.
+  note: Minke whales and common dolphins visit the waters off the Isle of Mull in summer, with basking sharks at the end of it, and a few hours on the right boat gets you out to where they feed.
+  activity: go-whale-watching-by-boat
+  link:
+    label: Hebridean Whale and Dolphin Trust, Supporting sustainable marine tourism
+    url: https://hwdt.org/sustainable-tourism-copy
+    checked: '2026-11-19'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: shorewatch
+  name: Whales and dolphins from the shore
+  type: sea
+  place: Shorewatch sites around Scotland; Cabrillo and Point Reyes in California
+  country: UK and US
+  continent: anywhere
+  see:
+  - free
+  see_note: Pick a headland with a wide view of the sea, such as a Hebridean Whale Trail site or a Shorewatch site in Scotland, or Cabrillo or Point Reyes in California in winter.
+  note: A headland and a pair of binoculars are enough to see dolphins, porpoises and sometimes whales, with no boat needed. In Scotland, trained Shorewatch volunteers turn the same pastime into data by running ten-minute watches from fixed sites around the coast.
+  activity: watch-for-whales-from-shore
+  link:
+    label: Whale and Dolphin Conservation, Shorewatch Scotland (UK charity's shore survey programme)
+    url: https://uk.whales.org/whales-dolphins/how-we-help/shorewatch-scotland/
+    checked: '2026-10-07'
+  more:
+  - label: Sea Watch Foundation, National Whale and Dolphin Watch (UK sightings charity)
+    url: https://www.seawatchfoundation.org.uk/nwdw
+    checked: '2026-11-19'
+  - label: National Park Service, whale watching at Cabrillo National Monument (San Diego)
+    url: https://www.nps.gov/cabr/learn/nature/whale-watching.htm
+    checked: '2026-11-19'
+  - label: National Park Service, whale watching at Point Reyes National Seashore
+    url: https://www.nps.gov/thingstodo/whale-watching-at-point-reyes.htm
+    checked: '2026-11-19'
+- id: basking-sharks
+  name: Basking sharks off the west coast
+  type: sea
+  place: Sea of the Hebrides and the west coast of Britain
+  country: UK
+  continent: europe
+  see:
+  - high
+  see_note: 'Choose your approach: scan the sea from the coast in the hotspots on a calm, sunny day, or book a specialist trip such as Basking Shark Scotland from the Isle of Coll.'
+  note: The basking shark is Britain's largest fish, up to 12 m (39 ft) long, and it lives on nothing but plankton sieved from the sea. Each spring and summer they work their way up the west coast, and the Sea of the Hebrides is now the world's first protected area for them.
+  activity: see-basking-sharks
+  link:
+    label: Natural History Museum, basking shark
+    url: https://nhm.ac.uk/discover/basking-shark-cetorhinus-maximus.html
+    checked: '2026-11-19'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Shark Trust, spectacular sharks for staycationers
+    url: https://www.sharktrust.org/News/spectacular-sharks-for-staycationers
+    checked: '2026-11-19'
+  - label: Basking Shark Scotland, 7-day basking shark wildlife tour
+    url: https://baskingsharkscotland.co.uk/tours/7-day-basking-shark-wildlife-tour/
+    checked: '2026-11-19'
+- id: stellwagen-whales
+  name: Humpback whales on Stellwagen Bank
+  type: sea
+  place: Massachusetts ports from Newburyport to Provincetown
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Go between May and October, when most operators run trips; some start in April. Meet Boston says June to August gives the best chance of sightings.
+  note: About 21 miles (34 km) east of Boston, between Cape Ann and Cape Cod, lies an underwater bank at the center of Stellwagen Bank National Marine Sanctuary, where NOAA says some 22 species of marine mammals have been seen. Humpbacks are the main attraction, for their reliable presence and dramatic behavior.
+  activity: go-whale-watching-on-stellwagen-bank
+  link:
+    label: Stellwagen Bank National Marine Sanctuary, Whale Watching
+    url: https://stellwagen.noaa.gov/visit/whalewatching/
+    checked: '2026-12-21'
+  month:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Stellwagen Bank National Marine Sanctuary, Frequently Asked Questions
+    url: https://stellwagen.noaa.gov/about/faqs.html
+    checked: '2026-12-21'
+  - label: Dolphin Fleet Whale Watch, Provincetown
+    url: https://whalewatch.com/schedule
+    checked: '2026-12-21'
+- id: maui-humpbacks
+  name: Humpback whales off Maui
+  type: sea
+  place: ʻAuʻau Channel, Maui, Hawaiʻi
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Plan a trip between December and early April; NOAA's sanctuary treats November to May as the whole season and the Hawaiʻi Tourism Authority names January to early April as the peak.
+  note: Each winter thousands of humpback whales, koholā in Hawaiian, travel to Hawaiʻi, and the shallow ʻAuʻau Channel between Maui, Molokaʻi and Lānaʻi is one of the places they gather most. The Hawaiʻi Tourism Authority puts the peak between January and early April, and says you don't have to go on a tour to spot them.
+  activity: watch-humpback-whales-off-maui
+  link:
+    label: Hawaiian Islands Humpback Whale National Marine Sanctuary, Visitor Centers
+    url: https://hawaiihumpbackwhale.noaa.gov/visit/visitor-centers.html
+    checked: '2026-12-11'
+  month:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  more:
+  - label: Hawaiʻi Tourism Authority, Maui whale watching
+    url: https://www.gohawaii.com/islands/maui/things-to-do/water-activities/whale-watching
+    checked: '2026-12-11'
+  - label: Hawaiian Islands Humpback Whale National Marine Sanctuary, Regulations
+    url: https://hawaiihumpbackwhale.noaa.gov/protect/regulations.html
+    checked: '2026-12-11'
+- id: lime-kiln-orcas
+  name: Orcas from Lime Kiln Point
+  type: sea
+  place: San Juan Island, Washington
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Settle in at a shoreline picnic table or the Ralph and Karen Munro Whale Watch Overlook, and between Memorial Day and Labor Day visit the Interpretive Center and join a lighthouse tour.
+  note: Lime Kiln Point, on the west side of San Juan Island, is known as Whale Watch Park, and Washington State Parks says it is considered one of the best whale-watching spots on earth. Three resident orca pods pass from May to September, following the salmon.
+  activity: watch-for-orcas-from-lime-kiln-point-state-park
+  link:
+    label: Washington State Parks, Lime Kiln Point State Park
+    url: https://parks.wa.gov/find-parks/state-parks/lime-kiln-point-state-park
+    checked: '2026-12-03'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  more:
+  - label: WSDOT Ferries, Anacortes and San Juan Islands sailing schedule
+    url: https://wsdot.com/ferries/schedule/ScheduleDetailByRoute.aspx?route=ana-sj
+    checked: '2026-12-03'
+- id: tadoussac-whales
+  name: Whales and belugas at Tadoussac
+  type: sea
+  place: Saguenay-St. Lawrence Marine Park, Québec
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Choose between a large boat, a smaller Zodiac or watching from shore; Parks Canada runs three shore sites, at Baie-Sainte-Catherine, Les Bergeronnes and Les Escoumins.
+  note: Where the Saguenay Fjord meets the St. Lawrence at Tadoussac, Quebec, the water is a feeding ground for whales and, for belugas, a calving area. Thirteen species of whales and other marine mammals use the Saguenay-St. Lawrence Marine Park, created in 1998. Minke, fin and humpback whales are seen most often, along with belugas, and the endangered blue whale, the largest animal on Earth, can turn up too.
+  activity: watch-whales-at-tadoussac
+  link:
+    label: Parks Canada, Saguenay-St. Lawrence Marine Park, Whale watching
+    url: https://parks.canada.ca/amnc-nmca/qc/saguenay/activ/observation-watching
+    checked: '2026-11-29'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Croisières AML, Whale watching boat tour from Tadoussac
+    url: https://www.croisieresaml.com/en/our-cruises/tadoussac/whale-watching-boat-tour
+    checked: '2026-11-29'
+  - label: Tourisme Côte-Nord, Saguenay-St. Lawrence Marine Park
+    url: https://www.tourismecote-nord.com/en/saguenay-oe-st-lawrence-marine-park-parks-canada/national-parks
+    checked: '2026-11-29'
+- id: manatees-florida
+  name: Manatees in Florida's warm springs
+  type: sea
+  place: Crystal River and Blue Spring State Park, Florida
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a boardwalk visit to Three Sisters Springs through the City of Crystal River, or visit Blue Spring State Park.
+  note: In winter, manatees crowd into Florida's warm springs to escape the cold Gulf water, and on the coldest days Crystal River National Wildlife Refuge can hold nearly 1,000. You can watch them from boardwalks over clear water, and in Kings Bay you can even swim near them under strict rules.
+  activity: see-manatees-in-florida
+  link:
+    label: USFWS, Crystal River National Wildlife Refuge, visit us
+    url: https://fws.gov/refuge/crystal-river/visit-us
+    checked: '2026-11-19'
+  month:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  more:
+  - label: City of Crystal River, swimming at Three Sisters Springs
+    url: https://www.crystalriverfl.org/node/3311
+    checked: '2026-11-19'
+  - label: Florida State Parks, Blue Spring experiences and amenities
+    url: https://floridastateparks.org/parks-and-trails/blue-spring-state-park/experiences-amenities
+    checked: '2026-11-19'
+- id: horseshoe-crabs
+  name: Horseshoe crabs spawning on Delaware Bay
+  type: sea
+  place: Slaughter, Bowers and Pickering beaches and Mispillion Harbor, Delaware
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check the tide table and go within an hour of high tide, ideally near a new or full moon.
+  note: Delaware Bay hosts the world's largest concentration of spawning horseshoe crabs, and every May and June they crowd its beaches on the high tide. Shorebirds stop on their way to the Arctic to feed on the eggs, and the state invites anyone to come and watch.
+  activity: watch-horseshoe-crabs-spawn-on-delaware-bay
+  link:
+    label: Delaware DNREC, Horseshoe crab viewing
+    url: https://dnrec.delaware.gov/fish-wildlife/fishing/research/horseshoe-crab-viewing/
+    checked: '2026-11-22'
+  month:
+  - 5
+  - 6
+  more:
+  - label: Delaware DNREC, DuPont Nature Center
+    url: https://dnrec.delaware.gov/fish-wildlife/education-outreach/dupont-nature-center/horseshoe-crabs-and-shorebirds
+    checked: '2026-11-22'
+  - label: Delaware DNREC, Horseshoe crab spawning survey (volunteers)
+    url: https://dnrec.delaware.gov/coastal-programs/coastal-science/horseshoe-crab-survey
+    checked: '2026-11-22'
+- id: turtle-walk-jekyll
+  name: Sea turtle walks on Jekyll Island
+  type: sea
+  place: Georgia Sea Turtle Center, Jekyll Island, Georgia
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book an Evening Turtle Walk (9 p.m. to about 11 p.m.) or a Sunrise Ecology Walk (6:30 a.m. to about 8 a.m.); every person needs their own ticket for that date.
+  note: On Jekyll Island, Georgia, the Georgia Sea Turtle Center treats injured sea turtles, and visitors can meet its patients. In summer its guides take groups onto the beach at night and at sunrise to look for nesting turtles, their tracks and their nests.
+  activity: join-a-turtle-walk-on-jekyll-island
+  link:
+    label: Jekyll Island Authority, Evening Turtle Walk
+    url: https://www.jekyllisland.com/activities/tours/summer-beach-programs/evening-walk/
+    checked: '2026-11-23'
+  month:
+  - 6
+  - 7
+  more:
+  - label: Jekyll Island Authority, Sunrise Ecology Walk
+    url: https://www.jekyllisland.com/activities/tours/summer-beach-programs/sunrise-walk/
+    checked: '2026-11-23'
+- id: turtle-patrol
+  name: Sea turtle nest patrols
+  type: sea
+  place: South Carolina and Texas beaches; ARCHELON in Greece
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Find a project on the beach you can reach. South Carolina's Department of Natural Resources (SCDNR) supports projects along its coast; in Texas, the Sea Aggie Sea Turtle Patrol and Padre Island National Seashore take volunteers.
+  note: At dawn in nesting season, volunteers walk or drive the beach looking for the tracks a sea turtle left overnight, then find, mark and protect the nest. South Carolina alone has more than 30 nest protection projects with over 1,100 participants, some run entirely by volunteers.
+  activity: volunteer-on-a-sea-turtle-patrol
+  link:
+    label: 'South Carolina DNR: sea turtle volunteer program'
+    url: https://www.dnr.sc.gov/seaturtle/volprog.htm
+    checked: '2026-11-27'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: 'Texas A&M University at Galveston: Sea Aggie Sea Turtle Patrol'
+    url: https://www.tamug.edu/seaturtlepatrol/
+    checked: '2026-11-27'
+  - label: 'Padre Island National Seashore (Texas): volunteers and community support'
+    url: https://home.nps.gov/pais/learn/nature/community_support.htm
+    checked: '2026-11-27'
+  - label: 'ARCHELON, Greece: become a volunteer'
+    url: https://archelon.gr/en/volunteer
+    checked: '2026-11-27'
+- id: galapagos
+  name: Wildlife in the Galápagos
+  type: sea
+  place: Galápagos National Park, Ecuador
+  country: Ecuador
+  continent: world
+  see:
+  - high
+  see_note: Book with authorised tour operators and boats only, as the park asks, and check that any hotel is legally registered.
+  note: Galápagos National Park has dozens of visitor sites on land and at sea, from beach and trail walks to snorkelling, kayaking, diving and panga rides. Every visit to the protected areas is made with a park-approved naturalist guide, and you are asked to stay at least 2 metres (6 feet) from the animals, even when they come to you.
+  activity: see-wildlife-in-the-galapagos
+  link:
+    label: 'Galápagos National Park Directorate: visitor sites'
+    url: https://www.galapagos.gob.ec/en/sitios-de-visita/
+    checked: '2026-11-02'
+  more:
+  - label: 'Galápagos Conservancy: Galápagos National Park rules'
+    url: https://www.galapagos.org/travel/park-rules/
+    checked: '2026-11-18'
+- id: salmon-leaping
+  name: Salmon leaping waterfalls
+  type: small
+  place: Rogie Falls and the Falls of Shin, Scotland; Gilfach, Powys, Wales
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Pick a spot with small falls and a safe view. Forestry and Land Scotland names Rogie Falls and the Falls of Shin; the Radnorshire Wildlife Trust's Salmon Stone Circular Walk at Gilfach leads to a viewing platform above a waterfall on the River Marteg.
+  note: Atlantic salmon swim hundreds of miles back from the sea to spawn in the stream where they hatched, and Forestry and Land Scotland says they throw themselves up waterfalls to get there. Forestry and Land Scotland says late summer and autumn are the best time to watch, at falls such as Rogie Falls near Inverness and the Falls of Shin in Sutherland; at Gilfach in Powys, Wales, the Wildlife Trusts suggest October and November.
+  activity: see-salmon-leaping
+  link:
+    label: 'Forestry and Land Scotland: Atlantic salmon'
+    url: https://forestryandland.gov.scot/learn/wildlife/salmon
+    checked: '2026-12-27'
+  month:
+  - 8
+  - 9
+  - 10
+  - 11
+  more:
+  - label: 'The Wildlife Trusts: salmon run'
+    url: https://www.wildlifetrusts.org/node/4665
+    checked: '2026-12-27'
+  - label: 'VisitScotland: the Falls of Shin'
+    url: https://visitscotland.com/travel-planning/getting-around/driving/routes/planner/snowroads-route/the-falls-of-shin
+    checked: '2026-12-27'
+- id: bat-walk
+  name: Bat walks with a detector
+  type: small
+  place: Bat groups across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Search the Bat Conservation Trust's bat group finder by postcode or region to find your local group.
+  note: Bats hunt by sound pitched too high for us to hear, and a handheld detector turns their calls into clicks and chirps as they pass overhead. Organised walks are run by the Bat Conservation Trust and by volunteer bat groups across the UK, whose members can tell the species apart by ear.
+  activity: go-on-a-bat-walk
+  link:
+    label: Bat Conservation Trust, contact your local bat group (UK finder)
+    url: https://www.bats.org.uk/support-bats/bat-groups
+    checked: '2026-10-07'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  more:
+  - label: Bat Conservation Trust, outdoor bat activities
+    url: https://www.bats.org.uk/resources/education-outreach-resources/outdoor-bat-activities
+    checked: '2026-10-07'
+- id: austin-bats
+  name: Bats from the Congress Avenue Bridge
+  type: small
+  place: Austin, Texas
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Arrive 30 to 45 minutes before the predicted flight time, especially on weekends, and stand at the southeast railing of the bridge or on the free lawn of the Statesman Bat Observation area on the south bank.
+  note: Texas Parks and Wildlife estimates that 1.5 million Mexican free-tailed bats live under the Ann W. Richards Congress Avenue Bridge in downtown Austin, and that the females raise about 750,000 pups there each year. Most evenings from March to October the colony streams out over Lady Bird Lake in long dark columns to feed.
+  activity: watch-the-bats-fly-from-the-congress-avenue-bridge
+  link:
+    label: Austin Bat Refuge, Austin Bat Bridge - Congress Avenue Bat Viewing & Times
+    url: https://austinbatrefuge.org/congress-avenue-bridge/
+    checked: '2026-12-25'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Visit Austin, Bats in Austin, TX - Times, Tours & Information
+    url: https://www.austintexas.org/things-to-do/outdoors/bat-watching/
+    checked: '2026-12-25'
+  - label: Bat Conservation International, Bat City
+    url: https://www.batcon.org/bat-city/
+    checked: '2026-12-25'
+- id: glow-worms
+  name: Glow-worm walks
+  type: small
+  place: National Trust properties and local nature groups
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a guided glow-worm walk run by a National Trust property or a local nature group for June or July.
+  note: Glow-worms are not worms but beetles, and on a summer night the females climb grass stems and shine a steady yellow-green light to call in the males.
+  activity: go-on-a-glow-worm-walk
+  link:
+    label: National Trust, glow worm walk at Figsbury Ring
+    url: https://www.nationaltrust.org.uk/visit/wiltshire/figsbury-ring/glow-worm-walk
+    checked: '2026-11-19'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  more:
+  - label: Natural History Museum, the glimmering world of glow-worms
+    url: https://www.nhm.ac.uk/discover/the-glimmering-world-of-glow-worms.html
+    checked: '2026-11-19'
+- id: synchronous-fireflies
+  name: Synchronous fireflies at Elkmont
+  type: small
+  place: Great Smoky Mountains National Park, Tennessee
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Watch the National Park Service news page from early spring for the lottery dates. In 2026 entries ran April 24 to 27 on Recreation.gov.
+  note: For a couple of weeks each year, male fireflies at Elkmont in Great Smoky Mountains National Park flash in unison, five to eight flashes and then about eight seconds of darkness. Unless you are camping at Elkmont, seeing it means entering a lottery for one of 120 vehicle reservations a night.
+  activity: see-the-synchronous-fireflies
+  link:
+    label: 'NPS: Synchronous fireflies, Great Smoky Mountains'
+    url: https://www.nps.gov/grsm/learn/nature/fireflies.htm
+    checked: '2026-11-26'
+  month:
+  - 5
+  - 6
+  when: Peak nights at Elkmont have fallen between the third week of May and the third week of June since 1993, the park says; the 2026 viewing week was May 20 to 27.
+  more:
+  - label: 'Recreation.gov: Great Smoky Mountains Firefly Viewing Lottery'
+    url: https://www.recreation.gov/ticket/facility/233374
+    checked: '2026-11-26'
+  - label: 'NPS: 2026 firefly viewing dates announced'
+    url: https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-announces-dates-for-2026-annual-firefly-viewing-event.htm
+    checked: '2026-11-26'
+- id: monarchs
+  name: Overwintering monarch butterflies
+  type: small
+  place: Pacific Grove, California; fir forests in central Mexico
+  country: US and Mexico
+  continent: north-america
+  see:
+  - low
+  see_note: Visit Pacific Grove's Monarch Sanctuary between November and January, before 11 am or on an overcast day under 55°F (13°C), when monarchs are most likely to be clustered.
+  note: Western monarchs spend winter in clusters on the California coast, and eastern monarchs gather in fir forests in central Mexico, where up to a billion return each year. Numbers have crashed in the West, so a visit can also mean joining the volunteer count that tracks them.
+  activity: see-the-monarch-butterfly-migration
+  link:
+    label: 'Pacific Grove Museum of Natural History: monarch viewing'
+    url: https://www.pgmuseum.org/monarchs
+    checked: '2026-11-26'
+  month:
+  - 11
+  - 12
+  - 1
+  more:
+  - label: 'Xerces Society: Western Monarch Count'
+    url: https://www.xerces.org/western-monarch-count
+    checked: '2026-11-26'
+- id: lake-sturgeon
+  name: Lake sturgeon spawning on the Wolf River
+  type: small
+  place: New London and Shiocton, Wisconsin
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: When the fish are running, go to a site such as the Wolf River Sturgeon Trail west of New London or Bamboo Bend in Shiocton, watch from the bank, and leave the fish alone.
+  note: Each spring, lake sturgeon from Lake Winnebago swim up the Wolf River and thrash in the shallows along its rocky banks, close enough to watch from shore. The Wisconsin DNR says the fish use more than 70 spawning sites along the Wolf, Little Wolf, Embarrass and Upper Fox rivers.
+  activity: watch-lake-sturgeon-spawn-on-the-wolf-river
+  link:
+    label: Wisconsin DNR, Lake sturgeon spawning
+    url: https://dnr.wisconsin.gov/topic/Fishing/sturgeon/SturgeonSpawning
+    checked: '2026-12-25'
+  month:
+  - 4
+  - 5
+  more:
+  - label: New London Tourism, Sturgeon Spawning in New London, WI
+    url: https://www.newlondontourism.com/?p=1372
+    checked: '2026-12-25'
+  - label: Travel Wisconsin, Wolf River Sturgeon Trail / Sturgeon Spawning
+    url: https://www.travelwisconsin.com/fishing/wolf-river-sturgeon-trail-sturgeon-spawning-194804
+    checked: '2026-12-25'
+- id: toad-patrol
+  name: Toad patrols on the first mild, wet nights
+  type: small
+  place: Froglife crossings in the UK; brigades in New Hampshire and New York
+  country: UK and US
+  continent: anywhere
+  see:
+  - free
+  see_note: In the UK, look up your nearest crossing on Froglife's Toads on Roads map and use "Offer to help here" to reach the patrol manager. In the US, look for a state or local program such as New York's Amphibian Migrations and Road Crossings Project or the Harris Center's Salamander Crossing Brigades in New Hampshire.
+  note: On the first mild, wet nights of the year, toads, frogs and salamanders leave the woods for their breeding ponds, and many have to cross a road to get there. Volunteer patrols walk the verges with torches and buckets, count what they find and carry the animals over by hand. In New Hampshire alone, the Harris Center's brigades have moved more than 100,000 amphibians since 2007.
+  activity: help-toads-cross-the-road
+  link:
+    label: 'Froglife: How to become a Toad Patroller'
+    url: https://www.froglife.org/what-we-do/toads-on-roads/how-to-become-a-toad-patroller/
+    checked: '2026-12-23'
+  more:
+  - label: 'Froglife: Toads on Roads crossing map'
+    url: https://www.froglife.org/tormap
+    checked: '2026-12-23'
+  - label: 'Harris Center for Conservation Education: Salamander Crossing Brigades (New Hampshire)'
+    url: https://harriscenter.org/programs-and-education/citizen-science/salamander-crossing-brigades
+    checked: '2026-12-23'
+  - label: 'New York DEC: Amphibian Migrations and Road Crossings Project (Hudson Valley)'
+    url: https://dec.ny.gov/news/press-releases/2026/3/dec-announces-18th-year-of-the-amphibian-migrations-and-road-crossings-project-in-the-hudson-valley
+    checked: '2026-12-23'
+- id: moth-trap
+  name: Run a moth trap
+  type: small
+  place: Your own garden
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Try it free first by leaving an outside light on and checking nearby walls and plants after dark.
+  note: More than 2,500 kinds of moth have been recorded in the UK, against 57 resident butterflies, and a light left on overnight shows you a share of them in your own garden. Opening the egg boxes in the morning is like unwrapping a present you cannot predict.
+  activity: run-a-moth-trap
+  link:
+    label: Butterfly Conservation, how to make your own moth trap
+    url: https://www.butterfly-conservation.org/news-and-blog/how-to-make-your-own-moth-trap
+    checked: '2026-11-19'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: Butterfly Conservation, trapping moths, our best advice
+    url: https://www.butterfly-conservation.org/news-and-blog/trapping-moths-our-best-advice
+    checked: '2026-11-19'
+  - label: National Moth Week
+    url: https://nationalmothweek.org/about/nmw-in-the-news/nmw-2026-news-release/
+    checked: '2026-11-19'
+- id: dragonflies
+  name: Dragonflies and damselflies
+  type: small
+  place: Garden ponds and wetland reserves
+  country: UK and US
+  continent: anywhere
+  see:
+  - free
+  see_note: Visit a garden pond or wetland nature reserve on a fine summer day with close-focusing binoculars or a camera.
+  note: Dragonflies and damselflies spend most of their lives underwater as nymphs and emerge in late spring or summer to breed, so a pond on a warm day is a stage with a short season. Telling the species apart starts with a few easy features, and your sightings can feed national recording schemes.
+  activity: learn-to-identify-dragonflies
+  link:
+    label: 'British Dragonfly Society: new to recording'
+    url: https://british-dragonflies.org.uk/recording/new-to-recording/
+    checked: '2026-11-26'
+  more:
+  - label: 'British Dragonfly Society: species and identification'
+    url: https://british-dragonflies.org.uk/odonata/species-and-identification/
+    checked: '2026-11-26'
+  - label: 'Odonata Central: record dragonflies and damselflies (Americas)'
+    url: https://odonatacentral.org/about
+    checked: '2026-11-26'
+- id: big-garden-birdwatch
+  name: RSPB Big Garden Birdwatch
+  type: count
+  place: Any garden, balcony or park in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Count for one hour, then submit your results to the RSPB online or by post.
+  note: For one hour you count the birds that land in a garden, balcony or park, and your tally joins hundreds of thousands of others. The results show how familiar species are faring across the country.
+  activity: big-garden-birdwatch
+  link:
+    label: 'RSPB: Big Garden Birdwatch'
+    url: https://www.rspb.org.uk/whats-happening/big-garden-birdwatch
+    checked: '2026-11-19'
+  month:
+  - 1
+  when: The 2026 count ran on 23, 24 and 25 January; check the RSPB's Big Garden Birdwatch page for the 2027 dates.
+  more:
+  - label: 'RSPB: Big Garden Birdwatch FAQs'
+    url: https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/faqs
+    checked: '2026-11-19'
+  - label: 'RSPB media centre: Big Garden Birdwatch 2026'
+    url: https://www.rspb.org.uk/media-centre/rspb-big-garden-birdwatch
+    checked: '2026-12-27'
+- id: great-backyard-bird-count
+  name: Great Backyard Bird Count
+  type: count
+  place: Anywhere in the world
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: 'Put the dates in your diary: the 2027 count runs February 12 to 15, as listed on birdcount.org.'
+  note: For four days each February, people all over the world count the birds they see or hear and send their lists to the same database, which researchers then use to see how birds are doing. The minimum is fifteen minutes of watching from any spot you choose, which makes it one of the simplest ways into real field science.
+  activity: great-backyard-bird-count
+  link:
+    label: 'Great Backyard Bird Count: dates and how to join (worldwide)'
+    url: https://www.birdcount.org/
+    checked: '2026-12-02'
+  month:
+  - 2
+  when: February 12 to 15, 2027, as listed on birdcount.org.
+  more:
+  - label: 'Great Backyard Bird Count: taking part with Merlin Bird ID (worldwide)'
+    url: https://www.birdcount.org/merlin-bird-id-app/
+    checked: '2026-12-02'
+  - label: 'Audubon: about the Great Backyard Bird Count (US)'
+    url: https://www.audubon.org/great-backyard-bird-count
+    checked: '2026-12-02'
+- id: christmas-bird-count
+  name: Audubon Christmas Bird Count
+  type: count
+  place: Count circles across the US and Canada
+  country: US and Canada
+  continent: north-america
+  see:
+  - free
+  see_note: Read Audubon's page on joining the count and use its Circle Finder to pick a circle near you.
+  note: This is one of the world's longest-running community science projects, and each count circle spends a day tallying every bird it can find. You go out with experienced birders and your numbers feed real conservation research.
+  activity: christmas-bird-count
+  link:
+    label: 'Audubon: Join the Christmas Bird Count'
+    url: https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count
+    checked: '2026-11-19'
+  month:
+  - 12
+  - 1
+  when: One day per count circle between 14 December and 5 January; Birds Canada lists 14 December 2026 to 5 January 2027.
+  more:
+  - label: 'Audubon: About the Christmas Bird Count'
+    url: https://audubon.org/community-science/christmas-bird-count/about-christmas-bird-count
+    checked: '2026-11-19'
+  - label: 'Birds Canada: Christmas Bird Count'
+    url: https://www.birdscanada.org/bird-science/christmas-bird-count
+    checked: '2026-11-19'
+- id: big-butterfly-count
+  name: Big Butterfly Count
+  type: count
+  place: Any sunny spot in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Choose a sunny spot, count for fifteen minutes and submit your results on the website or app.
+  note: Fifteen minutes in a sunny spot, counting the butterflies and day-flying moths that pass, becomes a record in a UK-wide survey run by the charity Butterfly Conservation. A garden is not required, since a balcony, park or cemetery will do, and a count of nothing at all counts as useful data.
+  activity: big-butterfly-count
+  link:
+    label: Butterfly Conservation, Big Butterfly Count questions answered (official organiser)
+    url: https://butterfly-conservation.org/news-and-blog/your-big-butterfly-count-questions-answered
+    checked: '2026-12-26'
+  month:
+  - 6
+  - 7
+  - 8
+  more:
+  - label: 'Butterfly Conservation: Big Butterfly Count results 2026 (and 2027 dates)'
+    url: https://butterfly-conservation.org/news-and-blog/big-butterfly-count-results-2026-heatwaves-help-butterflies-but-could-kill
+    checked: '2026-12-26'
+- id: city-nature-challenge
+  name: City Nature Challenge
+  type: count
+  place: Taking-part cities worldwide
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: Between 30 April and 3 May 2027, upload observations until you reach 50 different species, then help identify other people's finds.
+  note: Cities around the world spend the same four days photographing every wild plant and animal they can find. You will be surprised how much lives on one street once you start looking closely, and your records become public biodiversity data that researchers can use.
+  activity: city-nature-challenge
+  link:
+    label: City Nature Challenge (official site)
+    url: https://citynaturechallenge.org/
+    checked: '2026-12-18'
+  month:
+  - 4
+  - 5
+  when: 30 April to 3 May 2027.
+  more:
+  - label: 'City Nature Challenge: how to participate'
+    url: https://www.citynaturechallenge.org/participate
+    checked: '2026-12-18'
+  - label: 'Natural History Museum, London: City Nature Challenge'
+    url: https://nhm.ac.uk/take-part/monitor-and-encourage-nature/city-nature-challenge.html
+    checked: '2026-12-18'
+- id: breeding-bird-survey
+  name: Breeding bird surveys
+  type: count
+  place: BTO squares in the UK; BBS routes in North America
+  country: UK and US
+  continent: anywhere
+  see:
+  - free
+  see_note: Be honest about your skills first. Both surveys ask that you can identify the breeding birds in your area by sight and by song and call.
+  note: Each spring a few thousand volunteers walk a set square or drive a set route and count every bird they see or hear, and in the UK the results are published each year as Official Statistics. The UK Breeding Bird Survey has run since 1994 and tracks 119 species; the North American Breeding Bird Survey has run since 1966.
+  activity: survey-breeding-birds
+  link:
+    label: 'BTO: Breeding Bird Survey (sign up)'
+    url: https://www.bto.org/bbs
+    checked: '2026-12-23'
+  more:
+  - label: 'USGS: Participating in the North American Breeding Bird Survey'
+    url: https://www.pwrc.usgs.gov/bbs/participate/index.html
+    checked: '2026-12-23'
+- id: birdsong
+  name: Learn birdsong in spring
+  type: count
+  place: Gardens, parks and courses
+  country: UK and US
+  continent: anywhere
+  see:
+  - low
+  see_note: Install the free Merlin Bird ID app and run Sound ID in a garden or park, then try to see each bird it suggests.
+  note: A free app from the Cornell Lab of Ornithology can now name a singing bird as you listen, from more than 2,000 species. Learning to know them without it takes practice, and courses from the BTO and the Field Studies Council teach the memory tricks.
+  activity: learn-birdsong
+  link:
+    label: Merlin Bird ID by Cornell Lab (App Store)
+    url: https://apps.apple.com/gb/app/id773457673
+    checked: '2026-11-20'
+  month:
+  - 3
+  - 4
+  - 5
+  more:
+  - label: BTO, Training courses
+    url: https://www.bto.org/our-work/training
+    checked: '2026-11-20'
+  - label: Field Studies Council, Bird songs and calls
+    url: https://www.field-studies-council.org/shop/courses/bird-songs-and-calls/
+    checked: '2026-11-20'
+  - label: Cornell Lab Bird Academy, bird identification courses
+    url: https://academy.allaboutbirds.org/product-category/bird-identification/
+    checked: '2026-11-20'
+guides:
+- slug: wildlife-calendar
+  title: 'Wildlife month by month: what to see when'
+  short: Month by month
+  seo_title: 'Wildlife calendar: what to see each month in the UK, US and Canada'
+  description: Starling murmurations, seal pups, crane migrations, puffins, whales, salmon runs and bird counts, listed under the months their sources give, with a link to each entry.
+  standfirst: Pick a month and see which wildlife our pages say is usually on then, from winter swan feeds and eagle days to spring leks, summer puffins and autumn hawk watches.
+  by_month: true
+  detail:
+  - h: How to use this list
+    p:
+    - Each entry appears under every month of its usual season, as our page about it gives that season, so a long season, such as ospreys from spring to the end of summer, shows up in many months. Animals do not keep to a calendar, so the months are a guide to when to plan, not a promise.
+    - Tap a name to see its full entry in our finder, with what to do first and the source page. Check that page before you go, because seasons, opening times and booking rules change.
+    - Some entries have no fixed season, such as otters, red kite feeds or wolves in Yellowstone; they are in the finder but not in this list.
+  faq:
+  - q: Why is something listed in a month when I have heard it peaks later?
+    a: We list the whole season our source gives, not only the peak. The entry in the finder says more where the page does, such as the late January peak in elephant seal births at Piedras Blancas.
+  - q: Are the bird counts on this list?
+    a: Yes, under their months. The Great Backyard Bird Count runs February 12 to 15, 2027, as listed on birdcount.org, and the Christmas Bird Count runs on one day per count circle between 14 December and 5 January.
