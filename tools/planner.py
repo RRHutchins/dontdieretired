@@ -359,6 +359,12 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         if md is not None:
             assert isinstance(md, int) and not isinstance(md, bool) and 2 <= md <= 60, f"challenge {cid}: min_days is a whole number of days, 2 to 60"
             assert c["time"] in ("days", "weeks"), f"challenge {cid}: min_days goes only with time: days or weeks"
+        # Done only at the sea, by its own text (rockpooling, sea fishing, a coastwatch lookout): not "close to home", an
+        # afternoon or a taster for someone whose area has no sea coast (RUNBOOK §6x log, 27 Dec 2026). Only for an activity
+        # tied to no place (a tied one is already placed); never for one its own text says can also be done on a lake or in a pool.
+        if "coast" in c:
+            assert c["coast"] is True, f"challenge {cid}: coast is only ever true (leave it out otherwise)"
+            assert not c.get("places") and not c.get("where"), f"challenge {cid}: coast is for an activity tied to no place"
         tr = None
         if "try" in c:
             t_ = c["try"]
@@ -376,7 +382,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
         pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}),
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),

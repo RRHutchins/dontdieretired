@@ -1324,6 +1324,9 @@ t('suggestYear: real picks that fit each month, in season, with the run-up, neve
         if (s.time === 'weekend' && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && !(a.min_days > 3), `${a.id}: fits a weekend`);
         if (s.taster && !isGoal) assert.ok(['afternoon', 'days'].includes(a.time) && !(a.min_days > 1) && ['experience', 'skill'].includes(a.kind), `${a.id}: a taster is one day at most`);
         if (s.where === 'home') assert.ok(near || !tiedA, `${a.id}: close to home`);
+        const seaFar = !!a.coast && P.INLAND.includes(A.area);
+        if (s.where === 'home') assert.ok(near || !seaFar, `${a.id}: not close to home for an area with no sea coast`);
+        if (s.where === 'any' && !isGoal && (s.time === 'afternoon' || s.taster)) assert.ok(!seaFar, `${a.id}: not an afternoon or taster for an area with no sea coast`);
         if (s.where === 'daytrip') assert.ok(near && ['afternoon', 'days'].includes(a.time) && !(a.min_days > 1), `${a.id}: a day trip in the area, done in a day`);
         if (s.where === 'away') assert.ok(tiedA && !near && (!C || pcs.includes(C)), `${a.id}: away in the country`);
         if (s.where === 'abroad') assert.ok(tiedA && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US')), `${a.id}: abroad`);
@@ -1413,6 +1416,18 @@ t('suggestYear: under £20 / $25 only from checked taster prices; the answers ar
   assert.strictEqual(may([rome], 'GB', 'london', { where: 'abroad' }), rome.id, 'Rome is abroad for a Londoner');
   assert.strictEqual(may([rome], 'US', 'NY', { where: 'home' }), null, 'and never close to home');
   for (const a of acts.filter(x => x.places.length)) assert.ok(a.pcs.length, `${a.id}: places give a country`);
+  // something done only at the sea is not close to home, an afternoon or a taster where the area has no sea coast (RUNBOOK
+  // §6x log, 27 Dec 2026: rockpooling, sea fishing and sea glass were "close to home" for someone in Iowa or Birmingham)
+  const pools = Object.assign({}, byId['go-rockpooling'], { when: [], dates: null });
+  assert.strictEqual(pools.coast, true, 'coast reaches the planner data');
+  for (const [C, ar] of [['US', 'IA'], ['US', 'CO'], ['GB', 'west-midlands'], ['GB', 'london']]) for (const set of [{ where: 'home' }, { time: 'afternoon' }, { taster: true }]) assert.strictEqual(may([pools], C, ar, set), null, `rockpooling not ${JSON.stringify(set)} in ${ar}`);
+  for (const [C, ar] of [['US', 'CA'], ['US', 'ME'], ['GB', 'south-west'], ['GB', 'scotland'], ['GB', ''], ['US', '']]) assert.strictEqual(may([pools], C, ar, { where: 'home' }), pools.id, `close to home in ${ar || 'an unnamed area'}`);
+  assert.strictEqual(may([pools], 'US', 'IA', {}), pools.id, 'anywhere in my country, with no time set, still fits');
+  assert.strictEqual(may([Object.assign({}, pools, { coast: undefined })], 'GB', 'west-midlands', { where: 'home' }), pools.id, 'without coast it was offered (the old bug)');
+  const shapes = JSON.parse(require('fs').readFileSync(path.join(__dirname, '..', 'content', 'map_shapes.json')));
+  const keys = new Set(['uk', 'us', 'ca'].flatMap(k => shapes[k].areas.map(x => x.id)));
+  for (const k of P.INLAND) assert.ok(keys.has(k), `${k}: an area on the map`);
+  for (const a of acts.filter(x => x.coast)) assert.ok(!a.places.length && !a.where, `${a.id}: coast only on untied activities`);
   // something saved for later comes first when it fits
   const want = acts.find(a => a.category === 'think' && a.cost === 'free' && !a.when.length && !a.places.length && a.kind === 'skill' && a.time === 'weeks' && a.effort === 'gentle' && a.regions.includes('uk'));
   const r = P.suggestYear(acts, { country: 'GB' }, { today: T, items: [{ id: want.id, cid: want.id, status: 'want' }] });

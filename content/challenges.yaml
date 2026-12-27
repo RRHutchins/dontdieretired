@@ -5,6 +5,8 @@
 # collection (a named group with its own page: see COLLECTIONS in build.py; today only military),
 # places (only for an activity tied to one place, or to the few places its own text names: UK area keys, US postal codes,
 # CA-xx or a country code from content/map_shapes.json; Build my year uses them for close to home, an afternoon and abroad),
+# coast: true (done only at the sea, by its own text, and tied to no place: never close to home, an afternoon or a taster for
+# an area with no sea coast; not for anything its text also offers on a lake, river or in a pool),
 # inspire (real people who have done it: outside articles and YouTube films, each opened on its `checked` date; RUNBOOK §6h).
 # Planner (RUNBOOK §6s): when (best months), lead_weeks, plan_event. A new `season` phrase must also be added to content/planner.yaml.
 - id: paras-10
@@ -28094,6 +28096,7 @@
   effort: gentle
   cost: free
   time: afternoon
+  coast: true
   setting: outdoors
   company: either
   regions:
@@ -29238,6 +29241,7 @@
   effort: gentle
   cost: free
   time: afternoon
+  coast: true
   setting: outdoors
   company: either
   regions:
@@ -45760,6 +45764,7 @@
   effort: demanding
   cost: high
   time: weeks
+  coast: true
   setting: outdoors
   company: others
   season: Spring to autumn
@@ -75944,6 +75949,7 @@
   effort: moderate
   cost: low
   time: afternoon
+  coast: true
   setting: outdoors
   company: others
   regions:
@@ -83803,6 +83809,7 @@
   effort: demanding
   cost: mid
   time: months
+  coast: true
   setting: outdoors
   company: others
   regions:
@@ -85209,6 +85216,7 @@
   effort: moderate
   cost: low
   time: afternoon
+  coast: true
   setting: outdoors
   company: either
   regions:
@@ -94950,6 +94958,7 @@
   effort: moderate
   cost: high
   time: days
+  coast: true
   setting: outdoors
   company: others
   season: May to October
@@ -101177,6 +101186,7 @@
   effort: moderate
   cost: low
   time: afternoon
+  coast: true
   setting: outdoors
   company: others
   regions:
@@ -101299,6 +101309,7 @@
   effort: gentle
   cost: low
   time: afternoon
+  coast: true
   setting: outdoors
   company: either
   season: Summer
@@ -108968,6 +108979,7 @@
   effort: demanding
   cost: high
   time: days
+  coast: true
   setting: outdoors
   company: others
   season: Spring to autumn
@@ -122927,6 +122939,7 @@
   effort: moderate
   cost: low
   time: months
+  coast: true
   setting: outdoors
   company: others
   regions:
@@ -159510,6 +159523,7 @@
   effort: gentle
   cost: free
   time: afternoon
+  coast: true
   setting: outdoors
   company: either
   regions:
@@ -218814,6 +218828,7 @@
   effort: moderate
   cost: low
   time: months
+  coast: true
   setting: indoors
   company: others
   regions:

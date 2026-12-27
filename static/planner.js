@@ -284,10 +284,16 @@
   // Way, five days at least, came up as a Scot's day trip, and Queen Mary 2's seven nights as a New Yorker's)
   const oneDay = a => !(a.min_days > 1), weekendFits = a => !(a.min_days > 3);
   const inArea = (a, A) => !!A.area && (a.places || []).includes(A.area);
+  // Areas with no sea coast (UK regions, US states and DC, Canadian provinces on content/map_shapes.json; the Great Lakes
+  // are not the sea). Something done only at the sea (`coast`, from its own text) is not close to home there, nor an
+  // afternoon or a taster (RUNBOOK §6x log, 27 Dec 2026: rockpooling and sea fishing were "close to home" in Iowa and
+  // the West Midlands). With no area given, nothing changes: we cannot tell.
+  const INLAND = ['west-midlands', 'london', 'AR', 'AZ', 'CO', 'DC', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'MI', 'MN', 'MO', 'MT', 'ND', 'NE', 'NM', 'NV', 'OH', 'OK', 'PA', 'SD', 'TN', 'UT', 'VT', 'WI', 'WV', 'WY', 'CA-AB', 'CA-SK'];
+  const seaFar = (a, A) => !!a.coast && INLAND.includes(A.area);
   const homeRegion = (a, C) => !C || (a.regions || []).some(r => r === 'anywhere' || r === (C === 'GB' ? 'uk' : 'us'));
   function whereOk(a, w, A) {
     const C = A.country, pcs = a.pcs || [];
-    if (w === 'home') return inArea(a, A) || (!tied(a) && homeRegion(a, C));
+    if (w === 'home') return inArea(a, A) || (!tied(a) && homeRegion(a, C) && !seaFar(a, A));
     if (w === 'daytrip') return inArea(a, A) && (a.time === 'afternoon' || a.time === 'days') && oneDay(a);
     if (w === 'away') return tied(a) && !inArea(a, A) && (!C || pcs.includes(C)) && (a.time === 'days' || a.time === 'weeks');
     if (w === 'abroad') return tied(a) && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US'));
@@ -349,7 +355,7 @@
       } else if (mode === 'habit') {
         if (a.kind !== 'habit' || a.effort === 'demanding' || (YNICHE.includes(a.category) && !A.interests.includes(a.category))) continue;
       } else if (!goalOk(a, mode)) continue;
-      if (!whereOk(a, s.where, A) || (reach(s, mode) && tied(a) && !inArea(a, A)) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
+      if (!whereOk(a, s.where, A) || (reach(s, mode) && ((tied(a) && !inArea(a, A)) || seaFar(a, A))) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
       const w = inMonth(a, M, t); if (!w) continue;
       const why = [], liked = A.interests.includes(a.category);
       let sc = 0;
@@ -1471,5 +1477,5 @@
       + '</ul><p class="pl-lwhy">' + esc(fill_(W.note, { checked: longDate(parse(pk.checked)) })) + '</p></details>';
   }
 
-  return { fillText: fill, VERSION, storyPlan, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, wall, wallYears, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
+  return { fillText: fill, VERSION, INLAND, storyPlan, LEVELS, MAX_SPAN, YW, picksHtml, taste, suggestYear, swapYear, yearMix, yearAnswers, giftPlan, giftYear, monthSet, openWeeks, okUntil, build, suggest, fit, ideas, trip, extras, diy, whenLabel, cleanPlace, combine, shared, upcoming, thisWeek, catchUp, doneList, review, wall, wallYears, applyMarks, kitKey, kitList, kitItemsHtml, ics, calendar, reminders, watchFacts, watchable, watchKnown, watched, window: window_, monthsText, longDate: s => longDate(parse(s)), monthYear: s => monthYear(parse(s + '-01')), parse, MONTHS };
 });
