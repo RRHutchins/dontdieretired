@@ -12,7 +12,7 @@
  {"@type":"ItemList","name":s.h1,"itemListElement":item_list}]} | tojson }}</script>{% endblock %}
 {% block content %}
 <header class="page-head gift-head">
-  <p class="kicker"><a href="/gifts/stocking-fillers/">Stocking fillers</a></p>
+  <p class="kicker"><a href="/gifts/stocking-fillers/">{{ sf_name }}</a></p>
   <h1>{{ s.h1 }}</h1>
   <p class="lead">{{ s.lead }}</p>
   {{ share_button(cfg.site.url ~ s.url, s.h1, 'gifts') }}
@@ -29,7 +29,7 @@
 {% if s.id != 'puzzlers' %}{{ books_panel(books, quiz, season) }}{% endif %}
 
 <nav class="gift-more" aria-labelledby="sfo-h">
-  <h2 id="sfo-h">More stocking fillers</h2>
+  <h2 id="sfo-h">More {{ sf_name | lower }}</h2>
   <ul class="gift-chips">{% for o in others %}<li><a class="chip" href="{{ o.url }}">{{ o.label }}</a></li>{% endfor %}<li><a class="chip" href="/gifts/">All gift ideas</a></li></ul>
 </nav>
 <p class="gift-note narrow">Ideas to start the search, not products we have tested or ranked: the Amazon links are searches, so read the reviews and check sizes before you buy. Amazon shows the price and delivery date before you order. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. Written with AI; the "Read up" links go to our guides to each activity.</p>

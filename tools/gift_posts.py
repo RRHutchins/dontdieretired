@@ -21,6 +21,7 @@ FONTS = ROOT / "brand" / "fonts"
 SITE = "https://dontdieretired.com"
 DARK, RED, GOLD, CREAM = (127, 36, 49), (178, 58, 72), "#c98a2b", "#fde9c8"
 HASHTAGS = "#DontDieRetired #NeverRetireFromLife #TryNewThings #ChristmasGifts #GiftIdeas"
+HASHTAGS_YEAR = "#DontDieRetired #NeverRetireFromLife #TryNewThings #GiftIdeas"   # posts dated after gifts.yaml season.until
 
 
 def load():
@@ -42,7 +43,17 @@ def load():
             pages["sf-" + x["id"]] = {"label": x["label"], "h1": x["h1"], "ideas": [i["name"] for i in x["items"]], "lead": x["lead"], "path": f"stocking-fillers/{x['id']}/"}
         pages["promise-card"] = {"label": "Promise card", "h1": "Put a promise in the stocking", "lead": sf["promise"]["intro"], "path": "promise-card/",
                                  "ideas": ["Write a promise of something to do together", "Print it at home", "Tuck it in a stocking or a card"]}
+    rd = gifts.get("redeem")                                  # "Given an experience as a present?" (January page)
+    if rd:
+        pages["redeem"] = {"label": rd["label"], "h1": rd["h1"], "lead": rd["lead"], "path": rd["slug"] + "/",
+                           "ideas": ["Check the expiration date and terms", "Register it and book early", "Ask the operator before the day", "Read our guide to the day itself"]}
+    posts["_season"] = (str(gifts["season"]["from"]), str(gifts["season"]["until"]), gifts["season"].get("name", "Christmas"))
     return posts, pages
+
+
+def in_season(posts, date):
+    s = posts.get("_season")
+    return bool(s) and s[0] <= str(date) <= s[1]
 
 
 def path_of(pages, pid):
@@ -165,7 +176,7 @@ def draw_all(dist):
     n = 0
     for p in posts.get("posts") or []:
         ideas = p["ideas"] if "ideas" in p else pages[p.get("page", "")]["ideas"][:4]
-        k = p.get("kicker") or "Christmas gift ideas"
+        k = p.get("kicker") or ("Christmas gift ideas" if in_season(posts, p["date"]) else "Gift ideas")
         card(p["card"], k, ideas, (1080, 1080), dist / "static" / "social" / f"{p['slug']}.png")
         card(p["card"], k, ideas[:3], (1200, 675), dist / "static" / "img" / f"{p['slug']}.png")
         n += 1
@@ -189,11 +200,11 @@ def write_packs():
         ideas = p["ideas"] if "ideas" in p else pages[p.get("page", "")]["ideas"][:4]
         meta = {
             "title": p["card"], "url": page, "date": p["date"], "category": "explore", "kind": "gift", "slot": p.get("slot", "10:30"), "fb_image": True,
-            "tags": ["gifts", "christmas"],
+            "tags": ["gifts", "christmas"] if in_season(posts, p["date"]) else ["gifts"],
             "alt": "A card with the words: " + p["card"] + (". Ideas listed: " + "; ".join(ideas) if ideas else ""),
             "posts": {
                 "facebook": f"{p['text']}\n\nSee them → {utm('facebook')}",
-                "instagram": f"{p['text']}\n\nLink in our bio (dontdieretired.com/gifts).\n\n{HASHTAGS}",
+                "instagram": f"{p['text']}\n\nLink in our bio (dontdieretired.com/gifts).\n\n{HASHTAGS if in_season(posts, p['date']) else HASHTAGS_YEAR}",
                 "x": f"{p['text']}\n\n{utm('x')}",
             },
         }

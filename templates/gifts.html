@@ -23,10 +23,11 @@
   <h2 class="h3">Or by occasion</h2>
   <ul class="gift-groups gift-occasions">
   {% for o in occasions %}<li><a href="{{ o.url }}"><strong>{{ o.label }}</strong><span>{{ o.lead }}</span></a></li>{% endfor %}
-  {% if sf %}<li><a href="/gifts/stocking-fillers/"><strong>Stocking fillers</strong><span>{{ sf.hub.lead }}</span></a></li>{% endif %}
+  {% if sf %}<li><a href="/gifts/stocking-fillers/"><strong>{{ sf_name }}</strong><span>{{ sf.hub.lead }}</span></a></li>{% endif %}
   </ul>
 </section>
 
+{% if redeem %}<aside class="hub-promo" data-cat="explore"><h2 class="h4">Been given an experience?</h2><p>{{ redeem.lead }}</p><p><a class="btn btn-small" href="{{ redeem.url }}">How to book it and make the most of it</a></p></aside>{% endif %}
 {{ books_panel(books, quiz, season) }}
 {{ promise_panel(sf) }}
 

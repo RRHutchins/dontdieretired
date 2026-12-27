@@ -1761,6 +1761,7 @@ def build(make_social=True):
                 assert sec.get("label") and sec.get("h1") and sec.get("seo_title") and sec.get("description") and sec.get("lead") and sec.get("items"), f"stocking fillers {sec['id']}: needs label, h1, seo_title, description, lead, items"
                 assert sec.get("group", "") in _gids | {""}, f"stocking fillers {sec['id']}: group {sec.get('group')!r} is not a gift page"
                 sec["url"] = f"/gifts/stocking-fillers/{sec['id']}/"
+                if not _season: sec["h1"] = sec["h1"].replace("Stocking fillers", "Small presents")   # year-round wording after the season (URL unchanged)
                 sec["gift_page"] = next((g for g in GIFTS["groups"] if g["id"] == sec.get("group")), None)
                 for it in sec["items"]:
                     for k in ("name", "why", "check", "q"):
@@ -1781,6 +1782,25 @@ def build(make_social=True):
                 _prom.append({"id": pid, "title": c["title"], "url": f"/list/{pid}/"})
             SF["promise"]["items"] = _prom
         gctx["sf"] = SF
+        gctx["sf_name"] = "Stocking fillers" if _season else "Small presents"
+        # "Given an experience as a present?" (RUNBOOK §6v; agreed with Robin 19 Nov 2026 as a January page): content/gifts.yaml → redeem.
+        RD = GIFTS.get("redeem")
+        if RD:
+            assert re.fullmatch(r"[a-z0-9-]+", RD["slug"]) and RD.get("checked") and RD.get("sources"), "gifts redeem: needs slug, checked, sources"
+            assert not _price.search(json.dumps(RD, ensure_ascii=False)), "gifts redeem: no prices"
+            RD["url"] = f"/gifts/{RD['slug']}/"
+            _cd = dt.date.fromisoformat(str(RD["checked"])); RD["checked_text"] = f"{_cd.day} {_cd.strftime('%B %Y')}"
+            for gsec in RD["guides"]:
+                gsec["items"] = []
+                for gid in gsec["ids"]:
+                    c = _byid.get(gid)
+                    assert c, f"gifts redeem: no activity {gid}"
+                    gsec["items"].append({"id": gid, "title": c["title"], "url": f"/list/{gid}/", "category": c.get("category", "")})
+            urls.append(out(RD["url"], "gift-redeem.html", r=RD, **gctx))
+            pages.append({"title": RD["h1"], "key": RD["seo_title"], "url": RD["url"], "category": "explore", "excerpt": RD["lead"],
+                          "tags": ["gift", "gifts", "present", "voucher", "vouchers", "experience", "experiences", "book", "booking", "redeem"],
+                          "image": "/static/og-default.png", "art": "/static/og-default.png"})
+        gctx["redeem"] = RD
         _hub_h1 = GH["h1_season"] if _season else GH["h1"]
         _all = list(IDEAS.values())
         def _il(items, base):

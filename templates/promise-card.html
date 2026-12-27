@@ -2,7 +2,7 @@
 {# Printable promise card (RUNBOOK §6v, stocking fillers): a promise of something to do together, printed at home.
    Everything happens in the browser; the names typed here are never sent anywhere. #}
 {% block title %}Printable promise card: give something to do together{% endblock %}
-{% block description %}{{ "Make a free printable promise card: a promise to go to parkrun, a guided walk, a bird walk or a wild swim together. Print it at home for a stocking or a Christmas card." | metadesc }}{% endblock %}
+{% block description %}{{ "Make a free printable promise card: a promise to go to parkrun, a guided walk, a bird walk or a wild swim together. Print it at home for a birthday card, a stocking or any present." | metadesc }}{% endblock %}
 {% block pagetype %}gifts{% endblock %}
 {% block ogimage %}{{ '/static/img/gifts/og-promise-card.png' }}{% endblock %}
 {% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -11,7 +11,7 @@
   {"@type":"ListItem","position":3,"name":"Promise card","item":cfg.site.url ~ "/gifts/promise-card/"}]} | tojson }}</script>{% endblock %}
 {% block content %}
 <header class="page-head gift-head pc-noprint">
-  <p class="kicker"><a href="/gifts/stocking-fillers/">Stocking fillers</a></p>
+  <p class="kicker"><a href="/gifts/stocking-fillers/">{{ sf_name }}</a></p>
   <h1>Make a promise card</h1>
   <p class="lead">{{ sf.promise.intro }}</p>
 </header>
@@ -35,7 +35,7 @@
 <section class="prose narrow pc-noprint">
   <h2>Ideas to promise</h2>
   <ul>{% for a in sf.promise['items'] %}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{% endfor %}</ul>
-  <p>Want a little something to unwrap with it? <a href="/gifts/stocking-fillers/">Stocking fillers by interest</a>.</p>
+  <p>Want a little something to unwrap with it? <a href="/gifts/stocking-fillers/">{{ sf_name }} by interest</a>.</p>
 </section>
 {% endblock %}
 {% block scripts %}<script src="/static/promise.js?v={{ asset_v }}" defer></script>{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}{% from "_macros.html" import share_button %}
+{# "Given an experience as a present?" (RUNBOOK §6v): from content/gifts.yaml → redeem. Year-round, not seasonal. #}
+{% block title %}{{ r.seo_title }}{% endblock %}
+{% block description %}{{ r.description | metadesc }}{% endblock %}
+{% block pagetype %}gifts{% endblock %}
+{% block ogimage %}{{ '/static/img/gifts/og-redeem.png' }}{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
+ {"@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Gift ideas","item":cfg.site.url ~ "/gifts/"},
+  {"@type":"ListItem","position":2,"name":r.label,"item":cfg.site.url ~ r.url}]},
+ {"@type":"Article","headline":r.h1,"description":r.description,"dateModified":r.checked,"url":cfg.site.url ~ r.url,
+  "publisher":{"@type":"Organization","name":"Don't Die Retired","url":cfg.site.url}}]} | tojson }}</script>{% endblock %}
+{% block content %}
+<header class="page-head gift-head">
+  <p class="kicker"><a href="/gifts/">Gift ideas</a></p>
+  <h1>{{ r.h1 }}</h1>
+  <p class="lead">{{ r.lead }}</p>
+  {{ share_button(cfg.site.url ~ r.url, r.h1, 'gifts') }}
+</header>
+
+<nav class="gift-toc prose narrow" aria-labelledby="rt-h">
+  <h2 id="rt-h" class="h4">On this page</h2>
+  <ol>{% for s in r.sections %}<li><a href="#r{{ loop.index }}">{{ s.h }}</a></li>{% endfor %}<li><a href="#r-guides">Our guides to the day itself</a></li></ol>
+</nav>
+
+<div class="prose narrow gift-redeem">
+{% for s in r.sections %}
+  <h2 id="r{{ loop.index }}">{{ s.h }}</h2>
+  {% for t in s.p %}<p>{{ t }}</p>{% endfor %}
+  {% if s.ask %}<ul class="gift-ask">{% for q in s.ask %}<li>{{ q }}</li>{% endfor %}</ul>{% endif %}
+{% endfor %}
+</div>
+
+<section class="gift-more narrow" aria-labelledby="r-guides">
+  <h2 id="r-guides">Our guides to the day itself</h2>
+  <p>What to expect and where to go next, for experiences that often come as a voucher.</p>
+  {% for g in r.guides %}
+  <h3 class="h4">{{ g.h }}</h3>
+  <ul class="gift-chips">{% for x in g['items'] %}<li><a class="chip" href="{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+  {% endfor %}
+  <p>Giving one rather than booking one? <a href="/gifts/experiences/">Experience gifts you can book</a> · <a href="/gifts/">All gift ideas</a></p>
+</section>
+
+<section class="prose narrow sources" aria-labelledby="r-src">
+  <h2 id="r-src" class="h3">Where this comes from</h2>
+  <p>Checked against these pages on {{ r.checked_text }}. Sellers and operators change their terms, so the voucher in your hand and the operator's own page are what count.</p>
+  <ul>{% for s in r.sources %}<li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a>, {{ s.publisher }}</li>{% endfor %}</ul>
+  <p class="gift-note">Written with AI from the pages above and checked against them; not reviewed by a lawyer or consumer adviser. We are not connected with any of the companies named, and nothing here is an endorsement.</p>
+</section>
+{% endblock %}

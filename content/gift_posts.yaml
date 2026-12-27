@@ -3,7 +3,7 @@
 # page: a gift page id from content/gifts.yaml ("" = the hub). ideas: optional lines for the card (default: the page's
 # first four gift names). Text at most 254 characters (X). Facts only from gifts.yaml and the activities it names:
 # no prices, no delivery promises, no "best", no reviews of our own. Never edit a post once its date has passed.
-until: "2026-12-24"
+until: "2027-01-31"   # was 2026-12-24; extended 27 Dec 2026 for the January voucher posts
 posts:
   - date: "2026-11-19"
     slug: gift-hub-open
@@ -318,3 +318,56 @@ posts:
     kicker: "Stocking fillers"
     card: "Too late for the post? Print a promise"
     text: "Left the stocking late? Print a promise card for a parkrun, a guided walk or a wild swim together. Free, printed at home, with a link to our guide on the card."
+  # January 2027: the experience-voucher guide (/gifts/redeem-an-experience/) and the Birthdays page. Written 27 Dec 2026.
+  - date: '2026-12-28'
+    slug: gift-redeem-how
+    page: redeem
+    card: Given an experience for Christmas? Here's how to book it
+    text: Unwrapped a balloon flight, a pottery class or a day at cooking school? Now get it on the calendar. Our guide covers checking the expiration date, booking popular dates early and what to ask first. What's on your voucher?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2026-12-31'
+    slug: gift-redeem-expiry
+    page: redeem
+    kicker: Before it goes in a drawer
+    card: Check the date on your experience voucher today
+    ideas:
+    - Find the expiration date, if any
+    - Put it in your calendar
+    - Read what's included
+    text: An experience voucher is a prepaid gift for something to do. Some expire and some don't. Check yours, put any expiration date in your calendar with a reminder a couple of months ahead, and read what's included. Do you know when yours runs out?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2027-01-03'
+    slug: gift-redeem-book-early
+    page: redeem
+    card: Weekends and peak dates go first
+    text: Got an experience voucher? Book early. Red Letter Days, a UK company that sells experience gifts, advises this for peak seasons and weekends. And don't book a hotel until the company running your day confirms. Which date are you hoping for?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2027-01-07'
+    slug: gift-redeem-weather
+    page: redeem
+    card: Balloon flight voucher? Leave room on the calendar
+    text: Hot air balloon flights go in the early morning or evening, when the air is calmer, and weather can call one off on the day. Virgin Balloon Flights, a UK operator, says you simply rebook. So book well before it expires. Ever been up in one?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2027-01-10'
+    slug: gift-redeem-ask
+    page: redeem
+    card: Questions to ask before you book the day
+    ideas:
+    - What if the weather cancels it?
+    - Any fitness or height rules?
+    - What should I wear?
+    - Can friends come and watch?
+    text: Before you book an experience gift, ask the company running it what happens if you or the weather cancel. Check fitness or height rules, what to wear and whether friends can watch. Our guide has more questions. What would you ask first?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2027-01-14'
+    slug: gift-birthdays
+    page: birthdays
+    card: Birthday presents that put a day on the calendar
+    text: 'A birthday present to do, not just own: a balloon flight, a pottery class, a sailing course, a ukulele to learn, or a first look at Saturn''s rings. Each idea comes with ways to give it. Who''s next on your birthday list?'
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
+  - date: '2027-01-17'
+    slug: gift-redeem-next
+    page: redeem
+    card: Loved your first try? Plan the next step
+    text: A first try can be just the start. A pottery class can lead to weekly classes, a day of sailing to a course, a balloon flight to a lesson in a glider, a plane with no engine. Our guides say where to go next. What would you try after yours?
+    reviewed: '2026-12-27, Claude Sonnet (writer: Claude Opus)'
