@@ -1536,6 +1536,19 @@ t('try: prices in the real catalogue are sourced and dated, and the real ones re
   assert.strictEqual(pickIn('US', wb), wb.id, 'the Wright Brothers memorial at $10 fits a US under-$25 month');
   assert.strictEqual(pickIn('US', hagley), hagley.id, 'Hagley at $22 fits a US under-$25 month');
   assert.strictEqual(pickIn('GB', hagley), null, 'a price in dollars only does not fit a UK month');
+  // 28 Dec 2026, evening: six US prices for things tied to California, Florida, Pennsylvania and New York; $25 exactly
+  // counts, $25.50 does not; each in one of its own months
+  const pickAt = (c, a, M) => { const r = P.suggestYear([a], { country: c, pace: 'most', months: Object.assign({}, offs, { [M]: { spend: 'u20' } }) }, { today: T }).months.find(x => x.month === M); return r.pick ? r.pick.id : null; };
+  const muir = byId['walk-among-the-redwoods'], ellis = byId['visit-ellis-island'], hawk = byId['watch-the-hawk-migration-at-hawk-mountain'], man = byId['see-manatees-in-florida'], esp = byId['tour-eastern-state-penitentiary-in-philadelphia'], ich = byId['tube-down-the-ichetucknee-river'];
+  assert.ok(tried.length >= 30, 'the 28 Dec evening prices are exported');
+  assert.strictEqual(pickAt('US', muir, '2027-05'), muir.id, 'Muir Woods at $25 (entry and parking) fits: the line is "at most"');
+  assert.strictEqual(pickAt('US', ellis, '2027-05'), null, 'the $25.50 Ellis Island ferry is shown but does not fit');
+  assert.strictEqual(pickAt('US', hawk, '2027-10'), hawk.id, 'Hawk Mountain at $10 fits a US under-$25 October');
+  assert.strictEqual(pickAt('US', hawk, '2027-05'), null, 'but not out of its season');
+  assert.strictEqual(pickAt('US', man, '2027-02'), man.id, 'Blue Spring at $6 a car fits a US under-$25 February');
+  assert.strictEqual(pickAt('US', esp, '2027-05'), esp.id, 'Eastern State at $21 online fits');
+  assert.strictEqual(pickAt('US', ich, '2027-07'), ich.id, 'Ichetucknee at $6 a car fits');
+  assert.strictEqual(pickAt('GB', ich, '2027-07'), null, 'a dollar price never fits a UK month');
 });
 t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the group\'s ticks, never training sessions', () => {
   const L = require('../static/list-store.js');
