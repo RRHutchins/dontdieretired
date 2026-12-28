@@ -1528,6 +1528,14 @@ t('try: prices in the real catalogue are sourced and dated, and the real ones re
   assert.strictEqual(pickIn('GB', jb), jb.id, 'Jodrell Bank at £17.10 fits a UK under-£20 month');
   assert.strictEqual(pickIn('US', mc), mc.id, 'the Mammoth Cave Discovery Tour at $12 fits a US under-$25 month');
   assert.strictEqual(pickIn('US', jb), null, 'a price in pounds only does not fit a US month');
+  // 28 Dec 2026: ten more, and a checked price over the line is shown but never counts as under £20 / $25
+  const globe = byId['stand-at-shakespeares-globe'], thames = byId['try-a-thames-foreshore-walk'], hagley = byId['walk-the-du-pont-powder-yards-at-hagley-museum'], wb = byId['see-the-wright-brothers-national-memorial'];
+  assert.ok(tried.length >= 24, 'the 28 Dec prices are exported');
+  assert.strictEqual(pickIn('GB', globe), globe.id, 'a £5 Rush Globe ticket fits a UK under-£20 May');
+  assert.strictEqual(pickIn('GB', thames), null, 'a £30 foreshore walk does not');
+  assert.strictEqual(pickIn('US', wb), wb.id, 'the Wright Brothers memorial at $10 fits a US under-$25 month');
+  assert.strictEqual(pickIn('US', hagley), hagley.id, 'Hagley at $22 fits a US under-$25 month');
+  assert.strictEqual(pickIn('GB', hagley), null, 'a price in dollars only does not fit a UK month');
 });
 t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the group\'s ticks, never training sessions', () => {
   const L = require('../static/list-store.js');

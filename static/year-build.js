@@ -63,6 +63,15 @@
     const s = P.monthSet(months[strip[sel[0]]]);
     ['where', 'spend', 'time'].forEach(k => { const x = $('input[name="yb-' + k + '"][value="' + s[k] + '"]'); if (x) x.checked = true; });
     $('[data-yb-taster]').checked = s.taster; $('[data-yb-off]').checked = s.off;
+    awayTime();
+  }
+  // An away adventure takes a few days or weeks, so "An afternoon" cannot go with it (RUNBOOK §6x log, 28 Dec 2026: every
+  // such month came back "nothing fits"). While Away is chosen that choice is greyed out, with a line saying why.
+  function awayTime() {
+    const away = ($('input[name="yb-where"]:checked') || {}).value === 'away', aft = $('input[name="yb-time"][value="afternoon"]'), note = $('[data-yb-awaytime]');
+    if (!aft) return;
+    if (away && aft.checked) { aft.checked = false; const x = $('input[name="yb-time"][value="any"]'); if (x) x.checked = true; }
+    aft.disabled = away; if (note) note.hidden = !away;
   }
   const rangeWords = () => (sel[0] === sel[1] ? monthYear(strip[sel[0]]) : monthYear(strip[sel[0]]) + ' to ' + monthYear(strip[sel[1]]));
   function setRange(apply) {
@@ -218,6 +227,7 @@
   });
   root.addEventListener('change', e => {
     if (e.target.name === 'yb-c') areas(e.target.value);
+    if (e.target.name === 'yb-where') awayTime();
     if (e.target.matches('[data-yb-from], [data-yb-to]')) {
       let a = +$('[data-yb-from]').value, b = +$('[data-yb-to]').value;
       if (e.target.matches('[data-yb-from]') && b < a) b = a; if (e.target.matches('[data-yb-to]') && a > b) a = b;

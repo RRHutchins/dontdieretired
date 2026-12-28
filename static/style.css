@@ -1740,6 +1740,7 @@ li.prod{display:grid;grid-template-columns:56px minmax(0,1fr);gap:.85em;align-it
 .yb-o input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--brand)}
 .yb-o:has(input:checked){border-color:var(--brand);background:#fbeef0}
 .yb-o:has(input:focus-visible){outline:3px solid var(--brand);outline-offset:2px}
+.yb-o:has(input:disabled){color:var(--muted,#5f5f6b);border-style:dashed;cursor:not-allowed}
 .yb-area{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .yb-area select,.yb-range select{min-height:44px;font:inherit;max-width:100%}
 .yb-months{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px}
