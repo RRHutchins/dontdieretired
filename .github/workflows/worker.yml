@@ -29,15 +29,15 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
       - run: node tools/test_accounts.js
       - run: node tools/test_plus.js
       - run: node tools/test_gifts.js
       # the calendar feed (day 17) builds plans from the real planner data, which tools/planner.py prepares
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
@@ -54,7 +54,7 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: ready
         env:
           HAS_D1: ${{ secrets.D1_DATABASE_ID != '' }}
@@ -104,9 +104,10 @@ jobs:
             *) echo "::error::PLUS_WEATHER must be met or us (or not set): nothing deployed"; exit 1;;
           esac
       - if: steps.ready.outputs.go == 'yes'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "22"
+          package-manager-cache: false  # this job holds secrets; setup-node v5 caches by default
       - if: steps.ready.outputs.go == 'yes'
         working-directory: worker
         env:
