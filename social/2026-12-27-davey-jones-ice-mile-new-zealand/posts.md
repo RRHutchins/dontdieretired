@@ -16,6 +16,8 @@ Read the full story → https://dontdieretired.com/explore/davey-jones-ice-mile-
 
 #DontDieRetired
 
+Photo: russellstreet, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Maraetotara_Falls.jpg). Cropped.
+
 ## instagram
 
 Davey Jones swims in the sea off Napier, a city on New Zealand's North Island, all year round.
@@ -31,6 +33,8 @@ Our story has his advice, the safety basics for any cold dip, and a plan for bui
 Would you try a winter dip?
 
 Full story at the link in our bio (dontdieretired.com).
+
+Photo: russellstreet, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Maraetotara_Falls.jpg). Cropped.
 
 #DontDieRetired #NeverRetireFromLife #TryNewThings #Outdoors #IceSwimming #ColdWaterSwimming
 
