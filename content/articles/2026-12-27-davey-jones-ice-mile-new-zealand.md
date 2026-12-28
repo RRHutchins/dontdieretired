@@ -11,6 +11,8 @@ art: hills
 photo_file: "File:Maraetotara Falls.jpg"
 photo_caption: "Maraetotara Falls in Hawke's Bay, New Zealand, one of the cold waters Davey Jones sought out before the championships."
 photo_alt: "A wide waterfall spills over mossy rock ledges into a still, dark pool, with dense green bush on both banks."
+photo_checked: 2026-12-28
+photo_social: true
 hook: "A mile in near-freezing water took Davey Jones 37 minutes. Getting warm again took half an hour."
 social_card: "A mile in near-freezing water took Davey Jones 37 minutes. Getting warm again took half an hour."
 social_text: |-
