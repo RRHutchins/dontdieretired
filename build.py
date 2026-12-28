@@ -738,6 +738,13 @@ def build(make_social=True):
         assert "__DDR_APP_V__" in _s, "app/sw.js lost its version placeholder"
         _sw.write_text(_s.replace("__DDR_APP_V__", _ah.hexdigest()[:8]))
     env.filters["metadesc"] = metadesc
+    def _mdlinks(t):
+        """Try-this items may carry [text](/path) links: escape the text, then turn only site-relative or https links into <a>."""
+        import markupsafe
+        e = str(markupsafe.escape(t or ""))
+        e = re.sub(r"\[([^\]]+)\]\(((?:/|https://)[^)\s\"<>]*)\)", r'<a href="\2">\1</a>', e)
+        return markupsafe.Markup(e)
+    env.filters["mdlinks"] = _mdlinks
     env.filters["seotitle"] = lambda t: seo_title(t, cfg["site"]["name"])
     env.globals.update(same_as=[v for k, v in cfg.get("social", {}).items() if isinstance(v, str) and v.startswith("http")])
     # Printed puzzle books (RUNBOOK §6s): only books with a real Amazon link; seasonal ones leave the home tile after `until`

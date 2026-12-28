@@ -35,9 +35,9 @@
   <aside class="try-this">
     <h3>Try this week</h3>
     <div data-try="starter">{% if a.try_this_plus %}<p class="try-label" data-try-label>If you're getting going</p>{% endif %}
-    <ol>{% for t in a.try_this %}<li>{{ t }}</li>{% endfor %}</ol></div>
+    <ol>{% for t in a.try_this %}<li>{{ t|mdlinks }}</li>{% endfor %}</ol></div>
     {% if a.try_this_plus %}<div data-try="plus"><p class="try-label" data-try-label>If you're already active</p>
-    <ol>{% for t in a.try_this_plus %}<li>{{ t }}</li>{% endfor %}</ol></div>{% endif %}
+    <ol>{% for t in a.try_this_plus %}<li>{{ t|mdlinks }}</li>{% endfor %}</ol></div>{% endif %}
   </aside>
   {% endif %}
 
