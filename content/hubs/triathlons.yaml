@@ -42,6 +42,30 @@ about: We list a race only after opening its organizer's own page, and every fac
 safety: A triathlon starts with an open-water or pool swim, often in a crowd, and the bike and run follow without a rest. Build up all three over months, practice open-water swimming before race day, follow the race's safety briefing and wetsuit rules, and check with your GP (family doctor) or physician before you start training if you have a heart condition or another health worry. In an emergency call 999 or 112 in the UK and Europe (911 in the US).
 bands_def: [[sprint, Under 40 km (super sprint and sprint), 0, 39.99], [olympic, 40 to 99 km (Olympic and similar), 40, 99.99], [middle, 100 to 199 km (100 km and middle distance), 100, 199.99], [full, 200 km or more (full and extreme), 200, 99999]]
 event_pages: true
+landing_months: true
+landing_noun: Triathlons
+landing_seo_tail: race list and how to enter
+landing_desc_tail: checked on their organizers' pages, with distances, usual month, where you swim and how entry works.
+landing_month_lead: Race months on the organizers' pages span
+landing_about: We list a race only after opening its organizer's own page, and the facts above come from those pages, each linked from its race page with the date we opened it. Dates, courses, cut-offs and entry rules change every year, so the organizer's page is the one to trust. Being listed does not mean any race or organizer endorses this site.
+landings:
+- {slug: in-europe, title: Triathlons in Europe, short: Europe, group: Where, filter: {continent: europe}, intro: ['This page takes in England, Scotland, Wales and Ireland as well as mainland Europe.']}
+- {slug: in-england, title: Triathlons in England, short: England, group: Where, filter: {country_has: England}}
+- {slug: in-north-america, title: Triathlons in North America, short: North America, group: Where, filter: {continent: north-america}}
+- {slug: in-the-usa, title: Triathlons in the USA, short: USA, group: Where, filter: {country_has: United States}, intro: ['USA Triathlon says races it sanctions need an annual membership or a single-event Bronze membership. Each race page says what its organizer asks for.']}
+- {slug: in-south-america, title: Triathlons in South America, short: South America, group: Where, filter: {continent: south-america}}
+- {slug: in-asia, title: Triathlons in Asia, short: Asia, group: Where, filter: {continent: asia}}
+- {slug: in-africa, title: Triathlons in Africa, short: Africa, group: Where, filter: {continent: africa}}
+- {slug: sprint-triathlons, title: 'Sprint and super sprint triathlons (under 40 km)', short: Sprint, group: Distance, filter: {band: sprint}, intro: ['These races offer at least one distance under 40 km in total, such as a sprint (about a 750 m swim, 20 km ride and 5 km run). Many also offer longer distances the same weekend.']}
+- {slug: olympic-distance-triathlons, title: 'Olympic and standard distance triathlons (40 to 99 km)', short: Olympic, group: Distance, filter: {band: olympic}}
+- {slug: middle-distance-triathlons, title: 'Middle distance and 100 km triathlons (100 to 199 km)', short: Middle and 100 km, group: Distance, filter: {band: middle}}
+- {slug: full-distance-triathlons, title: 'Full distance and extreme triathlons (200 km or more)', short: Full and extreme, group: Distance, filter: {band: full}, intro: ['These races offer a distance of 200 km or more in total, such as a 3.8 km swim, 180 km ride and full marathon. Most set cut-off times for each leg, given on each race page where the organizer publishes them.']}
+- {slug: challenge-family-races, title: Challenge Family triathlons, short: Challenge Family, group: Kind of race, filter: {series: challenge}, intro: ['These races are part of the Challenge Family series. Dates, distances, entry and rules differ from race to race, so each race page says what its own page shows.']}
+- {slug: extreme-triathlons, title: Extreme triathlons, short: Extreme, group: Kind of race, filter: {series: extreme}}
+- {slug: sea-swim-triathlons, title: Triathlons with a sea or fjord swim, short: Sea swim, group: Where you swim, filter: {terrain: sea}}
+- {slug: lake-swim-triathlons, title: Triathlons with a lake swim, short: Lake swim, group: Where you swim, filter: {terrain: lake}}
+- {slug: ballot-triathlons, title: Triathlons with a ballot or lottery, short: Ballot or lottery, group: How you get a place, filter: {entry: ballot}}
+- {slug: license-needed, title: Triathlons that need a race license or federation membership, short: License needed, group: How you get a place, filter: {entry: license}, intro: ['These races say you need a race license or membership of the national federation, or a one-day license bought with your entry. Our guide to distances, licenses and race rules explains how this works in the UK and the US.']}
 month_range: true
 facets:
   continent: {europe: Europe, north-america: North America, south-america: South America, asia: Asia, africa: Africa, oceania: Oceania}
@@ -585,6 +609,263 @@ events:
   entry_note: 'The Challenge Family page gives no entry requirements; sign-up is through the local organizer''s site linked from it.'
   note: 'Only 2026 details were published: the race was on 7 November 2026. Every leg is a lap course on the coast.'
   link: {label: 'Challenge Family: Challenge Xiamen', url: 'https://www.challenge-family.com/challenge-family/races/challenge-xiamen/', checked: '2026-12-24'}
+- id: embrunman
+  name: Embrunman
+  series: independent
+  place: Embrun, with the swim at the Plan d'Eau and the bike over the Col de l'Izoard
+  country: France
+  continent: europe
+  km: [231]
+  distances: 'Long distance: 3.8 km swim (2.4 miles) in two loops at the Plan d''Eau, 185 km bike (115 miles) in one loop, 42.195 km run (26.2 miles) in three loops'
+  climb: 'Bike about 5,000 m; run about 400 m'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open, license]
+  entry_note: 'Entry is online at inscriptions.embrunman.com, with registration opening on 15 December 2026. Athletes need a license from a World Triathlon member federation; those without one buy an FFTRI Experience Licence and complete a health questionnaire at registration. The 2027 rules set disqualifying cut-offs including 13:10 at the Col de l''Izoard (97 km), 17:15 at the end of the bike and 23:15 at the run finish.'
+  note: 'The 2027 race is on Sunday 15 August 2027. The 185 km bike climbs to the Col de l''Izoard at 2,360 m, and the organizer invites athletes to "Come live the Myth..."'
+  link: {label: 'Embrunman: Long Distance Triathlon', url: 'https://www.embrunman.com/en/long-distance/', checked: '2026-12-28'}
+  more:
+  - {label: 'Embrunman: 2027 Embrunman Rules (PDF)', url: 'https://www.embrunman.com/my_uploads/rules-embrunman.pdf', checked: '2026-12-28'}
+- id: slateman
+  name: Slateman Triathlon & Duathlon
+  series: independent
+  place: Llanberis, Eryri, with the swim in Llyn Padarn
+  country: Wales
+  continent: europe
+  km: [26.75, 63.1, 117.6, 228.4]
+  distances: 'Sprint: 750 m swim (0.5 miles) in Llyn Padarn, 20.2 km bike (12.6 miles), 5.8 km run (3.6 miles). Standard: 1.5 km swim (0.9 miles) in Llyn Padarn, 49.9 km bike (31 miles), 11.7 km run (7.3 miles). Legend (70.3): 1.9 km swim (1.2 miles), 92.6 km bike (57.5 miles), 23.1 km run (14.4 miles). Ultra (140.6): 3.9 km swim (2.4 miles), 180 km bike (111.8 miles), 44.5 km run (27.7 miles) to the Chwarel finish or 49.9 km (31 miles) to the Mynydd finish. An Aquabike Standard and a Standard Duathlon are also offered'
+  terrain: [lake, off-road]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: 'Minimum age 17 for the Sprint and 18 for the Standard (the Standard page cites British Triathlon rules). Relay teams can enter the Sprint and the Standard. Cut-offs for the Standard are 55 minutes for the swim and exit transition, 3 hours 5 minutes for the bike and exit transition and 2 hours 15 minutes for the run; for the Sprint 35 minutes, 1 hour 45 minutes and 1 hour 15 minutes, subject to change. Entry is through Let''s Do This.'
+  note: 'The 2027 race is on Sunday 13 June 2027. The bike takes the Llanberis Pass, and the run climbs the zig-zags through the quarry to "Finish on the trails of the Dinorwig slate landscape, part of a UNESCO World Heritage Site," as the organizer puts it.'
+  link: {label: 'Always Aim High Events: Slateman Triathlon & Duathlon 2027', url: 'https://alwaysaimhighevents.com/events/slateman-triathlon', checked: '2026-12-28'}
+  more:
+  - {label: 'Always Aim High Events: Slateman Standard Triathlon 2027', url: 'https://alwaysaimhighevents.com/events/slateman-triathlon/slateman-triathlon-standard', checked: '2026-12-28'}
+  - {label: 'Always Aim High Events: Slateman Sprint Triathlon 2027', url: 'https://alwaysaimhighevents.com/events/slateman-triathlon/slateman-triathlon-sprint', checked: '2026-12-28'}
+- id: lakesman
+  name: Lakesman Triathlon
+  series: independent
+  place: Keswick, Lake District, with the swim in Derwentwater and the finish at Keswick Rugby Club
+  country: England
+  continent: europe
+  km: [113, 226.1]
+  distances: 'Lakesman Half: 1.9 km swim (1.2 miles) in Derwentwater, 90 km bike (56 miles) in the Western Lakes, 21.1 km run (13.1 miles). Lakesman Full: 3.9 km swim (2.4 miles) in Derwentwater, 180 km bike (112 miles), 42.2 km run (26.2 miles). Swim/bike and bike/run options are offered at both distances'
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: 'A deposit secures a place, with the balance paid in stages. Relay teams of two or three can take on the Full or the Half. The organizer says generous cut-offs apply to the swim, bike and run, with full timings in the athlete guide.'
+  note: 'The 2027 race is on Sunday 20 June 2027. The organizer says the Full is set against "one of the UK''s most iconic race backdrops."'
+  link: {label: 'Lakesman: Race Options - Lakesman 2027', url: 'https://thelakesman.com/events/', checked: '2026-12-28'}
+  more:
+  - {label: 'Lakesman: Lakesman Full - Lakesman 2027', url: 'https://thelakesman.com/lakesman-full/', checked: '2026-12-28'}
+- id: challenge-barcelona
+  name: Challenge Barcelona Triathlon
+  series: challenge
+  place: Barcelona, with the swim off Mar Bella beach in the Mediterranean
+  country: Spain
+  continent: europe
+  km: [25.75, 111]
+  distances: 'Sprint: 750 m swim (0.5 miles) off Mar Bella beach, 20 km bike (12.4 miles) in three laps, 5 km run (3.1 miles). Middle: 1.9 km swim (1.2 miles) off Mar Bella beach, 88 km bike (54.7 miles) in three laps, 21.1 km run (13.1 miles) in four laps. An Olympic distance, relays and pairs are also offered'
+  terrain: [sea]
+  format: single
+  month: [10]
+  entry: [open]
+  entry_note: 'Minimum age 14 for the Sprint and 18 for the Middle. Relay teams and pairs can enter. Each distance has a capacity cap. Middle cut-offs are 1 hour 10 minutes for swim and T1, 3 hours 50 minutes for the bike and 2 hours 40 minutes for T2 and run, 7 hours 40 minutes in total; Sprint cut-offs total 2 hours 20 minutes.'
+  note: 'The 2027 race is on Sunday 24 October 2027. The swim is at Mar Bella beach, "sheltered by breakwaters," and Challenge Family calls it "the only middle distance triathlon to take place in the city itself."'
+  link: {label: 'Triatló de Barcelona: Middle Distance', url: 'https://www.triathlon.barcelona/en/atletas/distances-modalities/middle/', checked: '2026-12-28'}
+  more:
+  - {label: 'Triatló de Barcelona: Registration is Now Open for the Barcelona Triathlon 2027!', url: 'https://www.triathlon.barcelona/en/registration-is-now-open-for-the-challenge-barcelona-triathlon-2027/', checked: '2026-12-28'}
+  - {label: 'Triatló de Barcelona: Sprint Distance (Spanish)', url: 'https://www.triathlon.barcelona/es/atletas/distancias-modalidades/sprint/', checked: '2026-12-28'}
+  - {label: 'Challenge Family: Challenge Barcelona Triathlon', url: 'https://www.challenge-family.com/challenge-family/races/challenge-barcelona/', checked: '2026-12-28'}
+- id: challenge-gdansk
+  name: Challenge Gdańsk
+  series: challenge
+  place: Gdańsk, with the swim in the Baltic Sea off the city beach by Brzeźno Pier
+  country: Poland
+  continent: europe
+  km: [25.75, 100]
+  distances: 'Sprint: 750 m swim (0.5 miles) in the Baltic Sea, 20 km bike (12.4 miles), 5 km run (3.1 miles). T100 Distance: 2 km swim (1.2 miles) in one lap off the city beach, 80 km bike (49.7 miles) in the Żuławy Wiślane region, 18 km run (11.2 miles) in four laps along the beach and Ronald Reagan Park'
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: 'Solo and relay entries are offered at both the Sprint and the T100 Distance. A women-only 5 km run and a kids aquathlon (ages 7 to 17) run the same weekend.'
+  note: 'The 2027 T100 Distance is on Sunday 20 June 2027, with the Sprint on Saturday 19 June. The organizer describes the bike as "flat and fast" and says the race was "voted the Best Race in the World by the Challenge Family Athletes in 2021."'
+  link: {label: 'Challenge Poland: T100 Distance', url: 'https://challenge-poland.com/races/t100-distance/', checked: '2026-12-28'}
+  more:
+  - {label: 'Challenge Poland: Homepage', url: 'https://challenge-poland.com/', checked: '2026-12-28'}
+  - {label: 'Challenge Poland: Sprint Distance', url: 'https://challenge-poland.com/races/sprint-distance/', checked: '2026-12-28'}
+  - {label: 'Challenge Family: Lotto Challenge Gdańsk', url: 'https://www.challenge-family.com/challenge-family/races/challenge-gdansk/', checked: '2026-12-28'}
+- id: alpe-dhuez-triathlon
+  name: Alpe d'Huez Triathlon
+  series: independent
+  place: Alpe d'Huez, with the swim in Lac du Verney and the climb of the 21 bends
+  country: France
+  continent: europe
+  km: [140.2]
+  distances: 'L: 2.2 km swim (1.4 miles) in one lap of Lac du Verney, 118 km bike (73.3 miles), 20 km run (12.4 miles) in three laps (the page banner gives 19.2 km)'
+  climb: 'Bike about 3,200 m; run about 340 m'
+  terrain: [lake]
+  format: single
+  month: [7]
+  entry: [open]
+  entry_note: 'Registrations for 2027 are marked "SOLDOUT!". Race number transfers are allowed until midnight on 25 May 2027. Wetsuits are mandatory, with water temperature given as 16 to 22°C.'
+  note: 'The 2027 L race is on Wednesday 28 July 2027. The organizer calls it "the most iconic race in the European triathlon calendar."'
+  link: {label: 'Alpe d''Huez Triathlon: 100% Triathlon LEGEND - 21 BENDS', url: 'https://www.alpetriathlon.com/alpe-dhuez-triathlon-l/?lang=en', checked: '2026-12-28'}
+- id: kilkee-hell-of-the-west
+  name: Kilkee Hell of the West
+  series: independent
+  place: Kilkee, West Clare, with the swim in Kilkee Horseshoe Bay
+  country: Ireland
+  continent: europe
+  km: [55.5]
+  distances: 'Triathlon: 1.5 km swim (0.9 miles) in Kilkee Horseshoe Bay, 44 km bike (27.3 miles), 10 km run (6.2 miles)'
+  terrain: [sea]
+  format: single
+  entry: [open, license]
+  entry_note: 'A Triathlon Ireland race licence or one-day licence and photo ID are needed at registration. Wetsuits are generally required in Irish waters, with the final call made on race day under Triathlon Ireland rules. The race is non-drafting. Entries are non-refundable, with a limited transfer window.'
+  note: 'No date for the 2027 race was published; the organizer links a 2027 entry page. The 2025 race marked 40 years of triathlon in Kilkee.'
+  link: {label: 'Limerick Triathlon Club: Kilkee Hell of the West', url: 'https://limericktriathlon.com/kilkee-hell-of-the-west/', checked: '2026-12-28'}
+- id: sun-city-ultra
+  name: Sun City Ultra
+  series: independent
+  place: Sun City Resort, with registration at the Gary Player Country Club and transition and finish on the Cabanas Lawns
+  country: South Africa
+  continent: africa
+  km: [25.75, 51.5, 100]
+  distances: 'Sprint: 750 m swim (0.5 miles) (the swim route section gives 600 m), 20 km bike (12.4 miles), 5 km run (3.1 miles) off-road on dirt roads. Standard: 1.5 km swim (0.9 miles) in two laps, 40 km bike (24.9 miles), 10 km run (6.2 miles) off-road in two laps. Ultra (T100): 2 km swim (1.2 miles) in two laps, 80 km bike (49.7 miles), 18 km run (11.2 miles) in two laps including a gravel road and the Lost City Golf Course'
+  terrain: [off-road]
+  format: single
+  month: [5]
+  entry: [open, license]
+  entry_note: 'A Triathlon South Africa (TSA) day licence must be bought on top of the entry fee. Relay teams of two or three can enter the Sprint and the Ultra. The page does not name the swim water. Cut-offs are 4 hours for the Sprint, 5 hours for the Standard and 7 hours 30 minutes for the Ultra (swim 1 hour, bike 4 hours, run 2 hours 30 minutes).'
+  note: 'The 2027 race is on Saturday 1 May 2027. Some registration dates on the page are still those for 2026.'
+  link: {label: 'Ultra-Tri: Sun City Ultra Race Information', url: 'https://ultratri.co.za/sun-city-race-information/', checked: '2026-12-28'}
+  more:
+  - {label: 'Ultra-Tri: Ultra Triathlon Events South Africa', url: 'https://ultratri.co.za/', checked: '2026-12-28'}
+- id: mighty-hamptons
+  name: Mighty Hamptons Triathlon
+  series: independent
+  place: Sag Harbor, New York, starting at Foster Memorial Town Beach (Long Beach), with the swim in Noyac Bay
+  country: United States
+  continent: north-america
+  km: [13.2, 49.8]
+  distances: 'i-tri Super Sprint: 300 m swim (0.2 miles), 9.7 km bike (6 miles), 3.2 km run (2 miles). Olympic: 1.5 km swim (0.9 miles) in Noyac Bay, 38.3 km bike (23.8 miles) on what the page calls a "rolling scenic" course, 10 km run (6.2 miles) through North Haven, described as "fast, flat"'
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [open]
+  entry_note: 'Besides the individual Olympic race there are aquabike, relay, Military/First Responder, BikeRun and Super Sprint relay entries. The registration page does not state membership, minimum-age or wetsuit rules. If you sign up after 1 September you are not guaranteed all the race swag. The race benefits i-tri.'
+  note: 'The 2027 race is on Sunday 12 September 2027. EventPower LI says the race was "one of the premier endurance events in the world during the mid-80s" and now runs as the Steve Tarpinian Memorial; the registration page lists past competitors including Karen Smyers, Dave Scott and Scott Tinley.'
+  link: {label: 'RunSignup: Mighty Hamptons Triathlon', url: 'https://runsignup.com/Race/NY/SagHarbor/MightyHamptonsTriathlon', checked: '2026-12-28'}
+  more:
+  - {label: 'EventPower LI: History', url: 'https://eventpowerli.com/history/', checked: '2026-12-28'}
+- id: escape-the-cape
+  name: Escape the Cape Triathlon
+  series: independent
+  place: Lower Township, Cape May, New Jersey, with a jump from the Cape May-Lewes Ferry into the Delaware Bay
+  country: United States
+  continent: north-america
+  km: [24.9, 46.6]
+  distances: 'Sprint: 560 m swim (0.35 miles) in the Delaware Bay, finishing on the beach near the Douglas Park Jetty, 19.3 km bike (12 miles), 5 km run (3.1 miles). Olympic: 1.6 km swim (1 mile), 37 km bike (23 miles) on a closed course "through vineyards and back country roads of Cape May", 8 km run (5 miles) with beach sections'
+  terrain: [sea]
+  format: single
+  month: [6]
+  entry: [open]
+  entry_note: 'Open to ages 12 and over. The race is USA Triathlon sanctioned and a one-day USA Triathlon membership is offered at registration. Two-person relay teams at both distances (teams cannot mix genders or ages); aquabike at both distances and a 1-mile Open Water Classic swim. Wetsuits are allowed below 84°F, but between 78°F and 84°F wetsuit wearers cannot win awards. Bike cut-off: just before the bridge by 10 am. The run crosses sand several times, so the race is not wheelchair friendly.'
+  note: 'The 2027 race, the 14th, is on Sunday 13 June 2027, with the Olympic starting at 7:10 am and the Sprint at 8:00 am. The organizer calls it "the ONLY triathlon on the East Coast featuring an unforgettable 12-foot Ferry Boat Jump Start".'
+  link: {label: 'DelMo Sports: Escape the Cape Triathlon', url: 'https://www.delmosports.com/events/escape-the-cape-new-jerseys-best-triathlon', checked: '2026-12-28'}
+  more:
+  - {label: 'RunSignup: Escape the Cape Triathlon', url: 'https://runsignup.com/Race/NJ/LowerTownship/EscapeTheCapeTriathlon', checked: '2026-12-28'}
+- id: apple-triathlon-kelowna
+  name: Argus Apple Triathlon
+  series: independent
+  place: Kelowna City Park, Kelowna, British Columbia, with the swim in Okanagan Lake
+  country: Canada
+  continent: north-america
+  km: [12.8, 25.8, 51.5]
+  distances: 'Super Sprint: 300 m swim (0.2 miles), 10 km bike (6.2 miles), 2.5 km run (1.6 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Standard: 1.5 km swim (0.9 miles) in Okanagan Lake, 40 km bike (24.9 miles) in 2 loops, 10 km run (6.2 miles) in 2 loops. Distances as published for 2026.'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'In 2026 the Standard, Standard Aquabike and Sprint races were the Triathlon Canada Age Group National Championships, with "no prior qualification required". Relays are offered at Standard distance, and there are kids races for ages 6 to 15 and a draft-legal BC SuperSeries junior race for certified athletes aged 14 to 23. The pages do not state membership or wetsuit rules.'
+  note: 'The 2027 race weekend is 7-8 August 2027. Only 2026 race-day details were published: the races were on Saturday 8 and Sunday 9 August 2026, from 7:00 am. The organizer calls it "the iconic Argus Apple Triathlon".'
+  link: {label: 'Apple Race Series: home page', url: 'https://appleraceseries.com/', checked: '2026-12-28'}
+  more:
+  - {label: 'Race Roster: Argus Apple Triathlon 2026', url: 'https://raceroster.com/events/2026/111232/argus-apple-triathlon', checked: '2026-12-28'}
+- id: gravenhurst-triathlon
+  name: Gravenhurst Triathlon
+  series: independent
+  place: Muskoka Wharf, Gravenhurst, Ontario, with a jump from the Muskoka Steamships into Lake Muskoka
+  country: Canada
+  continent: north-america
+  km: [25.8, 51.5]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles) in Lake Muskoka, 40 km bike (24.9 miles) out and back on Road 169 with "long steady grades", 10 km run (6.2 miles) that "climbs and descends throughout its length"'
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [open, license]
+  entry_note: 'Everyone needs a Triathlon Ontario membership or must buy a Triathlon Ontario One Day Fee. The race "sells out every year as it is limited by the capacity of the Muskoka Steamships". Relays and sprint and international duathlons are also offered. Wetsuits are recommended, with water expected at 19-21°C.'
+  note: 'The Olympic triathlon and International duathlon are on Saturday 12 June 2027 and the Sprint triathlon and duathlon on Sunday 13 June 2027, starting at 8:00 am. Waves of about 40 to 50 athletes ride the RMS Wenonah II to the start and jump in; the organizer says the run is "regarded as one of the more challenging in the Series".'
+  link: {label: 'MultiSport Canada: Gravenhurst Triathlon and Duathlon', url: 'https://multisportcanada.com/gravenhurst-2/', checked: '2026-12-28'}
+  more:
+  - {label: 'Race Roster: Gravenhurst 2027', url: 'https://raceroster.com/events/2027/166186/gravenhurst-sat-june-12-and-sun-june-13', checked: '2026-12-28'}
+- id: inkaman-puno
+  name: INKAMAN Puno
+  series: independent
+  place: Playa Karina, Chucuito peninsula, Puno, with the swim in Lake Titicaca
+  country: Peru
+  continent: south-america
+  km: [12.8, 25.8, 51.5]
+  distances: 'Super Sprint: 300 m swim (0.2 miles), 10 km bike (6.2 miles), 2.5 km run (1.6 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Olympic: 1.5 km swim (0.9 miles) in Lake Titicaca in 2 laps from a beach start at Playa Karina, 40 km bike (24.9 miles) in 8 laps of 5 km on a mostly straight, flat course, 10 km run (6.2 miles) in 4 laps of 2.5 km towards Luquina, all at about 3,830 m (12,600 ft) above sea level'
+  terrain: [lake]
+  format: single
+  month: [10]
+  entry: [open]
+  entry_note: 'Wetsuits are compulsory in Lake Titicaca (maximum 5 mm thick). The race has a 5-hour time limit. Relays are offered. Age groups follow the competition rules, which on the current course page still refer to age on 31 December 2025, so they may be last year''s rules.'
+  note: 'The 2027 race is in October 2027, starting at 6:00 am; the exact day is not yet published. The organizer calls it "El Triatlón Olímpico más alto del Mundo" (the highest Olympic-distance triathlon in the world).'
+  link: {label: 'INKAMAN Puno: Inscripciones', url: 'https://inkaman-peru.pe/inscripciones', checked: '2026-12-28'}
+  more:
+  - {label: 'INKAMAN Puno: Competencia', url: 'https://inkaman-peru.pe/competencia', checked: '2026-12-28'}
+- id: osaka-castle-triathlon
+  name: Osaka Castle Triathlon
+  series: independent
+  place: Osaka Castle Park, Osaka, with the swim in the Osaka Castle East Outer Moat
+  country: Japan
+  continent: asia
+  km: [24.4, 51.4]
+  distances: 'Sprint (age group): 750 m swim (0.5 miles) in the castle moat, 18.6 km bike (11.6 miles), 5 km run (3.1 miles). Standard (age group): 1.5 km swim (0.9 miles), 40.1 km bike (24.9 miles), 9.8 km run (6.1 miles)'
+  terrain: [canal]
+  format: single
+  month: [6]
+  entry: [ballot, license]
+  entry_note: 'You must be a 2027 Triathlon Japan registered member (the non-member entry includes a Triathlon Japan single-event membership). Standard: age 18 and over by 31 December 2027; Sprint: 15 and over. Sprint relay teams need at least one member with a one-time team relay membership, and every member must be 16 or over. Cut-offs: Standard swim 45 min, bike 2 h 30, finish 3 h 40; Sprint swim 30 min, bike 1 h 25, finish 2 h 05. Entries run 25 October to 31 January, and if there are more entries than places a draw decides.'
+  note: 'The 2027 race is on Sunday 6 June 2027 from 8:00 am. It is part of the 2027 Triathlon Age Group National Championship Series and doubles as the 36th Osaka Prefectural Triathlon Championship.'
+  link: {label: 'Race Roster: Osaka Castle Triathlon 2027', url: 'https://raceroster.com/events/2027/165643/osaka-castle-triathlon-2027', checked: '2026-12-28'}
+- id: husky-triathlon-festival
+  name: Shimano Husky Triathlon Festival
+  series: independent
+  place: Huskisson, Jervis Bay, New South Wales, with the Classic and Ultimate swims starting at Shark Net Beach
+  country: Australia
+  continent: oceania
+  km: [10.2, 25.8, 64, 101]
+  distances: 'Super Sprint: 200 m swim (0.1 miles), 8 km bike (5 miles), 2 km run (1.2 miles). Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Classic: 1 km swim (0.6 miles) from a beach start at Shark Net Beach in Jervis Bay, 53 km bike (32.9 miles) in 2 laps out to Woollamia, 10 km run (6.2 miles) along the Jervis Bay foreshore. Ultimate: 2 km swim (1.2 miles) from Shark Net Beach, 78 km bike (48.5 miles) in 3 laps, 21 km run (13 miles)'
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [open, license]
+  entry_note: 'Classic and Ultimate: individuals 18 and over, teams 17 and over; teams are set up by a team captain. A One Day Licence fee is added if you do not hold a current AusTriathlon membership. Cut-offs from your start time: Classic swim 1 h, bike 3 h, finish 5.5 h; Ultimate swim 1 h, bike 5 h, finish 8 h.'
+  note: 'The 2027 festival runs 3-7 March 2027, its 22nd year (held since 2005), with the Classic and Ultimate on Sunday 7 March 2027. Run by Elite Energy, it also includes the Husky Ultra (7.6 km / 360 km / 84.4 km) and ocean swims; the organizer calls the Ultimate "one of Australia''s most iconic long-course events".'
+  link: {label: 'Shimano Husky Triathlon Festival: home page', url: 'https://huskytri.com.au/', checked: '2026-12-28'}
+  more:
+  - {label: 'Shimano Husky Triathlon Festival: Classic', url: 'https://huskytri.com.au/classic/', checked: '2026-12-28'}
+  - {label: 'Shimano Husky Triathlon Festival: Ultimate', url: 'https://huskytri.com.au/ultimate/', checked: '2026-12-28'}
+  - {label: 'Race Roster: Shimano Husky Triathlon Festival 2027', url: 'https://raceroster.com/events/2027/140138/shimano-husky-triathlon-festival-2027', checked: '2026-12-28'}
 guides:
 - slug: triathlon-distances-licenses-and-race-rules
   title: 'How a triathlon works: distances, licenses and the rules on race day'
@@ -696,3 +977,44 @@ guides:
   - {label: 'Swim England: Seven steps for starting open water swimming', url: 'https://www.swimming.org/openwater/seven-steps-starting-open-water-swimming/', checked: '2026-12-24'}
   - {label: 'Swim England: Open water coach offers top tips to improve race starts (John Wood, 29 June 2019)', url: 'https://www.swimming.org/openwater/improving-open-water-swim-starts/', checked: '2026-12-24'}
   - {label: 'RNLI: Open Water Swimming Safety Advice And Tips', url: 'https://rnli.org/water-safety/choose-your-activity/open-water-swimming', checked: '2026-12-24'}
+- slug: training-week-for-a-first-triathlon
+  title: 'Training for a first triathlon: a week of swim, bike and run, brick sessions and rest'
+  short: A training week, bricks and rest
+  seo_title: 'First triathlon training: sessions a week, brick workouts, rest'
+  description: 'How many swim, bike and run sessions a week an article on USA Triathlon''s site suggests for beginners, how easy most of it should be, what a brick workout is and a beginner example, where strength work fits, why rest days matter, and what a review of short-course triathletes found about injuries.'
+  standfirst: 'Three sports can look like three times the training. British Triathlon and articles on USA Triathlon''s site suggest otherwise: a few sessions of each, mostly at an easy effort, with rest days built in. Here is what British Triathlon, USA Triathlon and a 2023 review say, from pages we opened on 28 December 2026.'
+  detail:
+  - h: How many sessions a week
+    p: ['A July 2025 article on USA Triathlon''s site by Will Kirousis, "Triathlon Myth Busters," says beginners do not need to train like a swimmer, a cyclist and a runner at once. It suggests one to two workouts per sport per week for beginners, rising to two to three per sport as you improve.', 'It also says it is "absolutely OK to only do one discipline or two on any given day," and recommends at least one, and possibly two, full rest days a week. Doing all three sports constantly, it warns, leads to "fatigue and burn out."']
+    table:
+      head: [Sport, Beginner sessions a week, As you improve]
+      rows:
+      - [Swim, '1 to 2', '2 to 3']
+      - [Bike, '1 to 2', '2 to 3']
+      - [Run, '1 to 2', '2 to 3']
+      - [Full rest days, 'At least 1, possibly 2', 'At least 1, possibly 2']
+  - h: Keep most of it easy
+    p: ['The same article says to aim for "60-80 percent of your total training time" at about a 5 or 6 on a scale where 10 is a maximum effort. It adds that the plans that work best "are dynamic, not static": change the plan as you change, rather than forcing yourself through a fixed one.', 'British Triathlon''s tips for beginners make the same point in its own words: start small with shorter distances, build up the distance of each element gradually, and take your time and enjoy it. It suggests downloading a training plan or working with a coach so the training does not feel overwhelming.']
+  - h: Brick sessions
+    p: ['British Triathlon says "Practising the back-to-back elements is crucial in your training." A brick is the usual name for that: a bike ride followed straight away by a run. A 2021 article on USA Triathlon''s site by John Hansen says brick training helps you get used to the "numb feet and legs" feeling after cycling, which it describes as temporary, and lets you practice pacing, race-day nutrition and the change of kit in transition.', 'Its sample brick for sprint or Olympic beginners is short: about 30 minutes on the bike in three blocks that step up through its heart rate zones, a transition the article suggests keeping under 60 seconds, then 10 minutes of easy running. For the first half mile to a mile of the run it advises shortening your stride and keeping the pace controlled.', 'Another USA Triathlon article, "Run strong off the bike" (March 2021), says that if you run three times a week, two runs can be on fresh legs and the third combined with a bike ride.']
+  - h: Where strength work fits
+    p: ['A November 2025 article on USA Triathlon''s site by physical therapist Preston Witt is titled "Strength Training for Triathletes: Why It''s Non-Negotiable" and says it "has been shown to improve durability and reduce injury." It suggests one to two sessions of about 20 to 30 minutes a week during the racing season, and two sessions of about 30 to 45 minutes a week in the off-season, arranged around your schedule and your recovery.', 'For the season it lists work for the shoulders (rotator cuff), the glutes, hamstrings and lower back, the outer hips, the thighs and the calves, using bands, dumbbells or a barbell.']
+  - h: Why the run needs the most care
+    p: ['A 2023 systematic review in the Journal of Sport and Health Science (Sara Guevara and colleagues) gathered studies of injury and illness in short-course triathletes. Most injuries happened during running (45% to 92% of them across the studies), overuse injuries were the most frequently reported, and the knee, ankle and foot were the most commonly reported sites. Swimming caused the fewest injuries.', 'That is one more reason to build the run gradually, as British Triathlon advises, and to keep the rest days. If a pain gets worse as you train or does not settle with rest, stop and get it checked by your GP (family doctor) or physician. Check with your GP or physician before you start if you have a heart condition, chest pain on exertion or another health worry, and call 999 (911 in the US) for chest pain that spreads or does not ease, severe breathlessness or fainting.']
+  - h: Getting help to start
+    p: ['British Triathlon says many affiliated clubs offer up to three free taster sessions, and that clubs and organizations host six-week Swim Bike Run courses to build specific skills. For a Swim Bike Run event it says you need only trainers (sneakers), a bike and swimwear, and that any bike in good, serviced condition will do, including a mountain or hybrid bike.', 'If you would rather follow a plan, the "Plan this race" button on races in our finder with a sprint distance leads to our training plan for a first sprint triathlon.']
+  faq:
+  - {q: 'How many times a week should I train for a first triathlon?', a: 'A 2025 USA Triathlon article suggests one to two workouts per sport per week for beginners, rising to two to three as you improve, with at least one and possibly two full rest days a week.'}
+  - {q: 'What is a brick workout?', a: 'A bike ride followed straight away by a run. A 2021 article on USA Triathlon''s site says it helps you get used to the "numb feet and legs" feeling after cycling and lets you practice pacing and transition.'}
+  - {q: 'Which part of triathlon training causes the most injuries?', a: 'Running. A 2023 systematic review of short-course triathletes found that most injuries happened during running and overuse injuries were the most frequently reported, with the knee, ankle and foot the most common sites.'}
+  kit:
+  - {name: Heart rate monitor chest strap, why: 'Check that it pairs with the watch or bike computer you already use, if you want to keep most sessions at an easy effort.', url: 'https://www.amazon.co.uk/s?k=heart+rate+monitor+chest+strap'}
+  - {name: Resistance bands set, why: 'Check the resistance levels on offer and that the set includes bands light enough for shoulder (rotator cuff) work.', url: 'https://www.amazon.co.uk/s?k=resistance+bands+set'}
+  - {name: Pull buoy and kickboard, why: 'Check the size suits your height and that your pool lets swimmers use their own.', url: 'https://www.amazon.co.uk/s?k=pull+buoy+kickboard'}
+  sources:
+  - {label: 'USA Triathlon: Triathlon Myth Busters (Will Kirousis, 11 July 2025)', url: 'https://www.usatriathlon.org/training-tips/triathlon-myth-busters', checked: '2026-12-28'}
+  - {label: 'British Triathlon: Triathlon Tips for Beginners', url: 'https://www.britishtriathlon.org/tips-and-advice/beginner-tips-and-advice/triathlon-tips-for-beginners', checked: '2026-12-28'}
+  - {label: 'USA Triathlon: How to Use Brick Workouts in Triathlon Training (John Hansen, 13 April 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/how-to-use-brick-workouts-in-triathlon-training', checked: '2026-12-28'}
+  - {label: 'USA Triathlon: Run strong off the bike (23 March 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/run-strong-off-the-bike', checked: '2026-12-28'}
+  - {label: 'USA Triathlon: Strength Training for Triathletes: Why It''s Non-Negotiable (Preston Witt, PT, DPT, Advocate Health, 10 November 2025)', url: 'https://www.usatriathlon.org/training-tips/strength-training-for-triathletes-why-it-s-non-negotiable', checked: '2026-12-28'}
+  - {label: 'Injury and illness in short-course triathletes: A systematic review (Guevara and others, Journal of Sport and Health Science, 2023), PubMed Central', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10980869', checked: '2026-12-28'}
