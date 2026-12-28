@@ -23,7 +23,7 @@ social_text: |-
 
   What would you love to make?
 social_reviewed: "2026-12-28, Claude Sonnet (writer: Claude Opus)"
-photo_social: false  # no photo chosen yet; the Photos search for this story was queued today
+photo_social: false  # no photo yet: the Photos search queued 28 Dec takes hours; headline card used for today's post
 lesson: "Caz won by sewing something that meant a great deal to her, and the competition pushed her past the safe fabrics and patterns she had kept to for years."
 standfirst: "Caz, 60, from Staffordshire, won the 2025 Great British Sewing Bee with a dress that wore its ribcage and heart on the outside: a thank-you to the hospital staff who cared for her after open heart surgery. The show also changed what she is willing to try."
 summary: "How Caz from Staffordshire won the eleventh series of BBC's Great British Sewing Bee with a golden ribcage dress made to thank the staff at Royal Stoke University Hospital, what she learned about leaving safe fabrics behind, what a study of 7,182 people in England found about crafts and happiness, and how to start or stretch your own sewing."
