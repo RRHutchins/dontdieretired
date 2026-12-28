@@ -28041,7 +28041,8 @@
   company: solo
   regions:
   - anywhere
-  why: An eBird checklist records where you went, when, how you birded and every bird you could identify, and it joins observations gathered around the world for researchers and conservationists. The discipline of a complete list, common birds included, changes how closely you look.
+  why: An eBird checklist records where you went, when, how you birded and every bird you could identify, and it joins observations gathered around the world for researchers and conservationists. The discipline
+    of a complete list, common birds included, changes how closely you look.
   start:
   - Create a free Cornell Lab account using the Get Started with eBird help page.
   - Take the free, self-paced eBird Essentials course to learn the main features.
@@ -28050,7 +28051,156 @@
   - label: Get started with eBird (official eBird Help Center, Cornell Lab of Ornithology)
     url: https://support.ebird.org/en/support/solutions/articles/48001158707-get-started-with-ebird
     region: any
-    checked: '2026-10-07'
+    checked: '2026-12-27'
+  - label: 'eBird Essentials: free online course (Cornell Lab Bird Academy)'
+    url: https://academy.allaboutbirds.org/product/ebird-essentials/
+    region: any
+    checked: '2026-12-27'
+  - label: 'eBird Help Center: what is a protocol, and which do I choose?'
+    url: https://support.ebird.org/support/solutions/articles/48000950859-guide-to-ebird-protocols
+    region: any
+    checked: '2026-12-27'
+  - label: 'BTO BirdTrack: the Britain and Ireland bird recording scheme'
+    url: https://bto.org/node/55046
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Audubon: A Beginner''s Guide to Using eBird'
+    url: https://www.audubon.org/magazine/beginners-guide-using-ebird
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'How to submit an eBird checklist: complete lists explained'
+  description: What a complete eBird checklist is, which protocol to choose, how to count birds, and how eBird compares with Merlin, iNaturalist and BTO BirdTrack.
+  detail:
+  - h: What it's really like
+    p:
+    - 'An eBird checklist is a short form, filled in on your phone or at eBird.org afterward. The Cornell Lab of Ornithology, which runs eBird, says each one records four things: one location on the map,
+      one calendar day, how you birded (the "protocol"), and the birds you found with their counts. The account, the eBird Mobile app and the eBird Essentials course are all free.'
+    - The app keeps a running list as you walk, even without wifi, so a first checklist can be twenty minutes round a park. The Bird Academy lists Essentials as about three hours of beginner material in
+      five lessons, self-paced with no expiry, by Ian Davies and Lindsay Glasner of the Cornell Lab.
+  - h: What "complete" means, and the honest hard part
+    p:
+    - eBird asks you to "report all species you were able to identify by sight or sound." Report only the highlights and the list is incomplete. That sounds fussy, but eBird says only complete lists show
+      which species you did not see, and only they feed its Status and Trends maps. A list with no robin on it says something only if you would have written the robin down.
+    - The hard part is honesty about what you could not name. eBird's rules say to report only birds you identified with confidence, and Audubon's guide suggests group entries such as "Hawk sp." or "Buteo
+      sp." for birds you could not pin down. Missing a bird or two is fine, Audubon says, but a complete list means all the birds you found, "not just the highlights."
+    - Counting is the other surprise. eBird asks for your best estimate rather than an "X" (which only says the species was there), and to enter 1 only when you saw exactly one bird. Audubon suggests aiming
+      for the right order of magnitude, and at a feeder, logging the most birds you saw at one time.
+  - h: Choosing a protocol
+    p:
+    - The protocol tells researchers how hard you looked, which is what makes the list useful. eBird's own guide sets out the choices.
+    table:
+      head:
+      - Protocol
+      - Use it when
+      - Counts as complete?
+      rows:
+      - - Stationary
+        - Birding was your main purpose and you stayed within about 100 feet (30 m) of one spot, with a known start time and length
+        - Yes, if you report every bird you identified
+      - - Traveling
+        - Birding was your main purpose and you moved more than 100 feet (30 m); you give the distance, counting each stretch of path once
+        - Yes, if you report every bird you identified
+      - - Incidental
+        - Birding was not your main purpose, for example a bird seen while driving
+        - 'Never: eBird sets these to not complete'
+      - - Historical
+        - An old outing where the start time, length or distance is not known
+        - Not for present-day outings; only old records
+    after: eBird's best-practice page suggests a new checklist when you change location or habitat, switch between standing and walking, or after an hour stationary or a mile (1.6 km) traveling. It recommends
+      keeping traveling lists under 5 miles (8 km) and stationary lists under three hours.
+  - h: eBird, Merlin, iNaturalist or BirdTrack?
+    p:
+    - These apps do different jobs.
+    table:
+      head:
+      - Tool
+      - Run by
+      - What it is for
+      rows:
+      - - eBird
+        - Cornell Lab of Ornithology
+        - Checklists of every bird you found on one outing, with effort recorded
+      - - Merlin Bird ID
+        - Cornell Lab of Ornithology
+        - Suggests what a bird might be, including from a sound recording; you still decide
+      - - iNaturalist
+        - iNaturalist
+        - Single observations of any wild living thing, backed by a photo or sound that others help identify
+      - - BirdTrack
+        - BTO with RSPB, BirdWatch Ireland, the Scottish Ornithologists' Club and the Welsh Ornithological Society
+        - Bird lists across Britain and Ireland, with a complete-list box, to track migration and distribution
+    after: eBird's guidance on Merlin is blunt. Treat each Sound ID suggestion as a starting point, check it against the example recordings, range map and season, and do not report a bird you have not confirmed
+      yourself. An iNaturalist record reaches "Research Grade" when it has a photo or sound, a date and a location, is of a wild organism, and usually when more than two thirds of identifiers agree on the
+      species. BirdTrack defines a complete list as everything you detected and identified on one visit, and says not to tick the box for short visits to species-rich sites or in poor weather.
+  - h: How to build up
+    list:
+    - 'Start at home: a stationary list from a window or garden counts, as long as you note the start time and how long you watched.'
+    - Use the app's Explore tools, which Audubon suggests for seeing what others have recently recorded at a nearby hotspot.
+    - Bird with a friend and share one checklist, as eBird's rules ask, so each of you can trim it to what you saw.
+    - Expect the occasional flag. eBird's filters hold back unusual species, dates or counts until a volunteer reviewer has looked, so add notes, a photo or a recording, and do not delete the bird to make
+      the flag go away.
+  faq:
+  - q: What is a complete checklist on eBird?
+    a: One where you report every bird you could detect and identify by sight or sound on that outing, not just the highlights. Birds you could not identify are left off, or entered as a group such as "Sparrow
+      sp."
+  - q: Should I use stationary or traveling on eBird?
+    a: Stationary if you stayed within about 100 feet (30 m) of one spot, traveling if you moved further and can give the distance. Use incidental only when birding was not your main purpose, and those
+      lists never count as complete.
+  - q: How long should an eBird checklist be?
+    a: eBird recommends keeping traveling lists under 5 miles (8 km) and stationary lists under three hours, and starting a new list after about an hour in one place or a mile on the move. Shorter lists
+      are more precise.
+  - q: Can I add birds that Merlin identified to eBird?
+    a: Only after you have checked each suggestion yourself, against example recordings, range maps and season. eBird asks you to upload the recording to the checklist rather than delete it, and never to
+      report birds from a recording marked "Location Unknown."
+  - q: Is eBird used in the UK, or should I use BirdTrack?
+    a: Either works in the UK. BirdTrack, run by the BTO with the RSPB and others, covers Britain and Ireland and also takes complete lists; the BirdTrack page does not mention eBird, so choose the one
+      you will keep using.
+  - q: Is eBird free?
+    a: Yes. The Cornell Lab account, the eBird Mobile app and the eBird Essentials course are free. Essentials offers optional paid continuing-education credits.
+  sources:
+  - label: eBird Help Center, Get started with eBird
+    url: https://support.ebird.org/en/support/solutions/articles/48001158707-get-started-with-ebird
+    checked: '2026-12-27'
+  - label: eBird Help Center, What is a protocol, and which do I choose?
+    url: https://support.ebird.org/support/solutions/articles/48000950859-guide-to-ebird-protocols
+    checked: '2026-12-27'
+  - label: eBird Help Center, eBird Rules and Best Practices
+    url: https://support.ebird.org/support/solutions/articles/48000795623
+    checked: '2026-12-27'
+  - label: eBird Help Center, How eBird data quality review works
+    url: https://support.ebird.org/support/solutions/articles/48000795278
+    checked: '2026-12-27'
+  - label: eBird Help Center, Merlin Sound ID Best Practices
+    url: https://support.ebird.org/support/solutions/articles/48001214056
+    checked: '2026-12-27'
+  - label: Cornell Lab Bird Academy, eBird Essentials
+    url: https://academy.allaboutbirds.org/product/ebird-essentials/
+    checked: '2026-12-27'
+  - label: BTO, About BirdTrack
+    url: https://bto.org/node/55046
+    checked: '2026-12-27'
+  - label: BTO, BirdTrack complete lists
+    url: https://bto.org/cy/node/55078
+    checked: '2026-12-27'
+  - label: iNaturalist Help, What is the Data Quality Assessment and how do observations qualify to become "Research Grade"?
+    url: https://help.inaturalist.org/support/solutions/articles/151000169936
+    checked: '2026-12-27'
+  - label: Audubon, A Beginner's Guide to Using eBird (Jenny McKee, 7 October 2022)
+    url: https://www.audubon.org/magazine/beginners-guide-using-ebird
+    checked: '2026-12-27'
+  inspire:
+  - kind: read
+    person: Josh Pickering, biologist, Ontario
+    line: Submitted an eBird checklist every day for 500 days in a row, mostly on foot near home, logging 244 species and more than 90,000 birds across 35 Ontario counties.
+    title: 'Reflections from 500 days of birds: A story of citizen science'
+    outlet: Nature Conservancy of Canada
+    url: https://www.natureconservancy.ca/en/blog/archive/reflections-from-500-days-of-birds.html
+    checked: '2026-12-27'
+  related:
+  - learn-birdsong
+  - go-on-a-guided-bird-walk
+  - great-backyard-bird-count
+  - join-a-local-bird-group
   kit:
   - name: Binoculars (8x42)
     why: a common all-round size for birds and wildlife; try the weight before you buy
@@ -28058,6 +28208,12 @@
   - name: Bird field guide
     why: a pocket guide with pictures helps you put a name to what you saw
     url: https://www.amazon.co.uk/s?k=bird+field+guide+book
+  - name: Pocket notebook
+    why: for jotting counts and notes on an unusual bird before you forget them
+    url: https://www.amazon.co.uk/s?k=waterproof+pocket+notebook
+  - name: Phone power bank
+    why: keeps the phone going when the app is tracking a long walk
+    url: https://www.amazon.co.uk/s?k=power+bank
 - id: go-on-a-bat-walk
   hub: wildlife-month-by-month
   title: Go on a bat walk at dusk
@@ -28071,24 +28227,221 @@
   season: Late spring to early autumn
   regions:
   - uk
-  why: Bats hunt by sound pitched too high for us to hear, and a handheld detector turns their calls into clicks and chirps as they pass overhead. Organised walks are run by the Bat Conservation Trust and by volunteer bat groups across the UK, whose members can tell the species apart by ear.
+  - us
+  why: Bats hunt by sound pitched too high for us to hear, and a handheld detector turns their calls into clicks and slaps as they pass overhead. Guided walks led by volunteer bat groups in the UK and by
+    rangers in some US parks show you where to look and what you are hearing.
   start:
-  - Search the Bat Conservation Trust's bat group finder by postcode or region to find your local group.
-  - Check the Trust's outdoor bat activities page and your group's own listings for an organised walk.
-  - Take a torch and warm layers, and ask to try a bat detector on the night.
+  - In the UK, search the Bat Conservation Trust's bat group finder by postcode or region and look at your group's own events; in the US, check the events pages of nearby national parks, wildlife refuges
+    and state parks.
+  - Book ahead where asked, and plan to arrive before sunset; walks are weather dependent.
+  - Take a torch (a red light if you have one), sturdy shoes, warm layers and insect repellent, and ask to try a bat detector on the night.
   links:
   - label: Bat Conservation Trust, contact your local bat group (UK finder)
     url: https://www.bats.org.uk/support-bats/bat-groups
     region: uk
-    checked: '2026-10-07'
-  - label: Bat Conservation Trust, outdoor bat activities
-    url: https://www.bats.org.uk/resources/education-outreach-resources/outdoor-bat-activities
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, events and training (filter by region)
+    url: https://www.bats.org.uk/events
     region: uk
-    checked: '2026-10-07'
+    checked: '2026-12-27'
+  - label: 'Carlsbad Caverns National Park (New Mexico): Bat Flight Program'
+    url: https://www.nps.gov/cave/planyourvisit/bat_flight_program.htm
+    region: us
+    checked: '2026-12-27'
+  - label: 'Old Tunnel State Park (Texas): bat viewing, Texas Parks & Wildlife'
+    url: https://tpwd.texas.gov/state-parks/old-tunnel
+    region: us
+    checked: '2026-12-27'
+  - label: 'Bat Conservation International: visit Bracken Cave Preserve (Texas)'
+    url: https://www.batcon.org/experience-bats/bat-happenings/visit-bracken-cave-preserve/
+    region: us
+    checked: '2026-12-27'
+  safety: Walks start around sunset and end in the dark, so wear sturdy shoes and carry a torch; the Bat Conservation Trust warns organizers about tree roots, narrow paths and the edges of rivers and ponds.
+    Never pick up or touch a bat. UKHSA says the risk from a UK bat is very low but to treat every bat as a possible rabies risk; if a bat bites or scratches you, wash the area with soap and water at once
+    and contact a doctor straight away, even if you have had a rabies vaccine. The CDC gives similar advice in the US, and adds that bat bites can be so small you may not know you were bitten. For a grounded
+    bat in the UK, call the National Bat Helpline on 0345 1300 228.
+  seo_title: 'Bat walks: what you hear, the best months and where to go'
+  description: What happens on a guided bat walk, which UK bats you are likely to hear and at what frequency, how detectors work, and where to join one in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - A bat walk is a slow stroll at dusk with a leader who knows the local bats. Groups usually gather before sunset, and the Bat Conservation Trust's planning guide for walk leaders suggests starting
+      about 15 minutes before sunset for pipistrelles, or 30 minutes before if noctules may appear. Detectors are passed round the group, and groups of more than 30 are usually split. The Trust notes that
+      deaf and hard-of-hearing walkers can feel the vibrations of a heterodyne detector.
+    - Most of the time you hear bats before you see them. The common pipistrelle, the bat most likely to be seen in gardens, usually leaves its roost about 20 minutes after sunset and flies 6 to 33 feet
+      (2 to 10 m) up, fast and jerky. Over a lake or canal you may watch a Daubenton's bat skimming just above the water, which the Trust likens to "a small hovercraft."
+  - h: The honest hard parts
+    p:
+    - Bats do not perform on cue. Walks are weather dependent and may be cancelled, and the Trust says weather is less reliable early and late in the season. You walk on uneven ground in fading light, and
+      it is dark by the end.
+    - Telling species apart is hard. Even on a detector the brown long-eared bat is so quiet it is nicknamed the "whispering bat," and the two common pipistrelles look almost identical; you tell them apart
+      by the peak frequency of their calls, about 45 and 55 kHz. That is why going with a bat group, whose members do this every summer, teaches you more than going alone.
+  - h: The bats you are most likely to hear in the UK
+    p:
+    - The UK has 18 bat species, 17 known to breed here. These figures are from the Bat Conservation Trust's species pages, for a heterodyne detector, the tunable kind lent out on most walks.
+    table:
+      head:
+      - Species
+      - Where you meet it
+      - Detector range
+      - Loudest at
+      - How it sounds
+      rows:
+      - - Common pipistrelle
+        - Gardens, hedges, woodland, farmland, towns
+        - 45 to 70 kHz
+        - about 45 kHz
+        - Clicks at the top of the range turning to wet slaps
+      - - Soprano pipistrelle
+        - Over lakes and rivers, woodland edges, parks
+        - 50 to 80 kHz
+        - about 55 kHz
+        - Like the common pipistrelle but higher
+      - - Daubenton's bat
+        - Low over water, within a few centimetres of the surface
+        - 35 to 85 kHz
+        - 45 to 50 kHz
+        - A machine-gun burst of regular clicks for 5 to 10 seconds
+      - - Noctule
+        - In the open, often above the treetops, at dusk
+        - 20 to 45 kHz
+        - about 25 kHz
+        - A "chip chop" with occasional clicks
+      - - Brown long-eared bat
+        - Woodland, parkland, orchards
+        - 25 to 50 kHz
+        - 35 kHz
+        - Very quiet rapid clicks, like a Geiger counter
+    after: Set a heterodyne detector to 45 kHz near water and to 25 kHz in open sky at dusk, and you have a sporting chance of the commonest species.
+  - h: Which detector?
+    p:
+    - On a walk the detector is usually lent to you. If you want your own, the Bat Conservation Trust's introduction sets out the main types and their prices.
+    table:
+      head:
+      - Type
+      - How it works
+      - Good for
+      - Drawback
+      - Price range (as last listed)
+      rows:
+      - - Heterodyne
+        - You tune it to one frequency and hear the calls near it
+        - Listening and identifying in the field
+        - Cannot be checked later and can miss species
+        - £25 kit to £300 (about $32 to $384)
+      - - Frequency division
+        - Divides all frequencies by ten in real time
+        - Continuous listening and recording
+        - Less detail in the recording
+        - £90 to £460 (about $115 to $589)
+      - - Time expansion
+        - Records short samples and plays them back slowed down
+        - Very detailed calls
+        - Can miss bats while it plays back
+        - £60 to £5,000 (about $77 to $6,400)
+      - - Full spectrum
+        - Records the call at its true frequency
+        - Recordings for computer analysis
+        - Large files
+        - £60 to £4,000+ (about $77 to $5,120+)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD (rate of 24 December 2026).
+  - h: When and where to go
+    p:
+    - In the UK, the Trust says bats are most active from April to September. Its finder lists more than 80 local bat groups, run independently by volunteers, and its events listing can be filtered by region.
+    - In the US, many park programs are emergence viewings rather than detector walks, and they are spectacular. Carlsbad Caverns National Park in New Mexico runs a free ranger talk before Brazilian free-tailed
+      bats fly from the cave each evening, April through October as last listed, with the best flights normally in August and September; no electronic devices, including cameras, are allowed. Old Tunnel
+      State Park in Texas lists up to 3 million Mexican free-tailed bats, May 1 to October 31, with tickets bought in advance and none sold on site. Bat Conservation International's Bracken Cave Preserve,
+      home to more than 15 million of the same species, is open only to small reserved groups from May to September; its page says 2027 member registration opens on April 1, 2027.
+    - For a walk with detectors in the US, look at national wildlife refuges and national monuments. Minnesota Valley National Wildlife Refuge ran a drop-in Bat Night with a bat biologist and acoustic detectors
+      in August 2025, and El Malpais National Monument in New Mexico listed ranger-led summer hikes of 2 miles (3.2 km) to watch bats leave a lava-tube cave in 2024.
+  faq:
+  - q: What time do bat walks start?
+    a: Around sunset. The Bat Conservation Trust's guide for leaders suggests meeting about 30 minutes before the walk and starting 15 to 30 minutes before sunset. The common pipistrelle usually emerges
+      about 20 minutes after sunset.
+  - q: What is the best month for a bat walk?
+    a: The Bat Conservation Trust says bats are most active from April to September. Early and late in the season the weather is less reliable, so midsummer evenings are the safest bet.
+  - q: What frequency should I set my bat detector to?
+    a: For the commonest UK bats, about 45 kHz (common pipistrelle) or 55 kHz (soprano pipistrelle). Try about 25 kHz for noctules flying high at dusk, and 45 to 50 kHz over water for Daubenton's bat.
+  - q: Do I need my own bat detector for a bat walk?
+    a: Usually not. The Trust's guide says leaders bring detectors and pass them round the group. If you buy one later, heterodyne detectors are the cheapest, from about £25 (about $32) as a kit on the
+      Trust's list.
+  - q: Is it safe to touch a bat?
+    a: No. UKHSA says to treat every bat as a possible rabies risk, and the CDC says to avoid touching bats. If one bites or scratches you, wash it with soap and water straight away and contact a doctor.
+  - q: Where can I see bats in the US?
+    a: National parks and refuges are a good start. Carlsbad Caverns in New Mexico runs a free evening Bat Flight Program, Old Tunnel State Park in Texas sells tickets for bat viewing from May to October
+      (as last listed), and some wildlife refuges run guided bat nights.
+  sources:
+  - label: Bat Conservation Trust, How to Plan a Bat Walk (including virtual walks), February 2021
+    url: https://cdn.bats.org.uk/uploads/pdf/Resources/Bat-Groups/Training-guides/5.-How-to-Plan-a-Bat-Walk-including-virtual-walks.pdf?v=1614937084
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Introduction to Bat Detectors
+    url: https://www.bats.org.uk/about-bats/bat-detectors-1/bat-detectors
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, UK Bats (species list)
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Common pipistrelle
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/common-pipistrelle
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Soprano pipistrelle
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/soprano-pipistrelle
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Daubenton's bat
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/daubentons-bat
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Noctule
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/noctule
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Brown long-eared bat
+    url: https://www.bats.org.uk/about-bats/what-are-bats/uk-bats/brown-long-eared-bat
+    checked: '2026-12-27'
+  - label: Bat Conservation Trust, Contact your local bat group
+    url: https://www.bats.org.uk/support-bats/bat-groups
+    checked: '2026-12-27'
+  - label: UK Health Security Agency, Information for individuals who have been bitten by a bat (updated 12 November 2024)
+    url: https://www.gov.uk/government/publications/rabies-risks-from-bat-bites/information-for-individuals-who-have-been-bitten-by-a-bat
+    checked: '2026-12-27'
+  - label: CDC, Preventing Rabies from Bats (reviewed 1 July 2025)
+    url: https://www.cdc.gov/rabies/animals/bats/
+    checked: '2026-12-27'
+  - label: National Park Service, Carlsbad Caverns Bat Flight Program
+    url: https://www.nps.gov/cave/planyourvisit/bat_flight_program.htm
+    checked: '2026-12-27'
+  - label: Texas Parks & Wildlife, Old Tunnel State Park
+    url: https://tpwd.texas.gov/state-parks/old-tunnel
+    checked: '2026-12-27'
+  - label: Bat Conservation International, Visit Bracken Cave Preserve
+    url: https://www.batcon.org/experience-bats/bat-happenings/visit-bracken-cave-preserve/
+    checked: '2026-12-27'
+  - label: 'U.S. Fish & Wildlife Service, Bat Night: Bat chat and walk, Minnesota Valley National Wildlife Refuge (August 2025)'
+    url: https://www.fws.gov/event/bat-night-bat-chat-and-walk-0
+    checked: '2026-12-27'
+  - label: National Park Service, Bat outflight guided hikes return in June at El Malpais National Monument (30 May 2024)
+    url: https://www.nps.gov/elma/learn/news/bat-outflight-guided-hikes-return-in-june-at-el-malpais-national-monument.htm
+    checked: '2026-12-27'
+  inspire:
+  - kind: read
+    person: Cindy Blaney, senior ranger at Highgate Wood, London
+    line: Has spent about three decades working with bats, runs an annual bat census and leads night-time bat walks with detectors that sell out months in advance.
+    title: 'The bat woman of North London: ''It''s like tuning in to another world'''
+    outlet: The New York Times (via The Star)
+    url: https://www.thestar.com.my/lifestyle/people/2026/02/10/the-bat-woman-of-north-london-its-like-tuning-in-to-another-world
+    checked: '2026-12-27'
+  related:
+  - watch-the-bats-fly-from-the-congress-avenue-bridge
+  - go-on-a-glow-worm-walk
+  - run-a-moth-trap
+  - go-on-a-beaver-walk
   kit:
   - name: Bat detector
     why: turns bat calls into sounds you can hear; walks often lend them
     url: https://www.amazon.co.uk/s?k=bat+detector
+  - name: Red light head torch
+    why: lights the path after dark with both hands free
+    url: https://www.amazon.co.uk/s?k=red+light+head+torch
+  - name: Insect repellent
+    why: dusk by water is when midges and mosquitoes are out too
+    url: https://www.amazon.co.uk/s?k=insect+repellent
 - id: go-rockpooling
   title: Spend a low tide rockpooling
   category: explore
@@ -28324,20 +28677,229 @@
   regions:
   - uk
   - us
-  why: A beach clean is also a survey, because volunteers record what they pick up and the tallies feed long-running databases of marine litter. The International Coastal Cleanup gathers those records from shores and waterways around the world, and the Marine Conservation Society does the same for UK beaches.
+  why: A beach clean is also a survey, because volunteers record what they pick up and the tallies feed long-running databases of marine litter. The International Coastal Cleanup gathers those records from
+    shores and waterways around the world, and the Marine Conservation Society does the same for UK beaches.
   start:
-  - Search the Marine Conservation Society's Find a beach clean directory in the UK, or the International Coastal Cleanup map in the US.
-  - Read the event listing to see whether litter pickers, gloves and bags are provided.
-  - Turn up in sturdy footwear and help record each item collected, on the sheet or in the Clean Swell app.
+  - Search the Marine Conservation Society's Find a beach clean directory or the Surfers Against Sewage map in the UK, or your state's coastal cleanup page or a Surfrider chapter in the US.
+  - Read the event listing to see whether litter pickers, gloves, bags and recording sheets are provided, and whether you need to sign up or a waiver first.
+  - Turn up in closed-toe shoes with gloves, listen to the safety briefing, and help record each item collected, on the sheet or in the Clean Swell app.
   links:
   - label: Marine Conservation Society, find a beach clean (UK directory)
-    url: https://www.mcsuk.org/what-you-can-do/beach-clean/find-beach-clean/
+    url: https://www.mcsuk.org/what-you-can-do/join-a-beach-clean/find-a-beach-clean/
     region: uk
-    checked: '2026-10-07'
-  - label: Ocean Conservancy, cleanups and the International Coastal Cleanup
-    url: https://oceanconservancy.org/work/plastics/cleanups-icc/
+    checked: '2026-12-27'
+  - label: Marine Conservation Society, the Great British Beach Clean
+    url: https://mcsuk.org/what-you-can-do/beach-clean/gbbc/
+    region: uk
+    checked: '2026-12-27'
+  - label: Surfers Against Sewage, Million Mile Clean (find a clean or register your own)
+    url: https://www.sas.org.uk/beach-cleans
+    region: uk
+    checked: '2026-12-27'
+  - label: Keep Britain Tidy, Great British Spring Clean
+    url: https://www.keepbritaintidy.org/great-british-spring-clean-welcome
+    region: uk
+    checked: '2026-12-27'
+  - label: California Coastal Commission, California Coastal Cleanup Day (cleanup map)
+    url: https://coastal.ca.gov/publiced/ccd/ccd.html
     region: us
-    checked: '2026-10-07'
+    checked: '2026-12-27'
+  - label: Surfrider Foundation, Beach Cleanup Program (join, data card, solo cleanups)
+    url: https://cleanups.surfrider.org/
+    region: us
+    checked: '2026-12-27'
+  - label: Massachusetts Office of Coastal Zone Management, COASTSWEEP safety guidelines
+    url: https://www.mass.gov/info-details/coastsweep-guidelines-cleanup-safety-and-proper-materials-handling
+    region: us
+    checked: '2026-12-27'
+  safety: Never pick up needles, syringes, medical waste or dead animals (Devon County Council and the Massachusetts COASTSWEEP guidelines). Tell the organizer, who marks the spot and calls in trained people,
+    as the COASTSWEEP guidelines say. Leave capped bottles holding liquid, and metal drums, alone, because household chemicals mixed in a bottle can make it explode. Check tide times before you go and know
+    where is safe. For a suspicious object or a coastal emergency in the UK, stand clear and call 999 and ask for the Coastguard; in the US, tell the coordinator and call 911 in an emergency.
+  inspire:
+  - kind: read
+    person: Peter Dlugiewicz, Bossington Beach, Somerset
+    line: Began clearing litter from the pebble beach at Bossington in 1988, at first by hand, and has since completed around 150 cleans over 35 years, in Dorset, Devon and Scotland as well.
+    title: Keeping Bossington Beach beautiful, one clean at a time
+    outlet: Marine Conservation Society
+    url: https://mcsuk.org/news/keeping-bossington-beach-beautiful-one-clean-at-a-time
+    checked: '2026-12-27'
+  seo_title: 'Beach clean near me: how to join one and what to bring'
+  description: How to find a beach clean in the UK or US, what each scheme records, what volunteers find most, what to bring and what to do about needles.
+  detail:
+  - h: What a beach clean is really like
+    p:
+    - Most organized cleans are short, sociable and slower than you expect, because the job is counting as well as collecting. On a Marine Conservation Society survey, volunteers record every item they
+      find along a 100-meter (about 330-foot) stretch of shore, and the tallies go into its Beachwatch database, which has been collecting data for 31 years across the UK and Channel Islands.
+    - Listings on the charity's directory say what to expect. Some supply litter pickers, gloves, bags and recording sheets; some open with a short safety briefing; some ask that under-16s come with an
+      adult. One Scottish listing said volunteers could stay for two hours or 20 minutes, which is typical of how flexible a drop-in clean can be.
+    - The big UK moment is the Great British Beach Clean, held every September. The 2026 edition ran from 18 to 27 September, as last listed by Dive magazine, and the charity's count as last listed was
+      3,826 volunteers, 63 miles cleaned and 88,862 litter items removed. In the US, the big one is Ocean Conservancy's International Coastal Cleanup; California Coastal Cleanup Day, the state's part of
+      it, was listed for Saturday 19 September 2026, 9am to noon, its 42nd year.
+  - h: The main schemes side by side
+    table:
+      head:
+      - Scheme
+      - Run by
+      - When (as last listed)
+      - What you record
+      - How to find one
+      rows:
+      - - Great British Beach Clean and Beachwatch
+        - Marine Conservation Society (UK)
+        - Beachwatch all year; the Great British Beach Clean every September
+        - Every item on a 100 m stretch
+        - Find a beach clean directory on mcsuk.org
+      - - Million Mile Clean
+        - Surfers Against Sewage (UK)
+        - Whenever a clean is registered; registrations pause over the festive period
+        - Items and brands for its Brand Audit
+        - Find a clean near you map on sas.org.uk; free kit for up to 30 if you organize
+      - - Great British Spring Clean
+        - Keep Britain Tidy (UK)
+        - 13 to 29 March in 2026; 2027 dates not yet listed
+        - A pledge to fill a bag or more (streets, parks and beaches)
+        - Pledge online; no event finder on its page
+      - - International Coastal Cleanup
+        - Ocean Conservancy (worldwide)
+        - California's part was 19 September 2026; Clean Swell logs any day
+        - Items by type, in the Clean Swell app
+        - Your state's coastal program or local organizers
+      - - Beach Cleanup Program
+        - Surfrider Foundation (US)
+        - Set by more than 250 chapters and student clubs
+        - Items on a volunteer data card
+        - volunteer.surfrider.org or a local chapter
+      - - California Coastal Cleanup Day
+        - California Coastal Commission
+        - Saturday 19 September 2026
+        - Items on the Clean Swell app or a paper data card
+        - Cleanup map on coastal.ca.gov; some sites need pre-registration
+      - - COASTSWEEP
+        - Massachusetts Office of Coastal Zone Management
+        - Not given on its safety page
+        - Clean Swell app suggested; paper cards on request
+        - Cleanup list or coastsweep@mass.gov
+    after: Check each event's own page for the date, because not every site in a statewide or national event runs on the headline day.
+  - h: What volunteers actually find
+    p:
+    - The latest official tallies all point to plastic. In the Marine Conservation Society's Beachwatch 2025 results, 87% of items were plastic and plastic turned up on 99.5% of surveyed beaches. The three
+      items it lists first are small plastic fragments (on 86% of beaches), single-use plastic wrappers (80%) and plastic caps and lids (83%). Drinks litter was found on 95% of cleans, and sewage-related
+      items such as wet wipes and cotton bud (swab) sticks on 69% of beaches. Volunteers averaged 141 items per 100 m, down 15% on 2024.
+    table:
+      head:
+      - Rank
+      - International Coastal Cleanup 2024 (worldwide)
+      - Surfrider 2025 (US)
+      rows:
+      - - '1'
+        - Food wrappers (1,442,860)
+        - Cigarette butts (196,283)
+      - - '2'
+        - Plastic beverage bottles (1,284,225)
+        - Small plastic fragments (79,587)
+      - - '3'
+        - Cigarette butts (1,227,124)
+        - Fishing line (60,484 yards)
+      - - '4'
+        - Plastic bottle caps (979,400)
+        - Large plastic fragments (56,768)
+      - - '5'
+        - Plastic food containers (523,998)
+        - Small foam fragments (44,951)
+      - - '6'
+        - Other plastic bags (480,371)
+        - Plastic food wrappers (42,343)
+      - - '7'
+        - Plastic grocery bags (468,394)
+        - Paper and wood fragments (30,993)
+      - - '8'
+        - Paper cups and plates (444,485)
+        - Plastic bottle caps and rings (30,722)
+      - - '9'
+        - Plastic cups and plates (436,397)
+        - Large foam fragments (25,022)
+      - - '10'
+        - Foam food containers (404,636)
+        - Plastic beverage bottles (18,534)
+    after: Ocean Conservancy's 2024 total was 486,706 volunteers and 17,820,206 items, and the cleanup runs in more than 100 countries each year; Surfrider's 2025 total was 34,058 volunteers at 1,058 cleanups,
+      with 85% of items plastic.
+  - h: The honest hard parts
+    p:
+    - Much of what you pick up is small. Fragments and cigarette butts top the lists above, and they take patience to collect and count. The Marine Conservation Society also says 80% of the litter found
+      on beaches comes from inland, and its Source to Sea scheme ran 83 inland cleans in 2025.
+    - The weather sets the day. Surfers Against Sewage tells organizers to cancel and reschedule if the clean is in a Met Office amber or red warning area, and Devon County Council's tips say to dress for
+      wind and rain and take care on slippery or steep ground. In the US, Massachusetts asks volunteers to wear gloves and closed-toe shoes, use sunblock, avoid over-exertion and dehydration, and stop at
+      the first sign of fatigue.
+    - The rules on hazards are firm. Volunteers should never handle needles, syringes, medical waste or dead animals, and should leave capped bottles with liquid in them alone. That is the organizer's job,
+      so tell them.
+  - h: What to bring and how to build up
+    list:
+    - Gloves and sturdy, closed-toe shoes, even if the listing provides pickers.
+    - A reusable bucket or bag; California's organizers suggest one, with supplies on site if needed.
+    - A signed waiver where asked. California Coastal Cleanup Day wants one per volunteer, signed by a parent or guardian for anyone under 18.
+    - A phone, kept charged for emergencies, and water.
+    - The Clean Swell app if your event uses it. It is free, works offline and lets you log debris on any day of the year.
+    after: Once you have done a few, you can run your own. Surfers Against Sewage provides equipment for up to 30 people, public liability insurance and guidance free (allow up to two weeks for kit to arrive),
+      the Marine Conservation Society lets you register and organize a survey, and Surfrider has guidance for solo cleanups.
+  faq:
+  - q: How do I find a beach clean near me?
+    a: In the UK, use the Marine Conservation Society's Find a beach clean directory or the Surfers Against Sewage Million Mile Clean map. In the US, look at your state's coastal cleanup page, such as the
+      California Coastal Commission's cleanup map, or join through volunteer.surfrider.org or a local Surfrider chapter.
+  - q: When is the Great British Beach Clean?
+    a: Every September. The 2026 event ran from 18 to 27 September, as last listed; check the Marine Conservation Society's page for the next one rather than assuming the same dates.
+  - q: What should I bring to a beach clean?
+    a: Gloves, closed-toe shoes, clothes for the weather, water and a charged phone. Many listings provide pickers, bags and recording sheets, and some US events ask for a signed waiver.
+  - q: What do I do if I find a needle on the beach?
+    a: Do not touch it. Tell the organizer, who marks the area and contacts trained personnel. The same goes for medical waste, dead animals and capped bottles with liquid inside.
+  - q: Can I do a beach clean on my own?
+    a: Yes. You can log what you collect any day in the Clean Swell app, register a solo or group clean with Surfers Against Sewage, or follow Surfrider's solo cleanup guidance. Check tide times and tell
+      someone where you are going.
+  - q: What is the most common litter on beaches?
+    a: On UK beaches in 2025, small plastic fragments, wrappers and caps and lids, by the Marine Conservation Society's count. Worldwide in 2024, food wrappers, plastic bottles and cigarette butts led the
+      International Coastal Cleanup list.
+  sources:
+  - label: Marine Conservation Society, Beachwatch 2025 What you found
+    url: https://www.mcsuk.org/what-you-can-do/join-a-beach-clean/beachwatch-2025-what-you-found/
+    checked: '2026-12-27'
+  - label: Marine Conservation Society, Great British Beach Clean 2025 The results (29 October 2025)
+    url: https://www.mcsuk.org/news/great-british-beach-clean-2025-the-results/
+    checked: '2026-12-27'
+  - label: Marine Conservation Society, The Great British Beach Clean (GBBC 2026 in numbers)
+    url: https://mcsuk.org/what-you-can-do/beach-clean/gbbc/
+    checked: '2026-12-27'
+  - label: Marine Conservation Society, Find a beach clean
+    url: https://www.mcsuk.org/what-you-can-do/join-a-beach-clean/find-a-beach-clean/
+    checked: '2026-12-27'
+  - label: Dive magazine, Marine Conservation Society calls on public to join Great British Beach Clean 2026 (7 August 2026)
+    url: https://divemagazine.com/scuba-diving-news/marine-conservation-society-calls-on-public-to-join-great-british-beach-clean-2026
+    checked: '2026-12-27'
+  - label: Surfers Against Sewage, Million Mile Clean
+    url: https://www.sas.org.uk/beach-cleans
+    checked: '2026-12-27'
+  - label: Keep Britain Tidy, Great British Spring Clean
+    url: https://www.keepbritaintidy.org/great-british-spring-clean-welcome
+    checked: '2026-12-27'
+  - label: Ocean Conservancy, International Coastal Cleanup '24-'25 Report
+    url: https://oceanconservancy.org/wp-content/uploads/2025/09/ICCAnnualReport_Digital.pdf
+    checked: '2026-12-27'
+  - label: Surfrider Foundation, 2025 Beach Cleanup Annual Report (July 2026)
+    url: https://www.surfrider.org/hubfs/2025-Beach-Cleanup-Report.pdf
+    checked: '2026-12-27'
+  - label: Surfrider Foundation, Beach Cleanup Program Data Tool
+    url: https://cleanups.surfrider.org/
+    checked: '2026-12-27'
+  - label: California Coastal Commission, California Coastal Cleanup Day
+    url: https://coastal.ca.gov/publiced/ccd/ccd.html
+    checked: '2026-12-27'
+  - label: Massachusetts Office of Coastal Zone Management, COASTSWEEP Guidelines, Cleanup Safety and Proper Materials Handling
+    url: https://www.mass.gov/info-details/coastsweep-guidelines-cleanup-safety-and-proper-materials-handling
+    checked: '2026-12-27'
+  - label: Devon County Council, Hints and tips for a safe litter pick or beach clean
+    url: https://www.devon.gov.uk/wasteandrecycling/fly-tipping/community-litter-pick-pack/hints-and-tips-for-a-safe-litter-pick-or-beach-clean
+    checked: '2026-12-27'
+  - label: HM Coastguard, "In the wrong hands, they could be deadly" Coastguard issues flare warning (19 December 2024)
+    url: https://hmcoastguard.uk/news/wrong-hands-they-could-be-deadly-coastguard-issues-flare-warning
+    checked: '2026-12-27'
   kit:
   - name: Gardening gloves
     why: for brambles, nettles and rough work
@@ -28345,6 +28907,17 @@
   - name: Litter picker
     why: saves bending and keeps hands off sharp things
     url: https://www.amazon.co.uk/s?k=litter+picker+grabber
+  - name: Collapsible bucket
+    why: a reusable container for litter, in place of single-use bags
+    url: https://www.amazon.co.uk/s?k=collapsible+bucket
+  - name: Tide times book
+    why: for checking when the tide turns before you set out
+    url: https://www.amazon.co.uk/s?k=tide+tables+book
+  related:
+  - organise-a-litter-pick
+  - go-rockpooling
+  - hunt-for-sea-glass
+  - volunteer-on-a-sea-turtle-patrol
 - id: see-saturns-rings
   hub: dark-skies-and-space
   title: See Saturn's rings through a telescope
@@ -29088,20 +29661,173 @@
   season: Spring and summer
   regions:
   - uk
-  why: Stop mowing one corner and the lawn shows what was in it all along, from daisies, clovers and bird's-foot-trefoil to taller meadow flowers if you leave it longer. The charity Plantlife suggests keeping two or three lengths of grass, so that short turf, meadow and long cover sit side by side.
+  - us
+  why: Stop mowing one corner and the lawn shows what was in it all along, from daisies, clovers and bird's-foot trefoil to taller meadow flowers if you leave it longer. The charity Plantlife suggests keeping
+    at least two lengths of grass, so that short flowering turf, meadow and long cover sit side by side.
   start:
-  - Read Plantlife's No Mow May page for what to leave and when to cut.
-  - Mark out a patch of lawn to leave uncut and keep mowing a neat path around it.
-  - Note which flowers and insects appear each week, and check for wildlife before any later cut.
+  - Read Plantlife's nature-friendly lawn guide in the UK, or Bee City USA's bee-friendly lawn page and your state extension service in the US, and check what your HOA or town's weed ordinance allows.
+  - Mark out a patch of lawn to leave uncut and keep mowing a neat border around it, so it looks intended.
+  - Note which flowers and insects appear each week, and check the whole area for wildlife before any later cut.
   links:
+  - label: Plantlife, guide to a nature-friendly lawn (UK wild plant charity)
+    url: https://www.plantlife.org.uk/campaigns/your-no-mow-may-lawn-guide/
+    region: uk
+    checked: '2026-12-27'
   - label: Plantlife, No Mow May campaign (UK wild plant charity)
     url: https://www.plantlife.org.uk/campaigns/nomowmay/
     region: uk
-    checked: '2026-10-07'
+    checked: '2026-12-27'
+  - label: Plantlife, how to grow yellow rattle
+    url: https://www.plantlife.org.uk/how-to-grow-yellow-rattle/
+    region: uk
+    checked: '2026-12-27'
+  - label: Bee City USA, bee-friendly lawns and No Mow May
+    url: https://www.beecityusa.org/no-mow-may
+    region: us
+    checked: '2026-12-27'
+  - label: Iowa State University Extension, tips for participating in No Mow May
+    url: https://yardandgarden.extension.iastate.edu/how-to/tips-participating-no-mow-may
+    region: us
+    checked: '2026-12-27'
+  safety: Long grass hides wildlife. The RHS says strimmers are one of the biggest causes of fatal or severe injuries to hedgehogs, so check the whole area carefully before strimming, even if you have never
+    seen one, and cut long grass with care; frogs and other amphibians and small mammals shelter there too. Plantlife adds never mow from the edges toward the center, and make a high cut first.
+  inspire:
+  - kind: read
+    person: Peter Clay, Brockhampton Cottage, Herefordshire
+    line: Turned a field of pasture fed with fertilizer for nearly a century into a 22-acre native wildflower meadow, and waited 12 years for the first orchid; ten orchid species have established since.
+    title: 'My orchid obsession: how I created a dreamy native wildflower meadow carpeted with amazing blooms'
+    outlet: Gardens Illustrated
+    url: https://www.gardensillustrated.com/gardens/country/brockhampton-peter-clay-meadow
+    checked: '2026-12-27'
+  seo_title: 'No Mow May: how to let your lawn grow wild'
+  description: How to let part of your lawn grow wild, the grass lengths and cutting times Plantlife suggests, yellow rattle, and US rules on HOAs and weed ordinances.
+  detail:
+  - h: What happens when you stop mowing
+    p:
+    - Lawns hold more than they show. When Plantlife counted flowers on lawns left uncut for its No Mow May campaign in 2021, participants recorded more than 250 plant species, including wild strawberry,
+      meadow saxifrage, snake's head fritillary and wild orchids, along with 24 kinds of bee (among them the scarce moss carder bee) and 25 kinds of butterfly and moth, as Gardens Illustrated reported.
+      Dandelions alone produced 37% of the nectar sugar, and eight dandelion flowers might meet an adult bumblebee's baseline energy needs.
+    - The first flowers are the familiar ones. Plantlife lists bird's-foot trefoil, selfheal, red and white clover, daisy, dandelion, buttercup and yarrow on a short lawn, with oxeye daisy, meadow cranesbill,
+      knapweeds and scabiouses in longer grass. Bird's-foot trefoil alone feeds more than 130 insect species, by the charity's count.
+  - h: The lengths of grass, and when to cut each
+    table:
+      head:
+      - Length
+      - How often to cut
+      - What it is for
+      rows:
+      - - Short flowering lawn
+        - About every 4 to 6 weeks, to 1 to 2 inches (2.5 to 5 cm)
+        - Most flowers and nectar; low plants like clover and selfheal
+      - - Mid-length meadow
+        - Two or three times a year, outside April to August; rake off after
+        - Taller flowers such as oxeye daisy and knapweed
+      - - Long grass
+        - Left uncut from spring to fall; some patches uncut all year
+        - Cover for insects and small animals; orchids in time
+    after: Plantlife's lawn guide says to keep at least two lengths through May and beyond. Short grass cut every four to six weeks gives the highest flower and nectar production of the three.
+  - h: Cutting, removing cuttings and yellow rattle
+    p:
+    - Cuttings matter because fertility works against wildflowers. Plantlife's guide says to collect cuttings from the short lawn and rake them off after a meadow cut, and its yellow rattle page says poor,
+      infertile soil is best.
+    - If you have spring flowers such as primroses, cowslips or violets, Plantlife suggests avoiding April mowing and keeping any spring cut to March with the blade set high. Otherwise make a first cut
+      in March or April, and collect the cuttings if you take off more than about half an inch (1 cm).
+    - Yellow rattle is the plant meadow makers reach for. Once its roots touch nearby plants, especially grasses, it draws water and nutrients from them, Plantlife says. The charity's advice is to sow it
+      in late summer (August to September) and no later than November, using seed from the most recent summer, because it is very short-lived. Cut the grass as short as you can between July and September,
+      remove the clippings and rake until at least half the ground is bare. The seed needs about four months below 41°F (5°C) and seedlings can appear from as early as late February. After it has shed seed,
+      cut in July or August; in a garden, cut and remove clippings once or twice before December.
+  - h: In the US, the rules and the evidence
+    p:
+    - No Mow May is a campaign of the UK charity Plantlife, and US advice is more cautious. Bee City USA calls No Mow April, No Mow May or Low Mow Spring "small, introductory steps", says mowing every two
+      or three weeks can still increase blooms, and suggests a permanent Low Mow Zone or a bee lawn of white clover, creeping thyme and selfheal. It says plainly that what you do is up to you "and what
+      your HOA or local ordinances allow."
+    - Iowa State University Extension goes further. It says most weed ordinances are written in ways that do not allow grass to stay unmown for a month, that they are mostly enforced on neighbors' reports,
+      and that a mowed border and a sign help show the tall grass is deliberate. It also notes the often-quoted study of fivefold more bees in unmown city yards was retracted.
+    table:
+      head:
+      - Question
+      - Plantlife (UK)
+      - Bee City USA
+      - Iowa State Extension
+      rows:
+      - - How long to leave it
+        - All of May; keep at least two lengths after
+        - A month is not needed; mow every 2 to 3 weeks
+        - '"Mow Less May": mow every 10 to 14 days'
+      - - After May
+        - Monthly cut on some areas; leave others long
+        - Permanent Low Mow Zone or native plants
+        - Remove no more than a third of the blade at once; mow at about 3.5 inches
+      - - Rules to check
+        - Not covered
+        - HOA and local ordinances
+        - Weed ordinances; ask officials about a change or temporary suspension
+    after: Iowa State also warns that Midwest grass can grow at least a foot in May, that cutting grass over 12 inches down to normal height stresses or kills it, and that unmown lawns can let in invasive
+      woody plants such as mulberry and honeysuckle.
+  - h: The honest hard parts
+    p:
+    - It takes patience. A lawn shows its flowers within weeks, but a meadow is slow; Peter Clay's Herefordshire meadow waited 12 years for its first orchid. Yellow rattle seed that is more than a year
+      old may not germinate, and very fertile soil makes it harder to establish.
+    - Not every flower that appears is the best for bees, Bee City USA notes, and a long patch needs a plan for the end of the season. Decide where the long grass goes before May, and where you will keep
+      cutting.
+  faq:
+  - q: What is No Mow May?
+    a: A campaign run by the UK wild plant charity Plantlife, asking people to leave the mower in the shed for May so lawn flowers can bloom and feed pollinators. Its guide then suggests keeping at least
+      two lengths of grass for the rest of the year.
+  - q: How do I mow after No Mow May?
+    a: Plantlife suggests cutting some areas about every four to six weeks and leaving others long. Iowa State Extension advises taking off no more than a third of the grass blade at once, so bring very
+      long grass down over several cuts.
+  - q: Should I remove grass cuttings from a wildflower lawn?
+    a: Yes. Plantlife says to collect cuttings from the short lawn and rake them off after a meadow cut, because wildflowers do best on poor, infertile soil.
+  - q: When do you sow yellow rattle?
+    a: Plantlife says late summer, August to September, and no later than November, with seed as fresh as possible, ideally from the most recent summer, after cutting the grass short and raking until at
+      least half the ground is bare.
+  - q: Can my HOA or city fine me for not mowing?
+    a: It can happen. Iowa State Extension says most weed ordinances do not allow a month without mowing. Check your HOA rules and local ordinance first, keep a mowed border, and ask officials whether there
+      is an exemption.
+  - q: Does No Mow May actually help bees?
+    a: Plantlife's 2021 survey found more than 250 plant species and 24 kinds of bee on uncut lawns. In the US, Bee City USA calls it a small first step, and Iowa State notes that one widely quoted study
+      of bee numbers was retracted.
+  sources:
+  - label: Plantlife, Plantlife's Guide to a Nature Friendly Lawn
+    url: https://www.plantlife.org.uk/campaigns/your-no-mow-may-lawn-guide/
+    checked: '2026-12-27'
+  - label: Plantlife, How to Grow Yellow Rattle
+    url: https://www.plantlife.org.uk/how-to-grow-yellow-rattle/
+    checked: '2026-12-27'
+  - label: Gardens Illustrated, No Mow May results reveal a boom in lawn wildlife (28 April 2022)
+    url: https://www.gardensillustrated.com/news/no-mow-may-wildlife-friendly/
+    checked: '2026-12-27'
+  - label: Bee City USA, About Bee-Friendly Lawns and Gardens
+    url: https://www.beecityusa.org/no-mow-may
+    checked: '2026-12-27'
+  - label: Iowa State University Extension and Outreach, Tips for Participating in No Mow May
+    url: https://yardandgarden.extension.iastate.edu/how-to/tips-participating-no-mow-may
+    checked: '2026-12-27'
+  - label: Royal Horticultural Society, Hedgehog-friendly gardening (9 May 2024)
+    url: https://rhs.org.uk/wildlife/hedgehog-friendly-gardening
+    checked: '2026-12-27'
+  - label: Gardens Illustrated, My orchid obsession (Peter Clay's meadow, 28 May 2024)
+    url: https://www.gardensillustrated.com/gardens/country/brockhampton-peter-clay-meadow
+    checked: '2026-12-27'
   kit:
   - name: Native wildflower seed mix
     why: check the mix suits your soil and is of native species
     url: https://www.amazon.co.uk/s?k=native+wildflower+seed+mix
+  - name: Yellow rattle seed
+    why: for sowing in late summer into short, raked grass
+    url: https://www.amazon.co.uk/s?k=yellow+rattle+seed
+  - name: Spring-tine lawn rake
+    why: for raking off cuttings and opening bare ground before sowing
+    url: https://www.amazon.co.uk/s?k=spring+tine+lawn+rake
+  - name: Wildflower identification guide
+    why: for naming what comes up each week
+    url: https://www.amazon.co.uk/s?k=wildflower+identification+guide
+  related:
+  - make-your-garden-hedgehog-friendly
+  - count-bumblebees-on-a-beewalk
+  - learn-wildflower-identification
+  - dig-a-wildlife-pond
 - id: dig-a-wildlife-pond
   title: Dig a wildlife pond
   category: explore
@@ -236594,3 +237320,1350 @@
   - watch-the-hawk-migration-at-hawk-mountain
   - visit-a-national-wildlife-refuge
   - go-on-a-guided-bird-walk
+- id: learn-to-knit-socks
+  title: Learn to knit socks
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A hand-knitted sock is a small tube with a clever bit of shaping in the middle, where you turn the heel and pick up stitches for the gusset, then close the toe with an invisible graft. Short classes
+    in the UK and US take knitters who can already knit and purl through the heel, gusset and toe of a first sock.
+  start:
+  - Get comfortable with knit and purl first; sock classes in London and Illinois ask for that before you start.
+  - Choose a class that teaches the part you find hardest, such as turning the heel, the gusset or Kitchener stitch for the toe.
+  - Check whether yarn and needles are supplied; some classes include a kit, others ask you to bring fine sock yarn and small double-pointed or circular needles.
+  links:
+  - label: 'Tea and Crafting: Sock Knitting Class (Covent Garden, London), via ClassBento'
+    url: https://classbento.co.uk/sock-knitting-class
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Knitting & Crochet Guild: UK branches and groups, listed by region'
+    url: https://kcguild.org.uk/sharing/meeting/groups/branches/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Portland Community College: Knitting Socks (non-credit, Oregon)'
+    url: https://www.pcc.edu/schedule/winter/sew/9hb620g
+    region: us
+    checked: '2026-12-27'
+  - label: 'The Farms, an Allerton Folk School: Knitting 201: Socks (Illinois)'
+    url: https://allerton.illinois.edu/events/knitting-201-socks/
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Sock knitting classes: learn to turn a heel'
+  description: What a sock knitting class teaches, from heel flap and gusset to Kitchener stitch, what yarn and needles you need, and what UK and US classes cost.
+  detail:
+  - h: What it's really like
+    p:
+    - Sock classes are a next step, not a first lesson. Tea and Crafting's three-hour class in London is listed as intermediate and asks that you be comfortable knitting and purling; you knit a mini sock,
+      and the pattern covers a full-size pair to knit at home, working through the gusset, heel and toe shaping and finishing with Kitchener stitch.
+    - Longer courses add the skills that make a sock fit. The Farms, an Allerton Folk School in Illinois, builds on its Knitting 101 classes and covers gauge, rib, increases and decreases, slip stitches,
+      heel flaps and gussets, reading patterns, fixing mistakes and grafting, over two Sunday afternoons.
+    - The tools are small. The Allerton class asks for fingering-weight sock yarn, in a light color, and either 6-inch double-pointed needles or 32-inch circular needles in US sizes 1 and 2 (2.25 mm and
+      2.75 mm). Portland Community College's course covers both toe-up and cuff-down construction, different heels and toes, and which yarns make durable socks.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Tea and Crafting, Covent Garden, London (via ClassBento)
+        - One 3-hour class; double-pointed needles, yarn and a mini and full-size sock pattern included
+        - £65 (about $83)
+      - - Adult Learning Lewisham, London
+        - Six-week hand knitting course for beginners, returners and improvers (last listed 2024/25); experienced learners can take on socks
+        - Fee not shown on the course page
+      - - Portland Community College, Oregon
+        - Thursday evening non-credit class, January to March 2027
+        - $79 (about £62)
+      - - The Farms, an Allerton Folk School, Illinois
+        - Two 3-hour Sunday sessions (last listed April 2026); bring your own yarn and needles
+        - $95 (about £74)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: Can a complete beginner learn to knit socks?
+    a: Most sock classes ask you to learn the basics first. Tea and Crafting asks that you be comfortable knitting and purling, and the Allerton class requires knitting experience and builds on its beginners'
+      classes.
+  - q: What needles do I need for sock knitting?
+    a: Small ones. The Allerton class asks for double-pointed needles or 32-inch circular needles in US sizes 1 and 2 (2.25 mm and 2.75 mm); Tea and Crafting includes double-pointed needles in its kit.
+  - q: What is Kitchener stitch?
+    a: It is a way of grafting the last stitches together to close the toe without a seam. Tea and Crafting's class finishes with it, and the Allerton class covers grafting.
+  - q: Should I knit socks toe-up or cuff-down?
+    a: Either. Portland Community College's course teaches both directions, along with different heels and toes, so you can try each.
+  sources:
+  - label: ClassBento, Sock Knitting Class (Tea and Crafting)
+    url: https://classbento.co.uk/sock-knitting-class
+    checked: '2026-12-27'
+  - label: Adult Learning Lewisham, Handknitting for all - beginners, returners & improvers
+    url: https://all.lewisham.gov.uk/course/info.php?id=23448
+    checked: '2026-12-27'
+  - label: Portland Community College, Knitting Socks
+    url: https://www.pcc.edu/schedule/winter/sew/9hb620g
+    checked: '2026-12-27'
+  - label: 'The Farms: Knitting 201: Socks (University of Illinois Allerton Park)'
+    url: https://allerton.illinois.edu/events/knitting-201-socks/
+    checked: '2026-12-27'
+  - label: Knitting & Crochet Guild, Branches
+    url: https://kcguild.org.uk/sharing/meeting/groups/branches/
+    checked: '2026-12-27'
+  kit:
+  - name: Sock yarn
+    why: fine, fingering-weight yarn for a first pair
+    url: https://www.amazon.co.uk/s?k=4+ply+sock+yarn
+  - name: Double-pointed needles 2.5mm
+    why: for knitting a small tube in the round
+    url: https://www.amazon.co.uk/s?k=double+pointed+knitting+needles+2.5mm
+  - name: Tapestry needle
+    why: for grafting the toe and weaving in ends
+    url: https://www.amazon.co.uk/s?k=tapestry+needle+knitting
+  related:
+  - learn-to-knit
+  - learn-fair-isle-knitting
+  - join-a-knitting-group
+  - learn-machine-knitting
+- id: learn-lace-knitting
+  title: Learn lace knitting
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Lace knitting makes holes on purpose, pairing each yarn over with a decrease so the fabric opens into leaves, diamonds and flowers. A short workshop teaches you to read a lace chart and knit a swatch,
+    bookmark or sampler, and the same few moves lead on to shawls.
+  start:
+  - Make sure you can cast on, knit, purl, knit two together and bind off; the Knitting & Crochet Guild's beginners' workshop assumes these, and other classes ask at least for knit and purl.
+  - Start small, with a swatch or bookmark, and learn to read both charted and written lace instructions.
+  - Use smooth, light-colored yarn; the Guild's workshop uses a smooth, light-colored 4-ply and Sanborn Mills Farm asks for smooth, light-colored DK wool.
+  links:
+  - label: 'Four Otter Craft Studio: Lace Knitting Technique Workshop (Wood Green, London), via ClassBento'
+    url: https://classbento.co.uk/lace-knitting-technique-workshop
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Knitting & Crochet Guild: Lace knitting for beginners workshop (materials for members)'
+    url: https://kcguild.org.uk/learn/hand-knitting/lace-knitting-for-beginners-workshop/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Smithsonian Associates: Knitting Lace (online workshop on Zoom)'
+    url: https://smithsonianassociates.org/ticketing/programs/knitting-lace
+    region: us
+    checked: '2026-12-27'
+  - label: 'Sanborn Mills Farm: Introduction to Lace Knitting'
+    url: https://sanbornmills.org/?p=31039
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Lace knitting for beginners: classes and charts'
+  description: How lace knitting works, what you need to know before a beginners' class, how to read a lace chart, and what lace workshops cost in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - The basic move is a yarn over, which makes a hole, balanced by a decrease. Four Otter Craft Studio's two-hour workshop in London covers yarn overs, directional decreases, stitch placement and reading
+      both lace charts and written instructions while you knit your own swatch. It suits knitters who are confident with knit and purl; no lace experience is needed.
+    - First projects are small. The Knitting & Crochet Guild's beginners' workshop makes a bookmark with the traditional Shetland "Field of flowers" motif in light-colored 4-ply yarn on 4 mm needles, and
+      its kit list includes blocking pins and a surface to pin the finished piece out flat. Sanborn Mills Farm's class makes a sampler of several lace patterns and covers troubleshooting and blocking, with
+      a simple lace shawl pattern to follow.
+    - The craft has a long record. The Guild's history page notes that a late 17th-century piece with simple lace diamonds was found in 1951 in the Gunnister burial on Shetland, and that "lace knitting"
+      was not a common term until the late 1800s.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Four Otter Craft Studio, Wood Green, London (via ClassBento)
+        - One 2-hour workshop; yarn, pattern and printed charts included
+        - £60 for one (about $77); £45 each for three or more (about $58)
+      - - Knitting & Crochet Guild, UK
+        - Beginners' workshop making a Shetland-motif bookmark; workshop materials are for members
+        - Price not shown
+      - - Smithsonian Associates, online
+        - One 3-hour Zoom workshop, intermediate level (last run June 2026)
+        - $55 members (about £43); $70 general admission (about £55)
+      - - Sanborn Mills Farm
+        - Introduction to Lace Knitting; sampler and a simple lace shawl; out of stock when we looked
+        - $125 (about £98)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: Is lace knitting hard for a beginner?
+    a: It needs the basics first. The Knitting & Crochet Guild's workshop assumes you can cast on, knit, purl, knit two together and bind off, and Four Otter Craft Studio asks for confidence with knit and
+      purl, but no lace experience.
+  - q: How do you read a lace knitting chart?
+    a: Classes teach it. Four Otter Craft Studio, Sanborn Mills Farm and the Knitting & Crochet Guild's workshop all cover charts as well as written lace patterns.
+  - q: What yarn is best for learning lace?
+    a: Smooth and light-colored. The Guild's workshop uses a smooth, light-colored 4-ply, and Sanborn Mills Farm asks for smooth, light-colored DK wool (or wool blend) that is not superwash.
+  - q: What is blocking?
+    a: Pinning the finished lace out flat to open up the pattern. Sanborn Mills Farm's class covers it, and the Guild's kit list includes blocking pins.
+  sources:
+  - label: ClassBento, Lace Knitting Technique Workshop (Four Otter Craft Studio)
+    url: https://classbento.co.uk/lace-knitting-technique-workshop
+    checked: '2026-12-27'
+  - label: Knitting & Crochet Guild, Lace knitting for beginners - workshop
+    url: https://kcguild.org.uk/learn/hand-knitting/lace-knitting-for-beginners-workshop/
+    checked: '2026-12-27'
+  - label: Knitting & Crochet Guild, Lace Knitting (history)
+    url: https://kcguild.org.uk/?p=2163
+    checked: '2026-12-27'
+  - label: Smithsonian Associates, Knitting Lace
+    url: https://smithsonianassociates.org/ticketing/programs/knitting-lace
+    checked: '2026-12-27'
+  - label: Sanborn Mills Farm, Introduction to Lace Knitting
+    url: https://sanbornmills.org/?p=31039
+    checked: '2026-12-27'
+  kit:
+  - name: Lace weight or 4-ply yarn
+    why: smooth, fine yarn that shows the pattern
+    url: https://www.amazon.co.uk/s?k=4+ply+lace+knitting+yarn
+  - name: Stitch markers
+    why: for marking pattern repeats
+    url: https://www.amazon.co.uk/s?k=knitting+stitch+markers
+  - name: Blocking pins and mats
+    why: for pinning finished lace out flat
+    url: https://www.amazon.co.uk/s?k=knitting+blocking+mats+pins
+  related:
+  - learn-to-knit
+  - learn-fair-isle-knitting
+  - learn-lacemaking
+  - join-a-knitting-group
+- id: learn-english-paper-piecing
+  title: Learn English paper piecing
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: English paper piecing is patchwork by hand. You wrap fabric over paper shapes such as hexagons, tack the edges and stitch the pieces together into stars, flowers and mosaics, and the Quilt Museum
+    and Gallery in York calls it the commonest way of making patchwork hexagons in Britain. A three-hour beginners' class sends you home with a finished block.
+  start:
+  - Book a beginners' class that supplies a kit, so you learn on ready-cut papers and fabric before buying anything.
+  - Learn to hold the fabric to the paper both by tacking with thread and by glue basting; classes in Whitley Bay and Houston teach gluing.
+  - Start with hexagons or a six-pointed star, then move to mixed shapes once your stitches are even.
+  links:
+  - label: 'Re-Create Today: English Paper Piecing Workshop (Whitley Bay), via ClassBento'
+    url: https://classbento.co.uk/c/ckgg
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Selvedge: English Paper Piecing workshop with the Quilters'' Guild of the British Isles (Museum of the Home, London)'
+    url: https://www.selvedge.org/products/london-textile-month-workshop-english-paper-piecing-with-the-quilters-guild-of-the-british-isles
+    region: uk
+    checked: '2026-12-27'
+  - label: 'The Craftery Studio: Introduction to English Paper Piecing (Warren, Rhode Island)'
+    url: https://www.visitrhodeisland.com/event/introduction-to-english-paper-piecing-with-wanda-gilbert/110781/
+    region: us
+    checked: '2026-12-27'
+  - label: 'Quilt Festival Houston: Beginning English Paper Piecing class'
+    url: https://www.quilts.com/quilt_classes/451-class-beg-english-paper-piecing/
+    region: us
+    checked: '2026-12-27'
+  seo_title: English paper piecing classes for beginners
+  description: What English paper piecing is, how hand-stitched hexagon patchwork is made, what a beginners' class covers and what EPP workshops cost in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - The Quilt Museum and Gallery in York describes the method plainly. Fabric is wrapped over a paper template, the edges are tacked, and the units are oversewn by hand; it calls piecing over papers the
+      commonest technique in Britain for making patchwork hexagons. The papers are usually removed, and old ones, often cut from letters, books and newspapers, can help date a quilt.
+    - A first class is slow, quiet hand sewing. Re-Create Today's three-hour workshop in Whitley Bay covers folding fabric over templates, hand sewing, cutting and gluing, and choosing colors and patterns,
+      and you take home a six-pointed star. The Craftery Studio's two-part class in Rhode Island supplies paper hexagons, cotton fabric, fabric glue, a needle, pins and thread.
+    - The finished pieces need not become a whole quilt. The Craftery Studio's class suggests sewing hexagons into traditional quilt designs or appliquéing them onto clothing, pillowcases, pin cushions
+      and needle books. The Quilters' Guild of the British Isles' workshop in London also covered fussy cutting, which means choosing exactly which part of a printed fabric shows on each shape.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Re-Create Today, Whitley Bay (via ClassBento)
+        - One 3-hour beginners' workshop; make a six-pointed star; waitlist for new dates when we looked
+        - £35 (about $45)
+      - - Quilters' Guild of the British Isles at the Museum of the Home, London (via Selvedge)
+        - One 4-hour workshop with a prepared kit; for complete beginners and improvers; sold out when we looked
+        - £125 (about $160)
+      - - The Craftery Studio, Warren, Rhode Island
+        - Two 3-hour evening sessions (last listed August 2026); kit included
+        - $60 (about £47)
+      - - Quilt Festival Houston, Texas
+        - One 3-hour morning class on glue basting and hand sewing hexagons; sold out when we looked
+        - $100 including a $35 kit (about £78)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is English paper piecing?
+    a: A hand patchwork method in which fabric is wrapped over paper templates, tacked, and the pieces are oversewn together by hand. The Quilt Museum and Gallery calls it the commonest way of making patchwork
+      hexagons in Britain.
+  - q: Do I need a sewing machine?
+    a: No. The method is hand stitching, and the Rhode Island, Houston and London classes listed here supply a kit.
+  - q: Do the papers stay in the quilt?
+    a: They are usually removed once the pieces are stitched together, though in some old quilts they remain, according to the Quilt Museum and Gallery.
+  - q: What is glue basting?
+    a: Holding the fabric to the paper with fabric glue instead of tacking stitches. The Houston class teaches it, and the Rhode Island kit includes fabric glue.
+  sources:
+  - label: The Quilt Museum and Gallery, Hexagon Lozenges Coverlet (Quilters' Guild Heritage Collection)
+    url: https://www.quiltmuseum.org.uk/collections/heritage/hexagon-lozenges-coverlet.html
+    checked: '2026-12-27'
+  - label: ClassBento, English Paper Piecing Workshop (Re-Create Today)
+    url: https://classbento.co.uk/c/ckgg
+    checked: '2026-12-27'
+  - label: Selvedge, Workshop, English Paper Piecing with the Quilters' Guild of the British Isles
+    url: https://www.selvedge.org/products/london-textile-month-workshop-english-paper-piecing-with-the-quilters-guild-of-the-british-isles
+    checked: '2026-12-27'
+  - label: Visit Rhode Island, Introduction to English Paper Piecing with Wanda Gilbert
+    url: https://www.visitrhodeisland.com/event/introduction-to-english-paper-piecing-with-wanda-gilbert/110781/
+    checked: '2026-12-27'
+  - label: Quilt Festival, 451. Class - Beg. English Paper Piecing
+    url: https://www.quilts.com/quilt_classes/451-class-beg-english-paper-piecing/
+    checked: '2026-12-27'
+  kit:
+  - name: English paper piecing templates
+    why: precut paper hexagons and other shapes to wrap fabric around
+    url: https://www.amazon.co.uk/s?k=english+paper+piecing+templates+hexagon
+  - name: Fabric glue pen
+    why: for glue basting fabric to the papers
+    url: https://www.amazon.co.uk/s?k=fabric+glue+pen+epp
+  - name: Fat quarters
+    why: small cuts of cotton fabric for first blocks
+    url: https://www.amazon.co.uk/s?k=cotton+fat+quarters+bundle
+  related:
+  - make-a-patchwork-quilt
+  - join-a-quilt-guild
+  - learn-sashiko
+  - learn-embroidery
+- id: learn-to-make-dorset-buttons
+  title: Learn to make Dorset buttons
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: afternoon
+  setting: indoors
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Dorset buttons are made by wrapping thread around a small ring and weaving it into a wheel, and at its peak the trade that began in Shaftesbury employed about 4,000 outworkers. A two- or three-hour
+    class teaches the basic moves, and you go home with a button or two and the know-how to make more.
+  start:
+  - Book a short beginners' class; many supply the rings and threads, and finish one or two buttons in a session.
+  - Start with the Crosswheel, a traditional design that uses the basic techniques of casting, slicking, laying and rounding.
+  - Once you have the knack, a craft ring, yarn scraps, a tapestry needle and scissors are all you need at home.
+  links:
+  - label: 'Craft n Make: Dorset Button with Flower Bouquet Design (Quinton, Birmingham), via ClassBento'
+    url: https://classbento.co.uk/c/6dc2
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Handmade Workshops: Dorset Buttons evening workshop (Teddington)'
+    url: https://teddington.nub.news/whats-on/arts-crafts/dorset-buttons-88752
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Fiber Arts on 4th: Dorset Button Workshop (Los Ranchos de Albuquerque, New Mexico)'
+    url: https://www.visitalbuquerque.org/event/dorset-button-workshop/63311/
+    region: us
+    checked: '2026-12-27'
+  - label: 'Vogue Knitting LIVE: Dorset Buttons: Crosswheel Design (online class)'
+    url: https://www.vogueknittinglive.com/september2026/session/4361497/dorset-buttons-crosswheel-design
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Dorset button making: workshops and history'
+  description: How Dorset buttons are made on a ring with thread, where the craft began in Shaftesbury, and what Dorset button workshops cost in the UK and the US.
+  detail:
+  - h: What it's really like
+    p:
+    - A Dorset button starts with a ring and a needle of thread. Tania Ashton Jones's online class for Vogue Knitting LIVE teaches four basic techniques, casting, slicking, laying and rounding, to make
+      the Crosswheel design, and asks only for a craft ring about an inch (2.5 cm) across, yarn scraps, a tapestry needle and scissors.
+    - It is quick, sociable work. Handmade Workshops in Teddington says you should have time to finish one or two buttons in an evening, with all materials included, and Fiber Arts on 4th in New Mexico
+      describes the buttons as relatively easy and quick to make, for use as fasteners or to display in a frame or a mobile.
+    - The history is local. Gold Hill Museum in Shaftesbury says Abraham Case set up the first commercial button-making business there in 1622. The trade spread to depots across Dorset and to London, and
+      it declined after machine-made buttons arrived; the museum links this to John Ashton's button-making press, shown at the Great Exhibition of 1851. Many rural families then emigrated to Australia,
+      Canada and the US.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Where
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Craft n Make, Quinton, Birmingham (via ClassBento)
+        - One 3-hour class; wooden ring, threads and refreshments included; dates on request
+        - £18 (about $23)
+      - - Dorset Button Making, Teddington (via CraftCourses)
+        - One 2-hour workshop
+        - £45 (about $58)
+      - - Out of Hand Quilting & Fabrics (in-studio, US)
+        - One 3-hour in-studio class for absolute beginners (last listed May 2026); bring rings, perle cotton and tapestry needles
+        - $35 (about £27)
+      - - Fiber Arts on 4th, Los Ranchos de Albuquerque, New Mexico
+        - One day, 9:30am to 4pm (last listed July 2026)
+        - $100 (about £78)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is a Dorset button?
+    a: A button made by covering a ring with thread and weaving a pattern across it. Gold Hill Museum names traditional types including Hightops, Dorset Knobs, Singletons, Crosswheels and Bird's Eyes.
+  - q: Where did Dorset buttons come from?
+    a: Shaftesbury, according to Gold Hill Museum, where Abraham Case set up the first commercial button-making business in 1622.
+  - q: Do I need sewing experience?
+    a: No. Craft n Make's class welcomes beginners and says it suits all abilities, and Out of Hand Quilting's class is pitched at people who have never sewn by hand.
+  - q: What do I need to make Dorset buttons at home?
+    a: Rings and thread. Vogue Knitting LIVE's class asks for a craft ring, yarn scraps, a tapestry needle and scissors; Out of Hand Quilting lists 1-inch or 1.5-inch plastic rings, perle cotton or embroidery
+      floss and tapestry needles. Gold Hill Museum sells kits in its shop.
+  sources:
+  - label: Gold Hill Museum, Shaftesbury, Dorset Buttons
+    url: https://goldhillmuseum.org.uk/buttons/
+    checked: '2026-12-27'
+  - label: ClassBento, Craft Workshop - Dorset Button with Flower Bouquet Design (Craft n Make)
+    url: https://classbento.co.uk/c/6dc2
+    checked: '2026-12-27'
+  - label: Teddington Nub News, Dorset Buttons (Handmade Workshops)
+    url: https://teddington.nub.news/whats-on/arts-crafts/dorset-buttons-88752
+    checked: '2026-12-27'
+  - label: CraftCourses, embroidery and stitch courses listing (Dorset Button Making, Teddington)
+    url: https://craftcourses.com/courses/ribbonwork-embroidery
+    checked: '2026-12-27'
+  - label: Out of Hand Quilting & Fabrics, Skill Builder Class Series - Dorset Buttons - May 2026
+    url: https://outofhandquilting.com/products/skill-builder-class-series-dorset-buttons-may-2026-in-studio-class
+    checked: '2026-12-27'
+  - label: Visit Albuquerque, Dorset Button Workshop (Fiber Arts on 4th)
+    url: https://www.visitalbuquerque.org/event/dorset-button-workshop/63311/
+    checked: '2026-12-27'
+  - label: Vogue Knitting LIVE, Dorset Buttons - Crosswheel Design
+    url: https://www.vogueknittinglive.com/september2026/session/4361497/dorset-buttons-crosswheel-design
+    checked: '2026-12-27'
+  kit:
+  - name: Dorset button rings
+    why: metal or plastic rings to wrap the thread around
+    url: https://www.amazon.co.uk/s?k=dorset+button+rings
+  - name: Perle cotton thread
+    why: for wrapping and weaving the button
+    url: https://www.amazon.co.uk/s?k=perle+cotton+thread
+  - name: Tapestry needles
+    why: blunt needles for weaving the spokes
+    url: https://www.amazon.co.uk/s?k=tapestry+needles
+  related:
+  - learn-embroidery
+  - learn-visible-mending
+  - learn-tatting
+  - learn-macrame
+- id: take-a-travel-writing-course
+  title: Take a travel writing course
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: weeks
+  setting: either
+  company: either
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Travel writing is a craft of its own, from the opening line that drops a reader into a place to the pitch that gets an editor to say yes. Short courses, most of them online, teach both the writing
+    and how to find somewhere to publish it.
+  start:
+  - Decide what you want from it. Some courses aim at selling articles to editors; others are about travel memoir and essays for their own sake.
+  - 'Pick a course to match: City Lit and City St George''s in London both run short online courses, and Gotham Writers Workshop in New York runs a 10-week online workshop for beginners.'
+  - Before the first session, write a page about a place you know well, so you have something to work on from week one.
+  links:
+  - label: 'City Lit: Travel Writing (online, four sessions)'
+    url: https://www.citylit.ac.uk/courses/travel-writing
+    region: uk
+    checked: '2026-12-27'
+  - label: 'City St George''s, University of London: Travel and Food Writing short course (online)'
+    url: https://www.citystgeorges.ac.uk/prospective-students/courses/short-courses/travel-and-food-writing
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Gotham Writers Workshop: Travel Writing (10-week online workshop)'
+    url: https://wp.writingclasses.com/courses/travel-writing/
+    region: us
+    checked: '2026-12-27'
+  - label: 'The Center for Fiction: The Art of Travel Writing with Matt Ortile (online)'
+    url: https://centerforfiction.org/group-workshop/the-art-of-travel-writing-with-matt-ortile/
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Travel writing courses for beginners: UK and US'
+  description: What a travel writing course covers, from openings and a sense of place to pitching editors, with online courses and costs in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Most courses mix craft with the business of getting published. City Lit's four-session online course covers generating story ideas, what makes a strong travel piece, attention-grabbing openings, working
+      with PRs and tourist boards, finding outlets and selling your work. It is listed as suitable for beginners and more experienced writers alike.
+    - Gotham Writers Workshop's 10-week online workshop combines lectures, exercises and critiques of students' work. Its syllabus runs from destination articles and travel memoir to roundups, guidebooks,
+      blogs and photography, then pitching and working with editors. Gotham says it is for beginners or anyone who wants to brush up on the fundamentals.
+    - Some courses go wider. City St George's, University of London, adds sustainable tourism and writing about food, including a restaurant review, and asks for some writing experience. The Center for
+      Fiction's four-week course ended with a pitch session with feedback from its instructor, a former editor at Condé Nast Traveler.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Travel Writing, four online sessions, Monday to Thursday, 10:30am to 1:30pm (as last listed)
+        - £179 (about $229); £116 (about $148) concession
+      - - City St George's, University of London
+        - Travel and Food Writing, online, Monday evenings, 6pm to 8:30pm (as last listed); for people with some writing experience
+        - £355 (about $454)
+      - - Gotham Writers Workshop, New York
+        - Travel Writing, 10-week online workshop, beginners welcome; one-on-one option also offered
+        - $464 (about £363), plus a $25 registration fee; one-on-one $1,895 (about £1,480)
+      - - The Center for Fiction, New York
+        - The Art of Travel Writing, four two-hour Sunday sessions on Zoom; last run August 2026
+        - $345 (about £270); a limited number of need-based scholarships cover 50% of tuition
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: Do I need to be a published writer to take a travel writing course?
+    a: No. Gotham's course is for beginners, City Lit lists its course as suitable for beginners, and The Center for Fiction said no prior writing or travel experience was needed. City St George's asks
+      for some writing experience.
+  - q: Do travel writing courses teach you how to get published?
+    a: Most do. City Lit covers finding outlets and selling your work, and Gotham covers pitching, working with editors and building a career.
+  - q: Can I take a travel writing course online?
+    a: Yes. City Lit, City St George's and Gotham all run their travel writing courses online, and The Center for Fiction's was taught on Zoom.
+  sources:
+  - label: City Lit, Travel Writing (HW330)
+    url: https://www.citylit.ac.uk/courses/travel-writing
+    checked: '2026-12-27'
+  - label: City St George's, University of London, Travel and Food Writing short course
+    url: https://www.citystgeorges.ac.uk/prospective-students/courses/short-courses/travel-and-food-writing
+    checked: '2026-12-27'
+  - label: Gotham Writers Workshop, Travel Writing
+    url: https://wp.writingclasses.com/courses/travel-writing/
+    checked: '2026-12-27'
+  - label: The Center for Fiction, The Art of Travel Writing with Matt Ortile
+    url: https://centerforfiction.org/group-workshop/the-art-of-travel-writing-with-matt-ortile/
+    checked: '2026-12-27'
+  kit:
+  - name: Travel journal
+    why: for notes on places, people and details while you are on the road
+    url: https://www.amazon.co.uk/s?k=travel+journal+notebook
+  - name: Writers' & Artists' Yearbook
+    why: a directory of publications and editors to pitch to
+    url: https://www.amazon.co.uk/s?k=writers+and+artists+yearbook
+  related:
+  - take-a-creative-writing-course
+  - start-a-blog
+  - write-your-life-story
+  - join-a-writers-group
+- id: take-a-nature-writing-course
+  title: Take a nature writing course
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: either
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Nature writing turns a walk, a garden or a patch of weather into prose or poetry that makes a reader see it too. Courses pair reading the writers who do it well with exercises in close observation,
+    and the University of Oxford runs a 10-week online course open to all.
+  start:
+  - Start with a one-day class, such as City Lit's Saturday nature writing workshop in London, to see whether the form suits you.
+  - For more depth, look at a longer course with feedback, such as Oxford's online Getting Started in Nature Writing or a multi-week class at a US literary center.
+  - Keep a notebook on your walks between sessions; courses lean on close observation of weather, plants and wildlife.
+  links:
+  - label: 'City Lit: Nature writing, one-day class (London)'
+    url: https://www.citylit.ac.uk/nature-writing
+    region: uk
+    checked: '2026-12-27'
+  - label: 'University of Oxford Lifelong Learning: Getting Started in Nature Writing (online)'
+    url: https://lifelong-learning.ox.ac.uk/courses/getting-started-in-nature-writing-o26p749crz/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Literary Arts: Nature Writing (Portland, Oregon)'
+    url: https://literary-arts.org/event/nature-writing-2/
+    region: us
+    checked: '2026-12-27'
+  - label: 'The Loft Literary Center: Hope and Imagination in Environmental and Nature Writing (online)'
+    url: https://loft.org/classes/hope-and-imagination-environmental-and-nature-writing
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Nature writing courses for beginners: UK and US'
+  description: What a nature writing course covers, from close observation to reading Mary Oliver and Gilbert White, with one-day and online courses in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Expect to read as much as you write. Oxford's 10-week online course moves through the Victorians, Gilbert White, fiction and memoir, and nature as therapy, with a week on bugs called "Little things
+      are big things." It asks for about 10 hours of study a week, has a weekly one-hour live webinar, and ends with a 1,500-word assessed piece marked pass or fail.
+    - Shorter classes concentrate on technique. City Lit's one-day class looks at what it calls "New Nature Writing," language and structure, and evoking setting in creative non-fiction. Literary Arts in
+      Portland, Oregon, ran a six-session class on weather, soil, plants, wildlife and changing systems, reading Mary Oliver and Robin Wall Kimmerer, with in-class writing shared for feedback.
+    - The subject need not be wild. Literary Arts' class covered urban as well as remote surroundings.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Nature writing, one Saturday, 10:30am to 4:30pm, in person; introductory
+        - £79 (about $101); £51 (about $65) concession
+      - - University of Oxford Lifelong Learning
+        - Getting Started in Nature Writing, 10 weeks online, open to all, no prior knowledge needed
+        - £430 (about $550)
+      - - Literary Arts, Portland, Oregon
+        - Nature Writing, six Thursday evenings; last run October to December 2026
+        - $360 (about £281)
+      - - The Loft Literary Center, Minneapolis (online)
+        - Two Saturday sessions on Zoom, all levels; last run November 2026
+        - $74 (about £58)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is nature writing?
+    a: Writing, in prose or poetry, about how people connect with the natural world. Literary Arts' course covered weather, soil, plants, wildlife and changing systems, in cities as well as remote places.
+  - q: Can I learn nature writing online?
+    a: Yes. Oxford's Getting Started in Nature Writing is a 10-week online course with weekly live webinars, and the Loft has run nature writing classes on Zoom.
+  - q: Do I need writing experience for a nature writing course?
+    a: Not usually. Oxford's course needs no prior knowledge, and City Lit says experience is useful but not essential.
+  - q: Which writers do nature writing courses read?
+    a: Oxford's course includes Gilbert White and the Victorians, and Literary Arts' class read Mary Oliver and Robin Wall Kimmerer.
+  sources:
+  - label: City Lit, Nature writing (HW480)
+    url: https://www.citylit.ac.uk/nature-writing
+    checked: '2026-12-27'
+  - label: University of Oxford Lifelong Learning, Getting Started in Nature Writing
+    url: https://lifelong-learning.ox.ac.uk/courses/getting-started-in-nature-writing-o26p749crz/
+    checked: '2026-12-27'
+  - label: Literary Arts, Nature Writing with Emily Strelow
+    url: https://literary-arts.org/event/nature-writing-2/
+    checked: '2026-12-27'
+  - label: The Loft Literary Center, Hope and Imagination in Environmental and Nature Writing
+    url: https://loft.org/classes/hope-and-imagination-environmental-and-nature-writing
+    checked: '2026-12-27'
+  - label: 'Countryfile, "Gripping and poignant": first-time authors win 2025''s prestigious Wainwright Prize for nature writing (10 September 2025)'
+    url: https://www.countryfile.com/books/2025-wainwright-prize-winners
+    checked: '2026-12-27'
+  inspire:
+  - kind: read
+    person: Chloe Dalton
+    line: Went from a busy London career to raising a leveret in rural England during lockdown; her book Raising Hare won the 2025 Wainwright Prize Book of the Year, and she was a first-time author.
+    title: '"Gripping and poignant": first-time authors win 2025''s prestigious Wainwright Prize for nature writing'
+    outlet: Countryfile
+    url: https://www.countryfile.com/books/2025-wainwright-prize-winners
+    checked: '2026-12-27'
+  kit:
+  - name: Waterproof field notebook
+    why: for notes outdoors in any weather
+    url: https://www.amazon.co.uk/s?k=waterproof+field+notebook
+  - name: Pocket binoculars
+    why: for watching birds and wildlife you want to write about
+    url: https://www.amazon.co.uk/s?k=pocket+binoculars
+  related:
+  - try-nature-journaling
+  - write-haiku
+  - join-a-natural-history-society
+  - take-a-creative-writing-course
+- id: learn-spoken-word-poetry
+  title: Learn spoken word and slam poetry
+  category: think
+  kind: skill
+  effort: gentle
+  cost: low
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Spoken word is poetry written to be performed, where voice, pace and the room matter as much as the page. Workshops teach how it differs from poetry on paper and how to find your own delivery, and
+    slams let you try it in front of audience judges.
+  start:
+  - 'Book a beginners'' workshop: City Lit in London runs a one-day Performance poetry: getting started class, and US writing centers such as GrubStreet and community colleges run short courses.'
+  - Watch performances by spoken word poets and notice how they use pauses, repetition and their bodies.
+  - When you have a poem ready, try it at an open mic, then at a slam such as the Nuyorican Bowery Slam in New York.
+  links:
+  - label: 'City Lit: Performance poetry: getting started (London)'
+    url: https://www.citylit.ac.uk/courses/performance-poetry-getting-started
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Apples and Snakes: workshops and events (England)'
+    url: https://applesandsnakes.org/event-category/in-person
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Nuyorican Poets Cafe: slams and the free online Slam Workshop (New York)'
+    url: https://nuyorican.org/slam
+    region: us
+    checked: '2026-12-27'
+  - label: 'North Seattle College Continuing Education: Poetry & Performance'
+    url: https://conted.northseattle.edu/node/95486
+    region: us
+    checked: '2026-12-27'
+  seo_title: Spoken word poetry workshops for beginners
+  description: How beginners learn spoken word and slam poetry, from one-day performance workshops to free slam craft sessions, with costs in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Workshops start with how a poem changes when it is heard rather than read. City Lit's one-day class for newcomers, with or without poetry experience, covers how the spoken word differs from the written
+      word, its conventions, and finding your own style or delivery. GrubStreet's three-hour online seminar studied both the words and the performances of poets such as Danez Smith and Elizabeth Acevedo,
+      and needed no performance experience.
+    - Many courses end on a stage. North Seattle College's six-week Poetry & Performance class has students write, share and perform their work, with an evening performance on the last day.
+    - 'A slam adds scores. At the Nuyorican Bowery Slam, held on Mondays at the Bowery Poetry Club, it is an open slam over two rounds, and the cumulative score decides the winner. The Nuyorican also runs
+      a free online Slam Workshop: Theory in Practice on Zoom on the second Tuesday of each month, with a craft mini-lesson and one-to-one feedback.'
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - 'Performance poetry: getting started, one Saturday, 10:30am to 4:30pm, in person'
+        - £79 (about $101); £51 (about $65) concession
+      - - Apples and Snakes, Bristol
+        - Poet's Performance Lab, a one-day workshop on voice and body for poets at any stage; run April 2025
+        - Free (it sold out)
+      - - Nuyorican Poets Cafe, online
+        - 'Slam Workshop: Theory in Practice, monthly on Zoom'
+        - Free
+      - - GrubStreet, Boston (online)
+        - How to Speak a Poem, one three-hour seminar on Zoom; last run August 2026
+        - $85 (about £66); $75 (about £59) members
+      - - North Seattle College, Seattle
+        - Poetry & Performance, six Saturdays in person, ending in a performance; last run summer 2026
+        - $150 (about £117)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is the difference between spoken word and poetry?
+    a: Spoken word is poetry written to be performed. City Lit's beginners' class starts with how the spoken word differs from the written word.
+  - q: How does a poetry slam work?
+    a: Poets perform and judges score them. At the Nuyorican Bowery Slam it is an open slam over two rounds, and the cumulative score decides that night's winner.
+  - q: Do I need performance experience for a spoken word workshop?
+    a: No. City Lit's class is for people new to performance poetry, and GrubStreet's seminar said no performance experience was needed.
+  - q: Are there free spoken word workshops?
+    a: Yes. The Nuyorican Poets Cafe runs a free monthly online slam workshop, and Apples and Snakes' Poet's Performance Lab in Bristol was free.
+  sources:
+  - label: 'City Lit, Performance poetry: getting started (HW143)'
+    url: https://www.citylit.ac.uk/courses/performance-poetry-getting-started
+    checked: '2026-12-27'
+  - label: Apples and Snakes, In-person events
+    url: https://applesandsnakes.org/event-category/in-person
+    checked: '2026-12-27'
+  - label: Headfirst Bristol, Apples & Snakes Poet's Performance Lab at Watershed (27 April 2025)
+    url: https://headfirstbristol.co.uk/whats-on/watershed/sun-27-apr--sold-out-apples-snakes-poet-s-performance-lab-126208
+    checked: '2026-12-27'
+  - label: Nuyorican Poets Cafe, Slam
+    url: https://nuyorican.org/slam
+    checked: '2026-12-27'
+  - label: Nuyorican Poets Cafe, Types of events
+    url: https://www.nuyorican.org/types-of-events
+    checked: '2026-12-27'
+  - label: GrubStreet, How to Speak a Poem with Imani Cezanne
+    url: https://grubstreet.org/seminar/how-to-speak-a-poem-cezanne-su26
+    checked: '2026-12-27'
+  - label: North Seattle College Continuing Education, Poetry & Performance
+    url: https://conted.northseattle.edu/node/95486
+    checked: '2026-12-27'
+  kit:
+  - name: Pocket notebook
+    why: for drafting lines and carrying the poem you plan to perform
+    url: https://www.amazon.co.uk/s?k=pocket+notebook
+  - name: Voice recorder
+    why: for recording and listening back to your practice runs
+    url: https://www.amazon.co.uk/s?k=digital+voice+recorder
+  related:
+  - read-at-a-poetry-open-mic
+  - take-a-poetry-workshop
+  - learn-oral-storytelling
+  - join-a-poetry-group
+- id: learn-childrens-book-illustration
+  title: Learn children's book illustration
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: weeks
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: Illustrating for children is its own craft, from a character a toddler can recognize on every page to a sequence of pictures that carries the story across the page turns. Art schools and colleges
+    in the UK and US run beginners' courses, and SCBWI gives illustrators a way to show their work to publishers.
+  start:
+  - 'Take a beginners'' course: City Lit in London runs an eight-week Introduction to Children''s Book Illustration, which it says is suitable for beginners, and Central Saint Martins runs a short course.'
+  - Read a pile of recent picture books from the library and notice how character, layout and page turns work together.
+  - For a longer path in the US, look at a certificate such as UC San Diego Extended Studies' online Children's Book Illustration Certificate, and join SCBWI to see its portfolio showcases.
+  links:
+  - label: 'City Lit: Introduction to Children''s Book Illustration (London)'
+    url: https://www.citylit.ac.uk/courses/introduction-to-children-s-book-illustration
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Central Saint Martins (UAL): Children''s Book Illustration Short Course (London)'
+    url: https://www.arts.ac.uk/subjects/illustration/short-courses/narrative-illustration/childrens-book-illustration-csm
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Quentin Blake Centre for Illustration: courses and workshops (London and online)'
+    url: https://qbcentre.org.uk/courses-workshops
+    region: uk
+    checked: '2026-12-27'
+  - label: 'UC San Diego Extended Studies: Children''s Book Illustration Certificate (online)'
+    url: https://extendedstudies.ucsd.edu/certificates/children-s-book-illustration
+    region: us
+    checked: '2026-12-27'
+  - label: 'SCBWI: Portfolio Showcase for illustrators'
+    url: https://www.scbwi.org/events/virtual-summer-conference-2026/portfolio-showcase
+    region: us
+    checked: '2026-12-27'
+  seo_title: Children's book illustration courses for beginners
+  description: What a children's book illustration course teaches, from characters and visual sequencing to storyboards and portfolios, with costs in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Beginners' courses start with character and sequence. City Lit's eight-week introduction aims to have you create an accessible children's book character, design a short visual sequence that tells
+      a story, and understand the different target ages, from board books to illustrated teen fiction. You try pencils, paints and collage; software is not taught, and basic materials are provided.
+    - Central Saint Martins' short course covers storyboarding, character expressions, picture books for different ages, mixed media and monoprinting, and the roles of roughs, composition, layouts and final
+      artwork. It ends with a self-promotional project. You bring an A4 sketchbook, soft pencils, a black pen, scissors and a glue stick.
+    - Going further takes time. UC San Diego's online certificate is 18 units, usually completed in 12 to 18 months, covering storyboarding, book structure, character development, style and self-promotion.
+      SCBWI's juried Portfolio Showcase asks for three images of your best children's book work, which industry professionals and conference attendees can then view online.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - City Lit, London
+        - Introduction to Children's Book Illustration, eight weekly three-hour sessions in person; for beginners
+        - £399 (about $511); £319 (about $408) senior; £259 (about $332) concession
+      - - Central Saint Martins (UAL), London
+        - Children's Book Illustration Short Course, on campus; most materials provided
+        - From £680 (about $870)
+      - - UC San Diego Extended Studies
+        - Children's Book Illustration Certificate, online or live online, 18 units over 12 to 18 months
+        - $2,500 to $2,845 (about £1,953 to £2,223) estimated total; required courses $450 (about £352) each
+      - - SCBWI
+        - Portfolio Showcase at its virtual summer conference; Premium Members registered for the conference; last run summer 2026
+        - $75 (about £59) on top of membership and conference fees
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: Do I need to be able to draw to take a children's book illustration course?
+    a: Not for a beginners' course. City Lit says its introduction is suitable for beginners, and Central Saint Martins' course suits people who enjoy picture making.
+  - q: Do children's book illustration courses teach Photoshop or Procreate?
+    a: Not always. City Lit's introduction does not teach software and uses pencils, paints and collage; UC San Diego's certificate asks students to provide their own software.
+  - q: Can I learn children's book illustration online?
+    a: Yes. UC San Diego's Children's Book Illustration Certificate runs online or live online on Zoom, and the Quentin Blake Centre for Illustration teaches some courses online.
+  - q: How do illustrators show their work to publishers?
+    a: One route is SCBWI's Portfolio Showcase, a juried showcase that industry professionals can then view online.
+  sources:
+  - label: City Lit, Introduction to Children's Book Illustration
+    url: https://www.citylit.ac.uk/courses/introduction-to-children-s-book-illustration
+    checked: '2026-12-27'
+  - label: University of the Arts London, Children's Book Illustration Short Course (Central Saint Martins)
+    url: https://www.arts.ac.uk/subjects/illustration/short-courses/narrative-illustration/childrens-book-illustration-csm
+    checked: '2026-12-27'
+  - label: Quentin Blake Centre for Illustration, Courses and workshops
+    url: https://qbcentre.org.uk/courses-workshops
+    checked: '2026-12-27'
+  - label: Quentin Blake Centre for Illustration, Adult courses
+    url: https://qbcentre.org.uk/adult-courses
+    checked: '2026-12-27'
+  - label: UC San Diego Division of Extended Studies, Children's Book Illustration Certificate
+    url: https://extendedstudies.ucsd.edu/certificates/children-s-book-illustration
+    checked: '2026-12-27'
+  - label: SCBWI, 2026 Virtual Summer Conference Portfolio Showcase
+    url: https://www.scbwi.org/events/virtual-summer-conference-2026/portfolio-showcase
+    checked: '2026-12-27'
+  - label: RISD Continuing Education, Student spotlight Susan Novich (26 August 2021)
+    url: https://ce.risd.edu/student-spotlight-susan-novich/
+    checked: '2026-12-27'
+  inspire:
+  - kind: read
+    person: Susan Novich
+    line: Took RISD Continuing Education's Children's Book Illustration certificate, learned cut-paper illustration there, and illustrated the board book Guess Who Is Behind the Door?, published by Schiffer
+      Kids in 2020.
+    title: Student spotlight, Susan Novich
+    outlet: RISD Continuing Education
+    url: https://ce.risd.edu/student-spotlight-susan-novich/
+    checked: '2026-12-27'
+  kit:
+  - name: A4 sketchbook
+    why: the sketchbook size Central Saint Martins asks you to bring
+    url: https://www.amazon.co.uk/s?k=a4+sketchbook
+  - name: Graphite pencil set
+    why: soft pencils (2B to 4B) for roughs and character sketches
+    url: https://www.amazon.co.uk/s?k=graphite+drawing+pencils+set
+  - name: Watercolor paint set
+    why: for trying wet media alongside pencils and collage
+    url: https://www.amazon.co.uk/s?k=watercolour+paint+set
+  related:
+  - write-a-childrens-book
+  - learn-to-draw
+  - learn-digital-drawing
+  - learn-to-draw-comics
+- id: try-adventure-racing
+  title: Try adventure racing, run and bike between checkpoints with a map
+  category: move
+  kind: event
+  effort: demanding
+  cost: low
+  time: afternoon
+  setting: outdoors
+  company: either
+  regions:
+  - uk
+  - us
+  why: Adventure racing mixes trail running, mountain biking and sometimes paddling with map-and-compass navigation, so the race is as much about route choice as speed. USARA calls it "a scavenger hunt
+    with a clock," and short races of a few hours are open to solos and teams.
+  start:
+  - Pick a short race first. USARA suggests a sprint (four hours or less) or a half-day race; Questars' winter events have two-hour run-only and three-hour taster courses.
+  - Practice navigation at a local orienteering event; USARA says club meets usually cost $5 to $10 and offer instruction.
+  - Read the race's mandatory kit list well before the day, and book bike hire in advance if you do not have an off-road bike.
+  links:
+  - label: 'Questars: adventure races in England (run, bike and kayak)'
+    url: https://www.questars.co.uk/adventure-races/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Questars: Chilterns winter adventure race, run-only to five-hour duo'
+    url: https://www.questars.co.uk/adventure-races/chilterns09012027/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'USARA: getting started and the race calendar'
+    url: https://www.usara.com/new-to-adventure-racing/getting-started
+    region: us
+    checked: '2026-12-27'
+  - label: Resolution Adventure Race, Antelope Island, Utah (RunSignup)
+    url: https://runsignup.com/Race/Events/UT/Syracuse/ResolutionAdventureRace
+    region: us
+    checked: '2026-12-27'
+  safety: You are navigating off-road, often in winter. Questars makes every racer carry a windproof (ideally waterproof) top, a whistle, an emergency foil blanket or survival bag and, if biking, a certified
+    helmet worn at all times, and each team must carry a first aid kit, a compass and a mobile phone. Questars recommends installing the what3words app so your exact location can be shared. In an emergency
+    call 999 (911 in the US).
+  seo_title: 'Adventure racing for beginners: how it works and cost'
+  description: How adventure racing works, which short races suit a first try, what kit is mandatory and what UK and US entries cost as last listed.
+  detail:
+  - h: What it's really like
+    p:
+    - You are given a map and a set of checkpoints, and you choose the route. At Questars' winter races in England you visit as many checkpoints as you can, in any order, within a time limit; there are
+      no set distances, so you decide how far to run and ride. Questars says that on average a quarter of its racers have never done an adventure race.
+    - USARA, the United States Adventure Racing Association, says the most common disciplines are trekking, biking and paddling. Navigation is by map and compass, and GPS and phones are banned for navigating
+      unless the race director allows them. Some courses are point-to-point, with checkpoints in order; others are "rogaine" style, where you choose which to collect.
+    - It is traditionally a team sport and teams must stay together, though many races have a solo division. USARA says adventure racing has no man-made obstacles, and that beginners do not need expert
+      navigation skills.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Race
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Questars Chilterns, Run-only
+        - Two hours of trail running and navigation; solo or a team of two to four
+        - £35 (about $45)
+      - - Questars Chilterns, Duo Taster
+        - Three hours, run and mountain bike; the race calls it a way to give winter adventure racing a go
+        - £45 (about $58); bike hire from £42 (about $54)
+      - - Questars Chilterns, Duo Full
+        - Five hours, run and mountain bike
+        - £60 (about $77)
+      - - Resolution Adventure Race, Utah, Run/Trek only
+        - About 6 miles (10 km) up to the full 25-mile (40 km) course
+        - $50 (about £39) plus a $4 signup fee
+      - - Resolution Adventure Race, Utah, Sprint soloist
+        - USARA sectioned sprint, 10am to 3pm
+        - $90 (about £70) plus a $6.40 signup fee
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What is adventure racing?
+    a: A multisport, mostly off-road race in which you navigate by map and compass to checkpoints, usually by trekking, biking and paddling. USARA calls it "a scavenger hunt with a clock."
+  - q: Do I need to be good at navigation to try adventure racing?
+    a: No. USARA says beginners do not need expert skills and suggests practicing at orienteering club meets or permanent courses. Questars describes its format as designed to be flexible and inclusive.
+  - q: Can you do an adventure race on your own?
+    a: Yes, at many races. Questars lets you enter on your own or in a team of two, three or four, and USARA says many races have a solo division.
+  - q: What kit do you need for an adventure race?
+    a: Each race sets a list. Questars requires a pack, water, food, a windproof top, a whistle and a foil blanket for each person, plus a compass, map pen, watch, phone and first aid kit for each team,
+      and a helmet and bike tools if you ride.
+  sources:
+  - label: USARA, What is adventure racing?
+    url: https://usara.com/new-to-adventure-racing/whatisadventureracing
+    checked: '2026-12-27'
+  - label: USARA, Getting started
+    url: https://www.usara.com/new-to-adventure-racing/getting-started
+    checked: '2026-12-27'
+  - label: Questars, Chilterns, 9 January 2027
+    url: https://www.questars.co.uk/adventure-races/chilterns09012027/
+    checked: '2026-12-27'
+  - label: Questars, Kit list
+    url: https://www.questars.co.uk/information/kit-list/
+    checked: '2026-12-27'
+  - label: Questars, home page
+    url: https://www.questars.co.uk/
+    checked: '2026-12-27'
+  - label: RunSignup, Resolution Adventure Race events and prices
+    url: https://runsignup.com/Race/Events/UT/Syracuse/ResolutionAdventureRace
+    checked: '2026-12-27'
+  kit:
+  - name: Baseplate compass
+    why: for taking bearings between checkpoints
+    url: https://www.amazon.co.uk/s?k=baseplate+compass+orienteering
+  - name: Running vest pack
+    why: carries water, food and the mandatory kit
+    url: https://www.amazon.co.uk/s?k=running+vest+hydration+pack
+  - name: Pea-less whistle
+    why: a mandatory item at Questars races
+    url: https://www.amazon.co.uk/s?k=pealess+safety+whistle
+  - name: Emergency foil blanket
+    why: a mandatory item at Questars races
+    url: https://www.amazon.co.uk/s?k=emergency+foil+blanket
+  related:
+  - try-rogaining
+  - orienteering-course
+  - try-swimrun
+  - do-an-obstacle-race
+- id: take-a-guitar-setup-and-repair-course
+  title: Take a guitar setup and repair course
+  category: think
+  kind: skill
+  effort: gentle
+  cost: mid
+  time: days
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  collection: arts
+  why: A setup course teaches you to adjust a guitar yourself, from the truss rod and string height to intonation and the nut, so it plays better and stays playable. You usually work on your own instrument,
+    and short courses run from one day to eight evenings.
+  start:
+  - Decide whether you want one day on the basics or a longer course that goes on to frets and simple repairs.
+  - Check what to bring; Glasgow Clyde College and Roberto-Venn both ask you to bring your own guitar, and Roberto-Venn asks for two, each with a truss rod.
+  - Ask whether tools are provided; Glasgow Clyde and Roberto-Venn provide them, and Roberto-Venn gives you a tool list to buy from afterward.
+  links:
+  - label: 'Crimson Guitars: 1 Day Guitar Course, Introduction to Guitar Set up (Dorset)'
+    url: https://www.crimsonguitars.com/products/1-day-guitar-maintenance-repair-course
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Glasgow Clyde College: Guitar Restoration, Beginners (evening course)'
+    url: https://www.glasgowclyde.ac.uk/courses/6474-guitar-restoration-beginners/4335
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Roberto-Venn School of Luthiery: Set-up and Maintenance Workshop (Phoenix)'
+    url: https://roberto-venn.com/?p=52
+    region: us
+    checked: '2026-12-27'
+  - label: 'Guild of American Luthiers: lutherie schools and classes in the USA'
+    url: https://luth.org/resources/lutherie-schools/lutherie-schools-usa/
+    region: us
+    checked: '2026-12-27'
+  seo_title: 'Guitar setup courses: learn to set up your own guitar'
+  description: What a guitar setup and repair course covers, from truss rod and action to intonation and frets, what to bring, and what UK and US courses cost.
+  detail:
+  - h: What it's really like
+    p:
+    - Most of the work is small, careful adjustment. Crimson Guitars' one-day course in Dorset covers truss rod adjustment, saddle height, nut slot depth, pickup clearance, intonation, fret polishing, restringing
+      and cleaning, and is aimed at people who want to keep their own instruments playable.
+    - Roberto-Venn in Phoenix runs a two-day weekend workshop for musicians who want to set up their own guitar for their playing style. On electric guitars it covers neck relief, string and nut action,
+      intonation, fretboard radius, truss rod adjustment and pickup height; on acoustics it adds acoustic pickups, tying nylon strings and the saddle. Tools are provided during the course, and you leave
+      with a tool list.
+    - Longer evening courses go further. Glasgow Clyde College's eight-week course covers setting up and maintaining acoustic and electric guitars, fret dressing and installation, and lets students attempt
+      simple repairs, with the tutor deciding which repairs suit each student.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - Crimson Guitars, near Dorchester, Dorset
+        - One day, 9am to 5pm; setup, intonation, nut, saddle, fret polishing
+        - £279 (about $357), shown on sale at £251.10
+      - - Glasgow Clyde College, Anniesland Campus
+        - Eight Tuesday evenings, 7pm to 9pm; bring your own guitar; tools provided, small charge for consumables
+        - £145 (about $186)
+      - - Roberto-Venn School of Luthiery, Phoenix, Arizona
+        - Two days, 8am to 2pm; bring an acoustic and an electric guitar or bass; eight seats; last run October 2026
+        - $549 (about £429), materials included
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD. The Guild of American Luthiers keeps a directory of US schools and classes if none of these is near you.
+  faq:
+  - q: What is a guitar setup?
+    a: Adjusting a guitar so it plays well, usually the truss rod (neck relief), string height (action), nut and saddle height, intonation and pickup height. These are the topics the courses listed here
+      teach.
+  - q: Do I need to bring my own guitar to a setup course?
+    a: Usually. Glasgow Clyde College asks you to bring your own instrument, and Roberto-Venn asks for two, an acoustic steel-string and an electric guitar or bass, each with a truss rod.
+  - q: How long does it take to learn guitar setup?
+    a: The basics fit into one or two days; Crimson Guitars teaches them in a day and Roberto-Venn over a weekend. Glasgow Clyde College's eight-week evening course adds fret work and simple repairs.
+  - q: How much does a guitar setup course cost?
+    a: As last listed, from £145 (about $186) for eight evenings in Glasgow to $549 (about £429) for a weekend in Phoenix.
+  sources:
+  - label: Crimson Guitars, 1 Day Guitar Course, Introduction to Guitar Set up
+    url: https://www.crimsonguitars.com/products/1-day-guitar-maintenance-repair-course
+    checked: '2026-12-27'
+  - label: Glasgow Clyde College, Guitar Restoration, Beginners
+    url: https://www.glasgowclyde.ac.uk/courses/6474-guitar-restoration-beginners/4335
+    checked: '2026-12-27'
+  - label: Roberto-Venn School of Luthiery, Set-up and Maintenance Workshop
+    url: https://roberto-venn.com/?p=52
+    checked: '2026-12-27'
+  - label: University of New Hampshire, Basic Guitar Repair (course currently unavailable)
+    url: https://training.unh.edu/guitar-repair-basic
+    checked: '2026-12-27'
+  kit:
+  - name: Guitar string action ruler
+    why: for measuring string height at the frets
+    url: https://www.amazon.co.uk/s?k=guitar+string+action+ruler
+  - name: Truss rod wrench set
+    why: for adjusting neck relief
+    url: https://www.amazon.co.uk/s?k=guitar+truss+rod+wrench+set
+  - name: Clip-on chromatic tuner
+    why: for checking tuning and intonation
+    url: https://www.amazon.co.uk/s?k=clip+on+chromatic+tuner
+  related:
+  - learn-guitar-making
+  - learn-the-guitar
+  - build-a-cigar-box-guitar
+  - learn-to-solder
+- id: volunteer-as-an-audio-describer
+  title: Volunteer as an audio describer at the theater
+  category: connect
+  kind: skill
+  effort: gentle
+  cost: free
+  time: months
+  setting: indoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Audio describers give a live spoken commentary of a play through headsets for blind and partially sighted audience members, fitting the action into the pauses in the dialogue. Some theaters in the
+    UK and US run the service with trained volunteers.
+  start:
+  - Ask the theaters near you whether they offer audio-described performances and who provides them; a volunteer team, such as the one at the Courtyard in Hereford, may be recruiting.
+  - Go to an audio-described performance with a headset to hear how it is done.
+  - If you want grounding first, try a short course such as UCL's one-day course on theater audio description or the online course from Royal Holloway, supported by VocalEyes, which is free with limited
+    access.
+  links:
+  - label: 'The Courtyard, Hereford: audio description volunteers'
+    url: https://www.courtyard.org.uk/?p=41471
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Chichester Festival Theatre: the role of an audio describer'
+    url: https://www.cft.org.uk/news/volunteers-week-the-role-of-an-audio-describer
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Metropolitan Washington Ear: audio description (Washington, DC area)'
+    url: https://washear.org/audio-description/
+    region: us
+    checked: '2026-12-27'
+  - label: 'American Council of the Blind, Audio Description Project: training'
+    url: https://adp.acb.org/education.html
+    region: us
+    checked: '2026-12-27'
+  seo_title: How to become a volunteer audio describer for theater
+  description: What a volunteer theater audio describer does, how the training and preparation work, and where to train or volunteer in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - Most of the work happens before the show. At the Courtyard in Hereford, describers watch a recording of the dress rehearsal and write notes that fit the natural pauses in the dialogue, plus introductory
+      notes read before the show and shorter notes for the interval (intermission). After a practice run, they narrate live through a headset, usually three to five days after the dress rehearsal.
+    - The commitment can be modest. The Courtyard's volunteer team, which had run for about 20 years when it recruited in 2023, meets about three times a year and covers three to five shows; two describers
+      share each show, one per act, and each member typically does one or two performances a year. New members get full training and shadow an experienced describer on their first show.
+    - The Courtyard looks for people who speak clearly and confidently into a microphone, react quickly to changes on stage and stay calm when things go wrong, and it also welcomes people who would rather
+      only write or only deliver. At Chichester Festival Theatre, one of the few theaters whose service is run by volunteers, the service also covers touch tours, exhibitions and brochures.
+    - In the US, the Metropolitan Washington Ear says a corps of its volunteers describes performances at major theaters in the Washington, DC, area. Its founder, Margaret Pfanstiehl, and her husband Cody
+      developed the technique in 1981.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Provider
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - The Courtyard Audio Description Association, Hereford
+        - Volunteer team; full training, then shadowing on your first show
+        - Free (volunteer role)
+      - - CenTraS at UCL, London
+        - One-day course on theater audio description, including writing an audio introduction; no date shown
+        - £145 (about $186) full rate
+      - - Royal Holloway, University of London, supported by VocalEyes (FutureLearn)
+        - Four weeks online, about three hours a week
+        - Free with limited access, or $79 (about £62) for full access and a certificate
+      - - Audio Description Project, American Council of the Blind
+        - Audio Description Institute, two virtual sessions a year; the page lists other US trainers
+        - Not shown on the page
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: What does a theater audio describer do?
+    a: Gives a live spoken commentary through headsets for blind and partially sighted audience members, describing the action, setting and costumes in the pauses in the dialogue, plus notes read before
+      the show.
+  - q: Do you need training to be an audio describer?
+    a: Yes, but volunteer teams often provide it. The Courtyard in Hereford gives full training and has new members shadow an experienced describer on their first show.
+  - q: How much time does volunteering as an audio describer take?
+    a: At the Courtyard, the team covers three to five shows a year and each member typically describes one or two performances, after watching the dress rehearsal recording and writing notes.
+  - q: Are audio describers paid?
+    a: Some are professionals, but some theaters use volunteers. Chichester Festival Theatre says its service is one of the few delivered by volunteers, and the Metropolitan Washington Ear's describers
+      are volunteers.
+  sources:
+  - label: The Courtyard, Hereford, audio description volunteer recruitment (posted 15 May 2023)
+    url: https://www.courtyard.org.uk/?p=41471
+    checked: '2026-12-27'
+  - label: 'Chichester Festival Theatre, Volunteers Week: The role of an audio describer (4 June 2024)'
+    url: https://www.cft.org.uk/news/volunteers-week-the-role-of-an-audio-describer
+    checked: '2026-12-27'
+  - label: Metropolitan Washington Ear, Audio description
+    url: https://washear.org/audio-description/
+    checked: '2026-12-27'
+  - label: Metropolitan Washington Ear, About
+    url: https://washear.org/about.html
+    checked: '2026-12-27'
+  - label: UCL, Accessible Theatre, Audio Description (one-day course)
+    url: https://www.ucl.ac.uk/lifelearning/courses/accessible-theatre-audio-description/
+    checked: '2026-12-27'
+  - label: FutureLearn, Creating Audio Description for Equality, Diversity and Inclusion
+    url: https://futurelearn.com/courses/creating-audio-description-for-equality-diversity-and-inclusion
+    checked: '2026-12-27'
+  - label: American Council of the Blind, Audio Description Project, Education
+    url: https://adp.acb.org/education.html
+    checked: '2026-12-27'
+  inspire:
+  - kind: read
+    person: Rita Tehan
+    line: She described live theater through headphones for blind and visually impaired audiences as a volunteer with the Metropolitan Washington Ear, previewing each show at least twice to take notes,
+      and was in her 25th year with the group.
+    title: Volunteer Reader Brings the Theatre to Life for Visually Impaired Patrons
+    outlet: Points of Light
+    url: https://www.pointsoflight.org/awards/volunteer-reader-brings-the-theatre-to-life-for-visually-impaired-patrons/
+    checked: '2026-12-27'
+  kit:
+  - name: Pocket notebook
+    why: for notes while watching a rehearsal
+    url: https://www.amazon.co.uk/s?k=pocket+notebook
+  - name: Stopwatch
+    why: for timing gaps in the dialogue when writing notes
+    url: https://www.amazon.co.uk/s?k=digital+stopwatch
+  related:
+  - volunteer-as-a-theatre-usher
+  - volunteer-for-a-talking-newspaper
+  - join-amateur-theatre
+  - volunteer-at-a-museum
+- id: try-biathlon
+  title: Try biathlon, skiing or running and rifle shooting
+  category: move
+  kind: skill
+  effort: demanding
+  cost: mid
+  time: days
+  setting: outdoors
+  company: others
+  regions:
+  - uk
+  - us
+  why: Biathlon pairs an endurance race with rifle shooting. Beyond snow, it is done on roller skis or on foot, and laser rifles mean some taster sessions need no licensed range.
+  start:
+  - Find a club or a try-it session; US Biathlon points to local clubs and its Try-It events, and British Biathlon says local clubs are the best route in, though the UK has only a few.
+  - In the US, US Biathlon suggests its free Basic Rifle Safety Course to get ready.
+  - If you are a runner, look for a running biathlon camp or a race with a novice clinic, which avoids having to learn to ski first.
+  links:
+  - label: 'British Biathlon Union: how to get into biathlon'
+    url: https://www.britishbiathlon.com/join-bbu/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'Glenmore Lodge: biathlon courses (Scotland)'
+    url: https://www.glenmorelodge.org.uk/other-sports/biathlon/
+    region: uk
+    checked: '2026-12-27'
+  - label: 'US Biathlon: Try Biathlon'
+    url: https://www.usbiathlon.org/try
+    region: us
+    checked: '2026-12-27'
+  - label: 'Craftsbury Outdoor Center: Running Biathlon for Beginners (Vermont)'
+    url: https://www.craftsbury.com/biathlon-camp-schedule/26-running-biathlon-for-beginners
+    region: us
+    checked: '2026-12-27'
+  safety: Biathlon uses rifles, so only shoot under supervision. US Biathlon's Try-It events with .22 rifles have trained coaches and range safety officers, and you sign a waiver first; Craftsbury's beginners'
+    camp includes rifle safety instruction. British Biathlon notes that laser rifles need no gun license or licensed range.
+  seo_title: 'How to try biathlon: clubs, camps and laser rifles'
+  description: How beginners can try biathlon on snow, roller skis or on foot, with laser or .22 rifles, plus clubs, camps and costs in the UK and US.
+  detail:
+  - h: What it's really like
+    p:
+    - You do not need snow to start. British Biathlon says cross-country ski clubs often teach roller skiing, on skis about 26 to 31 inches (66 to 79 cm) long with wheels at each end, used on tarmac. Glenmore
+      Lodge in Scotland built Britain's first roller-ski track and uses it, with a 50-meter shooting range, for biathlon courses where you learn prone and standing shooting and basic roller skiing.
+    - Live-rifle chances are limited in the UK, British Biathlon says, which is why laser rifles matter; they need no gun license or licensed range, so try-out sessions can run in more places. Gun clubs
+      with 50-meter ranges can also support training, and many hire out .22 sports rifles.
+    - In the US, Craftsbury Outdoor Center in Vermont runs a beginners' running biathlon camp for adult runners with little or no shooting experience. The fee covers a center rifle and ammunition, rifle
+      safety instruction, shooting and running coaching and a novice race. Its Singletrack Shootout races (August and October 2026) let you run or mountain bike instead of skiing, with a novice clinic and
+      club rifles.
+  - h: Ways in and what they cost
+    table:
+      head:
+      - Way in
+      - Format
+      - Cost (as last listed)
+      rows:
+      - - US Biathlon, Basic Rifle Safety Course
+        - Course the federation says gets you ready for a biathlon experience
+        - Free
+      - - Craftsbury Outdoor Center, Vermont, Running Biathlon for Beginners
+        - Four-day camp for adult runners; rifle, ammunition, coaching and a novice race included; last run August 2026
+        - $495 (about £387) programming fee; lodging and meals extra
+      - - Glenmore Lodge, Scotland, Discover Biathlon Beginner
+        - Four-day course; roller-ski track and 50-meter range
+        - Price not shown on the page
+      - - British Biathlon Union, Associate Member
+        - Membership; eligible for BBU prizes
+        - £25 (about $32); Full Member with insurance £55 (about $70)
+    after: Conversions are our arithmetic at 1 GBP = 1.28 USD.
+  faq:
+  - q: Can you do biathlon without skiing?
+    a: Yes. Craftsbury in Vermont runs running biathlon camps and races where you run or mountain bike, and in the UK biathletes train on roller skis on tarmac.
+  - q: Do you need a gun license to try biathlon?
+    a: Not with a laser rifle. British Biathlon says laser rifles need no gun license or licensed range. Try-It events in the US with .22 rifles have trained coaches and range safety officers.
+  - q: How do I find a biathlon club?
+    a: US Biathlon has a Find a Club page and suggests asking a local club about the next Try-It event. British Biathlon says the UK has only a few clubs and points to cross-country ski clubs for roller-ski
+      lessons.
+  - q: How much does it cost to try biathlon?
+    a: As last listed, US Biathlon's safety course is free, and Craftsbury's four-day beginners' camp is $495 (about £387) plus lodging and meals.
+  sources:
+  - label: British Biathlon Union, Join BBU and training
+    url: https://www.britishbiathlon.com/join-bbu/
+    checked: '2026-12-27'
+  - label: Glenmore Lodge, Roller Ski Track and Range
+    url: https://glenmorelodge.org.uk/?p=5977
+    checked: '2026-12-27'
+  - label: Glenmore Lodge, Biathlon courses
+    url: https://www.glenmorelodge.org.uk/other-sports/biathlon/
+    checked: '2026-12-27'
+  - label: US Biathlon, Try Biathlon
+    url: https://www.usbiathlon.org/try
+    checked: '2026-12-27'
+  - label: Craftsbury Outdoor Center, Running Biathlon for Beginners 2026
+    url: https://www.craftsbury.com/biathlon-camp-schedule/26-running-biathlon-for-beginners
+    checked: '2026-12-27'
+  - label: Craftsbury Outdoor Center, Biathlon events
+    url: https://craftsbury.com/biathlon-events
+    checked: '2026-12-27'
+  kit:
+  - name: Trail running shoes
+    why: for running biathlon on paths and singletrack
+    url: https://www.amazon.co.uk/s?k=trail+running+shoes
+  - name: Shooting mat
+    why: for practicing the prone position
+    url: https://www.amazon.co.uk/s?k=shooting+mat+prone
+  - name: Roller ski poles
+    why: cross-country poles with tips for tarmac
+    url: https://www.amazon.co.uk/s?k=roller+ski+poles
+  related:
+  - learn-cross-country-skiing
+  - try-target-shooting
+  - try-laser-run
+  - start-trail-running

@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-26)
+# Guidance engine report (2026-12-27)
 
-207 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
+209 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -65,6 +65,7 @@
 - American Family Physician 103(4) (Jonas and Arnold), summarizing the Wilderness Medical Society guideline (Wilderness Environ Med 2020;31(1):50-62), *Exercise-Associated Hyponatremia: Updated Guidelines from the Wilderness Medical Society* (2021). Opened 2026-11-23.
 - Sports Medicine 50(12), 2083-2110 (Bontemps, Vercruyssen, Gruet and Louis), *Downhill Running: What Are The Effects and How Can We Adapt? A Narrative Review* (2020). Opened 2026-12-11.
 - Medicine & Science in Sports & Exercise 41(7) (American College of Sports Medicine; Chodzko-Zajko, Proctor, Fiatarone Singh, Minson, Nigg, Salem and Skinner; copy hosted by NESCON, Universidade Federal de Minas Gerais), *American College of Sports Medicine position stand: Exercise and Physical Activity for Older Adults* (2009). Opened 2026-12-11.
+- British Journal of Sports Medicine 56(15) (Brooke-Wavell, Skelton and colleagues, for the Royal Osteoporosis Society; PubMed Central copy), *Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis* (2022). Opened 2026-12-27.
 
 **3. Governing body or route authority**
 - U.S. National Park Service (Shenandoah National Park), *Tick Safety* (2026). Opened 2026-12-24.
@@ -185,6 +186,7 @@
 - PARAS' 10 (Support Our Paras; plan prepared by P Company's Physical Training Instructor, as the event's FAQ page says), *PARAS'10 TAB Training Plan (PDF, undated; file in the 2019/09 uploads folder)* (2019). Opened 2026-12-17.
 - RNLI (Royal National Lifeboat Institution), *Coastal walking – Safety advice (page last updated November 2026)* (2026). Opened 2026-12-18.
 - Walk the Walk (organizer of The MoonWalk London; Jo Hughes Keast), *Walking Fit, Walking Safe! (25 February 2023)* (2023). Opened 2026-12-25.
+- Bone Health & Osteoporosis Foundation (US), *Be Bone Strong: Weight-Bearing and Muscle-Strengthening Exercises (last modified 11 December 2025)* (2025). Opened 2026-12-27.
 
 **2. Recognised coach or elite athlete**
 - British Mountaineering Council (Sarah Ridgway, international fell runner and guide), *12 tips for staying fit on the hills* (2026). Opened 2026-10-27.
@@ -251,6 +253,7 @@
 | core | 13 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon, lme-bighalf-medical, atc-peachtree-eas-2026 |
 | core | 13 | on the day | Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches. | greatrun-how-to-half, nhs-warm-up, nia-outdoor-safety |
 | core | 12 | progression | Every third or fourth week, ease back on volume to let your body absorb the work before building again; older runners and people under other stress may do best with every third week. | higdon-novice1, rc-down-weeks, bc-missing-weeks, meeusen-2013-overtraining |
+| core | 12 | body maintenance | If you have osteoporosis, have broken a bone through osteoporosis or are at high risk of fractures, ask your GP (family doctor) or a physiotherapist whether high-impact exercise is right for you before adding it, and avoid very high-impact moves such as landing from a height. | nhs-bones-65, bjsm-osteoporosis-consensus-2022, bhof-weight-bearing |
 | core | 12 | fuel and drink | Use your long sessions to practise exactly what you will eat and drink on the day, building up gradually so your stomach gets used to it. Nothing new on the day. | ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips, centurion-100-elements |
 | core | 12 | warning signs | In the hills, leave your route and expected return time with someone. In an emergency in the UK call 999 or 112 and ask for Police, then Mountain Rescue (911 in the US); if you have registered for emergency SMS, you can text 999. | mrew-safety, ms-hypothermia, pcta-safety-tips, ramblers-hill-tips |
 | core | 12 | on the day | Before walking on a beach or below cliffs, check the tide times (ask someone who knows the area if you cannot read a tide table), keep an eye on which way the tide is moving, and plan to be back on safe ground well before you could be cut off. Carry a charged phone. If you are cut off, stay where you are rather than going into the water, and call 999 and ask for the Coastguard. | rnli-tidal-wales-2026, swcpa-safety, wcp-safety, ncc-holy-island-crossing |
@@ -271,6 +274,7 @@
 | core | 10 | on the day | On training rides on the road, ride where drivers can see and expect you, in the same direction as the traffic. Look all around and give a clear signal before you move out, turn or change position, wear bright or light clothing by day and something reflective after dark, and use a white front light and a red rear light at night. In a group you may ride two abreast, but let drivers behind you overtake when it is safe. | dft-highway-code-cyclists, nhtsa-bicycle-safety |
 | core | 10 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking, cdc-intensity |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
+| core | 9 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises, bjsm-osteoporosis-consensus-2022 |
 | core | 9 | recovery | Keep a regular sleep routine through training, going to bed and getting up at around the same time each day; good sleep is part of recovery, and on multi-day trips a warm enough sleeping bag and mat matter more than people expect. | ea-pavey-marathon, bmc-long-distance, nhs-emm-sleep |
 | core | 9 | fuel and drink | On long days eat regularly on the move, a little and often from a variety of foods, rather than one big meal before you start. | bmc-hill-fit, issn-ultra-2019, cyclinguk-eat-long-ride |
 | core | 9 | feet | Train in the footwear you will use on the day and break new shoes in gradually. Wear moisture-wicking socks and change them if your feet sweat. | nhs-blisters, ea-pavey-marathon, bmc-long-distance |
@@ -333,8 +337,6 @@
 | core | 6 | before you start | To receive the Compostela you must walk at least 62 continuous miles (100 km) on one route to the cathedral in Santiago (124 miles, 200 km, by bike). Carry a pilgrim credential; if you walk only the minimum distance, get it stamped, with the date, at the start and end of each stage, even where you stamped the same place the night before. | pilgrims-office-compostela, xunta-credential-compostela |
 | core | 6 | before you start | Galicia's public pilgrim hostels cannot be booked; beds are given out on arrival, for one night only, with priority to pilgrims with physical limitations and then to walkers. Most private albergues and hotels take reservations, and popular routes get busy from May to September, so book ahead if you need a bed. | xunta-public-hostels, apoc-where-to-sleep |
 | core | 6 | before you start | Step up through shorter ultras before a 100 km. Vert.run's guide sets the starting point at one 50 km ultra behind you, or a steady history of four-hour-plus runs in the hills, with four to seven hours of running a week and a comfortable two-hour long run. | vert-100k, irunfar-rfp-ch2, cts-new-ultrarunner |
-| core | 5 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises |
-| core | 5 | body maintenance | If you have osteoporosis or a high risk of fractures, ask your GP (family doctor) whether high-impact exercise is right for you before adding it. | nhs-bones-65 |
 | supported | 3 | key session | With three days a week, swim once or twice working on technique, ride once at a steady pace and run twice, one easy and one a little faster. Regular sessions of 30 to 45 minutes are enough to start, rather than long, hard ones. | tri-ireland-first |
 
 ## Coverage by kind of challenge
