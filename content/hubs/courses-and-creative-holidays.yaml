@@ -37,6 +37,260 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: iona-abbey-singing-week
+  name: 'Singing Week at Iona Abbey'
+  provider: 'Iona Community'
+  place: 'Iona Abbey, Isle of Iona'
+  country: Scotland
+  continent: uk
+  subject: [music]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The page says it is for anyone who enjoys singing, regardless of experience or musical ability.'
+  offer: 'A six-night singing retreat at Iona Abbey, from 7 to 13 August 2027, led by Jane Bentley and Iain McLarty of the Wild Goose Resource Group and Gerardo Oberman from Argentina.'
+  price: 'From £960 (about $1,226) for an adult for the six nights. Half price, £480 (about $613), for eligible UK residents, including students and people on state benefits or a pension.'
+  note: 'The abbey has 21 guest rooms (single, twin, triple and family). Breakfast, lunch and dinner are included, and the meals are mainly vegetarian. You may be asked to share a room, particularly if you travel alone. The deposit is 20 percent and non-refundable, and nothing is refunded within six weeks of the start.'
+  link: {label: 'Iona Community: Singing Week 2027', url: 'https://iona.org.uk/event/singing-week-2027/', checked: '2026-12-28'}
+  activity: take-singing-lessons
+  price_checked: '2026-12-28'
+- id: seacourt-print-workshop-bangor
+  name: 'Printmaking courses and taster sessions'
+  provider: 'Seacourt Print Workshop'
+  place: 'The Old Bank, 75 Main Street, Bangor'
+  country: Northern Ireland
+  continent: uk
+  subject: [painting, heritage]
+  length: [day, weekend, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Courses range from first-time beginners to advanced; look for "introduction" or "beginner" in the title.'
+  offer: 'One-day workshops, evening tasters, weekends and courses of three to six weeks in etching, screen printing, wood engraving, lithography, linocut and letterpress. The 2027 list includes a six-week beginners'' Introduction to Printmaking (from 26 January), a plate lithography weekend (27 and 28 February) and a three-week reduction lino course (from 23 March).'
+  note: 'Our copies of the pages showed no prices, so check each course''s ticket page. The ticket page we opened gives a refund up to 14 days before the course and none after that.'
+  link: {label: 'Seacourt Print Workshop: Courses', url: 'https://seacourtprintworkshop.com/courses/', checked: '2026-12-28'}
+  more:
+  - {label: 'Seacourt: Photo Intaglio four-week course (ticket page)', url: 'https://www.tickettailor.com/events/seacourtprintworkshop/2525057', checked: '2026-12-28'}
+  activity: try-etching
+- id: musgrove-willows-basketry-somerset
+  name: 'Willow basket-making courses'
+  provider: 'Musgrove Willows'
+  place: 'Westonzoyland, near Bridgwater, Somerset'
+  country: England
+  continent: uk
+  subject: [heritage]
+  length: [day, week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Many of the one-day classes are labeled Beginner.'
+  offer: 'One-day willow basket classes, each labeled beginner or intermediate, plus a four-day summer school that is labeled intermediate, though its page also says it suits all weaving levels. The 2027 list runs from April to October; beginner days include a herb-gathering basket (8 April and 17 June), a round basket with a hoop handle (2 September) and a foraging basket (16 June and 21 October).'
+  price: 'One-day classes from £125 (about $160) to £135 (about $172). The four-day summer school, listed for 10 June 2027, is £450 (about $575), and you may pay up to £50 (about $64) more for materials.'
+  note: 'The course page says materials, lunch, tea and coffee are provided. Two beginner classes were fully booked when we looked. The summer school page does not mention accommodation.'
+  link: {label: 'Musgrove Willows: basketry courses', url: 'https://www.musgrovewillows.co.uk/products/category/courses/basketry/', checked: '2026-12-28'}
+  more:
+  - {label: 'Musgrove Willows: four-day summer school', url: 'https://www.musgrovewillows.co.uk/products/courses/basketry/summer-skills-week-round-and-oval-work-4-days/', checked: '2026-12-28'}
+  activity: weave-a-willow-basket
+  price_checked: '2026-12-28'
+- id: wee-kitchen-cookery-school-edinburgh
+  name: 'World and Scottish cookery classes'
+  provider: 'The Wee Kitchen Cookery School'
+  place: 'Leith, Edinburgh'
+  country: Scotland
+  continent: uk
+  subject: [food]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says classes are designed for all abilities.'
+  offer: 'Hands-on classes where you cook in pairs, with a different cuisine each time: traditional Scottish dishes, Sri Lankan curry, Korean, Sichuan, Greek street food and more. Classes were listed into April 2027, the later ones all traditional Scottish dishes.'
+  price: '£75 (about $96) for each class listed.'
+  note: 'The January classes in other cuisines were all sold out when we looked, while the Saturday morning Scottish classes had places. You bring your own drinks. The school links to gift vouchers on its site. The page does not say how long a class lasts.'
+  link: {label: 'The Wee Kitchen: cooking classes', url: 'https://www.theweekitchen.co.uk/', checked: '2026-12-28'}
+  activity: go-to-cookery-school
+  price_checked: '2026-12-28'
+- id: stitchtopia-knitting-and-stitching-holidays
+  name: 'Knitting, crochet and stitching holidays'
+  provider: 'Stitchtopia'
+  place: 'Weekends and tours in the UK, Ireland, Europe and beyond'
+  country: UK and Europe
+  continent: europe
+  subject: [textiles]
+  length: [weekend, week, longer]
+  stay: [residential]
+  offer: 'Weekend workshops and longer holidays for knitters, crocheters, embroiderers and quilters. The 2027 list includes a Fair Isle knitting and steeking weekend (23 April, 6 August and 26 November), knitting in County Kerry (23 April and 22 September), an embroidery retreat in Madeira (23 September) and a festive knitting trip to Tallinn (9 December).'
+  price: 'From, per person with two sharing: Fair Isle weekend £559 (about $714); Madeira embroidery, seven days, £1,879 (about $2,400); County Kerry knitting, eight days, £2,299 (about $2,937); Tallinn, six days, £1,479 (about $1,889).'
+  note: 'The listing says most trips include workshops with a kit, accommodation and some meals. It gives a skill level for few of the trips, and a single supplement applies if you travel alone, so check both on the page for the trip you like.'
+  link: {label: 'Stitchtopia: 2027 holidays', url: 'https://www.stitchtopia.co.uk/2027-holidays', checked: '2026-12-28'}
+  activity: learn-fair-isle-knitting
+  price_checked: '2026-12-28'
+- id: north-bennet-street-school-community-classes
+  name: 'Bookbinding and craft classes in Boston'
+  provider: 'North Bennet Street School'
+  place: '150 North Street, Boston, Massachusetts'
+  country: USA
+  continent: us
+  subject: [heritage, wood-metal, jewellery]
+  length: [weekend, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Bookbinding 101 needs no previous experience, and the school says its community classes are made for everyone, including people just starting out.'
+  offer: 'Community classes in book arts, woodworking, carpentry, jewelry making and musical instruments, up to a three-month furniture making intensive. One 2027 example is Bookbinding 101 on 8 and 9 May, two days from 8:30am to 4:30pm, in which you make a pamphlet, two multi-signature books and a box to hold them.'
+  price: 'Bookbinding 101 (8 and 9 May 2027): $300 (about £235).'
+  note: 'For Bookbinding 101 you bring a notebook and a pencil, and the other tools and supplies are provided. Check each class page for prerequisites.'
+  link: {label: 'North Bennet Street School: Community Education', url: 'https://nbss.edu/community-education/', checked: '2026-12-28'}
+  more:
+  - {label: 'North Bennet Street School: Bookbinding 101', url: 'https://nbss.edu/community-education/book-arts/bookbinding-101-2/', checked: '2026-12-28'}
+  activity: learn-bookbinding
+  price_checked: '2026-12-28'
+- id: appalachian-center-for-craft-workshops
+  name: 'Craft workshops at the Appalachian Center for Craft'
+  provider: 'Appalachian Center for Craft, Tennessee Tech'
+  place: 'Center Hill Lake, Smithville, Tennessee'
+  country: USA
+  continent: us
+  subject: [pottery, textiles, wood-metal, glass, painting]
+  length: [day, weekend, week, longer]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'Most listings state a level, and the pottery weekend is open to first-time potters.'
+  offer: 'One-day, weekend and weeklong workshops in clay, fibers, glass, wood, metals and blacksmithing, plus six-week series. For summer 2027 the week of 11 to 16 July includes overshot weaving, white oak baskets, Shaker chairs and linocut, and the weekend of 23 to 25 July includes an introduction to pottery on the wheel.'
+  price: 'Examples for 2027: Intro to Pottery on the Wheel weekend $440 (about £344); Shaker chairs week $755 (about £591). Room and board $130 (about £102) for a weekend or $325 (about £254) for a week. Materials are extra, estimated at $35 to $200 and collected on the last day.'
+  note: 'Registration for summer workshops was closed until 4 January 2027 when we looked. Refunds are available up to 30 days before the workshop, less a processing fee. Book at least three weeks ahead, as the center recommends.'
+  link: {label: 'Appalachian Center for Craft: Summer Workshops', url: 'https://www.tntech.edu/fine-arts/craftcenter/workshops.php', checked: '2026-12-28'}
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-28'
+- id: performing-songwriter-workshops-nashville
+  name: 'Songwriting workshops in Nashville'
+  provider: 'Performing Songwriter Creative Workshops'
+  place: 'Scarritt Bennett Center, Nashville, Tennessee'
+  country: USA
+  continent: us
+  subject: [music, writing]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The songwriting classes are for all levels of writers.'
+  offer: 'Small songwriting workshops led by working songwriters, with morning lessons, song feedback in the afternoon and a private 15-minute session with the teacher. When we looked, the 2027 workshop with Gretchen Peters (24 to 27 February) had one place left and the one with Jonatha Brooke (28 April to 1 May) had a few.'
+  price: 'Example: the August 2027 workshop with Beth Nielsen Chapman, already full, was listed at $1,495 (about £1,170), including a $495 (about £387) deposit.'
+  note: 'Most of the 2027 workshops were already full, and some are only for people who have been before. The example workshop is limited to 15, its deposit is non-refundable, and you book your own room at the center or nearby.'
+  link: {label: 'Performing Songwriter: Creative Workshops', url: 'https://performingsongwriter.com/creative-workshops/', checked: '2026-12-28'}
+  more:
+  - {label: 'Performing Songwriter: Beth Nielsen Chapman, August 2027', url: 'https://performingsongwriter.com/beth-nielsen-chapman-august-2027/', checked: '2026-12-28'}
+  activity: learn-songwriting
+  price_checked: '2026-12-28'
+- id: summer-fishtrap-wallowa-lake
+  name: 'Summer Fishtrap Gathering of Writers'
+  provider: 'Fishtrap'
+  place: 'Wallowa Lake Lodge, Oregon'
+  country: USA
+  continent: us
+  subject: [writing]
+  length: [week]
+  stay: [non-residential]
+  offer: 'A week of writing workshops at Wallowa Lake from 22 to 27 June 2027, in fiction, nonfiction, essay and poetry. The 2027 teachers include Erica Berry, Nina McConigley, Anis Mojgani, Derek Sheffield and Peter Stark.'
+  price: 'Weeklong workshop $1,025 (about £802), or $925 (about £724) for Fishtrappers. Summer Writer''s Salon $495 (about £387), or $445 (about £348) for Fishtrappers.'
+  note: 'Registration opens on 1 February 2027. Each weeklong workshop takes no more than 13 students. The Salon is the lower-priced way in, without a weeklong workshop. The fee does not include lodging or meals.'
+  link: {label: 'Fishtrap: Summer Fishtrap 2027', url: 'https://fishtrap.org/summer-fishtrap-2027/', checked: '2026-12-28'}
+  activity: take-a-creative-writing-course
+  price_checked: '2026-12-28'
+- id: chopping-block-culinary-boot-camp-chicago
+  name: 'Culinary Boot Camp 1'
+  provider: 'The Chopping Block'
+  place: '4747 N Lincoln, Chicago, Illinois'
+  country: USA
+  continent: us
+  subject: [food]
+  length: [week, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says it is designed for home cooks of all experience levels.'
+  offer: 'A five-day intensive cooking course, 9am to 5pm each day. Most 2027 sessions run Monday to Friday, with dates from January to November, including 15 to 19 February, 22 to 26 March and 24 to 28 May; three sessions are spread over about a month instead.'
+  price: '$2,200 (about £1,722).'
+  note: 'The page does not say what the fee includes or give cancellation terms, so ask about both before you book.'
+  link: {label: 'The Chopping Block: Culinary Boot Camp 1', url: 'https://www.thechoppingblock.com/boot-camps/culinary-1', checked: '2026-12-28'}
+  activity: go-to-cookery-school
+  price_checked: '2026-12-28'
+- id: alley-street-clay-club-pottery-retreat
+  name: 'One-week pottery retreat'
+  provider: 'Alley Street Clay Club'
+  place: 'Charlottetown, Prince Edward Island'
+  country: Canada
+  continent: canada
+  subject: [pottery]
+  length: [week]
+  stay: [residential]
+  offer: 'Five days of pottery instruction in Charlottetown from 11 to 17 July 2027, with six nights in a downtown hotel, two field trips and two yoga sessions.'
+  price: 'C$4,100 (about US$2,854 or £2,234) plus HST, with a non-refundable 25 percent deposit of C$1,025 (about US$714 or £559) plus HST.'
+  note: 'The package includes a single-occupancy room, breakfast and lunch each day, two group dinners and materials for up to six finished pieces. There are eight places. The page does not state a level, so ask if you are new to the wheel.'
+  link: {label: 'Alley Street Clay Club: 1-Week Pottery Retreat', url: 'https://alleystreetclayclub.ca/product/1-week-pottery-retreats/', checked: '2026-12-28'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-28'
+- id: vancouver-island-school-of-art-courses
+  name: 'Drawing and painting courses in Victoria'
+  provider: 'Vancouver Island School of Art'
+  place: '733 Johnson Street, Victoria, British Columbia'
+  country: Canada
+  continent: canada
+  subject: [painting]
+  length: [longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The winter list includes Drawing for the Absolute Beginner, in person on Tuesday mornings.'
+  offer: 'Weekly courses in drawing, painting, design and art history, some in person and some live online. The winter courses start between 12 and 15 January 2027, and workshops start on dates from 16 January to 10 April.'
+  price: 'C$595 (about US$414 or £324) for a 12-week course and C$275 (about US$191 or £150) for a six-week course. Workshops from C$75 (about US$52 or £41) to C$195 (about US$136 or £106).'
+  note: 'Each listing is marked in-person or online, so check before you book. The page''s schedule heading still said Winter 2026 when we looked, but every start date on it was in 2027.'
+  link: {label: 'Vancouver Island School of Art: Courses and workshops', url: 'https://www.vancouverislandschoolart.com/courses-workshops', checked: '2026-12-28'}
+  activity: learn-to-draw
+  price_checked: '2026-12-28'
+- id: threadwritten-embroidery-retreat-viana-portugal
+  name: 'Embroidery retreat in northern Portugal'
+  provider: 'ThreadWritten'
+  place: 'Viana do Castelo, Ponte de Lima and Porto'
+  country: Portugal
+  continent: europe
+  subject: [textiles]
+  length: [longer]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'Beginners are welcome, and so are people who do not stitch.'
+  offer: 'An eight-day embroidery and culture trip from 14 to 21 August 2027, starting and ending in Lisbon, with time in Viana do Castelo, Ponte de Lima and Porto.'
+  price: '$5,895 (about £4,615) in a shared twin room or $6,795 (about £5,319) in a single. The $1,000 (about £783) deposit is non-refundable.'
+  note: 'The price covers ground transport from Lisbon, hotels, most meals and embroidery supplies. The group is 8 to 10 people. The last three days may be rearranged around the local festival, whose schedule was not out when we looked.'
+  link: {label: 'ThreadWritten: Embroidery Retreat in Northern Portugal', url: 'https://threadwritten.com/viana', checked: '2026-12-28'}
+  activity: learn-embroidery
+  price_checked: '2026-12-28'
+- id: painting-holiday-italy-venice-watercolour
+  name: 'Venice watercolor week'
+  provider: 'Painting Holiday Italy (The Retreat)'
+  place: 'Venice'
+  country: Italy
+  continent: europe
+  subject: [painting]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The page says it is suitable for beginners and intermediate painters.'
+  offer: 'Six nights in Venice from 6 to 12 October 2027, with daily watercolor classes led by a tutor named John, a guided walking tour and one free day. You stay in en-suite rooms in a historic monastery guesthouse.'
+  price: '€2,400 (about $2,567 or £2,009) per person in a twin or double, or €2,600 (about $2,781 or £2,177) in a single. The deposit is listed in pounds: £500 (about $639).'
+  note: 'Breakfast, evening meals and the art materials needed for the course are included. Flights and transfers are not. The balance is due 21 days before the start, and the cancellation policy is in a separate terms document.'
+  link: {label: 'Painting Holiday Italy: Venice Watercolour Adventure', url: 'https://paintingholidayitaly.com/course/06th-12th-october-2027-venice-watercolour-adventure/', checked: '2026-12-28'}
+  activity: go-on-a-painting-holiday
+  price_checked: '2026-12-28'
+- id: lospennato-guitar-making-berlin
+  name: 'Build your own electric guitar in Berlin'
+  provider: 'Lospennato Guitars'
+  place: 'Spandau Citadel, Berlin'
+  country: Germany
+  continent: europe
+  subject: [wood-metal, music]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'No previous experience is needed, in woodworking, electronics or guitar building.'
+  offer: 'A five-day guitar-making workshop, from 2pm to 7pm each day, for up to three people. The 2027 dates are 18 to 22 January, 14 to 18 April, 9 to 13 June, 11 to 15 August and 6 to 10 October, each with one or two places left when we looked.'
+  price: '€1,990 (about $2,128 or £1,666), tax included.'
+  note: 'The fee covers the woods for the body, neck and fretboard, the use of tools and machines, and an oil finish. You choose and pay for the pickups, electronics and hardware separately, and arrange your own room and meals.'
+  link: {label: 'Lospennato Guitars: guitar-making courses in Berlin', url: 'https://www.lospennatoguitars.com/', checked: '2026-12-28'}
+  activity: learn-guitar-making
+  price_checked: '2026-12-28'
 - id: royal-school-of-needlework-contemporary-goldwork
   name: Butterfly in Contemporary Goldwork
   provider: Royal School of Needlework
