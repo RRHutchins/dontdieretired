@@ -1,0 +1,1533 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; fourth of the breadth list, built 29 Dec 2026).
+# Every entry is made from an activity on the site (its own sourced `why`, a first step, its links and checked dates), so
+# nothing here is a new claim; two activities were written for it on 29 Dec 2026 (the Blackpool Tower Ballroom, Texas dance halls).
+# `see` is the activity's rough cost. Activities with UK and US classes are split one entry per country, each using only that
+# country's links; the `note` is the activity's own `why`, trimmed where a sentence belongs to one country only.
+id: learn-to-dance
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: learn-to-dance
+category: move
+label: Learn to dance
+h1: 'Learn to dance: classes, socials and places to go dancing'
+seo_title: 'Dance classes for adult beginners: ballroom, salsa, swing, tango, ceilidh, line dancing, ballet and more'
+description: Where adult beginners can learn to dance in the UK and US, from ballroom, salsa, swing and tango to ceilidhs, line dancing, ballet, tap and Bollywood, plus places to go dancing such as the Blackpool Tower Ballroom and Texas dance halls.
+lead: 'Many classes need no partner: pick a style, find a beginners'' class, and stay for the social dance.'
+intro:
+- Filter by kind of dance (partner dances, folk and traditional, studio and stage, styles from around the world, dance for fitness, or places to go dancing), by country or by roughly what it will cost you. The guide below compares the styles side by side.
+- Every entry comes from our own page about that style, written from the school's, society's, college's or venue's own page, or a listing of it, on the date shown. Class times, prices and terms change, so check their page before you go.
+activities:
+- go-to-a-folk-festival
+tags:
+- dance
+- dancing
+- dance classes
+- ballroom
+- salsa
+- swing dancing
+- Lindy Hop
+- tango
+- ceilidh
+- contra dance
+- line dancing
+- square dancing
+- ballet
+- tap
+- Zumba
+finder_title: Dance finder
+search_hint: Style, place or country
+noun_one: a dance class
+noun_many: dance classes
+none_text: Nothing matches those choices yet. Try any kind or any country.
+button_text: Open the dance finder
+chip_text: finder and guide to choosing a style
+back_text: Find another in the dance finder
+review_text: not run by, or checked with, the schools, societies, colleges or venues themselves.
+kit_text: Kit to compare before you buy
+about: We list a style or a place to dance only when we have a full page about it, written from the school's, society's, college's or venue's own page. Class times, terms and prices change, so their page is the one to trust. Being listed does not mean any school, society, college or venue endorses this site.
+safety: Start with a beginners' class and build up; if you are unsure whether a class suits you, check with your doctor (GP in the UK), as City Lit suggests. Wear the shoes your class asks for, as several of the schools we list warn that grippy rubber soles can stick to the floor, and bring water.
+facets:
+  continent:
+    europe: Europe
+    north-america: North America
+  type:
+    partner: Partner dances
+    folk: Folk, country and traditional
+    studio: Studio and stage
+    world: Styles from around the world
+    fitness: Dance for fitness and fun
+    go: Places to go dancing, and dance to watch
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: ballroom-and-latin-uk
+  name: Ballroom and Latin (UK)
+  type: partner
+  place: Teachers and adult-education colleges across the UK, such as City Lit in London
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Search the ISTD's Find a Dance Teacher directory for Modern Ballroom or Latin American with the Adults filter, or look at your local adult-education college.
+  note: A waltz or a cha-cha is a small piece of choreography you improvise with another person in time to music, and a handful of steps is enough to get round a floor. Many beginners' classes take people who arrive without a partner and have you dance with different members of the class.
+  activity: take-a-ballroom-class
+  link:
+    label: ISTD Find a Dance Teacher (Imperial Society of Teachers of Dancing directory, filter by genre and Adults)
+    url: https://dt.istd.org/find-a-dance-teacher/
+    checked: '2026-11-11'
+  more:
+  - label: 'City Lit, London: Ballroom and Latin for beginners (adult-education college)'
+    url: https://www.citylit.ac.uk/courses/ballroom-and-latin-beginners
+    checked: '2026-11-11'
+- id: ballroom-and-latin-us
+  name: Ballroom and Latin (US)
+  type: partner
+  place: USA Dance chapters across the US
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Find a USA Dance chapter near you and turn up to a chapter social, where a one-hour group lesson usually comes first.
+  note: A waltz or a cha-cha is a small piece of choreography you improvise with another person in time to music, and a handful of steps is enough to get round a floor. Many beginners' classes take people who arrive without a partner and have you dance with different members of the class.
+  activity: take-a-ballroom-class
+  link:
+    label: 'USA Dance: How to Get Started Dancing'
+    url: https://usadance.org/page/HowtoGetStartedDancing
+    checked: '2026-11-11'
+  more:
+  - label: 'USA Dance: Chapters, with a Find a Chapter link'
+    url: https://usadance.org/page/Chapters
+    checked: '2026-11-11'
+- id: salsa-uk
+  name: Salsa (UK)
+  type: partner
+  place: Colleges and weekly class nights, such as City Lit in London and Club Salsa in Cambridge
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book a short beginners' course at an adult-education college or go to a weekly class night. You do not need to bring a partner.
+  note: Salsa is a social dance, and beginners' classes are taught in a group with partners rotating, so you can turn up alone. A short course teaches the basic steps, timing, leading and following, and simple turn patterns, and salsa nights then give you somewhere to use them.
+  activity: learn-salsa
+  link:
+    label: 'City Lit: Salsa dance, beginners (London)'
+    url: https://www.citylit.ac.uk/courses/salsa-dance-beginners/ddp041-2526
+    checked: '2026-12-15'
+  more:
+  - label: 'SalsaVida: Monday Salsa at Club Salsa Cambridge (drop-in class and social)'
+    url: https://salsavida.com/event/united-kingdom/england/cambridge-england/monday-salsa-at-club-salsa-cambridge/
+    checked: '2026-12-15'
+- id: salsa-us
+  name: Salsa (US)
+  type: partner
+  place: Community colleges, adult education and salsa nights, such as Portland in Oregon, Topsham in Maine and The Beat in Berkeley
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book a short beginners' course at a community college or adult-education program, or a weekly class night. You do not need to bring a partner.
+  note: Salsa is a social dance, and beginners' classes are taught in a group with partners rotating, so you can turn up alone. A short course teaches the basic steps, timing, leading and following, and simple turn patterns, and salsa nights then give you somewhere to use them.
+  activity: learn-salsa
+  link:
+    label: 'Portland Community College: Salsa Beginners, non-credit (Oregon)'
+    url: https://www.pcc.edu/schedule/winter/dan/9dan601w
+    checked: '2026-12-15'
+  more:
+  - label: 'Merrymeeting Adult Education: Cuban Salsa, Beginners (Topsham, Maine)'
+    url: https://merrymeeting.maineadulted.com/course/cuban-salsa-beginners
+    checked: '2026-12-15'
+  - label: 'SalsaVida: The Salsa Bar at The Beat (Berkeley, California)'
+    url: https://www.salsavida.com/event/sf-bay-area/berkeley/the-salsa-bar/
+    checked: '2026-12-15'
+- id: bachata-uk
+  name: Bachata (UK)
+  type: partner
+  place: Dance schools such as City Academy in London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a beginners' bachata course or one-hour taster at a dance studio or adult-education college.
+  note: Bachata is a partner dance from the Dominican Republic, a slow, romantic dance with simple, straightforward basic steps. Short beginners' courses run in dance studios and colleges, and some group classes rotate partners so you can turn up on your own.
+  activity: learn-bachata
+  link:
+    label: 'City Academy: Bachata Beginners (London)'
+    url: https://www.city-academy.com/bachata-dance-workshop
+    checked: '2026-11-13'
+- id: bachata-us
+  name: Bachata (US)
+  type: partner
+  place: Dance studios such as Dance With Me in New York
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a beginners' bachata course or one-hour taster at a dance studio or adult-education college.
+  note: Bachata is a partner dance from the Dominican Republic, a slow, romantic dance with simple, straightforward basic steps. Short beginners' courses run in dance studios and colleges, and some group classes rotate partners so you can turn up on your own.
+  activity: learn-bachata
+  link:
+    label: 'Dance With Me: bachata classes (New York)'
+    url: https://dancewithmeusa.com/midtown-new-york-manhattan-dance-studio/bachata-classes/
+    checked: '2026-11-13'
+- id: kizomba-uk
+  name: Kizomba (UK)
+  type: partner
+  place: Weekly class nights, such as the London Kizomba School in Brixton
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a beginners' class, often the first class of a weekly night that ends with a social dance. You do not need a partner.
+  note: Kizomba is a slow, close-embrace partner dance from Angola, led through small shifts of the chest rather than the arms. It is built on walking with the bass line, with no spins or fast footwork, so the steps come quickly and the connection takes longer.
+  activity: learn-kizomba
+  link:
+    label: 'London Kizomba School: Monday classes and social at Brixton Jamm'
+    url: https://www.designmynight.com/london/bars/brixton/brixton-jamm/london-kizomba-school
+    checked: '2026-11-18'
+- id: kizomba-us
+  name: Kizomba (US)
+  type: partner
+  place: Studios such as Dance With Me (six states) and Piel Canela in New York
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a beginners' class, often the first class of a weekly night that ends with a social dance. You do not need a partner.
+  note: Kizomba is a slow, close-embrace partner dance from Angola, led through small shifts of the chest rather than the arms. It is built on walking with the bass line, with no spins or fast footwork, so the steps come quickly and the connection takes longer.
+  activity: learn-kizomba
+  link:
+    label: 'Dance With Me: what is kizomba (studios in six US states)'
+    url: https://dancewithmeusa.com/what-is-kizomba-dance/
+    checked: '2026-11-18'
+  more:
+  - label: 'Piel Canela Dance School: Kizomba-Semba classes (New York)'
+    url: https://coursehorse.com/nyc/classes/performing-arts/dance/more-dance/other-dance/kizomba-semba-level-2
+    checked: '2026-11-18'
+- id: lindy-hop-and-swing-uk
+  name: Lindy Hop and swing (UK)
+  type: partner
+  place: Swing schools and colleges, such as Swing Patrol and City Lit in London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a beginners' class at a swing dance school such as Swing Patrol. You do not need a partner.
+  note: Lindy Hop is the partnered swing dance that grew up in Harlem's Black communities in the 1920s and 1930s, danced to jazz. Beginners' classes rotate partners and many are drop-in, so you can turn up alone on any week.
+  activity: learn-swing-dancing
+  link:
+    label: 'Swing Patrol: about classes, levels and prices (London)'
+    url: https://www.swingpatrol.co.uk/about-classes/
+    checked: '2026-12-16'
+  more:
+  - label: 'Bishopsgate Institute: Dance in a Day, Lindy Hop with Swing Patrol (London)'
+    url: https://www.bishopsgate.org.uk/whats-on/activity/dance-in-a-day-lindy-hop
+    checked: '2026-12-16'
+  - label: 'City Lit: Solo swing and jive, general (London)'
+    url: https://www.citylit.ac.uk/courses/solo-swing-and-jive-general
+    checked: '2026-12-16'
+- id: lindy-hop-and-swing-us
+  name: Lindy Hop and swing (US)
+  type: partner
+  place: Swing dance societies and community colleges, such as Houston and Portland
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a beginners' class at a swing dance society such as Houston's, or a community college course. You do not need a partner.
+  note: Lindy Hop is the partnered swing dance that grew up in Harlem's Black communities in the 1920s and 1930s, danced to jazz. Beginners' classes rotate partners and many are drop-in, so you can turn up alone on any week.
+  activity: learn-swing-dancing
+  link:
+    label: 'Portland Community College: Lindy Hop Beginners (Oregon)'
+    url: https://www.pcc.edu/schedule/winter/dan/9dan620l
+    checked: '2026-12-16'
+  more:
+  - label: 'Houston Swing Dance Society: book classes (Texas)'
+    url: https://www.hsds.org/book-classes
+    checked: '2026-12-16'
+- id: west-coast-swing-uk
+  name: West Coast Swing (UK)
+  type: partner
+  place: Swing clubs and Meetup groups, such as Bristol City Swing
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a beginners course or a weekly class at a swing dance club or dance school; the beginner courses we list say no partner is needed.
+  note: West Coast Swing is a smooth partner dance danced in a narrow slot to pop and R&B, slower and more relaxed than jive or East Coast Swing. The follower is encouraged to interpret the music too, so it feels like a conversation rather than a routine.
+  activity: learn-west-coast-swing
+  link:
+    label: 'Bristol City Swing: West Coast Swing beginner course'
+    url: https://goteamup.com/p/9981203-bristol-city-swing/courses/132784
+    checked: '2026-11-22'
+  more:
+  - label: 'Meetup: West Coast Swing groups in the UK'
+    url: https://www.meetup.com/topics/west-coast-swing/gb/
+    checked: '2026-11-22'
+  - label: 'World Swing Dance Council: The Evolution of West Coast Swing (PDF)'
+    url: https://www.worldsdc.com/wp-content/uploads/2022/03/Article-Evolution-of-WCS.pdf
+    checked: '2026-11-22'
+- id: west-coast-swing-us
+  name: West Coast Swing (US)
+  type: partner
+  place: Community colleges such as Portland and North Seattle
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a beginners course at a community college continuing-education program or a swing club; the beginner courses we list say no partner is needed.
+  note: West Coast Swing is a smooth partner dance danced in a narrow slot to pop and R&B, slower and more relaxed than jive or East Coast Swing. The follower is encouraged to interpret the music too, so it feels like a conversation rather than a routine.
+  activity: learn-west-coast-swing
+  link:
+    label: 'Portland Community College: West Coast Swing Beginners (Oregon)'
+    url: https://www.pcc.edu/schedule/winter/dan/9dan601x
+    checked: '2026-11-22'
+  more:
+  - label: 'North Seattle College continuing education: West Coast Swing'
+    url: https://conted.northseattle.edu/node/97141
+    checked: '2026-11-22'
+  - label: 'World Swing Dance Council: The Evolution of West Coast Swing (PDF)'
+    url: https://www.worldsdc.com/wp-content/uploads/2022/03/Article-Evolution-of-WCS.pdf
+    checked: '2026-11-22'
+- id: modern-jive-ceroc-and-leroc
+  name: Modern jive (Ceroc and LeRoc)
+  type: partner
+  place: Ceroc and LeRoc venues across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a Ceroc or LeRoc venue near you and turn up early on a beginners' night; neither asks you to book a single class.
+  note: Modern jive is a partner dance built for chart music, with simplified footwork, so beginners can dance a few moves the same evening. Most clubs teach a class, then let everyone dance, and you do not need to bring a partner.
+  activity: learn-modern-jive
+  link:
+    label: 'Ceroc: what is Ceroc'
+    url: https://www.ceroc.com/37/89/what-is-ceroc
+    checked: '2026-11-09'
+  more:
+  - label: 'Ceroc Bath: Batheaston New Village Hall (example evening and prices)'
+    url: https://www.ceroc.com/24/131/ceroc-bath-batheaston-new-village-hall?id=1065
+    checked: '2026-11-09'
+  - label: 'LeRoc: FAQs'
+    url: https://www.leroc.com/faqs
+    checked: '2026-11-09'
+- id: argentine-tango-uk
+  name: Argentine tango (UK)
+  type: partner
+  place: Classes and milongas such as City Lit and Tanguito in London and Yorkshire Dance in Leeds
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Try a one-day introduction or a drop-in beginners' class; Tanguito in Islington and Yorkshire Dance in Leeds run weekly drop-in classes. You do not need a partner.
+  note: Argentine tango is improvised in an embrace, so you learn to walk, pivot and listen to a partner rather than memorize a routine. Once you have the basics there is a whole evening culture to join, the milonga, with its own music, sets and silent invitations.
+  activity: learn-argentine-tango
+  link:
+    label: 'City Lit: Argentine Tango: introduction, one-day workshop (London)'
+    url: https://www.citylit.ac.uk/courses/argentine-tango-introduction
+    checked: '2026-12-16'
+  more:
+  - label: 'Tanguito: new to tango? Drop-in classes, práctica and milonga (Islington, London)'
+    url: https://tanguito.co.uk/new-to-tango/
+    checked: '2026-12-16'
+  - label: 'Yorkshire Dance: Argentine Tango and Milonga, Tuesday classes (Leeds)'
+    url: https://yorkshiredance.com/course/tango-and-milonga-class/
+    checked: '2026-12-16'
+- id: argentine-tango-us
+  name: Argentine tango (US)
+  type: partner
+  place: Community education and studios, such as Lexington and the Dance Complex in Massachusetts
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Try a beginners' series at a community-education program or dance studio, such as the Dance Complex in Cambridge, Massachusetts.
+  note: Argentine tango is improvised in an embrace, so you learn to walk, pivot and listen to a partner rather than memorize a routine. Once you have the basics there is a whole evening culture to join, the milonga, with its own music, sets and silent invitations.
+  activity: learn-argentine-tango
+  link:
+    label: 'Lexington Community Education: Argentine Tango with Laura Grandi (Massachusetts)'
+    url: https://lexingtoncommunityed.org/class/argentine-tango-with-laura-grandi-2/
+    checked: '2026-12-16'
+  more:
+  - label: 'The Dance Complex: Argentine Tango, Beginner Series (Cambridge, Massachusetts)'
+    url: https://www.dancecomplex.org/?p=10022342
+    checked: '2026-12-16'
+- id: ceilidh-uk
+  name: Ceilidhs and barn dances
+  type: folk
+  place: Clubs such as Edinburgh Ceilidh Club and London Ceilidh Club
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a regular dance near you through a club such as Edinburgh Ceilidh Club, and arrive in time for the beginners' session if there is one.
+  note: At a ceilidh or barn dance a caller walks the whole room through every figure before the band strikes up, so nobody needs to know a step in advance. You change partners all evening, which means arriving alone is perfectly normal.
+  activity: go-to-a-folk-dance
+  link:
+    label: Edinburgh Ceilidh Club at Summerhall, Tuesday ceilidhs (What's On in Edinburgh listing)
+    url: https://www.whatsoninedinburgh.co.uk/event/020805-the-ceilidh-club-at-summerhall
+    checked: '2026-11-26'
+  more:
+  - label: 'TRACS (Traditional Arts and Culture Scotland): caller-led cèilidh dance explained'
+    url: https://tracscotland.org/caller-led-ceilidh-dance/
+    checked: '2026-11-26'
+  - label: Royal Scottish Country Dance Society, What is a ceilidh
+    url: https://rscds.org/what-is-a-ceilidh/
+    checked: '2026-11-26'
+  - label: Ceder.net square dance club directory (US, UK and other countries)
+    url: https://www.ceder.net/clubdb/view.php?Page=3
+    checked: '2026-11-26'
+- id: contra-us
+  name: Contra dances
+  type: folk
+  place: Weekly and monthly dances listed by the Country Dance and Song Society
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a regular dance on the Country Dance and Song Society calendar, and arrive for the beginners' session; Country Dance New York runs its session for half an hour before the dancing starts.
+  note: At a contra dance a caller walks the whole room through every figure before the band strikes up, so nobody needs to know a step in advance. You change partners all evening, which means arriving alone is perfectly normal.
+  activity: go-to-a-folk-dance
+  link:
+    label: Country Dance and Song Society calendar of contra dances (US and Canada)
+    url: https://cdss.org/events/category/contra-dance/month/
+    checked: '2026-11-26'
+  more:
+  - label: Country Dance and Song Society calendar of English country dances (US)
+    url: https://cdss.org/events/category/english-country-dance/month/
+    checked: '2026-11-26'
+  - label: Country Dance New York, What is contra? (Saturday contra dances in New York City)
+    url: https://cdny.org/what-is-contra
+    checked: '2026-11-26'
+  - label: NEFFA, Contra dancing in Greater Boston (list of weekly and monthly series)
+    url: https://www.neffa.org/contra-dancing-in-greater-boston
+    checked: '2026-11-26'
+  - label: Ceder.net square dance club directory (US, UK and other countries)
+    url: https://www.ceder.net/clubdb/view.php?Page=3
+    checked: '2026-11-26'
+- id: scottish-country-dancing-uk
+  name: Scottish country dancing (UK)
+  type: folk
+  place: Royal Scottish Country Dance Society branches, such as Sheffield and London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look on the RSCDS site for a branch or group class near you; some, such as Sheffield, let you try the first class free.
+  note: Reels, jigs and strathspeys are danced in sets to lively music, with patterns you learn as you go. You do not need to bring a partner, and there are branches and groups in more than 50 countries.
+  activity: scottish-country-dancing
+  link:
+    label: 'RSCDS Sheffield: classes'
+    url: https://sites.google.com/view/rscds-sheffield/classes/general-information
+    checked: '2026-11-20'
+  more:
+  - label: 'RSCDS London: Euston beginners'' course'
+    url: https://www.rscdslondon.org.uk/euston-new-dancers/2026-beginners-resources
+    checked: '2026-11-20'
+  - label: 'RSCDS: new to Scottish country dancing'
+    url: https://rscds.org/get-involved/new-scottish-country-dancing
+    checked: '2026-11-20'
+- id: scottish-country-dancing-us
+  name: Scottish country dancing (US)
+  type: folk
+  place: RSCDS branches such as Boston and San Francisco
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look on the RSCDS site for a branch or group class near you, and say it is your first time.
+  note: Reels, jigs and strathspeys are danced in sets to lively music, with patterns you learn as you go. You do not need to bring a partner, and there are branches and groups in more than 50 countries.
+  activity: scottish-country-dancing
+  link:
+    label: 'RSCDS Boston Branch: classes in Massachusetts'
+    url: https://www.rscdsboston.org/class-massachusetts.html
+    checked: '2026-11-20'
+  more:
+  - label: 'RSCDS San Francisco Branch: FAQ for newcomers'
+    url: https://rscds-sf.org/faq/
+    checked: '2026-11-20'
+  - label: 'RSCDS: new to Scottish country dancing'
+    url: https://rscds.org/get-involved/new-scottish-country-dancing
+    checked: '2026-11-20'
+- id: square-dancing-uk
+  name: Square dancing (UK)
+  type: folk
+  place: Clubs on the British Association of American Square Dance Clubs list, such as Testvale Squares in Hampshire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a club through the BAASDC club list and ask when the next beginners' class starts. You do not need a partner.
+  note: In modern square dancing eight people form a square and move to a caller's instructions. Clubs teach from CALLERLAB's program lists, which it says are recognized throughout the world, so what you learn in one club works in another.
+  activity: try-square-dancing
+  link:
+    label: 'BAASDC: A-Z club details (UK)'
+    url: https://sites.google.com/view/uksquaredancing/clubs/a-z-club-details
+    checked: '2026-11-12'
+  more:
+  - label: 'BAASDC: looking for square dancing?'
+    url: https://sites.google.com/view/uksquaredancing/home/squares
+    checked: '2026-11-12'
+  - label: Testvale Squares (Totton, Hampshire)
+    url: https://testvalesquares.co.uk/
+    checked: '2026-11-12'
+- id: square-dancing-us
+  name: Square dancing (US)
+  type: folk
+  place: Clubs and regional councils, such as Tech Squares at MIT and Bluebonnet Squares in Texas
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a club through a regional council or club website and ask when the next beginners' class starts; both US clubs we looked at began theirs in September.
+  note: In modern square dancing eight people form a square and move to a caller's instructions. Clubs teach from CALLERLAB's program lists, which it says are recognized throughout the world, so what you learn in one club works in another.
+  activity: try-square-dancing
+  link:
+    label: 'California Council of Square Dancers: learn to dance'
+    url: https://squaredance.org/learn
+    checked: '2026-11-12'
+  more:
+  - label: 'Tech Squares at MIT: beginners (Massachusetts)'
+    url: https://www.mit.edu/~tech-squares/beginners.html
+    checked: '2026-11-12'
+  - label: 'Bluebonnet Squares: lessons (Spring, Texas)'
+    url: https://sites.google.com/view/bluebonnetsquareshouston/lessons
+    checked: '2026-11-12'
+- id: line-dancing-uk
+  name: Line dancing (UK)
+  type: folk
+  place: Adult-education classes such as Coventry, Bristol Folk House and Dance City in Newcastle
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a beginners' course at an adult-education service; Coventry's adult education runs five-week beginners' courses.
+  note: Line dancing needs no partner and no physical contact, and a first class teaches two or three short dances built from a few named steps such as the grapevine. Council and adult-education courses cost a few pounds a session.
+  activity: try-line-dancing
+  link:
+    label: 'Coventry adult education: Line Dancing Beginners, Central Hall'
+    url: https://www.coventry.gov.uk/directory-record/105257/line-dancing-beginners-central-hall
+    checked: '2026-11-08'
+  more:
+  - label: 'Bristol Folk House: Line Dance Beginners (evening class)'
+    url: https://www.bristolfolkhouse.co.uk/courses/print/21308
+    checked: '2026-11-08'
+  - label: 'Dance City: line dancing class for absolute beginners (Newcastle)'
+    url: https://www.dancecity.co.uk/class/295699/line-dancing-with-victoria-18
+    checked: '2026-11-08'
+- id: line-dancing-us
+  name: Line dancing (US)
+  type: folk
+  place: Parks and recreation classes and dance halls, such as Category 10 in Nashville
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a beginners' course at a community college or parks and recreation center, then try a free lesson at a dance hall such as Category 10 in Nashville.
+  note: Line dancing needs no partner and no physical contact, and a first class teaches two or three short dances built from a few named steps such as the grapevine.
+  activity: try-line-dancing
+  link:
+    label: 'Prince George Parks & Recreation: Line Dancing, Beginner (Virginia)'
+    url: https://www.active.com/prince-george-va/dance/classes/line-dancing-beginner-november-2026
+    checked: '2026-11-08'
+  more:
+  - label: 'Category 10 Nashville: free line dance lessons'
+    url: https://www.category10.com/?p=8183
+    checked: '2026-11-08'
+- id: morris-dancing-uk
+  name: Morris dancing (UK)
+  type: folk
+  place: Sides across England and beyond, found through the Morris Federation, the Morris Ring and Open Morris
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a side on the Morris Federation Teamfinder, the Morris Ring or Open Morris, and get in touch before you turn up.
+  note: Morris is a team dance with bells, sticks and handkerchiefs, and each style belongs to its own corner of England, from the Cotswolds to the Welsh border, Cheshire and Lancashire. Sides learn their dances in a hall over the winter and dance them out in summer, often at pubs and festivals, so joining gives you a team and a season.
+  activity: learn-morris-dancing
+  link:
+    label: 'Morris Federation: Teamfinder'
+    url: https://www.morrisfed.org.uk/teamfinder/
+    checked: '2026-11-12'
+  more:
+  - label: 'The Morris Ring: find a side near you'
+    url: https://themorrisring.org/find-side-near-you
+    checked: '2026-11-12'
+  - label: 'Open Morris: member sides list'
+    url: https://open-morris.org/member-sides-list/
+    checked: '2026-11-12'
+- id: morris-dancing-us
+  name: Morris dancing (US)
+  type: folk
+  place: Morris teams across the US, such as those of the Bay Area Country Dance Society
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a team on the morris teams map linked by the Country Dance and Song Society, and get in touch before you turn up.
+  note: Morris is a team dance with bells, sticks and handkerchiefs, and each style belongs to its own corner of England, from the Cotswolds to the Welsh border, Cheshire and Lancashire. Sides learn their dances in a hall over the winter and dance them out in summer, often at pubs and festivals, so joining gives you a team and a season.
+  activity: learn-morris-dancing
+  link:
+    label: 'Country Dance and Song Society: morris teams of the world map'
+    url: https://cdss.org/resources/dance_tradition/ritual-dance/morris-teams-of-the-world-map
+    checked: '2026-11-12'
+  more:
+  - label: 'Bay Area Country Dance Society: performance teams (California)'
+    url: https://bacds.org/teams
+    checked: '2026-11-12'
+- id: clog-dancing-uk
+  name: Clog dancing (UK)
+  type: folk
+  place: Clog teams such as Plymouth Clog, found through the Morris Federation
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Use the Morris Federation's Teamfinder to find a team that dances clog, and ask about taster sessions.
+  note: English clog dancing grew up in the Lancashire cotton mills and among the miners of Northumbria and Durham, with wooden-soled clogs beating out the rhythm. Beginners' classes will start you in borrowed clogs or hard-soled shoes.
+  activity: learn-clog-dancing
+  link:
+    label: 'Morris Federation: Teamfinder'
+    url: https://www.morrisfed.org.uk/teamfinder
+    checked: '2026-11-14'
+  more:
+  - label: 'Plymouth Clog: clog dancers (Just Plymouth listing)'
+    url: https://www.justplymouth.com/plymouth-clog/
+    checked: '2026-11-14'
+- id: clog-dancing-us
+  name: Clog dancing (US)
+  type: folk
+  place: Appalachian clogging classes, such as in Seattle and Ann Arbor
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a beginners' Appalachian clogging series at a community arts center or a school district's adult-education program.
+  note: America has its own percussive tradition in Appalachian clogging. Beginners' classes will start you in borrowed clogs or hard-soled shoes.
+  activity: learn-clog-dancing
+  link:
+    label: 'Eclectic Cloggers: Beginner Appalachian-Style Clogging Class (Seattle)'
+    url: https://phinneywood.com/event/beginner-appalachian-style-clogging-class-2/
+    checked: '2026-11-14'
+  more:
+  - label: 'Ann Arbor Public Schools: Appalachian Clogging for Beginners (Michigan)'
+    url: https://www.active.com/ann-arbor-mi/dance/classes/appalachian-clogging-for-beginners-2026
+    checked: '2026-11-14'
+- id: irish-dancing-uk
+  name: Irish dancing (UK)
+  type: folk
+  place: Comhaltas branches and classes such as Jig and a Swig in London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Ask your local Comhaltas branch or Irish cultural center about adult classes and céilís near you.
+  note: Irish dancing comes in two quite different forms, the social céilí and set dances done in groups to live reels and jigs, and step dancing, the footwork form danced in soft or hard shoes. Adult classes in both start from nothing, and a céilí needs no partner.
+  activity: learn-irish-dancing
+  link:
+    label: 'Comhaltas in Britain: Irish dancing and local branches'
+    url: https://www.comhaltas.co.uk/irish-dancing
+    checked: '2026-11-10'
+  more:
+  - label: 'Jig and a Swig, London: adult Irish dance classes'
+    url: https://bookwhen.com/jigandaswig
+    checked: '2026-11-10'
+- id: irish-dancing-us
+  name: Irish dancing (US)
+  type: folk
+  place: Irish cultural centers such as the Irish Arts Center in New York and the Irish American Heritage Center in Chicago
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Decide whether you want the social side (céilí and set dancing) or the footwork (step dancing), then ask an Irish cultural center about adult classes.
+  note: Irish dancing comes in two quite different forms, the social céilí and set dances done in groups to live reels and jigs, and step dancing, the footwork form danced in soft or hard shoes. Adult classes in both start from nothing, and a céilí needs no partner.
+  activity: learn-irish-dancing
+  link:
+    label: 'Irish Arts Center, New York: Step Dance I for beginners'
+    url: https://irishartscenter.org/event/step-dance-i-beginners-spring-2026-in-person
+    checked: '2026-11-10'
+  more:
+  - label: 'Irish American Heritage Center, Chicago: Celtic social dance'
+    url: https://irish-american.org/celtic-social-dance
+    checked: '2026-11-10'
+- id: highland-dancing-uk
+  name: Highland dancing (UK)
+  type: folk
+  place: Adult classes in Scotland, listed by TRACS
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find an adult or teen-and-adult beginners' class through a listing such as TRACS in Scotland.
+  note: Highland dancing is mainly a solo dance with intricate footwork, usually performed to the bagpipes at Highland Games, and its set dances include the Highland Fling and the Sword Dance. Adult classes run in Scotland and the US.
+  activity: learn-highland-dancing
+  link:
+    label: 'TRACS: regular traditional dance classes in Scotland, including adult Highland'
+    url: https://tracscotland.org/tdfs-regular-events
+    checked: '2026-11-16'
+  more:
+  - label: 'Royal Scottish Official Board of Highland Dancing: the world governing body'
+    url: https://rsobhd.net/
+    checked: '2026-11-16'
+- id: highland-dancing-us
+  name: Highland dancing (US)
+  type: folk
+  place: Scottish societies such as NHSCOT in New Hampshire
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find an adult or teen-and-adult beginners' class through a Scottish society, such as NHSCOT in Concord, New Hampshire.
+  note: Highland dancing is mainly a solo dance with intricate footwork, usually performed to the bagpipes at Highland Games, and its set dances include the Highland Fling and the Sword Dance. Adult classes run in Scotland and the US.
+  activity: learn-highland-dancing
+  link:
+    label: 'NHSCOT: Highland dance classes, including teen and adult beginners (Concord, New Hampshire)'
+    url: https://nhscot.org/?p=3169
+    checked: '2026-11-16'
+  more:
+  - label: 'Royal Scottish Official Board of Highland Dancing: the world governing body'
+    url: https://rsobhd.net/
+    checked: '2026-11-16'
+- id: greek-folk-dancing-uk
+  name: Greek folk dancing (UK)
+  type: folk
+  place: Community groups such as the Oxford Greek Dancing Group
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a Greek community dance group near you, such as the Oxford Greek Dancing Group, and ask whether the class suits beginners.
+  note: Greek dance classes travel the regions of Greece, from the mainland to the islands, and the Oxford group explains and translates the songs as well as teaching the steps.
+  activity: learn-greek-dancing
+  link:
+    label: Oxford Greek Dancing Group
+    url: https://wegottickets.com/OxfordGreekDancing
+    checked: '2026-12-11'
+  more:
+  - label: 'City Lit: Learning Greek through dance (London)'
+    url: https://www.citylit.ac.uk/blog/learning-greek-through-dance
+    checked: '2026-12-11'
+- id: greek-folk-dancing-us
+  name: Greek folk dancing (US)
+  type: folk
+  place: Community groups and colleges, such as Boston Lykeion Ellinidon and Queensborough Community College
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a Greek community dance group or an adult-education class, such as Boston Lykeion Ellinidon in Cambridge, Massachusetts.
+  note: Greek dance classes travel the regions of Greece, from the mainland to the islands. Community groups teach weekly, and at least one adult class needs no partner.
+  activity: learn-greek-dancing
+  link:
+    label: 'Boston Lykeion Ellinidon: Greek dance classes (Cambridge, Massachusetts)'
+    url: https://www.bostonlykeion.org/dance-classes/
+    checked: '2026-12-11'
+  more:
+  - label: 'Queensborough Community College: Adult Greek Dance Class (New York)'
+    url: https://www.qcc.cuny.edu/ce/courses/adult-greek-dance-class.html
+    checked: '2026-12-11'
+- id: hula
+  name: Hula
+  type: folk
+  place: Hawaiʻi and community colleges, such as the Royal Hawaiian Center in Waikīkī and Las Positas College in California
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Try a free or one-off lesson first, such as the free Tuesday hula lesson at the Royal Hawaiian Center in Waikīkī.
+  note: Before Hawaiian had a written form, hula was how stories and knowledge passed between generations, and dancers still use their hands and feet to tell a story. A class teaches the steps alongside the chants, the Hawaiian words and the history behind each dance.
+  activity: learn-hula
+  link:
+    label: 'Royal Hawaiian Center: free hula lessons (Honolulu)'
+    url: https://www.royalhawaiiancenter.com/events/hula-lessons
+    checked: '2026-11-22'
+  more:
+  - label: 'Kalani: Hawaiian cultural class series, Hula I (Puna, Hawaiʻi Island)'
+    url: https://kalani.com/hawaiian-cultural-classes
+    checked: '2026-11-22'
+  - label: 'Las Positas College Community Education: Introduction to Hula (California)'
+    url: https://communityed.laspositascollege.edu/laspositas/Course/Course.aspx?c=107
+    checked: '2026-11-22'
+- id: adult-ballet-uk
+  name: Adult ballet (UK)
+  type: studio
+  place: Colleges and ballet company schools, such as City Lit, English National Ballet and the Royal Conservatoire of Scotland
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Book a course that says it suits complete beginners, such as City Lit's or English National Ballet's Absolute Beginners.
+  note: A ballet class runs in the same order wherever you take it, from slow exercises holding the barre to turns and jumps in the center, and the steps have French names. Beginners' courses at colleges and ballet companies' own schools need no dance experience, and some come with a live pianist.
+  activity: learn-ballet-as-an-adult
+  link:
+    label: 'City Lit: ballet courses for beginners (London)'
+    url: https://www.citylit.ac.uk/courses/performing-arts/dance/ballet/beginners
+    checked: '2026-12-16'
+  more:
+  - label: 'Royal Conservatoire of Scotland: Adult Beginners Ballet (Glasgow)'
+    url: https://www.rcs.ac.uk/courses/adult-beginners-ballet/
+    checked: '2026-12-16'
+  - label: 'English National Ballet: Absolute Beginners classes (London)'
+    url: https://ballet.org.uk/event/absolute-beginners
+    checked: '2026-12-16'
+  - label: 'Royal Academy of Dance: Silver Swans, and how to find a class'
+    url: https://www.royalacademyofdance.org/dance-with-us/silverswans/become-a-silver-swan/
+    checked: '2026-12-16'
+- id: adult-ballet-us
+  name: Adult ballet (US)
+  type: studio
+  place: Ballet schools such as Brooklyn Ballet in New York and BalletMet in Columbus, Ohio
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book a course that says it suits complete beginners, such as Brooklyn Ballet's Adult Ballet Fundamental.
+  note: A ballet class runs in the same order wherever you take it, from slow exercises holding the barre to turns and jumps in the center, and the steps have French names. Beginners' courses at colleges and ballet companies' own schools need no dance experience.
+  activity: learn-ballet-as-an-adult
+  link:
+    label: 'Brooklyn Ballet: adult classes, including Adult Ballet Fundamental (New York)'
+    url: https://www.brooklynballet.org/school/adult-classes
+    checked: '2026-12-16'
+  more:
+  - label: 'BalletMet Academy: Adult Introduction to Ballet (Columbus, Ohio)'
+    url: https://www.balletmet.org/academy/adult-and-open-classes/
+    checked: '2026-12-16'
+  - label: 'Royal Academy of Dance: Silver Swans, and how to find a class'
+    url: https://www.royalacademyofdance.org/dance-with-us/silverswans/become-a-silver-swan/
+    checked: '2026-12-16'
+- id: tap-uk
+  name: Tap (UK)
+  type: studio
+  place: City Lit and Pineapple Dance Studios, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Book a short beginners'' course: City Lit runs ten- to twelve-week terms and Pineapple Dance Studios a six-week introduction.'
+  note: Tap turns your feet into a percussion instrument, so a first class is as much about rhythm and clean sounds as about steps. Beginners' courses start with a handful of named steps, such as the shuffle and the ball-change, and build them into a short routine.
+  activity: learn-tap-dancing
+  link:
+    label: 'City Lit: Tap dance, beginners (London)'
+    url: https://www.citylit.ac.uk/tap-dance-beginners
+    checked: '2026-12-16'
+  more:
+  - label: 'Pineapple Dance Studios: Introduction to Tap, six-week course (London)'
+    url: https://www.pineapple.uk.com/blogs/dance-courses-at-pineapple-dance-studios/introduction-to-tap-course-with-amy-ireland
+    checked: '2026-12-16'
+- id: tap-us
+  name: Tap (US)
+  type: studio
+  place: 92NY and Broadway Dance Center, New York
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: 92NY and Broadway Dance Center in New York run absolute-beginner classes; check the footwear rule before the first one.
+  note: Tap turns your feet into a percussion instrument, so a first class is as much about rhythm and clean sounds as about steps. Beginners' courses start with a handful of named steps, such as the shuffle and the ball-change, and build them into a short routine.
+  activity: learn-tap-dancing
+  link:
+    label: '92NY: Tap (Absolute Beginner), adult dance class (New York)'
+    url: https://www.92ny.org/class/tap-absolute-beginner
+    checked: '2026-12-16'
+  more:
+  - label: 'Broadway Dance Center: Absolute Beginner Workshops, including tap (New York)'
+    url: https://broadwaydancecenter.com/abw
+    checked: '2026-12-16'
+- id: jazz-dance-uk
+  name: Jazz dance (UK)
+  type: studio
+  place: City Lit and Pineapple Dance Studios, London
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Look for a beginners' jazz course at an adult-education college or a dance studio's introduction course.
+  note: 'Jazz dance draws on Broadway and commercial styles: kicks, turns, body isolations and syncopated rhythm. An adult beginners'' course starts with a warm-up and technique and builds up to a short routine you perform at the end of class.'
+  activity: learn-jazz-dance
+  link:
+    label: 'City Lit: Jazz dance: beginners (London)'
+    url: https://www.citylit.ac.uk/jazz-dance-beginners
+    checked: '2026-12-25'
+  more:
+  - label: 'Pineapple Dance Studios: Introduction to Jazz (6 weeks)'
+    url: https://pineapple.uk.com/blogs/dance-courses-at-pineapple-dance-studios/introduction-to-jazz-with-kat-elward-6-weeks
+    checked: '2026-12-25'
+- id: jazz-dance-us
+  name: Jazz dance (US)
+  type: studio
+  place: Broadway Dance Center and Dancewave, New York
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Look for a dance studio's absolute-beginner program, such as Broadway Dance Center's workshops.
+  note: 'Jazz dance draws on Broadway and commercial styles: kicks, turns, body isolations and syncopated rhythm. An adult beginners'' course starts with a warm-up and technique and builds up to a short routine you perform at the end of class.'
+  activity: learn-jazz-dance
+  link:
+    label: 'Broadway Dance Center: Absolute Beginner Workshops (New York)'
+    url: https://broadwaydancecenter.com/abw
+    checked: '2026-12-25'
+  more:
+  - label: 'Dancewave: adult dance program (Brooklyn)'
+    url: https://dancewave.org/adult-dance-program/
+    checked: '2026-12-25'
+- id: contemporary-dance-uk
+  name: Contemporary dance (UK)
+  type: studio
+  place: The Place and City Lit, London
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Book a taster or a single beginners' class first, then a term course; The Place asks you to enroll for the whole term.
+  note: Contemporary dance is often danced in bare feet or grip socks, and built on techniques such as Cunningham, with its curves, tilts and twists of the spine, and release, which ties movement to the breath. Adult beginners' courses at major dance houses start with simple movement and build to traveling across the floor and small jumps.
+  activity: learn-contemporary-dance
+  link:
+    label: 'The Place, London: Contemporary Introduction (adult beginners)'
+    url: https://theplace.org.uk/classes-courses/c-c-26-27-contemporary-introduction-sarah-miller
+    checked: '2026-11-10'
+  more:
+  - label: 'City Lit, London: Contemporary dance, beginners'
+    url: https://www.citylit.ac.uk/courses/contemporary-dance-beginners
+    checked: '2026-11-10'
+- id: contemporary-dance-us
+  name: Contemporary dance (US)
+  type: studio
+  place: Ailey Extension, New York
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book a single beginners' class first to see whether the style suits you.
+  note: Contemporary dance is often danced in bare feet or grip socks, and built on techniques such as Cunningham, with its curves, tilts and twists of the spine, and release, which ties movement to the breath. Adult beginners' courses at major dance houses start with simple movement and build to traveling across the floor and small jumps.
+  activity: learn-contemporary-dance
+  link:
+    label: 'Ailey Extension, New York: classes for beginners'
+    url: https://ailey.org/classes/beginners
+    checked: '2026-11-10'
+- id: hip-hop-uk
+  name: Hip hop (UK)
+  type: studio
+  place: Pineapple Dance Studios, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a course labeled beginner or introduction, such as Pineapple's six-week Introduction to Hip Hop.
+  note: Hip hop classes for beginners start with grooves, body isolations and musical timing rather than tricks, and some teach the history and culture of the form alongside the steps. Short courses of six to eight weekly classes are written for people who have never danced before.
+  activity: learn-hip-hop-dance
+  link:
+    label: 'Pineapple Dance Studios: Introduction to Hip Hop with Tiger Heslop (London)'
+    url: https://www.pineapple.uk.com/blogs/dance-courses-at-pineapple-dance-studios/introduction-to-hip-hop-with-tiger-heslop-6-weeks
+    checked: '2026-11-17'
+- id: hip-hop-us
+  name: Hip hop (US)
+  type: studio
+  place: Stanford Continuing Studies and the SCERA Center for the Arts
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a course labeled beginner or introduction at a dance studio, an arts center or a college continuing-education program.
+  note: Hip hop classes for beginners start with grooves, body isolations and musical timing rather than tricks, and some teach the history and culture of the form alongside the steps. Short courses of six to eight weekly classes are written for people who have never danced before.
+  activity: learn-hip-hop-dance
+  link:
+    label: 'Stanford Continuing Studies: Introduction to Hip Hop Dance'
+    url: https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-hip-hop-dance/20261_DAN-33
+    checked: '2026-11-17'
+  more:
+  - label: 'SCERA Center for the Arts: Adult Hip Hop, Beginning'
+    url: https://scera.org/events/adult-hip-hop-beginning/
+    checked: '2026-11-17'
+- id: musical-theater-uk
+  name: Musical theater (UK)
+  type: studio
+  place: City Academy, London
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Look for an adult beginners' class that teaches singing, acting and dance, as many "musical theater" courses are singing-only.
+  note: A musical theater class has you singing, acting and dancing in the same evening, learning to act through a song and then putting a number on its feet with the group. Beginners' courses ask for no experience and often end with an informal showcase for family and friends.
+  activity: take-a-musical-theatre-class
+  link:
+    label: 'City Academy: Musical Theatre Beginners (London)'
+    url: https://www.city-academy.com/musical-theatre-beginners
+    checked: '2026-12-10'
+- id: musical-theater-us
+  name: Musical theater (US)
+  type: studio
+  place: Broward Center in Fort Lauderdale and HB Studio in New York
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Look for an adult beginners' class that teaches singing, acting and dance, as many "musical theater" courses are singing-only.
+  note: A musical theater class has you singing, acting and dancing in the same evening, learning to act through a song and then putting a number on its feet with the group. Beginners' courses ask for no experience and often end with an informal showcase for family and friends.
+  activity: take-a-musical-theatre-class
+  link:
+    label: 'Broward Center for the Performing Arts: adult classes, including Adult Musical Theater Experience (Fort Lauderdale)'
+    url: https://browardcenter.org/classes/adults
+    checked: '2026-12-10'
+  more:
+  - label: 'HB Studio: musical theater and performance classes (New York)'
+    url: https://hbstudio.coursestorm.com/category/musical-theater-performance
+    checked: '2026-12-10'
+- id: flamenco-uk
+  name: Flamenco (UK)
+  type: world
+  place: City Lit in London and Buckinghamshire Adult Learning
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Book a beginners' course at an adult-education college or a dance studio; City Lit and Buckinghamshire Adult Learning both run them.
+  note: Flamenco is built on rhythm. Beginners learn to clap the compás, the pulse of the music, and then put footwork, arm movements and turns together into short dances.
+  activity: learn-flamenco
+  link:
+    label: 'City Lit: Flamenco: beginners (London)'
+    url: https://www.citylit.ac.uk/flamenco-beginners
+    checked: '2026-11-09'
+  more:
+  - label: 'Buckinghamshire Adult Learning: Flamenco Dancing for Beginners (Amersham)'
+    url: https://adultlearningbc.ac.uk/courses/flamenco-dancing-for-beginners-muda00126273amb/
+    checked: '2026-11-09'
+- id: flamenco-us
+  name: Flamenco (US)
+  type: world
+  place: CityDance in Washington, DC, and Ballet Hispánico in New York
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book a beginners' course at a dance studio, such as CityDance's Beginner Flamenco in Washington, DC.
+  note: Flamenco is built on rhythm. Beginners learn to clap the compás, the pulse of the music, and then put footwork, arm movements and turns together into short dances.
+  activity: learn-flamenco
+  link:
+    label: 'CityDance: Beginner Flamenco (Washington, DC)'
+    url: https://www.citydance.net/classes/beginner-flamenco-13-week-fall-winter-session/
+    checked: '2026-11-09'
+  more:
+  - label: 'Ballet Hispánico School: adult classes, including flamenco (New York)'
+    url: https://www.ballethispanico.org/school/adult-classes
+    checked: '2026-11-09'
+- id: belly-dance-uk
+  name: Belly dance (UK)
+  type: world
+  place: City Academy in London and Surrey Adult Learning
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Try a one-off workshop or a short course from an adult-learning service or dance school.
+  note: Belly dance comes from the Middle East and North Africa, and beginners' classes cover footwork, basic steps and combinations, sometimes with skirt work or a prop. Classes are low-impact and usually danced in bare feet.
+  activity: learn-belly-dancing
+  link:
+    label: 'City Academy, London: Belly dance classes for beginners'
+    url: https://www.city-academy.com/belly-dance-classes-beginners
+    checked: '2026-11-10'
+  more:
+  - label: 'Surrey Adult Learning: Belly Dance, All Abilities'
+    url: https://www.surreycc.gov.uk/schools-and-learning/adult-learning/courses/overview?id=58900
+    checked: '2026-11-10'
+- id: belly-dance-us
+  name: Belly dance (US)
+  type: world
+  place: Parks and recreation classes, such as in Mesa, Arizona
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Try a one-off workshop or a short course from a dance school or parks department.
+  note: Belly dance comes from the Middle East and North Africa, and beginners' classes cover footwork, basic steps and combinations, sometimes with skirt work or a prop. Classes are low-impact and usually danced in bare feet.
+  activity: learn-belly-dancing
+  link:
+    label: 'Mesa, Arizona (ActiveNet): Belly Dance Basics'
+    url: https://www.active.com/mesa-az/dance/classes/belly-dance-basics-2026-110665816
+    checked: '2026-11-10'
+- id: bollywood-uk
+  name: Bollywood (UK)
+  type: world
+  place: Schools in Akademi's London directory and adult education such as Coventry
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a class through Akademi's directory of Bollywood dance schools or your council's adult education service.
+  note: Bollywood is the dance of Indian films, a mix that can draw on Kathak, Bharatanatyam, Bhangra and Garba as well as hip hop, Latin and jazz. Beginners' classes teach the hand movements, footwork and expressions, then put them together into routines to well-known film songs.
+  activity: learn-bollywood-dance
+  link:
+    label: 'Akademi: Bollywood dance schools in London'
+    url: https://www.akademi.co.uk/bollywood-london/
+    checked: '2026-11-17'
+  more:
+  - label: 'Coventry Adult Education: Bollywood Dance Beginners for Confidence'
+    url: https://www.coventry.gov.uk/directory-record/102521/bollywood-dance-beginners-for-confidence
+    checked: '2026-11-17'
+- id: bollywood-us
+  name: Bollywood (US)
+  type: world
+  place: Recreation departments, such as the City of Redlands
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a class through a local recreation department, and check that it is pitched at beginners.
+  note: Bollywood is the dance of Indian films, a mix that can draw on Kathak, Bharatanatyam, Bhangra and Garba as well as hip hop, Latin and jazz. Beginners' classes teach the hand movements, footwork and expressions, then put them together into routines to well-known film songs.
+  activity: learn-bollywood-dance
+  link:
+    label: 'City of Redlands: Bollywood Dance for adults'
+    url: https://www.redlands.gov/?p=17689
+    checked: '2026-11-17'
+- id: bhangra-uk
+  name: Bhangra (UK)
+  type: world
+  place: Arts centers and theaters, such as the Lawrence Batley Theatre in Huddersfield
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a bhangra class at an arts center or a theater's community program.
+  note: Bhangra began as a Punjabi folk dance for the spring harvest, danced to the big two-sided dhol drum, and grew into British bhangra music in Southall in the 1970s. Beginners' classes teach the classic steps one at a time and put them together into short routines.
+  activity: learn-bhangra
+  link:
+    label: 'Lawrence Batley Theatre: Bhangra dance class (Huddersfield)'
+    url: https://www.thelbt.org/what-s-on/workshop/bhangra-dance-class/
+    checked: '2026-12-25'
+- id: bhangra-us
+  name: Bhangra (US)
+  type: world
+  place: Specialist schools such as NYC Bhangra
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a bhangra class at an arts center or a specialist school such as NYC Bhangra.
+  note: Bhangra began as a Punjabi folk dance for the spring harvest, danced to the big two-sided dhol drum, and grew into British bhangra music in Southall in the 1970s. Beginners' classes teach the classic steps one at a time and put them together into short routines.
+  activity: learn-bhangra
+  link:
+    label: 'NYC Bhangra: Bhangra Fitness Adult (Beginner), on CourseHorse'
+    url: https://coursehorse.com/nyc/classes/dance/bollywood-dance/bhangra-adult-beginner-2
+    checked: '2026-12-25'
+  more:
+  - label: 'Time Out New York: NYC Bhangra'
+    url: https://www.timeout.com/newyork/things-to-do/nyc-bhangra
+    checked: '2026-12-25'
+- id: kathak-and-bharatanatyam-uk
+  name: Kathak and Bharatanatyam (UK)
+  type: world
+  place: Amina Khayyam Dance Company in London, South Asian Arts in Leeds, and online with Akademi
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a class that says it suits newcomers, such as Amina Khayyam Dance Company's Saturday Kathak class in London, or try an online introduction first.
+  note: Kathak, from northern India, is built on intricate footwork and fast spins, while Bharatanatyam, from Tamil Nadu, tells stories through hand gestures, footwork and facial expression. Some studios run classes that welcome adults new to the form, and one London course asks only for an open mind and basic fitness.
+  activity: learn-indian-classical-dance
+  link:
+    label: 'Amina Khayyam Dance Company: adult Kathak classes (London)'
+    url: https://www.aminakhayyamdance.co.uk/classes
+    checked: '2026-12-11'
+  more:
+  - label: 'The Place: Introduction to Bharatanatyam with Akademi (online)'
+    url: https://theplace.org.uk/events/c-c-introduction-to-bharatanatyam-recorded-series
+    checked: '2026-12-11'
+  - label: 'South Asian Arts: Bharatanatyam dance classes (Leeds)'
+    url: https://www.saa-uk.org/education-learning/indian-dance-academy-bharatanatyam/bharatanatyam-dance-classes/
+    checked: '2026-12-11'
+- id: kathak-and-bharatanatyam-us
+  name: Kathak and Bharatanatyam (US)
+  type: world
+  place: Studios in Jamestown, New York, and Chicago
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Choose a style, then find a class that says it suits adults new to the form.
+  note: Kathak, from northern India, is built on intricate footwork and fast spins, while Bharatanatyam, from Tamil Nadu, tells stories through hand gestures, footwork and facial expression. Some studios run classes that welcome adults new to the form.
+  activity: learn-indian-classical-dance
+  link:
+    label: 'Sukanya Burman Dance: Teens and Adult Kathak Class (Jamestown, New York)'
+    url: https://site.corsizio.com/event/6a7f47123dcf3f1b503a0a55
+    checked: '2026-12-11'
+  more:
+  - label: 'See Chicago Dance: Adult Bharatanatyam Classes for adult beginners (Chicago)'
+    url: https://seechicagodance.com/node/40827
+    checked: '2026-12-11'
+- id: capoeira-uk
+  name: Capoeira (UK)
+  type: world
+  place: Schools such as the London School of Capoeira and South East Dance
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a beginners' course or a free first class at a capoeira school near you.
+  note: Capoeira is an Afro-Brazilian practice that UNESCO calls simultaneously a fight and a dance, played by two people inside a ring while everyone around them sings, claps and plays percussion. Classes teach the movement and, at some schools, the instruments and songs too.
+  activity: learn-capoeira
+  link:
+    label: 'London School of Capoeira: start your journey'
+    url: https://olive-falcon-pkg2.squarespace.com/start-your-journey
+    checked: '2026-11-16'
+  more:
+  - label: 'South East Dance: Beginner''s Capoeira, autumn 2026'
+    url: https://southeastdance.org.uk/whats_on/beginners-capoeira-autumn-2026/
+    checked: '2026-11-16'
+  - label: 'UNESCO: Capoeira circle'
+    url: https://ich.unesco.org/RL/00892
+    checked: '2026-11-16'
+- id: capoeira-us
+  name: Capoeira (US)
+  type: world
+  place: Schools such as the Seattle Capoeira Center
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find a beginners' course or a free first class at a capoeira school near you.
+  note: Capoeira is an Afro-Brazilian practice that UNESCO calls simultaneously a fight and a dance, played by two people inside a ring while everyone around them sings, claps and plays percussion. Classes teach the movement and, at some schools, the instruments and songs too.
+  activity: learn-capoeira
+  link:
+    label: 'Seattle Capoeira Center: teen and adult capoeira'
+    url: https://seattlecapoeiracenter.com/teen-adult-capoeira/
+    checked: '2026-11-16'
+  more:
+  - label: 'UNESCO: Capoeira circle'
+    url: https://ich.unesco.org/RL/00892
+    checked: '2026-11-16'
+- id: zumba-and-zumba-gold-uk
+  name: Zumba and Zumba Gold (UK)
+  type: fitness
+  place: Council leisure centers, such as in Calderdale and Chelmsford
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Search the Find a Class tool on zumba.com, or look at your council leisure center's timetable; pick Zumba Gold for a gentler start.
+  note: Zumba is a dance workout to Latin and world music that swings between low-intensity and high-intensity moves. Zumba Gold keeps the same moves at a lower intensity, with easy-to-follow routines that work on balance, coordination and range of motion.
+  activity: try-zumba
+  link:
+    label: 'Calderdale Council: Zumba Gold (West Yorkshire)'
+    url: https://new.calderdale.gov.uk/sports/activities-and-classes/zumba-gold
+    checked: '2026-11-12'
+  more:
+  - label: 'Chelmsford City Council: dance classes at Riverside Leisure Centre (Essex)'
+    url: https://www.chelmsford.gov.uk/leisure-centres/what/exercise-classes/rlc-classes/dance-classes-at-riverside/
+    checked: '2026-11-12'
+  - label: 'Zumba: class types and Find a Class'
+    url: https://www.zumba.com/class
+    checked: '2026-11-12'
+- id: zumba-and-zumba-gold-us
+  name: Zumba and Zumba Gold (US)
+  type: fitness
+  place: Parks departments and YMCAs, such as McMinnville in Oregon
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Search the Find a Class tool on zumba.com, or look at your parks department's or YMCA's timetable; pick Zumba Gold for a gentler start.
+  note: Zumba is a dance workout to Latin and world music that swings between low-intensity and high-intensity moves. Zumba Gold keeps the same moves at a lower intensity, with easy-to-follow routines that work on balance, coordination and range of motion.
+  activity: try-zumba
+  link:
+    label: 'City of McMinnville Parks and Recreation: Zumba Gold (Oregon)'
+    url: https://www.mcminnvilleoregon.gov/parksrec/page/zumba-gold
+    checked: '2026-11-12'
+  more:
+  - label: 'YMCA of the North: dance classes'
+    url: https://www.ymcanorth.org/health__fitness/free_group_exercise_classes/dance_classes
+    checked: '2026-11-12'
+  - label: 'Zumba: class types and Find a Class'
+    url: https://www.zumba.com/class
+    checked: '2026-11-12'
+- id: hula-hoop-dance-uk
+  name: Hula hoop dance (UK)
+  type: fitness
+  place: City Lit, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a beginners' hoop class at an adult-education college, and check whether hoops are provided.
+  note: Hoop dance turns the playground hula hoop into a mix of tricks and movement to music, with the hoop on your body, arms and legs and tricks off the body too. Many classes are open to complete beginners and some provide the hoops.
+  activity: try-hoop-dance
+  link:
+    label: 'City Lit: Hula hoop workout (London)'
+    url: https://www.citylit.ac.uk/courses/hula-hoop-workout
+    checked: '2026-12-07'
+- id: hula-hoop-dance-us
+  name: Hula hoop dance (US)
+  type: fitness
+  place: Howard County Recreation and Parks, Maryland
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a beginners' hoop class at a recreation department, and check whether hoops are provided.
+  note: Hoop dance turns the playground hula hoop into a mix of tricks and movement to music, with the hoop on your body, arms and legs and tricks off the body too. Many classes are open to complete beginners and some provide the hoops.
+  activity: try-hoop-dance
+  link:
+    label: 'Howard County Recreation and Parks: Hula Hoop Dance Fitness (Columbia, Maryland)'
+    url: https://www.active.com/columbia-md/dance/classes/hula-hoop-dance-fitness-2027
+    checked: '2026-12-07'
+  more:
+  - label: 'Howard County Recreation and Parks: Hula Hoop Cardio with Simin (Columbia, Maryland)'
+    url: https://www.active.com/columbia-md/dance/classes/hula-hoop-cardio-with-simin-2027
+    checked: '2026-12-07'
+- id: flash-mobs-uk
+  name: Flash mobs (UK)
+  type: fitness
+  place: Community flash mobs, such as Dylan Quinn Dance and Melksham
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Look for a community flash mob near you through a local dance company, a festival or your town council.
+  note: You learn a short routine with a group of strangers over a few rehearsals, then burst into it together in a shopping center, a square or a festival crowd. Routines are kept simple, and several groups say no previous dance experience is needed.
+  activity: dance-in-a-flash-mob
+  link:
+    label: 'Melksham Independent News: community flash mob planned for Melksham'
+    url: https://melkshamnews.com/community-flash-mob-planned-for-melksham/
+    checked: '2026-11-12'
+  more:
+  - label: 'Dylan Quinn Dance: Flash Mob'
+    url: https://www.dylanquinndance.com/flashmob
+    checked: '2026-11-12'
+  - label: 'Thrill The World: global Thriller dance'
+    url: https://thrilltheworld.com/
+    checked: '2026-11-12'
+- id: flash-mobs-us
+  name: Flash mobs (US)
+  type: fitness
+  place: Groups such as the Chicago Thriller Flash Mob
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a community flash mob near you through a local dance company, a festival or a group such as a Thriller dance mob.
+  note: You learn a short routine with a group of strangers over a few rehearsals, then burst into it together in a shopping center, a square or a festival crowd. Routines are kept simple, and several groups say no previous dance experience is needed.
+  activity: dance-in-a-flash-mob
+  link:
+    label: Chicago Thriller Flash Mob (Meetup)
+    url: https://www.meetup.com/chicago-thriller-flash-mob/
+    checked: '2026-11-12'
+  more:
+  - label: 'Thrill The World: global Thriller dance'
+    url: https://thrilltheworld.com/
+    checked: '2026-11-12'
+- id: blackpool-tower-ballroom
+  name: The Blackpool Tower Ballroom
+  type: go
+  place: Blackpool, Lancashire
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the ballroom's opening days on The Blackpool Tower's site, then book a day ticket online.
+  note: The Blackpool Tower Ballroom dates back to 1894 and is world-famous for its sprung dance floor, and the BBC brings Strictly Come Dancing there for a live special each year. On an ordinary day you can dance on that floor to the Wurlitzer organ, with live organists playing until 30 minutes before closing.
+  activity: dance-at-the-blackpool-tower-ballroom
+  link:
+    label: 'The Blackpool Tower: the Ballroom'
+    url: https://www.theblackpooltower.com/our-attractions/explore/the-blackpool-tower-ballroom/
+    checked: '2026-12-29'
+  more:
+  - label: 'The Blackpool Tower: the Wurlitzer organists and their schedule'
+    url: https://www.theblackpooltower.com/wurtlizer-organists
+    checked: '2026-12-29'
+  - label: 'Visit Blackpool: The Blackpool Tower Ballroom (prices and teas)'
+    url: https://www.visitblackpool.com/detail/the-blackpool-tower-ballroom-625780/
+    checked: '2026-12-29'
+- id: texas-dance-halls
+  name: Texas dance halls
+  type: go
+  place: The Broken Spoke in Austin and Gruene Hall in New Braunfels, Texas
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick a night from Wednesday to Saturday at the Broken Spoke and arrive by 7:30pm to sign up for the 8pm two-step lesson.
+  note: Texas dance halls are live music venues, and some teach you the steps first. The Broken Spoke in Austin, established in 1964, runs a one-hour lesson in the traditional two-step, some Western swing and the Cotton-Eyed Joe from Wednesday to Saturday, and Gruene Hall in New Braunfels, built in 1878, is what Visit New Braunfels calls Texas' oldest continually operating dance hall.
+  activity: two-step-at-a-texas-dance-hall
+  link:
+    label: 'Broken Spoke, Austin: dance lessons'
+    url: https://www.brokenspokeaustintx.net/dance-lessons
+    checked: '2026-12-28'
+  more:
+  - label: 'Visit New Braunfels: Gruene Hall, Texas'' oldest dance hall'
+    url: https://www.visitnbtx.com/directory/gruene-hall-texas-oldest-dance-hall
+    checked: '2026-12-28'
+- id: the-nutcracker-at-christmas-uk
+  name: The Nutcracker at Christmas (UK)
+  type: go
+  place: English National Ballet, the Royal Ballet and Birmingham Royal Ballet
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick a company and check its run; most open in late November or early December. Book early for weekends and matinees.
+  note: Tchaikovsky's Nutcracker is the ballet that big companies bring back every Christmas, and each one has its own version, such as Peter Wright's at the Royal Opera House. It runs about two hours with an interval, a manageable length for a first ballet.
+  activity: see-the-nutcracker
+  when: Late November to early January
+  link:
+    label: 'English National Ballet: Nutcracker (London Coliseum)'
+    url: https://www.ballet.org.uk/production/nutcracker/
+    checked: '2026-11-27'
+  more:
+  - label: 'Royal Ballet and Opera: The Nutcracker (Royal Opera House, London)'
+    url: https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+    checked: '2026-11-27'
+  - label: 'Birmingham Royal Ballet: The Nutcracker (Birmingham Hippodrome)'
+    url: https://www.brb.org.uk/shows/the-nutcracker-2026
+    checked: '2026-11-27'
+- id: the-nutcracker-at-christmas-us
+  name: The Nutcracker at Christmas (US)
+  type: go
+  place: New York City Ballet and San Francisco Ballet
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick a company and check its run; most open in late November or early December. Book early for weekends and matinees.
+  note: Tchaikovsky's Nutcracker is the ballet that big companies bring back every Christmas, and each one has its own version, such as George Balanchine's in New York, where more than 120 children dance alongside the company. It runs about two hours with an interval, a manageable length for a first ballet.
+  activity: see-the-nutcracker
+  when: Late November to early January
+  link:
+    label: 'New York City Ballet: George Balanchine''s The Nutcracker'
+    url: https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker
+    checked: '2026-11-27'
+  more:
+  - label: 'San Francisco Ballet: Nutcracker'
+    url: https://www.sfballet.org/productions/nutcracker/
+    checked: '2026-11-27'
+guides:
+- slug: choosing-a-dance-style
+  title: 'How to choose a dance style and get through your first class'
+  short: Choosing a style
+  seo_title: 'Which dance class should I try? Styles compared for adult beginners'
+  description: Partner or solo, caller or no caller, and shoes for a first class, for ballroom, salsa, swing, tango, ceilidh, square, line, Scottish country, ballet, tap and Zumba, from the schools' own pages.
+  standfirst: 'The quickest way in is a style where nobody needs to know a step in advance; the deepest is one where you will stay a beginner for months. Here is how the styles compare, from our pages on each style.'
+  detail:
+  - h: Start with how you want to dance
+    p:
+    - 'If you want to walk in and dance the same evening, try a called dance: at a ceilidh, barn dance or contra dance the caller walks the room through every figure before the band starts. Square dancing is called too, but clubs teach it in a beginners'' class lasting a few months. Modern jive is built so beginners can dance a few moves the same night.'
+    - If you want a partner dance, there are ballroom and Latin, salsa, bachata, kizomba, Lindy Hop, West Coast Swing and Argentine tango; our pages on all but ballroom describe them in terms of leads and follows. Our pages for these styles say you can come without a partner, at least to many beginners' classes, and many classes rotate partners.
+    - If you would rather dance on your own, line dancing needs no partner and no physical contact, and studio styles such as ballet, tap, jazz, contemporary and hip hop are taught as group classes with no partner to bring. Zumba is a dance workout, and Zumba Gold keeps the same moves at a lower intensity.
+  - h: The styles side by side
+    table:
+      head:
+      - Style
+      - Do you need a partner?
+      - Shoes for a first class
+      rows:
+      - - Ceilidh, barn or contra dance
+        - No; you change partners all evening
+        - Flat, soft-soled shoes
+      - - Square dancing
+        - No; Tech Squares says partners change for each dance
+        - Casual clothes and comfortable shoes
+      - - Scottish country dancing
+        - No; you usually take a new partner for each dance
+        - Soft, flat, non-slip shoes
+      - - Line dancing
+        - No partner and no physical contact
+        - It varies; Bristol Folk House asks for shoes without grip, Dance City lists dance sneakers
+      - - Modern jive (Ceroc, LeRoc)
+        - No; Ceroc says you can come alone, and LeRoc rotates partners
+        - Comfortable shoes without very grippy soles
+      - - Ballroom and Latin
+        - Not in many beginners' classes; City Lit says no partner is required
+        - Supadance says a dedicated ballroom shoe is not necessary at first
+      - - Salsa
+        - No; classes rotate partners
+        - Shoes that let you turn; City Lit rules out stilettos, sandals and platforms
+      - - Lindy Hop
+        - No; classes rotate partners
+        - Flat shoes that turn easily; Houston warns some sneakers' rubber soles can be sticky
+      - - Argentine tango
+        - No
+        - Shoes that let you pivot, ideally with leather soles
+      - - Adult ballet
+        - No
+        - Full-sole ballet shoes with elastics
+      - - Tap
+        - No
+        - Hard-soled shoes at some schools to start; City Lit says tap shoes are essential
+      - - Zumba
+        - No
+        - Suitable footwear and loose clothing
+    after: 'From our pages on each style, which give the schools'' and societies'' own words. Open a style in the finder for its page and sources.'
+  - h: Your first few weeks
+    list:
+    - Book a short beginners' course or a drop-in beginners' night rather than a general class; some schools, such as Swing Patrol in London, teach the basics every week, so you can start in any week.
+    - Arrive early. Several dances run a beginners' session first; Country Dance New York runs its session for half an hour before the dancing starts, and the Broken Spoke in Austin asks people to arrive by 7:30pm for its 8pm two-step lesson.
+    - Stay for the social dance after class. That is where you use what you learned, and at swing, salsa, kizomba and modern jive nights it often comes with the class.
+    - Give it time. Swing Patrol says its students typically stay in the beginner classes for two to four months, and English National Ballet suggests three terms at absolute-beginner level before its Improvers class.
+  faq:
+  - q: What is the easiest dance to learn as an adult beginner?
+    a: Called dances are the quickest to join, because a caller walks everyone through each figure before the music starts, so nobody needs to know a step in advance; that is how ceilidhs, barn dances and contra dances work. Modern jive is designed so beginners can dance a few moves on their first evening.
+  - q: Can I go to a dance class on my own?
+    a: Yes, at most of the classes we list. Our pages for salsa, swing, kizomba, tango, modern jive, Scottish country, square and folk dancing all say no partner is needed or that partners rotate, as do many ballroom beginners' classes, line dancing needs no partner, and studio styles are taught as group classes with no partner to bring.
+  - q: Where can I just go dancing?
+    a: In the UK, you can dance to the Wurlitzer organ on the sprung floor of the Blackpool Tower Ballroom. In the US, the Broken Spoke in Austin teaches a two-step lesson from 8 to 9pm, Wednesday to Saturday, at what it calls a live music venue. Many class nights for swing, salsa, tango and modern jive also end with a social dance.
+  sources:
+  - label: Country Dance New York, What is contra?
+    url: https://cdny.org/what-is-contra
+    checked: '2026-11-26'
+  - label: 'TRACS: Caller-led cèilidh dance'
+    url: https://tracscotland.org/caller-led-ceilidh-dance/
+    checked: '2026-11-26'
+  - label: Tech Squares, Beginners
+    url: https://www.mit.edu/~tech-squares/beginners.html
+    checked: '2026-11-12'
+  - label: RSCDS, New to Scottish country dancing
+    url: https://rscds.org/get-involved/new-scottish-country-dancing
+    checked: '2026-11-20'
+  - label: Bristol Folk House, Line Dance Beginners
+    url: https://www.bristolfolkhouse.co.uk/courses/print/21308
+    checked: '2026-11-08'
+  - label: Ceroc, What is Ceroc
+    url: https://www.ceroc.com/37/89/what-is-ceroc
+    checked: '2026-11-09'
+  - label: LeRoc, FAQs
+    url: https://www.leroc.com/faqs
+    checked: '2026-11-09'
+  - label: City Lit, Ballroom and Latin, beginners
+    url: https://www.citylit.ac.uk/courses/ballroom-and-latin-beginners
+    checked: '2026-11-11'
+  - label: Supadance, Best ballroom dance shoes for beginners
+    url: https://www.supadance.com/blog/best-ballroom-dance-shoes-for-beginners
+    checked: '2026-11-11'
+  - label: City Lit, Salsa dance, beginners
+    url: https://www.citylit.ac.uk/courses/salsa-dance-beginners/ddp041-2526
+    checked: '2026-12-15'
+  - label: Swing Patrol, About classes
+    url: https://www.swingpatrol.co.uk/about-classes/
+    checked: '2026-12-16'
+  - label: Houston Swing Dance Society, FAQ
+    url: https://www.hsds.org/faq
+    checked: '2026-12-16'
+  - label: Tanguito, New to tango?
+    url: https://tanguito.co.uk/new-to-tango/
+    checked: '2026-12-16'
+  - label: English National Ballet, Absolute Beginners
+    url: https://ballet.org.uk/event/absolute-beginners
+    checked: '2026-12-16'
+  - label: City Lit, Tap dance, beginners
+    url: https://www.citylit.ac.uk/tap-dance-beginners
+    checked: '2026-12-16'
+  - label: Calderdale Council, Zumba Gold
+    url: https://new.calderdale.gov.uk/sports/activities-and-classes/zumba-gold
+    checked: '2026-11-12'
+  - label: Broken Spoke, Dance lessons
+    url: https://www.brokenspokeaustintx.net/dance-lessons
+    checked: '2026-12-28'
+  - label: The Blackpool Tower, The Blackpool Tower Ballroom
+    url: https://www.theblackpooltower.com/our-attractions/explore/the-blackpool-tower-ballroom/
+    checked: '2026-12-29'
