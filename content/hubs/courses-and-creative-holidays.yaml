@@ -25,6 +25,7 @@ noun_many: courses
 finder_title: Course finder
 search_hint: Course, provider, place or subject
 button_text: Open the course finder
+back_text: Find a course in the finder
 chip_text: course finder and guides
 none_text: No courses match those choices yet. Try any subject or any length.
 review_text: not reviewed by a tutor or the providers.
@@ -37,6 +38,229 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: common-knowledge-dry-stone-walling-clare
+  name: 'Dry stone walling and other weekend skills courses'
+  provider: 'Common Knowledge'
+  place: 'Boghil, Kilfenora, County Clare'
+  country: Ireland
+  continent: uk
+  subject: [heritage, wood-metal, textiles]
+  length: [weekend, week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The walling page says beginners are always very welcome and that the course starts from the beginning.'
+  offer: 'Two-day courses at a social enterprise on 50 acres in the Burren. Dry stone walling for beginners is listed for 9 and 10 January and 29 and 30 May 2027. The 2027 list also has wood turning for beginners, introductions to sewing and weaving, lime plastering, tiling, and a five-day build school.'
+  price: 'Dry stone walling: €380 (about $406 / £318) a person at the standard rate, with supported places at €80 (about $86 / £67).'
+  note: 'The fee covers teaching, materials, tools and meals during the day. The page links to rooms on site; ask whether they cost extra. If you pay in full you get 75 percent back up to 28 days before, half from 28 to 14 days, and nothing after that; paying in three installments is non-refundable. Several winter dates on the list were sold out when we looked.'
+  link: {label: 'Common Knowledge: Dry Stone Walling for Beginners', url: 'https://www.ourcommonknowledge.org/courses/dry-stone-walling-for-beginners/', checked: '2026-12-29'}
+  more:
+  - {label: 'Common Knowledge: all courses and events', url: 'https://www.ourcommonknowledge.org/events', checked: '2026-12-29'}
+  activity: learn-dry-stone-walling
+  price_checked: '2026-12-29'
+- id: scoil-samhraidh-willie-clancy-miltown-malbay
+  name: 'Scoil Samhraidh Willie Clancy (traditional music summer school)'
+  provider: 'Scoil Samhraidh Willie Clancy'
+  place: 'Miltown Malbay, County Clare'
+  country: Ireland
+  continent: uk
+  subject: [music]
+  length: [longer]
+  stay: [non-residential]
+  offer: 'A summer school of Irish traditional music from 3 to 11 July 2027, with classes from 10am to 1pm, Monday to Saturday. Instruments include fiddle, flute, whistle, concertina, banjo, button accordion, uilleann pipes, harmonica and harp, and there are singing workshops and conversational Irish.'
+  price: '€150 (about $160 / £126) for 2027, covering all classes, morning workshops, afternoon lectures and evening recitals. The closing concert is extra. Parts of the page still carry 2026 details, so confirm the fee.'
+  note: 'You need to play a little already: the uilleann pipes are the only instrument with a class for absolute beginners. Beginners can still join the singing workshops, the dance classes and the sessions on Irish music. Booking is online and in advance only, and you find your own room.'
+  link: {label: 'Scoil Samhraidh Willie Clancy: information', url: 'https://www.scoilsamhraidhwillieclancy.com/information', checked: '2026-12-29'}
+  activity: learn-the-concertina
+  price_checked: '2026-12-29'
+- id: aigas-nature-photography-laurie-campbell
+  name: 'Nature Photography Workshop with Laurie Campbell'
+  provider: 'Aigas Field Centre'
+  place: 'Beauly, Inverness-shire'
+  country: Scotland
+  continent: uk
+  subject: [photography, outdoor]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The page says it suits people just getting started with photography as well as old hands.'
+  offer: 'A week of nature photography with Laurie Campbell on a 300-acre Highland estate, using the field center''s wildlife hides, with at most eight guests. Autumn weeks are listed from 25 September and 16 October 2027, and there is a spring week in April.'
+  price: '£2,045 (about $2,612) a person. No single supplement.'
+  note: 'You stay in en-suite rooms on the estate, and meals are provided. The page shows two different sets of dates for the April week, so check with the center before you book travel. The balance follows a deposit, or you can pay in full; cancellation terms are on a separate page we did not open.'
+  link: {label: 'Aigas Field Centre: Nature Photography Workshop', url: 'https://www.aigas.co.uk/?p=10009', checked: '2026-12-29'}
+  activity: learn-wildlife-photography
+  price_checked: '2026-12-29'
+- id: coppicewood-college-hedgelaying-pembrokeshire
+  name: 'Hedgelaying in Pembrokeshire'
+  provider: 'Coppicewood College'
+  place: 'Pengelli Wood, Eglwyswrw, Pembrokeshire'
+  country: Wales
+  continent: uk
+  subject: [heritage, outdoor]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Listed as suitable for beginners and for intermediate level.'
+  offer: 'Four days of hedgelaying with a small education charity, 15 to 18 February 2027, from 10am to 4pm each day. The hedge is in rural north Pembrokeshire and changes from year to year.'
+  price: '£280 (about $358) for the four days.'
+  note: 'The page calls the work physically demanding: four days outdoors, often a walk from the parking, and not always with a toilet nearby. Tools and safety gear are provided, but you bring your own steel-toe-capped boots, lunch and water. You can move or cancel for a full refund up to four weeks before the start. The college takes bookings for this course through the Craft Courses website.'
+  link: {label: 'Coppicewood College on Craft Courses: Hedgelaying in Pembrokeshire', url: 'https://www.craftcourses.com/courses/hedgelaying-in-pembrokeshire', checked: '2026-12-29'}
+  activity: learn-hedge-laying
+  price_checked: '2026-12-29'
+- id: rodolfus-choral-weekend-london
+  name: 'The Choral Weekend'
+  provider: 'Rodolfus Choral Foundation'
+  place: 'Pimlico and Holborn, London'
+  country: England
+  continent: uk
+  subject: [music]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says all abilities are welcome. Most people have some choir experience, though first-timers are welcome too.'
+  offer: 'Four days of choral singing for adults, from 1 to 4 April 2027. You rehearse in two London churches, sing Evensong at St Paul''s Cathedral on the Saturday and finish with a concert on the Sunday.'
+  price: '£399 (about $510). A singing lesson is an optional £25 (about $32).'
+  note: 'The course is for singers aged 22 and over. Music and light refreshments are provided, but not a room. You get a full refund if you cancel by 18 February 2027, half from then to 11 March, and nothing after that.'
+  link: {label: 'Rodolfus Choral Foundation: The Choral Weekend', url: 'https://therodolfusfoundation.org.uk/courses-choral-weekend/', checked: '2026-12-29'}
+  activity: join-a-choral-society
+  price_checked: '2026-12-29'
+- id: farnham-maltings-throwing-on-the-wheel
+  name: 'Throwing on the Potter''s Wheel'
+  provider: 'Farnham Maltings'
+  place: 'Farnham, Surrey'
+  country: England
+  continent: uk
+  subject: [pottery]
+  length: [longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says it is suitable for beginners and returning students.'
+  offer: 'A five-week course of two-hour classes with resident potter Penny Eccles, limited to four people, making cups, bowls and vases on the wheel. Courses start on 5 and 7 January and on 23 and 25 February 2027, on Tuesday mornings and evenings or Thursday mornings. When we looked, both evening courses and the 7 January course were sold out.'
+  price: '£180 (about $230) for five weeks, including a booking fee. Finished glazed work is £10 (about $13) more, paid when you collect it.'
+  note: 'Basic materials are provided. Bring an apron, a hand towel, a few cloths and closed shoes. For ages 18 and over.'
+  link: {label: 'Farnham Maltings: Throwing on the Potter''s Wheel', url: 'https://farnhammaltings.com/events/throwing-on-the-wheel', checked: '2026-12-29'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-29'
+- id: sedona-arts-center-workshops
+  name: 'Art and craft workshops'
+  provider: 'Sedona Arts Center'
+  place: 'Sedona, Arizona'
+  country: USA
+  continent: us
+  subject: [pottery, painting, glass, jewellery]
+  length: [day, weekend, week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says its workshops suit all skill levels. A few titles, such as "The Next Level", sound a step up, so read the course page.'
+  offer: 'Short workshops in ceramics, drawing, encaustic (wax) painting, jewelry, mixed media and glass. The 2027 list includes hands-on sgraffito (6 and 7 March), drawing into painting (12 and 13 March), a stained glass bootcamp (26 to 28 March) and Mata Ortiz pottery (15 and 16 May).'
+  price: 'Stained Glass Bootcamp: $250 (about £196). Glass, consumables and safety gear are extra; a weekend tool kit rents for $65 (about £51), with only four available.'
+  note: 'Prices are on each workshop''s own page. For the bootcamp, half the fee is kept if you cancel before 26 February 2027, and there are no refunds after that. You arrange your own lodging.'
+  link: {label: 'Sedona Arts Center: Workshops', url: 'https://sedonaartscenter.org/product-category/school-of-the-arts/workshops/', checked: '2026-12-29'}
+  more:
+  - {label: 'Sedona Arts Center: Stained Glass Bootcamp', url: 'https://sedonaartscenter.org/product/stained-glass-bootcamp/', checked: '2026-12-29'}
+  activity: learn-sgraffito
+  price_checked: '2026-12-29'
+- id: sawtooth-school-ceramics-winston-salem
+  name: 'Ceramics classes'
+  provider: 'Sawtooth School for Visual Art'
+  place: 'Winston-Salem, North Carolina'
+  country: USA
+  continent: us
+  subject: [pottery]
+  length: [day, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Classes carry a level label, and several are marked Beginner or All Levels.'
+  offer: 'Weekly wheel-throwing and hand-building classes at two sites, most of them two and a half hours a week. Winter classes start from 11 to 13 January 2027 and run to mid-March, with beginning wheel throwing on Monday, Tuesday and Wednesday evenings.'
+  price: 'Most winter courses are $375 (about £294), or $337.50 (about £264) for members. A one-day session making a serving tray is $62.50 (about £49).'
+  note: 'The school says material fees are usually separate from tuition and may be due after you register. It cannot guarantee a make-up class if you miss one. Gift certificates can be used toward tuition.'
+  link: {label: 'Sawtooth School for Visual Art: Ceramics', url: 'https://sawtooth.org/studio/ceramics/', checked: '2026-12-29'}
+  more:
+  - {label: 'Sawtooth School for Visual Art: FAQs', url: 'https://sawtooth.org/faqs/', checked: '2026-12-29'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-29'
+- id: ansel-adams-gallery-incomparable-valley-yosemite
+  name: 'The Incomparable Valley photography workshop'
+  provider: 'The Ansel Adams Gallery'
+  place: 'Yosemite National Park, California'
+  country: USA
+  continent: us
+  subject: [photography, outdoor]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Level listed as beginner to intermediate.'
+  offer: 'A five-day photography workshop with Jerry Dodrill for up to 10 students, with field sessions in Yosemite Valley and indoor sessions, mainly on digital editing, held in Ansel Adams'' darkroom. The 2027 dates are 16 to 20 February, 4 to 8 May and 2 to 6 November.'
+  price: '$1,675 (about £1,311) tuition, plus a $150 (about £117) material fee.'
+  note: 'Expect to walk on uneven, hilly and rocky ground. Lodging is not included. If you cancel at least 60 days ahead, half the fee is kept; within 60 days there is no refund.'
+  link: {label: 'The Ansel Adams Gallery: The Incomparable Valley', url: 'https://www.anseladams.com/products/the-incomparable-valley', checked: '2026-12-29'}
+  activity: learn-landscape-photography
+  price_checked: '2026-12-29'
+- id: earl-scruggs-center-banjo-camp
+  name: 'Earl Experience Banjo Camp'
+  provider: 'Earl Scruggs Center'
+  place: 'Shelby, North Carolina'
+  country: USA
+  continent: us
+  subject: [music]
+  length: [weekend]
+  stay: [non-residential]
+  offer: 'Three days of banjo teaching from 4 to 6 March 2027 with Bill Evans, Kristin Scott Benson and Tony Trischka. There are small-group workshops, masterclasses and led jam sessions, plus tours of the Earl Scruggs Center and the Scruggs homeplace.'
+  price: 'From $650 (about £509).'
+  note: 'The page says the workshops help players of all skill levels, but does not say whether you can come as a complete beginner. A welcome dinner is included. Lodging and refund terms are not mentioned, so ask before you book.'
+  link: {label: 'Earl Scruggs Center: 2027 Earl Experience Banjo Camp', url: 'https://earlscruggscenter.org/event/2027-earl-experience-banjo-camp/', checked: '2026-12-29'}
+  activity: learn-the-banjo
+  price_checked: '2026-12-29'
+- id: place-des-arts-coquitlam-workshops
+  name: 'Adult art and craft workshops'
+  provider: 'Place des Arts'
+  place: 'Coquitlam, British Columbia'
+  country: Canada
+  continent: canada
+  subject: [pottery, painting, textiles, heritage]
+  length: [day, weekend, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Several workshops are marked beginner or all levels. Others, such as the teapot workshop, are intermediate.'
+  offer: 'One- to three-session workshops for adults in winter and spring 2027. They include drawing pet portraits (6 February), throwing a balanced cylinder on the wheel (2 to 4 April), weaving a pencil basket (10 April), embroidery (May) and spring vases and flowerpots (June).'
+  price: 'In Canadian dollars, from CA$37 (about $26 / £20) for a calligraphy session to CA$132 (about $92 / £72) for three sessions of sock knitting, for people who can already knit and purl. The pencil basket is CA$78 (about $54 / £43).'
+  note: 'Many fees include supplies or clay; some workshops have a list of things to bring. The refund policy is on a separate page we did not open.'
+  link: {label: 'Place des Arts: Visual arts workshops', url: 'https://placedesarts.ca/visual-arts/workshops', checked: '2026-12-29'}
+  activity: weave-a-willow-basket
+  price_checked: '2026-12-29'
+- id: fosen-folk-high-school-crafts-primitive-living
+  name: 'Crafts and Primitive Living summer course'
+  provider: 'Fosen Folkehøgskole'
+  place: 'Rissa, near Trondheim'
+  country: Norway
+  continent: europe
+  subject: [heritage, outdoor]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'Aimed at beginners, with experienced crafters welcome too.'
+  offer: 'A week of crafts and simple living at a Norwegian folk high school, 11 to 17 July 2027. After a first night in the school dorm you stay at a cabin on its highland pasture. Teaching is in English and Scandinavian languages, for up to 12 people.'
+  price: 'NOK 8,500 (about $852 / £667), including food, lodging, materials and a carving knife. Of that, NOK 2,000 (about $201 / £157) is a registration fee paid in advance.'
+  note: 'It is properly basic: about an hour''s uphill hike to the cabin, no electricity, running water or shower, an outhouse, and cooking in turns on a wood stove or fire. The school describes the target age as about 18 to 70, so ask if you are older. Book by email by 1 May. Travel is not included.'
+  link: {label: 'Fosen Folkehøgskole: Short courses', url: 'https://fosen.fhs.no/en/short-courses', checked: '2026-12-29'}
+  activity: go-on-a-residential-craft-course
+  price_checked: '2026-12-29'
+- id: jamfactory-short-courses-adelaide
+  name: 'Ceramics, jewelry, furniture and glass short courses'
+  provider: 'JamFactory'
+  place: 'Adelaide, South Australia'
+  country: Australia
+  continent: oceania
+  subject: [pottery, jewellery, wood-metal, glass]
+  length: [day, weekend, longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'Many courses are marked for beginners, including the introductory wheel-throwing and silver jewelry courses.'
+  offer: 'Seven-week evening and daytime courses and one- to three-day workshops, for ages 18 and over. From February 2027 there are introductions to wheel throwing, hand building and silver jewelry, a one-day silver ring workshop (28 February and 20 March), a timber wall shelf in a day (13 March), and one-to-one glassblowing sessions.'
+  price: 'In Australian dollars (the page says only "$"): seven weeks of wheel throwing A$485 (about $316 / £247); seven weeks of silver jewelry A$625 (about $407 / £319); the one-day silver ring workshop A$265 (about $173 / £135); a four-hour one-to-one glassblowing session A$750 (about $489 / £383).'
+  note: 'Most materials are supplied. For wheel throwing you bring a towel and an apron. Glassblowing had no 2027 dates listed when we looked.'
+  link: {label: 'JamFactory: Short courses', url: 'https://www.jamfactory.com.au/training', checked: '2026-12-29'}
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-29'
 - id: iona-abbey-singing-week
   name: 'Singing Week at Iona Abbey'
   provider: 'Iona Community'
@@ -3206,3 +3430,72 @@ guides:
   - {label: 'Anderson Ranch Arts Center: Lodging and Meals', url: 'https://www.andersonranch.org/workshops/lodging-meals/', checked: '2026-12-17'}
   - {label: 'West Dean: Bed & Breakfast', url: 'https://www.westdean.ac.uk/bed-and-breakfast', checked: '2026-12-17'}
   - {label: 'City Lit: Beginners Contemporary Crafts Courses', url: 'https://www.citylit.ac.uk/courses/art-and-design/contemporary-crafts/beginners', checked: '2026-12-17'}
+- slug: your-first-pottery-course
+  title: 'Your first pottery course: what to expect'
+  short: Your first pottery course
+  seo_title: 'Your first pottery course: what to expect'
+  description: What happens on a beginners' pottery course, what to wear and bring, what the fee covers, and why you wait weeks for your pots, with real examples from the UK, the US and Australia.
+  standfirst: What you do in the first classes, what to wear, what the fee leaves out and when you get to take your pots home, from what studios in three countries say on their own pages.
+  detail:
+  - h: How long is a beginners' course?
+    p:
+    - You can try a wheel in a day or a weekend, and the course finder lists both. A weekly course gives you time between classes and lets the pots dry and be fired while you carry on. Whichford Pottery in Warwickshire, England, runs its foundation course as six evening sessions. Farnham Maltings in Surrey runs five weekly two-hour classes. JamFactory in Adelaide, Australia, runs seven weeks, and the Sawtooth School in Winston-Salem, North Carolina, about nine or ten.
+    - Prices are as each page listed them on 29 December 2026, with conversions at that week's rates. The Whichford course shown and Farnham's evening courses were sold out, so treat them as a guide to the format.
+    table:
+      head: [Course, Length, Group size stated, Price as last listed]
+      rows:
+      - ['Whichford Pottery, foundation', 'Six evenings of 90 minutes or so', '8', '£275 (about $351), with clay and firing']
+      - ['Farnham Maltings, throwing on the wheel', 'Five classes of two hours', '4', '£180 (about $230); glazed work £10 more']
+      - ['Sawtooth School, beginning wheel throwing', 'Weekly, 11 January to mid-March', 'Not on the page', '$375 (about £294); material fees usually separate']
+      - ['JamFactory, intro to wheel throwing', 'Seven weeks', 'Not on the page', 'A$485 (about $316 / £247)']
+    after: From each provider's page, opened 29 December 2026. Check the page before you book.
+  - h: What you do in the first classes
+    p:
+    - On the wheel, the first job is centering, which means getting the lump of clay to spin true under your hands. Then you open it and pull up the walls. Whichford's six-week course covers just that ground, from centering to the basics of a three-pull technique and one small form. Each class starts with short demonstrations, and most of the time is hands-on practice with one-to-one help.
+    - Expect simple shapes. Farnham's beginners make cups, beakers, bowls and vases. If the wheel does not appeal, look for a hand-building course, where you shape the clay without one. JamFactory runs an introduction to hand building. Sawtooth lists hand-building classes too, though most of this winter's are intermediate.
+  - h: What to wear and bring
+    p:
+    - Most of what studios ask for is already in your closet.
+    list:
+    - 'Clothes you do not mind covering in clay. The League of NH Craftsmen in North Conway, New Hampshire, says clay washes out of most colors, but that white clothes may be ruined.'
+    - 'Short nails. The same studio says long nails can gouge the clay and limit how you hold your hands.'
+    - 'Closed shoes. Farnham Maltings and the City of Austin''s Dougherty Arts Center both ask for them.'
+    - 'An apron and a hand towel, unless the studio lends them. Whichford provides aprons; Farnham and JamFactory ask you to bring both.'
+    - 'A warm layer. The North Conway studio warns that it is often chilly, and that you sit still at the wheel for most of the class.'
+  - h: What the fee leaves out
+    p:
+    - Ask about four things before you pay. They are the clay, the tools, the glazing and firing, and practice time between classes. Whichford includes clay, firing, tools and aprons. Farnham provides basic materials and charges for finished glazed work. Sawtooth says material fees are usually separate from tuition. The Dougherty Arts Center's supply list for a 2022 beginners' class asked students to buy 25 pounds (11 kg) of clay and a basic tool kit for the first day.
+  - h: When you take your pots home
+    p:
+    - Not on the day you make them. The clay has to dry and be fired first. At Whichford you keep up to five pieces from the last session. They are dried, glazed and fired, and you collect them about three weeks later. JamFactory gives two to three weeks for its weekend workshops.
+    - If you are traveling to a course, ask whether the studio will mail your work and what that costs. If the pots are meant as a present, our advice is to allow at least a month after the last class.
+  - h: Clay dust, and how a good studio handles it
+    p:
+    - The Washington State Department of Health warns about silica dust from dry clay and glazes, and says to protect your lungs. It advises using clay and glazes that are already wet, keeping clay damp and covered, wet mopping floors and wet wiping surfaces, and using a HEPA-filter vacuum instead of sweeping. So clean up with a wet cloth, and leave the broom alone.
+    - If you have a lung condition, we suggest you talk to your doctor and to the studio before you book.
+  - h: Questions to ask before you book
+    list:
+    - Is it marked for beginners, and is it on the wheel or by hand?
+    - How many people are in the class, and does each person get a wheel?
+    - Are clay, tools, glazes and firing in the fee?
+    - Can you practice between classes, and does that cost extra?
+    - How many pieces can you keep, and when are they ready?
+    - What happens if you miss a class? Sawtooth, for one, cannot guarantee a make-up.
+  faq:
+  - q: Do I need any experience for a beginners' pottery course?
+    a: No. Look for a course marked beginner or all levels. Whichford's foundation course, Farnham's five-week course and Sawtooth's beginning wheel throwing are all listed for beginners.
+  - q: What should I wear to a pottery class?
+    a: Old clothes you can wash, closed shoes and an apron, with your nails cut short. Avoid white, and bring a warm layer.
+  - q: How long until I get my pots back?
+    a: Two to three weeks at the two studios here that give a time. Whichford says about three weeks after its last session, and JamFactory says two to three weeks for its weekend workshops.
+  - q: How much does a beginners' pottery course cost?
+    a: On the pages we opened on 29 December 2026, five to six weeks cost £180 to £275 in England, and a winter term at a North Carolina art school cost $375 before any material fees.
+  sources:
+  - {label: 'Whichford Pottery: Foundation', url: 'https://www.whichfordpottery.com/foundation', checked: '2026-12-29'}
+  - {label: 'Farnham Maltings: Throwing on the Potter''s Wheel', url: 'https://farnhammaltings.com/events/throwing-on-the-wheel', checked: '2026-12-29'}
+  - {label: 'Sawtooth School for Visual Art: Ceramics', url: 'https://sawtooth.org/studio/ceramics/', checked: '2026-12-29'}
+  - {label: 'Sawtooth School for Visual Art: FAQs', url: 'https://sawtooth.org/faqs/', checked: '2026-12-29'}
+  - {label: 'JamFactory: Short courses', url: 'https://www.jamfactory.com.au/training', checked: '2026-12-29'}
+  - {label: 'League of NH Craftsmen, North Conway: What to Expect for Pottery Classes', url: 'https://northconway.nhcrafts.org/?p=2048', checked: '2026-12-29'}
+  - {label: 'City of Austin, Dougherty Arts Center: Beginning Throwing supply list (2022)', url: 'https://www.austintexas.gov/sites/default/files/files/Parks/Dougherty/adultsupplies/clay-beg-throwing-2022.pdf', checked: '2026-12-29'}
+  - {label: 'Washington State Department of Health: Ceramics', url: 'https://doh.wa.gov/node/17081', checked: '2026-12-29'}
