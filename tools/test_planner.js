@@ -1799,4 +1799,46 @@ t('routes (25 Dec 2026): Plan this route on a walk uses the route words, not ent
   assert.ok(p.notes.includes(P.fillText(data.notes.route_for_check, { race: r.name })), 'route note');
 });
 
+t('nearest fit (29 Dec 2026): it loosens only as far as it must: a band at a time, the area before close to home, a short hop before long-haul', () => {
+  const T = '2026-12-18', offs = Object.fromEntries(Array.from({ length: 12 }, (_, i) => ['2027-' + String(i + 1).padStart(2, '0'), { off: true }]));
+  const near = (pool, C, area, set) => P.suggestYear(pool, { country: C, area, pace: 'most', months: Object.assign({}, offs, { '2027-05': set }) }, { today: T }).months.find(x => x.month === '2027-05');
+  const base = acts.find(a => a.time === 'afternoon' && a.kind === 'experience' && a.effort === 'gentle' && !a.event && !a.when.length && !a.places.length && !a.where && !a.dates && !a.try && !a.coast && a.regions.includes('us') && a.category !== 'move' && !['money', 'tech', 'earn', 'ai'].includes(a.category));
+  const mk = (id, o) => Object.assign({}, base, { id, title: id }, o);
+  // spend: the cheapest band that fits, not "any"
+  const lowA = mk('z-low', { cost: 'low' }), midA = mk('z-mid', { cost: 'mid' }), highA = mk('z-high', { cost: 'high' });
+  let r = near([highA, midA, lowA], 'US', '', { spend: 'free' });
+  assert.ok(r.none && r.nearest.id === 'z-low' && r.relaxed === 'spend' && r.loose === 'low', 'free → the under £100 / $130 one first');
+  r = near([highA, midA], 'US', '', { spend: 'free' });
+  assert.ok(r.nearest.id === 'z-mid' && r.loose === 'mid', 'then under £500 / $650');
+  r = near([highA], 'US', '', { spend: 'u20' });
+  assert.ok(r.nearest.id === 'z-high' && r.loose === 'any', 'then any');
+  // a day trip: something in the area taking longer than a day comes before something not tied anywhere
+  const longFL = mk('z-fl-long', { places: ['FL'], pcs: ['US'], time: 'days', min_days: 3, cost: 'free' }), untied = mk('z-home', { cost: 'free' });
+  r = near([untied, longFL], 'US', 'FL', { where: 'daytrip' });
+  assert.ok(r.none && r.nearest.id === 'z-fl-long' && r.relaxed === 'area' && r.loose === 'area', 'in Florida, longer than a day');
+  r = near([untied], 'US', 'FL', { where: 'daytrip' });
+  assert.ok(r.nearest.id === 'z-home' && r.relaxed === 'where', 'only then close to home');
+  r = near([untied, longFL], 'US', '', { where: 'daytrip' });
+  assert.ok(r.nearest.id === 'z-home' && r.relaxed === 'where', 'with no area, close to home (nothing is "in the area")');
+  // a weekend abroad: a longer stay a short hop away before a long-haul one
+  const quebecLong = Object.assign({}, byId['eat-a-sugar-shack-meal-in-quebec'], { id: 'z-qc-long', when: [], dates: null, time: 'days', min_days: 5 });
+  const nola = Object.assign({}, byId['see-mardi-gras-in-new-orleans'], { when: [], dates: null });
+  const nbg = Object.assign({}, byId['visit-nurembergs-christkindlesmarkt'], { when: [], dates: null });
+  r = near([nbg, quebecLong], 'US', 'NY', { where: 'abroad', time: 'weekend' });
+  assert.ok(r.none && r.nearest.id === 'z-qc-long' && r.relaxed === 'time', 'Quebec for longer, before Nuremberg');
+  r = near([nbg], 'US', 'NY', { where: 'abroad', time: 'weekend' });
+  assert.ok(r.nearest && r.nearest.id === nbg.id && r.relaxed === 'time', 'Nuremberg when nothing nearer');
+  assert.strictEqual(near([nola], 'GB', 'london', { where: 'abroad', time: 'weekend' }).nearest.id, nola.id, 'from London, New Orleans only as a nearest fit');
+  // abroad is never something done over months (a London walk in sections is not a trip from Florida)
+  const loop = Object.assign({}, nbg, { id: 'z-months', time: 'months' });
+  assert.strictEqual(near([loop], 'US', 'FL', { where: 'abroad' }).pick, null, 'months abroad is not offered');
+  assert.ok(!near([loop], 'US', 'FL', { where: 'abroad', time: 'weekend' }).nearest, 'not even as a nearest fit');
+  for (const a of acts.filter(x => x.time === 'months' || x.time === 'year')) for (const C of ['GB', 'US']) {
+    const y = near([Object.assign({}, a, { when: [], dates: null })], C, '', { where: 'abroad' });
+    assert.ok(!y.pick || a.pcs.includes(C) || !a.places.length, `${a.id}: months-long, not abroad`);
+  }
+  // the words: what was loosened, said truly (year-build.js nearWords reads these keys)
+  assert.ok(data.year.near_area && data.year.nearest.includes('{relaxed}'));
+});
+
 console.log(n + ' tests passed');

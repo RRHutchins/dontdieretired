@@ -305,7 +305,10 @@
     if (w === 'home') return inArea(a, A) || (!tied(a) && homeRegion(a, C) && !seaFar(a, A));
     if (w === 'daytrip') return inArea(a, A) && (a.time === 'afternoon' || a.time === 'days') && oneDay(a);
     if (w === 'away') return tied(a) && !inArea(a, A) && (!C || pcs.includes(C)) && (a.time === 'days' || a.time === 'weeks');
-    if (w === 'abroad') return tied(a) && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US'));
+    // abroad: not something done over months or a year (a London walk done section by section is for Londoners, not a
+    // trip from Florida: RUNBOOK §6x log, 29 Dec 2026)
+    if (w === 'abroad') return tied(a) && a.time !== 'months' && a.time !== 'year' && (C ? !pcs.includes(C) : pcs.some(c => c !== 'GB' && c !== 'US'));
+    if (w === 'area') return inArea(a, A);   // only as a nearest fit for a day trip: in the reader's area, of any length
     return tied(a) ? (!C || pcs.includes(C)) : homeRegion(a, C);
   }
   function tryUnder(a, C, t) {   // a taster price read on the provider's page in the last six months, at most £20 / $25
@@ -364,7 +367,7 @@
       } else if (mode === 'habit') {
         if (a.kind !== 'habit' || a.effort === 'demanding' || (YNICHE.includes(a.category) && !A.interests.includes(a.category))) continue;
       } else if (!goalOk(a, mode)) continue;
-      if (!whereOk(a, s.where, A) || (reach(s, mode) && ((tied(a) && !inArea(a, A)) || seaFar(a, A))) || (s.where === 'abroad' && s.time === 'weekend' && !nearAbroad(a, A.country)) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
+      if (!whereOk(a, s.where, A) || (reach(s, mode) && ((tied(a) && !inArea(a, A)) || seaFar(a, A))) || (s.where === 'abroad' && (s.time === 'weekend' || s.near) && !nearAbroad(a, A.country)) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
       const w = inMonth(a, M, t); if (!w) continue;
       const why = [], liked = A.interests.includes(a.category);
       let sc = 0;
@@ -385,16 +388,29 @@
     if (best && !keepScore) delete best.sc;
     return best;
   }
-  const RELAX = ['spend', 'taster', 'time', 'where'];
+  /* When nothing fits, the nearest fit loosens one setting, and only as far as it must (RUNBOOK §6x log, 29 Dec 2026: a
+     Floridian's empty under-$25 day trip in January was offered a Death Cafe, something not even a trip):
+     spend goes up one band at a time (free, under £20 / $25, under £100 / $130, under £500 / $650, any), so the nearest
+     is the cheapest thing that fits everything else; a weekend abroad first tries a longer stay a short hop away; a day
+     trip first tries something in the reader's area that takes longer than a day, then close to home. `relaxed` names
+     the setting loosened (spend | taster | time | area | where), `loose` the value used. */
+  const SPEND_UP = ['free', 'u20', 'low', 'mid', 'any'];
+  function relaxSteps(s) {
+    const out = [];
+    if (s.spend !== 'any') SPEND_UP.slice(SPEND_UP.indexOf(s.spend) + 1).forEach(v => out.push(['spend', { spend: v }]));
+    if (s.taster) out.push(['taster', { taster: false }]);
+    if (s.time !== 'any') { if (s.where === 'abroad' && s.time === 'weekend') out.push(['time', { time: 'any', near: true }]); out.push(['time', { time: 'any' }]); }
+    if (s.where === 'daytrip') out.push(['area', { where: 'area' }], ['where', { where: 'home' }]);
+    else if (s.where !== 'any') out.push(['where', { where: 'any' }]);
+    return out;
+  }
   function fillMonth(ctx, M, s, cats, exclude) {
     const pick = pickMonth(ctx, M, s, 'month', cats, exclude);
     if (pick) return { pick, none: false, nearest: null, relaxed: '' };
-    // nothing fits honestly: say so, and offer the nearest fit, loosening one setting at a time (never kept by itself)
-    for (const k of RELAX) {
-      if (k === 'taster' ? !s.taster : s[k] === 'any') continue;
-      const s2 = Object.assign({}, s, k === 'taster' ? { taster: false } : { [k]: k === 'where' && s.where === 'daytrip' ? 'home' : 'any' });
-      const n = pickMonth(ctx, M, s2, 'month', cats, exclude);
-      if (n) return { pick: null, none: true, nearest: n, relaxed: k };
+    // nothing fits honestly: say so, and offer the nearest fit (never kept by itself)
+    for (const [k, ch] of relaxSteps(s)) {
+      const n = pickMonth(ctx, M, Object.assign({}, s, ch), 'month', cats, exclude);
+      if (n) return { pick: null, none: true, nearest: n, relaxed: k, loose: ch[k === 'area' ? 'where' : k] };
     }
     return { pick: null, none: true, nearest: null, relaxed: '' };
   }

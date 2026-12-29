@@ -117,6 +117,14 @@
       + (key !== 'habit' ? '<button type="button" class="btn btn-small btn-ghost" data-yb-swap="' + esc(key) + '">' + esc(W.swap) + sr + '</button>' : '')
       + '<button type="button" class="btn btn-small btn-ghost" data-yb-remove="' + esc(key) + '">' + esc(W.remove) + sr + '</button></p>';
   }
+  // what the nearest fit loosened, in words (RUNBOOK §6x log, 29 Dec 2026): a dearer band names the band it is in; a day trip
+  // that found something in the area taking longer says so; otherwise "not" and the setting asked for
+  function nearWords(row) {
+    const s = row.set, k = row.relaxed;
+    if (k === 'area') return W.near_area;
+    if (k === 'spend' && row.loose && row.loose !== 'any') return low(W['spend_' + row.loose]) + ', not ' + low(W['spend_' + s.spend]);
+    return 'not ' + low(k === 'where' ? W['where_' + s.where] : k === 'taster' ? W.sum_taster : k === 'time' ? W['time_' + s.time] : W['spend_' + s.spend]);
+  }
   function rowHtml(row) {
     const head = '<p class="yb-mon"><span class="yb-mname">' + esc(monthYear(row.month)) + '</span>' + (!row.off && !(row.set.where === 'any' && row.set.spend === 'any' && row.set.time === 'any' && !row.set.taster) ? ' <span class="meta">· ' + esc(setWords(row.set)) + '</span>' : '') + '</p>';
     let body;
@@ -129,7 +137,7 @@
       const noArea = row.set.where === 'daytrip' && !res.answers.area;
       body = '<p class="meta">' + esc(noArea ? W.none_area : fill(W.none_fit, { settings: low(setWords(row.set)), month: monthName(row.month) })) + '</p>';
       if (row.nearest) {
-        body += '<div class="yb-near"><p class="meta">' + esc(fill(W.nearest, { relaxed: 'not ' + low(row.relaxed === 'where' ? (noArea ? W.where_home : W['where_' + row.set.where]) : row.relaxed === 'taster' ? W.sum_taster : row.relaxed === 'time' ? W['time_' + row.set.time] : W['spend_' + row.set.spend]) })) + '</p>'
+        body += '<div class="yb-near"><p class="meta">' + esc(fill(W.nearest, { relaxed: nearWords(row) })) + '</p>'
           + '<p class="yb-t"><a href="/list/' + encodeURIComponent(row.nearest.id) + '/">' + esc(actOf(row.nearest).title) + '</a></p>'
           + '<p class="pl-acts"><button type="button" class="btn btn-small btn-ghost" data-yb-near="' + row.month + '">' + esc(W.use_nearest) + '<span class="sr-only">: ' + esc(actOf(row.nearest).title) + '</span></button></p></div>';
       }
