@@ -9,7 +9,9 @@ level: any
 art: rails
 photo_file: "File:LNER Class A4 4468 Mallard National Railway Museum.jpg"
 photo_caption: "LNER Class A4 No. 4468 Mallard on display at the National Railway Museum in York."
-photo_alt: "The streamlined blue steam locomotive Mallard on display inside a museum hall."
+photo_alt: "The streamlined blue steam locomotive Mallard, with a black wedge-shaped nose, red wheels and a brass MALLARD nameplate, standing on rails inside a large museum hall with a blue steel roof. A few visitors, too small to recognize, look down from an orange walkway at the back."
+photo_checked: 2026-12-29
+photo_social: true
 hook: "A blue streamlined engine, a test run for new brakes and 126 mph down a Lincolnshire hill."
 social_card: "In 1938 a blue steam engine called Mallard hit 126 mph. No steam engine has beaten its record."
 social_text: |-
