@@ -310,6 +310,14 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         else:
             local = c["time"] == "afternoon" and not c.get("places") and cid not in dates
             lead = ev["weeks"] if ev else k.get("lead_weeks_local", k["lead_weeks"]) if local else k["lead_weeks"]
+        # The shorter local run-up for someone who lives in the area an afternoon is tied to (RUNBOOK §6x log, 29 Dec 2026,
+        # evening): `lead_weeks_local` is for an afternoon "not tied to a far-off place", and a place in the reader's own area
+        # is not far off for them. Only Build my year uses it, and only for that reader; never with a published date, an
+        # engine event, an Event kind (they sell out), or an activity's own lead_weeks (set because it books up ahead).
+        lead_local = None
+        if "lead_weeks" not in c and not ev and kind != "event" and c["time"] == "afternoon" and c.get("places") and cid not in dates and "lead_weeks_local" in k:
+            lead_local = k["lead_weeks_local"]
+            assert lead_local <= lead, f"challenge {cid}: the local run-up is longer than the usual one"
         assert "kit_early" not in c or (c["kit_early"] is True and c.get("kit")), f"challenge {cid}: kit_early is true, and only with a kit list"
         if "start_at" in c:
             assert isinstance(c["start_at"], list) and len(c["start_at"]) == len(c["start"]) and all(x in START_AT for x in c["start_at"]), f"challenge {cid}: start_at needs one of {START_AT} per start step"
@@ -382,7 +390,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
         pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}),
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}), **({"lead_local": lead_local} if lead_local is not None else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),

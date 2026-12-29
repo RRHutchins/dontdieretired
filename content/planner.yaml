@@ -12,7 +12,9 @@
 #                          event's own `activity:` does not already point at this activity.
 
 # One plan shape per kind of activity. `lead_weeks_local` is the shorter run-up for a one-off afternoon that is not tied to
-# a far-off place (a taster session, a local open day): six weeks' notice for a climbing wall would just be noise. Strands, in the order the plan introduces them:
+# a far-off place (a taster session, a local open day): six weeks' notice for a climbing wall would just be noise. Build my
+# year also uses it for an afternoon tied to the reader's own area (an Experience or Project with no published date and no
+# lead_weeks of its own; tools/planner.py → lead_local; RUNBOOK §6x log, 29 Dec 2026, evening). Strands, in the order the plan introduces them:
 #   book   find it, check dates, book a place or tickets (booking deadlines, entry, courses)
 #   learn  read, visit, try a taster, practise between sessions
 #   train  physical preparation, only from the guidance engine (never written freehand)

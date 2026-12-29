@@ -331,8 +331,13 @@
   const tasterOk = a => (a.time === 'afternoon' || a.time === 'days') && oneDay(a) && (a.kind === 'experience' || a.kind === 'skill') && (!!a.try || a.cost === 'free' || a.cost === 'low');
   // when it could happen in month M: its published date if that falls in M, else "some time in" M when M is one of its
   // months (or it has none); null if M is out of season or the run-up does not fit before it
-  function inMonth(a, M, t) {
-    const ms = (a.dates && a.dates.months) || a.when || [], lead = (a.lead_weeks || 0) * 7, first = parse(M + '-01'), last = addDays(parse(addMonth(M, 1) + '-01'), -1);
+  // A: the reader's answers (optional). For someone in the area an afternoon is tied to, its shorter local run-up
+  // (`lead_local`, from tools/planner.py: no published date, no event, no lead_weeks of its own) applies, as it does to
+  // an afternoon tied to no place (RUNBOOK §6x log, 29 Dec 2026, evening: a Floridian building a year on New Year's Day
+  // had no January or February day trip, as every Florida afternoon kept a six-week run-up)
+  const leadFor = (a, A) => (A && typeof a.lead_local === 'number' && inArea(a, A) ? a.lead_local : (a.lead_weeks || 0)) * 7;
+  function inMonth(a, M, t, A) {
+    const ms = (a.dates && a.dates.months) || a.when || [], lead = leadFor(a, A), first = parse(M + '-01'), last = addDays(parse(addMonth(M, 1) + '-01'), -1);
     if (a.dates && a.dates.next && a.dates.next.slice(0, 7) === M) {
       const n = diffDays(t, parse(a.dates.next));
       return n >= lead || (n >= SOON_MIN && (!a.event || n >= a.event.min_weeks * 7)) ? { when: { date: a.dates.next }, why: 'fixed' } : null;
@@ -368,7 +373,7 @@
         if (a.kind !== 'habit' || a.effort === 'demanding' || (YNICHE.includes(a.category) && !A.interests.includes(a.category))) continue;
       } else if (!goalOk(a, mode)) continue;
       if (!whereOk(a, s.where, A) || (reach(s, mode) && ((tied(a) && !inArea(a, A)) || seaFar(a, A))) || (s.where === 'abroad' && (s.time === 'weekend' || s.near) && !nearAbroad(a, A.country)) || !spendOk(a, s.spend, A, t) || (mode !== 'habit' && !timeOk(a, s.time)) || (s.taster && mode === 'month' && !tasterOk(a))) continue;
-      const w = inMonth(a, M, t); if (!w) continue;
+      const w = inMonth(a, M, t, A); if (!w) continue;
       const why = [], liked = A.interests.includes(a.category);
       let sc = 0;
       if (ctx.want.has(a.id)) { sc += 4; why.push('list'); }

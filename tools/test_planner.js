@@ -1841,4 +1841,28 @@ t('nearest fit (29 Dec 2026): it loosens only as far as it must: a band at a tim
   assert.ok(data.year.near_area && data.year.nearest.includes('{relaxed}'));
 });
 
+t('local run-up (29 Dec 2026, evening): an afternoon tied to the reader\'s own area takes the shorter local run-up in Build my year', () => {
+  const T = '2027-01-01', K = data.kinds;
+  // only afternoons tied to a place, with no published date, no engine event, not an Event and no lead_weeks of their own
+  acts.filter(a => a.lead_local != null).forEach(a => {
+    assert.ok(a.time === 'afternoon' && a.places.length && !a.dates && !a.event && a.kind !== 'event', a.id + ': lead_local where it does not belong');
+    assert.ok(Number.isInteger(a.lead_local) && a.lead_local >= 0 && a.lead_local <= a.lead_weeks && K[a.kind], a.id);
+  });
+  assert.ok(acts.filter(a => a.lead_local != null).length >= 300);
+  ['queue-for-wimbledon', 'see-the-chelsea-flower-show'].forEach(id => assert.ok(byId[id] && byId[id].lead_local == null, id + ' books up: keeps its long run-up'));
+  const man = byId['see-manatees-in-florida'];
+  assert.ok(man && man.lead_local === 2 && man.lead_weeks === 6);
+  const pool = [man];
+  const jan = (area, where) => P.suggestYear(pool, { country: 'US', area, months: { '2027-01': { where } } }, { today: T }).months.find(m => m.month === '2027-01');
+  // a Floridian on New Year's Day: the manatees are a January day trip (before, nothing fitted: six weeks' run-up)
+  assert.strictEqual((jan('FL', 'daytrip').pick || {}).id, man.id);
+  assert.strictEqual((jan('FL', 'home').pick || {}).id, man.id);
+  assert.strictEqual(P.suggestYear(pool.map(a => Object.assign({}, a, { lead_local: undefined })), { country: 'US', area: 'FL', months: { '2027-01': { where: 'daytrip' } } }, { today: T }).months[0].pick, null, 'without lead_local it did not fit (the old gap)');
+  // someone travelling to it keeps the usual six weeks: not an away trip this January for a New Yorker
+  const ny = P.suggestYear([Object.assign({}, man, { min_days: undefined })], { country: 'US', area: 'NY', months: { '2027-01': { where: 'any' } } }, { today: T }).months[0];
+  assert.strictEqual(ny.pick, null);
+  // the run-up still has to fit: on 25 January, January is too late even for a local (less than a week left)
+  assert.strictEqual(P.suggestYear(pool, { country: 'US', area: 'FL', start: '2027-01', months: { '2027-01': { where: 'daytrip' } } }, { today: '2027-01-26' }).months[0].pick, null);
+});
+
 console.log(n + ' tests passed');
