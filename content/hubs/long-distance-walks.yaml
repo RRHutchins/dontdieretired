@@ -63,6 +63,7 @@ landings:
 - {slug: in-north-america, title: Long-distance hiking trails in North America, short: North America, group: Where, filter: {continent: north-america}}
 - {slug: in-new-zealand, title: Long-distance walks and Great Walks in New Zealand, short: New Zealand, group: Where, filter: {country_has: New Zealand}}
 - {slug: in-australia, title: Long-distance walks in Australia, short: Australia, group: Where, filter: {country_has: Australia}}
+- {slug: in-asia, title: Long-distance walks and pilgrim routes in Asia, short: Asia, group: Where, filter: {continent: asia}, intro: ['This page takes in Japan, South Korea and Jordan. Each route page links to the official tourism or trail page we opened.']}
 - slug: national-trails
   title: The National Trails of England and Wales
   short: National Trails
@@ -1769,6 +1770,186 @@ events:
   link: {label: 'Great Divide Trail Association: Discover the GDT', url: 'https://greatdividetrail.com/discover-the-gdt/', checked: '2026-12-27'}
   more:
   - {label: 'Great Divide Trail Association: Frequently Asked Questions', url: 'https://greatdividetrail.com/frequently-asked-questions/', checked: '2026-12-27'}
+- id: 'loch-lomond-cowal-way'
+  name: 'Loch Lomond & Cowal Way'
+  series: 'great-trail'
+  place: 'Portavadie, Loch Fyne to Inveruglas, Loch Lomond, Argyll'
+  country: 'Scotland'
+  continent: 'europe'
+  km: [92]
+  distances: '92 km (57 miles) in 4 to 5 days, per Scotland''s Great Trails'
+  climb: '1,810 m (5,938 ft) of ascent'
+  terrain: [hills]
+  format: 'single'
+  entry: [any]
+  entry_note: 'Fully waymarked, in five stages via Tighnabruaich, Glendaruel, Strachur and Lochgoilhead. Many businesses along the way are seasonal (open April to October) and summer can be very busy, so plan beds early. Wild camping is allowed under the Scottish Outdoor Access Code. Known as the Cowal Way until it was renamed in November 2018.'
+  note: 'Crosses the Cowal peninsula from Loch Fyne to Loch Lomond, by the Kyles of Bute and towards the Arrochar Alps. Small parts of the hill sections can be challenging underfoot in wet weather, visibility can be poor in low cloud on about 2 km of the highest section, and some sections follow quiet tarmac roads. Scotland''s Great Trails names seals, deer, red squirrels and golden eagles among the wildlife.'
+  link: {label: 'Scotland''s Great Trails: Loch Lomond & Cowal Way', url: 'https://www.scotlandsgreattrails.com/trail/loch-lomond-cowal-way/', checked: '2026-12-29'}
+  more:
+  - {label: 'The Loch Lomond and Cowal Way', url: 'https://www.lochlomondandcowalway.org/', checked: '2026-12-29'}
+- id: 'mull-of-galloway-trail'
+  name: 'Mull of Galloway Trail'
+  series: 'great-trail'
+  place: 'Mull of Galloway to Glenapp Kirk, south-west Scotland'
+  country: 'Scotland'
+  continent: 'europe'
+  km: [59]
+  distances: '59 km (about 37 miles) in 3 days, with overnights at Sandhead and Stranraer, per Scotland''s Great Trails'
+  climb: '480 m (1,575 ft) of ascent'
+  terrain: [coast]
+  format: 'single'
+  entry: [any]
+  entry_note: 'Well waymarked, so Scotland''s Great Trails says map-and-compass skills should not be needed. There is no public transport from Drummore to the Mull, so plan how you will reach the start. Wild camping is allowed under the Scottish Outdoor Access Code.'
+  note: 'Starts at the Mull, with its Stevenson lighthouse and views to the Isle of Man, the Mountains of Mourne and the Galloway Hills, and follows the coast north by Loch Ryan. Generally flat, with occasional steep gradients, particularly south of Drummore; some road walking north of Drummore and from Clayshant to High Barnultoch, and two wet areas on the Loch Ryan Coastal Path. Twenty-four local history boards line the way.'
+  link: {label: 'Scotland''s Great Trails: Mull of Galloway Trail', url: 'https://www.scotlandsgreattrails.com/trail/mull-galloway-trail/', checked: '2026-12-29'}
+- id: 'two-moors-way'
+  name: 'Two Moors Way'
+  series: 'independent'
+  place: 'Ivybridge (or Wembury, on the south Devon coast) to Lynmouth, Devon'
+  country: 'England'
+  continent: 'europe'
+  km: [164, 185]
+  distances: '102 miles (164 km) from Ivybridge to Lynmouth, or over 115 miles (185 km) from Wembury, per Exmoor National Park; the Two Moors Way site says the Wembury start adds about 15 miles'
+  terrain: [hills]
+  format: 'single'
+  entry: [any]
+  entry_note: 'Neither the route site nor the Exmoor guide mentions a permit or booking. Much of the route is waymarked in both directions, but the remote moorland stretches are not signed: the route site says to carry maps and that a compass is strongly advisable. It splits the route into 13 sections; Exmoor National Park says a walker looking for a challenge could do it in a week, or it can be split into day walks.'
+  note: 'Devon''s coast-to-coast walk crosses Dartmoor and Exmoor, by Grimspound, the Teign Gorge below Castle Drogo, Tarr Steps and Landacre Bridge. Weather on the open moor can change quickly. The route opened on 29 May 1976.'
+  link: {label: 'Two Moors Way: About the route', url: 'https://twomoorsway.org/about-the-route', checked: '2026-12-29'}
+  more:
+  - {label: 'Two Moors Way: Route sections', url: 'https://twomoorsway.org/route-sections', checked: '2026-12-29'}
+  - {label: 'Exmoor National Park: The Two Moors Way pocket guide (PDF)', url: 'https://www.exmoor-nationalpark.gov.uk/__data/assets/pdf_file/0029/7688/2-Moors-Way-Pocket-Guide-for-web.pdf', checked: '2026-12-29'}
+- id: 'cambrian-way'
+  name: 'Cambrian Way'
+  series: 'independent'
+  place: 'Cardiff Castle to Conwy Castle, Wales'
+  country: 'Wales'
+  continent: 'europe'
+  km: [479]
+  distances: '298 miles (479 km) on the main route of the current Cicerone guide (the older A. J. Drake edition gave 291 miles, 468 km), per the Cambrian Way Trust; about 20 days for a reasonably strong and fit walker, in 21 stages'
+  climb: 'About 74,000 ft (22,500 m) of ascent on the Cicerone main route'
+  terrain: [mountain]
+  format: 'single'
+  month: [5, 6, 7, 8, 9]
+  entry: [any]
+  entry_note: 'Wild camping is not allowed except with the permission of the farmer or landowner, and the trust advises booking accommodation ahead because places can fill. Largely unwaymarked over the mountains, so navigation skills are essential; the trail markers added since 2018 are on low ground only. The trust suggests May to September, with June probably the best.'
+  note: 'Runs from Cardiff Castle to Conwy Castle through the Brecon Beacons (Bannau Brycheiniog) and Snowdonia (Eryri) national parks, by Sugar Loaf, the Black Mountains, Pen y Fan, Plynlimon (source of the Severn and Wye), Cadair Idris and Snowdon. The highest parts are over 3,000 ft (915 m) and can hold snow for months; expect strong winds and heavy rain, rough scrambling in the Rhinogs and poor mobile signal in the valleys.'
+  link: {label: 'Cambrian Way Trust: Cambrian Way official website', url: 'https://www.cambrianway.org.uk/index1.htm', checked: '2026-12-29'}
+  more:
+  - {label: 'Cambrian Way Trust: Route page', url: 'https://www.cambrianway.org.uk/route5.htm', checked: '2026-12-29'}
+- id: 'rheinsteig'
+  name: 'Rheinsteig'
+  series: 'independent'
+  place: 'Between Bonn, Koblenz and Wiesbaden, on the right bank of the Rhine'
+  country: 'Germany'
+  continent: 'europe'
+  km: [320]
+  distances: '320 km (about 199 miles), per the Rheinsteig site'
+  terrain: [hills]
+  format: 'single'
+  entry: [any]
+  entry_note: 'The site lists no permit. The main trail is waymarked in blue and the access paths in yellow. Check the site''s trail notices (Wegemeldungen) before you go: diversions of unknown duration were listed (as of September 2021) at Geisenheim, for forestry work, and at the Schierstein bridge in Wiesbaden.'
+  note: 'Runs through the Siebengebirge, the Lower and Upper Middle Rhine and the Rheingau on narrow paths and demanding climbs, up and down. The site counts 40 castles, palaces and fortresses between Bingen and Koblenz, in the Upper Middle Rhine Valley World Heritage Site.'
+  link: {label: 'Rheinsteig: Portrait (German)', url: 'https://rheinsteig.de/der-rheinsteig/rheinsteig-portrait', checked: '2026-12-29'}
+  more:
+  - {label: 'Rheinsteig: Rheingau trail notices (German)', url: 'https://www.rheinsteig.de/rheinsteig/informationen/wegemeldungen/wegemeldungen-rheingau', checked: '2026-12-29'}
+- id: 'eifelsteig'
+  name: 'Eifelsteig'
+  series: 'independent'
+  place: 'Aachen-Kornelimünster to Trier, Germany'
+  country: 'Germany'
+  continent: 'europe'
+  km: [313]
+  distances: 'Over 313 km (about 195 miles) in 15 stages, per the Eifelsteig site; its packaged walk of the whole trail takes 17 days'
+  terrain: [hills]
+  format: 'single'
+  entry: [any]
+  entry_note: 'No permit is mentioned; the official site sells packaged hiking holidays if you want beds arranged. Each stage is graded easy, medium or difficult.'
+  note: 'Crosses the Eifel from the edge of Aachen to Trier, through the High Fens (Hohes Venn) and past the Urft Dam, volcanic maars, dolomite cliffs, the Lieser valley and Himmerod Abbey.'
+  link: {label: 'Eifelsteig: Eifelsteig at a glance', url: 'https://www.eifelsteig.de/en/eifelsteig-at-a-glance', checked: '2026-12-29'}
+  more:
+  - {label: 'Eifelsteig: The stages', url: 'https://www.eifelsteig.de/en/the-eifelsteig/the-stages/1', checked: '2026-12-29'}
+- id: 'rideau-trail'
+  name: 'Rideau Trail'
+  series: 'independent'
+  place: 'Kingston to Ottawa, Ontario'
+  country: 'Canada'
+  continent: 'north-america'
+  km: [325]
+  distances: 'Roughly 325 km from Kingston to Ottawa (the FAQ gives 217 miles), plus over 130 km of side loops and connectors, per the Rideau Trail Association; about 9 to 16 days end to end'
+  climb: 'Net elevation gain of about 600 m (2,000 ft)'
+  terrain: [lowland]
+  format: 'single'
+  entry: [any]
+  entry_note: 'No permit is mentioned, and you do not have to be a member to hike. There are limited opportunities to camp, so plan beds: the association lists B&Bs and campsites. Orange triangles mark the way: solid ones point toward Ottawa, yellow-tipped ones toward Kingston. Private land is closed for the two weeks of rifle deer-hunting season, generally the first two weeks of November; wear hunter orange.'
+  note: 'Most people walk it in sections. The association says the hardest and most scenic parts are between Kingston and Perth. Bring insect repellent, and long trousers for the bush sections.'
+  link: {label: 'Rideau Trail Association: FAQ', url: 'https://www.rideautrail.org/discover-the-trail/faq/', checked: '2026-12-29'}
+- id: 'pacific-northwest-trail'
+  name: 'Pacific Northwest National Scenic Trail'
+  series: 'us-nst'
+  place: 'Chief Mountain, Glacier National Park, Montana, to Cape Alava, Olympic National Park, Washington'
+  country: 'USA'
+  continent: 'north-america'
+  km: [1931]
+  distances: '1,200 miles (about 1,930 km) from the Continental Divide to the Pacific Ocean, per the Forest Service and the Pacific Northwest Trail Association; thru-hikers typically take 60 to 75 days'
+  terrain: [mountain]
+  format: 'single'
+  month: [6, 7, 8, 9]
+  entry: [permit]
+  entry_note: 'Backcountry camping permits are required in Glacier, North Cascades and Olympic national parks, and there is no coordinated permit for thru-hikers. Parking at national forest trailheads typically needs an annual pass or day-use fee. Bear canisters are required only in two areas of Olympic National Park. The association says the best weather for long trips generally comes between mid-June and mid-September.'
+  note: 'Crosses Montana, Idaho and Washington through 3 national parks, 7 national forests and 6 wilderness areas, ending at Cape Alava, which the association calls the westernmost point in the contiguous United States. Mostly unmarked and lightly used, with bushwhacking, scrambles and unsigned forest roads; grizzly bears are known to live along roughly 400 miles of it. The high point is Cathedral Pass, 7,569 ft (2,307 m). Designated in 2009.'
+  link: {label: 'Forest Service: Pacific Northwest National Scenic Trail, about the trail', url: 'https://www.fs.usda.gov/trails/pacific-northwest-nst/about-trail', checked: '2026-12-29'}
+  more:
+  - {label: 'Pacific Northwest Trail Association: FAQ', url: 'https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/faq/', checked: '2026-12-29'}
+- id: 'sheltowee-trace'
+  name: 'Sheltowee Trace'
+  series: 'independent'
+  place: 'Rowan County, Kentucky, to Big South Fork National River and Recreation Area, Scott County, Tennessee'
+  country: 'USA'
+  continent: 'north-america'
+  km: [552]
+  distances: '343 miles (552 km), per the Sheltowee Trace Association; an average of 25 days, and it can be done in 21'
+  terrain: [hills]
+  format: 'single'
+  entry: [permit]
+  entry_note: 'Backcountry camping in Big South Fork needs a permit, and a pass must be displayed on your vehicle when parking overnight on national forest land in the Red River Gorge; elsewhere in the Daniel Boone National Forest backcountry camping is free, and no back-country camping is allowed in Natural Bridge State Park. The association also asks hikers to register their hike. Camp at least 300 feet (about 90 m) from the trail and not under rock houses or cliff lines except in an emergency; campfires depend on local restrictions. Tornado damage has closed the Trace from the Rockcastle Narrows Trail north to Sinking Creek: check the association''s alerts.'
+  note: 'Runs the length of the Daniel Boone National Forest, by Cave Run Lake, the Red River Gorge and Natural Bridge and Cumberland Falls state parks, with trail towns including Morehead, McKee, Livingston, London and Stearns. Some stretches are shared with horse and ATV riders, expect wet feet at stream crossings, and cell service is limited near cliff lines. Established in 1979.'
+  link: {label: 'Sheltowee Trace Association: The Trace', url: 'https://sheltoweetrace.org/trace', checked: '2026-12-29'}
+  more:
+  - {label: 'Sheltowee Trace Association: Thru hikers', url: 'https://sheltoweetrace.org/thru-hikers', checked: '2026-12-29'}
+  - {label: 'Sheltowee Trace Association: Passes and permits', url: 'https://sheltoweetrace.org/passes-and-permits', checked: '2026-12-29'}
+- id: 'haeparang-gil'
+  name: 'Haeparang-gil (Haeparang Trail)'
+  series: 'independent'
+  place: 'Oryukdo Sunrise Park, Busan, to the Goseong Unification Observatory, Gangwon'
+  country: 'South Korea'
+  continent: 'asia'
+  km: [750]
+  distances: '750 km (about 466 miles) in 50 courses, per the Durunubi walking-trail site; VisitKorea gives Course 1, Oryukdo to Haeundae, as 16.9 km and about 6 hours 30 minutes'
+  terrain: [coast]
+  format: 'single'
+  entry: [any]
+  entry_note: 'The official pages we opened mention no permit or booking. You can collect stamps online in the Durunubi app or website by scanning the QR code at each course''s start or end point.'
+  note: 'Follows Korea''s east coast in ten sections, through Busan, Ulsan, Gyeongju, Pohang, Yeongdeok, Uljin, Samcheok and Donghae, Gangneung and Yangyang and Sokcho, to Goseong. It is the east-coast part of the 4,500 km Korea Dulle Trail.'
+  link: {label: 'Durunubi: Haeparang-gil introduction (Korean)', url: 'https://www.durunubi.kr/haeparang-introduction.do', checked: '2026-12-29'}
+  more:
+  - {label: 'VisitKorea: Korea''s 4,500-km Korea Dulle Trail', url: 'https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=215803', checked: '2026-12-29'}
+- id: 'michinoku-coastal-trail'
+  name: 'Michinoku Coastal Trail'
+  series: 'independent'
+  place: 'Hachinohe, Aomori, to Soma, Fukushima, along Japan''s Pacific coast'
+  country: 'Japan'
+  continent: 'asia'
+  km: [1025]
+  distances: '1,025 km (about 637 miles), per the Japan National Tourism Organization'
+  terrain: [coast]
+  format: 'single'
+  entry: [any]
+  entry_note: 'The official pages we opened mention no permit. The tourism organization says the trail can be broken into shorter sections for day hiking, with campgrounds, rest stops and accommodation nearby.'
+  note: 'Runs from Kabushima in Hachinohe to Matsukawaura in Soma; the Ministry of the Environment describes it as part of its work for Sanriku Fukko (Reconstruction) National Park. JNTO describes dynamic seascapes, rugged cliffs and an expansive rias coastline, including the Tanesashi Coast.'
+  link: {label: 'JNTO: Michinoku Coastal Trail', url: 'https://www.japan.travel/en/sports/hiking/courses/michinoku-coastal-trail/', checked: '2026-12-29'}
+  more:
+  - {label: 'Ministry of the Environment: Sanriku Fukko National Park efforts', url: 'https://www.env.go.jp/en/nature/nps/park/sanriku/effort.html', checked: '2026-12-29'}
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
@@ -2243,3 +2424,37 @@ guides:
   - {label: 'Outdoors Magic: Best Walking Boots of 2026', url: 'https://outdoorsmagic.com/article/best-walking-boots/', checked: '2026-12-27'}
   - {label: 'Outdoors Magic: Best Backpacking Backpacks 2026', url: 'https://outdoorsmagic.com/article/best-backpacks-for-hiking/', checked: '2026-12-27'}
   - {label: 'OutdoorGearLab: The Best Trekking Poles of 2026', url: 'https://www.outdoorgearlab.com/topics/camping-and-hiking/best-trekking-poles', checked: '2026-12-27'}
+- slug: walking-a-trail-in-sections
+  title: 'Walking a long trail in sections: day walks, long weekends and getting there by train and bus'
+  short: Walking in sections
+  seo_title: 'Walking a National Trail or long trail in sections'
+  description: 'How to walk a National Trail, the South West Coast Path or the Appalachian Trail a piece at a time: day walks and circular routes, trains and buses to the trail, booking beds, and what section hikers need in the US, from the official pages.'
+  standfirst: 'You do not need weeks off to walk a long trail. Many people walk theirs a day, a weekend or a week at a time, over months or years. Here is how that works, from the official trail and government pages, checked on 29 December 2026.'
+  detail:
+  - h: One piece at a time
+    p: ['Walking a trail in sections means picking it up where you left off, as often as suits you. The Rideau Trail Association says most people walk its trail of roughly 325 km from Kingston to Ottawa in sections, and the Appalachian Trail Conservancy says many hikers choose to section hike, completing the trail in smaller segments over several years; some finish in a few years and others treat it as a lifelong project.', 'Britain''s National Trails are made for this. GOV.UK says they are easy to follow and are marked with an acorn symbol or the trail name. The National Trails site publishes circular and linear walks for its trails: on Hadrian''s Wall Path it invites you to "explore sections of the trail at your own pace", and on the Ridgeway it says most of the routes it promotes are suitable for a day visit.']
+  - h: Let the train or bus take you back
+    p: ['A linear walk needs a way home. The South West Coast Path''s own site says trains are a good way to reach the path because you do not have to worry about returning to the start of your walk to pick up your car, and it lists towns on the path with a rail service, from Barnstaple and St Ives to Plymouth, Exmouth, Weymouth and Swanage.', 'On Hadrian''s Wall Path the National Trails site says the seasonal AD122 Hadrian''s Wall bus is the main route serving the wall, and that the path is well connected for visitors arriving by train. On the Ridgeway, stations along the eastern Chilterns stretch are a short walk from the trail, while the western end needs a bus, taxi or bike from the station.', 'For National Trails in England and Wales, GOV.UK points to Traveline (traveline.info) for public transport information, including a journey planner. In the US, the Appalachian Trail Conservancy says its interactive map can help you find parking areas, shelters and routes.']
+  - h: Plan the first day short, and book the beds
+    p: ['The National Trails site''s advice for the Ridgeway is to plan just half a day''s walk or ride for the first day, and to book accommodation in advance because it is limited in some areas. GOV.UK gives the same warning for all the trails: places close to them can get fully booked quickly. On Hadrian''s Wall Path the site strongly recommends booking ahead.', 'If you plan to camp, GOV.UK says to find an official campsite: you cannot usually wild camp on land near the trails in England and Wales without the landowner''s permission. Scotland''s rules are different; see our guide to beds and bags.']
+  - h: Pick your season
+    p: ['Some trails ask you to choose your months with care. On Hadrian''s Wall Path the National Trails site recommends walking between May and October when the ground is normally dry, and the trail''s passport stamping season runs from Easter to the end of October for conservation reasons.', 'GOV.UK reminds walkers that conditions can change quickly on mountains and along the coast, and to be prepared to turn back. In an emergency call 999 (911 in the US); on the coast ask for the coastguard, and in a remote place ask for the police and then mountain rescue or lowland search and rescue.']
+  - h: 'Section hiking in the US: permits and recognition'
+    p: ['On the Pacific Crest Trail, the Pacific Crest Trail Association says its Long-distance Permit is only for people doing 500 or more continuous miles in a single trip, and that permits for travel on the trail are required in some but not all areas; it links a page of local permit areas. If you plan a shorter section, check the rules for the stretch you will walk. Our guide to permits for America''s long trails has the details for the Appalachian, Pacific Crest and John Muir trails.', 'Finishing in pieces still counts. The Appalachian Trail Conservancy invites section hikers who complete the entire trail to apply for 2,000-miler recognition, and says section hikers working toward the whole trail can pick up an A.T. hangtag for each year they hike. It asks overnight visitors to register their hikes on ATCamp.org to help reduce crowding.']
+  faq:
+  - {q: 'Can I walk a National Trail in sections?', a: 'Yes. The National Trails site publishes circular and linear walks for its trails so you can explore sections at your own pace, and GOV.UK says the trails are easy to follow, marked with an acorn symbol or the trail name.'}
+  - {q: 'How do I get back to my car on a linear walk?', a: 'Use public transport. The South West Coast Path site recommends trains so you do not need to return to the start of your walk, Hadrian''s Wall Path has the seasonal AD122 bus, and GOV.UK points to traveline.info for a journey planner.'}
+  - {q: 'Can section hikers get Appalachian Trail 2,000-miler recognition?', a: 'Yes. The Appalachian Trail Conservancy invites section hikers who complete the whole trail to apply for 2,000-miler recognition.'}
+  - {q: 'Do I need the PCT Long-distance Permit for a section hike?', a: 'Only for 500 or more continuous miles in a single trip, the Pacific Crest Trail Association says. For shorter trips, the association links a page of local permit areas and how to get permits.'}
+  kit:
+  - {name: Day pack (20 to 30 litres), why: 'For day sections with no luggage to carry. Check it has room for waterproofs, food and water.', url: 'https://www.amazon.co.uk/s?k=20+litre+day+pack'}
+  - {name: Map case, why: 'GOV.UK warns that the trail route may differ from your map or guidebook in places, so keep the map dry and to hand.', url: 'https://www.amazon.co.uk/s?k=waterproof+map+case'}
+  - {name: Portable phone charger, why: 'For timetables, tickets and journey planners on a long day. Check the capacity and weight.', url: 'https://www.amazon.co.uk/s?k=portable+phone+charger'}
+  sources:
+  - {label: 'GOV.UK: National Trails, prepare for your visit (updated 24 November 2026)', url: 'https://www.gov.uk/guidance/national-trails-prepare-for-your-visit', checked: '2026-12-29'}
+  - {label: 'National Trails: The Ridgeway map and trail information', url: 'https://www.nationaltrail.co.uk/en_GB/trails/the-ridgeway/trail-information/', checked: '2026-12-29'}
+  - {label: 'National Trails: Hadrian''s Wall Path map and information', url: 'https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/trail-information/', checked: '2026-12-29'}
+  - {label: 'South West Coast Path: Getting around by train', url: 'https://www.southwestcoastpath.org.uk/walk-coast-path/trip-planning/travel-information/getting-around-train/', checked: '2026-12-29'}
+  - {label: 'Rideau Trail Association: FAQ', url: 'https://www.rideautrail.org/discover-the-trail/faq/', checked: '2026-12-29'}
+  - {label: 'Appalachian Trail Conservancy: Why you don''t have to take six months off to hike the Appalachian Trail (Maddy Kaniewski, 8 October 2026)', url: 'https://appalachiantrail.org/news-stories/why-you-dont-have-to-take-six-months-off-to-hike-the-appalachian-trail/', checked: '2026-12-29'}
+  - {label: 'Pacific Crest Trail Association: Permits', url: 'https://www.pcta.org/discover-the-trail/permits/', checked: '2026-12-29'}
