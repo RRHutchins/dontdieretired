@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-28)
+# Guidance engine report (2026-12-29)
 
-211 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
+212 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -51,6 +51,7 @@
 - Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services (MyHealthfinder), *Stay Active as You Get Older: Quick Tips (content last updated 2 October 2026)* (2026). Opened 2026-12-21.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for pedestrians (1 to 35) (updated 22 October 2025)* (2025). Opened 2026-12-25.
 - National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Safety Tips for Pedestrians and Drivers (DOT HS 811 785, June 2013)* (2013). Opened 2026-12-25.
+- Centers for Disease Control and Prevention (Physical Activity; National Center for Chronic Disease Prevention and Health Promotion), *Making Walking and Rolling Safer (last reviewed 28 January 2026)* (2026). Opened 2026-12-29.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for cyclists (59 to 82) (updated 22 October 2025)* (2025). Opened 2026-12-26.
 - National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Bicycle Safety: Bike Safety Tips for Kids and Adults (undated)* (2026). Opened 2026-12-26.
 
@@ -239,6 +240,7 @@
 | core | 21 | on the day | Start slower than you think you need to; early miles feel easy and are where most people overdo it. | ea-pavey-marathon, ea-training-pace, knechtle-nyc-2026, mcm-first-timer-tips, bc-first-sportive-top10, cyclinguk-first-sportive, atc-peachtree-eas-2026 |
 | core | 21 | altitude | Headache with nausea, dizziness or tiredness can be altitude sickness. Stop climbing and rest; if it gets worse or has not improved after a day, go down. Confusion, poor balance, breathlessness at rest or a wet cough are emergencies; descend at once and get help. | nhs-altitude, nathnac-altitude, cdc-altitude, inyo-whitney-leaflet, nps-hale-hiking |
 | core | 20 | on the day | In hot, humid weather start walking early to avoid the midday heat, carry water and refill it before you set off each day, and take breaks when you need them, in the shade where you can, rather than treating the walk as a race. | tanabe-kumano-tips, nps-heat-illness, nhs-heat, fourdaagse-medical, mosp-katy-general, xunta-keeping-fit |
+| core | 18 | on the day | If your training walks run into dusk or dark, choose well-lit routes you know, wear something reflective and carry a head torch or flashlight, and tell someone your route and when you expect to be back. Where there is no pavement (sidewalk), walk facing the oncoming traffic, keep close to the edge and go single file on narrow roads. | dft-highway-code-pedestrians, nhtsa-ped-tips, wtw-walking-safe, cdc-walking-safer |
 | core | 18 | altitude | Above 3,000 metres, sleep no more than 500 metres higher than the night before and take a rest day at the same height every three or four days. Avoid going from below 1,200 metres to above 3,500 metres in a day. | nhs-altitude, nathnac-altitude, tanapa-kili, cdc-altitude |
 | core | 17 | intensity | Do most of your training at an easy, conversational effort, about 2 to 3 out of 10, where you could hold a full conversation. Keep a small share for harder work. | ea-training-pace, ijspp-2010-intensity, higdon-novice1, cyclinguk-100km, lme-beginner-plan-2026, mind-marathon-beginner |
 | core | 17 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k, cleveland-clinic-tri-beginner |
@@ -249,7 +251,6 @@
 | core | 15 | on the day | Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, swimeng-hot-weather, swt-snorkel-safety, nps-buis-safety, swimeng-ow-tips, rnli-cold-water-dipping |
 | core | 14 | warning signs | In water of 15°C (59°F) or below, cold water shock makes you gasp and breathe fast. Walk in slowly rather than jumping or diving, and give your breathing 60 to 90 seconds to settle before you swim. If you get into difficulty, lean back and float until it passes. | rnli-cold-water-2025, swimeng-stay-safe, rnli-float, swimeng-hot-weather, oss-cold-water, rnli-cold-water-dipping, nws-cold-water, british-rowing-cold-water |
 | core | 13 | progression | Increase your training a little at a time. Big week-to-week jumps (more than about 30 per cent) were linked with more overuse injuries in a study of 874 new runners; the familiar 10 per cent rule is a sensible cap but is not firmly proven. | nielsen-2014, nhs-c25k, greatrun-how-to-half, rei-first-triathlon |
-| core | 13 | on the day | If your training walks run into dusk or dark, choose well-lit routes you know, wear something reflective and carry a head torch or flashlight, and tell someone your route and when you expect to be back. Where there is no pavement (sidewalk), walk facing the oncoming traffic, keep close to the edge and go single file on narrow roads. | dft-highway-code-pedestrians, nhtsa-ped-tips, wtw-walking-safe |
 | core | 13 | altitude | Being fit does not protect you from altitude sickness. Choose an itinerary with acclimatisation days and climb slowly however strong you feel. | nathnac-altitude, tanapa-kili, cdc-altitude |
 | core | 13 | altitude | If you fly or drive straight to a high town, rest there for a day or two before you walk any higher, drink enough water, and avoid alcohol for the first two days. | nhs-altitude, cdc-altitude, promperu-inca |
 | core | 13 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon, lme-bighalf-medical, atc-peachtree-eas-2026 |
