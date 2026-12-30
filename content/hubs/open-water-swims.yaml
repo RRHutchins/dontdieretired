@@ -46,12 +46,44 @@ facets:
   terrain: {lake: Lake, river: River, sea: Sea}
   entry: {open: Open entry (first come), register: Register with the organiser (see its rules), ballot: Ballot or lottery, charity: Charity place, qualifier: Qualifying swim or proof of experience, application: 'Application, selection or pilot booking'}
   series: {mass: Mass-participation event, crossing: Crossing or point-to-point swim, solo: Solo or relay channel swim, independent: Other}
-activities: [open-water-swim, swim-the-great-north-swim, swim-the-channel-in-a-relay]
+activities: [open-water-swim, swim-the-great-north-swim, swim-the-channel-in-a-relay, join-a-sea-swimming-group, go-on-a-swimming-holiday, swim-an-ice-mile]
 # §6x row 18 (22 Dec 2026): "Plan this {word}" for single-day events with a distance in range, trained by the engine.
 plans:
 - activity: open-water-swim
   km: [1.4, 1.9]
   note: Our training plan is for a first open water swim of about a mile (1.6 km), close to one of the distances this swim offers, and it is written for swimmers who can already swim 400 metres without stopping.
+landing_months: true
+landing_noun: Open-water swims
+landing_seo_tail: swim list and how to enter
+landing_desc_tail: checked on their organizers' pages, with distances, usual month, the water and how you get a place.
+landing_month_lead: Swim months on the organizers' pages span
+landing_link_text: 'Swim page: distances, entry and the official link'
+landing_about: We list a swim only after opening its organizer's or governing association's own page, and the facts above come from those pages, each linked from its swim page with the date we opened it. Dates, distances and safety rules change every year, so the official page is the one to trust. Being listed does not mean any swim or organizer endorses this site.
+landings:
+- {slug: in-europe, title: Open-water swims in Europe, short: Europe, group: Where, filter: {continent: europe}, intro: ['This page takes in England, Scotland, Wales and Ireland as well as mainland Europe.']}
+- {slug: in-england, title: Open-water swims in England, short: England, group: Where, filter: {country_has: England}}
+- {slug: in-switzerland, title: Open-water swims in Switzerland, short: Switzerland, group: Where, filter: {country_has: Switzerland}}
+- {slug: in-north-america, title: Open-water swims in North America, short: North America, group: Where, filter: {continent: north-america}}
+- {slug: in-the-usa, title: Open-water swims in the USA, short: USA, group: Where, filter: {country_has: USA}}
+- {slug: in-canada, title: Open-water swims in Canada, short: Canada, group: Where, filter: {country_has: Canada}}
+- {slug: in-africa, title: Open-water swims in Africa, short: Africa, group: Where, filter: {continent: africa}}
+- {slug: in-south-africa, title: Open-water swims in South Africa, short: South Africa, group: Where, filter: {country_has: South Africa}}
+- {slug: in-asia, title: Open-water swims in Asia, short: Asia, group: Where, filter: {continent: asia}}
+- {slug: in-oceania, title: 'Open-water swims in Australia, New Zealand and the Pacific', short: Oceania, group: Where, filter: {continent: oceania}}
+- {slug: in-australia, title: Open-water swims in Australia, short: Australia, group: Where, filter: {country_has: Australia}}
+- {slug: in-new-zealand, title: Open-water swims in New Zealand, short: New Zealand, group: Where, filter: {country_has: New Zealand}}
+- {slug: under-2-km, title: 'Open-water swims under 2 km (about a mile or less)', short: Under 2 km, group: Distance, filter: {band: short}, intro: ['These swims offer at least one distance under 2 km (about 1.2 miles), the usual size of a first open-water event. Many also offer longer distances on the same day or weekend.']}
+- {slug: 2-to-5-km, title: 'Open-water swims of 2 to 4.9 km', short: 2 to 4.9 km, group: Distance, filter: {band: mid}}
+- {slug: 5-to-10-km, title: 'Open-water swims of 5 to 9.9 km', short: 5 to 9.9 km, group: Distance, filter: {band: long}}
+- {slug: 10-km-and-longer, title: 'Marathon swims: 10 km and longer', short: 10 km or more, group: Distance, filter: {band: marathon}, intro: ['These swims offer a distance of 10 km (about 6.2 miles) or more, from river and lake races to channel crossings behind a pilot boat. Most set cut-off times or ask for proof of experience, given on each swim page where the organizer publishes them.']}
+- {slug: crossings, title: Point-to-point crossings and island swims, short: Crossings, group: Kind of swim, filter: {series: crossing}}
+- {slug: channel-swims, title: 'Channel swims and solo marathon swims with a pilot or support boat', short: Channel and solo swims, group: Kind of swim, filter: {series: solo}, intro: ['These swims are done one swimmer (or relay) at a time with a pilot or support boat and an observer, usually booked a year or more ahead. Our guide to channel swims and long crossings explains how booking, qualifying swims and the rules work.']}
+- {slug: sea-swims, title: 'Sea, bay and harbor swims', short: Sea, group: The water, filter: {terrain: sea}}
+- {slug: lake-swims, title: Lake swims, short: Lake, group: The water, filter: {terrain: lake}}
+- {slug: river-swims, title: River swims, short: River, group: The water, filter: {terrain: river}}
+- {slug: open-entry-swims, title: Open-water swims with open entry, short: Open entry, group: How you get a place, filter: {entry: open}}
+- {slug: qualifying-swim-needed, title: Open-water swims that ask for a qualifying swim or proof of experience, short: Qualifying swim needed, group: How you get a place, filter: {entry: qualifier}}
+- {slug: charity-swims, title: Open-water swims with charity places, short: Charity places, group: How you get a place, filter: {entry: charity}}
 events:
 - id: great-north-swim
   name: Great North Swim
@@ -1225,7 +1257,7 @@ events:
   name: Waikiki Roughwater Swim
   series: crossing
   place: Sans Souci Beach to Duke Kahanamoku Beach, Waikiki, Honolulu, Hawaii
-  country: United States
+  country: USA
   continent: north-america
   km: [3.84]
   distances: about 3.8 km (2.384 miles), point to point
@@ -1589,6 +1621,204 @@ events:
   entry_note: 'Reserve a window of at least five days with a licensed boat owner from the association''s recommended list, then send the registration, waiver and medical forms (with a medical approval certificate) and proof of the association membership payment at least 45 days before. Textile swimsuit, latex or silicone cap, and two safety lights for night swimming.'
   note: 'The Galilee Marathon Swimming Association provides observers to document and ratify swims; it advises against crossing in the hot summer months and limits crossings when the water is above 29°C.'
   link: {label: 'Galilee Marathon Swimming Association: What is required for a Galilee crossing?', url: 'https://galileemsa.org.il/what-is-required-for-a-galilee-crossing/', checked: '2026-12-26'}
+- id: freshwater-swim-fest-lake-pupuke
+  name: Ignite Freshwater Swim Fest
+  series: mass
+  place: Sylvan Park, Pupukemoana (Lake Pupuke), Tāmaki Makaurau Auckland
+  country: New Zealand
+  continent: oceania
+  km: [0.25, 0.5, 1, 2.5, 5, 7.5, 10]
+  distances: 250 m (about 270 yards), 500 m (about 0.3 mile), 1 km (about 0.6 mile), 2.5 km (about 1.6 miles), 5 km (about 3.1 miles), 7.5 km (about 4.7 miles) and 10 km (about 6.2 miles), plus a 4 x 500 m relay
+  terrain: [lake]
+  format: single
+  month: [2]
+  entry: [register]
+  entry_note: 'Enter online. The 7.5 km and 10 km are for experienced swimmers. Minimum ages: 8 for the 250 m, 500 m and relay, 10 for the 1 km, 12 for the 2.5 km, 13 for the 5 km and 7.5 km, and 15 for the 10 km. Every swimmer must be able to tread water for at least a minute. Wetsuits are optional in the recreational swims; flippers are allowed, but swimmers using them start at the back. The NZ Open Water Championships races held at the festival need Swimming New Zealand registration (or a World Aquatics-affiliated federation for overseas swimmers), and the NZ Masters races need age 18 or over and NZ Masters Swimming membership through a recognized club.'
+  note: Held 13 and 14 February 2027, a new two-day festival that Swimming New Zealand chose to host its 2027 Open Water Championships.
+  link: {label: 'Ignite Freshwater Swim Fest: Swim Distances & Events', url: 'https://www.freshwaterswimfest.com/the-swims', checked: '2026-12-30'}
+  more:
+  - {label: 'Swimming New Zealand: Freshwater Swim Fest to host 2027 Open Water Championships', url: 'https://www.swimmingnz.org/post/freshwater-swim-fest-to-host-2027-open-water-championships', checked: '2026-12-30'}
+- id: whangamata-ocean-swim
+  name: Whangamatā Ocean Swim
+  series: mass
+  place: Island View Reserve, Whangamatā, Coromandel
+  country: New Zealand
+  continent: oceania
+  km: [0.5, 2, 3.8]
+  distances: 3.8 km (about 2.4 miles), 2 km (about 1.2 miles) and 500 m (about 0.3 mile)
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [register]
+  entry_note: 'Enter online, for one swim or with a multi-event pass. Minimum ages: 12 for the 3.8 km, 10 for the 2 km and 8 for the 500 m. Cut-offs: 2 hours for the 3.8 km, 1 hour 10 minutes for the 2 km and 20 minutes for the 500 m. Start waves are seeded by pace. Check the confirmed water-temperature and wetsuit rules before race day.'
+  note: Held Saturday 13 March 2027, with a guided, non-race swim the next day. The series calls it "a proper ocean race in a spectacular coastal setting."
+  link: {label: 'NZ Ocean Swim Series: Whangamatā', url: 'https://www.oceanswim.co.nz/pages/whangamata', checked: '2026-12-30'}
+  more:
+  - {label: 'NZ Ocean Swim Series: Events', url: 'https://www.oceanswim.co.nz/pages/enents', checked: '2026-12-30'}
+- id: brooklyn-bridge-swim
+  name: Brooklyn Bridge Swim
+  series: mass
+  place: Brooklyn waterfront, New York City
+  country: USA
+  continent: north-america
+  km: [1]
+  distances: 1 km (about 0.6 mile)
+  terrain: [river]
+  format: single
+  month: [6]
+  entry: [register, qualifier]
+  entry_note: 'Register on RunSignup through the organizer''s page. Open-water experience is required: the registration page asks for proof of recent, comparable open-water swims and a pace of 30 minutes per mile or faster (it names PRIDE Swim Manhattan as an example of a qualifying swim). Every swimmer has their own kayak escort.'
+  note: Held Saturday 12 June 2027 at 10am. The route heads north under the Brooklyn Bridge, with lower Manhattan on one side and the Brooklyn waterfront on the other.
+  link: {label: 'URBANSWIM: Brooklyn Bridge Swim', url: 'https://urbanswim.com/brooklynbridgeswim/', checked: '2026-12-30'}
+  more:
+  - {label: 'RunSignup: Brooklyn Bridge Swim', url: 'https://runsignup.com/Race/Info/NY/NewYork/brooklynbridgeswim', checked: '2026-12-30'}
+- id: ederle-burke-swim
+  name: Ederle-Burke Swim
+  series: solo
+  place: The Battery, Lower Manhattan, to Sandy Hook, New Jersey
+  country: USA
+  continent: north-america
+  km: [25.9]
+  distances: 16.1 miles (25.9 km) on the event page; the organizer's calendar says 16.5 miles
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [application, qualifier]
+  entry_note: 'Apply from 1 to 15 January 2027; acceptances are posted by 5 February and a confirmation deposit is due by 14 February. You need documented marathon-swimming experience from the past three years, with links to results. Solo or tandem. New York Open Water provides a support boat with captain, an escort paddler (two for tandems) and an official observer; you bring your own crew.'
+  note: Held 4 September 2027. The swim is named for Trudy Ederle, the first woman to swim the English Channel, and Eileen Burke.
+  link: {label: 'New York Open Water: Ederle-Burke Swim', url: 'https://www.nyopenwater.org/ederle-burke-swim/', checked: '2026-12-30'}
+  more:
+  - {label: 'New York Open Water: Calendar', url: 'https://www.nyopenwater.org/calendar/', checked: '2026-12-30'}
+- id: 8-bridges-hudson-river-swim
+  name: 8 Bridges Hudson River Swim
+  series: solo
+  place: Hudson River, from Castleton-on-Hudson and the Rip Van Winkle Bridge down to the Verrazzano-Narrows Bridge
+  country: USA
+  continent: north-america
+  km: [21.2, 24.1, 25.3, 29.5, 29.9, 31.9, 34.8]
+  distances: Seven stages of 13.2 to 19.8 miles (about 21 to 32 km), about 120 miles (about 194 km) in all, plus an optional Stage 0 of 21.6 miles (about 35 km)
+  terrain: [river]
+  format: stage
+  month: [8]
+  entry: [application]
+  entry_note: 'Apply from 1 to 15 January 2027; a deposit by 14 February confirms a Stage 0 place. Swim solo or as a two-person tandem, one stage or several. Each stage comes with a support boat, an escort paddler (two for tandems), an official observer and GPS tracking; a tow float is required on every swim. The organizer does not arrange land transport between stages.'
+  note: The full seven-stage swim does not run in 2027 and returns in 2028. In 2027 there is Stage 0 (Castleton-on-Hudson to the Rip Van Winkle Bridge) on 7 August, and single-stage solo swims through the season, depending on demand.
+  link: {label: 'New York Open Water: 8 Bridges Hudson River Swim', url: 'https://www.nyopenwater.org/8-bridges-hudson-river-swim/', checked: '2026-12-30'}
+  more:
+  - {label: 'New York Open Water: 8 Bridges Event Info', url: 'https://www.nyopenwater.org/8-bridges-event-info/', checked: '2026-12-30'}
+  - {label: 'New York Open Water: Calendar', url: 'https://www.nyopenwater.org/calendar/', checked: '2026-12-30'}
+- id: traversee-marthe-robert-neuchatel
+  name: Traversée Marthe Robert
+  series: crossing
+  place: Cudrefin to Monruz beach (Plage de Monruz), Lake Neuchâtel
+  country: Switzerland
+  continent: europe
+  km: [6.5]
+  distances: 6.5 km (about 4 miles) across the lake; the 2025 rules say about 6.4 km
+  terrain: [lake]
+  format: single
+  entry: [register, application]
+  entry_note: 'Under the 2025 rules, you register online with an estimated crossing time, places are limited, and early registrants who have a boat and crew get priority. Each solo swimmer or team (2 or 3 swimmers who finish together) supplies its own registered motorboat with a pilot and an adult able to pull a swimmer out; canoes, kayaks and paddleboards are not allowed as escorts. It is for experienced swimmers able to cross in under 4 hours, and the organizer may stop anyone still swimming at 4 hours. Wetsuits are allowed but not required; a swim buoy is strongly recommended; minors need signed parental permission.'
+  note: '2025 details only (the fifth edition); check the organizer''s page for 2027. The crossing is named for the Neuchâtel swimming pioneer Marthe Robert, and in 2025 it was a stage of the Swiss Aquatics Lake Crossing Trophy.'
+  link: {label: 'SSVNN: Traversée Marthe Robert 2025', url: 'https://ssvnn.net/traversee.php?p=2025', checked: '2026-12-30'}
+  more:
+  - {label: 'SSVNN: Règlement Traversée 2025 (PDF)', url: 'https://ssvnn.net/files/traverseeMR/ReglementTraversee2025.pdf', checked: '2026-12-30'}
+- id: brownsea-island-swim
+  name: Brownsea Island Swim
+  series: mass
+  place: Around Brownsea Island, Poole Harbour (registration at Poole Quay)
+  country: England
+  continent: europe
+  km: [6.5]
+  distances: A full lap of Brownsea Island, given as 6.5 km (about 4 miles) in the club's 2017 report; a half-distance option is also offered
+  terrain: [sea]
+  format: single
+  entry: [open]
+  entry_note: 'First come, first served through the online form, giving an estimated finish time. Swimmers must be 18 on the day. Choose wetsuit or skins (no wetsuit): there are separate categories. The ferry to and from the island is included.'
+  note: The 2027 date is not yet confirmed. The swim is the main fundraiser of the RLSS Poole Lifeguard club, which calls it "England's most iconic island swim."
+  link: {label: 'RLSS Poole Lifeguard (Eventrac): Brownsea Swim', url: 'https://brownseaswim.eventrac.co.uk/', checked: '2026-12-30'}
+  more:
+  - {label: 'RLSS Poole: Brownsea Swim entry form guidance', url: 'https://www.rlss-poole.org.uk/brownsea-swim-entry-form-guidance/', checked: '2026-12-30'}
+  - {label: 'RLSS Poole: Brownsea Swim (2017 report)', url: 'https://www.rlss-poole.org.uk/17450-2/', checked: '2026-12-30'}
+- id: gaelforce-great-lake-swim
+  name: Gaelforce Great Lake Swim
+  series: mass
+  place: Portumna
+  country: Ireland
+  continent: europe
+  km: [0.75, 2, 3.9, 8]
+  distances: 750 m (about 0.5 mile), 2 km (about 1.2 miles), 3.9 km (about 2.4 miles) and 8 km (about 5 miles, two 4 km laps)
+  terrain: [lake]
+  format: single
+  month: [7]
+  entry: [register, qualifier]
+  entry_note: 'Registration is open. Wetsuit and non-wetsuit swimmers are welcome; a wetsuit is recommended for the 3.9 km. The 2 km is aimed at swimmers with some open-water experience and the 3.9 km at confident, experienced swimmers. The new 8 km is for ages 18 and over and needs a 3.9 km race finished in under 1 hour 45 minutes within the past year. Cut-offs: 750 m in 40 minutes; 2 km in 1 hour 30; 3.9 km at 1.9 km in 45 minutes and the finish in 1 hour 45; 8 km first loop in 1 hour 30 and the finish in 3 hours 30.'
+  note: Held 10 July 2027, as part of the Gaelforce Great Swim Trilogy; the 8 km is new for 2027.
+  link: {label: 'Gaelforce Events: Great Lake Swim Ireland', url: 'https://gaelforceevents.com/en/gaelforce-great-lake-swim', checked: '2026-12-30'}
+  more:
+  - {label: 'Gaelforce Events: Great Lake Swim event distances', url: 'https://gaelforceevents.com/en/gaelforce-great-lake-swim-route', checked: '2026-12-30'}
+- id: cape-town-swim-classic
+  name: Cape Town Swim Classic
+  series: crossing
+  place: Millers Point to Fish Hoek beach, False Bay
+  country: South Africa
+  continent: africa
+  km: [10.5]
+  distances: 10.5 km (about 6.5 miles)
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [application]
+  entry_note: 'The 2027 swim is by invitation only, and each swimmer has an escort boat and crew. No wetsuits in 2027 (CLDSA rules: cap, costume, goggles). The organizers say that from 2028 wetsuits will be allowed and solo, duo and team-of-three entries will open.'
+  note: Held Sunday 21 March 2027 (Human Rights Day). The route runs north along the False Bay coast past Simon's Town and Roman Rock to Fish Hoek.
+  link: {label: 'Cape Town Swim Classic: Home', url: 'https://capetownclassic.co.za/', checked: '2026-12-30'}
+- id: langebaan-express
+  name: Langebaan Express
+  series: mass
+  place: Langebaan, starting at Preekstoel
+  country: South Africa
+  continent: africa
+  km: [6, 12]
+  distances: 6 km (about 3.7 miles) and 12 km (about 7.5 miles)
+  terrain: [sea]
+  format: single
+  month: [11]
+  entry: [register]
+  entry_note: 'Pre-entry only: 2026 online entries closed on 1 October or when the limit was reached. Swimmers must wear an inflated swim buoy and the event cap. Cut-offs: 3 hours at the 6 km mark for both distances, and 9am at Pearly''s for all swimmers.'
+  note: '2026 details only (Saturday 7 November 2026); check for 2027. The organizer says the route uses a strong tidal assist, which makes longer distances than usual possible; its two pages disagree on where the 12 km finishes.'
+  link: {label: 'Big Bay Events: Langebaan Express', url: 'https://bigbayevents.co.za/events/langebaan-express/', checked: '2026-12-30'}
+  more:
+  - {label: 'Big Bay Events: Big Bay Swim Events', url: 'https://bigbayevents.co.za/events/big-bay-swim-events/', checked: '2026-12-30'}
+- id: aweh-lets-swim-kenton
+  name: Aweh-Let's Swim Kenton
+  series: mass
+  place: Bushmans (Boesmans) and Kariega rivers, Kenton-on-Sea
+  country: South Africa
+  continent: africa
+  km: [0.4, 1.6, 5, 14]
+  distances: 400 m (about a quarter mile) bank to bank, 1 mile (about 1.6 km), 5 km (about 3.1 miles) and 14 km (about 8.7 miles)
+  terrain: [river]
+  format: single
+  month: [4]
+  entry: [register]
+  entry_note: 'Register on the online form and sign an indemnity confirming you are fit. Safety briefings and a swim buoy are compulsory. The 14 km needs previous long-distance swimming experience. Wetsuit or swimsuit is your choice. All children must be supervised by parents or adults.'
+  note: The page gives 24 to 27 April 2027, around Freedom Day (27 April), but its booking form still has 2026 headings and different day numbers, so confirm the dates. It is a three-day river swim festival, with some swims possibly tide-assisted upriver and an untimed float on the Monday.
+  link: {label: 'Awehness Travel: Aweh Let''s Swim Kenton', url: 'https://awehness.org/aweh-lets-swim-kenton/', checked: '2026-12-30'}
+- id: nmb-bellbuoy-challenge
+  name: The NMB Bellbuoy Challenge
+  series: mass
+  place: Pollok Beach, Gqeberha (Algoa Bay)
+  country: South Africa
+  continent: africa
+  km: [5]
+  distances: 5 km (about 3.1 miles)
+  terrain: [sea]
+  format: single
+  month: [3]
+  entry: [register, qualifier]
+  entry_note: 'Minimum age 14 in the race year. You must have completed an open-water swim of at least 3 km, and the organizers may ask for proof before approving an entry. Swim buoy compulsory. Elite and social categories, each with and without wetsuits; social swimmers bring their own paddler, and elite swimmers may not have one. Early registration closes 31 January 2027.'
+  note: Held Saturday 13 March 2027, with Sunday 14 March as the weather backup. The organizer pictures swimmers on Pollok Beach at sunrise, looking out at the distant bell buoy beyond the breakers.
+  link: {label: 'Awehness Travel: The NMB Bellbuoy Challenge', url: 'https://awehness.org/the-nmb-bellbuoy-challenge/', checked: '2026-12-30'}
 guides:
 - slug: open-water-safety-and-first-event
   title: 'Open water swimming: staying safe and your first event'
@@ -1898,3 +2128,53 @@ guides:
   - {label: 'U.S. Masters Swimming: Training Plan for a 5K Open Water Race (PDF)', url: 'https://www.usms.org/-/media/usms/pdfs/training%20plans/open%20water%20race%20training%20plans/training%20plan%20-%205k-ow_2025_df_final.pdf', checked: '2026-12-26'}
   - {label: 'U.S. Masters Swimming: The 5 Best Endurance Swim Workouts (Hilary Topper, 1 December 2026)', url: 'https://www.usms.org/fitness-and-training/articles-and-videos/articles/the-5-best-endurance-swim-workouts', checked: '2026-12-26'}
   - {label: 'U.S. Masters Swimming: How to Fuel Your Open Water Swim (Steph Saullo, RDN, 3 July 2017)', url: 'https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-fuel-your-open-water-swim', checked: '2026-12-26'}
+- slug: swimming-an-event-abroad
+  title: 'Swimming an event abroad: licenses, medical forms, insurance and the water'
+  short: Swimming an event abroad
+  seo_title: 'Open water swim abroad: licenses, medical certificates, travel insurance and water quality'
+  description: 'What to check before you enter an open-water swim in another country: race licenses and medical certificates in France and elsewhere, personal insurance rules, why the GHIC and Medicare are not travel insurance, travel advice and checking the water, from GOV.UK, the NHS, the State Department, Medicare.gov, the CDC and the European Environment Agency.'
+  standfirst: 'A lake crossing in Switzerland or a sea race in the south of France makes a fine reason to travel. Entering one takes a little more paperwork than a swim at home, and the health cover you rely on at home may not travel with you. Here is what the organizers and the official travel and health pages say, from pages we opened on 30 December 2026.'
+  detail:
+  - h: Read the entry rules early
+    p: ['Some swims in mainland Europe ask for papers that a British or American event does not. The Défi Monte-Cristo in Marseille, for example, asks every swimmer for a license: one from the list it accepts (which depends on whether you swim with or without fins), or a promotional French swimming federation (FFN) open-water license bought through the club when you enter. You then fill in a license form and a health questionnaire on your entry profile. If you answer no to every health question, no medical certificate is needed; if you answer yes to any, you need a certificate less than six months old on the date you apply for your license, on the standard form, stating that there is no contraindication to competitive open-water swimming, dated, stamped and signed by a doctor. For the 2027 edition the deadline to upload these is 1 May 2027.', 'Rules like these are why the entry notes in our finder mention licenses and certificates where an organizer asks for them. Look for the words licence (or licenza, Lizenz), certificat médical and assurance in the rules, and allow time for a doctor''s appointment if the rules ask for a signed certificate.']
+  - h: Some events expect you to bring your own insurance
+    p: ['The Traversata del Lago di Lugano in Switzerland puts it plainly: insurance is the participants'' responsibility, and the organizers decline liability for accident, damage or theft. Its 2026 rules open the swim to swimmers in good health aged 14 or over (12 with a competitive license), who swim at their own risk and hold personal insurance. Check any event''s rules for the word insurance before you book travel.']
+  - h: Your health cover at home may not travel with you
+    p: ['If you live in the UK, the NHS says a UK Global Health Insurance Card (GHIC) lets you get state healthcare that cannot reasonably wait until you come home, in the countries where it is accepted. It is free. But the NHS is clear that "the UK GHIC is not a replacement for travel insurance": it does not cover being flown home, private treatment or mountain rescue, and the NHS advises having private travel and medical insurance for the whole trip.', 'If you live in the US, the State Department says that "U.S. Medicare and Medicaid do not pay for medical care outside the United States," and that the U.S. government does not pay medical costs for citizens traveling abroad. Medicare.gov says Medicare usually does not cover health care while you travel outside the US, with a few exceptions, and that some Medicare Supplement (Medigap) policies may cover emergency care abroad. Ask your own insurer or plan what it covers before you go.']
+  - h: What to check in a travel insurance policy
+    p: ['GOV.UK''s foreign travel insurance guidance says to make sure a policy covers all the activities you may do on holiday, such as sports or adventure tourism, and to declare existing physical or mental health conditions, including any under investigation, and any pending treatment or tests. It also says to check for age restrictions, particularly on an annual policy. The State Department gives a similar list for Americans: check that the policy covers all current medical conditions and the activities you plan to take part in. Neither page names open-water swimming, so ask the insurer directly whether a mass-participation swim, or a crossing with a pilot boat, is covered.']
+  - h: Check the travel advice and sign up for alerts
+    p: ['GOV.UK''s foreign travel checklist says to read the Foreign, Commonwealth and Development Office (FCDO) travel advice for the country you are visiting, sign up for its email alerts, get travel insurance as soon as you book and check that your passport meets the entry requirements, which may need it to be valid for a set time after your trip. The State Department''s checklist for Americans says to review the Travel Advisory for your destination and suggests joining STEP, the Smart Traveler Enrollment Program, which sends alerts from the U.S. embassy or consulate and helps it reach you or your emergency contact in an emergency. It also notes that some countries may require a passport valid for at least six more months after your travel dates.']
+  - h: Check the water as well as the date
+    p: ['In Europe, the European Environment Agency publishes a report on each bathing season and a map viewer of officially designated bathing waters. Its report on 2025, published on 16 June 2026, found that 85 percent of EU bathing water sites were rated excellent and 96 percent met at least the minimum standard; coastal sites did better than inland ones, and only 47 percent of river bathing sites were rated excellent. Event swims are not always at designated bathing sites, so the organizer''s own water-quality notes matter too.', 'Further afield, the CDC''s Yellow Book advises travelers to avoid freshwater streams, canals and lakes in areas of Africa, Asia, the Caribbean and South America where schistosomiasis (a parasitic disease caught from fresh water) is found, not to swim with diarrhea, and to stay out of lakes and rivers after heavy rain or where the water smells bad, looks discolored or has algal mats, foam or scum. It also advises covering an open wound with a waterproof bandage if it might touch the water, and notes that people with liver disease, cancer, diabetes or a weakened immune system are at higher risk of wound infection from bacteria such as Vibrio vulnificus in seawater or brackish water.']
+  - h: Before you book, side by side
+    table:
+      head: [Check, If you live in the UK, If you live in the US]
+      rows:
+      - ['Health cover abroad', 'GHIC for state healthcare that cannot wait; not travel insurance', 'Medicare usually does not cover care abroad; some Medigap policies may cover emergencies']
+      - ['Travel insurance', 'Check it covers your activities and declare existing conditions (GOV.UK)', 'Check it covers current conditions and planned activities (State Department)']
+      - ['Travel advice', 'FCDO travel advice and email alerts', 'State Department Travel Advisories and STEP']
+      - ['Event papers', 'License, medical certificate or health questionnaire, as the rules say', 'The same: read the rules for the words license, certificate and insurance']
+      - ['The water', 'EEA map viewer in Europe; the organizer''s notes', 'CDC Yellow Book advice on fresh water and wounds; the organizer''s notes']
+  - h: In an emergency
+    p: ['Before the swim, find out the local emergency number and how the event''s safety team calls for help: ask at the safety briefing. At home, call 999 in the UK, and ask for the coastguard at the coast (911 in the US).']
+  faq:
+  - {q: 'Do I need a medical certificate to swim an open water race in France?', a: 'It depends on the event and your answers to its health questionnaire. The Défi Monte-Cristo in Marseille asks for a license and a health questionnaire; a medical certificate under six months old is needed only if you answer yes to any health question. Check each event''s own rules.'}
+  - {q: 'Does my GHIC cover me for an open water swim abroad?', a: 'The NHS says the GHIC gives access to state healthcare that cannot wait until you are home, but it is not a replacement for travel insurance and does not cover being flown home. The NHS advises taking out travel and medical insurance as well.'}
+  - {q: 'Does Medicare cover me if I get hurt swimming abroad?', a: 'Medicare.gov says Medicare usually does not cover health care outside the US, with a few exceptions, and some Medigap policies may cover emergency care abroad. The State Department recommends buying travel health insurance before your trip.'}
+  - {q: 'How do I know if the water is clean for a swim in Europe?', a: 'The European Environment Agency publishes a report on each bathing season and a map viewer for designated bathing waters across the EU. Check the organizer''s own water-quality information too, as event courses are not always at designated sites.'}
+  kit:
+  - {name: Travel wetsuit bag, why: 'Check that it holds your wetsuit, cap and goggles flat, that it fits your luggage, and that it lets a damp wetsuit air out.', url: 'https://www.amazon.co.uk/s?k=wetsuit+travel+bag'}
+  - {name: Waterproof document pouch, why: 'Check that it seals and is big enough for a passport, insurance details and a medical certificate if your event asks for one.', url: 'https://www.amazon.co.uk/s?k=waterproof+document+pouch'}
+  - {name: Waterproof plasters, why: 'Check they are labeled waterproof and cover the whole cut, as the CDC advises covering a wound if it might touch the water.', url: 'https://www.amazon.co.uk/s?k=waterproof+plasters'}
+  sources:
+  - {label: 'Défi Monte Cristo: Licences & Certificat médical', url: 'https://www.defimonte-cristo.com/fr/pages/licences-et-certificat-medical', checked: '2026-12-30'}
+  - {label: 'Traversata del Lago di Lugano: Traversata', url: 'https://traversatalagolugano.ch/traversata/', checked: '2026-12-30'}
+  - {label: 'NHS: Applying for healthcare cover abroad (GHIC and EHIC)', url: 'https://www.nhs.uk/using-the-nhs/healthcare-abroad/apply-for-a-free-uk-global-health-insurance-card-ghic/', checked: '2026-12-30'}
+  - {label: 'GOV.UK: Foreign travel insurance', url: 'https://www.gov.uk/guidance/foreign-travel-insurance', checked: '2026-12-30'}
+  - {label: 'GOV.UK: Foreign travel checklist (updated 5 June 2026)', url: 'https://www.gov.uk/guidance/foreign-travel-checklist', checked: '2026-12-30'}
+  - {label: 'U.S. Department of State: Travel Insurance (updated 11 August 2025)', url: 'https://travel.state.gov/en/international-travel/planning/guidance/insurance.html', checked: '2026-12-30'}
+  - {label: 'U.S. Department of State: International Travel Checklist (updated 11 August 2025)', url: 'https://travel.state.gov/en/international-travel/planning/checklist.html?pubDate=20250802', checked: '2026-12-30'}
+  - {label: 'Medicare.gov: Travel outside the U.S.', url: 'https://www.medicare.gov/coverage/travel-outside-the-u.s.', checked: '2026-12-30'}
+  - {label: 'European Environment Agency: European bathing water quality in 2025 (16 June 2026)', url: 'https://www.eea.europa.eu/en/analysis/publications/european-bathing-water-quality-in-2025', checked: '2026-12-30'}
+  - {label: 'CDC Yellow Book: Food and Water Precautions for Travelers (23 April 2025)', url: 'https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/food-and-water-precautions-for-travelers.html', checked: '2026-12-30'}
