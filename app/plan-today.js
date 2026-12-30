@@ -3,8 +3,8 @@
    earlier steps are not ticked off, and the next day planned. Reads the list ONLY through static/list-store.js (DDRList);
    the plans are rebuilt exactly as My year does it (DDRPlan.combine, then DDRPlan.upcoming), from /planner/activities.json,
    which is fetched only when this device has something with a date on it. Ticking a step off goes through DDRList.tick,
-   as on My year, and only for Planner Plus members (DDRPlus.access(): 'member', or 'open' before the paywall); anyone
-   else sees the steps read-only, with Planner Plus's own words. Step words are the plan's own; nothing is reworded,
+   as on My year, for everyone: the planner is free in the browser (RUNBOOK §6x row 2; the card was brought in line on
+   30 Dec 2026), and Planner Plus only adds every device, the live calendar and reminders. Step words are the plan's own; nothing is reworded,
    and no affiliate links are shown here (the steps' links are on My year, with the disclosure). */
 (function () {
   const L = window.DDRList, P = window.DDRPlan;
@@ -40,11 +40,11 @@
   function empty(box) {
     const t = laterBox() || box; if (t !== box) box.innerHTML = '';
     t.innerHTML = '<a class="tile tile-plan" href="/my-year/"><p class="kick">Planner</p><h3>Your year, a week at a time</h3>'
-      + '<p class="muted">With Planner Plus, give something on Things to do a date, and the steps to get ready for it show here each week. Opens Planner (needs a connection).</p>'
+      + '<p class="muted">Free: give something on Things to do a date, or let Planner build your year, and the steps to get ready show here each week. Opens Planner (needs a connection).</p>'
       + '<p class="muted pt-ios">On an iPhone, this home-screen app keeps its own list, separate from Safari’s.</p></a>';
   }
 
-  function stepHtml(s, all, today, ro) {
+  function stepHtml(s, all, today) {
     const p = all.plans.find(x => x.id === s.pid);
     return '<li class="pt-step" data-pid="' + esc(s.pid) + '" data-sid="' + esc(s.id) + '">'
       + '<p class="pt-when"><time datetime="' + s.date + '">' + esc(dayText(s.date, today)) + '</time> <span class="tag">' + esc(STRAND[s.strand] || s.strand) + '</span></p>'
@@ -52,12 +52,12 @@
       + '<p class="pt-text">' + esc(s.text) + '</p>'
       + (s.detail ? '<p class="muted pt-detail">' + esc(s.detail) + '</p>' : '')
       + ((s.links || []).length || (s.items || []).length || s.picks ? '<a class="pt-more" href="/my-year/#' + s.date + '">The links for this step, in Planner</a>' : '')
-      + (ro ? '' : '<label class="pt-tick"><input type="checkbox" data-pt-tick> Done<span class="sr-only">: ' + esc(s.text) + '</span></label>')
+      + '<label class="pt-tick"><input type="checkbox" data-pt-tick> Done<span class="sr-only">: ' + esc(s.text) + '</span></label>'
       + '</li>';
   }
 
-  function draw(box, mode) {
-    const today = localToday(), ro = mode === 'guest';
+  function draw(box) {
+    const today = localToday();
     const entries = dated().map(it => {
       const a = it.cid ? byId[it.cid] : null;
       return { id: it.id, title: it.cid ? (a ? a.title : null) : it.title, item: it, activity: a || null };
@@ -70,11 +70,10 @@
     const later = due.length ? null : all.steps.find(s => s.strand !== 'day' && !s.bare && !s.done && s.date > today && !all.plans.some(p => p.id === s.pid && p.status === 'done'));
     let h = '<div class="card pt"><p class="kick">Planner</p><h3 id="pt-h">' + (u.now.length ? 'Today and this week' : 'This week') + '</h3>';
     if (np) h += '<p class="pt-next"><span class="muted">Next in your year:</span> <a href="' + planLink(np) + '">' + esc(np.title) + '</a>, ' + esc(u.next.by_month ? 'some time in ' + P.monthYear(u.next.date.slice(0, 7)) : np.label) + '</p>';
-    if (shown.length) h += '<ul class="pt-steps" aria-labelledby="pt-h">' + shown.map(s => stepHtml(s, all, today, ro)).join('') + '</ul>'
+    if (shown.length) h += '<ul class="pt-steps" aria-labelledby="pt-h">' + shown.map(s => stepHtml(s, all, today)).join('') + '</ul>'
       + (due.length > SHOW ? '<p class="muted">' + (due.length - SHOW) + ' more this week in Planner.</p>' : '');
     else h += '<p>Nothing to get ready this week.' + (later ? ' The next step is on ' + esc(P.longDate(later.date)) + ': ' + esc(later.text) : '') + '</p>';
     if (u.late) h += '<p class="pt-late">' + u.late + (u.late === 1 ? ' earlier step is' : ' earlier steps are') + ' not ticked off yet.</p>';
-    if (ro && S.plus && S.plus.my_ro) h += '<p class="muted">' + esc(S.plus.my_ro) + ' <a href="/planner-plus/">Planner Plus</a></p>';
     h += '<a class="btn ghost small" href="/my-year/">Open Planner</a><p class="muted pt-net">Planner opens on the website and needs a connection.</p></div>';
     box.innerHTML = h;
   }
@@ -84,10 +83,9 @@
     if (!L || !P) { box.innerHTML = ''; return; }
     if (!dated().length) { empty(box); return; }
     box.innerHTML = '<div class="card pt"><p class="kick">Planner</p><p class="muted" role="status">Getting this week’s steps…</p></div>';
-    data().then(() => (window.DDRPlus ? DDRPlus.access() : 'open')).then(mode => {
+    data().then(() => {
       if (!box.isConnected) return;
-      box.dataset.mode = mode;
-      draw(box, mode);
+      draw(box);
     }).catch(() => {
       if (!box.isConnected) return;
       box.innerHTML = '<div class="card pt"><p class="kick">Planner</p><p>This week’s steps could not be loaded. They need a connection the first time.</p><a class="btn ghost small" href="/my-year/">Open Planner</a></div>';
@@ -97,15 +95,15 @@
   document.addEventListener('change', e => {
     if (!e.target.matches || !e.target.matches('[data-pt-tick]')) return;
     const box = e.target.closest('[data-plan-today]'), li = e.target.closest('[data-sid]');
-    if (!box || !li || box.dataset.mode === 'guest') return;
+    if (!box || !li) return;
     L.tick(li.dataset.pid, li.dataset.sid, e.target.checked);
     const say = document.createElement('p'); say.className = 'sr-only'; say.setAttribute('role', 'status');
-    draw(box, box.dataset.mode);
+    draw(box);
     say.textContent = e.target.checked ? 'Ticked off.' : 'Not done yet.'; box.appendChild(say);
     const h = box.querySelector('#pt-h'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
   });
   // the list changed in another tab, or the account sync brought plans from another device
-  window.addEventListener('storage', ev => { if (L && ev.key === L.KEY) { const b = document.querySelector('[data-plan-today]'); if (b) { if (S) { if (dated().length) draw(b, b.dataset.mode || 'guest'); else empty(b); } else fill(b); } } });
+  window.addEventListener('storage', ev => { if (L && ev.key === L.KEY) { const b = document.querySelector('[data-plan-today]'); if (b) { if (S) { if (dated().length) draw(b); else empty(b); } else fill(b); } } });
 
   window.DDRAppPlan = { fill };
 })();
