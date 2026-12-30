@@ -612,3 +612,114 @@ events:
     label: 'Severn Valley Railway: ticket prices'
     url: https://svr.co.uk/plan-your-visit/ticket-prices/
     checked: '2026-11-19'
+- id: grand-canyon-railway
+  name: Grand Canyon Railway
+  type: scenic
+  place: Williams, Arizona, to the Grand Canyon South Rim
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Pick your day; the railway runs every day except December 25, leaving Williams at 9:30 a.m. from January 1 to October 31 and at 8:30 a.m. in November and December, and getting back at 5:45 p.m. (4:45 p.m. in November and December).
+  note: The Grand Canyon Railway runs 65 miles (105 km) almost due north from Williams, Arizona, to the Grand Canyon Depot on the South Rim, a National Historic Landmark built in 1909 to 1910. The trip takes 2 hours and 15 minutes each way and leaves more than three hours to explore the canyon and its historic buildings before the train heads back.
+  activity: ride-the-grand-canyon-railway
+  link:
+    label: Grand Canyon Railway, schedule and route (official operator)
+    url: https://www.thetrain.com/the-train/schedule-route/
+    checked: '2026-12-30'
+  month: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+- id: strasburg-rail-road
+  name: Strasburg Rail Road
+  type: steam
+  place: Strasburg to Paradise, Lancaster County, Pennsylvania
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look up a date on the railroad's online train schedule and book there, choosing a Victorian-style coach, heated by a potbelly stove, or the open-air car, which runs April through October.
+  note: The Strasburg Rail Road was chartered in June 1832 and calls itself the oldest short line railroad in North America. Local rail fans bought it in 1958 and turned to steam, and its 45-minute, narrated round trip runs 4.5 miles (7 km) east through Amish farmland to Paradise and 4.5 miles back.
+  activity: ride-the-strasburg-rail-road
+  link:
+    label: Strasburg Rail Road, general accommodations (official operator)
+    url: https://strasburgrailroad.com/ticket-options/general-accommodations
+    checked: '2026-12-30'
+- id: bluebell-railway
+  name: Bluebell Railway
+  type: steam
+  place: Sheffield Park to East Grinstead, Sussex
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the timetable on the railway's website, as trains run on selected days through the year, and buy a Rover ticket, which lets you hop on and off at any station all day.
+  note: The Bluebell Railway in Sussex began running trains as a preserved line in 1960, one of the first preserved heritage lines in the country. Its stations at Sheffield Park, Horsted Keynes and Kingscote were built in 1882, and in March 2013 the line finally reached East Grinstead, next to the mainline station.
+  activity: ride-the-bluebell-railway
+  link:
+    label: Bluebell Railway, plan your visit (official operator)
+    url: https://www.bluebell-railway.com/plan-your-visit/
+    checked: '2026-12-30'
+  month: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+- id: bernina-express
+  name: Bernina Express
+  type: mountain
+  place: Chur or St. Moritz to Tirano, Italy
+  country: Switzerland
+  continent: europe
+  see:
+  - mid
+  see_note: Buy a ticket or use a Swiss Travel Pass, Swiss Travel Pass Flex or GA travelcard, and book the seat reservation, which the Bernina Express requires and charges for.
+  note: The Bernina Express crosses the Alps from Chur, or from St. Moritz, over the Bernina Pass to Tirano in Italy. From Chur it crosses 196 bridges and passes through 55 tunnels in about 4 hours 21 minutes, past the Landwasser Viaduct, Lago Bianco at 2,253 meters (7,392 ft) and the Brusio Circular Viaduct, on lines that have been a UNESCO World Heritage site since July 2008.
+  activity: ride-the-bernina-express
+  link:
+    label: Rhaetian Railway, Bernina Express (official operator)
+    url: https://www.rhb.ch/en/panoramic-journeys/bernina-express/
+    checked: '2026-12-30'
+  month: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+- id: kuranda-scenic-railway
+  name: Kuranda Scenic Railway
+  type: scenic
+  place: Cairns to Kuranda, Queensland
+  country: Australia
+  continent: oceania
+  see:
+  - low
+  see_note: Pick a departure; in the 2026-27 brochure trains leave Cairns at 8:30 a.m. and 9:30 a.m. and come back from Kuranda at 2:00 p.m. and 3:30 p.m., in Heritage Class or, on the second trains, Gold Class.
+  note: The heritage-listed Kuranda Scenic Railway, opened in 1891, climbs from Cairns to the rainforest village of Kuranda, rising from sea level to 327 meters (1,073 ft) through 15 handmade tunnels and over more than 55 bridges. The trip takes about two hours each way, with a photo stop at Barron Falls.
+  activity: ride-the-kuranda-scenic-railway
+  link:
+    label: Kuranda Scenic Railway, 2026-2027 brochure (official operator)
+    url: https://www.ksr.com.au/Documents/2026-2027%20Kuranda%20Scenic%20Railway%20Brochure.pdf
+    checked: '2026-12-30'
+  month: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+- id: rocky-mountaineer
+  name: Rocky Mountaineer
+  type: luxury
+  place: Vancouver to Banff or Jasper, via Kamloops
+  country: Canada
+  continent: north-america
+  see:
+  - high
+  see_note: Choose a route; First Passage to the West goes to Banff, and Journey through the Clouds goes to Jasper.
+  note: The Rocky Mountaineer takes two days between Vancouver and the Rockies, leaving early, arriving in the evening and stopping overnight in a Kamloops hotel. Its First Passage to the West follows the original Canadian Pacific line, which the rail guide The Man in Seat 61 says opened in 1885.
+  activity: ride-the-rocky-mountaineer
+  link:
+    label: Rocky Mountaineer, official site
+    url: https://www.rockymountaineer.com/
+    checked: '2026-11-20'
+  month: [4, 5, 6, 7, 8, 9, 10]
+- id: jacobite
+  name: The Jacobite
+  type: steam
+  place: Fort William to Mallaig and back, Scottish Highlands
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book well ahead with West Coast Railways, which sells return trips only, in standard or first class, from Fort William.
+  note: West Coast Railways runs The Jacobite, a steam-hauled return trip of 84 miles (135 km) from Fort William to Mallaig and back in Mk2 heritage carriages, usually behind a Black Five locomotive, with about an hour and a half in Mallaig. For 2027 it lists a morning train every day from 5 April to 29 October and an afternoon train from 3 May to 24 September.
+  activity: ride-west-highland-line
+  link:
+    label: West Coast Railways, Jacobite fare prices (official operator)
+    url: https://westcoastrailways.co.uk/jacobite/fare-prices
+    checked: '2026-12-30'
+  month: [4, 5, 6, 7, 8, 9, 10]
