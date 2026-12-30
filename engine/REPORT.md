@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-29)
+# Guidance engine report (2026-12-30)
 
-212 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
+213 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -48,12 +48,13 @@
 - Centers for Disease Control and Prevention (CDC), *What Counts as Physical Activity for Older Adults (4 December 2025)* (2025). Opened 2026-12-19.
 - NHS, *Physical activity guidelines for adults aged 19 to 64 (last reviewed 22 May 2024)* (2024). Opened 2026-12-20.
 - Department of Health and Social Care, *Physical activity for adults and older adults: 19 and over (text of the infographic; updated 16 July 2026)* (2026). Opened 2026-12-20.
-- Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services (MyHealthfinder), *Stay Active as You Get Older: Quick Tips (content last updated 2 October 2026)* (2026). Opened 2026-12-21.
+- Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services (MyHealthfinder), *Stay Active as You Get Older: Quick Tips (content last updated 2 October 2026)* (2026). Opened 2026-12-30.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for pedestrians (1 to 35) (updated 22 October 2025)* (2025). Opened 2026-12-25.
 - National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Safety Tips for Pedestrians and Drivers (DOT HS 811 785, June 2013)* (2013). Opened 2026-12-25.
 - Centers for Disease Control and Prevention (Physical Activity; National Center for Chronic Disease Prevention and Health Promotion), *Making Walking and Rolling Safer (last reviewed 28 January 2026)* (2026). Opened 2026-12-29.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for cyclists (59 to 82) (updated 22 October 2025)* (2025). Opened 2026-12-26.
 - National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation, *Bicycle Safety: Bike Safety Tips for Kids and Adults (undated)* (2026). Opened 2026-12-26.
+- Centers for Disease Control and Prevention (CDC), *Preventing Hypothermia (last reviewed 25 August 2026)* (2026). Opened 2026-12-30.
 
 **4. Peer-reviewed review or large study**
 - Medicine & Science in Sports & Exercise 39(8), *Effects of tapering on performance, a meta-analysis of 27 studies* (2007). Opened 2026-10-27.
@@ -246,6 +247,7 @@
 | core | 17 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k, cleveland-clinic-tri-beginner |
 | core | 17 | taper | In the final two weeks, cut your training volume by roughly 40 to 60 per cent while keeping the same number of sessions and some of the same effort, so you arrive fresh. | bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner, lme-bighalf-medical, higdon-half-novice1 |
 | core | 16 | key session | Before a multi-day trip, practise long days back to back, such as a long walk on Saturday and another on Sunday, so you know how your body copes with the second day. | bmc-long-distance, ldwa-trailwalker, cicerone-hill-fit, cyclinguk-first-touring, rtc-first-long-ride, apoc-what-to-expect |
+| core | 15 | before you start | If you have a health condition or are worried about your health, speak to your GP (family doctor) before you start training. | nhs-c25k, nathnac-altitude, odphp-stay-active-2026 |
 | core | 15 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019, nhs-osteoporosis-prevention, niams-exercise-bones |
 | core | 15 | altitude | See your GP or a travel clinic before a high-altitude trip, especially if you have a health condition or have had altitude sickness before; they can discuss preventive medicine. Make sure your insurance covers evacuation. | nhs-altitude, nathnac-altitude, cdc-altitude |
 | core | 15 | on the day | Never swim alone in open water. Swim with a friend, a club or at a supervised venue, and tell someone on land where you are going and when you will be back. | rnli-cold-water-2025, swimeng-stay-safe, usms-open-water, swimeng-hot-weather, swt-snorkel-safety, nps-buis-safety, swimeng-ow-tips, rnli-cold-water-dipping |
@@ -254,6 +256,7 @@
 | core | 13 | altitude | Being fit does not protect you from altitude sickness. Choose an itinerary with acclimatisation days and climb slowly however strong you feel. | nathnac-altitude, tanapa-kili, cdc-altitude |
 | core | 13 | altitude | If you fly or drive straight to a high town, rest there for a day or two before you walk any higher, drink enough water, and avoid alcohol for the first two days. | nhs-altitude, cdc-altitude, promperu-inca |
 | core | 13 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon, lme-bighalf-medical, atc-peachtree-eas-2026 |
+| core | 13 | warning signs | In cold, wet or windy weather watch yourself and others for hypothermia. Shivering, slurred speech, confusion or clumsiness, and someone going quiet or drowsy are warning signs; drowsiness after the shivering stops is an emergency. Get them out of the wind and wet, replace wet clothes with dry layers and cover their head, and give a warm, sweet, non-alcoholic drink and sugary food if they are fully awake. Do not rub their arms and legs or use hot water bottles, and call 999 (Police, then Mountain Rescue, in the hills). | nhs-hypothermia, ms-hypothermia, cdc-hypothermia-2026 |
 | core | 13 | on the day | Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches. | greatrun-how-to-half, nhs-warm-up, nia-outdoor-safety |
 | core | 12 | progression | Every third or fourth week, ease back on volume to let your body absorb the work before building again; older runners and people under other stress may do best with every third week. | higdon-novice1, rc-down-weeks, bc-missing-weeks, meeusen-2013-overtraining |
 | core | 12 | body maintenance | If you have osteoporosis, have broken a bone through osteoporosis or are at high risk of fractures, ask your GP (family doctor) or a physiotherapist whether high-impact exercise is right for you before adding it, and avoid very high-impact moves such as landing from a height. | nhs-bones-65, bjsm-osteoporosis-consensus-2022, bhof-weight-bearing |
@@ -267,7 +270,6 @@
 | core | 11 | why | Strength and balance work is what keeps you in one piece. In trials it cut sports injuries to about a third, it is part of the official guidance for everyone on at least two days a week, and core and balance work helps on rough ground. | lauersen-2014, cmo-2019, bmc-hill-fit |
 | core | 11 | warning signs | Get out if your stroke slows, weakens or loses its rhythm, or if you are shivering or slurring your words; these are signs that you are getting too cold. | swimeng-stay-safe, usms-open-water, nhs-hypothermia |
 | core | 11 | why | Sighting and breathing to both sides are what open water asks of you that a pool does not, and practising them in the pool makes them a habit before you need them. | usms-open-water, 220tri-ow-pool-skills, swim-england-ow-sighting, greatswim-outdoor-skills |
-| core | 10 | before you start | If you have a health condition or are worried about your health, speak to your GP (family doctor) before you start training. | nhs-c25k, nathnac-altitude |
 | core | 10 | key session | Build one long session a week at an easy effort, growing towards the length and duration of the challenge itself. | higdon-novice1, bmc-hill-fit, emf-half-beginner, bhf-l2b-training, higdon-novice-10k |
 | core | 10 | feet | Deal with a hot spot as soon as you feel it. Cover a blister with a soft or padded plaster and do not burst it; get advice if it shows signs of infection. | nhs-blisters, bmc-long-distance, apoc-what-to-expect |
 | core | 10 | warning signs | On hot days drink more cold drinks while you are active, wear light, loose clothing and keep out of the sun between 11am and 3pm where you can. Call 999 (911 in the US) if someone is still unwell after 30 minutes resting somewhere cool, being cooled and drinking, or has a very high temperature, hot skin that is not sweating, a fast heartbeat or breathing, confusion, a fit or loses consciousness. | nhs-heat, cdc-heat-illness, cdc-heat-athletes |
@@ -300,7 +302,6 @@
 | core | 9 | before you start | Do not make a 100-miler your first ultra. Use shorter races as stepping stones, ideally a 50-mile or 100 km race first, and several months of consistent training. Many 100-mile races ask for a qualifying finish anyway. | vert-100mile, irunfar-rfp-ch2, runforce-100mile-int, centurion-100-elements |
 | core | 8 | key session | Train for the ground you will cover. For hill challenges walk hills fast, or use stairs, and add short hill repeats of 50 to 100 metres of climb, four to six times, coming down slowly. | bmc-hill-fit, ydnpa-three-peaks, mariecurie-trek-training |
 | core | 8 | key session | Low-impact exercise such as cycling, swimming or rowing builds fitness with less pounding and is useful for everyone, not just the injured. | ea-training-pace, higdon-novice1, movingmedicine-cycling |
-| core | 8 | warning signs | In cold, wet or windy weather watch yourself and others for hypothermia. Shivering, slurred speech, confusion or clumsiness, and someone going quiet or drowsy are warning signs; drowsiness after the shivering stops is an emergency. Get them out of the wind and wet, replace wet clothes with dry layers and cover their head, and give a warm, sweet, non-alcoholic drink and sugary food if they are fully awake. Do not rub their arms and legs or use hot water bottles, and call 999 (Police, then Mountain Rescue, in the hills). | nhs-hypothermia, ms-hypothermia |
 | core | 8 | why | Hill repeats practise exactly what a hill challenge asks of you, climbing again and again, then coming down slowly and with control. | bmc-hill-fit, ydnpa-three-peaks, mariecurie-trek-training |
 | core | 8 | why | Training with your loaded pack matches the conditions of the day and shows you what you really need to carry. | wanderlust-trek-prep, bmc-hill-fit, cicerone-hill-fit, mariecurie-trek-training |
 | core | 8 | key session | Run at least three times a week, with rest days in between; beginner plans from the NHS and from Great Run both start with three runs a week. | nhs-c25k, greatrun-how-to-half, greatrun-half-plan |
