@@ -412,6 +412,9 @@ steps:
   day_month:
     text: "{title}"
     why: "You chose {date} rather than a day, so the plan has everything ready by the start of the month."
+  day_month_begun:
+    text: "{title}"
+    why: "You chose {date} rather than a day, and it has already begun, so the plan has everything ready by {day}."
   train_start:
     text: "Start the {weeks}-week training plan for {event}"
     why: "The training comes from our guidance engine, built from the sources it lists, and its plan for your date runs {weeks} weeks. It starts here so that it ends on the day."
@@ -430,8 +433,14 @@ steps:
 # My year: a day with more than this many steps from two or more of the reader's plans is busy, and flexible steps move off it.
 busy_day: 3
 
+# A month plan kept once its month has begun (a January plan made on New Year's Day): its steps run from today to a day at
+# most this many days ahead (never past the month's end, never longer than the usual run-up). §6x, 30 Dec 2026.
+month_begun_days: 14
+
 # Notes the generator adds to a plan when they apply.
 notes:
+  month_begun: "{month} has already begun, so the plan starts today and its day is {day}, not the 1st."
+  month_begun_squeezed: "{month} has already begun, so the plan starts today and its day is {day}, not the 1st. The steps before it are closer together than our usual {weeks}-week run-up."
   squeezed: "Your date is closer than our usual {weeks}-week run-up, so the steps are closer together."
   outside: "{date} is outside the best months for this ({months}), by our reading of its season: \"{season}\"."
   too_soon: "{event} needs at least {weeks} weeks of training, and your date is sooner than that. The earliest date that leaves enough time is {earliest}."

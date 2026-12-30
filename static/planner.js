@@ -642,6 +642,7 @@
   }
 
   const RACE_KEPT_FROM = '2026-12-19';   // §6x row 6: plans made from this day keep the race they are for
+  const BEGUN_FROM = '2026-12-31';   // a plan made before this keeps its month's 1st as the day (its stored moves stay valid)
   function build(a, settings, opts) {
     opts = opts || {};
     const S = settings.steps, N = settings.notes, today = todayUTC(opts.today);
@@ -658,7 +659,20 @@
     if (diffDays(today, byMonth ? new Date(Date.UTC(anchor.getUTCFullYear(), anchor.getUTCMonth() + 1, 0)) : anchor) < 0) {
       plan.status = 'past'; plan.notes.push(N.past); return plan;
     }
-    const leadDays = a.lead_weeks * 7, avail = Math.max(0, diffDays(today, anchor));
+    // §6x improvement (30 Dec 2026): a month that has already begun (a January plan kept on New Year's Day, or on the
+    // 12th) had every step on the 1st, so all of them were "today" or already gone by. Its steps now run from today to a
+    // day in the rest of the month: the full run-up if it fits, at most `begun_days` (planner.yaml month_begun_days) and
+    // never past the month's last day. plan.date becomes that day (still in the month, so the month reads as before;
+    // My year shows a month plan's day as "Some time this month"), so everything that sorts steps before or after the
+    // day (moves, Life happened, the calendar file) keeps working. plan.begun marks it.
+    const leadDays0 = a.lead_weeks * 7;
+    if (byMonth && diffDays(today, anchor) <= 0 && iso(today) >= BEGUN_FROM) {
+      const last = new Date(Date.UTC(anchor.getUTCFullYear(), anchor.getUTCMonth() + 1, 0));
+      const room = Math.min(leadDays0, settings.begun_days || 14, Math.max(0, diffDays(today, last)));
+      anchor = addDays(today, room);
+      plan.date = iso(anchor); plan.begun = true;
+    }
+    const leadDays = leadDays0, avail = Math.max(0, diffDays(today, anchor));
     const squeeze = avail < leadDays ? avail / leadDays : 1;
 
     // Training: only from the engine, never shorter than its minimum.
@@ -682,7 +696,8 @@
         if (trainWeeks < full) plan.fuller = iso(addDays(today, full * 7));
       }
     }
-    if (squeeze < 1 && !a.event) plan.notes.push(fill(N.squeezed, { weeks: a.lead_weeks }));
+    if (plan.begun && avail > 0) plan.notes.push(fill(squeeze < 1 && !a.event ? N.month_begun_squeezed : N.month_begun, { month: label, day: longDate(anchor), weeks: a.lead_weeks }));
+    else if (squeeze < 1 && !a.event) plan.notes.push(fill(N.squeezed, { weeks: a.lead_weeks }));
     const when = (a.dates && a.dates.months) || a.when || [];
     // never on the organiser's own published date: that is the date, whatever our reading of the season (29 Nov 2026)
     const onNext = !byMonth && a.dates && a.dates.next && a.dates.next === plan.date;
@@ -857,8 +872,8 @@
     const SF = byMonth && S.safety_month ? S.safety_month : S.safety;
     if (a.safety) add('safety', 'safety', SF.at, false, { text: SF.text, detail: a.safety, why: SF.why, links: [] });
     // 8. The day (or the month)
-    const D = byMonth ? S.day_month : until && S.day_span ? S.day_span : S.day;
-    steps.push(Object.assign({ id: 'day', strand: 'day', date: iso(anchor), flexible: false, text: fill(D.text, vars), detail: dayDetail, why: fill(D.why, vars), links: [] }, until ? { until } : {}));
+    const D = byMonth ? (plan.begun && avail > 0 && S.day_month_begun ? S.day_month_begun : S.day_month) : until && S.day_span ? S.day_span : S.day;
+    steps.push(Object.assign({ id: 'day', strand: 'day', date: iso(anchor), flexible: false, text: fill(D.text, vars), detail: dayDetail, why: fill(D.why, Object.assign({ day: longDate(anchor) }, vars)), links: [] }, until ? { until } : {}));
     // 9. After: a look back for a habit, a check a month into a longer project
     if (a.kind === 'habit') add('look-back', 'after', S.look_back.at, true, { text: S.look_back.text, why: S.look_back.why, links: [] });
     if (a.kind === 'project' && !a.event && (a.time === 'months' || a.time === 'year')) add('take-stock', 'after', S.take_stock.at, true, { text: S.take_stock.text, why: S.take_stock.why, links: [] });
@@ -1303,7 +1318,8 @@
   /* ---------------- Add to my calendar (RUNBOOK §6s, day 5) ----------------
      ics(groups, settings, { today, stamp, site, name }) → the text of an iCalendar (.ics) file.   PURE.
      groups: [{ id, cid, title, by_month, label, steps }], one per plan (steps as build/applyMarks/combine give them).
-     One all-day event per step from today on that is not ticked off; a month plan's day sits on the 1st and says
+     One all-day event per step from today on that is not ticked off; a month plan's day sits on the 1st (or, for a month
+     already begun when the plan was made, on the day build() gives it) and says
      "some time in <month>". Every word is the step's own (text, detail, why, links, kit) or content/planner.yaml →
      notes.cal_*. Links are written plain, without affiliate tags: the plan page, where the disclosure is shown, carries
      those. No alarms: the reader's own calendar decides about reminders. UIDs are stable per activity and step, so a

@@ -1865,4 +1865,50 @@ t('local run-up (29 Dec 2026, evening): an afternoon tied to the reader\'s own a
   assert.strictEqual(P.suggestYear(pool, { country: 'US', area: 'FL', start: '2027-01', months: { '2027-01': { where: 'daytrip' } } }, { today: '2027-01-26' }).months[0].pick, null);
 });
 
+t('a month already begun (30 Dec 2026): steps run from today to a day later in the month, never before today, and the day still counts as the day', () => {
+  const end = m => { const [y, mo] = m.split('-').map(Number); return new Date(Date.UTC(y, mo, 0)).toISOString().slice(0, 10); };
+  let checked = 0;
+  for (const today of ['2027-01-01', '2027-01-12', '2027-01-25', '2027-01-31', '2027-02-27']) {
+    const month = today.slice(0, 7);
+    for (const a of acts) {
+      const p = P.build(a, data, { month, today });
+      if (p.status !== 'ok') { assert.strictEqual(p.status, 'too_soon', a.id + ' ' + today); continue; }
+      checked++;
+      checkSourced(a, p);
+      assert.ok(p.by_month && p.begun, a.id);
+      assert.strictEqual(p.label, P.monthYear(month), a.id + ': the month reads as before');
+      assert.strictEqual(p.date.slice(0, 7), month, a.id + ': the day stays in its month');
+      assert.ok(p.date >= today && p.date <= end(month), a.id + ' ' + today + ': the day ' + p.date);
+      const lead = a.lead_weeks * 7, room = Math.round((Date.parse(p.date) - Date.parse(today)) / 864e5);
+      assert.strictEqual(room, Math.min(lead, data.begun_days, Math.round((Date.parse(end(month)) - Date.parse(today)) / 864e5)), a.id + ': the room');
+      const day = p.steps.find(s => s.id === 'day');
+      assert.strictEqual(day.date, p.date, a.id);
+      assert.ok(p.steps.every(s => s.date >= today), a.id + ' ' + today + ': a step before today');
+      // every step before the day can still be moved within the run-up; none sits after the day unless it is an after-step
+      p.steps.filter(s => s.flexible && s.date < p.date).forEach(s => { const w = P.window(p, s, today); assert.ok(w && w.min >= today && w.max < p.date, a.id + ' ' + s.id); });
+      if (room > 0 && !a.event) assert.ok(p.notes.some(x => x.startsWith(P.monthYear(month) + ' has already begun')) && day.why.includes('already begun'), a.id + ': says the month has begun');
+      if (room > 0 && !a.event) assert.strictEqual(p.steps[0].date, today, a.id + ': the plan starts today');
+      if (room === 0) assert.ok(!p.notes.some(x => x.includes('has already begun')), a.id);
+    }
+  }
+  assert.ok(checked > acts.length * 3, 'most activities give a plan in a month already begun');
+  // the manatees on New Year's Day: the first step today, the day a fortnight on, not every step on the 1st
+  const m = P.build(byId['see-manatees-in-florida'], data, { month: '2027-01', today: '2027-01-01' });
+  assert.strictEqual(m.date, '2027-01-15'); assert.ok(new Set(m.steps.map(s => s.date)).size >= 4, 'spread over the fortnight');
+  assert.ok(m.notes.includes(P.fillText(data.notes.month_begun_squeezed, { month: 'January 2027', day: P.longDate('2027-01-15'), weeks: 6 })));
+  // a plan made before this change keeps its 1st (its stored moves stay valid); a month not yet begun is just as before
+  const old = P.build(byId['masters-swimming'] || acts[0], data, { month: '2026-12', today: '2026-12-30' });
+  assert.strictEqual(old.date, '2026-12-01'); assert.ok(!old.begun);
+  assert.strictEqual(P.build(byId['see-manatees-in-florida'], data, { month: '2027-02', today: '2027-01-01' }).date, '2027-02-01');
+  // kept and seen later: rebuilt from the day it was made, so nothing drifts; the calendar file keeps the day and the steps to come
+  const c = P.combine([entry('see-manatees-in-florida', { month: '2027-01', plan_made: '2027-01-01' })], data, { today: '2027-01-08' });
+  const own = c.steps.filter(s => s.pid === 'see-manatees-in-florida');
+  assert.strictEqual(own.find(s => s.strand === 'day').date, '2027-01-15');
+  const f = P.ics([{ id: 'x', cid: 'see-manatees-in-florida', title: 'x', by_month: true, label: 'January 2027', steps: own }], data, { today: '2027-01-08', stamp: '20270108T000000Z' });
+  assert.ok(f.text.includes('DTSTART;VALUE=DATE:20270115'), 'the day is in the calendar file');
+  // Life happened works for it: steps gone by and not ticked move into the days before the day
+  const cu = P.catchUp(c, 'see-manatees-in-florida', { today: '2027-01-08' });
+  assert.ok(cu.moves.length >= 1 && cu.moves.every(x => x.to >= '2027-01-08' && x.to < '2027-01-15'), JSON.stringify(cu));
+});
+
 console.log(n + ' tests passed');

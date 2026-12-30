@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 STRANDS = ("book", "learn", "train", "travel", "kit")
-STEP_KEYS = ("race_date", "race_month", "race_check", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window", "route_check")
+STEP_KEYS = ("race_date", "race_month", "race_check", "reading", "inspire", "first", "second", "ongoing", "after_start", "dates", "book", "travel", "kit_before", "kit_after", "kit_early", "safety", "day", "day_month", "day_month_begun", "train_start", "look_back", "take_stock", "safety_month", "later", "day_span", "book_window", "route_check")
 START_AT = ("first", "second", "ongoing", "after_start", "later", "travel", "day")
 NO_TEXT = ("first", "second", "ongoing", "after_start", "later")   # an activity's own start step supplies the words
 TRIP_KEYS = ("head", "find_head", "find_detail", "where_label", "where_q", "where_help", "where_hint", "where_save", "where_change", "where_source", "when_none", "getting", "getting_help", "step_detail", "my_needs", "getting_help_span",
@@ -27,7 +27,7 @@ PICK_TIERS = ("top", "good", "value")
 TOUR_AFF = ("viator", "getyourguide")   # the only travel-side affiliate schemes Robin has joined (site.yaml → affiliates)
 NEAR_MAX, GOES_MAX = 6, 4
 COUNTRY = re.compile(r"[A-Z]{2}")
-NOTE_KEYS = ("squeezed", "outside", "too_soon", "train_short", "past", "suggest_fixed", "suggest_fixed_soon", "suggest_season", "suggest_season_soon", "suggest_any", "month_good", "saved", "saved_past", "affiliate", "moved_you", "moved_day", "moved_busy", "clash_day", "clash_train", "cal_step", "cal_day_month", "cal_why", "cal_plan", "cal_help",
+NOTE_KEYS = ("squeezed", "month_begun", "month_begun_squeezed", "outside", "too_soon", "train_short", "past", "suggest_fixed", "suggest_fixed_soon", "suggest_season", "suggest_season_soon", "suggest_any", "month_good", "saved", "saved_past", "affiliate", "moved_you", "moved_day", "moved_busy", "clash_day", "clash_train", "cal_step", "cal_day_month", "cal_why", "cal_plan", "cal_help",
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
@@ -168,7 +168,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     for k in STEP_KEYS:
         v = steps.get(k) or {}
         assert v.get("why"), f"planner steps.{k}: needs why"
-        if k not in ("day_month", "day_span", "train_start", "book_window", "race_date", "race_month"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
+        if k not in ("day_month", "day_month_begun", "day_span", "train_start", "book_window", "race_date", "race_month"): assert "at" in v and at_ok(v["at"]), f"planner steps.{k}: at must be days, 'start', 'start+N' or 'lead*F'"
         if k not in NO_TEXT + ("book_window",): assert v.get("text"), f"planner steps.{k}: needs text"
     for k in NOTE_KEYS: assert notes.get(k), f"planner notes.{k}: missing"
     # Where it is and getting there (Planner Plus day 8): the words, and the searches built from a place
@@ -214,6 +214,8 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     kit_types = _kit_types(root)   # kit in the plan links to the reviewers' comparison where there is one (17 Dec 2026)
     busy = cfg.get("busy_day", 3)
     assert isinstance(busy, int) and 2 <= busy <= 10, "planner busy_day: a whole number from 2 to 10"
+    begun = cfg.get("month_begun_days", 14)
+    assert isinstance(begun, int) and 7 <= begun <= 28, "planner month_begun_days: a whole number from 7 to 28"
 
     # Engine events (engine/events/*.yaml): the only source of training plans.
     events = {}
@@ -439,7 +441,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         else: warn.append(f"race entry dates point at activity {act}, which is not in the catalogue")
     data = {"version": 1, "built": today.isoformat(),
             "kinds": {k: {"label": v["label"], "why": v["why"], "why_train": v.get("why_train", ""), "lead_weeks": v["lead_weeks"], "strands": v["strands"]} for k, v in kinds.items()},
-            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "year": {k: yw[k] for k in YEAR_KEYS}, "gift_year": {k: gy[k] for k in GIFT_YEAR_KEYS}, "story": {k: sw[k] for k in STORY_KEYS}, "events": events, "activities": out}
+            "steps": steps, "notes": notes, "trip": trip, "picks": {k: pw[k] for k in PICK_KEYS}, "plus": {k: v for k, v in (cfg.get("plus") or {}).items() if k != "sample_plan"}, "sample": (cfg.get("plus") or {}).get("sample_plan"), "busy": busy, "begun_days": begun, "year": {k: yw[k] for k in YEAR_KEYS}, "gift_year": {k: gy[k] for k in GIFT_YEAR_KEYS}, "story": {k: sw[k] for k in STORY_KEYS}, "events": events, "activities": out}
     return data, warn
 
 
