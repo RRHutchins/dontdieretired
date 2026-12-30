@@ -38,6 +38,223 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: jack-raven-bushcraft-kent
+  name: 'Bushcraft weekends, foraging and green craft days'
+  provider: 'Jack Raven Bushcraft'
+  place: 'Westwell, Kent'
+  country: England
+  continent: uk
+  subject: [outdoor, heritage]
+  length: [day, weekend, week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: 'The two-day course is open to anyone, with or without experience, and the five-day course needs none.'
+  offer: 'Woodland courses in the Kent Downs. A two-day bushcraft course runs from Friday evening to Sunday afternoon and covers knife and saw work, fire lighting, shelter, water and cooking. Dates listed for 2027 are 14 to 16 May, 27 to 29 August and 22 to 24 October. A five-day version runs from 21 to 25 July. There are also one-day courses in spoon carving, pole lathe turning and foraging.'
+  price: 'Half-day foraging: £45 (about $58). We could not see a price for the two-day and five-day courses in the page text, so check the booking calendar.'
+  note: 'The longer courses are based at a woodland camp with no rooms. On the two-day course you can sleep in a hammock. The two-day course includes breakfast and dinner but not lunch; the five-day course is fully catered. Groups are up to eight, or 12 for half-day foraging. The terms ask for full payment to book, though the site also mentions installments with a deposit, so ask. You get half back if you cancel more than eight weeks ahead. After that, refunds are only for the reasons the terms list. Gift vouchers are sold and last a year.'
+  link: {label: 'Jack Raven Bushcraft: course schedule', url: 'https://www.jackravenbushcraft.co.uk/course-schedule', checked: '2026-12-30'}
+  more:
+  - {label: 'Jack Raven Bushcraft: 2 Day Bushcraft Course', url: 'https://www.jackravenbushcraft.co.uk/2-day-bushcraft-course/', checked: '2026-12-30'}
+  - {label: 'Jack Raven Bushcraft: 5 Day Bushcraft Course', url: 'https://www.jackravenbushcraft.co.uk/5-day-bushcraft-course/', checked: '2026-12-30'}
+  - {label: 'Jack Raven Bushcraft: half-day foraging course', url: 'https://www.jackravenbushcraft.co.uk/foraging-course/', checked: '2026-12-30'}
+  - {label: 'Jack Raven Bushcraft: terms and conditions', url: 'https://www.jackravenbushcraft.co.uk/terms-conditions/', checked: '2026-12-30'}
+  activity: go-on-a-bushcraft-course
+  price_checked: '2026-12-30'
+- id: galloway-wild-foods-coastal-foraging-camp
+  name: 'Coastal Foraging and Wild Cookery Camp'
+  provider: 'Galloway Wild Foods'
+  place: 'Dunskey Estate, near Portpatrick, Galloway'
+  country: Scotland
+  continent: uk
+  subject: [food, outdoor]
+  length: [week]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The page says the camp suits novices as well as experienced foragers.'
+  offer: 'Four days of foraging on the coast of south-west Scotland, from 6 to 9 May 2027, with guided walks, seaweed and shellfish, fish preparation and cooking over fire.'
+  price: '£595 (about $761) a person camping, or £650 (about $831) with a campervan. A lodge room is £1,015 (about $1,297) for one person or £1,610 (about $2,058) for a couple. Tuition and meals from Thursday dinner to Sunday lunch are included.'
+  note: 'You bring your own tent and warm sleeping bag, or book one of three lodge rooms. For adults; 16- to 18-year-olds can come with a paying adult. You need moderate fitness, as walks of up to about 2 miles (3 km) cross uneven, slippery ground. The page says not to book transport or rooms until eight weeks before, when the course is confirmed. One line on it says 6 April, so check the date as well. Its refund rules disagree with each other for the last eight weeks, so ask before you pay.'
+  link: {label: 'Galloway Wild Foods: Coastal Foraging and Wild Cookery Camp 2027', url: 'https://gallowaywildfoods.com/?p=13137', checked: '2026-12-30'}
+  activity: go-on-a-foraging-course
+  price_checked: '2026-12-30'
+- id: totnes-school-of-guitarmaking
+  name: 'Twelve-week guitar making course'
+  provider: 'Totnes School of Guitarmaking'
+  place: 'Totnes, Devon'
+  country: England
+  continent: uk
+  subject: [wood-metal, music]
+  length: [longer]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says the course is open to beginners and advanced students alike.'
+  offer: 'Twelve weeks, full time, making a guitar from the design to the final stringing, mostly with hand tools. The school says almost any kind of guitar or related instrument can be built there. Courses run from 3 May to 23 July and from 20 September to 10 December 2027.'
+  price: 'Tuition is £6,100 (about $7,797) for the May course and £6,250 (about $7,989) for the September one. Allow about £495 (about $633) for materials. The deposit is £850 (about $1,086).'
+  note: 'No more than five people take each course, and the minimum age is 16. The school has no rooms of its own but arranges homestays, for a weekly fee you pay to the host. Once your place is confirmed, the deposit cannot be returned.'
+  link: {label: 'Totnes School of Guitarmaking: dates and fees', url: 'https://www.totnesschoolofguitarmaking.co.uk/dates-and-fees.html', checked: '2026-12-30'}
+  more:
+  - {label: 'Totnes School of Guitarmaking: course details', url: 'https://www.totnesschoolofguitarmaking.co.uk/course-details.html', checked: '2026-12-30'}
+  - {label: 'Totnes School of Guitarmaking: introduction', url: 'https://www.totnesschoolofguitarmaking.co.uk/home.html', checked: '2026-12-30'}
+  - {label: 'Totnes School of Guitarmaking: enrollment', url: 'https://www.totnesschoolofguitarmaking.co.uk/enrol.html', checked: '2026-12-30'}
+  activity: learn-guitar-making
+  price_checked: '2026-12-30'
+- id: iastudios-introduction-to-blacksmithing
+  name: 'Introduction to Blacksmithing (two days)'
+  provider: 'IAStudios'
+  place: 'The Old Blacksmith Shop, Pontrilas, Herefordshire'
+  country: England
+  continent: uk
+  subject: [wood-metal, heritage]
+  length: [weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The listing says it is suitable for beginners.'
+  offer: 'Two days at the forge, from 9am to 4pm, working with fire, hammer and anvil on small projects that get harder as you go. You take home what you make. Courses start on a Friday roughly once a month, including 19 February, 19 March, 16 April and 14 May 2027.'
+  price: '£340 (about $435) for one person or £600 (about $767) for two.'
+  note: 'Bookings go through the Craft Courses website, and that listing is the page we opened. It gives a full refund or a new date up to four weeks before the start. It does not say whether materials or lunch are included, or what to wear, so ask first.'
+  link: {label: 'IAStudios on Craft Courses: Introduction to Blacksmithing 2 Day', url: 'https://www.craftcourses.com/courses/introduction-to-blacksmithing-2-day', checked: '2026-12-30'}
+  activity: try-blacksmithing
+  price_checked: '2026-12-30'
+- id: gareth-mccormack-north-west-ireland-photography
+  name: 'North West Ireland Photography Tour'
+  provider: 'Gareth McCormack Photography'
+  place: 'Starts and ends in Dublin; Donegal, the Giant''s Causeway and Connemara'
+  country: Ireland and Northern Ireland
+  continent: uk
+  subject: [photography, outdoor]
+  length: [longer]
+  stay: [residential]
+  beginners: true
+  beginners_note: 'The page says the tour is open to all proficiency levels.'
+  offer: 'Ten nights of landscape photography around the north and west coasts, from 5 to 15 October 2027, with no more than nine people. The page showed spaces when we looked.'
+  price: 'US$7,900 (about £6,181) for single occupancy, or US$800 (about £626) less a person if you share. The deposit is US$2,000 (about £1,565). The copy of the page we saw may be from late 2025, so confirm the price.'
+  note: 'The fee covers hotels and breakfasts, but not lunches, dinners, insurance or flights. Bring your own camera, tripod and filters. Walks are short but can include steps, steep slopes and uneven ground. The route enters Northern Ireland, and the page says that needs a UK Electronic Travel Authorisation, so check whether you need one. The deposit is non-refundable, and the balance is due 90 days before. From 90 to 61 days you can only move your booking to another tour. After that you lose the full fee unless your place is filled.'
+  link: {label: 'Gareth McCormack: North West Ireland Photography Tour', url: 'https://www.garethmccormack.com/photography-workshops-ireland/north-west-photo-tour/', checked: '2026-12-30'}
+  activity: learn-landscape-photography
+  price_checked: '2026-12-30'
+- id: touchstone-center-for-crafts-jewelry
+  name: 'Jewelry and casting workshops'
+  provider: 'Touchstone Center for Crafts'
+  place: 'Farmington, Pennsylvania'
+  country: USA
+  continent: us
+  subject: [jewellery, wood-metal]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: 'Carve ''n Cast is marked "No Experience - Beginner". From Sketch to Steel is marked beginner to intermediate.'
+  offer: 'Five-day workshops at a craft center in Pennsylvania. In From Sketch to Steel (9 to 13 June 2027) you make steel jewelry, with soldering and prong settings. In Carve ''n Cast (28 July to 1 August 2027) you carve wax models and cast them in bronze and silver.'
+  price: 'Tuition for non-members is $615 (about £481) until 15 February, $715 (about £559) until 31 March, then $815 (about £638). Materials are $175 (about £137) for the steel workshop and $210 (about £164) for casting. Five-day lodging with all meals runs from $461 (about £361) for camping to $1,136 (about £889) for a four-bed cabin with its own restroom.'
+  note: 'Members pay slightly less. Registration runs through ACTIVE.com. Classes take 10 to 12 people, aged 18 and over. The cabins have no heat or air conditioning; the residence halls have both. Cancel in writing more than a month ahead for a refund less a fee; after that there is none.'
+  link: {label: 'Touchstone on ACTIVE.com: Carve ''n Cast with Everett Hoffman', url: 'https://www.active.com/farmington-pa/other-skills/classes/carve-n-cast-w-everett-hoffman-2027', checked: '2026-12-30'}
+  more:
+  - {label: 'Touchstone on ACTIVE.com: From Sketch to Steel with Maia Leppo', url: 'https://www.active.com/farmington-pa/skills/camp/maker-week-from-sketch-to-steel-an-introduction-to-steel-jewelry-w-maia-leppo-2027', checked: '2026-12-30'}
+  - {label: 'Touchstone Center for Crafts: Meals and Lodging', url: 'https://www.touchstonecrafts.org/experiences/meals-lodging/', checked: '2026-12-30'}
+  - {label: 'Touchstone Center for Crafts: What to Know', url: 'https://www.touchstonecrafts.org/experiences/what-to-know/', checked: '2026-12-30'}
+  activity: learn-jewellery-wax-carving
+  price_checked: '2026-12-30'
+- id: menucha-ukulele-band-camp
+  name: 'Ukulele Band Camp'
+  provider: 'Menucha Retreat and Conference Center'
+  place: 'Corbett, Oregon'
+  country: USA
+  continent: us
+  subject: [music]
+  length: [week]
+  stay: [residential, non-residential]
+  beginners: true
+  beginners_note: 'The class schedule, which still showed 2026, runs from a beginner group to advanced.'
+  offer: 'Four nights of ukulele from 22 to 26 March 2027, built around ukulele classes and playing together. The 2026 schedule had three-day and drop-in classes, songwriting and song leading.'
+  price: 'With classes, room and meals: from $865 (about £677) in a shared coed bunk room to $1,465 (about £1,146) for the dearest room to yourself. Your own room in the Barn is $1,180 (about £923). Commuters pay $705 (about £552) with lunch, or $811 (about £634) with lunch and dinner.'
+  note: 'Some single rooms share a bathroom. More than 90 days ahead you get a refund less a small charge; it falls in steps to nothing inside 30 days. The 2027 schedule was still being worked on when we looked, so check the classes before you book. The page does not mention instrument hire, so plan to bring your own ukulele or ask.'
+  link: {label: 'Menucha: Ukulele Band Camp', url: 'https://menucha.org/programs/uke-band-camp', checked: '2026-12-30'}
+  activity: learn-the-ukulele
+  price_checked: '2026-12-30'
+- id: port-townsend-school-of-woodworking-hand-tool-heaven
+  name: 'Hand Tool Heaven I'
+  provider: 'Port Townsend School of Woodworking'
+  place: 'Fort Worden, Port Townsend, Washington'
+  country: USA
+  continent: us
+  subject: [wood-metal]
+  length: [week]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The listing welcomes complete novices as well as experienced woodworkers.'
+  offer: 'Five days of hand-tool woodworking from 10 to 14 May 2027. You learn to use saws, planes and chisels, to mark out and to cut joints, and you build a tool tote for the bench.'
+  price: '$1,290 (about £1,009), listed as tuition and materials.'
+  note: 'A bench and sharpened tools are provided. Bring closed shoes, protective gear and a notepad. For ages 18 and over. Registration runs through ACTIVE.com. Cancel more than 60 days ahead for a refund less fees; between 60 and 30 days you also lose a fifth of the tuition, and after that there is no refund. The pages we opened do not mention rooms.'
+  link: {label: 'Port Townsend School of Woodworking on ACTIVE.com: Hand Tool Heaven I', url: 'https://www.active.com/port-townsend-wa/technology/camp/hand-tool-heaven-i-2027', checked: '2026-12-30'}
+  more:
+  - {label: 'Port Townsend School of Woodworking: registration policy', url: 'https://www.ptwoodschool.org/registration-policy', checked: '2026-12-30'}
+  activity: learn-woodworking
+  price_checked: '2026-12-30'
+- id: canadian-canoe-museum-craft-workshops
+  name: 'Paddle carving, basketry and other one-day workshops'
+  provider: 'The Canadian Canoe Museum'
+  place: 'Peterborough, Ontario'
+  country: Canada
+  continent: canada
+  subject: [heritage, wood-metal, glass, food, outdoor]
+  length: [day]
+  stay: [non-residential]
+  offer: 'One-day workshops at the canoe museum. The 2027 list has a stained glass canoe (13 or 14 February), carving a wooden cup (6 March), weaving a black ash basket (17 April), backcountry meal planning and cooking (8 May) and carving a paddle (one day from 13 to 16 May).'
+  price: 'Stained glass canoe CA$170 (about $118 / £92); wooden cup CA$225 (about $156 / £122); black ash basket CA$360 (about $250 / £196); backcountry cooking CA$175 (about $122 / £95); paddle carving CA$325 (about $226 / £177). The page shows "$", which we read as Canadian dollars.'
+  note: 'The museum says the workshops fill up fast. The list page does not give levels, group sizes or refund terms, so check the page for the workshop you want before you book.'
+  link: {label: 'The Canadian Canoe Museum: Workshops', url: 'https://canoemuseum.ca/learn/workshops/', checked: '2026-12-30'}
+  activity: visit-the-canadian-canoe-museum-in-peterborough
+  price_checked: '2026-12-30'
+- id: new-zealand-photography-workshops-rotorua
+  name: 'Geothermal and Waterfall Photography Workshop'
+  provider: 'New Zealand Photography Workshops'
+  place: 'Rotorua'
+  country: New Zealand
+  continent: oceania
+  subject: [photography, outdoor]
+  length: [week]
+  stay: [residential]
+  offer: 'Four days photographing hot springs, steam and waterfalls around Rotorua, from 3 to 6 April 2027, with no more than five people.'
+  price: 'From NZ$3,495 (about $1,876 / £1,467), with three nights in a hotel, breakfasts, park entry and transport during the workshop.'
+  note: 'The page says you will ideally have basic photography knowledge, and be comfortable changing aperture and shutter speed. Expect a fair amount of walking with your gear on rough, stepped tracks. The deposit is non-refundable. Cancel from 90 to 42 days before and you are charged half the price; it is three-quarters from 41 to 28 days, and all of it after that. The workshop page and the booking policy give different dates for paying the balance (45 and 90 days before), so ask which applies.'
+  link: {label: 'New Zealand Photography Workshops: Geothermal and Waterfall, Rotorua', url: 'https://photographyworkshops.co.nz/tour/geothermal-waterfall-photography-workshop-rotorua/', checked: '2026-12-30'}
+  more:
+  - {label: 'New Zealand Photography Workshops: Booking and Cancellation Policy', url: 'https://www.photographyworkshops.co.nz/about/booking-and-cancellation-policy/', checked: '2026-12-30'}
+  activity: learn-landscape-photography
+  price_checked: '2026-12-30'
+- id: cobb-and-co-museum-silversmithing-toowoomba
+  name: 'Silversmithing for beginners'
+  provider: 'Queensland Museum Cobb+Co'
+  place: 'Toowoomba, Queensland'
+  country: Australia
+  continent: oceania
+  subject: [jewellery, wood-metal]
+  length: [weekend]
+  stay: [non-residential]
+  beginners: true
+  beginners_note: 'The page says no previous experience is required.'
+  offer: 'A two-day workshop where you make a statement ring or a set of stacking rings. The 2027 dates are 20 and 21 February, 12 and 13 June, 21 and 22 August, and 9 and 10 October, from 9am to 4pm.'
+  price: 'A$440 (about $286 / £224), including tuition, materials and meals. The page shows "$", which we read as Australian dollars.'
+  note: 'For ages 16 and over. Wear closed shoes, long sleeves and long pants. Bookings cannot be refunded or passed on unless the law requires it. Tell the museum about any injury, condition or access need when you book.'
+  link: {label: 'Queensland Museum Cobb+Co: Silversmithing Beginner', url: 'https://www.museum.qld.gov.au/cobb-and-co/whats-on/silversmithing', checked: '2026-12-30'}
+  activity: make-silver-jewellery
+  price_checked: '2026-12-30'
+- id: thread-caravan-oaxaca-weaving
+  name: 'Weaving workshop in Oaxaca'
+  provider: 'Thread Caravan'
+  place: 'Teotitlán del Valle and Mitla, Oaxaca'
+  country: Mexico
+  continent: world
+  subject: [textiles]
+  length: [week]
+  stay: [residential]
+  offer: 'A seven-day trip with natural dyeing and weaving taught by local instructors, for up to eight guests. The dates listed for later in 2027 are 25 to 31 October and 5 to 11 November.'
+  price: 'US$3,050 (about £2,386) a person sharing a room, or US$3,950 (about £3,090) for the one private room. The deposit is US$1,475 (about £1,154).'
+  note: 'The fee covers lodging, all meals, materials, teaching and local transport. Flights, alcohol and the travel insurance it requires are extra. The deposit is non-refundable, and inside 90 days nothing you have paid is refunded. The balance is due 60 days before. You stand to dye and to weave. The page does not give a skill level, so ask if you have never woven.'
+  link: {label: 'Thread Caravan: Weaving Workshop in Oaxaca', url: 'https://www.threadcaravan.com/oaxacaweaving', checked: '2026-12-30'}
+  more:
+  - {label: 'Thread Caravan: cancellations', url: 'https://www.threadcaravan.com/cancellations', checked: '2026-12-30'}
+  activity: learn-to-weave-on-a-loom
+  price_checked: '2026-12-30'
 - id: common-knowledge-dry-stone-walling-clare
   name: 'Dry stone walling and other weekend skills courses'
   provider: 'Common Knowledge'
@@ -695,7 +912,7 @@ events:
   beginners: true
   beginners_note: Writers of all levels are welcome, and there is no application.
   offer: Small workshops, each with one writer teaching, in English, from 14 to 18 April 2027. The workshops are on 15 to 17 April, with no more than 15 people in each. An optional extension on 18 and 19 April adds the Sky Lagoon, two dinners and an open mic night.
-  price: 'Deposit 60,000 ISK; the Relax & Write extension is also 60,000 ISK. Hotel at the special rate, with breakfast: 26,400 ISK for a standard single room, 30,400 ISK for a double. The full 2027 fee is shown only in a picture on the page, so read it there.'
+  price: 'Deposit 60,000 ISK (about $472 / £369); the Relax & Write extension is also 60,000 ISK (about $472 / £369). Hotel at the special rate, with breakfast: 26,400 ISK (about $208 / £162) for a standard single room, 30,400 ISK (about $239 / £187) for a double. The full 2027 fee is shown only in a picture on the page, so read it there.'
   note: The registration fee does not cover your hotel room, some meals, flights, transfers or travel insurance. You book the room yourself and can stay elsewhere. Read the cancellation policy, which is on a separate page, before you pay the deposit.
   link: {label: 'Iceland Writers Retreat: Registration for our 2027 retreat', url: 'https://icelandwritersretreat.com/?p=31', checked: '2026-12-27'}
   more:
@@ -1112,11 +1329,11 @@ events:
   beginners: true
   beginners_note: The page says everyone is welcome, beginners and published poets alike.
   offer: Six nights from 23 to 29 May 2027. From Monday to Wednesday the mornings are for instruction and the afternoons for silent writing; later in the week there is more time to write on your own, and on Friday evening participants share their poems.
-  price: 'From $2,000 without a bed or $2,100 camping to $2,300 for a shared lodge room and $2,750 for most private lodge rooms, plus HST (23 to 29 May 2027; an Ontario provider, so we read these as Canadian dollars). A $300 deposit is not refundable.'
+  price: 'CA$2,000 (about $1,390 / £1,088) without a bed, CA$2,100 (about $1,460 / £1,142) camping, CA$2,300 (about $1,599 / £1,251) for a shared lodge room, and CA$2,400 (about $1,669 / £1,305) to CA$2,750 (about $1,912 / £1,496) for a private cabin or lodge room, plus HST (23 to 29 May 2027). The page shows "$"; it is an Ontario provider, so we read these as Canadian dollars. A CA$300 (about $209 / £163) deposit is not refundable.'
   note: The fee covers teaching, 17 meals and a printed chapbook. Cancel by 28 March 2027 and you get back all but the deposit; from 29 March to 1 May, 60 percent; after that, nothing. Some rooms are upstairs, reached only by stairs or a ladder, so ask if that matters to you.
-  link: {label: 'Wintergreen Studios: Poetry Writing Retreat with Lorna Crozier', url: 'https://www.wintergreenstudios.com/events/lorna-crozier-retreat', checked: '2026-12-25'}
+  link: {label: 'Wintergreen Studios: Poetry Writing Retreat with Lorna Crozier', url: 'https://www.wintergreenstudios.com/events/lorna-crozier-retreat', checked: '2026-12-30'}
   activity: take-a-poetry-workshop
-  price_checked: '2026-12-25'
+  price_checked: '2026-12-30'
 - id: cedar-ridge-creative-centre-toronto
   name: Pottery, painting and fiber arts classes
   provider: Cedar Ridge Creative Centre (City of Toronto)
@@ -1180,14 +1397,14 @@ events:
   beginners: true
   beginners_note: The site says all writing levels are welcome, from people starting a first manuscript to established writers.
   offer: Six-night retreats with a morning round table, free afternoons and an evening workshop where writers share their work. In 2027 the France weeks are 18 to 24 April and 17 to 23 October, and the Umbria week near Todi is 30 May to 5 June. Another Italian retreat runs from 19 to 25 September.
-  price: '€3,950 for a single room with its own bathroom (the France weeks and the Umbria week in May and June 2027).'
-  note: Meals cooked by a private chef, one local excursion and transfers from the station are included; you meet at Montauban station in France or Orte station in Italy. The pages do not name the tutors or give cancellation terms, so ask about both before you book.
-  link: {label: 'Write Away Europe: France writing retreats', url: 'https://writeawayeurope.com/france-writing-retreats.htm', checked: '2026-12-25'}
+  price: '€3,950 (about $4,211 / £3,295) for a single room with its own bathroom (the France weeks and the Umbria week in May and June 2027).'
+  note: Meals cooked by a private chef, one local excursion and transfers from the station are included; you meet at Montauban station in France or Orte station in Italy. The retreat pages do not say who leads each 2027 week or give cancellation terms, so ask about both before you book.
+  link: {label: 'Write Away Europe: France writing retreats', url: 'https://writeawayeurope.com/france-writing-retreats.htm', checked: '2026-12-30'}
   more:
-  - {label: 'Write Away Europe: Italy writing retreat', url: 'https://writeawayeurope.com/ItalyWritingRetreat.html', checked: '2026-12-25'}
-  - {label: 'Write Away Europe: 2027 retreats', url: 'https://writeawayeurope.com/', checked: '2026-12-25'}
+  - {label: 'Write Away Europe: Italy writing retreat', url: 'https://writeawayeurope.com/ItalyWritingRetreat.html', checked: '2026-12-30'}
+  - {label: 'Write Away Europe: 2027 retreats', url: 'https://writeawayeurope.com/', checked: '2026-12-30'}
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-25'
+  price_checked: '2026-12-30'
 - id: st-ives-school-of-painting-beginners
   name: Beginners' painting courses in watercolor and acrylics
   provider: St Ives School of Painting
@@ -1405,14 +1622,14 @@ events:
   length: [week]
   stay: [residential]
   offer: A week from 11 to 18 April 2027, with five nights at a farm and retreat center near Siena and a night in Florence at each end. It includes writing time, one-to-one coaching, a pasta-making class and an optional day trip to Siena. The leaders are Amy Jones, editor-in-chief of Writer's Digest, and the literary agent Jessica Berg.
-  price: '$5,699 per person sharing a room, or $6,299 for a room of your own. The deposit is $1,500.'
+  price: '$5,699 (about £4,459) per person sharing a room, or $6,299 (about £4,928) for a room of your own. The deposit is $1,500 (about £1,174).'
   note: All breakfasts, five lunches and five dinners are included. The trip goes ahead once at least 12 people have booked. You can cancel for a full refund until 17 January 2027; after that you lose the deposit, and after 31 January nothing is refunded.
   link:
     label: "Writer's Digest: Writing Retreat, Tuscany 2027"
     url: https://writersdigestshop.com/pages/tour/writingretreat-2027apr-italy
-    checked: '2026-12-24'
+    checked: '2026-12-30'
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-24'
+  price_checked: '2026-12-30'
 - id: ncma-classical-guitar-summer-school-nelson
   name: Classical Guitar Summer School
   provider: Nelson Centre of Musical Arts
@@ -1610,14 +1827,14 @@ events:
   beginners: true
   beginners_note: Anyone 18 or older may apply, and participants range from experienced writers to people fairly new to writing, but places are selective and you send a writing sample.
   offer: Week-long summer workshops in fiction, creative nonfiction and poetry on a college campus, in classes of no more than 12. The 2027 sessions are 13 to 19 June and 11 to 17 July.
-  price: '2027 tuition $2,545, including a single room and all meals; $150 less if you arrange your own housing. A $500 deposit is due when you enroll.'
-  note: You have to apply; applications close on 7 February 2027. The included room is private with a shared bathroom. Some partial scholarships are offered, on merit and financial need.
+  price: '2027 tuition $2,545 (about £1,991), including a single room and all meals; $150 (about £117) less if you arrange your own housing. A non-refundable $500 (about £391) deposit is due when you enroll.'
+  note: 'You have to apply; applications close on 7 February 2027. The included room is private with a shared bathroom. Cancel late and it costs more than the deposit: from 24 May (June session) or 1 June (July session) you lose a further fee of the same size, and from 28 May or 18 June no tuition is refunded. Some partial scholarships are offered to writers who show financial need and have published in literary journals.'
   link:
     label: 'The Kenyon Review: Residential Adult Writers Workshops'
     url: https://kenyonreview.org/event/summer-residential-writers-workshops/
-    checked: '2026-12-23'
+    checked: '2026-12-30'
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-23'
+  price_checked: '2026-12-30'
 - id: maine-media-black-and-white-film-photography
   name: 'Black & White Film Photography I: An Introduction'
   provider: Maine Media Workshops + College
@@ -1811,18 +2028,18 @@ events:
   - residential
   - non-residential
   offer: A weekend writing retreat that balances tutor-led sessions with time to work on your own project, small-group workshops, discussion and sharing your work with the group. The next retreat listed is 30 April to 2 May 2027 (apply by 11 April 2027).
-  price: 'Home fee for 30 April to 2 May 2027: £475.'
+  price: 'Home fee for 30 April to 2 May 2027: £475 (about $607).'
   note: Participants may have different amounts of writing experience and be at different stages of a project. PACE's weekend courses run from Friday evening to Sunday lunchtime; you can book a room at Madingley Hall, or stay elsewhere and come to the sessions, with lunch and dinner included in the course price.
   link:
     label: 'Cambridge PACE: Creative Writing Retreat'
     url: https://www.pace.cam.ac.uk/courses/creative-writing-retreat
-    checked: '2026-12-22'
+    checked: '2026-12-30'
   more:
   - label: 'Cambridge PACE: Weekend courses'
     url: https://www.pace.cam.ac.uk/course-type/weekend-courses
     checked: '2026-12-22'
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-22'
+  price_checked: '2026-12-30'
 - id: music-summer-school-and-festival-holt
   name: Residential music summer school
   provider: The Music Summer School and Festival (Summer School Foundation)
@@ -1885,14 +2102,14 @@ events:
   stay:
   - residential
   offer: A twelve-day conference in fiction, poetry, nonfiction and playwriting, 13 to 25 July 2027. You apply to take part; once accepted, you can submit a manuscript for workshop and list your choices of faculty reader. You must attend the whole conference and be 21 or over by its start.
-  price: '2027: tuition, room and board $3,000 for every participant (the conference says this is 40% of the actual cost); some need-based aid on request.'
+  price: '2027: tuition, room and board $3,000 (about £2,347) for every participant (the conference says this is 40% of the actual cost); some need-based aid on request.'
   note: Applications close on 1 March and decisions are emailed on 15 April (the page does not give the year); it said no calls were open when we looked.
   link:
     label: "Sewanee Writers' Conference (Submittable)"
     url: https://sewaneewritersconference.submittable.com
-    checked: '2026-12-22'
+    checked: '2026-12-30'
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-22'
+  price_checked: '2026-12-30'
 - id: west-dean-college-short-courses
   name: West Dean College short courses
   provider: West Dean College of Arts and Conservation
@@ -1968,12 +2185,12 @@ events:
   stay:
   - residential
   offer: Five-day residential writing weeks (Monday to Saturday) in rural writing houses, led by two tutors, in fiction, poetry, non-fiction and other genres. Each week has workshops, one-to-one tutorials, evening readings and time to write. Arvon also runs untutored retreats and online courses.
-  price: A five-day residential course costs £995 for an en-suite room at The Hurst (concession £696.50), £915 to £980 at Totleigh Barton, and £930 to £995 at Lumb Bank. The fee covers tuition, accommodation and all meals.
+  price: 'A five-day residential course costs £995 (about $1,272) for an en-suite room at The Hurst, or £696.50 (about $890) with a concession, £915 (about $1,170) to £980 (about $1,253) at Totleigh Barton, and £930 (about $1,189) to £995 (about $1,272) at Lumb Bank. The fee covers tuition, accommodation and all meals.'
   note: Groups have up to 16 writers. The fee covers four morning group workshops, two one-to-one tutorials, evening readings and all meals. You can pay in full or pay a deposit and the rest in installments before the course. A limited number of concession places are 30% off, and grants are available. The Hurst is the only Arvon house that is fully accessible to wheelchair users.
   link:
     label: 'Arvon: Prices & Concessions'
     url: https://www.arvon.org/writing-courses/prices-booking-information/
-    checked: '2026-12-17'
+    checked: '2026-12-30'
   more:
   - label: 'Arvon: Courses & Retreats'
     url: https://www.arvon.org/writing-courses/course-types/
@@ -1982,7 +2199,7 @@ events:
     url: https://www.arvon.org/writing-courses/courses-retreats/residential-writing-course-starting-to-write-fiction-and-non-fiction-3/
     checked: '2026-12-17'
   activity: take-a-creative-writing-course
-  price_checked: '2026-12-17'
+  price_checked: '2026-12-30'
 - id: hf-holidays-art-painting-holidays
   name: Art Holidays & Painting Breaks
   provider: HF Holidays
@@ -2708,50 +2925,48 @@ events:
   subject:
   - writing
   length:
+  - day
+  - weekend
   - week
   stay:
   - residential
   offer: The National Writing Centre of Wales runs residential writing courses and retreats, in English and in Welsh, at its house in Llanystumdwy. Courses for 2027 listed on its site include Beginning Your Novel (8 to 12 March), a Welsh-language cynghanedd course (22 to 26 March) and Romantasy Fiction (5 to 9 April), each with two tutors and a guest reader or two.
-  note: Residential courses usually run from Monday evening to Friday morning, with workshops in the mornings, afternoons for writing and one-to-one sessions with the tutors, a guest reader on Wednesday evening and a reading of your work on the last evening. Rooms are priced differently; 75% of the course fee is due before you arrive, and instalments are possible apart from a non-refundable deposit. Literature Wales offers a small number of fully funded places for writers aged 18 or over who live in Wales and cannot afford the fee; apply before booking, as funding is not guaranteed.
+  note: 'Residential courses usually run from Monday evening to Friday morning, for up to 14 people, with workshops in the mornings, afternoons for writing and one-to-one sessions with the tutors, a guest reader on Wednesday evening and a reading of your work on the last evening. There are untutored retreats too, with dates in April, August and October 2027. The terms say the balance is due six weeks before the course, and the deposit is non-refundable. Literature Wales offers a small number of fully funded places for writers aged 18 or over who live in Wales and cannot afford the fee; apply before booking.'
   link:
     label: 'Tŷ Newydd: What to Expect'
     url: https://tynewydd.wales/courses-retreats/what-to-expect/
-    checked: '2026-12-19'
+    checked: '2026-12-30'
   more:
+  - {label: 'Tŷ Newydd: courses and retreats', url: 'https://tynewydd.wales/courses-retreats/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: terms and conditions', url: 'https://tynewydd.wales/terms-and-conditions/', checked: '2026-12-30'}
   - label: 'Tŷ Newydd'
     url: https://tynewydd.wales/ty-newydd/
     checked: '2026-12-19'
   - label: 'Tŷ Newydd: Financial Support'
     url: https://tynewydd.wales/courses-retreats/financial-support/
-    checked: '2026-12-19'
+    checked: '2026-12-30'
   activity: take-a-creative-writing-course
 - id: moniack-mhor-writing-courses
-  name: Tutored writing courses and retreats
-  provider: Moniack Mhor
-  place: Kiltarlity, near Beauly, Inverness-shire
+  name: 'Tutored writing courses and retreats'
+  provider: 'Moniack Mhor'
+  place: 'Kiltarlity, near Beauly, Inverness-shire'
   country: Scotland
   continent: uk
-  subject:
-  - writing
-  length:
-  - day
-  - week
-  - longer
-  stay:
-  - residential
+  subject: [writing]
+  length: [weekend, week]
+  stay: [residential, non-residential]
   beginners: true
-  beginners_note: Moniack Mhor says most of its courses suit people at the beginning of their writing journey, and that more experienced writers may get more from a tutored retreat.
-  offer: Scotland's creative writing centre, in the Highlands, runs tutored courses (two tutors, five nights; some shorter courses run for three nights), retreats of one or two weeks, day workshops and online courses.
-  note: Food is included in the price of all its courses and retreats. Its 2027 programme had not been listed when we looked; check its site for dates and fees.
-  link:
-    label: 'Moniack Mhor: About our programme'
-    url: https://www.moniackmhor.org.uk/courses/about-the-courses/
-    checked: '2026-12-19'
+  beginners_note: 'The 2027 historical fiction course page says it is for beginners and seasoned writers alike.'
+  offer: 'Scotland''s creative writing center, in the Highlands, runs tutored courses, most of them five nights, and five-night self-directed retreats. Its 2027 list includes Historical Fiction (5 to 10 July) and retreats from 19 to 24 April, 12 to 17 July and 4 to 9 October.'
+  price: 'Historical Fiction: from £755 (about $965) for a skylight single room, £780 (about $997) for a standard single, £830 (about $1,061) en suite, £460 (about $588) non-residential. April retreat: from £530 (about $677) for a small or skylight single, £555 (about $709) for a standard single, £605 (about $773) en suite.'
+  note: 'All meals are included. Tutored courses have morning workshops, free afternoons and two half-hour tutorials. Retreats have no teaching, and you take one turn on a cooking team. The deposit is non-refundable after 14 days. Bursaries are offered, and you can pay in installments. The New Year retreat and the August Life Writing course were full when we looked.'
+  link: {label: 'Moniack Mhor: courses and retreats', url: 'https://www.moniackmhor.org.uk/course/', checked: '2026-12-30'}
   more:
-  - label: 'Moniack Mhor'
-    url: https://www.moniackmhor.org.uk
-    checked: '2026-12-19'
+  - {label: 'Moniack Mhor: Historical Fiction, July 2027', url: 'https://www.moniackmhor.org.uk/course/2727-historical-fiction/', checked: '2026-12-30'}
+  - {label: 'Moniack Mhor: Late April Retreat 2027', url: 'https://www.moniackmhor.org.uk/course/2716-late-april-retreat/', checked: '2026-12-30'}
+  - {label: 'Moniack Mhor: accessibility', url: 'https://www.moniackmhor.org.uk/access/', checked: '2026-12-30'}
   activity: take-a-creative-writing-course
+  price_checked: '2026-12-30'
 - id: halsway-manor-folk-courses
   name: Residential folk music, song and dance courses
   provider: Halsway Manor (National Centre for Folk Arts)
@@ -3499,3 +3714,119 @@ guides:
   - {label: 'League of NH Craftsmen, North Conway: What to Expect for Pottery Classes', url: 'https://northconway.nhcrafts.org/?p=2048', checked: '2026-12-29'}
   - {label: 'City of Austin, Dougherty Arts Center: Beginning Throwing supply list (2022)', url: 'https://www.austintexas.gov/sites/default/files/files/Parks/Dougherty/adultsupplies/clay-beg-throwing-2022.pdf', checked: '2026-12-29'}
   - {label: 'Washington State Department of Health: Ceramics', url: 'https://doh.wa.gov/node/17081', checked: '2026-12-29'}
+- slug: writing-retreats-compared
+  title: 'Writing retreats compared: tutored weeks, quiet weeks and writers'' conferences'
+  short: Writing retreats compared
+  seo_title: 'Writing retreats compared: UK, US and Europe'
+  description: Writing retreats in the UK, US, Canada and Europe side by side, with price, group size, one-to-one time, meals and cancellation terms from providers' own pages.
+  standfirst: A writing retreat can mean two tutors and a workshop every morning, or a quiet room and your meals cooked. Here is what 10 providers include, what they charge and who they take, from their own pages.
+  detail:
+  - h: Tutored or untutored?
+    p:
+    - Settle this first, because the word "retreat" covers both. On a tutored week you go to workshops, show your work and meet the tutors one to one. On an untutored week nobody teaches you. You get a room, regular meals and other writers at dinner.
+    - Three British writing centers run both kinds. They are Arvon in England, Moniack Mhor in the Scottish Highlands and Tŷ Newydd in Wales. Arvon's untutored weeks have no tutors or guest speakers. At its houses they cost the same as a course; at Moniack Mhor a quiet week is cheaper.
+    - Some sit in between. Casa Ana, a guesthouse in the mountains of southern Spain, leaves your time your own but has a mentor on hand, three sessions of writing prompts and three for reading work aloud. Write Away Europe holds a round table each morning, which it describes as less about teaching and more about learning, and a workshop before dinner.
+    - If you have a draft and need time, an untutored week may be enough. If you are starting out, or stuck, we suggest a tutored one.
+  - h: Prices side by side
+    p:
+    - These are 2027 prices as each page listed them on 30 December 2026. Conversions use the European Central Bank's rates for 29 December.
+    table:
+      head: [Provider, Kind and length, Price as last listed, What it covers]
+      rows:
+      - ['Arvon, England', 'Tutored or untutored, Monday to Saturday', '£915 (about $1,170) to £995 (about $1,272)', 'Single room, all meals and, on courses, tuition']
+      - ['Moniack Mhor, Scotland', 'Tutored, five nights (July example)', '£780 (about $997) standard single', 'Room, all meals, tuition']
+      - ['Moniack Mhor, Scotland', 'Untutored, five nights (April example)', '£555 (about $709) standard single', 'Room, all meals']
+      - ['Cambridge PACE, Madingley Hall, England', 'Tutored, a weekend', '£475 (about $607) home fee', 'Ask what a room adds; apply by 11 April 2027']
+      - ['Casa Ana, Spain', 'Mentor on hand, ten nights', 'From €1,695 (about $1,807 / £1,414) for a single', 'Room, breakfasts, nine lunches, seven dinners']
+      - ['Write Away Europe, France and Italy', 'Led by facilitators, six nights', '€3,950 (about $4,211 / £3,295)', 'Single room with bathroom, all meals']
+      - ['Writer''s Digest, Tuscany', 'Led by an editor and an agent, a week', '$6,299 (about £4,928) single, $5,699 (about £4,459) sharing', 'Room, breakfasts, five lunches, five dinners']
+      - ['The Kenyon Review, Ohio', 'Tutored, six nights', '$2,545 (about £1,991)', 'Single room, all meals, tuition']
+      - ['Sewanee Writers'' Conference, Tennessee', 'Tutored, twelve days', '$3,000 (about £2,347)', 'Dorm room, all meals, tuition']
+      - ['Wintergreen Studios, Ontario', 'Tutored poetry, six nights', 'CA$2,300 (about $1,599 / £1,251) shared, CA$2,400 (about $1,669 / £1,305) to CA$2,750 (about $1,912 / £1,496) private, plus tax', 'Room, 17 meals, tuition']
+    after: Tŷ Newydd is not in the table because we could not see a price on its 2027 course pages. Travel is extra at all of them unless the page says otherwise.
+  - h: How much teaching do you get?
+    p:
+    - Group size and time alone with a tutor vary more than the brochures suggest, so compare these two before the scenery.
+    table:
+      head: [Provider, Group size, One-to-one time]
+      rows:
+      - [Arvon courses, Up to 16, 'Two tutorials of about 20 minutes, one with each tutor']
+      - [Moniack Mhor courses, Not on the pages we opened, 'Two tutorials of 30 minutes (July course)']
+      - [Tŷ Newydd courses, Up to 14, 'One-to-one sessions in the afternoons; length not given']
+      - [Write Away Europe, 8 to 10, Not on the page]
+      - [Casa Ana, Not on the page, Available for an extra charge]
+      - [The Kenyon Review, Up to 12, 'No set session on the page; it says writers often meet their instructors']
+      - [Sewanee Writers' Conference, 'Twelve writers to a workshop, with two faculty', An hour-long meeting with a faculty member]
+    after: From each provider's page, opened 30 December 2026.
+  - h: What a day looks like
+    p:
+    - The tutored weeks follow much the same shape. Mornings are for workshops, afternoons for writing and tutorials, and evenings for readings. At Arvon's house The Hurst, the group meets from 9.30am to 1pm, tutorials run from 2.30pm to 4.30pm and readings from 8pm to 9pm.
+    - Kenyon has a three-hour workshop each morning. You write new work there, as it asks people not to bring current projects. At Wintergreen, from Monday to Wednesday, poets eat breakfast in silence, have three hours of teaching and then write in silence through the afternoon.
+    - Expect to help a little at the British centers. At Arvon you help cook one evening meal, on a Moniack Mhor retreat you join a cooking team once, and at Tŷ Newydd people share kitchen duties.
+  - h: Do you have to be good enough to get in?
+    p:
+    - Usually not. Arvon says it is open to everyone, whatever stage they are at, and has courses for people starting to write. Write Away Europe welcomes all levels, and Wintergreen welcomes beginners and published poets alike. Arvon's tutored retreats, though, are meant for experienced writers.
+    - Two of the American ones choose from applications. Kenyon's committee reviews every application, and the deadline for summer 2027 is 7 February. Sewanee says it gets 1,200 to 1,800 applications for 144 places, and its site says applications open on 15 January.
+  - h: If you have to cancel
+    p:
+    - Terms differ a lot, so read them before you pay a deposit, and check that your travel insurance covers cancellation.
+    list:
+    - 'Arvon: a full refund in the first 14 days. Then you lose £50 (about $64) up to six weeks before, and the £200 (about $256) deposit from six to two weeks before. Inside two weeks, 80 percent of the fee is payable.'
+    - 'Moniack Mhor: the deposit is non-refundable after 14 days.'
+    - 'Tŷ Newydd: the deposit is non-refundable. Inside six weeks you get the balance back only if your place is resold.'
+    - 'The Kenyon Review: you lose the $500 (about £391) deposit. From 24 May (June session) or 1 June (July session) you lose $500 more, and from 28 May or 18 June no tuition is refunded.'
+    - 'Wintergreen: all but the deposit back until 28 March 2027, then 60 percent until 1 May, then nothing.'
+    - 'Writer''s Digest: a full refund until 17 January 2027 and nothing after 31 January.'
+    - 'Write Away Europe and Casa Ana: we found no cancellation terms on the pages we opened, so ask for them in writing.'
+  - h: Help with the cost
+    p:
+    - Several have money set aside. Arvon takes 30 percent off a limited number of places and gives grants. Tŷ Newydd has fully funded places for adults living in Wales, and you apply before you book. Moniack Mhor offers bursaries and lets you pay in installments. Wintergreen has partial scholarships, and Sewanee gives some aid based on need. Kenyon's partial scholarships are for writers who need the money and have already published in literary journals.
+  - h: Stairs, bathrooms and access
+    p:
+    - Many of these are old houses, so ask before you book if stairs or a shared bathroom would be a problem. The Hurst is the only Arvon house that is fully accessible to wheelchair users. Tŷ Newydd has two accessible bedrooms and a lift. Moniack Mhor has an accessible wet room, but says its cottage bedrooms do not suit wheelchairs. At Wintergreen some rooms are reached only by stairs or a ladder, and some rooms on the Writer's Digest trip are up old, steep stairs. Kenyon asks you to say if you need a ground-floor room for health reasons.
+  - h: Questions to ask before you book
+    list:
+    - Is it tutored, and who are the tutors?
+    - How many people come, and how long do I get alone with a tutor?
+    - Do I bring a project, or start something new when I arrive?
+    - Is the room mine alone, and is the bathroom?
+    - Which meals are included, and do I help cook?
+    - What do I lose if I cancel, and when?
+  faq:
+  - q: How much does a writing retreat cost?
+    a: 'On the pages we opened on 30 December 2026, five nights cost from £530 (about $677) for an untutored week at Moniack Mhor in Scotland. A tutored week with a room and meals was £755 to £995 (about $965 to $1,272) at British writing centers and $2,545 (about £1,991) at The Kenyon Review in Ohio.'
+  - q: What is an untutored writing retreat?
+    a: A week with a room, meals and time to write, but no workshops or tutorials. Arvon, Moniack Mhor and Tŷ Newydd all run them.
+  - q: Can a beginner go on a writing retreat?
+    a: Yes. Arvon, Write Away Europe, Casa Ana and Wintergreen all say beginners or all levels are welcome. The Kenyon Review and Sewanee choose from applications.
+  - q: Will I have to read my work aloud?
+    a: Many tutored weeks end with a reading, and most include sharing work in a group. Ask the provider if you can sit out.
+  sources:
+  - {label: 'Arvon: Prices & Concessions', url: 'https://www.arvon.org/writing-courses/prices-booking-information/', checked: '2026-12-30'}
+  - {label: 'Arvon: Choosing a course FAQs', url: 'https://www.arvon.org/writing-courses/choosing-a-course-faqs/', checked: '2026-12-30'}
+  - {label: 'Arvon: Terms and conditions', url: 'https://www.arvon.org/terms-conditions/', checked: '2026-12-30'}
+  - {label: 'Arvon: Starting to Write Fiction and Non-Fiction, May 2027', url: 'https://www.arvon.org/writing-courses/courses-retreats/residential-writing-course-starting-to-write-fiction-and-non-fiction-3/', checked: '2026-12-30'}
+  - {label: 'Arvon: Writers'' Retreat at Totleigh Barton', url: 'https://www.arvon.org/writing-courses/courses-retreats/writers-retreat-at-totleigh-barton-18/', checked: '2026-12-30'}
+  - {label: 'Moniack Mhor: Historical Fiction, July 2027', url: 'https://www.moniackmhor.org.uk/course/2727-historical-fiction/', checked: '2026-12-30'}
+  - {label: 'Moniack Mhor: Late April Retreat 2027', url: 'https://www.moniackmhor.org.uk/course/2716-late-april-retreat/', checked: '2026-12-30'}
+  - {label: 'Moniack Mhor: accessibility', url: 'https://www.moniackmhor.org.uk/access/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: courses and retreats', url: 'https://tynewydd.wales/courses-retreats/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: Beginning Your Novel, March 2027', url: 'https://tynewydd.wales/course/beginning-your-novel-2/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: untutored spring retreat 2027', url: 'https://tynewydd.wales/course/untutored-spring-retreat-3/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: FAQs', url: 'https://tynewydd.wales/ty-newydd/faqs/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: terms and conditions', url: 'https://tynewydd.wales/terms-and-conditions/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: Financial Support', url: 'https://tynewydd.wales/courses-retreats/financial-support/', checked: '2026-12-30'}
+  - {label: 'Tŷ Newydd: access', url: 'https://tynewydd.wales/access/', checked: '2026-12-30'}
+  - {label: 'Cambridge PACE: Creative Writing Retreat', url: 'https://www.pace.cam.ac.uk/courses/creative-writing-retreat', checked: '2026-12-30'}
+  - {label: 'Casa Ana: Creative writing retreats', url: 'https://casa-ana.squarespace.com/creative-writing-retreats', checked: '2026-12-30'}
+  - {label: 'Write Away Europe: 2027 retreats', url: 'https://writeawayeurope.com/', checked: '2026-12-30'}
+  - {label: 'Write Away Europe: France writing retreats', url: 'https://writeawayeurope.com/france-writing-retreats.htm', checked: '2026-12-30'}
+  - {label: 'Write Away Europe: retreat experience', url: 'https://writeawayeurope.com/WriteAwayEuropeRetreatExperience.html', checked: '2026-12-30'}
+  - {label: 'Writer''s Digest: Writing Retreat, Tuscany 2027', url: 'https://writersdigestshop.com/pages/tour/writingretreat-2027apr-italy', checked: '2026-12-30'}
+  - {label: 'The Kenyon Review: Residential Adult Writers Workshops', url: 'https://kenyonreview.org/event/summer-residential-writers-workshops/', checked: '2026-12-30'}
+  - {label: 'Sewanee Writers'' Conference', url: 'https://sewaneewriters.org', checked: '2026-12-30'}
+  - {label: 'Sewanee Writers'' Conference: Apply', url: 'https://sewaneewriters.org/apply', checked: '2026-12-30'}
+  - {label: 'Sewanee Writers'' Conference: Workshops', url: 'https://sewaneewriters.org/workshop/', checked: '2026-12-30'}
+  - {label: 'Sewanee Writers'' Conference (Submittable)', url: 'https://sewaneewritersconference.submittable.com', checked: '2026-12-30'}
+  - {label: 'Wintergreen Studios: Poetry Writing Retreat with Lorna Crozier', url: 'https://www.wintergreenstudios.com/events/lorna-crozier-retreat', checked: '2026-12-30'}
+  - {label: 'European Central Bank: Euro foreign exchange reference rates', url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html', checked: '2026-12-30'}
