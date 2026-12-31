@@ -1,6 +1,6 @@
-# Guidance engine report (2026-12-30)
+# Guidance engine report (2026-12-31)
 
-213 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
+214 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
 ## Sources by tier
 
@@ -190,6 +190,7 @@
 - PARAS' 10 (Support Our Paras; plan prepared by P Company's Physical Training Instructor, as the event's FAQ page says), *PARAS'10 TAB Training Plan (PDF, undated; file in the 2019/09 uploads folder)* (2019). Opened 2026-12-17.
 - RNLI (Royal National Lifeboat Institution), *Coastal walking – Safety advice (page last updated November 2026)* (2026). Opened 2026-12-18.
 - Walk the Walk (organizer of The MoonWalk London; Jo Hughes Keast), *Walking Fit, Walking Safe! (25 February 2023)* (2023). Opened 2026-12-25.
+- Randonneurs USA (RUSA Board of Directors), *Rules for Riders (version 3/2024)* (2024). Opened 2026-12-31.
 - Bone Health & Osteoporosis Foundation (US), *Be Bone Strong: Weight-Bearing and Muscle-Strengthening Exercises (last modified 11 December 2025)* (2025). Opened 2026-12-27.
 
 **2. Recognised coach or elite athlete**
@@ -258,6 +259,7 @@
 | core | 13 | warning signs | Stop if something does not feel right, and get it checked rather than training through it. | nhs-c25k, ea-pavey-marathon, lme-bighalf-medical, atc-peachtree-eas-2026 |
 | core | 13 | warning signs | In cold, wet or windy weather watch yourself and others for hypothermia. Shivering, slurred speech, confusion or clumsiness, and someone going quiet or drowsy are warning signs; drowsiness after the shivering stops is an emergency. Get them out of the wind and wet, replace wet clothes with dry layers and cover their head, and give a warm, sweet, non-alcoholic drink and sugary food if they are fully awake. Do not rub their arms and legs or use hot water bottles, and call 999 (Police, then Mountain Rescue, in the hills). | nhs-hypothermia, ms-hypothermia, cdc-hypothermia-2026 |
 | core | 13 | on the day | Warm up for about 5 to 10 minutes before you run with moving exercises, such as marching on the spot, knee lifts and gentle knee bends, rather than held stretches. | greatrun-how-to-half, nhs-warm-up, nia-outdoor-safety |
+| core | 13 | on the day | On training rides on the road, ride where drivers can see and expect you, in the same direction as the traffic. Look all around and give a clear signal before you move out, turn or change position, wear bright or light clothing by day and something reflective after dark, and use a white front light and a red rear light at night. In a group you may ride two abreast, but let drivers behind you overtake when it is safe. | dft-highway-code-cyclists, nhtsa-bicycle-safety, rusa-rules-riders |
 | core | 12 | progression | Every third or fourth week, ease back on volume to let your body absorb the work before building again; older runners and people under other stress may do best with every third week. | higdon-novice1, rc-down-weeks, bc-missing-weeks, meeusen-2013-overtraining |
 | core | 12 | body maintenance | If you have osteoporosis, have broken a bone through osteoporosis or are at high risk of fractures, ask your GP (family doctor) or a physiotherapist whether high-impact exercise is right for you before adding it, and avoid very high-impact moves such as landing from a height. | nhs-bones-65, bjsm-osteoporosis-consensus-2022, bhof-weight-bearing |
 | core | 12 | fuel and drink | Use your long sessions to practise exactly what you will eat and drink on the day, building up gradually so your stomach gets used to it. Nothing new on the day. | ea-pavey-marathon, issn-ultra-2019, mcm-first-timer-tips, centurion-100-elements |
@@ -276,7 +278,6 @@
 | core | 10 | warning signs | Build up slowly to new, hard or very long workouts rather than taking one on before your body is conditioned and stay hydrated before and during. Stop and rest if you feel especially sore or tired. Get medical help straight away if, after a hard effort, your muscle pain is far worse than the effort explains, your muscles feel unusually weak, or your urine is dark (brown, red, tea- or cola-colored); for muscle swelling with intense muscle pain, get emergency care (999, 911 in the US). These signs can take hours or a few days to appear. | afmed-rhabdo, cdc-niosh-rhabdo-signs |
 | core | 10 | key session | Start with a light pack and build the weight up steadily as you build up the distance, over months rather than weeks; adding weight too quickly can lead to overuse injury. US military guidance on loaded marching suggests raising the weight or the distance, not both on the same day, by about a tenth at a time, and allowing two to six months to reach your heaviest load and longest distance. | cicerone-hill-fit, dcph-foot-marching, hprc-load-carriage, paras10-tab-plan |
 | core | 10 | warning signs | Call 999 (911 in the US) for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathlessness, or if someone collapses. Do not drive yourself to hospital. | nhs-heart-attack, cdc-heart-attack |
-| core | 10 | on the day | On training rides on the road, ride where drivers can see and expect you, in the same direction as the traffic. Look all around and give a clear signal before you move out, turn or change position, wear bright or light clothing by day and something reflective after dark, and use a white front light and a red rear light at night. In a group you may ride two abreast, but let drivers behind you overtake when it is safe. | dft-highway-code-cyclists, nhtsa-bicycle-safety |
 | core | 10 | intensity | For walking to count as exercise, walk briskly, at about 3 miles an hour, faster than a stroll; you should still be able to talk but not sing. Even a brisk 10-minute walk each day counts. If you are not very active, increase your walking distance gradually. | nhs-walking, cdc-intensity |
 | core | 9 | intensity | Keep easy days truly easy. Drifting into a steadier pace on easy days leaves you more tired for the sessions that matter and takes away their benefit. | ea-training-pace, mcmillan-easy-runs, higdon-hard-easy, cts-easy-runs |
 | core | 9 | body maintenance | Squat-type exercises are the backbone of leg and hip strength. Start with sit-to-stand and mini-squats, adding repetitions gradually, then move on to squats and lunges. | nhs-strength-exercises, bjsm-osteoporosis-consensus-2022 |
