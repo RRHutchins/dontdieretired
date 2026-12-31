@@ -7,6 +7,9 @@ tags: [radio, marconi, wireless, signal-hill, newfoundland, poldhu, cornwall, mo
 segments: [learner, changer]
 level: any
 art: cliffs
+photo_file: "File:Signal Hill St John Harbour Newfoundland (41364644211).jpg"
+photo_caption: "Signal Hill, which overlooks the harbor and city of St. John's, Newfoundland."
+photo_alt: "A wooden boardwalk with a rope rail runs down a green hillside toward a narrow blue harbor, with the houses of St. John's spread along the far shore under a blue sky."
 hook: "A kite in a gale, a telephone earpiece and three faint clicks sent across the Atlantic without a wire."
 social_card: "In 1901 Guglielmo Marconi flew a kite in a gale to catch a radio signal from across the Atlantic."
 social_text: |-

@@ -27,6 +27,7 @@ photo_social: false  # no photo yet: the Photos search queued 30 Dec takes hours
 photo_file: "File:Seville Oranges (23766632933).jpg"
 photo_caption: "Seville oranges, the bitter oranges used for marmalade, photographed in January 2016."
 photo_alt: "A pile of about a dozen Seville oranges on a round woven mat on a wooden table, with a bright window behind."
+photo_checked: 2026-12-31
 lesson: "David Hinkins won by entering year after year and getting a little better each time; the short Seville orange season and a fixed deadline make the same habit easy to start."
 standfirst: "David Hinkins, a home marmalade maker from Somerset, entered the World Marmalade Awards in Cumbria for 11 years. In April 2026 his passionfruit and Seville orange marmalade was chosen from more than 3,400 jars as the best in the world. Entries for 2027 open on January 1."
 summary: "How David Hinkins from Somerset won Best Marmalade in the World at the 2026 World Marmalade Awards at Dalemain with a passionfruit and Seville orange marmalade, after 11 years of entering; why the short Seville orange season and a simple setting test make marmalade a good first preserve; and how to make a first batch or enter the 2027 awards."
