@@ -62,7 +62,7 @@
     const box = o.box; if (!box || !r.n) return;
     const N = o.words, f = o.fill;
     box.hidden = false; box.textContent = '';
-    const p = document.createElement('p'); p.className = 'meta'; p.textContent = N.review_help; box.append(p);
+    const p = document.createElement('p'); p.className = 'meta'; p.textContent = f(N.review_help, { year: r.year }); box.append(p);
     const cv = await draw(r, o);
     const blob = await new Promise(ok => cv.toBlob(ok, 'image/png'));
     if (!blob) throw new Error('no picture');

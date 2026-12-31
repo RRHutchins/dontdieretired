@@ -1228,14 +1228,18 @@
      (`done_on`, kept by list-store.js from 17 Dec 2026) is in `year`. A done item from before that has no `done_on`; it
      counts only when its own planned day (the last day of a stay, the month of a month plan) is in `year`, and then `on`
      is that day and `planned` is true, so the page can say it was the day planned rather than invent when it was done.
+     Across New Year (31 Dec 2026): a plan whose own planned day (as above) is in an earlier year than the day it was
+     marked done (a New Year's Eve plan ticked on 1 January, a December trip ticked off in January) counts in its planned
+     year, on that day, with `planned` true: the reader is saying it happened then, so it is in that year's picture.
      Newest first. */
   function doneList(items, opts) {
     const y = String((opts && opts.year) || ''), out = [];
     (items || []).forEach(it => {
       if (!it || it.deleted || it.status !== 'done') return;
-      if (it.done_on) { if (it.done_on.slice(0, 4) === y) out.push({ id: it.id, on: it.done_on, item: it }); return; }
       const d = it.until || it.date || (it.month ? iso(new Date(Date.UTC(+it.month.slice(0, 4), +it.month.slice(5, 7), 0))) : '');
-      if (d && d.slice(0, 4) === y) out.push({ id: it.id, on: it.month && !it.date ? it.month : d, item: it, planned: true });
+      const on = it.month && !it.date ? it.month : d;
+      if (it.done_on && !(d && d.slice(0, 4) < it.done_on.slice(0, 4))) { if (it.done_on.slice(0, 4) === y) out.push({ id: it.id, on: it.done_on, item: it }); return; }
+      if (d && d.slice(0, 4) === y) out.push({ id: it.id, on, item: it, planned: true });
     });
     return out.sort((a, b) => (a.on < b.on ? 1 : a.on > b.on ? -1 : a.id < b.id ? -1 : 1));
   }

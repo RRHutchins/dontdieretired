@@ -1022,6 +1022,25 @@ t('doneList (§6x row 3): done this year by the day marked done; older done item
   assert.deepStrictEqual(P.doneList(items, { year: 2026 }).map(x => x.id), ['b']);
   assert.deepStrictEqual(P.doneList(null, { year: 2027 }), []);
 });
+t('doneList across New Year: a plan ticked in January for a day in the old year counts in its own year, on its planned day', () => {
+  const items = [
+    { id: 'eve', status: 'done', date: '2026-12-31', done_on: '2027-01-01' },       // New Year's Eve, ticked the morning after
+    { id: 'dec', status: 'done', month: '2026-12', done_on: '2027-01-04' },         // a December month plan, ticked in January
+    { id: 'stay', status: 'done', date: '2026-12-30', until: '2027-01-02', done_on: '2027-01-03' },   // ends in the new year: new year
+    { id: 'new', status: 'done', date: '2027-01-01', done_on: '2027-01-01' },
+    { id: 'early', status: 'done', date: '2027-02-01', done_on: '2026-12-31' },    // ticked before its day: the day ticked, as before
+    { id: 'own', status: 'done', done_on: '2027-01-01' },                           // no planned day: the day ticked
+  ];
+  const old = P.doneList(items, { year: 2026 }), now = P.doneList(items, { year: 2027 });
+  const o = id => old.find(x => x.id === id);
+  assert.deepStrictEqual(old.map(x => x.id).sort(), ['dec', 'early', 'eve']);
+  assert.strictEqual(o('eve').on, '2026-12-31'); assert.ok(o('eve').planned);
+  assert.strictEqual(o('dec').on, '2026-12'); assert.ok(o('dec').planned);
+  assert.ok(!o('early').planned); assert.strictEqual(o('early').on, '2026-12-31');
+  assert.deepStrictEqual(now.map(x => x.id).sort(), ['new', 'own', 'stay']);
+  const byId = { };
+  assert.strictEqual(P.review(items.map(x => Object.assign({ title: x.id }, x)), byId, { year: 2026 }).n, 3);
+});
 t('kit_early puts the kit with the first steps; no "outside its months" note on the organiser\'s own date', () => {
   const base = acts.find(a => a.kit && a.kit.length && a.kind === 'event' && !a.event && !a.kit_early);
   const a = JSON.parse(JSON.stringify(base));

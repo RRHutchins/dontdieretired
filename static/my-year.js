@@ -457,8 +457,11 @@
     const lw = $('[data-my-done-lastwrap]'); lw.hidden = !last.length;
     $('[data-my-done-lastsum]').textContent = fill(S.notes.done_last, { year: y - 1, n: last.length });
     $('[data-my-done-last]').innerHTML = last.join('');
-    const rb = $('[data-my-review]');
-    if (rb) { rb.hidden = !now.length || !window.DDRYearReview; rb.textContent = fill(S.notes.review_open, { year: y }); }
+    if (!now.length && last.length) lw.open = true;   // early in a new year, last year's list is the one to see
+    const rb = $('[data-my-review]:not([data-my-review-last])');
+    if (rb) { rb.hidden = !now.length || !window.DDRYearReview; rb.dataset.year = y; rb.textContent = fill(S.notes.review_open, { year: y }); }
+    const rl = $('[data-my-review-last]');   // last year's picture stays on offer after New Year (31 Dec 2026)
+    if (rl) { rl.hidden = !last.length || !window.DDRYearReview; rl.dataset.year = y - 1; rl.textContent = fill(S.notes.review_open, { year: y - 1 }); }
     const rv = $('[data-my-rev]'); if (rv && !rv.hidden && window.DDRYearReview) DDRYearReview.close(rv);   // review: never an old picture
   }
   /* ---------- the kit list (Robin, 17 Dec 2026: "kit lists on the planner; planning should be seamless") ----------
@@ -550,7 +553,7 @@
     }
     const rv = e.target.closest('[data-my-review]');
     if (rv && window.DDRYearReview) {   // Your year on one page (§6x row 15)
-      const y = +today.slice(0, 4), labels = {};
+      const y = +rv.dataset.year || +today.slice(0, 4), labels = {};
       $$('input[name="yb-int"]', document).forEach(i => { labels[i.value] = i.dataset.label; });
       DDRYearReview.open(P.review(L.live(L.load()), byId, { year: y }), { words: S.notes, labels, box: $('[data-my-rev]'), fill, month: s => MON[+s.slice(5, 7) - 1] });
       return;
