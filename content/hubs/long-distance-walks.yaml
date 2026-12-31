@@ -1634,9 +1634,11 @@ events:
   terrain: [lowland, hills]
   format: 'single'
   entry: [any]
-  entry_note: 'A circuit that can be started anywhere, usually Melrose or Jedburgh; the simplest arrival is by train from Edinburgh Waverley to Tweedbank, near Melrose. Advance booking of accommodation is essential (some places close out of season, and most are busy in season). Wild camping is legal in Scotland under the Scottish Outdoor Access Code, and there are commercial and basic free campsites.'
+  entry_note: 'A circuit that can be started anywhere, usually Melrose or Jedburgh; the simplest arrival is by train from Edinburgh Waverley to Tweedbank, near Melrose. Advance booking of accommodation is essential (some places close out of season, and most are busy in season). Wild camping is legal in Scotland under the Scottish Outdoor Access Code, and there are commercial and basic free campsites. Closure: Scottish Borders Council lists the path at Hassendeanbank, near Denholm, as closed by a landslip until further notice, with a diversion in place.'
   note: 'Links the ruined abbeys of Melrose, Dryburgh, Kelso and Jedburgh, by Hawick, with an overnight just off the route at St Boswells, with long sections beside the Rivers Tweed and Teviot and some more rugged hilly sections. Generally suited to inexperienced walkers and mostly sound underfoot, though the first section, Melrose to Kelso, is long at 29 km (18 miles). Well waymarked.'
   link: {label: 'Scotland''s Great Trails: Borders Abbeys Way', url: 'https://www.scotlandsgreattrails.com/trail/borders-abbeys-way/', checked: '2026-12-27'}
+  more:
+  - {label: 'Scottish Borders Council: Path closures', url: 'https://www.scotborders.gov.uk/downloads/download/357/path-closures', checked: '2026-12-31'}
 - id: 'camino-del-norte'
   name: 'Camino del Norte (Northern Way), Galician section'
   series: 'pilgrim'
@@ -1950,6 +1952,330 @@ events:
   link: {label: 'JNTO: Michinoku Coastal Trail', url: 'https://www.japan.travel/en/sports/hiking/courses/michinoku-coastal-trail/', checked: '2026-12-29'}
   more:
   - {label: 'Ministry of the Environment: Sanriku Fukko National Park efforts', url: 'https://www.env.go.jp/en/nature/nps/park/sanriku/effort.html', checked: '2026-12-29'}
+- id: whale-trail
+  name: Whale Trail
+  series: independent
+  place: Potberg to Koppie Alleen, De Hoop Nature Reserve
+  country: South Africa
+  continent: africa
+  km:
+  - 55
+  distances: About 55 km (34 miles) from Potberg to Koppie Alleen over five days, per CapeNature; its five daily stages (15.5, 15.2, 8.5, 10.5 and 7 km) add up to about 56.7 km (35 miles)
+  climb: Day 1, the hardest, climbs to the top of Potberg at 611 m (2,005 ft)
+  terrain:
+  - coast
+  - hills
+  format: single
+  entry:
+  - huts
+  entry_note: Booked through CapeNature as a group of exactly six or twelve people; children under eight are not allowed. Hikers spend a first night at Potberg, then sleep in cottages at Cupidoskraal, Noetsie, Hamerkop and Vaalkrans. Extra luggage is moved to the next cottage each day in 70-liter containers (up to seven for a group of six, 14 for a group of twelve), so you walk with a day pack, and a shuttle runs from Koppie Alleen back to Potberg. The Denel Overberg Testing Range sometimes tests missiles in the eastern part of the reserve, with limited notice to CapeNature, and CapeNature warns that groups may have to be evacuated from the trail while tests run.
+  note: CapeNature rates it fairly strenuous. After the climb over Potberg the route heads to the coast, with a long, sometimes tiring beach day and high- and low-tide options on the last day. June to November is when southern right whales come to this coast to breed.
+  link:
+    label: 'CapeNature: The Whale Trail'
+    url: https://www.capenature.co.za/reserves/the-whale-trail
+    checked: '2026-12-31'
+- id: lycian-way
+  name: Lycian Way
+  series: independent
+  place: Ölüdeniz, Fethiye (Muğla), to Geyikbayırı, west of Antalya, across the Teke Peninsula
+  country: Türkiye
+  continent: asia
+  km:
+  - 540
+  distances: About 540 km (336 miles), usually about a month, per GoTürkiye's walking page; another GoTürkiye page says over 500 km (311 miles) between Ölüdeniz and Antalya
+  terrain:
+  - coast
+  format: single
+  entry:
+  - any
+  entry_note: No permit is mentioned on the official pages we opened. Marked from end to end with red and white signs. GoTürkiye says it can be walked all year but calls spring the best season for hiking, and suggests camping along the coast and in the forests.
+  note: GoTürkiye calls it Türkiye's first long-distance walking route, set up to recognize and protect old roads in Anatolia. It follows the Mediterranean coast of ancient Lycia by Fethiye, Kayaköy, Kalkan, Kaş, Demre, Finike, Olympos and Çıralı, past Butterfly Valley and the Gelidonya Lighthouse, with ancient cities such as Patara, Xanthos, Myra, Olympos and Phaselis to visit along the way.
+  link:
+    label: 'GoTürkiye: Lycian Way'
+    url: https://goturkiye.com/walking/lycian-way
+    checked: '2026-12-31'
+  more:
+  - label: 'GoTürkiye: Lycian Way (cultural journeys)'
+    url: https://goturkiye.com/culturaljourneys/lycian-way
+    checked: '2026-12-31'
+  - label: 'GoTürkiye: Carian Trail and Lycian Way route'
+    url: https://goturkiye.com/routes/hiking-route-carian-trail-and-lycian-way
+    checked: '2026-12-31'
+- id: malerweg
+  name: Malerweg (Painter's Path)
+  series: independent
+  place: Pirna-Liebethal to Pirna, Saxon Switzerland (Elbe Sandstone Mountains), Saxony
+  country: Germany
+  continent: europe
+  km:
+  - 116
+  distances: 115.66 km (about 72 miles) in eight daily stages of 11 to 18 km, per the Saxon Switzerland tourism association's stages page (its planning page rounds this to 116 km; the stage lengths add up to about 116.8 km). Shorter 7-, 6- and 5-day versions are also suggested.
+  climb: The stages page lists 3,563 m (about 11,690 ft) and 3,524 m for the full route, without saying which is ascent and which descent
+  terrain:
+  - hills
+  format: single
+  entry:
+  - any
+  entry_note: 'No permit is mentioned on the official pages we opened. The tourism association strongly recommends booking accommodation ahead; some places close from November to Easter, and it runs a free booking service and links to luggage transfer. Walkable all year, with care in deep snow or ice; May to October is busiest. Dogs must be leashed in the national park. Closures as of late December 2026: parts of Stage 2 have been closed since a storm on July 31, 2026 (a detour runs by the Bastei and Amselgrund to Hohnstein); on Stage 3 the Kohlichtgraben path is impassable because of dead, beetle-killed spruce (the diversion adds about 2 km); and the lower Bergsteig on Stage 5 is closed for falling-tree risk (a detour adds about 700 m). Check the latest-news page before you go.'
+  note: Starts and ends at Pirna, through sandstone rock and forest by Stadt Wehlen, Hohnstein, Altendorf, Neumannmühle, Schmilka, Kurort Gohrisch and Weißig. Expect stairs, ladders and narrow or steep sections, especially around the Schrammsteine, where a head for heights is needed. Waymarked with a curved black M on white; GPS can be unreliable, so save GPX tracks ahead.
+  link:
+    label: 'Sächsische Schweiz: Malerweg stages'
+    url: https://www.saechsische-schweiz.de/en/hiking/malerweg/stages
+    checked: '2026-12-31'
+  more:
+  - label: 'Sächsische Schweiz: Planning the Malerweg'
+    url: https://www.saechsische-schweiz.de/en/hiking/malerweg/planning
+    checked: '2026-12-31'
+  - label: 'Sächsische Schweiz: Latest news and restrictions'
+    url: https://www.saechsische-schweiz.de/en/information/latest-news
+    checked: '2026-12-31'
+- id: rennsteig
+  name: Rennsteig
+  series: independent
+  place: Hörschel to Blankenstein, Thuringia
+  country: Germany
+  continent: europe
+  km:
+  - 170
+  distances: About 170 km (106 miles), per the Thüringer Wald regional tourism site (its page summary says 169 km), suggested as 8 stages of 18 to 25 km, 6 of 21 to 34 km, or 4 of 40 to 45 km
+  terrain:
+  - hills
+  format: single
+  entry:
+  - any
+  entry_note: No permit is mentioned on the official pages we opened. The regional tourism site offers a list of hosts sorted by Rennsteig kilometer, and partner operators book packages with luggage transport. A Rennsteig shuttle train (Erfurter Bahn) runs on weekends and holidays between Bahnhof Rennsteig, Ilmenau and Erfurt.
+  note: Thuringia's tourism board calls it Germany's oldest high-altitude hiking trail. It follows the ridge of the Thuringian Forest, the Thuringian Slate Mountains and the Franconian Forest from west to east, through mixed and conifer forest and mountain meadows, past old boundary stones, lookout towers and shelters. Its highest point is the Großer Beerberg. The GutsMuths-Rennsteiglauf cross-country race has been run along it since 1973.
+  link:
+    label: 'Thüringer Wald: Rennsteig'
+    url: https://www.thueringer-wald.com/en/rennsteig
+    checked: '2026-12-31'
+  more:
+  - label: 'Thüringen entdecken: The Rennsteig long-distance hiking trail'
+    url: https://www.thueringen-entdecken.de/en/w/opendata/trail/the-rennsteig-long-distance-hiking-trail-from-hoerschel-to-blankenstein-thuringian-forest
+    checked: '2026-12-31'
+- id: berwickshire-coastal-path
+  name: Berwickshire Coastal Path
+  series: great-trail
+  place: Cockburnspath (Scottish Borders) to Berwick-upon-Tweed, Northumberland
+  country: Scotland and England
+  continent: europe
+  km:
+  - 48
+  distances: 48 km (about 30 miles) in 2 to 4 days, per Scotland's Great Trails, which suggests at least three; Scottish Borders Council gives 28 miles (45 km)
+  climb: 1,060 m (3,480 ft) of ascent
+  terrain:
+  - coast
+  format: single
+  entry:
+  - any
+  entry_note: 'No permit is mentioned on the official pages we opened. There is no accommodation in Cockburnspath, but plenty around Coldingham, Eyemouth and Berwick; buses run roughly hourly between Edinburgh and Berwick via Cockburnspath. There is no bus and poor mobile reception at Dowlaw Farm. Closure: since June 15, 2026, the Red Bridge at Eyemouth harbor has been closed until further notice, so follow the council''s alternative route.'
+  note: Usually walked north to south along cliffs up to 103 m (338 ft) at Fancove Head, with arches, stacks and ruined castles, sandy beaches including Coldingham Bay, the fishing village of St Abbs and the town of Eyemouth, and a short detour round St Abb's Head National Nature Reserve (and optionally Siccar Point). Mixed terrain with rocky stretches, some very steep sections, some road walking and unfenced cliff edges. Waymarking is generally good but fades as you enter Berwick.
+  link:
+    label: 'Scotland''s Great Trails: Berwickshire Coastal Path'
+    url: https://www.scotlandsgreattrails.com/trail/berwickshire-coastal-path/
+    checked: '2026-12-31'
+  more:
+  - label: 'Scottish Borders Council: Berwickshire Coastal Path'
+    url: https://www.scotborders.gov.uk/directory-record/7469/berwickshire-coastal-path
+    checked: '2026-12-31'
+  - label: 'Scottish Borders Council: Path closures'
+    url: https://www.scotborders.gov.uk/downloads/download/357/path-closures
+    checked: '2026-12-31'
+- id: saints-way
+  name: Saints' Way
+  series: independent
+  place: Padstow to Fowey, Cornwall
+  country: England
+  continent: europe
+  km:
+  - 48
+  distances: About 30 miles (48 km), per Cornwall Council; Visit Cornwall says 27 miles (43 km), usually in two to three days (its three-day plan of 10, 10 and 8 miles comes to 28 miles)
+  terrain:
+  - lowland
+  - hills
+  format: single
+  entry:
+  - any
+  entry_note: No permit is mentioned on the official pages we opened. Visit Cornwall advises booking accommodation well ahead, especially in peak season, and notes that reaching the middle sections by public transport takes several connections. Cornwall Council asks walkers to check its list of temporary public rights of way closures. Visit Cornwall says it can be walked all year but the shoulder seasons are best.
+  note: Crosses Cornwall from the north coast to the south, on a route Visit Cornwall says Celtic traders from Ireland and Wales used to avoid the dangerous waters around Land's End, and which early saints and pilgrims also followed. It runs from Padstow harbor by Little Petherick, St Breock Downs (with the Men Gurta standing stone), Lanivet, Helman Tor and Lanlivery, then down the Fowey River by Golant to Fowey, through valleys, woods, pasture and moor. Visit Cornwall rates it easy to moderate but steep in places, with roads, woodland paths and some large stiles; it is not suited to wheelchairs or strollers. Waymarked with black and yellow signs. Also called the Mariner's Way, and part of the Cornish Celtic Way.
+  link:
+    label: 'Cornwall Council: The Saints Way'
+    url: https://www.cornwall.gov.uk/environment/countryside/cycle-routes-and-trails/the-saints-trail/
+    checked: '2026-12-31'
+  more:
+  - label: 'Visit Cornwall: The Saint''s Way'
+    url: https://www.visitcornwall.com/things-to-do/walking/the-saint-s-way
+    checked: '2026-12-31'
+- id: ouachita-trail
+  name: Ouachita National Recreation Trail
+  series: independent
+  place: Talimena State Park, near Talihina, Oklahoma, to Pinnacle Mountain State Park, west of Little Rock, Arkansas
+  country: USA
+  continent: north-america
+  km:
+  - 360
+  distances: '192 miles (309 km) through the Ouachita National Forest, from Talimena State Park to Highway 9 south of Perryville, Arkansas, plus a further 32 miles (51 km) on private and other public land to Pinnacle Mountain State Park, per the US Forest Service: about 224 miles (360 km) in all'
+  terrain:
+  - hills
+  format: single
+  entry:
+  - any
+  entry_note: No permit is mentioned on the official pages we opened, and the Forest Service lists no fee for the trail. Its forest-wide camping page says you may camp outside designated campgrounds for up to 30 days in one spot, at least 100 feet (30 m) from streams and other water; only groups of more than 75 need a special use permit. Treat all water, pack out what you carry in, and check fire restrictions with the nearest Forest Service office before lighting a campfire. When we checked, the forest showed a very high fire danger alert and a bear awareness alert.
+  note: Crosses forested mountains between Oklahoma and Arkansas, between about 600 and 2,600 feet (180 to 790 m), through valleys and past clear streams. Spur trails lead to recreation areas, and many road crossings make shorter point-to-point trips easy. Open to hikers and mountain bikers. The volunteer Friends of the Ouachita Trail maintain it; the Forest Service points to their website for trail-condition updates.
+  link:
+    label: 'US Forest Service: Ouachita National Recreation Trail'
+    url: https://www.fs.usda.gov/r08/ouachita/recreation/trails/ouachita-national-recreation-trail
+    checked: '2026-12-31'
+  more:
+  - label: 'US Forest Service: Ouachita National Forest camping'
+    url: https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins
+    checked: '2026-12-31'
+- id: ozark-highlands-trail
+  name: Ozark Highlands Trail
+  series: independent
+  place: Lake Fort Smith State Park, Arkansas, east through the Ozark National Forest and Buffalo National River toward the Missouri line north of Norfork Lake
+  country: USA
+  continent: north-america
+  km:
+  - 467
+  distances: About 290 miles (467 km) built, of a planned 325 miles (523 km), per the Ozark Highlands Trail Association; the continuous built trail from Lake Fort Smith State Park to Highway 14 is about 207 miles (333 km), and the 164-mile (264 km) Boston Mountains section alone may take 10 to 14 days
+  terrain:
+  - hills
+  format: single
+  month:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  entry:
+  - any
+  entry_note: The association says no permit is needed to hike or camp on the trail; it asks you to sign in and out at the trailhead registers. Camp at least 200 feet (about 60 m) from the trail and any water, out of sight of the trail; there are no official campsites outside the public campgrounds along the way. Dogs are not allowed on trails in the Buffalo National River and must be leashed elsewhere. Most of the trail is open to seasonal hunting, so wear blaze orange in deer season. Check the association's and the Forest Service's trail alerts before you go.
+  note: High ridges, bluff tops and frequent creek crossings in the Boston Mountains, through the Hurricane Creek, Richland Creek and Lower Buffalo wilderness areas. Best from October into early June, and the association singles out winter; July to September can be short of water, and the trail is not maintained from late spring to early fall. The Woolum ford on the Buffalo River can be impassable after heavy rain. Foot traffic only, apart from a short shared horse section. Some stretches, including a bushwhack in the Lower Buffalo Wilderness and part of the Norfork Lake section, are still unbuilt. Became a National Recreation Trail in 1989.
+  link:
+    label: 'Ozark Highlands Trail Association: The trail'
+    url: https://ozarkhighlandstrail.com/trail/
+    checked: '2026-12-31'
+  more:
+  - label: 'Ozark Highlands Trail Association: FAQ'
+    url: https://ozarkhighlandstrail.com/faq/
+    checked: '2026-12-31'
+- id: foothills-trail
+  name: Foothills Trail
+  series: independent
+  place: Table Rock State Park to Oconee State Park, Upstate South Carolina and western North Carolina
+  country: USA
+  continent: north-america
+  km:
+  - 124
+  distances: 77 miles (124 km), per the Foothills Trail Conservancy, which suggests 5 to 10 days for a through-hike; six spur trails include one from Sassafras Mountain to Caesars Head State Park
+  terrain:
+  - hills
+  format: single
+  entry:
+  - permit
+  entry_note: 'Registration is mandatory: day and overnight hikers fill in a registration card (one per group) at the kiosks at Table Rock State Park, Oconee State Park or Frozen Creek in Gorges State Park. Leaving a car at Table Rock or Oconee needs a state park parking permit or pass, and Upper Whitewater Falls needs a parking tag. Use the designated campsites along the trail: camping is banned in Oconee and Table Rock state parks and along the Whitewater corridor between Highway 281 and Bad Creek, and the Forest Service bars camping within 50 feet (15 m) of the trail or the Chattooga in its Wild and Scenic boundaries. Campfires only in fire rings at designated sites, and a bear canister is recommended.'
+  note: A National Recreation Trail in 13 sections, by Sassafras Mountain, Laurel Fork Falls, the Upper and Lower Whitewater Falls and the Chattooga River. Treat all water; reliable sources are marked by wooden posts with blue reflectors. Leashed dogs are welcome. Several trailheads, including US 178, SC 130 and SC 107, allow weekend trips.
+  link:
+    label: 'Foothills Trail Conservancy: Trail overview'
+    url: https://foothillstrail.org/trail-overview/
+    checked: '2026-12-31'
+  more:
+  - label: 'Foothills Trail Conservancy: Registration and parking'
+    url: https://foothillstrail.org/registration/
+    checked: '2026-12-31'
+  - label: 'Foothills Trail Conservancy: Trail FAQs'
+    url: https://foothillstrail.org/fht-faqs/
+    checked: '2026-12-31'
+  - label: 'Foothills Trail Conservancy: Section by section'
+    url: https://foothillstrail.org/section-by-section-2/
+    checked: '2026-12-31'
+- id: long-path
+  name: Long Path
+  series: independent
+  place: George Washington Bridge, New York City, north through the Shawangunks, Catskills and Thacher Park toward the Adirondacks
+  country: USA
+  continent: north-america
+  km:
+  - 576
+  distances: 358 miles (576 km), per the New York-New Jersey Trail Conference
+  terrain:
+  - hills
+  - mountain
+  format: single
+  entry:
+  - permit
+  entry_note: 'You cannot camp the whole way: some nights need a motel or campground, and there is no camping on the first four sections or on private land. Camping at Cheesecote Park needs a permit (April 1 to November 30), and in Harriman State Park you may camp only within 100 yards (about 90 m) of a lean-to; shelters are first come, first served. On state land, including the Catskill Forest Preserve, camp at least 150 feet (about 45 m) from any trail, road or water and below 3,500 feet (about 1,070 m); stays of more than three nights in one place, or groups of ten or more, need a DEC permit. Private-land sections largely close in hunting season, roughly the Monday before Thanksgiving to the second week of December. North of Altamont a bridge in Wolf Creek Falls Preserve has been out since summer 2023 and floods have washed out the trail in Bozenkill Park, with high-water routes described.'
+  note: Starts on the Palisades cliffs above the Hudson and passes Harriman, the Shawangunk Ridge with Sam's Point and Verkeerderkill Falls, the Catskill high peaks, Vroman's Nose and John Boyd Thacher State Park. It passes or comes near 23 post offices, which may hold mailed resupply parcels for up to 30 days, and the conference suggests Phoenicia and Wurtsboro for rest days. Water is scarce in Sections 26 to 28, especially in summer. The conference recognizes hikers who complete it end to end.
+  link:
+    label: 'NY-NJ Trail Conference: The Long Path'
+    url: https://www.nynjtc.org/long-path/
+    checked: '2026-12-31'
+  more:
+  - label: 'NY-NJ Trail Conference: Backpacking the Long Path'
+    url: https://www.nynjtc.org/backpacking-the-long-path/
+    checked: '2026-12-31'
+  - label: 'NY-NJ Trail Conference: Long Path Section 36'
+    url: https://www.nynjtc.org/lp-section-36/
+    checked: '2026-12-31'
+- id: la-cloche-silhouette-trail
+  name: La Cloche Silhouette Trail
+  series: independent
+  place: Loop from George Lake Campground, Killarney Provincial Park, Ontario
+  country: Canada
+  continent: north-america
+  km:
+  - 80
+  distances: 80 km (about 50 miles) loop, taking 7 to 10 days, per Ontario Parks; its strenuous east side heads uphill to the Crack, a stretch it says takes 12 hours of steady hiking
+  terrain:
+  - hills
+  format: single
+  entry:
+  - permit
+  entry_note: Backcountry camping in Killarney needs an interior camping permit, and you camp only on the designated site for your lake or zone. La Cloche sites are reserved by site, online or by phone up to five months ahead, and Ontario Parks recommends booking. Cans and glass bottles are banned in the backcountry. Most sites have a fire pit and a box privy.
+  note: Starts and ends at two trailheads at George Lake Campground, with a moderate west side by Acid and Lumsden lakes and a strenuous east side over rocky ridges with large boulders, through forest, wetland and rocky lakeshore. Ontario Parks rates the whole loop strenuous and warns not to attempt the Crack unless you are fit and can start early. The park's activities page counts 183 backcountry campsites on more than 50 lakes.
+  link:
+    label: 'Ontario Parks: Killarney activities'
+    url: https://www.ontarioparks.ca/park/killarney/activities
+    checked: '2026-12-31'
+  more:
+  - label: 'Ontario Parks: Killarney camping'
+    url: https://www.ontarioparks.ca/park/killarney/camping
+    checked: '2026-12-31'
+- id: north-country-trail
+  name: North Country National Scenic Trail
+  series: us-nst
+  place: Lake Sakakawea State Park, North Dakota, to Maine Junction, Vermont, through Minnesota, Wisconsin, Michigan, Ohio, Pennsylvania and New York
+  country: USA
+  continent: north-america
+  km:
+  - 7400
+  distances: 'Figures differ: the North Country Trail Association says nearly 5,000 miles (about 8,000 km); the National Park Service''s December 2025 compendium says approximately 4,600 miles (about 7,400 km); and its older FAQ estimates 4,200 to 4,500 miles (6,760 to 7,240 km) when completed. Some segments follow roads'
+  terrain:
+  - lowland
+  - hills
+  format: single
+  entry:
+  - any
+  entry_note: 'No trail-wide permit is mentioned on the official pages we opened. The trail crosses federal, state, county, local and private land, and camping rules vary: the association says to check its maps for the land manager of each stretch and follow that manager''s rules, and the Park Service says to follow each manager''s restrictions. Some private landowners allow camping. The small Park Service property in Augusta, Michigan, is day use only with no camping, and groups of 25 or more need a permit there. Check the association''s trail alerts before you go.'
+  note: Built mainly for hiking and backpacking, and open to snowshoeing and cross-country skiing in winter; horses and bikes are allowed only in some places. In the west it joins the Lewis and Clark National Historic Trail at the Missouri River, and its eastern end is Maine Junction in Vermont, where the association counts more than 70 miles (about 110 km).
+  link:
+    label: 'North Country Trail Association: Hike planning resources'
+    url: https://northcountrytrail.org/the-trail/hike-resources/
+    checked: '2026-12-31'
+  more:
+  - label: 'National Park Service: North Country Trail FAQ'
+    url: https://www.nps.gov/noco/planyourvisit/frequently-asked-questions-2.htm
+    checked: '2026-12-31'
+  - label: 'National Park Service: North Country Trail Superintendent''s Compendium'
+    url: https://www.nps.gov/noco/learn/management/superintendent-s-compendium.htm
+    checked: '2026-12-31'
+  - label: 'North Country Trail Association: Vermont'
+    url: https://northcountrytrail.org/the-trail/vermont/
+    checked: '2026-12-31'
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
@@ -2458,3 +2784,34 @@ guides:
   - {label: 'Rideau Trail Association: FAQ', url: 'https://www.rideautrail.org/discover-the-trail/faq/', checked: '2026-12-29'}
   - {label: 'Appalachian Trail Conservancy: Why you don''t have to take six months off to hike the Appalachian Trail (Maddy Kaniewski, 8 October 2026)', url: 'https://appalachiantrail.org/news-stories/why-you-dont-have-to-take-six-months-off-to-hike-the-appalachian-trail/', checked: '2026-12-29'}
   - {label: 'Pacific Crest Trail Association: Permits', url: 'https://www.pcta.org/discover-the-trail/permits/', checked: '2026-12-29'}
+- slug: booking-a-new-zealand-great-walk
+  title: 'Booking a New Zealand Great Walk: opening days, the queue and walking out of season'
+  short: Booking a Great Walk
+  seo_title: 'How to book a New Zealand Great Walk (Milford, Routeburn, Kepler and more)'
+  description: 'How bookings for New Zealand''s Great Walks work: the staggered opening days, the Department of Conservation''s virtual queue, booking huts and water taxis, changing a booking, and what changes outside the Great Walk season, from DOC''s own pages.'
+  standfirst: 'The Milford, Routeburn and Kepler tracks fill fast, and bookings open on set mornings months ahead. Here is how New Zealand''s Department of Conservation (DOC) runs them, from its own pages, checked on 31 December 2026.'
+  detail:
+  - h: Bookings open once a year, track by track
+    p: ['DOC opens bookings for a whole season at a time. For the 2026/27 season (stays from 1 July 2026 to 30 June 2027) it opened them in May 2026, on staggered mornings at 9:30am New Zealand time: the Paparoa Track on 12 May, Milford 13 May, Abel Tasman Coast 14 May, Routeburn 15 May, Kepler 19 May, the Heaphy, Lake Waikaremoana and Whanganui Journey on 20 May, and the Tongariro Northern Circuit and Rakiura Track on 21 May. The Hump Ridge Track is run separately by its own trust and can be booked up to two years ahead.', 'DOC''s booking pages say all bookings are first come, first served, and there are no waiting lists for future seasons or for places that are fully booked. When we checked, DOC''s booking page said bookings were open for stays up to 30 June 2027; it announced the 2026/27 opening days in a news release in late March 2026, so watch DOC''s news releases for the next season''s dates.']
+  - h: Get ready before opening morning
+    p: ['DOC''s own advice for opening days: create a booking account well ahead and test your login, because forgotten passwords are a common reason people miss out; read the rules for the place you want; and practise by searching availability and emptying your cart without paying. Have flexible dates or a few agreed options, and a backup plan in case your first choice sells out.', 'The booking system uses a virtual queue. If you log in early you wait in a lobby, and at 9:30am everyone in the lobby is placed in the queue in random order, so arriving very early gives no advantage; anyone logging in after 9:30am joins the back. DOC suggests logging in from about 9:00 to 9:15am.', 'Not every track sells out. In its March 2026 release DOC said Milford and Abel Tasman huts were about 95 per cent full the previous summer and Kepler about 91 per cent, and suggested the Heaphy Track, Lake Waikaremoana and the Whanganui Journey often have space.']
+  - h: What you book, and what else to arrange
+    p: ['On the Milford Track in the Great Walk season (1 November 2026 to 30 April 2027, last departure 28 April), huts must be booked in advance, camping is not allowed, and the track is walked one way only over three nights and four days. DOC warns that walkers without a valid booking may be charged a penalty or turned away if a hut is full. There is no vehicle access to either end, so transport, including the boats at each end, must be booked as well.', 'On the Abel Tasman Coast Track huts and campsites must be booked all year, for at most two nights in each place from 1 October to 30 April. Water taxis run year round and also need booking, and the track has tidal crossings, so check the tide tables before you set off.', 'To change dates, numbers or nights, log in to your DOC booking account and modify the booking under Great Walks bookings; fees may apply to cancellations, and DOC asks you to email first if you are cancelling for weather or medical reasons. Each track page on our route finder links to DOC''s own page for its rules.']
+  - h: Walking out of season is a different trip
+    p: ['Outside the Great Walk season the Milford Track''s huts need no booking (bunks are first come, first served with backcountry hut tickets or a pass), but DOC says the track floods often, many side-stream bridges are removed over winter to avoid avalanche damage, there is no gas or running water in the huts, and it should be attempted only by fit, experienced and well-equipped people with alpine and avalanche gear and a personal locator beacon. It singles out mid-September to late October for higher avalanche risk.', 'Whatever the season, DOC says to check the latest track conditions and MetService severe weather warnings, and not to walk during a severe weather warning or watch. It points walkers to the Mountain Safety Council to build a trip plan.']
+  faq:
+  - {q: 'When do New Zealand Great Walk bookings open?', a: 'Once a year, track by track. For the 2026/27 season DOC opened them on mornings between 12 and 21 May 2026 at 9:30am New Zealand time. Check DOC''s news releases for the next season''s dates.'}
+  - {q: 'Does logging in early help on opening day?', a: 'No. DOC''s booking system puts everyone in its lobby into the queue in random order at 9:30am, and anyone logging in after that joins the back. DOC suggests logging in around 9:00 to 9:15am.'}
+  - {q: 'Is there a waiting list if a Great Walk is full?', a: 'No. DOC says bookings are first come, first served, with no waiting lists for future seasons or booked-out facilities.'}
+  - {q: 'Do I need to book the Milford Track in winter?', a: 'Outside the Great Walk season hut bookings are not required, but DOC says the track floods often, many bridges are removed over winter and it is only for fit, experienced, well-equipped walkers carrying avalanche gear and a personal locator beacon.'}
+  kit:
+  - {name: Personal locator beacon, why: 'DOC lists one among the gear for the Milford Track outside the Great Walk season. Check it is registered for use in New Zealand.', url: 'https://www.amazon.co.uk/s?k=personal+locator+beacon'}
+  - {name: Pack liner, why: 'The Milford Track floods often outside the season; a liner keeps spare clothes and a sleeping bag dry on any wet tramp.', url: 'https://www.amazon.co.uk/s?k=rucksack+liner+waterproof'}
+  sources:
+  - {label: 'Department of Conservation: Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May (media release, 26 March 2026)', url: 'https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation blog: Your guide to booking a Great Walk (or hut or campsite) (10 May 2026)', url: 'https://blog.doc.govt.nz/2026/05/10/your-guide-to-booking-a-great-walk/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation: Book huts, campsites, lodges and Great Walks', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/online-bookings/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation: Modify or cancel your online booking', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/online-bookings/modify-or-cancel-your-online-booking/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation: Great Walks', url: 'https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation: Milford Track', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/', checked: '2026-12-31'}
+  - {label: 'Department of Conservation: Abel Tasman Coast Track', url: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/', checked: '2026-12-31'}
