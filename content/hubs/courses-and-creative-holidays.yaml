@@ -11,7 +11,7 @@ category: think
 label: Courses and creative holidays
 h1: "Courses and creative holidays: learn a craft, an art or a skill"
 seo_title: 'Craft courses and creative holidays: course finder'
-description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling, music and cookery, in the UK, Ireland, the US, Canada, Europe and Australia, from providers' own pages.
+description: Find a craft course or creative holiday by subject, length and whether you stay over, from pottery and painting to writing, dry stone walling, music and cookery, in the UK, Ireland, the US, Canada, Europe and beyond, from providers' own pages.
 lead: A day at the wheel, a weekend of letter carving or a week in a craft school's studios with your meals cooked for you. Here is what each provider runs, who it is for and, where they list it, what it costs, from their own pages.
 gift_text: A place on a course is a present that lasts. Several providers here sell gift vouchers or gift cards on their own sites; the finder says what each runs and what the fee covers.
 intro:
@@ -38,6 +38,363 @@ facets:
   stay: {residential: Residential (rooms on site or booked with the course), non-residential: Non-residential (you sort your own bed)}
 activities: [go-on-a-residential-craft-course, go-on-a-painting-holiday, take-a-creative-writing-course, go-to-cookery-school]
 events:
+- id: recorder-summer-school-beverley
+  name: Recorder Summer School
+  provider: Recorder Summer School
+  place: Bishop Burton College, near Beverley, Yorkshire Wolds
+  country: England
+  continent: uk
+  subject:
+  - music
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: A week for recorder players from 2 to 9 August 2027. Mornings and afternoons mix tutorials and topics, where you keep the same group all week, with ensembles you pick the evening before. It has been held at Bishop Burton College since 2007.
+  price: 'Residential: £920 (about $1,168) in a standard room or £960 (about $1,219) with your own bathroom, covering tuition, room and food. Non-residential: £755 (about $959) with all meals except breakfast. The page is headed 2027, but its fee table is marked 2025 and the text beside it says 2026, so confirm the 2027 fee.'
+  note: 'It welcomes players from elementary to advanced, not first-timers: you need to know both C and F instruments. Players should be over 18, or 16 with an adult on the course. There is a non-refundable deposit and the balance is due by the end of May. Application details are emailed in February to past applicants and people who have asked, and the site says places fill very quickly.'
+  link:
+    label: 'Recorder Summer School: home'
+    url: https://recordersummerschool.org.uk/
+    checked: '2026-12-31'
+  more:
+  - label: 'Recorder Summer School: apply and fees'
+    url: https://recordersummerschool.org.uk/?page_id=12
+    checked: '2026-12-31'
+  - label: 'Recorder Summer School: the course'
+    url: https://recordersummerschool.org.uk/?page_id=23
+    checked: '2026-12-31'
+  - label: 'Recorder Summer School: the venue'
+    url: https://recordersummerschool.org.uk/?page_id=49
+    checked: '2026-12-31'
+  activity: learn-the-recorder
+  price_checked: '2026-12-31'
+- id: river-cottage-cookery-courses-axminster
+  name: Four-day cookery course and one-day food courses
+  provider: River Cottage
+  place: Axminster, Devon
+  country: England
+  continent: uk
+  subject:
+  - food
+  length:
+  - day
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: The four-day course is described as suiting beginners and experienced cooks alike, and there is a one-day Cheese Making for Beginners.
+  offer: Hands-on cookery at River Cottage HQ. The four-day course covers butchery and bacon, filleting and smoking fish, vegetables and pickling, sourdough, pizza and pastry. One-day courses include cheese making, in which you take home tomme, mozzarella and paneer, as well as bread, fermentation and pasta.
+  price: Four-day course £995 (about $1,264); Cheese Making for Beginners £245 (about $311). Lunch is included in both.
+  note: The four-day page lists start dates from 25 March to 13 September without printing the year, so check it when you book. Rooms are extra; anyone staying all four nights gets 10 percent off the standard rate by phone. The four-day course does not suit people with allergies or special diets. Places are non-refundable, though you can ask to move to another date. That is free with at least 28 days' written notice, costs a fee after that, and inside a week you may get nothing back.
+  link:
+    label: 'River Cottage: Four-Day Cookery Course'
+    url: https://rivercottage.net/courses/classic-cookery/river-cottage-four-day-cookery-course/
+    checked: '2026-12-31'
+  more:
+  - label: 'River Cottage: Four-Day Cookery Course, what is included'
+    url: https://www.rivercottage.net/courses/river-cottage-cookery/river-cottage-four-day-cookery-course
+    checked: '2026-12-31'
+  - label: 'River Cottage: Cheese Making for Beginners'
+    url: https://rivercottage.net/courses/artisanal-skills/cheese-making-at-home/
+    checked: '2026-12-31'
+  - label: 'River Cottage: course calendar'
+    url: https://rivercottage.net/courses-calendar/
+    checked: '2026-12-31'
+  - label: 'River Cottage: terms and conditions'
+    url: https://www.rivercottage.net/terms
+    checked: '2026-12-31'
+  activity: go-to-cookery-school
+  price_checked: '2026-12-31'
+- id: lace-guild-short-courses-stourbridge
+  name: Lace weekends and beginner days
+  provider: The Lace Guild
+  place: Stourbridge, West Midlands
+  country: England
+  continent: uk
+  subject:
+  - textiles
+  length:
+  - day
+  - weekend
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: There are one-day Bobbin Lace for Beginners classes, and the Bucks Point weekend runs from beginner to advanced.
+  offer: Short lace courses in 2027. Try Something New (3 and 4 April) is a weekend for picking up a lace you have not made before, from Torchon and Honiton to Binche and Milanese. Bobbin Lace for Beginners is on 5 and again on 6 April, Bucks Point on 12 and 13 June, and Bedfordshire lace on 26 and 27 June.
+  price: Weekends in April and June £205 (about $260); a beginners' day £100 (about $127) for an adult. A booking fee is added.
+  note: When we looked, the April weekend was open for booking and the beginner days and June weekends had waiting lists, which hold a place until tickets are released. Most courses are at The Hollies, the Guild's home, but ask where yours is. Tea, coffee and biscuits are included; bring a packed lunch and book your own bed. The beginner days also take children aged 8 to 18 with an adult. If the Guild cancels a course you get the course fee back; the terms give no refund if you cancel, and advise insurance.
+  link:
+    label: 'The Lace Guild: short course dates 2027'
+    url: https://www.laceguild.org/short-course-dates-2027
+    checked: '2026-12-31'
+  more:
+  - label: 'The Lace Guild: short courses 2026-7'
+    url: https://www.laceguild.org/summer-school
+    checked: '2026-12-31'
+  - label: 'The Lace Guild: short course terms'
+    url: https://www.laceguild.org/short-course-ts-and-cs
+    checked: '2026-12-31'
+  activity: learn-lacemaking
+  price_checked: '2026-12-31'
+- id: swannanoa-gathering-folk-music-weeks
+  name: Summer folk music weeks
+  provider: The Swannanoa Gathering
+  place: Warren Wilson College, North Carolina
+  country: USA
+  continent: us
+  subject:
+  - music
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: 'Week-long summer programs in the mountains of western North Carolina. In 2027: fiddle, mandolin and banjo (27 June to 3 July), traditional song (4 to 10 July), old-time music and dance (11 to 17 July), Celtic (18 to 24 July), and guitar and contemporary folk (25 to 31 July). Old-Time Week alone takes in fiddle, banjo, singing, mountain dulcimer, autoharp and square dance calling.'
+  price: Tuition $695 (about £547) a week. Six nights in a campus dormitory with three meals a day $595 (about £469), plus $300 (about £236) for a room to yourself. Commuters can buy a meal card for $210 (about £165).
+  note: General registration opens on 15 April 2027. An early access window from 1 to 10 April costs extra, and that charge and the deposit are non-refundable; the rest comes back if you cancel at least four weeks before the program begins. The 2027 class catalog was not out when we looked, so check the level of each class before you choose.
+  link:
+    label: 'The Swannanoa Gathering: summer 2027 schedule'
+    url: https://swannanoagathering.org/summer-2027-schedule/
+    checked: '2026-12-31'
+  more:
+  - label: 'The Swannanoa Gathering: register'
+    url: https://swannanoagathering.org/register/
+    checked: '2026-12-31'
+  - label: 'The Swannanoa Gathering: Old-Time Music and Dance Week'
+    url: https://swannanoagathering.org/old-time/
+    checked: '2026-12-31'
+  activity: learn-folk-fiddle
+  price_checked: '2026-12-31'
+- id: estelle-center-creative-arts-la-veta
+  name: Five-day quilting, sewing and fiber retreats
+  provider: Estelle Center for Creative Arts
+  place: La Veta, Colorado
+  country: USA
+  continent: us
+  subject:
+  - textiles
+  - writing
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  beginners: true
+  beginners_note: The retreats page says all skill levels are welcome, and Leaves in a Breeze is open to all levels of sewers.
+  offer: 'Monday-to-Friday retreats in a small Colorado town, each with a visiting teacher. The 2027 list runs from April to October: improvised quilting, garment sewing, stitching with plastics, wool painting, small fabric collages and a storytelling week. Leaves in a Breeze, a quilting week with Jane Sassaman, is from 7 to 11 June.'
+  price: Leaves in a Breeze $1,395 (about £1,099), with five days of teaching and five lunches. A pattern packet is $25 (about £20) and renting a sewing machine $100 (about £79).
+  note: Lodging is not in the fee. The center has single, double and triple guest rooms that share a bathroom, booked and paid for separately; we could not see the rates. The deposit is more than a third of the fee and is non-refundable unless your place is filled. Inside 45 days nothing comes back unless it is filled, and then a charge is kept. Teachers and terms can differ from week to week, so read the page for the retreat you want.
+  link:
+    label: 'Estelle Center: artist retreats'
+    url: https://www.estellecreativearts.com/artist-retreats
+    checked: '2026-12-31'
+  more:
+  - label: 'Estelle Center: Leaves in a Breeze with Jane Sassaman'
+    url: https://www.estellecreativearts.com/knitting-quilting-retreats/jane-sassaman-quilting-retreat-colorado
+    checked: '2026-12-31'
+  - label: 'Estelle Center: quilting and fiber retreats'
+    url: https://www.estellecreativearts.com/knitting-quilting-retreats
+    checked: '2026-12-31'
+  activity: make-a-patchwork-quilt
+  price_checked: '2026-12-31'
+- id: cia-foodies-boot-camps
+  name: Culinary boot camps for home cooks
+  provider: The Culinary Institute of America
+  place: New York, California and Texas
+  country: USA
+  continent: us
+  subject:
+  - food
+  length:
+  - weekend
+  - week
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The boot camp guide says the college offers classes for all skill levels, from beginners to enthusiastic home cooks.
+  offer: Cooking courses of two to five days for the public at a professional cooking college. You cook in small groups with a different menu each day, and chef-instructors give demonstrations. Titles include Bistro Boot Camp, Baking Boot Camp and Best of Boot Camp.
+  note: We could not open the dated schedule, so check it for 2027 dates and fees. The guide, which has no year on it, says you get a chef's jacket, the lunch you cook and one evening meal at a campus restaurant. Lodging is not included. It gives a full refund if you cancel at least 60 days ahead, half more than 30 days ahead, and nothing after that.
+  link:
+    label: 'CIA Foodies: boot camps'
+    url: https://www.ciafoodies.com/boot-camps/
+    checked: '2026-12-31'
+  more:
+  - label: 'CIA Foodies: boot camp guide (PDF)'
+    url: https://www.ciafoodies.com/uploadedFiles/Content/pdfs/cia-boot-camp-guide.pdf
+    checked: '2026-12-31'
+  activity: go-to-cookery-school
+- id: charlotte-street-arts-centre-fredericton
+  name: Beginner Rug Hooking
+  provider: Charlotte Street Arts Centre
+  place: Fredericton, New Brunswick
+  country: Canada
+  continent: canada
+  subject:
+  - textiles
+  length:
+  - day
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The class is for beginners.
+  offer: A Saturday of rug hooking with Katie Hamill in the center's Community Arts Room, from 10am to 4pm on 13 February 2027, with all materials provided.
+  price: C$100 (about US$69 / £55) for the day.
+  note: If you cancel 10 or fewer days ahead, part of the fee is kept. There are no refunds once the class has begun.
+  link:
+    label: 'Charlotte Street Arts Centre: Beginner Rug Hooking'
+    url: https://www.charlottestreetarts.ca/events/2027/2/13/beginner-rug-hooking
+    checked: '2026-12-31'
+  activity: make-a-rag-rug
+  price_checked: '2026-12-31'
+- id: mosaic-art-school-ravenna
+  name: Five-day mosaic course
+  provider: Mosaic Art School
+  place: Ravenna
+  country: Italy
+  continent: europe
+  subject:
+  - glass
+  - heritage
+  length:
+  - weekend
+  - week
+  - longer
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The standard course is open to all skill levels and needs no experience.
+  offer: Mosaic taught in English in Ravenna, by a school directed by Luciana Notturni. The standard five-day course runs from 9am to 4pm. You make two mosaics and take a three-hour tour of the city with the teachers. Other courses cover floor mosaics, micromosaic, portraits and modern work, and many can be taken over three, five or ten days.
+  price: Standard five-day course €890 (about $943 / £743), shown as reduced from €960 (about $1,017 / £801).
+  note: Classes are limited to eight people. Dates are listed through 2027. Accommodation is not mentioned, and neither are the deposit or cancellation terms, so ask for them in writing before you book travel.
+  link:
+    label: 'Mosaic Art School: standard course'
+    url: https://mosaicschool.com/art/course
+    checked: '2026-12-31'
+  more:
+  - label: 'Mosaic Art School: dates'
+    url: https://mosaicschool.com/art/dates/
+    checked: '2026-12-31'
+  - label: 'Mosaic Art School: all classes compared'
+    url: https://mosaicschool.com/art/table/
+    checked: '2026-12-31'
+  - label: 'Mosaic Art School: home'
+    url: https://mosaicschool.com/art/
+    checked: '2026-12-31'
+  activity: make-a-mosaic
+  price_checked: '2026-12-31'
+- id: nordic-knitters-haapsalu-lace-tour
+  name: Haapsalu lace knitting tour
+  provider: Nordic Knitters
+  place: Haapsalu
+  country: Estonia
+  continent: europe
+  subject:
+  - textiles
+  length:
+  - longer
+  stay:
+  - residential
+  offer: A week on Estonia's west coast, from 11 to 18 August 2027, with four workshops in lace knitting, two in embroidery and one in knitting. Siiri Reimann teaches the lace shawl. There are tours of the town and its castle and a day on the island of Vormsi, and you can go to the Haapsalu Lace Festival on 15 August.
+  price: €2,480 (about $2,628 / £2,070) a person sharing, plus €250 (about $265 / £209) for a single room. Paying by PayPal adds €130 (about $138 / £108).
+  note: The price covers seven nights in a spa hotel with breakfast and dinner, lunches in Haapsalu and on Vormsi, materials, and the bus to and from Tallinn. The page does not give a level, a group size or cancellation terms, so ask, and say how much lace you have knitted. The same company lists other craft tours in Estonia, Latvia and Romania for 2027.
+  link:
+    label: 'Nordic Knitters: handicraft tours'
+    url: https://nordicknitters.com/handicraft-tours/
+    checked: '2026-12-31'
+  activity: learn-lace-knitting
+  price_checked: '2026-12-31'
+- id: ock-pop-tok-weaving-luang-prabang
+  name: Silk weaving, natural dyeing and batik classes
+  provider: Ock Pop Tok
+  place: Living Crafts Centre, Luang Prabang
+  country: Laos
+  continent: world
+  subject:
+  - textiles
+  - heritage
+  length:
+  - day
+  - weekend
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: The weaving classes are described as best for visitors trying weaving for the first time.
+  offer: Classes with Lao weavers and craftspeople on the Mekong River, about 10 minutes from town. In the three-day weaving class you learn ikat and make a scarf. The two-day class starts with dyeing your own silk. Shorter classes cover Hmong batik and embroidery, natural dyes and bamboo weaving.
+  price: 'Silk weaving: half a day $58 (about £46), one day $99 (about £78), two days with dyeing $145 (about £114), three days $225 (about £177). Hmong batik from $49 (about £39). Prices are listed as valid to 30 September 2027.'
+  note: Weaving classes of a day or more include lunch, and you keep what you make. Setting up the pattern on the loom is not taught. A free ride runs from the shop in town and the post office. The class pages do not give cancellation terms, so ask when you book.
+  link:
+    label: 'Ock Pop Tok: silk weaving classes'
+    url: https://www.ockpoptok.com/classes/silk-weaving/
+    checked: '2026-12-31'
+  more:
+  - label: 'Ock Pop Tok: all classes'
+    url: https://www.ockpoptok.com/classes/
+    checked: '2026-12-31'
+  - label: 'Ock Pop Tok: visit us'
+    url: https://www.ockpoptok.com/visit-us/our-shops/
+    checked: '2026-12-31'
+  activity: learn-to-weave-on-a-loom
+  price_checked: '2026-12-31'
+- id: osner-landscape-photography-stilbaai
+  name: Landscape photography course on the Southern Cape coast
+  provider: Martin Osner (Art Photo Academy)
+  place: Stilbaai, Western Cape
+  country: South Africa
+  continent: world
+  subject:
+  - photography
+  - outdoor
+  length:
+  - week
+  stay:
+  - residential
+  - non-residential
+  offer: Five days with photographer Martin Osner, from 18 to 22 October 2027, where the Goukou River meets the sea. Days start at first light and end with evening work on location, with reviews and classroom sessions between. One day is given to fynbos, the Cape's native shrubland, and one to the harbor's fishing community.
+  price: R19,500 (about $1,087 / £856) a person for the tuition.
+  note: 'This is not a first course: you should already be able to set exposure by hand, and complete beginners are pointed to an online course. There are nine places, and six were taken when we looked. Rooms, meals and travel are extra; the studio house has three guest rooms, and you need a car. A half deposit holds a place. Cancel more than 90 days ahead and you lose only an administration fee. Between 90 and 30 days you lose half or more, and inside 30 days nothing is returned.'
+  link:
+    label: 'Art Photo Academy: landscape course, Stilbaai'
+    url: https://artphoto.academy/landscape-photography-course-stilbaai
+    checked: '2026-12-31'
+  more:
+  - label: 'Art Photo Academy: courses and workshops in Cape Town'
+    url: https://artphoto.academy/photography-courses-cape-town
+    checked: '2026-12-31'
+  - label: 'Art Photo Academy: cancellation policy'
+    url: https://artphoto.academy/cancellation-policy
+    checked: '2026-12-31'
+  activity: learn-landscape-photography
+  price_checked: '2026-12-31'
+- id: san-miguel-de-allende-ceramic-workshops
+  name: Week-long pottery workshops with visiting potters
+  provider: San Miguel de Allende Ceramic Workshops
+  place: Paloma Clay Studio, San Miguel de Allende
+  country: Mexico
+  continent: world
+  subject:
+  - pottery
+  length:
+  - week
+  stay:
+  - non-residential
+  beginners: true
+  beginners_note: Several weeks are open to all levels, including Sue Tirrell's in February and Bill Griffith's in April. Others ask for throwing skills.
+  offer: Five full days in a clay studio with a visiting teacher. Weeks listed for spring 2027 include surface design with Sue Tirrell (21 to 26 February), making mugs with Bill Griffith (4 to 9 April) and a week with Julia Galloway for intermediate potters on the same April dates.
+  price: $1,300 (about £1,024) a workshop, of which $650 (about £512) is the deposit.
+  note: The fee covers teaching, studio materials, firing, an opening reception, daily transport to the studio and lunch on workshop days. Your room, other meals and travel to San Miguel are extra. Cancel by email more than 45 days ahead for a refund less a charge; after that the deposit is kept.
+  link:
+    label: 'San Miguel de Allende Ceramic Workshops: spring 2027'
+    url: https://www.sanmigueldeallendeceramicworkshops.com/classes
+    checked: '2026-12-31'
+  more:
+  - label: 'San Miguel de Allende Ceramic Workshops: registration'
+    url: https://www.sanmigueldeallendeceramicworkshops.com/workshop-registration
+    checked: '2026-12-31'
+  activity: try-pottery-on-the-wheel
+  price_checked: '2026-12-31'
 - id: jack-raven-bushcraft-kent
   name: 'Bushcraft weekends, foraging and green craft days'
   provider: 'Jack Raven Bushcraft'
@@ -1924,23 +2281,40 @@ events:
   place: Bellingen, New South Wales
   country: Australia
   continent: oceania
-  subject: [painting, pottery, textiles, wood-metal, jewellery, music, writing]
-  length: [week]
-  stay: [non-residential]
+  subject:
+  - painting
+  - pottery
+  - textiles
+  - wood-metal
+  - jewellery
+  - music
+  - writing
+  length:
+  - week
+  stay:
+  - non-residential
   beginners: true
   beginners_note: Some courses are marked for beginners, such as Fun Ukulele for Beginners and an acrylic painting course; others are for intermediate or advanced students, so check the course page.
-  offer: A summer school held in Bellingen every January, with more than 80 workshops for ages 5 to adult. The next runs from 11 to 15 January 2027 and includes painting, linocut, ceramic handbuilding, bowl turning, silversmithing, basketry, ukulele, singing and fiction writing.
+  offer: A summer school held in Bellingen every January, with more than 80 workshops for ages 5 to adult. The 2027 school runs from 11 to 15 January and includes painting, linocut, ceramic handbuilding, bowl turning, silversmithing, basketry, ukulele, singing and fiction writing.
   price: 'Adult fees in Australian dollars until 15 January 2027: five-day course $507, three-day $312, two-day $208, half-day $279 (less for some pension card holders; the fees page says which). Some tutors charge extra for materials.'
   note: More than 50 of the January 2027 courses were already sold out when we looked, including most of the painting and craft ones, so this may be one to plan for a later year. Tickets are not refunded, but you can swap yours for a voucher for a future year. You find your own bed; the organizers' page covers camping at the showground, nearby towns and rooms with local hosts, which it says are very short this year.
   link:
-    label: 'Camp Creative'
+    label: Camp Creative
     url: https://www.campcreative.com.au/
     checked: '2026-12-23'
   more:
-  - {label: 'Camp Creative: 2027 course program', url: 'https://www.campcreative.com.au/2027-course-program', checked: '2026-12-23'}
-  - {label: 'Camp Creative: Fees', url: 'https://www.campcreative.com.au/course-fees', checked: '2026-12-23'}
-  - {label: 'Camp Creative: Accommodation', url: 'https://www.campcreative.com.au/accommodation', checked: '2026-12-23'}
-  - {label: 'Camp Creative: Acrylic Painting for Beginners', url: 'https://www.campcreative.com.au/2027-course-program/p/acrylic-painting-for-beginners', checked: '2026-12-23'}
+  - label: 'Camp Creative: 2027 course program'
+    url: https://www.campcreative.com.au/2027-course-program
+    checked: '2026-12-23'
+  - label: 'Camp Creative: Fees'
+    url: https://www.campcreative.com.au/course-fees
+    checked: '2026-12-23'
+  - label: 'Camp Creative: Accommodation'
+    url: https://www.campcreative.com.au/accommodation
+    checked: '2026-12-23'
+  - label: 'Camp Creative: Acrylic Painting for Beginners'
+    url: https://www.campcreative.com.au/2027-course-program/p/acrylic-painting-for-beginners
+    checked: '2026-12-23'
   activity: paint-in-acrylics
   price_checked: '2026-12-23'
 - id: rick-stein-cookery-school-padstow
@@ -1979,15 +2353,15 @@ events:
   - non-residential
   beginners: true
   beginners_note: Bread Ahead says this workshop is suitable for all levels of experience.
-  offer: A full-day bread workshop (10am to 4.30pm, six and a half hours, lunch included) in which you make four breads, ciabatta, soda bread, focaccia and a white country loaf, at Bread Ahead's Borough Market or Wembley school. Dates are listed for January and February 2027.
-  price: '£240 per person (dates in January and February 2027; some already sold out).'
+  offer: A full-day bread workshop (10am to 4.30pm, six and a half hours, lunch included) in which you make four breads, ciabatta, soda bread, focaccia and a white country loaf, at Bread Ahead's Borough Market or Wembley school. Dates are listed from January to April 2027.
+  price: £240 (about $305) a person. Places were left on dates from 21 January to 21 April 2027 when we looked; two Borough Market dates were sold out.
   note: Children under 12 cannot attend, and under-18s must come with a paying adult. Cancellation terms are in Bread Ahead's full terms and conditions, not on the course page.
   link:
     label: 'Bread Ahead: Bread Bakery Workshop'
     url: https://www.breadahead.com/product/bbw
-    checked: '2026-12-22'
+    checked: '2026-12-31'
   activity: take-a-bread-making-class
-  price_checked: '2026-12-22'
+  price_checked: '2026-12-31'
 - id: light-and-land-photography-tours
   name: Photography tours with a tutor
   provider: Light & Land
@@ -2243,7 +2617,7 @@ events:
   beginners: true
   beginners_note: Courses are open to all levels unless the description says otherwise. You can mark yourself as a beginner when you sign up, and the tutors are told.
   offer: Five- and ten-week drawing courses for adults, meeting weekly, held at the Shoreditch studios, at other London venues and online. Subjects include life drawing, etching, drawing in color, and drawing outdoors in parks and urban spaces.
-  price: 'Spring 2027 Monday courses (10 sessions, 11 Jan to 15 Mar 2027, 10am-5pm): £498 each (Monday Etching £508). The five-session online Drawing from Music is £298. Concessions are available.'
+  price: 'Spring 2027 five-session examples: Saturday Etching, weeks 6 to 10 (20 February to 20 March, 11am to 4pm) £258 (about $328); Drawing as Diary, online (Mondays, 15 February to 15 March, 10am to 5pm) £298 (about $378). Concessions are available. Both had only a waitlist when we looked.'
   note: Short courses are for ages 18 and over, with no upper age limit. In the studio, easels, drawing boards, charcoal, newsprint and masking tape are free, and a paper fee is added at booking. On courses away from the studio you bring your own materials. Term-time short courses offer a 10% concession for people over 60.
   link:
     label: 'Royal Drawing School: Courses'
@@ -2253,8 +2627,14 @@ events:
   - label: 'Royal Drawing School: FAQs Short courses'
     url: https://royaldrawingschool.org/courses/online-programme/online-short-course-faqs/
     checked: '2026-12-17'
+  - label: 'Royal Drawing School: Saturday Etching, weeks 6 to 10'
+    url: https://royaldrawingschool.org/courses/saturday-etching-weeks-6-10-Spring-2027
+    checked: '2026-12-31'
+  - label: 'Royal Drawing School: Drawing as Diary'
+    url: https://royaldrawingschool.org/courses/drawing-as-diary-Spring-2027
+    checked: '2026-12-31'
   activity: learn-to-draw
-  price_checked: '2026-12-17'
+  price_checked: '2026-12-31'
 - id: dswa-beginner-dry-stone-walling-courses
   name: Beginner Training Courses
   provider: Dry Stone Walling Association of Great Britain (DSWA)
@@ -3009,16 +3389,26 @@ events:
   stay:
   - non-residential
   beginners: true
-  beginners_note: Some courses say so; for example, its chocolate truffles and tempering class is described as perfect for beginners. Check each course page.
+  beginners_note: French Baking and Sourdough and Sweet Baking are both marked for beginners. Check each course page.
   offer: Hands-on courses from half a day to a week in bread baking, patisserie, dairy, chocolate, butchery, charcuterie, pie making, ice cream, fermentation and pickling, on the Welbeck Estate in Nottinghamshire.
-  price: 'Examples for January 2027: chocolate truffles and seed tempering (half day, 15 January) £125; Introduction to British Breads (one day, 23 January) £215; Introduction to Artisan Bread and Viennoiserie (two days, 22 and 23 January) £430; Butchery Fundamentals (six days, 18 to 23 January) £1,625.'
-  note: The school's site has a "Where to stay" section for accommodation nearby.
+  price: 'One-day examples for 2027: French Baking (22 April and 24 June) £220 (about $279); Sourdough and Sweet Baking (12 February, 8 May and 13 June) £215 (about $273). The four-day Advanced Bread Baking course (from 6 May) is £980 (about $1,244).'
+  note: The baking days include a buffet lunch, ingredients and an apron to wear in class. The advanced course is aimed at working bakers and experienced home bakers, not beginners. When we looked, the booking pages showed a sold-out message and tickets available at the same time, so ask the school; there is a waiting list form. The school's site has a "Where to stay" section for accommodation nearby.
   link:
     label: 'The School of Artisan Food: Artisan Short Courses'
     url: https://www.schoolofartisanfood.org/courses/short-courses
     checked: '2026-12-19'
   activity: take-a-bread-making-class
-  price_checked: '2026-12-19'
+  price_checked: '2026-12-31'
+  more:
+  - label: 'The School of Artisan Food: French Baking'
+    url: https://www.schoolofartisanfood.org/courses/french-baking/
+    checked: '2026-12-31'
+  - label: 'The School of Artisan Food: Sourdough and Sweet Baking'
+    url: https://www.schoolofartisanfood.org/courses/sourdough-and-sweet-baking/
+    checked: '2026-12-31'
+  - label: 'The School of Artisan Food: Advanced Bread Baking'
+    url: https://www.schoolofartisanfood.org/courses/advanced-bread-baking-4-days/
+    checked: '2026-12-31'
 - id: watermill-at-posara-painting-holidays
   name: Week-long painting holidays in Tuscany
   provider: The Watermill at Posara
