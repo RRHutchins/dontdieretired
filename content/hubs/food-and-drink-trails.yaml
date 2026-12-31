@@ -1,0 +1,1162 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; fifth of the breadth list, built 31 Dec 2026).
+# Every entry is made from an activity on the site (its own sourced `why`, a first step, its links and checked dates), so
+# nothing here is a new claim; two activities were written for it on 31 Dec 2026 (Borough Market, the Niagara Icewine Festival).
+# `see` is the activity's rough cost. Activities covering several countries are split one entry per country, each using only that
+# country's links; the `note` is the activity's own `why`, trimmed where a sentence belongs to one place only or holds a price.
+id: food-and-drink-trails
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: food-and-drink-trails
+category: eat
+label: Food and drink trails
+h1: 'Food and drink trails and tastings: wine, whisky, cider, cheese, markets and food festivals'
+seo_title: 'Food and drink trails: vineyard and distillery tours, cider routes, cheese trails, markets and food festivals'
+description: Where to taste your way round, from English vineyards, Speyside and Islay whisky, the Herefordshire cider route and Borough Market to Napa, the Kentucky Bourbon Trail, the Vermont Cheese Trail, Pike Place Market, Quebec sugar shacks and the Niagara Icewine Festival.
+lead: 'Pick a trail rather than a whole region, book the tastings ahead, and sort out who drives before you pour the first glass.'
+intro:
+- Filter by kind (wine, whisky and spirits, beer, cider and sake, farms and producers, markets and food towns, food and drink festivals, or learning to taste), by region or by roughly what it will cost you. The guide below compares booking, age rules and getting home for the main tasting trips.
+- Every entry comes from our own page about it, written from the trail's, producer's, festival's or tourist board's own page on the date shown. Opening times, dates and prices change, so check their page before you go.
+activities:
+- press-your-own-cider
+- brew-your-own-beer
+- eat-at-a-michelin-starred-restaurant
+tags:
+- food trail
+- wine tasting
+- vineyard tour
+- distillery tour
+- whisky trail
+- bourbon trail
+- cider
+- beer festival
+- cheese trail
+- food market
+- food festival
+- food tour
+- icewine
+- sugar shack
+- pick your own
+finder_title: Food and drink finder
+search_hint: Trail, drink, place or country
+noun_one: a food or drink trail
+noun_many: food and drink trails
+none_text: Nothing matches those choices yet. Try any kind or any region.
+button_text: Open the food and drink finder
+chip_text: finder and guide to planning a tasting trip
+back_text: Find another in the food and drink finder
+review_text: not run by, or checked with, the trails, producers, festivals or tourist boards themselves.
+kit_text: Kit to compare before you buy
+about: We list a trail, producer, market or festival only when we have a full page about it, written from its own page or its tourist board's. Opening times, dates and prices change, so their page is the one to trust. Being listed does not mean any of them endorses this site.
+safety: Never drive after a tasting. Book a tour with transport, take the train or bus, or go with a driver who is not drinking; GOV.UK says it is impossible to say exactly how many drinks keeps you under the drink-drive limit, and NHTSA says never drive after drinking. Carry photo ID; Kentucky distilleries and gin schools ask for proof of age.
+facets:
+  continent:
+    europe: Europe
+    north-america: North America
+    asia: Asia
+  type:
+    wine: Wine regions and vineyards
+    spirits: Whisky, bourbon and gin
+    beer: Beer, cider and sake
+    farm: Farms, orchards and producers
+    markets: Markets, food tours and food towns
+    festivals: Food and drink festivals
+    learn: Learn to taste
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: english-vineyards
+  name: English vineyard tours and tastings
+  type: wine
+  place: Vineyards across England, such as Chapel Down in Kent and Ridgeview in East Sussex
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Use WineGB's visit pages to find a vineyard near you that runs tours.
+  note: WineGB counts 300 vineyards and wineries in the UK that are open to the public, with tours, tastings, shops and picnics in the vines. Ridgeview says most guided tours and tastings last 60 to 90 minutes, and Chapel Down serves a walk-in flight of three wines without booking.
+  activity: tour-an-english-vineyard
+  link:
+    label: WineGB, visit a vineyard
+    url: https://winegb.co.uk/visit
+    checked: '2026-11-20'
+  more:
+  - label: Chapel Down, tours and experiences
+    url: https://chapeldown.com/collections/tours-experiences
+    checked: '2026-11-20'
+  - label: Ridgeview, guide to visiting an English vineyard
+    url: https://www.ridgeview.co.uk/?p=1562
+    checked: '2026-11-20'
+- id: champagne-reims-epernay
+  name: The Champagne houses of Reims and Épernay
+  type: wine
+  place: Reims and Épernay, Champagne
+  country: France
+  continent: europe
+  see:
+  - mid
+  see_note: Book cellar tours ahead; Épernay's tourist office says most houses need advance booking, especially on weekends, public holidays and in summer.
+  note: Under Reims and Épernay lie miles of chalk cellars, some dug from old quarries, where the Champagne houses age their wine; Mercier takes visitors through its cellars by train, and Taittinger's lie 59 feet (18 m) down beside the remains of the Saint-Nicaise Abbey. Since 2015 the hillsides, houses and cellars of Champagne have been a UNESCO World Heritage cultural landscape.
+  activity: visit-the-champagne-houses-of-reims-and-epernay
+  link:
+    label: Épernay tourist office, day trip to Épernay and Reims from Paris
+    url: https://www.epernay-tourisme.com/en/day-trip-to-epernay-and-reims-from-paris/
+    checked: '2026-11-27'
+  more:
+  - label: Épernay tourist office, Champagne houses you can visit
+    url: https://www.epernay-tourisme.com/en/champagne-visit/producers-champagne-houses/champagne-houses-visit/
+    checked: '2026-11-27'
+  - label: Champagne UNESCO Mission, the registered property
+    url: https://champagne-patrimoinemondial.org/en/comprendre/registered-property-champagne
+    checked: '2026-11-27'
+- id: napa-valley
+  name: Napa Valley wine tasting
+  type: wine
+  place: Napa Valley, California
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book your tastings weeks ahead; Visit Napa Valley says popular wineries fill up early, and some are limited by permit to a set number of guests a day.
+  note: Napa Valley was California's first recognized American Viticultural Area (AVA, a legally defined wine region), designated in 1981, and the Napa Valley Vintners count 16 smaller AVAs nested inside it, among them Los Carneros, Oakville, Rutherford and Calistoga. Visit Napa Valley suggests no more than two or three wineries a day, because each visit takes at least 90 minutes.
+  activity: taste-wine-in-napa-valley
+  link:
+    label: Visit Napa Valley, wine tasting tips
+    url: https://www.visitnapavalley.com/wineries/wine-tasting-tips/
+    checked: '2026-11-27'
+  more:
+  - label: Napa Valley Vintners, Napa Valley appellations
+    url: https://napavintners.com/Napa_Valley/appellations.asp
+    checked: '2026-11-27'
+  - label: Napa Valley Wine Train, about the train
+    url: https://www.winetrain.com/about
+    checked: '2026-11-27'
+- id: willamette-valley
+  name: Willamette Valley pinot noir
+  type: wine
+  place: Willamette Valley, Oregon
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Pick one or two of the smaller AVAs, such as the Dundee Hills or Eola-Amity Hills, rather than trying to cover the whole valley.
+  note: The Willamette Valley has more than 700 wineries and 11 smaller wine areas (AVAs) inside it, and Travel Oregon says pinot noir is the grape the state is best known for. David and Diana Lett planted the valley's first pinot noir vines in 1965, at what became The Eyrie Vineyards in McMinnville. Travel Oregon says most wineries require or encourage reservations.
+  activity: taste-wine-in-oregons-willamette-valley
+  link:
+    label: Willamette Valley Wineries Association, AVAs
+    url: https://willamettewines.com/about-the-valley/avas/
+    checked: '2026-11-28'
+  more:
+  - label: Travel Oregon, Oregon wine tasting 101
+    url: https://traveloregon.com/things-to-do/eat-drink/wine-wineries/oregon-wine-tasting-101
+    checked: '2026-11-28'
+- id: finger-lakes-wine-trails
+  name: Finger Lakes wine trails
+  type: wine
+  place: Seneca, Cayuga and Keuka Lakes, upstate New York
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Choose one lake per day; the regional wine country site suggests two or three wineries a day.
+  note: The Finger Lakes were carved by glaciers, and the Finger Lakes Wine Alliance says the deep lakes moderate temperatures enough for quality grape growing, and Seneca Lake reaches 618 feet (188 m) deep. Dr. Konstantin Frank planted the region's first vinifera (European wine grape) vines by Keuka Lake in 1958, and the winery describes its estate vines as the oldest Riesling in the eastern United States. The Cayuga Lake Wine Trail, founded in 1983, calls itself the first organized wine trail in America.
+  activity: tour-the-finger-lakes-wine-trails
+  link:
+    label: Seneca Lake Wine Trail
+    url: https://senecalakewine.com/
+    checked: '2026-11-28'
+  more:
+  - label: Cayuga Lake Wine Trail, History
+    url: https://cayugawinetrail.com/about/history
+    checked: '2026-11-28'
+  - label: Keuka Lake Wine Trail, Overview
+    url: https://www.keukawinetrail.com/overview
+    checked: '2026-11-28'
+- id: okanagan-valley
+  name: Okanagan Valley wineries
+  type: wine
+  place: Okanagan Valley, British Columbia
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Book ahead; Wine BC says many wineries have seasonal hours and limited space, summer is busiest, and in winter some run reduced hours or close.
+  note: The Okanagan Valley runs north to south for more than 250 km (155 miles) through the interior of British Columbia, and Wine BC calls it the province's oldest grape-growing region. It holds 86 percent of BC's vineyard acreage and more than 200 wineries, and the wine changes along the way, from cooler slopes around Lake Country and Kelowna to the hot benches around Oliver, which calls itself the Wine Capital of Canada.
+  activity: taste-wine-in-the-okanagan-valley
+  link:
+    label: Wine BC, The Okanagan Valley
+    url: https://winebc.com/discover-bc-wine-country/okanagan-valley/
+    checked: '2026-12-09'
+  more:
+  - label: Wine BC, Know Before You Go
+    url: https://winebc.com/know-before-you-go/
+    checked: '2026-12-09'
+  - label: Tourism Kelowna, Wine Touring 101
+    url: https://www.tourismkelowna.com/experiences/wineries/wine-touring-101/
+    checked: '2026-12-09'
+  - label: Tourism Kelowna, Wineries
+    url: https://www.tourismkelowna.com/things-to-do/wineries/
+    checked: '2026-12-09'
+- id: niagara-icewine-festival
+  name: Niagara Icewine Festival
+  type: wine
+  place: Niagara-on-the-Lake and wineries across the Niagara Region, Ontario
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: 'Pick your days: for 2027 Destination Ontario lists the Icewine Village on January 16 and 17 and 23 and 24, and the Discovery Pass on January 15 to 17, 22 to 24 and 29 to 31.'
+  note: Icewine is a sweet, concentrated wine made from grapes left on the vine past the usual harvest until the temperature falls to about minus 8°C (18°F), then picked by hand while frozen and processed at once, sometimes overnight. Destination Ontario calls the Niagara Region the province's largest icewine producer, and each January the Niagara Icewine Festival brings an Icewine Village of tastings, food pairings and live entertainment to the Heritage District of Niagara-on-the-Lake, with a self-guided Discovery Pass of pairings at wineries across the region.
+  activity: taste-icewine-at-the-niagara-icewine-festival
+  link:
+    label: Destination Ontario, Guide to Niagara's icewine (2027 festival dates)
+    url: https://www.destinationontario.com/en-ca/things-to-do/food-drink/wineries/guide-niagaras-ice-wine
+    checked: '2026-12-31'
+  more:
+  - label: Wine Country Ontario, Icewine Discovery Pass (2026 edition)
+    url: https://winecountryontario.ca/events/icewine-discovery-pass-10/
+    checked: '2026-12-30'
+  month:
+  - 1
+  when: Icewine Village January 16 and 17 and 23 and 24, 2027; Discovery Pass January 15 to 17, 22 to 24 and 29 to 31, 2027
+- id: speyside-malt-whisky-trail
+  name: The Malt Whisky Trail, Speyside
+  type: spirits
+  place: Speyside, Scotland
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Pick two or three sites close together, such as Glenfiddich in Dufftown and the cooperage in Craigellachie, and book tours in advance.
+  note: The Malt Whisky Trail links nine stops in Speyside, from working distilleries such as Glenfiddich and The Glenlivet to a historic distillery at Dallas Dhu and the Speyside Cooperage in Craigellachie, where you can watch barrels being made. All of the sites offer guided tours, and they sit close enough together to string several into a few days. The Spirit of Speyside Whisky Festival adds a program of events, with its next dates listed as April 28 to May 3, 2027.
+  activity: follow-the-malt-whisky-trail-in-speyside
+  link:
+    label: Malt Whisky Trail, Trail sites
+    url: https://maltwhiskytrail.com/trail-sites/
+    checked: '2026-11-28'
+  more:
+  - label: Spirit of Speyside Whisky Festival
+    url: https://www.spiritofspeyside.com/
+    checked: '2026-11-28'
+- id: islay-distilleries
+  name: The whisky distilleries of Islay
+  type: spirits
+  place: Isle of Islay, Inner Hebrides, Scotland
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Plan two or three distilleries a day and book each tour ahead, since several, including Port Ellen, are by appointment.
+  note: Islay, the southernmost island of the Inner Hebrides, has eleven working whisky distilleries, ten of them open to visitors, from Laphroaig, Lagavulin and Ardbeg in the south of the island to Port Ellen, which reopened in 2024 after more than 40 years closed. Many Islay whiskies have a peaty character, which Malts.com puts down to the island's land. This is a multi-day island trip.
+  activity: tour-the-whisky-distilleries-of-islay
+  link:
+    label: Wild About Argyll, Islay whisky distilleries to visit
+    url: https://www.wildaboutargyll.co.uk/blogs/visit-10-islay-whisky-distilleries-scotlands-whisky-coast/
+    checked: '2026-11-27'
+  more:
+  - label: CalMac, Kennacraig to Port Askaig ferry
+    url: https://calmac.co.uk/en-gb/route-information/kennacraig-port-askaig
+    checked: '2026-11-27'
+  - label: Kilchoman Distillery, book a tour
+    url: https://kilchomandistillery.com/book-distillery-tour
+    checked: '2026-11-27'
+- id: benromach-distillery-tour
+  name: A Speyside distillery tour at Benromach
+  type: spirits
+  place: Benromach Distillery, Speyside
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: 'Book ahead: Benromach asks for at least 48 hours'' notice, caps tours at eight people and admits visitors 18 and over.'
+  note: Speyside has the largest concentration of Scotch malt whisky distilleries in the world, and a one-hour tour at Benromach there comes with three drams. It is a single afternoon rather than a whole trip.
+  activity: tour-a-whisky-distillery
+  link:
+    label: Malt Whisky Trail, Speyside
+    url: https://maltwhiskytrail.com/about-us/
+    checked: '2026-11-20'
+  more:
+  - label: Benromach Distillery, tours and tastings
+    url: https://benromach.com/tours-tastings
+    checked: '2026-11-20'
+- id: buffalo-trace-distillery-tour
+  name: A free bourbon distillery tour at Buffalo Trace
+  type: spirits
+  place: Buffalo Trace Distillery, Kentucky
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Buffalo Trace recommends a reservation, and the US minimum legal drinking age is 21.
+  note: In Kentucky, Buffalo Trace runs free tours, including the 75-minute Trace Tour, so one distillery makes a single afternoon rather than a whole trip.
+  activity: tour-a-whisky-distillery
+  link:
+    label: Kentucky Bourbon Trail Passport and Field Guide
+    url: https://fieldguide.kybourbontrail.com
+    checked: '2026-11-20'
+  more:
+  - label: Buffalo Trace Distillery, the Trace Tour
+    url: https://www.buffalotracedistillery.com/our-tours/the-trace-tour.html
+    checked: '2026-11-20'
+- id: kentucky-bourbon-trail
+  name: The Kentucky Bourbon Trail
+  type: spirits
+  place: Six regions of Kentucky, from Louisville to Bardstown and Lexington
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book each tour ahead on the distillery's own site; the association says guests typically reserve about 22 days in advance and trips usually last three to five days.
+  note: The Kentucky Bourbon Trail, run by the Kentucky Distillers' Association, began in 1999 with seven distilleries and had nearly 70 participating distillery destinations by 2026, spread across six regions of Kentucky. It welcomed 2.7 million visitors in 2025, and its stops offer guided tours and tastings, cocktail classes and art tours.
+  activity: tour-distilleries-on-the-kentucky-bourbon-trail
+  link:
+    label: Kentucky Bourbon Trail, About
+    url: https://kybourbontrail.com/about-kbt/
+    checked: '2026-11-24'
+  more:
+  - label: Kentucky Bourbon Trail, Responsibility
+    url: https://kybourbontrail.com/responsibility/
+    checked: '2026-11-24'
+  - label: Kentucky Bourbon Trail, 2.7 million visitors in 2025
+    url: https://kybourbontrail.com/kentucky-bourbon-trail-visitation-holds-strong-at-2-7-million-hosted-in-2025/
+    checked: '2026-11-24'
+- id: gin-school
+  name: Make your own gin at a gin school
+  type: spirits
+  place: Gin schools such as Tarquin's in Cornwall, York Distillery and Gordon Castle at Fochabers
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book online, and bring proof of age; schools are for over-18s and some operate Challenge 25 (ID if you look under 25).
+  note: At a gin school you choose your own botanicals, run a small copper still and leave with a 70cl bottle of your own recipe.
+  activity: make-your-own-gin
+  link:
+    label: Tarquin's Gin School, Padstow and St Ives
+    url: https://www.tarquinsgin.com/tarquins-gin-school/
+    checked: '2026-11-20'
+  more:
+  - label: York Distillery Gin School (Visit York)
+    url: https://visityork.org/experiences/gin-school-with-york-distilery-2
+    checked: '2026-11-20'
+  - label: Gordon Castle Gin School, Fochabers
+    url: https://gordoncastlescotland.com/products/gin-school-voucher
+    checked: '2026-11-20'
+- id: herefordshire-cider-route
+  name: The Herefordshire cider route
+  type: beer
+  place: Herefordshire, from Hereford to Much Marcle
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick a few makers from Visit Herefordshire's cider pages and call ahead, since many tours are by appointment or need a minimum group size.
+  note: Herefordshire's cider makers range from Westons, with its 17th-century mill and oak vats at Much Marcle, to small orchards such as Gregg's Pit, where tours include an 18th-century stone press. Hereford's Museum of Cider, in the former Bulmer's factory, keeps champagne cider cellars dating from 1889.
+  activity: follow-the-herefordshire-cider-route
+  link:
+    label: Visit Herefordshire, top cideries by bus
+    url: https://visitherefordshire.co.uk/inspiration/top-seven-cideries-bus
+    checked: '2026-11-27'
+  more:
+  - label: Museum of Cider, Hereford
+    url: https://www.cidermuseum.co.uk/
+    checked: '2026-11-27'
+  - label: Visit Herefordshire, the South Cider Circuit
+    url: https://visitherefordshire.co.uk/see-do/get-active/cycling/routes/south-cider-circuit-redstreak
+    checked: '2026-11-27'
+- id: camra-beer-festivals
+  name: CAMRA beer festivals
+  type: beer
+  place: Towns all over Britain
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Search CAMRA's events finder by your location and filter it to beer festivals, then read the festival's own page; some sessions are for members, trade or season-ticket holders only.
+  note: A beer festival lets you taste your way through dozens of brewers in small measures rather than committing to a pint of something you may not like. CAMRA (the Campaign for Real Ale) lists festivals in towns all over Britain, many in winter, and its members get in free at more than 100 of them.
+  activity: go-to-a-beer-festival
+  link:
+    label: CAMRA, beer festivals and events near you
+    url: https://camra.org.uk/index.php/events
+    checked: '2026-11-27'
+- id: great-american-beer-festival
+  name: Great American Beer Festival
+  type: beer
+  place: Denver, Colorado
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Read the festival's own page for the session you want, and start with small pours so you can try more without drinking more.
+  note: A beer festival lets you taste your way through dozens of brewers in small measures rather than committing to a pint of something you may not like. Denver's Great American Beer Festival moved outdoors to the Levitt Pavilion for 2026.
+  activity: go-to-a-beer-festival
+  link:
+    label: Great American Beer Festival, 2026 tickets and sessions
+    url: https://www.greatamericanbeerfestival.com/news/gabf-2026-tickets-on-sale/
+    checked: '2026-11-27'
+- id: japan-sake-breweries
+  name: Sake breweries of Fushimi and Saijo
+  type: beer
+  place: Fushimi in Kyoto, and Saijo near Hiroshima
+  country: Japan
+  continent: asia
+  see:
+  - low
+  see_note: Book a guided tour if you want English explanations; Saijo's tourist office runs three- and seven-brewery tours with English-speaking guides.
+  note: Kyoto's Fushimi district has more than 30 sake breweries, among them Gekkeikan, founded there in 1637, whose museum ends with a tasting of three sakes. In Saijo, about 35 minutes by train from Hiroshima, seven historic breweries stand within walking distance of the station.
+  activity: tour-a-sake-brewery-in-japan
+  link:
+    label: Japan National Tourism Organization, guided sake brewery tour in Kyoto
+    url: https://www.japan.travel/en/sports/adventure/activities/guided-sake-brewery-tour-in-kyoto
+    checked: '2026-11-27'
+  more:
+  - label: Higashihiroshima tourism, Saijo sake tasting tours
+    url: https://en.higashihiroshima-kanko.jp/experiences-tours/saijo-sake-tasting-tour/
+    checked: '2026-11-27'
+- id: vermont-cheese-trail
+  name: The Vermont Cheese Trail
+  type: farm
+  place: Cheesemakers across Vermont
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Call ahead before any visit, especially to farms marked as by appointment, since many are working dairies with chores to do.
+  note: Vermont has more than 45 cheesemakers working with cow, goat and sheep milk and more than 150 kinds of cheese, and state law even asks that "reasonable effort be made" to serve apple pie with cheddar or cold milk. The Vermont Cheese Council's 2026–2027 trail map shows 36 makers and marks which you can drop in on, which want a phone call first and which do not take visitors. Many also run their own dairy farms, and some have self-serve farmstands that may take only cash.
+  activity: follow-the-vermont-cheese-trail
+  link:
+    label: Vermont Cheese Council, The Vermont Cheese Trail
+    url: https://vtcheese.com/trail
+    checked: '2026-11-27'
+  more:
+  - label: Vermont Tourism, Cheese
+    url: https://vermontvacation.com/things-to-do/food-drink/cheese/
+    checked: '2026-11-27'
+- id: vermont-maple-open-house
+  name: Vermont Maple Open House Weekend
+  type: farm
+  place: Sugarhouses across Vermont
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Use the Vermont Maple Sugar Makers' Association map to plan a route between sugarhouses.
+  note: For one weekend each March, Vermont's sugar makers open their sugarhouses to visitors as the sap boils, with tours, tastings and traditions such as sugar-on-snow. Most of the activities are free, and you can plan a route between dozens of farms across the state.
+  activity: go-to-vermont-maple-open-house-weekend
+  link:
+    label: Vermont Maple, Maple Open House Weekend
+    url: https://vermontmaple.org/visit/maple-open-house-weekend
+    checked: '2026-11-22'
+  more:
+  - label: Vermont Maple, home page
+    url: https://vermontmaple.org/
+    checked: '2026-11-22'
+  month:
+  - 3
+  when: March 20 and 21, 2027
+- id: quebec-sugar-shacks
+  name: A sugar shack meal in Quebec
+  type: farm
+  place: Cabanes à sucre across Quebec
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Book ahead, as Tourisme Montréal says shacks sell out quickly, and check opening hours, payment methods and whether activities are included before you go.
+  note: Each spring, when cold nights and warm days set the maple sap running, Quebec's cabanes à sucre open their dining rooms for an all-you-can-eat meal of pea soup, ham, baked beans, sausages, eggs and sugar pie, much of it with maple syrup. The meal usually ends outside with maple taffy, hot syrup poured on snow and rolled onto a stick, and many shacks add sleigh rides, maple-bush walks and folk music.
+  activity: eat-a-sugar-shack-meal-in-quebec
+  link:
+    label: Bonjour Québec, Sugar shacks
+    url: https://www.bonjourquebec.com/en/to-see-and-do/delicious-discoveries/sugar-shacks
+    checked: '2026-11-24'
+  more:
+  - label: Bonjour Québec, First-time visit to a sugar shack
+    url: https://www.bonjourquebec.com/en/blog/tips/first-time-visit-sugar-shack-where-our-traditions-are-something-savour
+    checked: '2026-11-24'
+  - label: Destination Québec cité, Sugar shacks
+    url: https://www.quebec-cite.com/en/maple-sugar-shacks/
+    checked: '2026-11-24'
+  month:
+  - 2
+  - 3
+  - 4
+- id: kona-coffee-farms
+  name: Kona coffee farm tours
+  type: farm
+  place: North and South Kona, Island of Hawaiʻi
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Turn up for a free Greenwell Farms tour, which leaves every 30 minutes from 8:30 a.m. to 2 p.m. with no reservation needed; arrive 10 to 15 minutes early.
+  note: Pure Kona coffee comes only from North and South Kona on the Island of Hawaiʻi, where hundreds of farms on the upland slopes of the Hualālai volcano stretch from Hōlualoa to Kaʻawaloa (Captain Cook). Several farms run tours, including free 45- to 60-minute walks at Greenwell Farms, where some coffee trees were planted between 1900 and 1903.
+  activity: tour-a-kona-coffee-farm
+  link:
+    label: Hawaiʻi Tourism Authority, coffee plantations on the Island of Hawaiʻi
+    url: https://www.gohawaii.com/islands/hawaii-big-island/things-to-do/land-activities/coffee-plantations
+    checked: '2026-11-27'
+  more:
+  - label: Kona Historical Society, Kona Coffee Living History Farm
+    url: https://konahistorical.org/kona-coffee-living-history-farm
+    checked: '2026-11-27'
+  - label: Kona Coffee Cultural Festival
+    url: https://konacoffeefest.com/
+    checked: '2026-11-27'
+- id: maine-lobster-boats
+  name: Maine lobster boat tours
+  type: farm
+  place: Portland, Bar Harbor and other harbors on the Maine coast
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book ahead; Lucky Catch, for one, says space is limited and recommends a reservation.
+  note: Maine lobster is caught one trap at a time, by license holders who must own the boat and gear they fish, and on a lobster boat tour you watch the crew haul the traps and sort the catch. You find out which lobsters are keepers and which go back, and on some trips you can buy the catch at the boat price and have it cooked next door.
+  activity: go-out-on-a-maine-lobster-boat
+  link:
+    label: Visit Maine, lobster boat tours
+    url: https://visitmaine.com/things-to-do/arts-culture/lobster-boat-tours
+    checked: '2026-11-27'
+  more:
+  - label: Lucky Catch Cruises, Portland
+    url: https://www.luckycatch.com/
+    checked: '2026-11-27'
+  - label: Bar Harbor Whale Watch Co., lobster fishing and seal watching
+    url: https://www.barharborwhales.com/lobster-watching-tours
+    checked: '2026-11-27'
+- id: cranberry-harvest
+  name: A cranberry harvest
+  type: farm
+  place: Cranberry bogs in Massachusetts and marshes in Wisconsin
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: 'Aim for October: Massachusetts harvests from mid-September to early November, mostly in October, and Wisconsin from late September through October.'
+  note: In the fall, cranberry growers flood their beds so the buoyant berries can be gathered off the water, and whole fields turn a deep red. Wisconsin grew about 61 percent of the US crop in 2024, on around 20,000 acres farmed by roughly 250 growers, and Massachusetts growers have run public bus tours out to working bogs. The timing moves with the weather, so October is the safest bet.
+  activity: see-a-cranberry-harvest
+  link:
+    label: Massachusetts Cranberries, Fresh fruit and bog tours
+    url: https://www.cranberries.org/visit
+    checked: '2026-11-28'
+  more:
+  - label: Massachusetts Cranberries, Public harvest tours
+    url: https://www.cranberries.org/news/public-harvest-tours
+    checked: '2026-11-28'
+  - label: Warrens Cranberry Festival
+    url: https://www.cranfest.com/
+    checked: '2026-11-28'
+  month:
+  - 9
+  - 10
+  - 11
+- id: truffle-hunting-piedmont
+  name: Truffle hunting in Piedmont
+  type: farm
+  place: Alba and the Langhe, Piedmont
+  country: Italy
+  continent: europe
+  see:
+  - mid
+  see_note: Book a guided hunt with a local hunter and dog rather than searching alone; white truffle hunting ran from October 1 to January 31 in the 2025 to 2026 season, as last listed in October 2025.
+  note: Truffles grow underground, so finding one comes down to a dog's nose and a handler who knows the woods. In Piedmont, hunters must pass an exam and carry an ID card before they search, and Alba holds a white truffle fair each autumn with a market of certified truffles.
+  activity: go-truffle-hunting
+  link:
+    label: Visit Langhe Monferrato Roero, The International Alba White Truffle Fair
+    url: https://www.visitlmr.it/en/events/top-events/the-international-alba-white-truffle-fair-alba
+    checked: '2026-11-28'
+- id: truffle-hunting-oregon
+  name: Truffle hunting in Oregon
+  type: farm
+  place: Oregon's Douglas fir forests
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Book a guided hunt with a local hunter and dog; guided tours were listed for February and March.
+  note: Truffles grow underground, so finding one comes down to a dog's nose and a handler who knows the woods. Oregon has wild black and white truffles under its Douglas firs and a truffle dog championship.
+  activity: go-truffle-hunting
+  link:
+    label: Travel Oregon, What's all the buzz about Oregon truffles
+    url: https://traveloregon.com/things-to-do/eat-drink/culinary-experiences/whats-all-the-buzz-about-oregon-truffles/
+    checked: '2026-11-28'
+- id: truffle-hunting-sussex
+  name: Truffle foraging in Sussex
+  type: farm
+  place: Sussex, England
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Book a course with a forager and trained dog, wear boots and clothes for damp woodland, and ask whether a tasting or a meal is included.
+  note: Truffles grow underground, so finding one comes down to a dog's nose and a handler who knows the woods. In Sussex, foragers run courses with trained truffle dogs.
+  activity: go-truffle-hunting
+  link:
+    label: Totally Wild UK, Truffle foraging and cookery course
+    url: https://totallywilduk.co.uk/?p=121716
+    checked: '2026-11-28'
+- id: pick-your-own-uk
+  name: Pick-your-own farms (UK)
+  type: farm
+  place: Farms across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Phone or check the farm's own page on the morning you go, because weather and demand change what is ready to pick.
+  note: At a pick-your-own farm you choose every berry yourself, straight off the plant. The UK season moves from strawberries in June through raspberries, plums and apples to pumpkins in September and October, so one farm can be worth several visits.
+  activity: pick-your-own-fruit
+  link:
+    label: Pick Your Own Farms, UK harvest calendar
+    url: https://pickyourownfarms.org.uk/UKharvestcalendar.php
+    checked: '2026-11-27'
+  month:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: pick-your-own-us
+  name: Pick-your-own farms (US)
+  type: farm
+  place: Farms across the US, found by state
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find farms by state and nearby area on a pick-your-own directory, and phone or check the farm's own page on the morning you go, because weather and demand change what is ready to pick.
+  note: At a pick-your-own farm you choose every berry yourself, straight off the plant, and one farm can be worth several visits as the season moves on.
+  activity: pick-your-own-fruit
+  link:
+    label: PickYourOwn.org, find a farm by state or country
+    url: https://pickyourown.org/statelist.htm
+    checked: '2026-11-27'
+  more:
+  - label: New Jersey Department of Agriculture, tips for visiting a pick-your-own farm
+    url: https://www.nj.gov/agriculture/searches/pyotips.htm
+    checked: '2026-11-27'
+- id: capitol-reef-orchards
+  name: The Fruita orchards of Capitol Reef
+  type: farm
+  place: Capitol Reef National Park, Utah
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Before you go, call the park's fruit hotline on 435-425-3791 (option 1, then option 5) or ask at the visitor center which orchards are open for picking.
+  note: In Capitol Reef National Park, the National Park Service looks after about 1,900 fruit trees planted by the Latter-day Saint pioneers who settled Fruita in 1880, many of them heirloom varieties. When an orchard is posted open you can wander in, eat ripe fruit on the spot for free, and pay by weight at a self-pay station for whatever you carry out. Nearby, the Gifford House sells locally baked fruit pies and homemade ice cream.
+  activity: pick-fruit-in-the-orchards-of-capitol-reef
+  link:
+    label: National Park Service, Capitol Reef Orchards
+    url: https://www.nps.gov/places/fruita-orchards.htm
+    checked: '2026-12-25'
+  more:
+  - label: National Park Service, Fruita Orchards (PDF)
+    url: https://home.nps.gov/care/learn/historyculture/upload/Orchards-Jul-22-508.pdf
+    checked: '2026-12-25'
+  - label: National Park Service, Gifford Homestead
+    url: https://www.nps.gov/care/learn/historyculture/giffordhomestead.htm
+    checked: '2026-12-25'
+  month:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+- id: tea-garden-cornwall
+  name: Tregothnan tea garden, Cornwall
+  type: farm
+  place: Tregothnan, about seven miles (11 km) inland from Falmouth, Cornwall
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book ahead; Tregothnan closes online booking for its tea tour 24 hours before, and wear walking boots.
+  note: Tea (Camellia sinensis) grows in Britain; at Tregothnan in Cornwall the first bushes went into the kitchen garden in 1999 and the first harvest, in 2005, came to just 28 grams. Its River Garden Tea Tour covers nearly 2 miles (3 km) of uneven, steep ground.
+  activity: visit-a-tea-garden
+  link:
+    label: Tregothnan, River Garden Tea Tour and tasting
+    url: https://tregothnan.co.uk/products/river-garden-tea-tour
+    checked: '2026-11-27'
+- id: charleston-tea-garden
+  name: Charleston Tea Garden, South Carolina
+  type: farm
+  place: Wadmalaw Island, near Charleston, South Carolina
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Drive out from Charleston, and book 24 hours ahead for the free trolley rides for children 3 and under.
+  note: At Charleston Tea Garden on Wadmalaw Island, South Carolina, a 127-acre estate, you can ride a trolley through the tea fields and watch tea being made on a free factory tour.
+  activity: visit-a-tea-garden
+  link:
+    label: Charleston Tea Garden, visitor highlights
+    url: https://charlestonteagarden.com/pages/ctg-visitor-highlights
+    checked: '2026-11-27'
+- id: borough-market
+  name: Borough Market
+  type: markets
+  place: London Bridge, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the opening hours on the market's Visit us page before you go; on 31 December 2026 it listed these festive opening hours, Monday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm, so check it for regular hours.
+  note: Borough Market, beside London Bridge Station, says it has around 1,000 years of history. Local parishioners moved it to its present spot off Borough High Street in 1756, for much of the 20th century it was a wholesale fruit and vegetable market, and after a Food Lovers' Fair in November 1998 it began remaking itself as a retail market for high-quality food. It is a charity run by a board of volunteer trustees, and it is laid out in three areas, Three Crown Square for larger producers and merchants, the Green Market for small specialist traders, and Borough Market Kitchen for street food.
+  activity: eat-your-way-round-borough-market
+  link:
+    label: Borough Market, Visit us
+    url: https://boroughmarket.org.uk/visit-us/
+    checked: '2026-12-31'
+  more:
+  - label: Borough Market, History
+    url: https://boroughmarket.org.uk/history
+    checked: '2026-12-31'
+  - label: Borough Market, Official tours
+    url: https://boroughmarket.org.uk/events/official-tours/
+    checked: '2026-12-31'
+- id: pike-place-market
+  name: Pike Place Market
+  type: markets
+  place: Downtown Seattle, Washington
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Come early for the produce and seafood stalls, which open at 7 a.m.; the crafts market and artisanal food stalls run from 11 a.m. to 4 p.m., and the market is closed only on Thanksgiving and Christmas Day.
+  note: Pike Place Market began on August 17, 1907, to let farmers sell direct, and its early rule that stalls were for people who grew, made or raised what they sold survives as the market's "Meet the Producer" tradition. Today it covers nine acres (3.6 hectares) in downtown Seattle, with more than 70 farmers, more than 180 craftspeople and more than 220 independently owned shops and restaurants. Voters saved it from demolition in November 1971 by making it a historic district.
+  activity: eat-your-way-round-pike-place-market
+  link:
+    label: Pike Place Market, Plan Your Visit
+    url: https://www.pikeplacemarket.org/about-pike-place-market/plan-your-visit/
+    checked: '2026-12-17'
+  more:
+  - label: Pike Place Market, The Original Food and Culture Tour of Pike Place Market
+    url: https://www.pikeplacemarket.org/events-calendar/the-original-food-and-culture-tour-of-pike-place-market/
+    checked: '2026-12-17'
+  - label: Pike Place Market, 16 Things You May Not Know About Pike Place Market
+    url: https://www.pikeplacemarket.org/16-things-you-may-not-know-about-pike-place-market/
+    checked: '2026-12-17'
+- id: london-east-end-food-tour
+  name: An East End food walking tour
+  type: markets
+  place: Spitalfields and Brick Lane, London
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book with the operator, tell them about allergies (some tours cannot take guests with severe allergies), and be at the meeting point 15 minutes early, as Eating Europe asks.
+  note: A food tour gets you a guided walk round a neighbourhood with the history served alongside the tastings. In London's East End that meant six stops from a bacon bap to a salt beef beigel.
+  activity: go-on-a-food-walking-tour
+  link:
+    label: Eating Europe, London East End food tour
+    url: https://www.eatingeurope.com/london/east-end-food-tour
+    checked: '2026-11-20'
+- id: reading-terminal-market-tour
+  name: Reading Terminal Market food tour
+  type: markets
+  place: Reading Terminal Market, Philadelphia
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Book with the operator and tell them about allergies; some tours cannot take guests with severe allergies.
+  note: A food tour gets you a guided walk with the history served alongside the tastings, and in Philadelphia that means the stalls of the Reading Terminal Market.
+  activity: go-on-a-food-walking-tour
+  link:
+    label: Philadelphia Visitor Center, Reading Terminal Market food tour
+    url: https://www.phlvisitorcenter.com/reading-terminal-market-food-tour
+    checked: '2026-11-20'
+- id: lockhart-barbecue
+  name: Texas barbecue in Lockhart
+  type: markets
+  place: Lockhart, Texas, about 30 minutes from Austin
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Arrive near opening, especially on a weekend; Black's says the day's meat is cooked in a fixed amount and when it is gone, it is gone.
+  note: In 1999 the Texas House of Representatives recognized Lockhart, a town about 30 minutes from Austin down US 183, as the Barbecue Capital of Texas, and the Texas Senate passed its own resolution saying the same in September 2003. The House resolution names Kreuz Market, whose pits were first fired in 1900, Black's, run by the same family since 1932, and Chisholm Trail Barbecue, from 1978.
+  activity: eat-texas-barbecue-in-lockhart
+  link:
+    label: Texas Legislature, House Resolution 1024 (1999)
+    url: https://capitol.texas.gov/tlodocs/76R/billtext/html/HR01024F.htm
+    checked: '2026-11-27'
+  more:
+  - label: Kreuz Market, Lockhart
+    url: https://www.kreuzmarket.com/
+    checked: '2026-11-27'
+  - label: Black's Barbecue, Lockhart location and hours
+    url: https://blacksbbq.com/lockhart
+    checked: '2026-11-27'
+- id: swla-boudin-trail
+  name: The Southwest Louisiana Boudin Trail
+  type: markets
+  place: Lake Charles, Sulphur and along Interstate 10, Louisiana
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Choose three or four stops close together, for example in Sulphur or Iowa, and buy a link or half a pound at each to compare.
+  note: Boudin is pork meat, liver, rice, onions and parsley in a casing, seasoned with salt, red and black pepper and garlic powder. In Southwest Louisiana it is sold by the pound and eaten as a finger food at any meal. Visit Lake Charles maps a Boudin Trail of 28 stops around Lake Charles, Sulphur, Westlake, Iowa, Vinton and Cameron Parish. Many are not restaurants at all but grocery stores, meat markets and gas stations along Interstate 10, and each one is a little different in flavors and preparation. Further east, Lafayette runs its own Cajun Boudin Trail with more than 50 stops.
+  activity: eat-your-way-along-the-southwest-louisiana-boudin-trail
+  link:
+    label: Visit Lake Charles, Boudin in Lake Charles (SWLA Boudin Trail)
+    url: https://www.visitlakecharles.org/food-drink/cajun-creole/swla-boudin-trail/
+    checked: '2026-12-11'
+  more:
+  - label: Visit Lake Charles, Follow the flavor on the Boudin Trail
+    url: https://www.visitlakecharles.org/blog/post/follow-the-flavor-boudin-trail/
+    checked: '2026-12-11'
+  - label: Lafayette Travel, Cajun Boudin Trail
+    url: https://www.lafayettetravel.com/food-drink/food-tours/boudin
+    checked: '2026-12-11'
+- id: door-county-fish-boil
+  name: A Door County fish boil
+  type: markets
+  place: Fish Creek and other towns on the Door Peninsula, Wisconsin
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Call ahead to reserve; the White Gull Inn says reservations are almost always necessary in the busy summer months.
+  note: At a Door County fish boil, locally caught whitefish and potatoes (usually with onions) cook in a big kettle over an open fire until the boiler throws kerosene on the flames and the pot boils over. Scandinavian immigrants brought the method to the peninsula in the late 1800s to feed crews cheaply, and restaurants have staged it for visitors since around 1960. Dinner ends with Door County cherry pie.
+  activity: eat-a-door-county-fish-boil
+  link:
+    label: Destination Door County, Fish boils
+    url: https://www.doorcounty.com/experience/fish-boils
+    checked: '2026-11-25'
+  more:
+  - label: White Gull Inn, Traditional Door County fish boils
+    url: https://www.whitegullinn.com/fish-boil-details
+    checked: '2026-11-25'
+  - label: Travel Wisconsin, Pelletier's Restaurant and Fish Boil
+    url: https://www.travelwisconsin.com/dining/pelletiers-restaurant-fish-boil-198753
+    checked: '2026-11-25'
+- id: abergavenny-food-festival
+  name: Abergavenny Food Festival
+  type: festivals
+  place: Abergavenny, Monmouthshire, Wales
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check the organizer's page for the next date, then buy a wristband or day ticket ahead and book any ticketed talks, tastings or walks that matter to you.
+  note: A good food festival puts dozens of producers, chef demonstrations and tastings within a short walk, and Abergavenny's filled the town with more than 120 stallholders in 2026.
+  activity: go-to-a-food-festival
+  link:
+    label: Visit Monmouthshire, Abergavenny Food Festival 2026
+    url: https://www.visitmonmouthshire.com/blog/read/2026/08/abergavenny-food-festival-2026-b109
+    checked: '2026-11-20'
+- id: maine-lobster-festival
+  name: Maine Lobster Festival
+  type: festivals
+  place: Coastal Maine
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check the organizer's page for the next date, and plan how to get there and park; the festival listed a free car park with a shuttle.
+  note: A good food festival puts dozens of producers, chef demonstrations and tastings within a short walk, and Maine's Lobster Festival was free to enter in 2026.
+  activity: go-to-a-food-festival
+  link:
+    label: Maine Lobster Festival, guide to the 2026 festival
+    url: https://mainelobsterfestival.com/blog/2025/12/31/why-the-maine-lobster-festival-is-a-must-visit-coastal-maine-summer-event
+    checked: '2026-11-20'
+- id: pei-shellfish-festivals
+  name: Prince Edward Island oyster and shellfish festivals
+  type: festivals
+  place: Tyne Valley and Charlottetown, Prince Edward Island
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Choose a festival from the table below and check its 2027 dates on Tourism PEI.
+  note: Prince Edward Island is known for its shellfish, and from midsummer to early fall it holds festivals where you can eat oysters close to where they are grown. The Canadian Oyster Shucking Championship, which picks Canada's entry for the world championships, is held in the village of Tyne Valley; Charlottetown's International Shellfish Festival has run for 30 years; and Fall Flavours spreads more than 20 food events across the island.
+  activity: eat-oysters-at-a-pei-oyster-festival
+  link:
+    label: Tourism PEI, Tyne Valley Oyster Festival
+    url: https://www.tourismpei.com/what-to-do/events/tyne-valley-oyster-festival
+    checked: '2026-11-27'
+  more:
+  - label: Tourism PEI, PEI International Shellfish Festival
+    url: https://www.tourismpei.com/what-to-do/events/pei-international-shellfish-festival
+    checked: '2026-11-27'
+  - label: Fall Flavours, FAQs
+    url: https://fallflavours.ca/faqs
+    checked: '2026-11-27'
+- id: pei-fall-flavours
+  name: Fall Flavours Festival
+  type: festivals
+  place: Venues across Prince Edward Island
+  country: Canada
+  continent: north-america
+  see:
+  - mid
+  see_note: Buy tickets online as soon as they open; most events are not sold at the door, popular ones sell out, and you can ask to join a waitlist at info@fallflavours.ca.
+  note: For 17 days in 2026, from late September into October, Prince Edward Island turned its harvest into a run of ticketed dinners, parties and tastings at venues across the island, from a carriage house to a theater and a hotel. The 2025 edition, the seventeenth, had 20 signature events, with a signature event on each full day of the festival. In 2026 you could eat a whole-lobster dinner presented by the Lobster Fishers of PEI at a carriage house in Green Gables, or a five-course halibut and prime rib dinner high above Tracadie Bay. The festival's 2025 announcement names the Food Island Partnership as organizer, with funding from the Government of Canada and the Province of Prince Edward Island.
+  activity: eat-at-the-fall-flavours-festival-in-pei
+  link:
+    label: Fall Flavours Food and Drink Festival
+    url: https://fallflavours.ca/
+    checked: '2026-12-11'
+  more:
+  - label: Fall Flavours, FAQs
+    url: https://fallflavours.ca/faqs
+    checked: '2026-12-11'
+  - label: Tourism PEI, Fall Flavours Food and Drink Festival
+    url: https://www.tourismpei.com/what-to-do/events/fall-flavours-food-drink-festival
+    checked: '2026-12-11'
+  month:
+  - 9
+  - 10
+- id: festival-du-voyageur
+  name: Festival du Voyageur
+  type: festivals
+  place: Whittier Park, Winnipeg, Manitoba
+  country: Canada
+  continent: north-america
+  see:
+  - low
+  see_note: Buy a day, evening, weekend or Voyageur Pass online before you go, since some days may sell out; children 5 and under get in free.
+  note: Every February, Winnipeg holds Festival du Voyageur, which calls itself Western Canada's largest winter festival and celebration of French-Canadian culture. In Whittier Park you can watch sculptors carve blocks of Manitoba snow, eat maple taffy, and hear traditional French-Canadian fiddle music and, after 6 p.m., bands of many genres in the tents. Citizens of Saint-Boniface first ran it in 1970, over four days, for Manitoba's centenary; 2027 is the 58th.
+  activity: go-to-festival-du-voyageur-in-winnipeg
+  link:
+    label: Festival du Voyageur, home page and tickets
+    url: https://www.heho.ca/en
+    checked: '2026-11-28'
+  more:
+  - label: Festival du Voyageur, General info (2027 hours, tickets, accessibility)
+    url: https://heho.ca/en/?p=9525
+    checked: '2026-11-28'
+  - label: Festival du Voyageur, Our history
+    url: https://heho.ca/en/about-us/history/
+    checked: '2026-11-28'
+  month:
+  - 2
+  when: February 12 to 21, 2027 (the park is closed to the public on February 16 and 17)
+- id: wassail-uk
+  name: Orchard wassails (UK)
+  type: festivals
+  place: National Trust places, cider makers and orchards
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Check whether you need to book, whether parking is extra, and whether the event is for adults only.
+  note: Wassailing is a winter tradition of blessing apple orchards for a good harvest, with a procession, songs and chants, toast placed in the branches and a din of pots and pans. National Trust properties, cider makers and orchards hold wassails each winter, and some are free.
+  activity: go-wassailing
+  link:
+    label: 'National Trust: wassailing events'
+    url: https://nationaltrust.org.uk/visit/whats-on/join-in-with-the-annual-wassail
+    checked: '2026-11-27'
+  more:
+  - label: 'National Trust: Christmas at Cotehele, Wassail! (Cornwall)'
+    url: https://www.nationaltrust.org.uk/visit/cornwall/cotehele/events/0ff9dd38-4157-42e0-8701-f2118c07892b
+    checked: '2026-11-27'
+  - label: 'Sheppy''s Cider: Wassail 2027'
+    url: https://www.sheppyscider.com/the-cider-farm/events/wassail-2024/
+    checked: '2026-11-27'
+  - label: 'Dunham Apples: Wassail 2027 tickets'
+    url: https://www.tickettailor.com/events/dunhamapples/2481261
+    checked: '2026-11-27'
+  month:
+  - 12
+  - 1
+  - 2
+- id: wassail-us
+  name: Orchard wassails (US)
+  type: festivals
+  place: Cideries such as Angry Orchard in New York and Yankee Cider Co in Connecticut
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Check whether you need to book, whether parking is extra and whether the event is for adults only; the cidery dates we last saw have passed, so look for the next ones on their pages.
+  note: Wassailing is a winter tradition of blessing apple orchards for a good harvest, with a procession, songs and chants, toast placed in the branches and a din of pots and pans, and some US cideries, such as Angry Orchard and Yankee Cider Co, have held one.
+  activity: go-wassailing
+  link:
+    label: 'Angry Orchard: Wassail Winter Fest (Walden, New York)'
+    url: https://www.angryorchard.com/cidery-events/wassail-winter-fest-feb-21-2026
+    checked: '2026-11-27'
+  more:
+  - label: 'CTvisit: Orchard Wassail at Yankee Cider Co (East Haddam, Connecticut)'
+    url: https://ctvisit.com/events/orchard-wassail-yankee-cider-co
+    checked: '2026-11-27'
+  month:
+  - 12
+  - 1
+  - 2
+- id: wset-uk
+  name: A WSET wine course (UK)
+  type: learn
+  place: WSET School London and approved providers across the UK, or online
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Use WSET's course provider finder to locate an approved provider near you, or one that teaches online.
+  note: A structured course teaches you to taste methodically and to understand why a wine tastes as it does, from grape to climate to cellar. You finish with a recognised qualification and a much sharper palate.
+  activity: wset-wine-course
+  link:
+    label: 'WSET: find a course provider'
+    url: https://www.wsetglobal.com/find-a-course-provider/global-course-providers
+    checked: '2026-11-20'
+  more:
+  - label: 'WSET School London: Level 2 Award in Wines'
+    url: https://www.wsetglobal.com/wset-school-london/wset-courses/wset-level-2-award-in-wines
+    checked: '2026-11-20'
+  - label: 'WSET School London: Level 1 Award in Wines'
+    url: https://www.wsetglobal.com/wset-school-london/wset-courses/wset-level-1-award-in-wines/
+    checked: '2026-11-20'
+- id: wset-us
+  name: A WSET wine course (US)
+  type: learn
+  place: Approved providers across the US, such as the International Wine Center in New York, or online
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Use WSET's course provider finder to locate an approved provider near you, or one that teaches online.
+  note: A structured course teaches you to taste methodically and to understand why a wine tastes as it does, from grape to climate to cellar. You finish with a recognised qualification and a much sharper palate.
+  activity: wset-wine-course
+  link:
+    label: 'WSET: find a course provider'
+    url: https://www.wsetglobal.com/find-a-course-provider/global-course-providers
+    checked: '2026-11-20'
+  more:
+  - label: 'WSET in the USA: find a course provider'
+    url: https://wsetglobal.com/usa/wset-in-the-usa
+    checked: '2026-11-20'
+  - label: 'International Wine Center, New York: WSET Level 2 Wines Course'
+    url: https://internationalwinecenter.com/registration/ic-2126/
+    checked: '2026-11-20'
+guides:
+- slug: planning-a-tasting-trip
+  title: 'How to plan a tasting trip: booking, age rules and getting home'
+  short: Planning a tasting trip
+  seo_title: 'Planning a wine, whisky or bourbon tasting trip: how many a day, booking ahead, age rules and transport'
+  description: How many wineries or distilleries to fit in a day, how far ahead to book, the age rules and how to get round without driving, for Speyside, Islay, English vineyards, gin schools, Kentucky, Napa, the Okanagan, Niagara and Japan's sake towns, from our pages on each.
+  standfirst: 'The trips that go well are the ones with fewer stops, tastings booked before you set off and a plan for getting home that does not involve the car. Here is how the main tasting trips compare, from our pages on each.'
+  detail:
+  - h: Fewer stops, more time
+    p:
+    - 'Visit Napa Valley suggests no more than two or three wineries a day, because each visit takes at least 90 minutes. Finger Lakes Wine Country also suggests two or three wineries a day, and on Islay our page plans two or three distilleries a day.'
+    - In a big region, pick one or two areas rather than the whole map. In Oregon that means one or two of the Willamette Valley's smaller wine areas, such as the Dundee Hills or Eola-Amity Hills; in British Columbia, Kelowna or Oliver rather than the whole Okanagan.
+  - h: Booking, ages and getting round, side by side
+    table:
+      head:
+      - Trip
+      - Booking
+      - Age rule on our page
+      - Getting round without driving
+      rows:
+      - - Benromach, Speyside
+        - At least 48 hours' notice; tours capped at eight people
+        - 18 and over
+        - A tour with transport, a taxi, or a driver who does not drink
+      - - Islay distilleries
+        - Book each tour ahead; several, including Port Ellen, are by appointment
+        - Varies; Kilchoman's Roving Tour is over 18 only
+        - A tour, bus or taxi, or driver's drams to take away
+      - - English vineyards
+        - Book a guided tour; Chapel Down serves a walk-in flight of three without booking
+        - Vineyard websites ask you to confirm you are 18 or over
+        - A guided day trip with transport
+      - - Gin schools
+        - Book online
+        - Over 18s; some operate Challenge 25
+        - Tarquin's offers designated drivers an alcohol-free G&T
+      - - Kentucky Bourbon Trail
+        - Guests typically reserve about 22 days ahead
+        - 21 or over, with valid ID
+        - A transportation partner or a designated driver
+      - - Napa Valley
+        - Weeks ahead; some wineries are limited by permit to a set number of guests a day
+        - Not given on our page; the US minimum legal drinking age is 21
+        - A driver, a guided tour or the Napa Valley Wine Train
+      - - Okanagan Valley
+        - Book ahead; many wineries have seasonal hours and limited space
+        - 19 or older to taste or buy wine in British Columbia
+        - A designated driver or a guided wine tour
+      - - Niagara Icewine Festival
+        - Buy a pass online
+        - 19 (Ontario's legal drinking age in licensed establishments)
+        - A non-drinking driver; the 2026 festival sold non-alcoholic Driver's Passes
+      - - Fushimi and Saijo sake breweries
+        - Book a guided tour for English explanations
+        - Not given on our page
+        - The train; both brewery districts are a short walk from their stations
+    after: 'From our pages on each trip, which give the distilleries'', wineries'' and tourist boards'' own words. Open a trip in the finder for its page and sources.'
+  - h: Getting home
+    list:
+    - Decide who drives before you book anything else. The Kentucky Distillers' Association and Wine BC both advise arranging transport or a designated driver.
+    - Ask for a driver's dram or a non-alcoholic option. On Islay, Ardnahoe lets drivers take their drams away, Kilchoman offers them on request and Bowmore gives small takeaway bottles if told in advance.
+    - Use the dump bucket or spittoon. Visit Napa Valley says it is there for anyone who would rather not drink every pour.
+    - Remember that drink-drive limits differ. GOV.UK says Scotland's limit is lower than the rest of the UK's and that it is impossible to say exactly how many drinks keeps you under it; in the US, NHTSA says never drive after drinking.
+  faq:
+  - q: How many wineries can you visit in a day?
+    a: Visit Napa Valley suggests no more than two or three, because each visit takes at least 90 minutes, and Finger Lakes Wine Country also suggests two or three a day.
+  - q: Do you need to book distillery and winery tours?
+    a: Usually, yes. Benromach asks for at least 48 hours' notice, the Kentucky Distillers' Association says guests typically reserve about 22 days ahead, Visit Napa Valley says popular wineries fill up early, and Travel Oregon says most Willamette Valley wineries require or encourage reservations.
+  - q: How old do you have to be for a tasting?
+    a: It depends where you are. Benromach admits visitors 18 and over, vineyard websites in England ask you to confirm you are 18 or over, the US minimum legal drinking age is 21, and in British Columbia and Ontario it is 19.
+  sources:
+  - label: Visit Napa Valley, wine tasting tips
+    url: https://www.visitnapavalley.com/wineries/wine-tasting-tips/
+    checked: '2026-11-27'
+  - label: Finger Lakes Wine Country, Wine touring tips
+    url: https://www.fingerlakeswinecountry.com/tips-info/wine-touring-tips/
+    checked: '2026-11-28'
+  - label: GOV.UK, The drink drive limit
+    url: https://www.gov.uk/drink-drive-limit
+    checked: '2026-11-20'
+  - label: NHTSA, Drive Sober or Get Pulled Over, Labor Day 2026
+    url: https://www.nhtsa.gov/press-releases/drive-sober-or-get-pulled-over-labor-day-2026
+    checked: '2026-11-20'
+  - label: CDC, Why a minimum legal drinking age of 21 works
+    url: https://www.cdc.gov/alcohol/underage-drinking/minimum-legal-drinking-age.html
+    checked: '2026-11-20'
+  - label: Travel Oregon, Oregon wine tasting 101
+    url: https://traveloregon.com/things-to-do/eat-drink/wine-wineries/oregon-wine-tasting-101
+    checked: '2026-11-28'
+  - label: Benromach Distillery, tours and tastings
+    url: https://benromach.com/tours-tastings
+    checked: '2026-11-20'
+  - label: Wild About Argyll, Islay whisky distilleries to visit
+    url: https://www.wildaboutargyll.co.uk/blogs/visit-10-islay-whisky-distilleries-scotlands-whisky-coast/
+    checked: '2026-11-27'
+  - label: Chapel Down, tours and experiences
+    url: https://chapeldown.com/collections/tours-experiences
+    checked: '2026-11-20'
+  - label: Ridgeview, guide to visiting an English vineyard
+    url: https://www.ridgeview.co.uk/?p=1562
+    checked: '2026-11-20'
+  - label: Tarquin's Gin School, Padstow and St Ives
+    url: https://www.tarquinsgin.com/tarquins-gin-school/
+    checked: '2026-11-20'
+  - label: Kentucky Bourbon Trail, Responsibility
+    url: https://kybourbontrail.com/responsibility/
+    checked: '2026-11-24'
+  - label: Wine BC, Know Before You Go
+    url: https://winebc.com/know-before-you-go/
+    checked: '2026-12-09'
+  - label: Destination Ontario, Guide to Niagara's icewine
+    url: https://www.destinationontario.com/en-ca/things-to-do/food-drink/wineries/guide-niagaras-ice-wine
+    checked: '2026-12-31'
+  - label: Wine Country Ontario, Icewine Discovery Pass
+    url: https://winecountryontario.ca/events/icewine-discovery-pass-10/
+    checked: '2026-12-30'
+  - label: AGCO, Legal drinking age and photo identification
+    url: https://www.agco.ca/en/alcohol/legal-drinking-age-and-photo-identification
+    checked: '2026-12-31'
+  - label: Higashihiroshima tourism, Saijo sake tasting tours
+    url: https://en.higashihiroshima-kanko.jp/experiences-tours/saijo-sake-tasting-tour/
+    checked: '2026-11-27'
