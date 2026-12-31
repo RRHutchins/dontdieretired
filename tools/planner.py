@@ -384,6 +384,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
             for cur in ("gbp", "usd"):
                 assert cur not in t_ or (isinstance(t_[cur], (int, float)) and not isinstance(t_[cur], bool) and 0 <= t_[cur] <= 10000), f"challenge {cid}: try.{cur} must be a price in {cur.upper()}"
             assert str(t_.get("url", "")).startswith("https://") and t_.get("label"), f"challenge {cid}: try needs the provider's page (url, label)"
+            assert not (t_.get("from") and 0 in (t_.get("gbp"), t_.get("usd"))), f"challenge {cid}: a price of 0 (no fee) cannot be 'from'"
             ck = dt.date.fromisoformat(str(t_.get("checked")))
             if (today - ck).days > 183: warn.append(f"challenge {cid}: try price last checked over six months ago; re-check it on the provider's page")
             tr = {"what": t_["what"], "url": t_["url"], "label": t_["label"], "checked": ck.isoformat(), "from": bool(t_.get("from")),

@@ -87,8 +87,10 @@
   const actOf = p => (p ? byId[p.id] : null);
   function price(t) {
     const c = res.answers.country, f = t.from ? 'from ' : '';
-    const m = n => (n % 1 ? n.toFixed(2) : String(n)), g = typeof t.gbp === 'number' ? '£' + m(t.gbp) : '', u = typeof t.usd === 'number' ? '$' + m(t.usd) : '';
-    return f + (c === 'GB' ? g || u : c === 'US' ? u || g : [g, u].filter(Boolean).join(' / '));
+    // a price of 0 reads "no fee", never "$0" (RUNBOOK §6x log, 31 Dec 2026)
+    const m = n => (n % 1 ? n.toFixed(2) : String(n)), one = (sym, n) => (n === 0 ? 'no fee' : f + sym + m(n));
+    const g = typeof t.gbp === 'number' ? one('£', t.gbp) : '', u = typeof t.usd === 'number' ? one('$', t.usd) : '';
+    return c === 'GB' ? g || u : c === 'US' ? u || g : [...new Set([g, u].filter(Boolean))].join(' / ');
   }
   function whyWords(row, p) {
     const a = actOf(p), w = p.why, out = [];

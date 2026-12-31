@@ -1021,8 +1021,11 @@ def build(make_social=True):
             _t = c.get("try")
             if _t and (dt.date.today() - dt.date.fromisoformat(str(_t["checked"]))).days <= 183:
                 _m = lambda n: f"{n:.2f}" if n % 1 else str(int(n))
+                # a price of 0 is "no fee" as the provider's page says it (RUNBOOK §6x log, 31 Dec 2026), never "$0"
+                _p = lambda sym, n: "no fee" if n == 0 else ("from " if _t.get("from") else "") + sym + _m(n)
+                _ps = ([_p("£", _t["gbp"])] if "gbp" in _t else []) + ([_p("$", _t["usd"])] if "usd" in _t else [])
                 c["try_show"] = {"what": _t["what"], "url": _t["url"], "label": _t["label"], "checked": dt.date.fromisoformat(str(_t["checked"])).strftime("%-d %B %Y"),
-                                 "price": " / ".join(([("from " if _t.get("from") else "") + "£" + _m(_t["gbp"])] if "gbp" in _t else []) + ([("from " if _t.get("from") else "") + "$" + _m(_t["usd"])] if "usd" in _t else []))}
+                                 "price": " / ".join(dict.fromkeys(_ps))}
                 if c["cost"] != "free": c["u20"] = " ".join(([ "gb"] if _t.get("gbp", 99) <= 20 else []) + (["us"] if _t.get("usd", 99) <= 25 else []))
             # Photograph (extra job 28 Oct 2026): same rules, licences and checks as a story's (RUNBOOK §6l), keyed list-<id>
             c["photo"] = story_photo(c, f"list-{c['id']}", credits)

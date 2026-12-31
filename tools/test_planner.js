@@ -1549,6 +1549,19 @@ t('try: prices in the real catalogue are sourced and dated, and the real ones re
   assert.strictEqual(pickAt('US', esp, '2027-05'), esp.id, 'Eastern State at $21 online fits');
   assert.strictEqual(pickAt('US', ich, '2027-07'), ich.id, 'Ichetucknee at $6 a car fits');
   assert.strictEqual(pickAt('GB', ich, '2027-07'), null, 'a dollar price never fits a UK month');
+  // 31 Dec 2026: four more for thin US day-trip areas; three are "no fee" (0), which fits and is never printed as "$0"
+  const dunes = byId['climb-the-dunes-at-great-sand-dunes'], ft = byId['walk-the-freedom-trail'], seals = byId['see-elephant-seals'], ring = byId['visit-the-ringling-in-sarasota'];
+  assert.ok(tried.length >= 34, 'the 31 Dec prices are exported');
+  [ft, seals, ring].forEach(a => assert.ok(a.try.usd === 0 && !a.try.from && a.cost !== 'free', a.id + ': no fee to try, though the activity can cost more'));
+  assert.ok(dunes.try.usd === 25 && dunes.effort === 'demanding', 'Great Sand Dunes at $25 a car: shown on its page and in Things to do; a demanding climb is never a month pick');
+  assert.strictEqual(pickAt('US', ft, '2027-05'), ft.id, 'the Freedom Trail, no fee, fits');
+  assert.strictEqual(pickAt('US', seals, '2027-02'), seals.id, 'Piedras Blancas, no fee, fits in February');
+  assert.strictEqual(pickAt('US', seals, '2027-07'), null, 'but not out of its season');
+  assert.strictEqual(pickAt('US', ring, '2027-03'), ring.id, 'a free Monday at the Ringling fits');
+  assert.strictEqual(pickAt('GB', ft, '2027-05'), null, 'a dollar "no fee" still never fits a UK month');
+  // a day trip under $25 for someone in the area
+  const dayAt = (c, area, a, M) => { const r = P.suggestYear([a], { country: c, area, pace: 'most', months: Object.assign({}, offs, { [M]: { where: 'daytrip', spend: 'u20' } }) }, { today: T }).months.find(x => x.month === M); return r.pick ? r.pick.id : null; };
+  assert.strictEqual(dayAt('US', 'MA', ft, '2027-05'), ft.id, 'a Bostonian\'s under-$25 day trip');
 });
 t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the group\'s ticks, never training sessions', () => {
   const L = require('../static/list-store.js');
