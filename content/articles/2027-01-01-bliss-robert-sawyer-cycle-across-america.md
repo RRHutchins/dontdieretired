@@ -25,7 +25,9 @@ social_text: |-
   Would you ride across a country?
 social_reviewed: "2027-01-01, Claude Sonnet (writer: Claude Opus)"
 photo_file: "File:Loaded touring bicycle.JPG"
-photo_caption: "A touring bicycle loaded with front and rear panniers, a handlebar bag and a sleeping mat. It is not one of the Sawyers' bikes."
+photo_caption: "A touring bicycle loaded with front and rear panniers, a handlebar bag and a sleeping mat, photographed on the Tibetan Plateau. It is not one of the Sawyers' bikes."
+photo_checked: 2027-01-01
+photo_social: true  # checked 1 Jan 2027: CC BY-SA 3.0; a bicycle and hills only, no person; the bag maker's name is small, not filling the frame
 photo_alt: "A black drop-handlebar bicycle with four black panniers, a handlebar bag, two water bottles and a blue sleeping mat, parked at a roadside above dry, rolling hills."
 lesson: "Bliss and Robert Sawyer crossed the US by riding about five hours a day and resting every evening; a steady daily distance, and a year of training first, is what makes a ride across a country possible."
 standfirst: "Bliss Sawyer, 59, a mortgage loan officer, and Robert Sawyer, 64, a retired exercise physiology professor, from Saratoga Springs, Utah, rode self-supported from Bellingham, Washington, to Ocean City, New Jersey, in 87 days, camping, staying with hosts and raising about $23,000 for charity."
