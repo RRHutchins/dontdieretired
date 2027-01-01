@@ -783,24 +783,49 @@ events:
     checked: '2026-11-28'
   month:
   - 3
-- id: balloon-fiestas
-  name: Balloon fiestas
+- id: bristol-international-balloon-fiesta
+  name: Bristol International Balloon Fiesta
   type: sport
-  place: Bristol and Albuquerque, New Mexico
-  country: UK and US
+  place: Ashton Court, Bristol
+  country: UK
   continent: europe
   see:
   - free
-  see_note: Book parking or park and ride ahead; Bristol is free to enter but charges for car parks.
-  note: At a balloon fiesta, dozens of hot air balloons inflate on one field and lift off together at dawn, and on some nights they glow in time to music. Bristol's fiesta is free to attend, and Albuquerque's ran for nine days in 2025.
+  see_note: Book parking or park and ride ahead; the fiesta is free to enter but charges for car parks.
+  note: Over three days at Ashton Court, dozens of hot air balloons inflate on one field and lift off together at dawn, and on some nights they glow in time to music. Bristol's fiesta is free to attend.
   activity: see-a-balloon-fiesta
   link:
     label: Bristol International Balloon Fiesta, about the fiesta
     url: https://www.bristolballoonfiesta.co.uk/about-the-fiesta
-    checked: '2026-11-19'
+    checked: '2027-01-01'
   month:
   - 8
+  when: 13 to 15 August 2027, as last listed
+- id: albuquerque-international-balloon-fiesta
+  name: Albuquerque International Balloon Fiesta
+  type: sport
+  place: Balloon Fiesta Park, Albuquerque, New Mexico
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Gates open at 4:30am and balloons launch at about 7am, so arrive early, especially at weekends; every flight depends on the wind.
+  note: Albuquerque's fiesta began in 1972 with 13 balloons launching from a shopping mall parking lot and now counts more than 500. Mass ascensions with Dawn Patrol start the Saturdays, Sundays and Wednesday, and many evenings have a Balloon Glow.
+  activity: see-a-balloon-fiesta
+  link:
+    label: Albuquerque International Balloon Fiesta, FAQs (official site)
+    url: https://balloonfiesta.com/FAQs
+    checked: '2027-01-01'
+  month:
   - 10
+  when: 2 to 10 October 2027, as last listed
+  more:
+  - label: Visit Albuquerque, Balloon Fiesta guide
+    url: https://www.visitalbuquerque.org/balloon-fiesta/balloon-fiesta-guide/
+    checked: '2027-01-01'
+  - label: Albuquerque International Balloon Fiesta, Park and Ride
+    url: https://balloonfiesta.com/Park-Ride
+    checked: '2026-11-19'
 - id: jorvik-viking-festival
   name: JORVIK Viking Festival
   type: folk
@@ -1363,3 +1388,185 @@ events:
   month:
   - 7
   - 8
+- id: newport-jazz-festival
+  name: Newport Jazz Festival
+  type: music
+  place: Fort Adams State Park, Newport, Rhode Island
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Watch the festival's site for 2027 dates and tickets, which come only through the DICE app; every 2026 ticket sold out.
+  note: The Newport Jazz Festival was first held in 1954 and fills Fort Adams State Park for three days each summer. Children 9 and younger get in free, and the Newport Harbor Shuttle runs from Perotti Park throughout the festival.
+  activity: go-to-the-newport-jazz-festival
+  link:
+    label: Newport Jazz Festival, info and FAQ (official site)
+    url: https://newportjazz.org/info
+    checked: '2027-01-01'
+  month:
+  - 7
+  - 8
+  when: 2027 dates not yet listed in words when we checked; 31 July to 2 August in 2026
+  more:
+  - label: Newport Jazz Festival, travel and lodging
+    url: https://newportjazz.org/info/travel-lodging
+    checked: '2027-01-01'
+  - label: Newport Jazz Festival, tickets
+    url: https://newportjazz.org/tickets
+    checked: '2027-01-01'
+- id: cheltenham-literature-festival
+  name: Cheltenham Literature Festival
+  type: books
+  place: Montpellier Gardens, Cheltenham
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Make a Cheltenham Festivals online account, which you need to book, and watch for the day tickets go on general sale.
+  note: Authors come to Cheltenham every October to talk about their books, at what the festival calls the world's longest-running literature festival, with its Festival Village in Montpellier Gardens. More than 100,000 tickets were sold for the 2026 festival.
+  activity: go-to-the-cheltenham-literature-festival
+  link:
+    label: Cheltenham Festivals, Literature Festival (official site)
+    url: https://www.cheltenhamfestivals.org/literature
+    checked: '2027-01-01'
+  month:
+  - 10
+  when: Next from Friday 8 October 2027, as last listed. Usually October
+  more:
+  - label: Cheltenham Festivals, booking information
+    url: https://www.cheltenhamfestivals.org/our-festivals/booking-information
+    checked: '2027-01-01'
+- id: green-man-festival
+  name: Green Man
+  type: music
+  place: Glanusk Estate, near Crickhowell, Wales
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Check whether tickets are still on sale; once they sell out, buy resale only through Tixel, the festival's official reseller.
+  note: Green Man is a four-day music festival in Bannau Brycheiniog (the Brecon Beacons) National Park, with family and quiet camping you do not need to pre-book. Time Out puts it at around 25,000 people across 16 stages.
+  activity: go-to-green-man-festival
+  link:
+    label: Green Man, frequently asked questions (official site)
+    url: https://gmassets.greenman.net/information/faqs
+    checked: '2027-01-01'
+  month:
+  - 8
+  when: 19 to 22 August 2027, as last listed
+  more:
+  - label: 'Time Out: Green Man Festival 2027 tickets, dates and prices'
+    url: https://www.timeout.com/uk/news/green-man-festival-2027-tickets-dates-prices-092126
+    checked: '2027-01-01'
+- id: celtic-connections
+  name: Celtic Connections
+  type: music
+  place: Glasgow
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick one big concert hall show and one smaller venue, and leave a night free for a late session at the Festival Club.
+  note: Celtic Connections fills Glasgow with more than 300 events across 18 days every January, and runs late-night sessions at the Festival Club.
+  activity: go-to-celtic-connections
+  link:
+    label: Celtic Connections, how to book (official festival site)
+    url: https://www.celticconnections.com/how-to-book/
+    checked: '2026-11-19'
+  month:
+  - 1
+  when: 14 to 31 January 2027, as last listed
+  more:
+  - label: Celtic Connections, about the festival
+    url: https://www.celticconnections.com/about-celtic-connections/
+    checked: '2026-11-19'
+- id: heritage-open-days
+  name: Heritage Open Days
+  type: folk
+  place: Across England
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Search the event list on the Heritage Open Days website, which goes online from June, and book early for anything marked "Pre-booking required".
+  note: For ten days each September, buildings and places across England that are normally shut or charge for entry open free, from archives and ironworks to private houses. Scotland, Wales and Northern Ireland hold their own free September festivals.
+  activity: visit-heritage-open-days
+  link:
+    label: Heritage Open Days, the official festival site (England)
+    url: https://www.heritageopendays.org.uk/
+    checked: '2026-12-29'
+  month:
+  - 9
+  when: 10 to 19 September 2027, as last listed
+  more:
+  - label: 'National Trust: Heritage Open Days, how the festival works'
+    url: https://www.nationaltrust.org.uk/features/heritage-open-days
+    checked: '2026-12-29'
+  - label: Heritage Open Days, get started (2027 dates)
+    url: https://www.heritageopendays.org.uk/get-involved/get-started.html
+    checked: '2027-01-01'
+- id: christmas-village-in-philadelphia
+  name: Christmas Village in Philadelphia
+  type: food
+  place: LOVE Park and City Hall, Philadelphia
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Pick a weekday if you would rather avoid crowds, and take a card and some cash, as there are no ATMs on site.
+  note: Christmas Village fills LOVE Park and City Hall with stalls from local and international vendors, modeled on the traditional Christmas markets in Germany. Admission is free, and Glühwein comes in a mug you keep.
+  activity: visit-christmas-village-in-philadelphia
+  link:
+    label: Christmas Village in Philadelphia, location and dates (official site)
+    url: https://www.philachristmas.com/about.html
+    checked: '2026-11-30'
+  month:
+  - 12
+  when: Late November to late December
+- id: bridge-day
+  name: Bridge Day
+  type: sport
+  place: New River Gorge Bridge, West Virginia
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Plan parking and shuttles from the official Bridge Day site, because the road is closed to cars.
+  note: For one day a year the New River Gorge Bridge closes to cars and opens to walkers, and BASE jumpers leap 876 feet (267 m) into the gorge below. Bridge Day is West Virginia's largest one-day festival.
+  activity: walk-the-new-river-gorge-bridge-on-bridge-day
+  link:
+    label: National Park Service, Bridge Day
+    url: https://www.nps.gov/neri/planyourvisit/bridgeday.htm
+    checked: '2026-11-22'
+  month:
+  - 10
+  when: Usually the third Saturday in October
+  more:
+  - label: Official Bridge Day
+    url: https://officialbridgeday.com/
+    checked: '2026-11-22'
+- id: steam-rallies
+  name: Steam rallies
+  type: folk
+  place: Across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find a rally near you in the National Traction Engine Trust's events section, then check gate times and dog rules on the rally's own ticket page.
+  note: At a steam rally, traction engines, steam rollers and showmen's engines parade round an arena, and at Shrewsbury a working field shows Victorian farm machinery at work.
+  activity: go-to-a-steam-rally
+  link:
+    label: National Traction Engine Trust
+    url: https://ntet.co.uk
+    checked: '2027-01-01'
+  more:
+  - label: Oswestry Life, 2026 Shrewsbury Steam Rally
+    url: https://www.oswestry.life/article/enjoy-nostalgic-memories-of-the-past-at-the-2026-shrewsbury-steam-rally-the-ultimate-family-friendly-event/
+    checked: '2026-11-19'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
