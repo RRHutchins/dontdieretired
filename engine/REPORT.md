@@ -1,4 +1,4 @@
-# Guidance engine report (2026-12-31)
+# Guidance engine report (2027-01-01)
 
 214 sources, 111 statements, 15 event profiles. Core 110, supported 1, thin 0, contested 0.
 
@@ -10,7 +10,7 @@
 - Centers for Disease Control and Prevention, *Preventing Tick Bites (last reviewed 10 December 2026)* (2026). Opened 2026-12-24.
 - Centers for Disease Control and Prevention, *What to Do After a Tick Bite (last reviewed 9 June 2026)* (2026). Opened 2026-12-24.
 - NHS, *Lyme disease (last reviewed 3 June 2025)* (2025). Opened 2026-12-24.
-- Centers for Disease Control and Prevention, *How to Measure Physical Activity Intensity (last reviewed 4 December 2025)* (2025). Opened 2026-12-23.
+- Centers for Disease Control and Prevention, *How to Measure Physical Activity Intensity (last reviewed 4 December 2025)* (2025). Opened 2027-01-01.
 - Centers for Disease Control and Prevention, *About Heart Attack Symptoms, Risk, and Recovery (last reviewed 26 October 2023)* (2023). Opened 2026-12-23.
 - NHS, *Osteoporosis - Prevention (page last reviewed 13 October 2022)* (2022). Opened 2026-12-22.
 - National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health, *Exercise for Your Bone Health* (2026). Opened 2026-12-22.
@@ -46,7 +46,7 @@
 - NHS, *Physical activity guidelines for older adults (last reviewed 15 August 2024)* (2024). Opened 2026-12-06.
 - Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services, *Top 10 Things to Know About the Second Edition of the Physical Activity Guidelines for Americans (content last updated 19 November 2025)* (2025). Opened 2026-12-19.
 - Centers for Disease Control and Prevention (CDC), *What Counts as Physical Activity for Older Adults (4 December 2025)* (2025). Opened 2026-12-19.
-- NHS, *Physical activity guidelines for adults aged 19 to 64 (last reviewed 22 May 2024)* (2024). Opened 2026-12-20.
+- NHS, *Physical activity guidelines for adults aged 19 to 64 (last reviewed 22 May 2024)* (2024). Opened 2027-01-01.
 - Department of Health and Social Care, *Physical activity for adults and older adults: 19 and over (text of the infographic; updated 16 July 2026)* (2026). Opened 2026-12-20.
 - Office of Disease Prevention and Health Promotion (ODPHP), U.S. Department of Health and Human Services (MyHealthfinder), *Stay Active as You Get Older: Quick Tips (content last updated 2 October 2026)* (2026). Opened 2026-12-30.
 - Department for Transport (GOV.UK), The Highway Code, *Rules for pedestrians (1 to 35) (updated 22 October 2025)* (2025). Opened 2026-12-25.
@@ -248,6 +248,7 @@
 | core | 17 | recovery | Plan rest days into every week, and take an easier day when your legs are heavy. | nhs-c25k, higdon-novice1, bmc-long-distance, lme-beginner-plan-2026, chicago-plan-2026, higdon-novice-10k, cleveland-clinic-tri-beginner |
 | core | 17 | taper | In the final two weeks, cut your training volume by roughly 40 to 60 per cent while keeping the same number of sessions and some of the same effort, so you arrive fresh. | bosquet-2007, ea-pavey-marathon, higdon-novice1, greatrun-half-plan, emf-half-beginner, lme-bighalf-medical, higdon-half-novice1 |
 | core | 16 | key session | Before a multi-day trip, practise long days back to back, such as a long walk on Saturday and another on Sunday, so you know how your body copes with the second day. | bmc-long-distance, ldwa-trailwalker, cicerone-hill-fit, cyclinguk-first-touring, rtc-first-long-ride, apoc-what-to-expect |
+| core | 16 | intensity | Judge effort by talking. On easy rides you can hold a conversation, on steady efforts you can manage short sentences, and only the short hard efforts should leave you out of breath. | cyclinguk-100km, bc-sofa-50km, cdc-intensity, nhs-adults-19-64 |
 | core | 15 | before you start | If you have a health condition or are worried about your health, speak to your GP (family doctor) before you start training. | nhs-c25k, nathnac-altitude, odphp-stay-active-2026 |
 | core | 15 | body maintenance | Weight-bearing activity such as walking and running helps keep bones strong. | cmo-2019, nhs-osteoporosis-prevention, niams-exercise-bones |
 | core | 15 | altitude | See your GP or a travel clinic before a high-altitude trip, especially if you have a health condition or have had altitude sickness before; they can discuss preventive medicine. Make sure your insurance covers evacuation. | nhs-altitude, nathnac-altitude, cdc-altitude |
@@ -332,7 +333,6 @@
 | core | 6 | key session | Use the pool to practise what open water needs and a pool does not teach you, looking up to sight every five to ten strokes and breathing to both sides, and learn to tread water so you can rest. | usms-open-water, swimeng-pool-prep |
 | core | 6 | key session | Practise floating on your back at a supervised pool or venue so you can do it without thinking. Tilt your head back with your ears under the water, spread your arms and legs, and keep your breathing calm; your legs may sink, and that is fine. If cold water takes your breath away, float for about a minute until your breathing is under control, then call for help or swim to safety. | rnli-float, swimeng-hot-weather |
 | core | 6 | key session | Build one long ride a week at an easy pace, growing gradually towards the distance of the event; Cycling UK's plan for a 100 km ride takes the long ride from 15 to 25 km up to 90 to 100 km over nine weeks. | cyclinguk-100km, bc-sofa-50km |
-| core | 6 | intensity | Judge effort by talking. On easy rides you can hold a conversation, on steady efforts you can manage short sentences, and only the short hard efforts should leave you out of breath. | cyclinguk-100km, bc-sofa-50km |
 | core | 6 | fuel and drink | On long rides eat something every 20 to 30 minutes, and carry enough food and drink for the whole ride rather than relying on finding a shop. | bc-sofa-50km, cyclinguk-100km, bc-nutrition-top10 |
 | core | 6 | on the day | Start every ride easy, for at least the first five minutes, and build up to your riding pace gradually rather than setting off fast; finish with five to ten minutes of easy, slower riding. | cyclinguk-100km, bc-warm-up-cool-down |
 | core | 6 | before you start | For a first triathlon, start with a super sprint or a sprint rather than a longer race. A sprint is a 400 metre pool swim or 750 metre open water swim, a 20 km (12.4 mile) ride and a 5 km (3.1 mile) run, and usually takes 75 to 90 minutes. | britri-distances, tri-ireland-first |
