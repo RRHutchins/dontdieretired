@@ -357,14 +357,15 @@
     const items = (o.items || []).filter(it => it && !it.deleted && it.cid);
     const taken = new Set(items.filter(it => it.date || it.month || it.status === 'done').map(it => it.cid));
     const want = new Set(items.filter(it => !it.date && !it.month && it.status !== 'done').map(it => it.cid));
-    return { t, A, liked: taste(acts, items), acts: acts.filter(a => a && a.id && !taken.has(a.id)), want, seed: String(o.seed == null ? '' : o.seed), byId: Object.fromEntries(acts.map(a => [a.id, a])) };
+    // a stop on a route (or the route) already planned or done counts as taken too (part_of, 1 Jan 2027)
+    return { t, A, liked: taste(acts, items), acts: acts.filter(a => a && a.id && !taken.has(a.id) && !(a.with || []).some(x => taken.has(x))), want, seed: String(o.seed == null ? '' : o.seed), byId: Object.fromEntries(acts.map(a => [a.id, a])) };
   }
   // the best activity for month M under settings s (ctx.used and exclude left out), or null
   function pickMonth(ctx, M, s, mode, cats, exclude, keepScore) {
     const { A, t } = ctx, only = A.interests.length === 1, nInt = A.interests.length;
     let best = null;
     for (const a of ctx.acts) {
-      if (exclude.has(a.id)) continue;
+      if (exclude.has(a.id) || (a.with || []).some(x => exclude.has(x))) continue;   // never a route and a stop on it (USS Constitution on the Freedom Trail)
       if (mode === 'month') {
         if (a.kind === 'habit' || a.time === 'year' || a.effort === 'demanding' || a.event) continue;
         if (YNICHE.includes(a.category) && !A.interests.includes(a.category)) continue;

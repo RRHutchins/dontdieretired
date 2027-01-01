@@ -449,9 +449,11 @@
     const live = L.live(L.load()), y = +today.slice(0, 4);
     const now = P.doneList(live, { year: y }).map(doneRow).filter(Boolean), last = P.doneList(live, { year: y - 1 }).map(doneRow).filter(Boolean);
     box.hidden = !now.length && !last.length; if (box.hidden) return;
-    $('[data-my-done-h]').textContent = S.notes.done_head;
-    $('[data-my-done-help]').textContent = now.length ? fill(S.notes.done_help, { year: y }) : '';
-    $('[data-my-done-help]').hidden = !now.length;
+    // early in a new year, with nothing done yet, the section looks back at last year rather than heading an empty list (1 Jan 2027)
+    const back = !now.length && !!S.notes.done_head_back;
+    $('[data-my-done-h]').textContent = back ? fill(S.notes.done_head_back, { year: y - 1 }) : S.notes.done_head;
+    $('[data-my-done-help]').textContent = now.length ? fill(S.notes.done_help, { year: y }) : back ? fill(S.notes.done_help_back, { year: y - 1, next: y }) : '';
+    $('[data-my-done-help]').hidden = !now.length && !back;
     $('[data-my-done-items]').innerHTML = now.join('');
     $('[data-my-done-items]').hidden = !now.length;
     const lw = $('[data-my-done-lastwrap]'); lw.hidden = !last.length;

@@ -1582,6 +1582,29 @@ t('try: prices in the real catalogue are sourced and dated, and the real ones re
   const dayAt = (c, area, a, M) => { const r = P.suggestYear([a], { country: c, area, pace: 'most', months: Object.assign({}, offs, { [M]: { where: 'daytrip', spend: 'u20' } }) }, { today: T }).months.find(x => x.month === M); return r.pick ? r.pick.id : null; };
   assert.strictEqual(dayAt('US', 'MA', ft, '2027-05'), ft.id, 'a Bostonian\'s under-$25 day trip');
 });
+t('part_of (1 Jan 2027): a route and a stop on it are never both in one year, and a planned one keeps the other out', () => {
+  const ft = byId['walk-the-freedom-trail'], uc = byId['visit-uss-constitution'];
+  assert.deepStrictEqual(ft.with, [uc.id]); assert.deepStrictEqual(uc.with, [ft.id]);
+  const months = {}; ['2027-04', '2027-05', '2027-06', '2027-07', '2027-08', '2027-09'].forEach(M => { months[M] = { where: 'daytrip' }; });
+  const ans = { country: 'US', area: 'MA', interests: ['explore'], pace: 'most', months };
+  const offs = {}; for (let m = 1; m <= 12; m++) { const M = '2027-' + String(m).padStart(2, '0'); if (!months[M]) offs[M] = { off: true }; }
+  Object.assign(ans.months, offs);
+  let both = 0, either = 0;
+  for (let i = 0; i < 40; i++) {
+    const ids = P.suggestYear([ft, uc].concat(acts.filter(a => a.id !== ft.id && a.id !== uc.id)), ans, { today: '2027-01-01', seed: 's' + i }).months.map(r => r.pick && r.pick.id);
+    if (ids.includes(ft.id) && ids.includes(uc.id)) both++;
+    if (ids.includes(ft.id) || ids.includes(uc.id)) either++;
+  }
+  assert.strictEqual(both, 0, 'never both'); assert.ok(either > 0, 'one of them is still offered');
+  // only the two: the trail alone is offered, never the ship alongside it
+  const two = P.suggestYear([ft, uc], ans, { today: '2027-01-01' }).months.filter(r => r.pick).map(r => r.pick.id);
+  assert.strictEqual(two.length, 1, JSON.stringify(two));
+  // the trail already planned: the ship is not suggested
+  const had = P.suggestYear([ft, uc], ans, { today: '2027-01-01', items: [{ id: ft.id, cid: ft.id, month: '2027-05' }] }).months.filter(r => r.pick).map(r => r.pick.id);
+  assert.deepStrictEqual(had, []);
+  // everything else is as before: an activity with no part_of has no `with`
+  assert.ok(acts.filter(a => a.with).length === 2);
+});
 t('Plan together (§6x row 12): shared() gives the sharer\'s steps with the group\'s ticks, never training sessions', () => {
   const L = require('../static/list-store.js');
   const a = byId['walk-yorkshire-three-peaks'];

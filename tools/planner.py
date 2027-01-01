@@ -31,7 +31,7 @@ NOTE_KEYS = ("squeezed", "month_begun", "month_begun_squeezed", "outside", "too_
              "level_q", "level_opt", "level_starter", "level_active", "level_advanced", "level_help", "train_month", "train_offline", "train_week", "train_about", "cal_why_train", "train_level_long", "train_level_short", "clash_span", "span_q", "span_last", "span_help", "span_err",
              "trip_train", "trip_train_key", "trip_train_eve", "with_trip", "book_closed", "kit_got", "kit_compare", "kit_list_head", "kit_list_help", "kit_list_by", "kit_list_got", "kit_list_aff",
              "week_head", "week_help", "week_today", "week_waiting", "week_more", "week_next", "week_ready", "week_later", "week_day", "week_today_day", "week_steps", "week_see", "week_next_for", "week_ask", "week_mark", "week_newdate", "week_rest",
-             "done_head", "done_help", "done_planned", "done_last", "done_undo", "felt_q", "felt_more", "felt_glad", "felt_no", "felt_said_more", "felt_said_glad", "felt_said_no", "felt_off", "idea_surprise", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org", "route_for_check", "route_org")
+             "done_head", "done_help", "done_planned", "done_last", "done_head_back", "done_help_back", "done_undo", "felt_q", "felt_more", "felt_glad", "felt_no", "felt_said_more", "felt_said_glad", "felt_said_no", "felt_off", "idea_surprise", "race_for", "race_for_check", "race_for_own", "race_day_differs", "race_org", "route_for_check", "route_org")
 # Build my year for me (RUNBOOK §6x rows 4-5): the words round DDRPlan.suggestYear(); content/planner.yaml → year
 GIFT_YEAR_KEYS = ("add", "help", "q_each", "each_any", "each_taster", "each_free", "each_u20", "each_home", "each_away", "save", "take_off", "saved", "taken_off",
                   "used_cannot", "came_with", "card", "got_head", "got_help", "got_replace", "got_open", "opened", "sum_each", "q_interests")   # §6x row 20: Give a plan
@@ -230,6 +230,9 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
     by_act = {e["activity"]: e["id"] for e in events.values() if e.get("activity")}
 
     ids = {c["id"] for c in chs}
+    part_in: dict = {}   # the other way round: the activities that are stops on this one
+    for c in chs:
+        if c.get("part_of"): part_in.setdefault(c["part_of"], set()).add(c["id"])
     for a, eid in by_act.items():
         if a not in ids: warn.append(f"engine event {eid} points at activity {a}, which is not in the catalogue")
 
@@ -372,6 +375,10 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # Done only at the sea, by its own text (rockpooling, sea fishing, a coastwatch lookout): not "close to home", an
         # afternoon or a taster for someone whose area has no sea coast (RUNBOOK §6x log, 27 Dec 2026). Only for an activity
         # tied to no place (a tied one is already placed); never for one its own text says can also be done on a lake or in a pool.
+        # part_of (RUNBOOK §6x log, 1 Jan 2027): a stop on another activity's route, as both activities' own text says
+        # (USS Constitution is on the Freedom Trail), so Build my year never offers both in one year
+        if "part_of" in c:
+            assert c["part_of"] in ids and c["part_of"] != cid, f"challenge {cid}: part_of must name another activity"
         if "coast" in c:
             assert c["coast"] is True, f"challenge {cid}: coast is only ever true (leave it out otherwise)"
             assert not c.get("places") and not c.get("where"), f"challenge {cid}: coast is for an activity tied to no place"
@@ -393,7 +400,7 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
         pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}), **({"lead_local": lead_local} if lead_local is not None else {}),
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}), **({"with": sorted(({c["part_of"]} if c.get("part_of") else set()) | part_in.get(cid, set()))} if c.get("part_of") or cid in part_in else {}), **({"lead_local": lead_local} if lead_local is not None else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),
