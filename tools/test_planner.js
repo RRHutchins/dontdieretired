@@ -1965,5 +1965,16 @@ t('a month already begun (30 Dec 2026): steps run from today to a day later in t
   const cu = P.catchUp(c, 'see-manatees-in-florida', { today: '2027-01-08' });
   assert.ok(cu.moves.length >= 1 && cu.moves.every(x => x.to >= '2027-01-08' && x.to < '2027-01-15'), JSON.stringify(cu));
 });
+// 1 Jan 2027: Build my year shows only an activity's first step, so for an activity offered in both countries a US
+// reader must not get a first step that names only UK services (a will or rent-a-room tax guide from GOV.UK alone).
+t('first steps speak to US readers too, where a US reader is offered the activity (1 Jan 2027)', () => {
+  const us = /\bUS\b|New York/;
+  ['make-or-update-your-will', 'rent-out-a-spare-room', 'watch-the-deer-rut', 'go-to-a-free-lunchtime-concert'].forEach(id => {
+    const a = byId[id];
+    assert.ok(a.regions.includes('us') && us.test(a.start[0]), id + ': first step names no US option: ' + a.start[0]);
+    assert.ok(a.links.some(l => l.region === 'us'), id + ': the US option has no sourced US link');
+  });
+  assert.strictEqual(byId['try-glassblowing'].cost, 'mid', 'glassblowing: its own table lists £155 to £500 for a beginner, not over £500');
+});
 
 console.log(n + ' tests passed');
