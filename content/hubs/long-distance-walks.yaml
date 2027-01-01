@@ -63,7 +63,8 @@ landings:
 - {slug: in-north-america, title: Long-distance hiking trails in North America, short: North America, group: Where, filter: {continent: north-america}}
 - {slug: in-new-zealand, title: Long-distance walks and Great Walks in New Zealand, short: New Zealand, group: Where, filter: {country_has: New Zealand}}
 - {slug: in-australia, title: Long-distance walks in Australia, short: Australia, group: Where, filter: {country_has: Australia}}
-- {slug: in-asia, title: Long-distance walks and pilgrim routes in Asia, short: Asia, group: Where, filter: {continent: asia}, intro: ['This page takes in Japan, South Korea and Jordan. Each route page links to the official tourism or trail page we opened.']}
+- {slug: in-asia, title: Long-distance walks and pilgrim routes in Asia, short: Asia, group: Where, filter: {continent: asia}, intro: ['This page takes in Japan, South Korea, Türkiye and Jordan. Each route page links to the official tourism or trail page we opened.']}
+- {slug: in-africa, title: Long-distance walks and hiking trails in Africa, short: Africa, group: Where, filter: {continent: africa}, intro: ['This page takes in South Africa and Namibia. On these trails you book huts or a permit through the park or trail operator, and each route page says how.']}
 - slug: national-trails
   title: The National Trails of England and Wales
   short: National Trails
@@ -2276,6 +2277,196 @@ events:
   - label: 'North Country Trail Association: Vermont'
     url: https://northcountrytrail.org/the-trail/vermont/
     checked: '2026-12-31'
+- id: tarka-trail
+  name: Tarka Trail
+  series: independent
+  place: A figure of eight centered on Barnstaple, North Devon
+  country: England
+  continent: europe
+  km: [261]
+  distances: 163 miles (261 km) in a figure of eight through northern Devon, per Visit Devon; there is no fixed start, and short sections and circular walks from it make day and half-day outings
+  terrain: [coast, lowland, hills]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. Visit Devon says the route is comprehensively waymarked, with public toilets and places to stay in the towns and villages along it, and that you can get back to Barnstaple on the Tarka Line train. You can join it at various points across the county.
+  note: A walking and cycling route inspired by Henry Williamson's novel Tarka the Otter. The northern loop runs from Barnstaple through Braunton, Croyde, Ilfracombe, Combe Martin and Lynmouth, taking in parts of Exmoor; the southern loop goes through Bideford, Hatherleigh, Okehampton, North Tawton and Eggesford. Parts of it share the South West Coast Path, the Two Moors Way and the Dartmoor Way. Visit Devon describes a mix of challenging sections and flat, off-road ones.
+  link: {label: 'Visit Devon: Tarka Trail North Devon', url: 'https://www.visitdevon.co.uk/northdevon/explore/tarka-trail/', checked: '2027-01-01'}
+- id: hebridean-way-walking
+  name: Hebridean Way walking route
+  series: independent
+  place: Vatersay to Stornoway, Lewis, up the Outer Hebrides
+  country: Scotland
+  continent: europe
+  km: [251]
+  distances: 156 miles (about 251 km) in 12 sections, per Visit Outer Hebrides; each section page gives a time, for example Vatersay to Northbay is 13 miles and about 6 hours
+  terrain: [coast, hills, lowland]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. The route crosses 10 islands by 6 causeways and 2 ferries, and is marked by a start monolith, wayfinder posts and road signs. Visit Outer Hebrides flags a diversion or advisory on four sections (A, D, I and K) and asks walkers to check its page before setting out.
+  note: An island-hopping walk through Vatersay, Barra, Eriskay, South Uist, Benbecula, Grimsay, North Uist, Berneray, Harris and Lewis, over moorland, tracks and roads. It passes the machair and beach at Liniclate, Beinn Mhor and the woods at Langass and Aline, and ends at the Woodlands Centre in the grounds of Lews Castle, Stornoway. A separate, longer Hebridean Way is signed for cyclists.
+  link: {label: 'Visit Outer Hebrides: Hebridean Way', url: 'https://www.visitouterhebrides.co.uk/hebrideanway', checked: '2027-01-01'}
+  more:
+  - {label: 'Visit Outer Hebrides: Best way to walk the route', url: 'https://www.visitouterhebrides.co.uk/hebrideanway/routes/best-way-to-walk-the-route', checked: '2027-01-01'}
+  - {label: 'Visit Outer Hebrides: Walking route section A, Vatersay to Northbay', url: 'https://www.visitouterhebrides.co.uk/hebrideanway/things-to-do/hebridean-way-walking-route-section-a-vatersay-to-northbay-p567511', checked: '2027-01-01'}
+- id: gr20
+  name: GR20 (Fra li monti)
+  series: independent
+  place: Calenzana to Conca, across Corsica from north to south
+  country: France
+  continent: europe
+  km: [180]
+  distances: 180 km (112 miles) in 16 stages of one a day, with an average of about 7 hours' walking each, per Visit Corsica; the regional park lists the 16 stages from Calenzana to Conca
+  terrain: [mountain]
+  format: single
+  month: [6, 7, 8, 9, 10]
+  entry: [huts]
+  entry_note: The Parc naturel régional de Corse says nights in its refuges must be booked, including bivouac and bunk places, and wild camping is banned; in 2026 the refuges were staffed from 16 May to 4 October. No one may set off from Calenzana after 11am. Fires and smoking are banned from 15 June to 30 September, and when fire risk is severe the massifs can be closed to the public. The Cirque de la Solitude on stage 4 is closed to the public by prefectoral and municipal order. Visit Corsica says the route is passable in good conditions from June to mid-October.
+  note: A high mountain traverse waymarked in white and red, sleeping in stone refuges. Visit Corsica says it is for experienced hikers and calls it one of the most difficult altitude trails in Europe; outside summer its highest part is often under snow. The park warns that early-season snow on stage 7 can call for crampons, a rope and an ice axe.
+  link: {label: 'Parc naturel régional de Corse: GR20 Fra li monti (French)', url: 'https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti', checked: '2027-01-01'}
+  more:
+  - {label: 'Visit Corsica: Hiking and the mountains', url: 'https://www.visit-corsica.com/en/Explore-Corsica/Our-inspirations/Sports-inspiration/Hiking-and-the-mountains', checked: '2027-01-01'}
+- id: westweg
+  name: Westweg
+  series: independent
+  place: Pforzheim to Basel along the heights of the Black Forest
+  country: Germany
+  continent: europe
+  km: [285]
+  distances: Just under 285 km (177 miles) in 11 to 14 stages, per the Schwarzwaldverein, which gives 280 km and 285 km for its two variants; after seven stages the route splits at Kalte Herberge into western and eastern variants of four stages each to Basel
+  climb: 7,889 m (25,883 ft) of ascent on the western variant
+  terrain: [hills, mountain]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. Waymarked with a red diamond. Black Forest Tourism points to multi-day packages with luggage transfer through westweg.info. Neither page we opened showed a closure or diversion.
+  note: A ridge walk first signposted by the Schwarzwaldverein in 1900. It crosses the Hornisgrinde, Schliffkopf, Brend, Feldberg (at 1,487 m, or 4,879 ft, the highest point), Herzogenhorn, Belchen and Blauen. Black Forest Tourism says it was reworked as a certified "Qualitätsweg Wanderbares Deutschland" and counts it among the Top Trails of Germany.
+  link: {label: 'Schwarzwaldverein: Westweg (German)', url: 'https://www.schwarzwaldverein.de/natursport-und-wege/fernwanderwege/westweg/', checked: '2027-01-01'}
+  more:
+  - {label: 'Schwarzwald Tourismus: Der Westweg, ein Schwarzwaldklassiker (German)', url: 'https://www.schwarzwald-tourismus.info/schwarzwald/online-magazin/geschichten-aus-dem-schwarzwald/wandern/der-westweg-ein-schwarzwaldklassiker', checked: '2027-01-01'}
+- id: alta-via-2-dolomites
+  name: Alta Via 2 (Dolomites High Route no. 2)
+  series: independent
+  place: Brixen/Bressanone, South Tyrol, to Feltre, Veneto
+  country: Italy
+  continent: europe
+  km: [151.5]
+  distances: 'Figures differ on South Tyrol''s official tourism site: the route page gives 151.5 km (94 miles) in 15 stages, and its Dolomites high routes overview gives 185 km (115 miles) in 15 days'
+  climb: 11,723 m (38,461 ft) of ascent and 12,741 m (41,801 ft) of descent; highest point 3,152 m (10,341 ft)
+  terrain: [mountain]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. Nights are spent at mountain huts (rifugi) or bivouacs, but the pages give no booking rules. The overview lists grade III scrambles and a glacier stage on the Marmolada; several stages use fixed ropes, including the Pisciadú via ferrata, rated medium but with a vertical wall and a suspended rope bridge, and days 9 and 14 have exposed passages.
+  note: A north-to-south hut-to-hut crossing of the Dolomites, from the Plose above Brixen through the Odle/Geisler and Puez groups, over the Sella massif to Piz Boé, past the Marmolada and on to Feltre on the Piave. Huts on the way include Genova, Puez, Pisciadú, Boé, Castiglioni Marmolada, Mulaz, Pedrotti, Treviso and Dal Piaz. The route page says it was one of the first of the ten official Dolomites high routes to be described and signposted.
+  link: {label: 'South Tyrol (suedtirol.info): Dolomites High Route no. 2', url: 'https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi63d5c77da2c96f12f5f5eb20be9f1a4c.dolomites-high-route-n--2.plose-plose', checked: '2027-01-01'}
+  more:
+  - {label: 'South Tyrol (suedtirol.info): Dolomites high mountain trails', url: 'https://www.suedtirol.info/en/en/experiences-and-events/nature/special-hikes/dolomites-high-mountain-trails', checked: '2027-01-01'}
+- id: carian-trail
+  name: Carian Trail
+  series: independent
+  place: Muğla province, from the Bozburun and Datça peninsulas by Gökova Bay to Inner Caria
+  country: Türkiye
+  continent: asia
+  km: [850]
+  distances: 850 km (528 miles) in four main parts plus an extra section around Muğla, per GoTürkiye
+  terrain: [coast, hills, mountain]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. GoTürkiye's pages give no details of waymarking, beds or the best season, so plan with care.
+  note: A walking trail through ancient Caria, today's Muğla and its surroundings. It covers the Bozburun Peninsula south of Marmaris, the protected scrub and forest of the Datça Peninsula, Gökova Bay from Akyaka, and Inner Caria by the shores of Lake Bafa and the foothills of Mount Latmos. GoTürkiye describes mountainous ground, partly forested and partly rocky, with valleys and village roads along the way.
+  link: {label: 'GoTürkiye: Carian Trail walking route guide', url: 'https://goturkiye.com/walking/carian-trail', checked: '2027-01-01'}
+  more:
+  - {label: 'GoTürkiye: Carian Trail and Lycian Way route', url: 'https://goturkiye.com/routes/hiking-route-carian-trail-and-lycian-way', checked: '2027-01-01'}
+- id: jirisan-dulle-gil
+  name: Jirisan Dulle-gil (Jirisan Trail)
+  series: independent
+  place: A loop around Jirisan through Namwon, Gurye, Hadong, Sancheong and Hamyang
+  country: South Korea
+  continent: asia
+  km: [295]
+  distances: 295 km (183 miles) in 21 sections, per the trail's own site; VisitKorea gives one section, Inwol to Geumgye, as 20.5 km (12.7 miles) and about 10 hours
+  terrain: [hills, lowland]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. VisitKorea lists the Inwol to Geumgye section as open all year round and suggests it as a two-day trip with one night.
+  note: A ring of old roads, passes, forest paths, riverside paths and village lanes around Jirisan, crossing three provinces (Jeonbuk, Jeonnam and Gyeongnam) and passing more than 120 villages. The full ring first opened in May 2012. The trail's own site calls it a path of people and life, reflection and pilgrimage.
+  link: {label: 'Jirisan Trail: About the Jirisan Trail (Korean)', url: 'https://jirisantrail.kr/wp/?page_id=2760', checked: '2027-01-01'}
+  more:
+  - {label: 'VisitKorea: Jirisan Trail course, Inwol to Geumgye', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=191397', checked: '2027-01-01'}
+- id: kumano-kodo-iseji
+  name: Kumano Kodo Iseji
+  series: pilgrim
+  place: Ise Jingu to the Kumano shrines, down the east coast of the Kii Peninsula
+  country: Japan
+  continent: asia
+  km: [170]
+  distances: About 170 km (106 miles), one to two weeks for the full length, per the Tanabe City Kumano Tourism Bureau; a northern section of about 70 km (43 miles) and a central section of about 75 km (47 miles) lead to two southern options
+  terrain: [lowland, hills, coast]
+  format: single
+  entry: [any]
+  entry_note: No permit is mentioned on the official pages we opened. Many of the shorter passes work as day hikes because trailheads are often near train stations. For places to stay, the bureau points to its Kumano Travel reservation service.
+  note: The eastern pilgrim road to Kumano follows river plains and valleys south from the Ise Grand Shrine, passing Meki-toge, then crosses a string of passes, many lined with cobblestones, such as Nisaka-toge and Tsuzura-toge, along a coast of dramatic inlets. The central section is the core of the route's UNESCO World Heritage listing. In the south the coastal Hamakaido includes about 25 km (16 miles) of gravel beach to Kumano Hayatama Taisha, and the inland Hongudo passes the Maruyama Senmaida rice terraces on its way to Kumano Hongu Taisha.
+  link: {label: 'Tanabe City Kumano Tourism Bureau: Iseji', url: 'https://www.tb-kumano.jp/en/kumano-kodo/iseji/', checked: '2027-01-01'}
+- id: tsitsikamma-trail
+  name: Tsitsikamma Trail
+  series: independent
+  place: Nature's Valley to Storms River (the bridge or the village)
+  country: South Africa
+  continent: africa
+  km: [62.3]
+  distances: 62.3 km (38.7 miles) one way over six days and five nights, per MTO Forestry's booking page for its full route; the first hut is a 3.5 km (2.2 mile) walk from Nature's Valley Rest Camp
+  terrain: [hills, mountain]
+  format: single
+  entry: [huts]
+  entry_note: Booked through MTO Forestry's online booking page; only paying guests are allowed and the minimum age is 12. You sleep in five huts (Kalander, Bloukrans, Keurbos, Heuningbos and Sleepkloof) with basic cooking pots and braai (barbecue) grids; firewood is supplied except at Kalander on the first night, and you bring a sleeping bag. Optional porterage (slackpacking) of up to 30 kg (66 lb) per hiker a day must be arranged before the hike and is not available to the first hut. MTO lists the trail as open all year and warns of difficult river crossings in rain.
+  note: A one-way hut-to-hut walk through indigenous Afromontane forest and mountain fynbos, with old river gorges and many streams to cross. Each hut has its own access route with safe parking at the start, so shorter versions of two to five days are also possible. MTO rates the fitness needed as average and the experience as intermediate.
+  link: {label: 'MTO Trails: Full Tsitsikamma 6 Day 5 Night Trail', url: 'https://mtotrails.activitar.com/services/13664', checked: '2027-01-01'}
+- id: dientes-de-navarino
+  name: Dientes de Navarino Circuit
+  series: independent
+  place: A circuit from near Puerto Williams, Navarino Island, Magallanes Region
+  country: Chile
+  continent: south-america
+  km: [50]
+  distances: 50 km (31 miles), per Chile Travel's itinerary page; its attraction page calls it a four- to five-day journey
+  terrain: [mountain]
+  format: single
+  month: [10, 11, 12, 1, 2, 3]
+  entry: [permit]
+  entry_note: Before you start, Chile Travel says hikers, guides and tour operators must make a sworn statement in person at the Carabineros (police) station in Puerto Williams, giving their itinerary and emergency contacts, and register the start and end of the trek there. The itinerary page recommends October to March and warns that some areas have no ATMs; the attraction page advises training beforehand and bringing waterproof clothing, boots, a wind-resistant tent and a good sleeping bag.
+  note: A demanding circuit over loose rock, snow and peat bog beneath the jagged Dientes peaks. It starts about 2 km (1.2 miles) from Puerto Williams over the bridge across the Róbalo River and passes Laguna del Salto, Laguna de los Dientes and Paso Virginia; on a clear day there are views of the Beagle Channel and Cape Horn. Chile Travel calls it the southernmost circuit in the world and one of the most challenging treks in South America.
+  link: {label: 'Chile Travel: Dientes de Navarino', url: 'https://chile.travel/en/attractions/dientes-de-navarino/', checked: '2027-01-01'}
+  more:
+  - {label: 'Chile Travel: Trekking Dientes de Navarino', url: 'https://www.chile.travel/en/itineraries/trekking-dientes-de-navarino/', checked: '2027-01-01'}
+- id: mountains-to-sea-trail
+  name: Mountains-to-Sea Trail
+  series: independent
+  place: Kuwohi (Clingmans Dome) in the Great Smoky Mountains to Jockey's Ridge on the Outer Banks, North Carolina
+  country: USA
+  continent: north-america
+  km: [1930]
+  distances: 'Almost 1,200 miles (about 1,930 km), per the Friends of the Mountains-to-Sea Trail''s fact sheet; its FAQ says the current route is 700 miles of trail and about 500 miles of connecting roads, and to allow three to four months for a thru-hike'
+  terrain: [mountain, hills, lowland, coast]
+  format: single
+  month: [3, 4, 5, 9, 10, 11]
+  entry: [permit]
+  entry_note: The Friends' FAQ says camping permits are required in Great Smoky Mountains National Park, and in Linville Gorge Wilderness on weekends and holidays from May 1 to October 31, but not elsewhere on the trail. There is no chain of shelters and campsites like the Appalachian Trail's, and the Friends do not condone stealth camping or trespassing. The blaze is a white circle about three inches across. The FAQ calls spring or fall the ideal time to hike.
+  note: North Carolina's state trail runs from the Smokies to the dunes of the Outer Banks, through four national parks and three national forests. Where off-road trail is not yet built, temporary routes follow back roads and bike routes, and there are optional paddling alternates on the Neuse and Yadkin rivers.
+  link: {label: 'Friends of the Mountains-to-Sea Trail: Frequently asked questions', url: 'https://mountainstoseatrail.org/the-trail/faqs/', checked: '2027-01-01'}
+  more:
+  - {label: 'Friends of the Mountains-to-Sea Trail: Facts about the trail (PDF)', url: 'https://mountainstoseatrail.org/wp-content/uploads/2021/09/MST-Fact-Sheet-Blaze-Orange-final.pdf', checked: '2027-01-01'}
+- id: sunshine-coast-trail
+  name: Sunshine Coast Trail
+  series: independent
+  place: Sarah Point on Desolation Sound to Saltery Bay, near Powell River, British Columbia
+  country: Canada
+  continent: north-america
+  km: [180]
+  distances: Over 180 km (112 miles), per Sunshine Coast Tourism, which calls it a multi-day hike
+  terrain: [coast, hills, mountain]
+  format: single
+  entry: [any]
+  entry_note: Sunshine Coast Tourism says the trail's 15 huts are first-come, first-served, many with tent sites nearby, and mentions no permit or pass; it invites optional donations to the qathet Parks and Wilderness Society. Some of the higher huts are winterized, so the trail can be walked all year. For planning, the page points to the trail's own site, sunshinecoasttrail.com.
+  note: A hut-to-hut route from the shoreline at Desolation Sound through old-growth forest and past lakes to mountaintops above Powell River. Shorter sections for a day include Mount Troubridge, Inland Lake, Confederation Lake and Appleton Canyon.
+  link: {label: 'Sunshine Coast Tourism: Sunshine Coast Trail', url: 'https://www.sunshinecoastcanada.com/things-to-do/hidden-gems/sunshine-coast-trail/', checked: '2027-01-01'}
 guides:
 - slug: planning-a-long-distance-walk
   title: Planning a long-distance walk
