@@ -8,8 +8,10 @@ segments: [learner, changer]
 level: any
 art: books
 photo_file: "File:Cmglee Cambridge Trinity College Great Court.jpg"
-photo_caption: "Great Court, Trinity College, Cambridge. Ramanujan moved into rooms at Trinity on April 30, 1914."
-photo_alt: "The Great Court of Trinity College, Cambridge."
+photo_caption: "Great Court, Trinity College, Cambridge, with its dining hall, fountain, clock tower and chapel. Ramanujan moved into rooms at Trinity on April 30, 1914."
+photo_alt: "A wide grassy court with striped lawns and gravel paths, a carved stone fountain in the middle, and old stone college buildings with a clock tower and a long chapel under a blue sky with white clouds. A few people walk in the distance."
+photo_checked: 2027-01-02
+photo_social: true  # checked 2 Jan 2027: CC BY-SA 3.0; buildings and lawns, people tiny and far off, none identifiable, no logo or artwork
 hook: "A clerk on £20 a year, a letter full of formulas and a reply from Cambridge that changed his life."
 social_card: "In January 1913 a clerk in Madras posted his mathematics to Cambridge. The reply changed his life."
 social_reviewed: "2027-01-02, Claude Sonnet (writer: Claude Opus)"
