@@ -399,8 +399,18 @@ def prepare(chs: list[dict], root: Path = ROOT, today: dt.date | None = None):
         # the countries an activity's place is in, for Build my year's "abroad" and "away" (UK area keys are lower case,
         # US states two capitals, Canadian provinces CA-xx, other countries their three-letter code as on the map)
         pcs = sorted({_place_country(pl) for pl in (c.get("places") or [])} | ({where["country"]} if where else set()))
+        # named_in (RUNBOOK §6x log, 2 Jan 2027): the title and first step name a place in this one country (Jodrell Bank,
+        # the Kennedy Space Center, Leicester's Diwali); `places` in other countries are alternatives the page mentions. Build
+        # my year then treats it as being in that country only (a West Virginian's day trip was "See the Lovell Telescope at
+        # Jodrell Bank"); its page, map and nearby lists keep every place. Only where the title itself names the place.
+        ypl = None
+        if "named_in" in c:
+            ni = c["named_in"]
+            assert isinstance(ni, str) and ni in pcs and len(pcs) > 1, f"challenge {cid}: named_in must be one of the countries of its places, and it needs places in another country too"
+            ypl = [pl for pl in (c.get("places") or []) if _place_country(pl) == ni]
+            pcs = [ni]
         out.append({
-            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}), **({"with": sorted(({c["part_of"]} if c.get("part_of") else set()) | part_in.get(cid, set()))} if c.get("part_of") or cid in part_in else {}), **({"lead_local": lead_local} if lead_local is not None else {}),
+            "id": cid, "title": c["title"], "category": c["category"], "kind": kind, "effort": c["effort"], "time": c["time"], "cost": c["cost"], "regions": list(c.get("regions") or []), "pcs": pcs, **({"try": tr} if tr else {}), **({"min_days": md} if md else {}), **({"coast": True} if c.get("coast") else {}), **({"with": sorted(({c["part_of"]} if c.get("part_of") else set()) | part_in.get(cid, set()))} if c.get("part_of") or cid in part_in else {}), **({"lead_local": lead_local} if lead_local is not None else {}), **({"yplaces": ypl} if ypl is not None else {}),
             "when": sorted(when), "when_from": when_from, "season": c.get("season", ""),
             "lead_weeks": lead, "strands": strands, "event": ({"id": ev["id"], "name": ev["name"], "weeks": ev["weeks"], "min_weeks": ev["min_weeks"], "prerequisite": ev["prerequisite"], "key": ev["key"], "levels": ev["levels"]} if ev else None),
             "dates": dates.get(cid), "place_tied": bool(c.get("places")), "places": list(c.get("places") or []),

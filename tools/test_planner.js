@@ -1977,4 +1977,28 @@ t('first steps speak to US readers too, where a US reader is offered the activit
   assert.strictEqual(byId['try-glassblowing'].cost, 'mid', 'glassblowing: its own table lists £155 to £500 for a beginner, not over £500');
 });
 
+t('named_in (2 Jan 2027): an activity named for a place in one country is offered only there, or abroad', () => {
+  const jb = byId['visit-jodrell-bank'], ksc = byId['visit-kennedy-space-center'], dl = byId['see-diwali-in-leicester'], met = byId['get-rush-tickets-at-the-met-opera'], sk = byId['tour-a-sake-brewery-in-japan'];
+  assert.deepStrictEqual([jb.pcs, ksc.pcs, dl.pcs, met.pcs, sk.pcs], [['GB'], ['US'], ['GB'], ['US'], ['JPN']]);
+  assert.deepStrictEqual(jb.yplaces, ['north-west']); assert.ok(jb.places.includes('WV'), 'its page keeps every place');
+  const year = (C, area, where, list) => {
+    const months = {}; for (let m = 1; m <= 12; m++) months['2027-' + String(m).padStart(2, '0')] = { where };
+    return P.suggestYear(list, { country: C, area, interests: ['explore', 'connect', 'eat'], pace: 'most', months, start: '2027-01' }, { today: '2027-01-01', seed: 'n' });
+  };
+  const got = r => r.months.map(x => (x.pick || x.nearest || {}).id).filter(Boolean);
+  const five = [jb, ksc, dl, met, sk];
+  // a West Virginian's day trips, and an American's year anywhere in the US: never Jodrell Bank or Leicester
+  for (const w of ['daytrip', 'home', 'any']) {
+    assert.ok(!got(year('US', 'WV', w, five)).some(id => id === jb.id || id === dl.id), 'US ' + w);
+    assert.ok(!got(year('GB', 'east-midlands', w, five)).some(id => id === ksc.id || id === met.id), 'GB ' + w);
+    assert.ok(!got(year('GB', 'east', w, five)).includes(sk.id), 'sake in Japan is not close to home in the East of England');
+  }
+  // still offered where it is, and abroad from the other country
+  assert.ok(got(year('GB', 'north-west', 'daytrip', five)).includes(jb.id));
+  assert.ok(got(year('US', 'FL', 'daytrip', five)).includes(ksc.id));
+  assert.ok(got(year('GB', 'london', 'abroad', five)).includes(ksc.id), 'a Brit can be offered the Kennedy Space Center abroad');
+  assert.ok(got(year('US', 'TX', 'abroad', five)).includes(dl.id));
+  assert.strictEqual(acts.filter(a => a.yplaces).length, 5);
+});
+
 console.log(n + ' tests passed');

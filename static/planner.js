@@ -283,7 +283,8 @@
   // Over 1 is never a day trip or a taster; over 3 is not "a weekend at most" (RUNBOOK §6x log, 26 Dec 2026: the Great Glen
   // Way, five days at least, came up as a Scot's day trip, and Queen Mary 2's seven nights as a New Yorker's)
   const oneDay = a => !(a.min_days > 1), weekendFits = a => !(a.min_days > 3);
-  const inArea = (a, A) => !!A.area && (a.places || []).includes(A.area);
+  // yplaces: for an activity named_in one country, its places there (tools/planner.py); the others are alternatives its page gives
+  const inArea = (a, A) => !!A.area && (a.yplaces || a.places || []).includes(A.area);
   // Areas with no sea coast (UK regions, US states and DC, Canadian provinces on content/map_shapes.json; the Great Lakes
   // are not the sea). Something done only at the sea (`coast`, from its own text) is not close to home there, nor an
   // afternoon or a taster (RUNBOOK §6x log, 27 Dec 2026: rockpooling and sea fishing were "close to home" in Iowa and
@@ -298,7 +299,7 @@
     GB: ['IRL', 'IMN', 'FRA', 'BEL', 'NLD', 'LUX', 'DEU', 'CHE', 'AUT', 'ITA', 'ESP', 'PRT', 'NOR', 'SWE', 'DNK', 'FIN', 'ISL', 'POL', 'CZE', 'HUN', 'SVN', 'HRV', 'GRC', 'MLT'],
     US: ['CA-BC', 'CA-AB', 'CA-SK', 'CA-MB', 'CA-ON', 'CA-QC', 'CA-NB', 'CA-NS', 'CA-PE', 'CA-NL', 'MEX'],
   };
-  const nearAbroad = (a, C) => !NEAR[C] || (a.places || []).some(p => NEAR[C].includes(p));
+  const nearAbroad = (a, C) => !NEAR[C] || (a.yplaces || a.places || []).some(p => NEAR[C].includes(p));
   const homeRegion = (a, C) => !C || (a.regions || []).some(r => r === 'anywhere' || r === (C === 'GB' ? 'uk' : 'us'));
   function whereOk(a, w, A) {
     const C = A.country, pcs = a.pcs || [];
