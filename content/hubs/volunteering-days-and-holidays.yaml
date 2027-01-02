@@ -1,0 +1,2271 @@
+# Deep hub (RUNBOOK §6u; Robin, 22 Dec 2026: "I want more activities and more hubs"; sixth of the breadth list, built 2 Jan 2027).
+# Every entry is made from an activity on the site (its own sourced `why`, a first step, its links and checked dates), so
+# nothing here is a new claim; one activity was written for it on 2 Jan 2027 (Waterway Recovery Group canal camps). The seven
+# count and turtle entries are copied from the wildlife hub. `see` is the activity's rough cost. Activities covering the UK and
+# the US are split one entry per country, each using only that country's links; notes are trimmed of the other country and of prices.
+id: volunteering-days-and-holidays
+kind: phenomenon
+see_filter: Rough cost
+see_any: Any cost
+see_dt: Start with
+link_word: source page
+show_plan: true
+bands_def: []
+slug: volunteering-days-and-holidays
+category: connect
+label: Volunteering days and holidays
+h1: 'Volunteering days and holidays: one-off days, working holidays and regular roles'
+seo_title: 'Volunteering days and holidays: beach cleans, trail crews, canal camps, national parks, museums and food banks'
+description: Ways to volunteer for a day, a week or every week, from litter picks, beach cleans, parkrun, marathons and Crisis at Christmas to canal camps, trail crews, WWOOF, Earthwatch and VSO, national park and wildlife roles, museums, heritage railways,
+  food banks and bird counts, in the UK and the US.
+lead: Try one day first, then find the role you would happily turn up for every week.
+intro:
+- Filter by kind (one-off days and events, volunteering holidays and trips, nature and animals, heritage and the arts, helping people, or counts and surveys), by region or by roughly what it will cost you. The guide below compares how much time and which
+  checks each kind of volunteering asks for.
+- Every entry comes from our own page about it, written from the organization's own page on the date shown. Roles open and close, and checks and commitments change, so read their page before you apply.
+activities:
+- volunteer-with-the-rnli
+- volunteer-with-mountain-rescue
+- volunteer-with-samaritans
+- volunteer-at-a-hospice
+- volunteer-with-citizens-advice
+- volunteer-with-refugees
+tags:
+- volunteering
+- volunteer holiday
+- working holiday
+- beach clean
+- litter pick
+- trail crew
+- canal camp
+- conservation volunteering
+- national park volunteer
+- museum volunteer
+- heritage railway
+- food bank
+- citizen science
+- bird count
+finder_title: Volunteering finder
+search_hint: Role, organization, place or country
+noun_one: a way to volunteer
+noun_many: ways to volunteer
+none_text: Nothing matches those choices yet. Try any kind or any region.
+button_text: Open the volunteering finder
+chip_text: finder and guide to choosing how to volunteer
+back_text: Find another in the volunteering finder
+review_text: not run by, or checked with, the charities, parks, museums or other organizations themselves.
+kit_text: Kit to compare before you buy
+about: We list a way to volunteer only when we have a full page about it, written from the organization's own page. Roles, commitments and checks change, so their page is the one to trust. Being listed does not mean any of them endorses this site.
+safety: Outdoor and hands-on roles mean lifting, tools, rough ground and weather. Follow the briefing and wear the kit the organizer gives you, do only the tasks you have been shown, and tell the organizer about any health condition before you start. In
+  an emergency call 999 in the UK or 911 in the US.
+facets:
+  continent:
+    europe: UK and Europe
+    north-america: North America
+    world: Trips worldwide
+    anywhere: Anywhere, or from home
+  type:
+    days: One-off days and events
+    holidays: Volunteering holidays and trips
+    nature: Nature, animals and the outdoors
+    heritage: Heritage, museums and the arts
+    people: Helping people
+    counts: Counts and surveys you can join
+  see:
+    free: Free or mostly free
+    low: Under £100 / $130
+    mid: £100 to £500 / $130 to $650
+    high: Over £500 / $650
+events:
+- id: litter-pick-uk
+  name: Organise a litter pick on your street
+  type: days
+  place: Your own street or park, anywhere in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Read the Keep Britain Tidy litter-picking essentials guide, then contact your council in advance to borrow kit and agree where the full bags will be collected.
+  note: A litter pick is about the simplest piece of civic organizing there is, since it needs only a picker, a bag, strong gloves and a patch of ground. Keep Britain Tidy says many councils will lend equipment if asked.
+  activity: organise-a-litter-pick
+  link:
+    label: Keep Britain Tidy litter-picking essentials guide
+    url: https://www.keepbritaintidy.org/litter-picking-essentials
+    checked: '2026-10-08'
+- id: litter-pick-us
+  name: Join or lead a cleanup for the Great American Cleanup
+  type: days
+  place: Local Keep America Beautiful affiliates across the US
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Use the Keep America Beautiful "Find a cleanup" tool, or contact your local affiliate in advance to borrow kit and agree where the full bags go.
+  note: Keep America Beautiful runs the Great American Cleanup through local affiliates. A cleanup needs only a picker, a bag, strong gloves and a patch of ground.
+  activity: organise-a-litter-pick
+  link:
+    label: Keep America Beautiful Great American Cleanup programme page
+    url: https://kab.org/our-signature-programs/great-american-cleanup/
+    checked: '2026-10-08'
+- id: beach-clean-uk
+  name: Beach cleans round the UK coast
+  type: days
+  place: Beaches across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Search the Marine Conservation Society's Find a beach clean directory or the Surfers Against Sewage map, and read the listing to see what kit is provided.
+  note: A beach clean is also a survey, because volunteers record what they pick up and the tallies feed long-running databases of marine litter. The Marine Conservation Society gathers those records for UK beaches.
+  activity: join-a-beach-clean
+  link:
+    label: Marine Conservation Society, find a beach clean (UK directory)
+    url: https://www.mcsuk.org/what-you-can-do/join-a-beach-clean/find-a-beach-clean/
+    checked: '2026-12-27'
+  more:
+  - label: Marine Conservation Society, the Great British Beach Clean
+    url: https://mcsuk.org/what-you-can-do/beach-clean/gbbc/
+    checked: '2026-12-27'
+  - label: Surfers Against Sewage, Million Mile Clean (find a clean or register your own)
+    url: https://www.sas.org.uk/beach-cleans
+    checked: '2026-12-27'
+  - label: Keep Britain Tidy, Great British Spring Clean
+    url: https://www.keepbritaintidy.org/great-british-spring-clean-welcome
+    checked: '2026-12-27'
+- id: beach-clean-us
+  name: Coastal cleanups in the US
+  type: days
+  place: Beaches and waterways across the US, such as California Coastal Cleanup Day
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look at your state's coastal cleanup page or find a Surfrider chapter, and check whether you need to sign up or a waiver first.
+  note: A beach clean is also a survey, because volunteers record what they pick up and the tallies feed long-running databases of marine litter. The International Coastal Cleanup gathers those records from shores and waterways around the world.
+  activity: join-a-beach-clean
+  link:
+    label: California Coastal Commission, California Coastal Cleanup Day (cleanup map)
+    url: https://coastal.ca.gov/publiced/ccd/ccd.html
+    checked: '2026-12-27'
+  more:
+  - label: Surfrider Foundation, Beach Cleanup Program (join, data card, solo cleanups)
+    url: https://cleanups.surfrider.org/
+    checked: '2026-12-27'
+  - label: Massachusetts Office of Coastal Zone Management, COASTSWEEP safety guidelines
+    url: https://www.mass.gov/info-details/coastsweep-guidelines-cleanup-safety-and-proper-materials-handling
+    checked: '2026-12-27'
+- id: habitat-build-day
+  name: A build day with Habitat for Humanity
+  type: days
+  place: Local Habitat affiliates across the US
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Search for your local Habitat by ZIP code, then read its volunteer FAQ for its minimum age, waiver and what to bring.
+  note: Habitat for Humanity builds and repairs homes with volunteer labor, so a day on site means working on a house a family will live in, with no building experience needed. You can join a local build day, a ReStore shift or a Women Build or Veterans
+    Build event.
+  activity: build-with-habitat
+  link:
+    label: Habitat for Humanity volunteer page (official)
+    url: https://www.habitat.org/volunteer
+    checked: '2026-11-30'
+  more:
+  - label: Find your local Habitat or ReStore (ZIP search)
+    url: https://www.habitat.org/volunteer/near-you/find-your-local-habitat
+    checked: '2026-11-30'
+  - label: Women Build (Habitat for Humanity)
+    url: https://habitat.org/volunteer/near-you/women-build
+    checked: '2026-11-30'
+  - label: Veterans Build (Habitat for Humanity)
+    url: https://www.habitat.org/volunteer/near-you/veterans-build
+    checked: '2026-11-30'
+- id: parkrun-volunteer
+  name: Volunteer at your local parkrun
+  type: days
+  place: parkrun events across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Register free with parkrun, then email your local event team to go on the roster, or turn up on the morning and offer to help.
+  note: Every parkrun is put on by volunteers, from the marshals on the course to the timekeepers and barcode scanners at the finish, and in a February 2026 talk parkrun said more than 30,000 people had volunteered at UK events in a single recent weekend.
+    Everyone registered with parkrun can volunteer, and most roles need no skills or experience.
+  activity: volunteer-at-parkrun
+  link:
+    label: parkrun volunteering presentation (Dan McVeigh, parkrun, February 2026)
+    url: https://www.britishrowing.org/wp-content/uploads/2026/02/Volunteering-at-parkrun-Capacity-Unlocked-British-Rowing-Club-Leader-Conference-2026.pdf
+    checked: '2026-11-20'
+  more:
+  - label: Hillingdon Council, junior parkrun volunteer roles explained
+    url: https://www.hillingdon.gov.uk/parkrun-volunteers
+    checked: '2026-11-20'
+- id: marathon-volunteer-uk
+  name: Volunteer at the London Marathon
+  type: days
+  place: London
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Register with London Marathon Events' volunteer team, or sign up with a charity that runs a cheer point; apply early, because registration opens months before race day.
+  note: Big-city marathons run on volunteers who hand out water, marshal the course, look after kit bags and put medals round finishers' necks, and you see the whole race from the inside. You need no running experience.
+  activity: volunteer-at-a-marathon
+  link:
+    label: 'London Marathon Events: volunteer'
+    url: https://www.londonmarathonevents.co.uk/london-marathon-events/volunteer
+    checked: '2026-12-07'
+  more:
+  - label: 'Cancer Research UK: event volunteer, TCS London Marathon Sunday 2027'
+    url: https://www.cancerresearchuk.org/get-involved/volunteer/event-volunteer-2027-tcs-london-marathon-sunday
+    checked: '2026-12-07'
+- id: marathon-volunteer-us
+  name: Volunteer at the Boston or Chicago Marathon
+  type: days
+  place: Boston and Chicago
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Register on the race's own volunteer page; Chicago takes online registration only, with no walk-ups, and some Boston race-day shifts begin at about 4:15 am.
+  note: Big-city marathons run on volunteers who hand out water, marshal the course, look after kit bags and put medals round finishers' necks, and you see the whole race from the inside. You need no running experience.
+  activity: volunteer-at-a-marathon
+  link:
+    label: 'B.A.A.: volunteer at the Boston Marathon'
+    url: https://www.baa.org/races/boston-marathon/volunteer
+    checked: '2026-12-07'
+  more:
+  - label: 'Bank of America Chicago Marathon: volunteers'
+    url: https://www.chicagomarathon.com/get-involved/volunteers/
+    checked: '2026-12-07'
+- id: crisis-at-christmas
+  name: Volunteer with Crisis at Christmas
+  type: days
+  place: London, and Skylight centres in England, Scotland and Wales
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Sign up on the Crisis volunteering site and apply for a role; once approved, book your shifts (most London roles ask for at least two).
+  note: Each Christmas the homelessness charity Crisis runs services for people with nowhere to go, in London hotels and day centres and at its Skylight centres in England, Scotland and Wales. Volunteers welcome guests, prepare and serve meals, and help
+    with hampers and advice.
+  activity: volunteer-at-crisis-at-christmas
+  link:
+    label: Crisis "Volunteer at Christmas" page (UK homelessness charity)
+    url: https://www.crisis.org.uk/get-involved/volunteer/volunteer-at-christmas/
+    checked: '2026-11-19'
+  when: Christmas, with applications opening in October
+  more:
+  - label: Crisis at Christmas in London (venues, roles, dates)
+    url: https://www.crisis.org.uk/get-involved/volunteer/volunteer-at-christmas/volunteer-at-christmas-in-london/
+    checked: '2026-11-19'
+- id: festival-steward-uk
+  name: Steward a music festival with Oxfam
+  type: days
+  place: UK festivals such as Glastonbury
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Read the Oxfam Festivals stewarding FAQs for the shifts and the deposit, and register before applications open, as places go first come, first served.
+  note: Volunteer stewards check wristbands at the gate, patrol campsites and arenas and staff the accessibility platforms, and in return they get into the festival with time off to enjoy it. Oxfam alone sends volunteers to more than 35 weekend festivals
+    and day events each summer.
+  activity: steward-a-festival
+  link:
+    label: Oxfam Festivals volunteering site (Oxfam GB)
+    url: https://festivals.oxfam.org.uk/
+    checked: '2026-12-31'
+  when: Summer
+  more:
+  - label: 'Oxfam Festivals: stewarding FAQs (shifts, deposits, training)'
+    url: https://festivals.oxfam.org.uk/info/frequently-asked-questions/questions-about-stewarding/
+    checked: '2026-12-31'
+  - label: 'Greenpeace UK: volunteering at Glastonbury'
+    url: https://www.greenpeace.org.uk/volunteering/volunteering-at-festivals/glastonbury/
+    checked: '2026-12-31'
+- id: festival-steward-us
+  name: Volunteer shifts at a US music festival
+  type: days
+  place: Festivals such as Telluride Bluegrass and New Orleans Jazz Fest
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Read your chosen festival's volunteer page to see the shifts, any deposit and what you get.
+  note: Volunteers check wristbands at the gate, patrol campsites and arenas and staff the accessibility platforms. In the US, festivals such as Telluride Bluegrass and New Orleans Jazz Fest trade festival entry for a set number of shifts.
+  activity: steward-a-festival
+  link:
+    label: 'Planet Bluegrass: Telluride Bluegrass Festival volunteers'
+    url: https://bluegrass.com/telluride/get-involved/volunteers
+    checked: '2026-12-31'
+  when: Summer
+  more:
+  - label: New Orleans Jazz & Heritage Festival 2025 volunteer application packet (PDF)
+    url: https://www.nojazzfest.com/downloads/2025-Volunteer-Application-Packet.pdf
+    checked: '2026-12-31'
+  - label: 'Ultra Music Festival: volunteer with Clean Vibes (Miami)'
+    url: https://ultramusicfestival.com/volunteer
+    checked: '2026-12-31'
+- id: folk-festival-volunteer-uk
+  name: Volunteer at a folk festival
+  type: days
+  place: UK folk festivals such as Shrewsbury and FolkEast in Suffolk
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Find the festival's stewarding page (many open applications in the new year), check the hours, any deposit and the minimum age, and wait to hear back before buying a ticket.
+  note: Many folk and jazz festivals run their own volunteer teams, and a few shifts can earn you a weekend pass and a camping pitch. The deal differs a lot between festivals, so read the small print first.
+  activity: volunteer-at-a-folk-or-jazz-festival
+  link:
+    label: 'Shrewsbury Folk Festival: apply to be a steward'
+    url: https://shrewsburyfolkfestival.co.uk/more/volunteer-stewards/apply-to-be-a-steward-2025
+    checked: '2026-11-26'
+  more:
+  - label: 'FolkEast: stewarding information 2026 (Suffolk)'
+    url: https://www.folkeast.co.uk/stewarding-information-1
+    checked: '2026-11-26'
+- id: folk-jazz-volunteer-us
+  name: Volunteer at a folk or jazz festival
+  type: days
+  place: US festivals such as the Philadelphia Folk Festival and Monterey Jazz Festival
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Find the festival's volunteer page, check the hours, any fee and the minimum age, and wait to hear back before buying a ticket.
+  note: Many folk and jazz festivals run their own volunteer teams, and a few shifts can earn you a weekend pass and a camping pitch. In the US some charge volunteers a fee, so read the small print first.
+  activity: volunteer-at-a-folk-or-jazz-festival
+  link:
+    label: 'Philadelphia Folk Festival: volunteers'
+    url: https://folkfest.org/volunteers
+    checked: '2026-11-26'
+  more:
+  - label: 'Monterey Jazz Festival: volunteer FAQs'
+    url: https://montereyjazz.org/festival/volunteer-faqs/
+    checked: '2026-11-26'
+- id: lambing-uk
+  name: Help out on a farm at lambing time
+  type: days
+  place: Sheep farms and agricultural colleges in the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Start looking in winter. If you have never handled sheep, book a one-day course first, such as Plumpton College's or SRUC's. Anyone who is pregnant should not take part.
+  note: Lambing is the few weeks each spring when a sheep farm needs every pair of hands, for feeding, bedding, checking ewes and helping with twin and triplet births. You can volunteer for a week on a farm, take a one-day lambing course at an agricultural
+    college, or join a farm's regular livestock volunteers.
+  activity: volunteer-at-lambing
+  link:
+    label: 'Plumpton College: lambing practical one-day course'
+    url: https://www.plumpton.ac.uk/courses/lambing-practical-one-day-course-60
+    checked: '2026-11-22'
+  when: Spring
+  more:
+  - label: 'SRUC: lambing course (Barony)'
+    url: https://www.sruc.ac.uk/short-courses-and-professional-development/lambing/
+    checked: '2026-11-22'
+  - label: 'Slade Farm Organics, Vale of Glamorgan: farm volunteering'
+    url: https://sladefarmorganics.com/farm-volunteering
+    checked: '2026-11-22'
+- id: lambing-us
+  name: Learn lambing at a university extension workshop
+  type: days
+  place: Extension services such as the University of Wisconsin and UC Hopland in California
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Look for a lambing workshop through a university extension service (the two linked here were 2026 dates), then ask a farm about hours and food. Anyone who is pregnant should not take part.
+  note: Lambing is the few weeks each spring when a sheep farm needs every pair of hands, for feeding, bedding, checking ewes and helping with twin and triplet births. University extension services run hands-on lambing workshops for people new to sheep.
+  activity: volunteer-at-lambing
+  link:
+    label: 'University of Wisconsin Extension: sheep lambing workshop at Four Winds Farm'
+    url: https://livestock.extension.wisc.edu/2026/01/21/four-winds-farm-to-host-hands-on-lambing-school-in-fitchburg-on-march-28
+    checked: '2026-11-22'
+  when: Spring
+  more:
+  - label: 'UC Hopland Research and Extension Center, California: Lambing School'
+    url: https://www.ucanr.edu/rec/hopland-research-and-extension-center/event/lambschool26
+    checked: '2026-11-22'
+- id: trail-crew-uk
+  name: Path work with a trail crew
+  type: days
+  place: National Trails, the Lake District and The Conservation Volunteers
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Try a free day project with The Conservation Volunteers, or contact the National Trail or national park near you about path maintenance days.
+  note: Trail crews do the work walkers rarely notice, clearing drains, building steps and bridges and fixing eroded paths with hand tools so that a trail lasts. In the Lake District, Fix the Fells volunteers train in path maintenance, navigation and outdoor
+    first aid before looking after upland paths.
+  activity: volunteer-on-trail-maintenance
+  link:
+    label: 'The Conservation Volunteers: South East day projects'
+    url: https://www.tcv.org.uk/southeast/volunteer-south-east/day-projects/
+    checked: '2026-12-06'
+  more:
+  - label: 'Lake District National Park: Fix the Fells volunteer'
+    url: https://www.lakedistrict.gov.uk/caringfor/volunteering/volunteer-roles/fix-the-fells-volunteer
+    checked: '2026-12-06'
+  - label: 'National Trails: volunteers on the Pennine Way'
+    url: https://nationaltrail.co.uk/en_GB/?p=218789
+    checked: '2026-12-06'
+- id: trail-crew-us
+  name: Appalachian Trail crews
+  type: days
+  place: The Appalachian Trail
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Search the Appalachian Trail Conservancy's volunteer platform for a crew or local maintaining club.
+  note: Trail crews do the work walkers rarely notice, clearing drains, building steps and bridges and fixing eroded paths with hand tools so that a trail lasts. Beginners are welcome on Appalachian Trail Conservancy crews.
+  activity: volunteer-on-trail-maintenance
+  link:
+    label: 'Appalachian Trail Conservancy: trail crews'
+    url: https://appalachiantrail.org/get-involved/volunteer/trail-crews/
+    checked: '2026-12-06'
+- id: canal-towpath-uk
+  name: Towpath Taskforce days on the canals
+  type: days
+  place: Canals in England and Wales, and Scottish Canals
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Search the Canal & River Trust's volunteer opportunities for a team near you, and tell the team before you turn up.
+  note: Canal volunteering is mostly towpath work you can see the next morning, from painting lock gates and cutting back vegetation to clearing litter out of the water. The Canal & River Trust says its Towpath Taskforce days need no skills or training.
+  activity: volunteer-on-a-canal
+  link:
+    label: 'Canal & River Trust: Towpath Taskforce'
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer/towpath-taskforce
+    checked: '2026-12-06'
+  more:
+  - label: 'Canal & River Trust: ways to volunteer'
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer
+    checked: '2026-12-06'
+  - label: 'Scottish Canals: volunteering'
+    url: https://www.scottishcanals.co.uk/business-governance/careers/volunteering-with-scottish-canals
+    checked: '2026-12-06'
+- id: canal-towpath-us
+  name: Level Walkers and community days on the C&O Canal
+  type: days
+  place: The C&O Canal and the Erie Canal, New York
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Join the C&O Canal Association and apply to be a Level Walker, or look at the New York State Canal Corporation's volunteer programs.
+  note: On the C&O Canal you can adopt a 2 to 3 mile (about 3 to 5 km) stretch of towpath and walk it a few times a year as a Level Walker, or come to a Canal Community Day. In New York, the Canal Corporation runs Adopt-a-Trail and Water Trail Stewardship
+    programs on the Erie Canal.
+  activity: volunteer-on-a-canal
+  link:
+    label: 'C&O Canal Association: what is a Level Walker?'
+    url: https://candocanal.org/?p=381
+    checked: '2026-12-06'
+  more:
+  - label: 'C&O Canal Trust: ways to volunteer'
+    url: https://www.canaltrust.org/2025/03/ways-to-volunteer-with-the-co-canal-trust/
+    checked: '2026-12-06'
+  - label: 'New York State Canal Corporation: volunteer programs'
+    url: https://canals.ny.gov/Trails/Trail-Programs/Volunteer-Programs
+    checked: '2026-12-06'
+- id: canal-camps
+  name: A week on a Waterway Recovery Group canal camp
+  type: holidays
+  place: Waterway restoration sites in England and Wales
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Watch the Waterway Recovery Group working holidays page for the 2027 Canal Camps, which it says will be announced early in the new year; volunteers must be over 18.
+  note: Waterway Recovery Group volunteers work on waterway restoration projects on week-long working holidays, learning skills from bricklaying and stonework to operating excavators and dumpers. Food and basic shared accommodation, usually in a village hall
+    or scout hut, are included.
+  activity: go-on-a-canal-camp
+  link:
+    label: Waterway Recovery Group, working holidays
+    url: https://waterways.org.uk/waterways/sites/waterway-recovery-group/working-holidays
+    checked: '2027-01-02'
+  more:
+  - label: Waterway Recovery Group (on the Inland Waterways Association's site)
+    url: https://www.waterways.org.uk/wrg/
+    checked: '2027-01-02'
+- id: conservation-holiday-scotland
+  name: Residential volunteering on Scotland's nature reserves
+  type: holidays
+  place: National Nature Reserves in Scotland
+  country: UK
+  continent: europe
+  see:
+  - mid
+  see_note: Decide how long you can go for, and apply early.
+  note: A conservation working holiday swaps sightseeing for trail building, tree planting or wildlife surveys with a small crew. In Scotland, NatureScot takes residential volunteers on its National Nature Reserves for placements of at least two months.
+  activity: go-on-a-conservation-working-holiday
+  link:
+    label: NatureScot, residential volunteering on National Nature Reserves
+    url: https://www.nature.scot/doc/your-nature-residential-volunteering-scotlands-national-nature-reserves
+    checked: '2026-11-20'
+- id: volunteer-vacations-us
+  name: American Hiking Society Volunteer Vacations
+  type: holidays
+  place: Trail and conservation trips across the US
+  country: US
+  continent: north-america
+  see:
+  - mid
+  see_note: Check the activity rating and what you must bring, and book early.
+  note: An American Hiking Society Volunteer Vacation swaps sightseeing for trail work with a small crew; a trip in June 2026 lasted four days, and trips ask you to bring a tent and sleeping bag.
+  activity: go-on-a-conservation-working-holiday
+  link:
+    label: American Hiking Society, Volunteer Vacation at Greenbelt Park, Maryland (June 2026 trip, now passed)
+    url: https://americanhiking.org/volunteer-vacation-trip/take-transit-to-trails-and-visit-the-nations-capital-for-its-250th-year-md/
+    checked: '2026-11-20'
+- id: earthwatch
+  name: Earthwatch citizen-science expeditions
+  type: holidays
+  place: Research sites worldwide, from Costa Rica to Arizona
+  country: Worldwide
+  continent: world
+  see:
+  - high
+  see_note: Read each expedition's physical requirements page; Earthwatch says some trips fill a year or more ahead.
+  note: On an Earthwatch expedition you work as a field assistant for a research team, walking a Costa Rican beach at night for nesting sea turtles or checking nest cavities for owls in Arizona. No experience is needed, the scientists train you on arrival,
+    and most trips last one to two weeks.
+  activity: join-an-earthwatch-expedition
+  link:
+    label: 'Earthwatch Expeditions: about the trips'
+    url: https://www.nathab.com/earthwatch-expeditions/about
+    checked: '2026-11-26'
+  more:
+  - label: 'Earthwatch: frequently asked questions'
+    url: https://earthwatch.org/about/FAQs
+    checked: '2026-11-26'
+- id: wwoof-uk
+  name: 'WWOOF UK: stays on organic farms'
+  type: holidays
+  place: Organic farms and smallholdings across the UK
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Join WWOOF UK (a membership lasts a year and covers that country only), then search hosts and agree hours and dates before you travel.
+  note: WWOOF began in 1971, when a London secretary, Sue Coppard, set up "Working Weekends on Organic Farms." Today you join a national WWOOF group for a small yearly fee, then arrange stays with organic hosts who give you three meals a day and a bed
+    in return for a few hours' help on the land.
+  activity: go-wwoofing
+  link:
+    label: WWOOF UK
+    url: https://wwoof.org.uk/
+    checked: '2026-12-22'
+- id: wwoof-usa
+  name: 'WWOOF-USA: stays on organic farms'
+  type: holidays
+  place: Organic farms across the US
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Join WWOOF-USA (a membership lasts a year and covers that country only), then search hosts by place, lodging and length of stay.
+  note: Through WWOOF you join a national group for a small yearly fee, then arrange stays with organic hosts who give you three meals a day and a bed in return for a few hours' help on the land.
+  activity: go-wwoofing
+  link:
+    label: 'WWOOF-USA: find a host farm and join'
+    url: https://go.wwoofusa.org
+    checked: '2026-12-22'
+- id: wwoof-independents
+  name: 'WWOOF Independents: organic farms in countries with no national group'
+  type: holidays
+  place: Countries with no national WWOOF organization
+  country: Worldwide
+  continent: world
+  see:
+  - low
+  see_note: Check visa rules on official government sites before you go, and bring travel or medical insurance, as WWOOF's help center advises.
+  note: Where a country has no national WWOOF group, WWOOF Independents covers it. Hosts give you meals and a bed in return for a few hours' help on the land.
+  activity: go-wwoofing
+  link:
+    label: 'WWOOF Independents: for countries with no national WWOOF group'
+    url: https://wwoofinternational.org/independents/how-it-works/
+    checked: '2026-12-22'
+- id: vso
+  name: Skilled volunteering overseas with VSO
+  type: holidays
+  place: VSO placements in Africa and Asia
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Read VSO's volunteering FAQ (it recruits worldwide) and decide how long you could be away.
+  note: VSO places experienced professionals in Africa and Asia, in work such as teaching, health or farming, and covers accommodation, insurance and travel for the role. It asks for at least three years' experience in your field, a degree or equivalent
+    and a criminal record check.
+  activity: volunteer-overseas
+  link:
+    label: VSO, Volunteering FAQ
+    url: https://vsointernational.org/volunteering/faq
+    checked: '2026-11-28'
+  more:
+  - label: VSO, Specialists and professionals
+    url: https://www.vsointernational.org/specialists-and-professionals
+    checked: '2026-11-28'
+- id: peace-corps
+  name: Serve with the Peace Corps or Peace Corps Response
+  type: holidays
+  place: Peace Corps posts abroad (US citizens only)
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Read the Peace Corps' comparison of Volunteer and Response service and decide how long you could be away.
+  note: The US Peace Corps offers 27 months of service that starts with three months of training, or Response assignments of 6 to 12 months for people with at least five years of relevant experience.
+  activity: volunteer-overseas
+  link:
+    label: Peace Corps, Peace Corps Volunteer or Peace Corps Response
+    url: https://www.peacecorps.gov/connect/blog/peace-corps-volunteer-or-peace-corps-responsewhich-is-right-for-me/
+    checked: '2026-11-28'
+- id: turtle-nest-patrol
+  name: Sea turtle nest patrols
+  type: nature
+  place: South Carolina and Texas beaches; ARCHELON in Greece
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Find a project on the beach you can reach. South Carolina's Department of Natural Resources (SCDNR) supports projects along its coast; in Texas, the Sea Aggie Sea Turtle Patrol and Padre Island National Seashore take volunteers.
+  note: At dawn in nesting season, volunteers walk or drive the beach looking for the tracks a sea turtle left overnight, then find, mark and protect the nest. South Carolina alone has more than 30 nest protection projects with over 1,100 participants,
+    some run entirely by volunteers.
+  activity: volunteer-on-a-sea-turtle-patrol
+  link:
+    label: 'South Carolina DNR: sea turtle volunteer program'
+    url: https://www.dnr.sc.gov/seaturtle/volprog.htm
+    checked: '2026-11-27'
+  month:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: 'Texas A&M University at Galveston: Sea Aggie Sea Turtle Patrol'
+    url: https://www.tamug.edu/seaturtlepatrol/
+    checked: '2026-11-27'
+  - label: 'Padre Island National Seashore (Texas): volunteers and community support'
+    url: https://home.nps.gov/pais/learn/nature/community_support.htm
+    checked: '2026-11-27'
+  - label: 'ARCHELON, Greece: become a volunteer'
+    url: https://archelon.gr/en/volunteer
+    checked: '2026-11-27'
+- id: national-park-us
+  name: Volunteers-In-Parks in the US national parks
+  type: nature
+  place: National parks across the US, such as Joshua Tree and Olympic
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Search Volunteer.gov for opportunities at a park you can reach, or look at that park's own volunteer page; check the season for desert parks.
+  note: The Volunteers-In-Parks program lets you help care for some of the most remarkable landscapes and historic sites in the country, from running a campground to growing plants for restoration. You can give a single day or commit year-round, close
+    to home or at a park you have always wanted to see.
+  activity: volunteer-us-national-park
+  link:
+    label: 'National Park Service: Volunteer with Us (Volunteers-In-Parks)'
+    url: https://home.nps.gov/subjects/volunteer/
+    checked: '2026-11-26'
+  more:
+  - label: 'National Park Service: Become a Volunteer (the five steps, with the link to Volunteer.gov)'
+    url: https://home.nps.gov/subjects/volunteer/become.htm
+    checked: '2026-11-26'
+  - label: 'Joshua Tree National Park: individual volunteers (day roles and residential roles)'
+    url: https://www.nps.gov/jotr/getinvolved/individual-volunteers.htm
+    checked: '2026-11-26'
+  - label: 'Olympic National Park: camp hosts'
+    url: https://www.nps.gov/olym/getinvolved/supportyourpark/camp-hosts.htm
+    checked: '2026-11-26'
+- id: national-park-ranger-uk
+  name: Volunteer ranger in a UK national park
+  type: nature
+  place: The Peak District, Lake District, South Downs and other national parks
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Read the role profile for the minimum commitment, such as 12 duties a year in the Lake District or about 15 days a year in the Peak District.
+  note: Volunteer rangers in UK national parks fix fences and signs, clear paths, survey wildlife and talk to visitors, out in the landscape in all weathers. Parks such as the Peak District and Lake District train you in navigation and first aid, and give
+    you a uniform.
+  activity: volunteer-as-a-national-park-ranger-in-the-uk
+  link:
+    label: 'Peak District National Park: current volunteering opportunities'
+    url: https://www.peakdistrict.gov.uk/looking-after/volunteering/current-volunteering-opportunities
+    checked: '2026-12-24'
+  more:
+  - label: 'Lake District National Park: Ranger Services Volunteer role profile 2026'
+    url: https://lakedistrict.gov.uk/wp-content/uploads/2026/07/RS-Role-Profile-2026.pdf
+    checked: '2026-12-24'
+  - label: 'South Downs National Park: Volunteering FAQs'
+    url: https://www.southdowns.gov.uk/volunteering/volunteering-faqs/
+    checked: '2026-12-24'
+- id: wildlife-trust-uk
+  name: Work parties with your local Wildlife Trust
+  type: nature
+  place: Wildlife Trust nature reserves across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Search the Wildlife Trusts' volunteer page by postcode, then sign up for a work party or survey.
+  note: You get behind the scenes of a nature reserve, doing the work that keeps it rich in wildlife, from clearing scrub to surveying otters, and pick up field skills from people who know the site intimately.
+  activity: wildlife-trust-volunteer
+  link:
+    label: 'The Wildlife Trusts: find volunteering opportunities near you'
+    url: https://www.wildlifetrusts.org/volunteer
+    checked: '2026-12-18'
+  more:
+  - label: 'Gloucestershire Wildlife Trust: volunteer roles and work party days'
+    url: https://gloucestershirewildlifetrust.co.uk/volunteer
+    checked: '2026-12-18'
+- id: wildlife-refuge-us
+  name: Volunteer on a wildlife refuge, Audubon center or land trust
+  type: nature
+  place: Wildlife refuges, Audubon centers and land trusts across the US
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Contact your local wildlife refuge, Audubon center or land trust and ask about work days or surveys.
+  note: You get behind the scenes of a nature reserve, doing the work that keeps it rich in wildlife, and pick up field skills from people who know the site intimately.
+  activity: wildlife-trust-volunteer
+  link:
+    label: 'U.S. Fish and Wildlife Service: ways to get involved'
+    url: https://www.fws.gov/node/115/get-involved
+    checked: '2026-12-18'
+  more:
+  - label: 'Audubon: chapters, centers and ways to get involved'
+    url: https://audubon.org/network
+    checked: '2026-12-18'
+  - label: 'Land Trust Alliance: find a land trust'
+    url: https://landtrustalliance.org/take-action
+    checked: '2026-12-18'
+- id: tree-warden-uk
+  name: Become a Tree Warden
+  type: nature
+  place: Local Tree Warden networks across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find your local network on The Tree Council's map and contact its coordinator; if there is none, contact The Tree Council or your council's tree officer.
+  note: Tree wardens are the local people who plant, water and keep an eye on the trees in their own streets, parks and woods, and report problems to the council.
+  activity: become-a-tree-warden
+  link:
+    label: 'The Tree Council: Become a Tree Warden'
+    url: https://treecouncil.org.uk/tree-wardens/
+    checked: '2026-11-22'
+  more:
+  - label: 'The Tree Council: Become a volunteer Tree Warden (find your local network)'
+    url: https://treecouncil.org.uk/tree-wardens/become-a-volunteer-tree-warden/
+    checked: '2026-11-22'
+- id: tree-keeper-us
+  name: Citizen Pruners and TreeKeepers
+  type: nature
+  place: City programs such as Trees New York and Trees Atlanta
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look for a city or nonprofit program near you and check the next course and its fee.
+  note: In the US, city programs train volunteers to prune street trees or lead planting crews, such as Trees New York's Citizen Pruner course and Trees Atlanta's TreeKeeper training.
+  activity: become-a-tree-warden
+  link:
+    label: 'Brooklyn Botanic Garden: Citizen Pruners (Trees New York course)'
+    url: https://www.bbg.org/learn/pruners
+    checked: '2026-11-22'
+  more:
+  - label: 'Trees Atlanta: TreeKeeper'
+    url: https://www.treesatlanta.org/treekeeper/
+    checked: '2026-11-22'
+- id: botanic-garden-uk
+  name: Volunteer at a botanic garden
+  type: nature
+  place: Gardens such as Kew and the Royal Botanic Garden Edinburgh
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look at your nearest botanic garden's volunteering page; many recruit only when a role is new or has spare places.
+  note: Botanic gardens rely on volunteers for far more than weeding, from leading tours and answering plant questions to working on herbarium specimens alongside scientists. Kew says about 800 volunteers help keep its gardens going.
+  activity: volunteer-at-a-botanic-garden
+  link:
+    label: 'Royal Botanic Gardens, Kew: Volunteering'
+    url: https://careers.kew.org/volunteering.html
+    checked: '2026-12-24'
+  more:
+  - label: 'Royal Botanic Garden Edinburgh: Garden Guide role description'
+    url: https://www.rbge.org.uk/media/g5lf0rny/role-descriptions-garden-guides-2025.pdf
+    checked: '2026-12-24'
+- id: botanic-garden-us
+  name: Volunteer at a botanic garden
+  type: nature
+  place: Gardens such as Chicago Botanic Garden and the New York Botanical Garden
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Pick a role such as guiding, grounds work or visitor welcome, and expect an interview, a background check at some gardens and training before you start.
+  note: Botanic gardens rely on volunteers for far more than weeding, from leading tours and answering plant questions to working on herbarium specimens alongside scientists.
+  activity: volunteer-at-a-botanic-garden
+  link:
+    label: 'Chicago Botanic Garden: Volunteer Opportunities'
+    url: https://www.chicagobotanic.org/volunteer
+    checked: '2026-12-24'
+  more:
+  - label: 'New York Botanical Garden: Volunteer Opportunities'
+    url: https://www.nybg.org/about/work-with-us/volunteer/volunteer-opportunities/
+    checked: '2026-12-24'
+- id: wildlife-hospital-uk
+  name: Animal care at a wildlife hospital
+  type: nature
+  place: RSPCA hospitals and independent rescues such as East Sussex WRAS
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Check the shift pattern and minimum commitment, then contact the volunteer coordinator.
+  note: At a wildlife hospital, volunteers help with the daily feeding, cleaning and weighing of wild animal casualties, often on a set weekly shift. The work is hands-on and routine, and rescues offer orientation or training.
+  activity: volunteer-at-a-wildlife-hospital
+  link:
+    label: RSPCA, vet, nurse and hospital support volunteer roles
+    url: https://www.rspca.org.uk/getinvolved/volunteer/whatcanido/animalcare
+    checked: '2026-11-20'
+  more:
+  - label: East Sussex WRAS, Volunteer Animal Care Assistant role
+    url: https://cdn.mjsmedia.co.uk/eswras/wp-content/uploads/2025/06/27164434/Volunteer-Animal-Care-Assistant.pdf
+    checked: '2026-11-20'
+- id: wildlife-hospital-us
+  name: Animal care at a wildlife rescue center
+  type: nature
+  place: Rescues such as the California Wildlife Center
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check the shift pattern and minimum commitment, then attend the orientation and any animal care training before your first shift.
+  note: At a wildlife hospital, volunteers help with the daily feeding, cleaning and weighing of wild animal casualties, often on a set weekly shift. The work is hands-on and routine, and rescues offer orientation or training.
+  activity: volunteer-at-a-wildlife-hospital
+  link:
+    label: California Wildlife Center, time commitment and training
+    url: https://cawildlife.org/?p=3632
+    checked: '2026-11-20'
+- id: zoo-uk
+  name: Volunteer at London or Whipsnade Zoo
+  type: nature
+  place: ZSL London Zoo and Whipsnade Zoo
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Check ZSL's volunteer page regularly; its London Zoo visitor role asks for at least one shift a fortnight, its Whipsnade keeper role one day a week.
+  note: Zoo volunteers either work with visitors, explaining the animals, or help the keepers behind the scenes with cleaning and food preparation. At ZSL, which runs London and Whipsnade zoos, places come up from time to time rather than all year.
+  activity: volunteer-at-a-zoo
+  link:
+    label: ZSL (London and Whipsnade zoos), volunteer at ZSL
+    url: https://www.zsl.org/support-us/volunteer-at-zsl
+    checked: '2026-11-20'
+- id: zoo-us
+  name: Volunteer at a zoo
+  type: nature
+  place: Zoos such as the Philadelphia Zoo and the Smithsonian's National Zoo
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Expect an interview, a background check and induction training at zoos such as Philadelphia and the Smithsonian.
+  note: Zoo volunteers either work with visitors, explaining the animals, or help the keepers behind the scenes with cleaning and food preparation.
+  activity: volunteer-at-a-zoo
+  link:
+    label: Philadelphia Zoo, volunteer at the zoo
+    url: https://philadelphiazoo.org/volunteer-at-the-zoo
+    checked: '2026-11-20'
+  more:
+  - label: Smithsonian's National Zoo, volunteer
+    url: https://nationalzoo.si.edu/support/volunteer/keeper-aide-small-mammal-house-0
+    checked: '2026-11-20'
+- id: aquarium-uk
+  name: Volunteer at an aquarium
+  type: nature
+  place: Aquariums such as the National Marine Aquarium in Plymouth
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look at the volunteering page of your nearest public aquarium and note the minimum commitment.
+  note: Aquarium volunteers spend their shifts at touch pools and galleries, explaining sharks, rays and rock-pool life to visitors, and learn the marine biology on the job. Most programs ask for a regular shift over several months rather than any science
+    background.
+  activity: volunteer-at-an-aquarium
+  link:
+    label: 'National Marine Aquarium, Plymouth: volunteer with the Ocean Discovery Rangers'
+    url: https://www.national-aquarium.co.uk/work-with-us/volunteering-work-experience/discovery-and-learning/
+    checked: '2026-12-04'
+  more:
+  - label: 'Blue Reef Aquarium Portsmouth: volunteering'
+    url: https://www.bluereefaquarium.co.uk/portsmouth/volunteering/
+    checked: '2026-12-04'
+- id: aquarium-us
+  name: Volunteer at an aquarium
+  type: nature
+  place: Aquariums such as Shedd in Chicago and the Aquarium of the Pacific
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Check whether applications are open; Shedd recruits each quarter, and some aquarium roles are marked closed.
+  note: Aquarium volunteers spend their shifts at touch pools and galleries, explaining sharks, rays and rock-pool life to visitors, and learn the marine biology on the job. Most programs ask for a regular shift over several months rather than any science
+    background.
+  activity: volunteer-at-an-aquarium
+  link:
+    label: 'Shedd Aquarium, Chicago: volunteering FAQs'
+    url: https://www.sheddaquarium.org/about-shedd/volunteer/volunteering-at-shedd-faqs
+    checked: '2026-12-04'
+  more:
+  - label: 'Aquarium of the Pacific, Long Beach: education volunteer'
+    url: https://aquariumofpacific.org/volunteer/education_volunteer
+    checked: '2026-12-04'
+- id: donkey-sanctuary
+  name: Volunteer at The Donkey Sanctuary
+  type: nature
+  place: The Donkey Sanctuary, Sidmouth, Devon, and its other sites
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Pick a role you can commit to every week, since the sanctuary does not take short-term hands-on volunteers.
+  note: Donkey sanctuaries need people to groom and keep company with the animals, welcome visitors, lay hedges and look after the land. Roles are regular, often a morning or an afternoon a week, and the hands-on donkey work comes with proper training
+    first.
+  activity: volunteer-at-a-donkey-sanctuary
+  link:
+    label: 'The Donkey Sanctuary: volunteer'
+    url: https://thedonkeysanctuary.org.uk/volunteer
+    checked: '2026-11-20'
+  more:
+  - label: 'The Donkey Sanctuary: volunteering roles and questions'
+    url: https://jobs.thedonkeysanctuary.org.uk/jobs/volunteers
+    checked: '2026-11-20'
+  - label: 'The Donkey Sanctuary: Wildlife and Conservation Volunteer, Sidmouth'
+    url: https://jobs.thedonkeysanctuary.org.uk/jobs/vacancy/volunteer-role---wildlife-and-conservation-volunteer-2000/2018/description/
+    checked: '2026-11-20'
+- id: coastwatch
+  name: Keep watch at a National Coastwatch lookout
+  type: nature
+  place: National Coastwatch Institution stations round the UK coast
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Pick the lookout nearest you on the NCI's Stations page, fill in its Expression of Interest form and ask to sit in on a taster watch.
+  note: National Coastwatch Institution volunteers keep a visual and radio watch over the sea, coast paths and cliffs from lookout stations, and alert HM Coastguard when someone is in trouble. The charity says no maritime knowledge or experience is needed.
+  activity: volunteer-as-a-coastwatch-lookout
+  link:
+    label: 'National Coastwatch Institution: volunteering'
+    url: https://www.nci.org.uk/what-we-do/volunteering/
+    checked: '2026-12-17'
+  more:
+  - label: 'National Coastwatch Institution: what to expect'
+    url: https://www.nci.org.uk/what-to-expect/
+    checked: '2026-12-17'
+  - label: 'National Coastwatch Institution: why volunteer'
+    url: https://www.nci.org.uk/why-volunteer/
+    checked: '2026-12-17'
+- id: national-trust
+  name: Volunteer with the National Trust
+  type: heritage
+  place: National Trust houses, gardens, coast and countryside
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Search the National Trust volunteering page for opportunities near you, and read its frequently asked questions so you know how applying works.
+  note: You get behind the ropes of a historic house, garden or stretch of coast and help look after it alongside people who know the place well. Roles range from outdoor conservation work to welcoming visitors, so you can pick the side of a property that
+    interests you most.
+  activity: volunteer-national-trust
+  link:
+    label: 'National Trust: volunteer with us (roles in houses, gardens, coast and countryside)'
+    url: https://www.nationaltrust.org.uk/support-us/volunteer/volunteer-with-us
+    checked: '2026-11-21'
+  more:
+  - label: 'National Trust: frequently asked questions on volunteering'
+    url: https://www.nationaltrust.org.uk/support-us/volunteer/frequently-asked-questions-on-volunteering
+    checked: '2026-11-21'
+  - label: 'National Trust for Scotland: volunteer FAQs'
+    url: https://www.nts.org.uk/support-us/get-involved/find-a-volunteering-opportunity/volunteer-faq
+    checked: '2026-11-21'
+  - label: 'English Heritage: why volunteer with us'
+    url: https://www.english-heritage.org.uk/support-us/Volunteer/Why-Volunteer-with-us
+    checked: '2026-11-21'
+- id: archaeology-uk
+  name: Dig on an archaeological excavation
+  type: heritage
+  place: Projects listed by the Council for British Archaeology
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Filter the Council for British Archaeology's Volunteer Hub by Fieldwork and by region, or find your nearest archaeology society on its groups map.
+  note: Excavation is slow work with a trowel, and the reward is being the first person to see an object or a floor surface since it was buried. Volunteers dig alongside professional archaeologists on projects listed by the Council for British Archaeology.
+  activity: join-an-archaeology-dig
+  link:
+    label: 'Council for British Archaeology: Volunteer Hub'
+    url: https://www.archaeologyuk.org/get-involved/volunteer-hub.html
+    checked: '2026-11-23'
+  when: Mostly summer
+  more:
+  - label: 'Council for British Archaeology: groups and societies map'
+    url: https://www.archaeologyuk.org/get-involved/groups-and-societies.html
+    checked: '2026-11-23'
+- id: passport-in-time
+  name: Passport in Time archaeology projects
+  type: heritage
+  place: US national forests
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Create an account at volunteer.gov and search for Passport in Time projects.
+  note: Excavation is slow work with a trowel, and the reward is being the first person to see an object or a floor surface since it was buried. Volunteers dig alongside professional archaeologists through the US Forest Service's Passport in Time program.
+  activity: join-an-archaeology-dig
+  link:
+    label: 'USDA Forest Service: heritage program and Passport in Time'
+    url: https://fs.usda.gov/managing-land/heritage
+    checked: '2026-11-23'
+  when: Mostly summer
+  more:
+  - label: 'Archaeological Institute of America: Fieldwork Opportunities Bulletin'
+    url: https://www.archaeological.org/fieldwork/afob/4187
+    checked: '2026-11-23'
+- id: museum-uk
+  name: Volunteer at a museum
+  type: heritage
+  place: Museums such as the London Museum and the Natural History Museum at Tring
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find the volunteering pages of two or three museums you like; many list no roles between recruitment rounds but offer a mailing list.
+  note: Museum volunteers welcome visitors, take specimens out into the galleries for people to handle, catalog collections and lead tours, usually with training from the museum.
+  activity: volunteer-at-a-museum
+  link:
+    label: 'London Museum: volunteering'
+    url: https://www.londonmuseum.org.uk/about/careers/volunteering/
+    checked: '2026-11-18'
+  more:
+  - label: 'Natural History Museum: volunteering at the Museum at Tring'
+    url: https://nhm.ac.uk/take-part/volunteer/volunteering-at-the-museum-at-tring-hertfordshire.html
+    checked: '2026-11-18'
+- id: museum-docent-us
+  name: Train as a museum docent
+  type: heritage
+  place: Museums such as the National Portrait Gallery and the Field Museum
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Sign up for the museum's volunteer mailing list and note when interviews or docent courses start; the Field Museum interviews new volunteers in spring and fall.
+  note: Museum volunteers welcome visitors, catalog collections and lead tours, usually with training from the museum. The docent route goes deepest, with months of study of a collection before you take your first group round.
+  activity: volunteer-at-a-museum
+  link:
+    label: 'Smithsonian National Portrait Gallery: about the docent program'
+    url: https://npg.si.edu/about-docents-program
+    checked: '2026-11-18'
+  more:
+  - label: 'Field Museum, Chicago: volunteer'
+    url: https://fieldmuseum.org/volunteer
+    checked: '2026-11-18'
+- id: heritage-railway-uk
+  name: Volunteer on a heritage railway
+  type: heritage
+  place: Railways such as the Severn Valley, North Yorkshire Moors and Ffestiniog
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Contact the railway's volunteer liaison officer and ask about minimum turns, training and whether you need to join the supporting society.
+  note: Heritage railways need volunteers for everything from the buffet car and the booking office to track gangs, signalling and the footplate, and they train you for the job. The road from engine cleaner to steam driver is a real apprenticeship, measured
+    in years.
+  activity: volunteer-on-a-heritage-railway
+  link:
+    label: 'Severn Valley Railway: volunteer roles'
+    url: https://www.svr-vlo.org.uk/volunteer-roles
+    checked: '2026-11-18'
+  more:
+  - label: 'North Yorkshire Moors Railway: volunteer questions and answers'
+    url: https://www.nymr.co.uk/pages/faqs/category/volunteer-qa
+    checked: '2026-11-18'
+  - label: 'Ffestiniog & Welsh Highland Railways: volunteer'
+    url: https://ffestiniograilway.org.uk/volunteer
+    checked: '2026-11-18'
+- id: railroad-museum-us
+  name: Volunteer at a railroad museum
+  type: heritage
+  place: Museums such as the Northwest Railway Museum and the Railroad Museum of Pennsylvania
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Read the museum's volunteering page for the departments it recruits into, and expect a safety briefing on your first day.
+  note: Railroad museums need volunteers too. The Northwest Railway Museum in Snoqualmie, Washington, takes train crew from car attendant to engineer, docents and restoration workshop volunteers, with extensive training and no experience needed for train
+    crew.
+  activity: volunteer-on-a-heritage-railway
+  link:
+    label: 'Northwest Railway Museum, Washington State: volunteer'
+    url: https://trainmuseum.org/support/volunteer
+    checked: '2026-11-18'
+  more:
+  - label: 'Railroad Museum of Pennsylvania: volunteering'
+    url: https://www.rrmuseumpa.org/?p=72
+    checked: '2026-11-18'
+- id: lock-keeper
+  name: Volunteer lock keeper
+  type: heritage
+  place: Canal & River Trust locks
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look through the open roles on the Canal & River Trust page for a lock you can reach, and apply through the volunteer portal listing for that site.
+  note: Volunteer lock keepers help boaters through historic locks, welcome visitors to the towpath and look after the site with jobs such as painting and cutting back overgrowth. The Canal & River Trust ideally asks for a day a week over the summer season,
+    and most sites work in pairs.
+  activity: volunteer-lock-keeper
+  link:
+    label: Canal & River Trust volunteer lock keepers page
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer/volunteer-lock-keepers
+    checked: '2026-11-28'
+  when: Summer boating season
+- id: cathedral-guide-uk
+  name: Train as a cathedral guide
+  type: heritage
+  place: Cathedrals such as Ely and Exeter
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look at your nearest cathedral's volunteering page and read the role description for the commitment, such as Exeter's minimum of two daily tours a month.
+  note: Cathedral guides learn the history, art and architecture of one building in depth and then show it to tourists, school groups and pilgrims. At St Albans, a trainee described six months of formal training with a mentor and a long reading list.
+  activity: guide-visitors-at-a-cathedral
+  link:
+    label: Ely Cathedral, become a guide
+    url: https://www.elycathedral.org/community/volunteer-at-ely-cathedral/guide-training-course
+    checked: '2026-11-20'
+  more:
+  - label: Exeter Cathedral, guide role description 2026
+    url: https://www.exeter-cathedral.org.uk/wp-content/uploads/2026/06/Guide-Role-Description-2026.pdf
+    checked: '2026-11-20'
+- id: cathedral-guide-us
+  name: Volunteer at Washington National Cathedral
+  type: heritage
+  place: Washington, DC
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Read the cathedral's volunteer page, then expect some form of interview and training before you start.
+  note: Cathedral guides learn the history, art and architecture of one building in depth and then show it to tourists, school groups and pilgrims.
+  activity: guide-visitors-at-a-cathedral
+  link:
+    label: Washington National Cathedral, volunteer
+    url: https://cathedral.org/volunteer/
+    checked: '2026-11-20'
+- id: cemetery-uk
+  name: Friends of historic cemeteries and war graves
+  type: heritage
+  place: Cemetery friends groups such as Abney Park in London
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find your nearest cemetery friends group (the National Federation of Cemetery Friends has over 80 member groups in the UK) and book your first session.
+  note: Old cemeteries are part nature reserve, part local archive, and their friends groups need people to clear paths, clean headstones, research the people buried there and lead walks. You can also inspect war graves near you for the Commonwealth War
+    Graves Foundation.
+  activity: volunteer-at-a-historic-cemetery
+  link:
+    label: 'Abney Park Trust (Stoke Newington, London): volunteering'
+    url: https://abneypark.org/volunteering
+    checked: '2027-01-01'
+  more:
+  - label: 'Commonwealth War Graves Foundation: Eyes On, Hands On volunteers'
+    url: https://foundation.cwgc.org/who-we-are/our-projects/eyes-on-hands-on
+    checked: '2027-01-01'
+  - label: 'National Federation of Cemetery Friends: about the federation'
+    url: https://cemeteryfriends.com/nfcf
+    checked: '2027-01-01'
+- id: cemetery-us
+  name: Volunteer at a national or historic cemetery
+  type: heritage
+  place: VA national cemeteries and historic cemeteries such as Green-Wood in Brooklyn
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Contact a VA national cemetery or a large historic cemetery near you and pick a role, from grounds work to guiding walks.
+  note: Old cemeteries are part nature reserve, part local archive, and they need people to clear paths, clean headstones, research the people buried there and lead walks. VA national cemeteries take volunteers for tours, grounds and ceremonies.
+  activity: volunteer-at-a-historic-cemetery
+  link:
+    label: 'National Cemetery Administration (VA): volunteer at a national cemetery'
+    url: https://www.cem.va.gov/volunteer/
+    checked: '2027-01-01'
+  more:
+  - label: 'Green-Wood Cemetery (Brooklyn, New York): volunteer with us'
+    url: https://www.green-wood.com/volunteer/
+    checked: '2027-01-01'
+- id: greeter-uk
+  name: Become a city greeter
+  type: heritage
+  place: Greeter groups in Dover, London, Oxford and Kent
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look up your city or nearest town on the International Greeter Association site and apply through the local group.
+  note: City greeters are volunteers who take visitors on free, unscripted walks through the neighborhoods they know best, sharing their own stories rather than a script.
+  activity: become-a-volunteer-city-greeter
+  link:
+    label: 'International Greeter Association: UK greeter destinations'
+    url: https://internationalgreeter.org/category/destinations/united-kingdom
+    checked: '2026-11-20'
+  more:
+  - label: 'Kent County Council: Kent Greeters'
+    url: https://www.kent.gov.uk/leisure-and-community/volunteering/kent-greeters
+    checked: '2026-11-20'
+- id: greeter-us
+  name: Become a Big Apple or Chicago Greeter
+  type: heritage
+  place: New York and Chicago
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Read the local group's volunteer page for its commitment; Big Apple Greeter, for example, asks for at least one visit a month.
+  note: City greeters are volunteers who take visitors on free, unscripted walks through the neighborhoods they know best, sharing their own stories rather than a script.
+  activity: become-a-volunteer-city-greeter
+  link:
+    label: 'Big Apple Greeter: volunteer (New York)'
+    url: https://www.bigapplegreeter.org/volunteer
+    checked: '2026-11-20'
+  more:
+  - label: 'Choose Chicago: Chicago Greeter'
+    url: https://www.choosechicago.com/plan-your-trip/visitor-services-and-resources/chicago-greeter/
+    checked: '2026-11-20'
+- id: usher-uk
+  name: Volunteer as a theater usher
+  type: heritage
+  place: Theaters such as Park Theatre in London, the Sherman in Cardiff and Theatre Royal Winchester
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look on the volunteer page of theaters near you, or ask at the box office; some, like Park Theatre, open applications only a few times a year.
+  note: Many theaters run their front of house with volunteer ushers who check tickets, show people to their seats and then, at a number of them, watch the show for free. You get to know a theater from the inside and join a crew of regulars.
+  activity: volunteer-as-a-theatre-usher
+  link:
+    label: 'Park Theatre, Finsbury Park, London: volunteer ushers'
+    url: https://parktheatre.co.uk/?p=2059
+    checked: '2026-12-03'
+  more:
+  - label: 'Sherman Theatre, Cardiff: volunteering'
+    url: https://www.shermantheatre.co.uk/volunteering
+    checked: '2026-12-03'
+  - label: 'Theatre Royal Winchester: volunteer with us'
+    url: https://www.theatreroyalwinchester.co.uk/support-donate/volunteer
+    checked: '2026-12-03'
+- id: usher-us
+  name: Volunteer as a theater usher
+  type: heritage
+  place: Theaters such as Steppenwolf in Chicago and the Huntington in Boston
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Apply as the theater's page asks, get some smart all-black clothing, and plan to arrive an hour or more before curtain up.
+  note: Many theaters run their front of house with volunteer ushers who check tickets, show people to their seats and then, at a number of them, watch the show for free. You get to know a theater from the inside and join a crew of regulars.
+  activity: volunteer-as-a-theatre-usher
+  link:
+    label: 'Steppenwolf Theatre, Chicago: ushers and volunteering'
+    url: https://www.steppenwolf.org/about-us/work-with-us/ushers-volunteering
+    checked: '2026-12-03'
+  more:
+  - label: 'Huntington Theatre Company, Boston: volunteer'
+    url: https://www.huntingtontheatre.org/volunteer
+    checked: '2026-12-03'
+- id: backstage-uk
+  name: Volunteer backstage at an amateur theater
+  type: heritage
+  place: NODA and Little Theatre Guild groups across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find groups near you through NODA's regional society listings, then go to a work session or open morning.
+  note: Every amateur and community show depends on a crew most of the audience never sees, building and painting the set, running the lighting and sound boards, finding props and dressing the cast. Many groups take people with no experience and train
+    them on the job.
+  activity: volunteer-backstage-at-a-theater
+  link:
+    label: 'NODA (National Operatic and Dramatic Association): member societies by region (opens on the South East)'
+    url: https://www.noda.org.uk/regions/south-east/societies
+    checked: '2026-12-31'
+  more:
+  - label: 'Dunstable Rep, The Little Theatre: backstage roles'
+    url: https://littletheatre.org.uk/join-dunstable-rep/dunstable-rep-backstage
+    checked: '2026-12-31'
+  - label: 'Teddington Theatre Club: get involved, including lighting, sound and set building'
+    url: https://www.teddingtontheatreclub.org.uk/get-involved/get-involved
+    checked: '2026-12-31'
+- id: backstage-us
+  name: Volunteer backstage at a community theater
+  type: heritage
+  place: Community theaters such as Raleigh Little Theatre and Springfield Little Theatre
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Find a group through your state theater association, listed by the American Association of Community Theatre, and join its volunteer mailing list.
+  note: Every amateur and community show depends on a crew most of the audience never sees, building and painting the set, running the lighting and sound boards, finding props and dressing the cast. Many groups take people with no experience and train
+    them on the job.
+  activity: volunteer-backstage-at-a-theater
+  link:
+    label: 'American Association of Community Theatre: state theater associations'
+    url: https://aact.org/node/5670
+    checked: '2026-12-31'
+  more:
+  - label: 'Raleigh Little Theatre, North Carolina: volunteering, including scene shop, costume shop and show crew'
+    url: https://raleighlittletheatre.org/?p=23
+    checked: '2026-12-31'
+  - label: 'Springfield Little Theatre: set construction and backstage volunteers'
+    url: https://springfieldlittletheatre.org/support/get-involved/set-construction-and-backstage/
+    checked: '2026-12-31'
+- id: food-bank-uk
+  name: A regular shift at a food bank
+  type: people
+  place: Trussell and independent food banks across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find your nearest food bank through Trussell or the Independent Food Aid Network and ask which shifts are hardest to fill.
+  note: Food banks run on people who turn up on the same day each week to sort, pack and welcome. It is practical work with a team, and you see the difference it makes the same afternoon.
+  activity: volunteer-at-a-food-bank
+  link:
+    label: 'Trussell: volunteer with us'
+    url: https://foodbank.trussell.org.uk/support-us/volunteer
+    checked: '2026-11-25'
+  more:
+  - label: 'Trussell: find a food bank'
+    url: https://www.trussell.org.uk/get-help/find-a-foodbank/
+    checked: '2026-11-25'
+  - label: 'Independent Food Aid Network: find an independent food bank'
+    url: https://www.foodaidnetwork.org.uk/our-members
+    checked: '2026-11-25'
+- id: food-bank-us
+  name: A regular shift at a food bank
+  type: people
+  place: Feeding America food banks across the US
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Find your nearest food bank with Feeding America's ZIP code finder and ask which shifts are hardest to fill.
+  note: Food banks run on people who turn up on the same day each week to sort, pack and welcome. It is practical work with a team, and you see the difference it makes the same afternoon.
+  activity: volunteer-at-a-food-bank
+  link:
+    label: 'Feeding America: volunteer at your local food bank'
+    url: https://www.feedingamerica.org/take-action/volunteer
+    checked: '2026-11-25'
+  more:
+  - label: 'Feeding America: find your local food bank'
+    url: https://www.feedingamerica.org/find-your-local-foodbank
+    checked: '2026-11-25'
+- id: food-rescue-uk
+  name: Rescue surplus food
+  type: people
+  place: OLIO and Felix
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Choose app-based pickups or warehouse shifts; OLIO asks new Food Waste Heroes to verify their ID first.
+  note: Food rescue volunteers collect good surplus food from shops, restaurants and markets before it is thrown away and get it to people who need it.
+  activity: volunteer-for-a-food-rescue
+  link:
+    label: 'OLIO: What is a Food Waste Hero?'
+    url: https://help.olioapp.com/article/121-what-is-a-food-waste-hero
+    checked: '2026-12-24'
+  more:
+  - label: 'Felix (formerly FareShare and The Felix Project): Warehouse Volunteer'
+    url: https://felix.org/get-involved/volunteering/warehouse-volunteer
+    checked: '2026-12-24'
+- id: food-rescue-us
+  name: Rescue surplus food
+  type: people
+  place: Food Rescue US and City Harvest in New York
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Sign up with the organization's app or form and book a first rescue.
+  note: Food rescue volunteers collect good surplus food from shops, restaurants and markets before it is thrown away and get it to people who need it. Food Rescue US says the average rescue takes about 30 minutes, and you pick rescues through an app to
+    fit around your week.
+  activity: volunteer-for-a-food-rescue
+  link:
+    label: 'Food Rescue US: Frequently Asked Questions'
+    url: https://foodrescue.us/faq/
+    checked: '2026-12-24'
+  more:
+  - label: 'City Harvest, New York: Individual Volunteers'
+    url: https://www.cityharvest.org/individual-volunteers
+    checked: '2026-12-24'
+- id: charity-shop-uk
+  name: Volunteer in a charity shop
+  type: people
+  place: Charity shops such as Oxfam and the British Heart Foundation
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look at the volunteer pages of the big shop chains, or simply ask in your local charity shop, which is how many shops find volunteers.
+  note: Behind the counter of a charity shop, volunteers sort and price donated stock, from everyday items to valuable or rare finds. Shops such as Oxfam train you, and some ask for as little as a few hours a week.
+  activity: volunteer-in-a-charity-shop
+  link:
+    label: 'Oxfam: explore retail volunteer roles (UK)'
+    url: https://www.oxfam.org.uk/get-involved/volunteer-with-us/volunteer-in-an-oxfam-shop/explore-our-retail-volunteer-roles/
+    checked: '2026-12-02'
+  more:
+  - label: 'Charity Retail Association: volunteering and charity retail (UK)'
+    url: https://www.charityretail.org.uk/volunteering-and-charity-retail/
+    checked: '2026-12-02'
+- id: thrift-store-us
+  name: Volunteer in a thrift store
+  type: people
+  place: Nonprofit thrift stores such as Habitat for Humanity ReStores
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look for a nonprofit thrift store near you, such as a Habitat ReStore or a hospice thrift shop, and check its volunteer sign-up page.
+  note: Behind the counter of a nonprofit thrift store, volunteers sort and price donated stock, from everyday items to valuable or rare finds.
+  activity: volunteer-in-a-charity-shop
+  link:
+    label: 'Twin Cities Habitat for Humanity ReStore: volunteer (Minnesota)'
+    url: https://restore.tchabitat.org/volunteer
+    checked: '2026-12-02'
+- id: repair-homes-uk
+  name: Handyperson volunteering
+  type: people
+  place: Age UK and Care & Repair services
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Ask your local Age UK or Care & Repair service whether it takes handyperson volunteers, and allow time for an Enhanced DBS check (PVG in Scotland).
+  note: Fitting a grab bar, a smoke alarm or a door lock can be what lets someone keep living safely in their own home. Volunteer repair schemes send people round to do these small jobs, and several ask for practical sense rather than a trade.
+  activity: volunteer-to-repair-homes
+  link:
+    label: 'Age UK Northamptonshire: Handyperson Volunteer'
+    url: https://ageuk.org.uk/northamptonshire/get-involved/volunteer/handyperson-volunteer
+    checked: '2026-12-21'
+  more:
+  - label: 'Care & Repair Edinburgh: volunteer with us (EVOC Red Book listing)'
+    url: https://evocredbook.org.uk/services/volunteer-with-us/a0V6700000wzl0VEAQ
+    checked: '2026-12-21'
+  - label: 'Volunteering Matters: Handyperson Project (Stirlingshire and Clackmannanshire)'
+    url: https://volunteeringmatters.org.uk/project/handyperson-project/
+    checked: '2026-12-21'
+- id: repair-homes-us
+  name: Fix up homes with Rebuilding Together
+  type: people
+  place: Rebuilding Together affiliates and local handyperson programs
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Use Rebuilding Together's affiliate finder and tell them what you can do, from changing light bulbs to building ramps.
+  note: Fitting a grab bar, a smoke alarm or a door lock can be what lets someone keep living safely in their own home. Volunteer repair schemes send people round to do these small jobs, and several ask for practical sense rather than a trade.
+  activity: volunteer-to-repair-homes
+  link:
+    label: 'Rebuilding Together: find your local affiliate'
+    url: https://rebuildingtogether.org/find-your-local-affiliate
+    checked: '2026-12-21'
+  more:
+  - label: 'Volunteers of America Colorado: Handyperson Program volunteers (Northern Colorado)'
+    url: https://www.voacolorado.org/volunteer-opportunities/handyperson
+    checked: '2026-12-21'
+- id: community-driver-uk
+  name: Volunteer as a community driver
+  type: people
+  place: Schemes run by councils and the Royal Voluntary Service
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Find a scheme through your council's community transport page, and tell your car insurer before you start.
+  note: A few hours behind the wheel each week can be the difference between someone getting to their hospital appointment, or their social club, or not. Most schemes use your own car, let you choose your hours and pay mileage expenses.
+  activity: volunteer-as-a-community-driver
+  link:
+    label: 'Royal Voluntary Service: volunteer drivers'
+    url: https://www.royalvoluntaryservice.org.uk/volunteering/volunteering-within-the-community/volunteer-drivers
+    checked: '2026-11-26'
+  more:
+  - label: 'Nottinghamshire County Council: volunteer driver schemes'
+    url: https://www.nottinghamshire.gov.uk/transport/community-accessible-transport/volunteer-drivers
+    checked: '2026-11-26'
+- id: community-driver-us
+  name: Drive patients and neighbors
+  type: people
+  place: American Cancer Society Road To Recovery and county senior ride programs
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Contact your county aging office or the American Cancer Society, ask about background and driving record checks, and tell your car insurer.
+  note: A few hours behind the wheel each week can be the difference between someone getting to their hospital appointment, or their social club, or not. Most schemes use your own car and let you choose your hours.
+  activity: volunteer-as-a-community-driver
+  link:
+    label: 'American Cancer Society: become a Road To Recovery volunteer'
+    url: https://www.cancer.org/involved/volunteer/road-to-recovery.html
+    checked: '2026-11-26'
+  more:
+  - label: 'St. Mary''s County, Maryland: Senior Rides'
+    url: https://www.stmaryscountymd.gov/aging/seniorrides/
+    checked: '2026-11-26'
+- id: guide-runner-uk
+  name: Become a guide runner
+  type: people
+  place: England Athletics and British Blind Sport
+  country: UK
+  continent: europe
+  see:
+  - low
+  see_note: Book England Athletics' Sight Loss Awareness and Guide Running workshop, then finish the licence steps to be listed on the Find a Guide database.
+  note: A guide runner runs with a blind or partially sighted runner so they can train and race. In England the training is a two-hour workshop.
+  activity: volunteer-as-a-guide-runner
+  link:
+    label: 'England Athletics: become a guide runner'
+    url: https://www.englandathletics.org/take-part/programmes/findaguide/become-a-guide-runner
+    checked: '2026-12-05'
+  more:
+  - label: 'British Blind Sport: Find a Guide'
+    url: https://britishblindsport.org.uk/findaguide
+    checked: '2026-12-05'
+- id: guide-runner-us
+  name: Guide with Achilles International
+  type: people
+  place: Achilles International chapters
+  country: US
+  continent: north-america
+  see:
+  - low
+  see_note: Create a free Achilles International account, complete the background check, watch the guide training video and sign up for a chapter workout.
+  note: A guide runner runs with a blind or partially sighted runner so they can train and race, and Achilles International tells its guides that the athlete's safety is the number one priority.
+  activity: volunteer-as-a-guide-runner
+  link:
+    label: 'Achilles International: how to volunteer'
+    url: https://achillesinternational.org/volunteer
+    checked: '2026-12-05'
+  more:
+  - label: 'Achilles International: United in Stride'
+    url: https://www.achillesinternational.org/uis
+    checked: '2026-12-05'
+- id: digital-champion-uk
+  name: Volunteer as a digital champion
+  type: people
+  place: Age UK, councils and libraries
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look for a role at a local Age UK, your council or a library, and watch Age UK's Digital Champion e-learning video.
+  note: Showing someone how to make a video call to family or shop online for the first time is a small job with a visible result. Digital champions do it one-to-one or in groups, and the roles ask for patience more than expert skills.
+  activity: volunteer-as-a-digital-champion
+  link:
+    label: 'Age UK: Digital Champion e-learning (training video and worksheets)'
+    url: https://www.ageuk.org.uk/get-involved/volunteer/digital-champion-e-learning/
+    checked: '2026-12-26'
+  more:
+  - label: 'Age UK Solihull: Digital Champion volunteer'
+    url: https://www.ageuk.org.uk/solihull/get-involved/volunteer/digital-champion/
+    checked: '2026-12-26'
+  - label: 'Stockport Council: become a Digital Champion'
+    url: https://www.stockport.gov.uk/help-other-people-get-online/become-a-digital-champion
+    checked: '2026-12-26'
+- id: tech-helper-us
+  name: Volunteer as a tech helper
+  type: people
+  place: AARP Senior Planet and public libraries
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look at Senior Planet from AARP or your public library's volunteer page, and agree a regular slot.
+  note: Showing someone how to make a video call to family or shop online for the first time is a small job with a visible result. Tech helpers do it one-to-one or in groups, and the roles ask for patience more than expert skills.
+  activity: volunteer-as-a-digital-champion
+  link:
+    label: 'AARP: Senior Planet volunteer roles (in person and virtual)'
+    url: https://www.aarp.org/volunteer/programs/senior-planet/
+    checked: '2026-12-26'
+  more:
+  - label: 'Hayward Public Library, California: Tech Support Tutoring volunteers'
+    url: https://hayward-ca.gov/public-library/get-involved/techtutor
+    checked: '2026-12-26'
+- id: library-uk
+  name: Volunteer at your library
+  type: people
+  place: Council libraries across the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Look at your council library's volunteering page, and expect references and, for some roles, a DBS check.
+  note: Library volunteers take books to people who cannot get out, help children through the Summer Reading Challenge and raise money through Friends groups. Roles range from a visit every three weeks to a summer-only stint.
+  activity: volunteer-at-your-library
+  link:
+    label: 'Oxfordshire County Council: Home Library Service volunteer'
+    url: https://www.oxfordshire.gov.uk/oxfordshire-libraries/volunteering-oxfordshire-libraries/home-library-service-volunteer
+    checked: '2026-12-10'
+  more:
+  - label: 'Hampshire County Council: Summer Reading Challenge volunteers'
+    url: https://www.hants.gov.uk/jobs/volunteering/volunteeringopportunities/summerreadingchallenge
+    checked: '2026-12-10'
+- id: library-us
+  name: Volunteer at your library
+  type: people
+  place: City and county libraries and Friends of the Library groups
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Look at your city or county library's volunteer page and ask your librarian whether there is a Friends of the Library group.
+  note: Library volunteers take books to people who cannot get out, help with summer reading and homework and raise money through Friends groups and book sales.
+  activity: volunteer-at-your-library
+  link:
+    label: 'I Love Libraries (American Library Association): become a library Friend'
+    url: https://ilovelibraries.org/take-action-for-our-libraries/volunteer/
+    checked: '2026-12-10'
+  more:
+  - label: 'The Seattle Public Library: become a library volunteer'
+    url: https://www.spl.org/volunteer
+    checked: '2026-12-10'
+- id: be-my-eyes
+  name: Answer a call as a Be My Eyes volunteer
+  type: people
+  place: From your phone, wherever you are
+  country: Anywhere
+  continent: anywhere
+  see:
+  - free
+  see_note: Download the free Be My Eyes app and choose the sighted volunteer option; volunteers must be 17 or over.
+  note: A blind or partially sighted person points their phone camera at something and you tell them what you see, live, from wherever you are. The app also has an AI that describes photos, and the volunteer calls cover what it cannot.
+  activity: volunteer-with-be-my-eyes
+  link:
+    label: 'Be My Eyes: getting started'
+    url: https://support.bemyeyes.com/hc/en-us/articles/360005536558-Getting-Started-with-Be-My-Eyes
+    checked: '2026-10-18'
+- id: translator
+  name: Volunteer as a translator
+  type: people
+  place: Online, with TED Translators or Translators without Borders
+  country: Anywhere
+  continent: anywhere
+  see:
+  - free
+  see_note: Pick a program that needs your language pair, and start with one assignment to see what training and review come with it.
+  note: A second language you already speak can put a talk on screen in another tongue. Volunteer programs range from subtitling TED talks at home to interpreting by phone for a charity.
+  activity: volunteer-as-a-translator
+  link:
+    label: 'TED: Get started as a TED Translators volunteer'
+    url: https://www.ted.com/participate/translate/get-started
+    checked: '2026-11-27'
+  more:
+  - label: 'Translators without Borders: Meet the TWB Community'
+    url: https://www.translatorswithoutborders.org/volunteer/
+    checked: '2026-11-27'
+- id: big-garden-birdwatch
+  name: RSPB Big Garden Birdwatch
+  type: counts
+  place: Any garden, balcony or park in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Count for one hour, then submit your results to the RSPB online or by post.
+  note: For one hour you count the birds that land in a garden, balcony or park, and your tally joins hundreds of thousands of others. The results show how familiar species are faring across the country.
+  activity: big-garden-birdwatch
+  link:
+    label: 'RSPB: Big Garden Birdwatch'
+    url: https://www.rspb.org.uk/whats-happening/big-garden-birdwatch
+    checked: '2026-11-19'
+  month:
+  - 1
+  when: The 2026 count ran on 23, 24 and 25 January; check the RSPB's Big Garden Birdwatch page for the 2027 dates.
+  more:
+  - label: 'RSPB: Big Garden Birdwatch FAQs'
+    url: https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/faqs
+    checked: '2026-11-19'
+  - label: 'RSPB media centre: Big Garden Birdwatch 2026'
+    url: https://www.rspb.org.uk/media-centre/rspb-big-garden-birdwatch
+    checked: '2026-12-27'
+- id: great-backyard-bird-count
+  name: Great Backyard Bird Count
+  type: counts
+  place: Anywhere in the world
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: 'Put the dates in your diary: the 2027 count runs February 12 to 15, as listed on birdcount.org.'
+  note: For four days each February, people all over the world count the birds they see or hear and send their lists to the same database, which researchers then use to see how birds are doing. The minimum is fifteen minutes of watching from any spot you
+    choose, which makes it one of the simplest ways into real field science.
+  activity: great-backyard-bird-count
+  link:
+    label: 'Great Backyard Bird Count: dates and how to join (worldwide)'
+    url: https://www.birdcount.org/
+    checked: '2026-12-02'
+  month:
+  - 2
+  when: February 12 to 15, 2027, as listed on birdcount.org.
+  more:
+  - label: 'Great Backyard Bird Count: taking part with Merlin Bird ID (worldwide)'
+    url: https://www.birdcount.org/merlin-bird-id-app/
+    checked: '2026-12-02'
+  - label: 'Audubon: about the Great Backyard Bird Count (US)'
+    url: https://www.audubon.org/great-backyard-bird-count
+    checked: '2026-12-02'
+- id: christmas-bird-count
+  name: Audubon Christmas Bird Count
+  type: counts
+  place: Count circles across the US and Canada
+  country: US and Canada
+  continent: north-america
+  see:
+  - free
+  see_note: Read Audubon's page on joining the count and use its Circle Finder to pick a circle near you.
+  note: This is one of the world's longest-running community science projects, and each count circle spends a day tallying every bird it can find. You go out with experienced birders and your numbers feed real conservation research.
+  activity: christmas-bird-count
+  link:
+    label: 'Audubon: Join the Christmas Bird Count'
+    url: https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count
+    checked: '2026-11-19'
+  month:
+  - 12
+  - 1
+  when: One day per count circle between 14 December and 5 January; Birds Canada lists 14 December 2026 to 5 January 2027.
+  more:
+  - label: 'Audubon: About the Christmas Bird Count'
+    url: https://audubon.org/community-science/christmas-bird-count/about-christmas-bird-count
+    checked: '2026-11-19'
+  - label: 'Birds Canada: Christmas Bird Count'
+    url: https://www.birdscanada.org/bird-science/christmas-bird-count
+    checked: '2026-11-19'
+- id: big-butterfly-count
+  name: Big Butterfly Count
+  type: counts
+  place: Any sunny spot in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Choose a sunny spot, count for fifteen minutes and submit your results on the website or app.
+  note: Fifteen minutes in a sunny spot, counting the butterflies and day-flying moths that pass, becomes a record in a UK-wide survey run by the charity Butterfly Conservation. A garden is not required, since a balcony, park or cemetery will do, and a
+    count of nothing at all counts as useful data.
+  activity: big-butterfly-count
+  link:
+    label: Butterfly Conservation, Big Butterfly Count questions answered (official organiser)
+    url: https://butterfly-conservation.org/news-and-blog/your-big-butterfly-count-questions-answered
+    checked: '2026-12-26'
+  month:
+  - 6
+  - 7
+  - 8
+  more:
+  - label: 'Butterfly Conservation: Big Butterfly Count results 2026 (and 2027 dates)'
+    url: https://butterfly-conservation.org/news-and-blog/big-butterfly-count-results-2026-heatwaves-help-butterflies-but-could-kill
+    checked: '2026-12-26'
+- id: city-nature-challenge
+  name: City Nature Challenge
+  type: counts
+  place: Taking-part cities worldwide
+  country: Worldwide
+  continent: anywhere
+  see:
+  - free
+  see_note: Between 30 April and 3 May 2027, upload observations until you reach 50 different species, then help identify other people's finds.
+  note: Cities around the world spend the same four days photographing every wild plant and animal they can find. You will be surprised how much lives on one street once you start looking closely, and your records become public biodiversity data that researchers
+    can use.
+  activity: city-nature-challenge
+  link:
+    label: City Nature Challenge (official site)
+    url: https://citynaturechallenge.org/
+    checked: '2026-12-18'
+  month:
+  - 4
+  - 5
+  when: 30 April to 3 May 2027.
+  more:
+  - label: 'City Nature Challenge: how to participate'
+    url: https://www.citynaturechallenge.org/participate
+    checked: '2026-12-18'
+  - label: 'Natural History Museum, London: City Nature Challenge'
+    url: https://nhm.ac.uk/take-part/monitor-and-encourage-nature/city-nature-challenge.html
+    checked: '2026-12-18'
+- id: breeding-bird-survey
+  name: Breeding bird surveys
+  type: counts
+  place: BTO squares in the UK; BBS routes in North America
+  country: UK and US
+  continent: anywhere
+  see:
+  - free
+  see_note: Be honest about your skills first. Both surveys ask that you can identify the breeding birds in your area by sight and by song and call.
+  note: Each spring a few thousand volunteers walk a set square or drive a set route and count every bird they see or hear, and in the UK the results are published each year as Official Statistics. The UK Breeding Bird Survey has run since 1994 and tracks
+    119 species; the North American Breeding Bird Survey has run since 1966.
+  activity: survey-breeding-birds
+  link:
+    label: 'BTO: Breeding Bird Survey (sign up)'
+    url: https://www.bto.org/bbs
+    checked: '2026-12-23'
+  more:
+  - label: 'USGS: Participating in the North American Breeding Bird Survey'
+    url: https://www.pwrc.usgs.gov/bbs/participate/index.html
+    checked: '2026-12-23'
+- id: beewalk
+  name: Count bumblebees on a BeeWalk
+  type: counts
+  place: Your own fixed route, anywhere in the UK
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Register for BeeWalk, then plan a route of about 0.6 to 1.2 miles (1 to 2 km), split into at least three sections.
+  note: A BeeWalk is your own fixed route, walked once a month from March to October, where you count every bumblebee species you see so the Bumblebee Conservation Trust can track how they are doing.
+  activity: count-bumblebees-on-a-beewalk
+  link:
+    label: 'Bumblebee Conservation Trust: The national monitoring BeeWalk scheme'
+    url: https://www.bumblebeeconservation.org/?p=4559
+    checked: '2026-11-26'
+  month:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  more:
+  - label: 'Bumblebee Conservation Trust: BeeWalk guidance manual 2025'
+    url: https://bumblebeeconservation.org/wp-content/uploads/2025/03/beewalk-guidance-manual-2025.pdf
+    checked: '2026-11-26'
+- id: bumble-bee-watch
+  name: Bumble Bee Watch and state Bumble Bee Atlases
+  type: counts
+  place: Anywhere in the US; atlases in states such as Minnesota
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Make an account on Bumble Bee Watch, or join a state Bumble Bee Atlas, where you can adopt a grid cell.
+  note: In the US you can photograph bees for Bumble Bee Watch, where experts check your IDs, or join a state Bumble Bee Atlas and catch, chill, photograph and release bees on timed surveys.
+  activity: count-bumblebees-on-a-beewalk
+  link:
+    label: 'Bumble Bee Watch: about the project'
+    url: https://www.bumblebeewatch.org/about
+    checked: '2026-11-26'
+  more:
+  - label: Minnesota Bumble Bee Atlas
+    url: https://mnbumblebeeatlas.umn.edu/home
+    checked: '2026-11-26'
+- id: ladybird-survey
+  name: The UK Ladybird Survey
+  type: counts
+  place: Anywhere in Britain
+  country: UK
+  continent: europe
+  see:
+  - free
+  see_note: Photograph each ladybird close enough to show its spots, note where and when, and send the record through iRecord.
+  note: Some 46 species in Britain belong to the ladybird family, and the UK Ladybird Survey wants records of all of them, from the native 2-spot to the harlequin that arrived from Asia.
+  activity: join-a-ladybird-survey
+  link:
+    label: 'UK Ladybird Survey: record ladybirds on iRecord'
+    url: https://coleoptera.org.uk/coccinellidae/irecord-ladybirds
+    checked: '2026-12-29'
+  more:
+  - label: 'Biological Records Centre: UK Ladybird Survey'
+    url: https://www.brc.ac.uk/node/16
+    checked: '2026-12-29'
+- id: lost-ladybug
+  name: The Lost Ladybug Project
+  type: counts
+  place: Anywhere in North America
+  country: US
+  continent: north-america
+  see:
+  - free
+  see_note: Photograph each ladybug close enough to show its spots and colors, note where and when you saw it, and send it to the project.
+  note: The Lost Ladybug Project asks people to photograph ladybugs to help work out where the native species have gone.
+  activity: join-a-ladybird-survey
+  link:
+    label: 'SciStarter: The Lost Ladybug Project'
+    url: https://scistarter.org/the-lost-ladybug-project
+    checked: '2026-12-29'
+guides:
+- slug: choosing-how-to-volunteer
+  title: 'How to choose a way to volunteer: a day, a week or every week'
+  short: Choosing how to volunteer
+  seo_title: 'Choosing how to volunteer: one-off days, volunteering holidays and regular roles compared, with the checks each asks for'
+  description: How much time beach cleans, marathons, Crisis at Christmas, canal camps, Earthwatch, VSO, the Peace Corps, national park ranger roles, zoos, cathedrals and food banks ask for, and which checks and training come first, from our pages on each.
+  standfirst: The easiest way in is a single day that needs nothing but turning up. The roles people stay in are the ones whose commitment they knew before they started. Here is how the main kinds of volunteering compare, from our pages on each.
+  detail:
+  - h: Start with a day
+    p:
+    - A litter pick or a beach clean asks for an afternoon and no training. Keep Britain Tidy says many councils will lend litter-picking equipment, and beach cleans often provide pickers, gloves and bags. The Canal & River Trust says its Towpath Taskforce
+      days need no skills or training, though the teams meet regularly and a day can be a full one.
+    - Event days are the next step. parkrun says most of its volunteer roles need no skills or experience, marathons give volunteers a briefing (registration opens months ahead), and festival stewarding with Oxfam asks for online training first.
+  - h: Time and checks, side by side
+    table:
+      head:
+      - Volunteering
+      - Time it asks for
+      - Before you start
+      rows:
+      - - Beach clean or litter pick
+        - One afternoon
+        - Sign up if the listing asks, and listen to the safety briefing
+      - - Marathon volunteering
+        - Race day, with an early start
+        - Apply months ahead; Chicago takes online registration only, with no walk-ups
+      - - Crisis at Christmas, London
+        - At least two shifts for most London roles
+        - Online essential learning and induction, and any disclosure check the role asks for
+      - - Waterway Recovery Group canal camp
+        - A week
+        - Over 18; no experience needed
+      - - Earthwatch expedition
+        - Most trips one to two weeks
+        - Read the physical requirements page; popular trips can fill a year or more ahead
+      - - VSO, overseas
+        - Months or years
+        - At least three years' experience in your field, a degree or equivalent and a criminal record check
+      - - Peace Corps
+        - 27 months, or 6 to 12 months for Response
+        - US citizens only; Response asks for at least five years of relevant experience
+      - - Volunteer ranger, UK national park
+        - 12 duties a year in the Lake District; about 15 days a year in the Peak District
+        - A selection step, such as a taster day or interview, and induction training
+      - - Fix the Fells, Lake District
+        - At least 12 days a year
+        - Its pre-application checklist, and training in path work, navigation and first aid
+      - - Volunteer lock keeper
+        - Ideally a day a week over the summer season
+        - Apply through the Canal & River Trust's listing for the site
+      - - ZSL zoos
+        - At least one shift a fortnight (London Zoo visitor role); one day a week (Whipsnade keeper role)
+        - Induction and safeguarding training
+      - - The Donkey Sanctuary
+        - Every week; no short-term hands-on volunteers
+        - Proof of your right to volunteer, and an induction of one to four days; its pages differ, so check the role
+      - - Cathedral guide
+        - Exeter asks for at least two daily tours a month
+        - Safeguarding training and an interview; at St Albans, six months of training with a mentor
+      - - Food bank
+        - A regular weekly shift
+        - Ask whether there is a waiting list
+    after: From our pages on each, which give the organizations' own words. Open an entry in the finder for its page and sources.
+  - h: Checks and training
+    list:
+    - Roles in people's homes usually need a criminal record check. In the UK that is an Enhanced DBS check (a PVG check in Scotland); in the US, some roles ask for a background check. Allow time for it.
+    - Training is a good sign. National park ranger roles in the Peak District and Lake District train you in navigation and first aid, Fix the Fells trains volunteers in path maintenance, navigation and outdoor first aid, aquariums train you on the job,
+      and wildlife hospitals run an orientation before your first shift.
+    - Ask about expenses before you start. VSO says some costs may fall to you, and most community driver schemes in the UK pay mileage expenses; tell your car insurer before you drive for one.
+  - h: Staying safe
+    list:
+    - On a beach, never pick up needles, syringes, medical waste or dead animals; tell the organizer, who calls in trained people.
+    - On building and restoration sites, wear sturdy closed-toe shoes and do only the tasks you have been shown; Habitat for Humanity says a site supervisor or construction leader is on site.
+    - At lambing, UK health guidance says anyone who is pregnant should not help to lamb ewes or touch newborn lambs.
+    - Abroad, bring travel or medical insurance, and check visa rules on official government sites before you go, as WWOOF's help center advises.
+  faq:
+  - q: What is the easiest way to start volunteering?
+    a: A one-off day such as a litter pick or a beach clean. parkrun also says most of its volunteer roles need no skills or experience, and the Canal & River Trust says its Towpath Taskforce days need no skills or training.
+  - q: Can I go on a volunteering holiday with no experience?
+    a: Yes, on some. The Waterway Recovery Group says age and previous experience don't matter on its canal camps (volunteers must be over 18), and Earthwatch's scientists train volunteers on arrival.
+  - q: Do I need a DBS or background check to volunteer?
+    a: Only for some roles, such as handyperson schemes that work in people's homes, which usually need an Enhanced DBS check in the UK. Crisis at Christmas asks for any disclosure check the role needs, and some US gardens and zoos ask for a background
+      check.
+  sources:
+  - label: Keep Britain Tidy litter-picking essentials guide
+    url: https://www.keepbritaintidy.org/litter-picking-essentials
+    checked: '2026-10-08'
+  - label: Keep America Beautiful Great American Cleanup programme page
+    url: https://kab.org/our-signature-programs/great-american-cleanup/
+    checked: '2026-10-08'
+  - label: Marine Conservation Society, find a beach clean (UK directory)
+    url: https://www.mcsuk.org/what-you-can-do/join-a-beach-clean/find-a-beach-clean/
+    checked: '2026-12-27'
+  - label: Marine Conservation Society, the Great British Beach Clean
+    url: https://mcsuk.org/what-you-can-do/beach-clean/gbbc/
+    checked: '2026-12-27'
+  - label: Surfers Against Sewage, Million Mile Clean (find a clean or register your own)
+    url: https://www.sas.org.uk/beach-cleans
+    checked: '2026-12-27'
+  - label: Keep Britain Tidy, Great British Spring Clean
+    url: https://www.keepbritaintidy.org/great-british-spring-clean-welcome
+    checked: '2026-12-27'
+  - label: California Coastal Commission, California Coastal Cleanup Day (cleanup map)
+    url: https://coastal.ca.gov/publiced/ccd/ccd.html
+    checked: '2026-12-27'
+  - label: Surfrider Foundation, Beach Cleanup Program (join, data card, solo cleanups)
+    url: https://cleanups.surfrider.org/
+    checked: '2026-12-27'
+  - label: Massachusetts Office of Coastal Zone Management, COASTSWEEP safety guidelines
+    url: https://www.mass.gov/info-details/coastsweep-guidelines-cleanup-safety-and-proper-materials-handling
+    checked: '2026-12-27'
+  - label: 'Canal & River Trust: Towpath Taskforce'
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer/towpath-taskforce
+    checked: '2026-12-06'
+  - label: 'Canal & River Trust: ways to volunteer'
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer
+    checked: '2026-12-06'
+  - label: 'Scottish Canals: volunteering'
+    url: https://www.scottishcanals.co.uk/business-governance/careers/volunteering-with-scottish-canals
+    checked: '2026-12-06'
+  - label: 'C&O Canal Association: what is a Level Walker?'
+    url: https://candocanal.org/?p=381
+    checked: '2026-12-06'
+  - label: 'C&O Canal Trust: ways to volunteer'
+    url: https://www.canaltrust.org/2025/03/ways-to-volunteer-with-the-co-canal-trust/
+    checked: '2026-12-06'
+  - label: 'New York State Canal Corporation: volunteer programs'
+    url: https://canals.ny.gov/Trails/Trail-Programs/Volunteer-Programs
+    checked: '2026-12-06'
+  - label: parkrun volunteering presentation (Dan McVeigh, parkrun, February 2026)
+    url: https://www.britishrowing.org/wp-content/uploads/2026/02/Volunteering-at-parkrun-Capacity-Unlocked-British-Rowing-Club-Leader-Conference-2026.pdf
+    checked: '2026-11-20'
+  - label: Hillingdon Council, junior parkrun volunteer roles explained
+    url: https://www.hillingdon.gov.uk/parkrun-volunteers
+    checked: '2026-11-20'
+  - label: 'London Marathon Events: volunteer'
+    url: https://www.londonmarathonevents.co.uk/london-marathon-events/volunteer
+    checked: '2026-12-07'
+  - label: 'Cancer Research UK: event volunteer, TCS London Marathon Sunday 2027'
+    url: https://www.cancerresearchuk.org/get-involved/volunteer/event-volunteer-2027-tcs-london-marathon-sunday
+    checked: '2026-12-07'
+  - label: 'B.A.A.: volunteer at the Boston Marathon'
+    url: https://www.baa.org/races/boston-marathon/volunteer
+    checked: '2026-12-07'
+  - label: 'Bank of America Chicago Marathon: volunteers'
+    url: https://www.chicagomarathon.com/get-involved/volunteers/
+    checked: '2026-12-07'
+  - label: Crisis "Volunteer at Christmas" page (UK homelessness charity)
+    url: https://www.crisis.org.uk/get-involved/volunteer/volunteer-at-christmas/
+    checked: '2026-11-19'
+  - label: Crisis at Christmas in London (venues, roles, dates)
+    url: https://www.crisis.org.uk/get-involved/volunteer/volunteer-at-christmas/volunteer-at-christmas-in-london/
+    checked: '2026-11-19'
+  - label: Trussell food bank volunteering (UK, year-round)
+    url: https://www.trussell.org.uk/support-us/volunteer
+    checked: '2026-11-19'
+  - label: Feeding America, volunteer at your local food bank (US)
+    url: https://www.feedingamerica.org/take-action/volunteer
+    checked: '2026-11-19'
+  - label: Waterway Recovery Group, working holidays
+    url: https://waterways.org.uk/waterways/sites/waterway-recovery-group/working-holidays
+    checked: '2027-01-02'
+  - label: Waterway Recovery Group (on the Inland Waterways Association's site)
+    url: https://www.waterways.org.uk/wrg/
+    checked: '2027-01-02'
+  - label: 'Earthwatch Expeditions: about the trips'
+    url: https://www.nathab.com/earthwatch-expeditions/about
+    checked: '2026-11-26'
+  - label: 'Earthwatch: frequently asked questions'
+    url: https://earthwatch.org/about/FAQs
+    checked: '2026-11-26'
+  - label: 'Earthwatch Europe: citizen science projects in the UK'
+    url: https://earthwatch.org.uk/blog/citizen-science-projects-in-the-uk-volunteer-to-help-nature/
+    checked: '2026-11-26'
+  - label: 'Biosphere Expeditions: frequently asked questions'
+    url: https://www.biosphere-expeditions.org/faq
+    checked: '2026-11-26'
+  - label: VSO, Volunteering FAQ
+    url: https://vsointernational.org/volunteering/faq
+    checked: '2026-11-28'
+  - label: VSO, Specialists and professionals
+    url: https://www.vsointernational.org/specialists-and-professionals
+    checked: '2026-11-28'
+  - label: Peace Corps, Peace Corps Volunteer or Peace Corps Response
+    url: https://www.peacecorps.gov/connect/blog/peace-corps-volunteer-or-peace-corps-responsewhich-is-right-for-me/
+    checked: '2026-11-28'
+  - label: 'Peak District National Park: current volunteering opportunities'
+    url: https://www.peakdistrict.gov.uk/looking-after/volunteering/current-volunteering-opportunities
+    checked: '2026-12-24'
+  - label: 'Peak District National Park: Volunteer Engagement Ranger role description'
+    url: https://www.peakdistrict.gov.uk/__data/assets/pdf_file/0040/97987/Volunteer-Engagement-Ranger-Role-Description.pdf
+    checked: '2026-12-24'
+  - label: 'Lake District National Park: Ranger Services Volunteer role profile 2026'
+    url: https://lakedistrict.gov.uk/wp-content/uploads/2026/07/RS-Role-Profile-2026.pdf
+    checked: '2026-12-24'
+  - label: 'South Downs National Park: Volunteering FAQs'
+    url: https://www.southdowns.gov.uk/volunteering/volunteering-faqs/
+    checked: '2026-12-24'
+  - label: 'Lake District National Park: Fix the Fells volunteer'
+    url: https://www.lakedistrict.gov.uk/caringfor/volunteering/volunteer-roles/fix-the-fells-volunteer
+    checked: '2026-12-06'
+  - label: 'National Trails: volunteers on the Pennine Way'
+    url: https://nationaltrail.co.uk/en_GB/?p=218789
+    checked: '2026-12-06'
+  - label: 'The Conservation Volunteers: South East day projects'
+    url: https://www.tcv.org.uk/southeast/volunteer-south-east/day-projects/
+    checked: '2026-12-06'
+  - label: 'Appalachian Trail Conservancy: trail crews'
+    url: https://appalachiantrail.org/get-involved/volunteer/trail-crews/
+    checked: '2026-12-06'
+  - label: 'American Hiking Society: Volunteer Vacations'
+    url: https://americanhiking.org/volunteer-vacations/
+    checked: '2026-12-06'
+  - label: Canal & River Trust volunteer lock keepers page
+    url: https://canalrivertrust.org.uk/volunteer/ways-to-volunteer/volunteer-lock-keepers
+    checked: '2026-11-28'
+  - label: C&O Canal National Historical Park volunteering (NPS)
+    url: https://www.nps.gov/choh/getinvolved/volunteer.htm
+    checked: '2026-11-28'
+  - label: ZSL (London and Whipsnade zoos), volunteer at ZSL
+    url: https://www.zsl.org/support-us/volunteer-at-zsl
+    checked: '2026-11-20'
+  - label: Philadelphia Zoo, volunteer at the zoo
+    url: https://philadelphiazoo.org/volunteer-at-the-zoo
+    checked: '2026-11-20'
+  - label: Smithsonian's National Zoo, volunteer
+    url: https://nationalzoo.si.edu/support/volunteer/keeper-aide-small-mammal-house-0
+    checked: '2026-11-20'
+  - label: 'The Donkey Sanctuary: volunteer'
+    url: https://thedonkeysanctuary.org.uk/volunteer
+    checked: '2026-11-20'
+  - label: 'The Donkey Sanctuary: volunteering roles and questions'
+    url: https://jobs.thedonkeysanctuary.org.uk/jobs/volunteers
+    checked: '2026-11-20'
+  - label: 'The Donkey Sanctuary: Wildlife and Conservation Volunteer, Sidmouth'
+    url: https://jobs.thedonkeysanctuary.org.uk/jobs/vacancy/volunteer-role---wildlife-and-conservation-volunteer-2000/2018/description/
+    checked: '2026-11-20'
+  - label: Peaceful Valley Donkey Rescue, San Angelo, Texas
+    url: https://donkeyrescue.org/
+    checked: '2026-11-20'
+  - label: 'Peaceful Valley Donkey Rescue: Satellite Adoption Center volunteers'
+    url: https://donkeyrescue.org/?p=173
+    checked: '2026-11-20'
+  - label: Ely Cathedral, become a guide
+    url: https://www.elycathedral.org/community/volunteer-at-ely-cathedral/guide-training-course
+    checked: '2026-11-20'
+  - label: Exeter Cathedral, guide role description 2026
+    url: https://www.exeter-cathedral.org.uk/wp-content/uploads/2026/06/Guide-Role-Description-2026.pdf
+    checked: '2026-11-20'
+  - label: Washington National Cathedral, volunteer
+    url: https://cathedral.org/volunteer/
+    checked: '2026-11-20'
+  - label: 'Trussell: volunteer with us'
+    url: https://foodbank.trussell.org.uk/support-us/volunteer
+    checked: '2026-11-25'
+  - label: 'Trussell: find a food bank'
+    url: https://www.trussell.org.uk/get-help/find-a-foodbank/
+    checked: '2026-11-25'
+  - label: 'Independent Food Aid Network: find an independent food bank'
+    url: https://www.foodaidnetwork.org.uk/our-members
+    checked: '2026-11-25'
+  - label: 'Feeding America: find your local food bank'
+    url: https://www.feedingamerica.org/find-your-local-foodbank
+    checked: '2026-11-25'
+  - label: 'Rebuilding Together: find your local affiliate'
+    url: https://rebuildingtogether.org/find-your-local-affiliate
+    checked: '2026-12-21'
+  - label: 'Volunteers of America Colorado: Handyperson Program volunteers (Northern Colorado)'
+    url: https://www.voacolorado.org/volunteer-opportunities/handyperson
+    checked: '2026-12-21'
+  - label: 'Age UK Northamptonshire: Handyperson Volunteer'
+    url: https://ageuk.org.uk/northamptonshire/get-involved/volunteer/handyperson-volunteer
+    checked: '2026-12-21'
+  - label: 'Care & Repair Edinburgh: volunteer with us (EVOC Red Book listing)'
+    url: https://evocredbook.org.uk/services/volunteer-with-us/a0V6700000wzl0VEAQ
+    checked: '2026-12-21'
+  - label: 'Volunteering Matters: Handyperson Project (Stirlingshire and Clackmannanshire)'
+    url: https://volunteeringmatters.org.uk/project/handyperson-project/
+    checked: '2026-12-21'
+  - label: 'Royal Voluntary Service: volunteer drivers'
+    url: https://www.royalvoluntaryservice.org.uk/volunteering/volunteering-within-the-community/volunteer-drivers
+    checked: '2026-11-26'
+  - label: 'Nottinghamshire County Council: volunteer driver schemes'
+    url: https://www.nottinghamshire.gov.uk/transport/community-accessible-transport/volunteer-drivers
+    checked: '2026-11-26'
+  - label: 'American Cancer Society: become a Road To Recovery volunteer'
+    url: https://www.cancer.org/involved/volunteer/road-to-recovery.html
+    checked: '2026-11-26'
+  - label: 'St. Mary''s County, Maryland: Senior Rides'
+    url: https://www.stmaryscountymd.gov/aging/seniorrides/
+    checked: '2026-11-26'
+  - label: Habitat for Humanity volunteer page (official)
+    url: https://www.habitat.org/volunteer
+    checked: '2026-11-30'
+  - label: Find your local Habitat or ReStore (ZIP search)
+    url: https://www.habitat.org/volunteer/near-you/find-your-local-habitat
+    checked: '2026-11-30'
+  - label: Women Build (Habitat for Humanity)
+    url: https://habitat.org/volunteer/near-you/women-build
+    checked: '2026-11-30'
+  - label: Veterans Build (Habitat for Humanity)
+    url: https://www.habitat.org/volunteer/near-you/veterans-build
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, international build projects
+    url: https://www.habitatforhumanity.org.uk/get-involved/global-volunteering
+    checked: '2026-11-30'
+  - label: Habitat for Humanity Great Britain, corporate volunteering in the UK
+    url: https://www.habitatforhumanity.org.uk/get-involved/corporate-volunteering
+    checked: '2026-11-30'
+  - label: 'Plumpton College: lambing practical one-day course'
+    url: https://www.plumpton.ac.uk/courses/lambing-practical-one-day-course-60
+    checked: '2026-11-22'
+  - label: 'SRUC: lambing course (Barony)'
+    url: https://www.sruc.ac.uk/short-courses-and-professional-development/lambing/
+    checked: '2026-11-22'
+  - label: 'Slade Farm Organics, Vale of Glamorgan: farm volunteering'
+    url: https://sladefarmorganics.com/farm-volunteering
+    checked: '2026-11-22'
+  - label: 'University of Wisconsin Extension: sheep lambing workshop at Four Winds Farm'
+    url: https://livestock.extension.wisc.edu/2026/01/21/four-winds-farm-to-host-hands-on-lambing-school-in-fitchburg-on-march-28
+    checked: '2026-11-22'
+  - label: 'UC Hopland Research and Extension Center, California: Lambing School'
+    url: https://www.ucanr.edu/rec/hopland-research-and-extension-center/event/lambschool26
+    checked: '2026-11-22'
+  - label: WWOOF UK
+    url: https://wwoof.org.uk/
+    checked: '2026-12-22'
+  - label: 'WWOOF-USA: find a host farm and join'
+    url: https://go.wwoofusa.org
+    checked: '2026-12-22'
+  - label: 'WWOOF Independents: for countries with no national WWOOF group'
+    url: https://wwoofinternational.org/independents/how-it-works/
+    checked: '2026-12-22'
+  - label: 'National Marine Aquarium, Plymouth: volunteer with the Ocean Discovery Rangers'
+    url: https://www.national-aquarium.co.uk/work-with-us/volunteering-work-experience/discovery-and-learning/
+    checked: '2026-12-04'
+  - label: 'Blue Reef Aquarium Portsmouth: volunteering'
+    url: https://www.bluereefaquarium.co.uk/portsmouth/volunteering/
+    checked: '2026-12-04'
+  - label: 'Shedd Aquarium, Chicago: volunteering FAQs'
+    url: https://www.sheddaquarium.org/about-shedd/volunteer/volunteering-at-shedd-faqs
+    checked: '2026-12-04'
+  - label: 'Aquarium of the Pacific, Long Beach: education volunteer'
+    url: https://aquariumofpacific.org/volunteer/education_volunteer
+    checked: '2026-12-04'
+  - label: RSPCA, vet, nurse and hospital support volunteer roles
+    url: https://www.rspca.org.uk/getinvolved/volunteer/whatcanido/animalcare
+    checked: '2026-11-20'
+  - label: East Sussex WRAS, Volunteer Animal Care Assistant role
+    url: https://cdn.mjsmedia.co.uk/eswras/wp-content/uploads/2025/06/27164434/Volunteer-Animal-Care-Assistant.pdf
+    checked: '2026-11-20'
+  - label: California Wildlife Center, time commitment and training
+    url: https://cawildlife.org/?p=3632
+    checked: '2026-11-20'
+  - label: St Albans Times, Cathedral guide in training, the first steps
+    url: https://stalbanstimes.co.uk/?p=18654
+    checked: '2026-11-20'
