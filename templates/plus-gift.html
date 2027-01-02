@@ -1,15 +1,17 @@
 {% extends "base.html" %}
 {# The Planner Plus gift page (RUNBOOK §6t, day 19; Robin 11 Nov 2026: the Christmas gift comes first). Describes the gift as
    built on day 16. Not indexed and not in the sitemap until plus.paywall is true (launch). #}
-{% block title %}Give a year of Planner Plus — {{ cfg.site.name }}{% endblock %}
-{% block description %}Give twelve months of Planner Plus for £20: a code and a card you print at home. It does not renew, so nobody is charged again.{% endblock %}
-{% block robots %}{% if not plus_paywall %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
+{% block title %}{% if plus_sales %}Give a year of Planner Plus{% else %}Planner Plus gifts{% endif %} — {{ cfg.site.name }}{% endblock %}
+{% block description %}{% if plus_sales %}Give twelve months of Planner Plus for £20: a code and a card you print at home. It does not renew, so nobody is charged again.{% else %}Planner Plus gifts are not on sale at the moment. Codes already bought still work.{% endif %}{% endblock %}
+{% block robots %}{% if not plus_sales %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
 {% block pagetype %}plus-gift{% endblock %}
 {% block content %}
-<header class="page-head"><p class="kicker"><a href="/planner-plus/">Planner Plus</a> · Gift</p><h1>Give a year of Planner Plus</h1>
-<p class="lead">For someone with things they want to do: twelve months of Planner Plus, so their plans are on every device and in a calendar that keeps itself up to date, for £20. You print the card at home, so it is ready as soon as you have paid.</p></header>
+<header class="page-head"><p class="kicker"><a href="/planner-plus/">Planner Plus</a> · Gift</p><h1>{% if plus_sales %}Give a year of Planner Plus{% else %}Planner Plus gifts{% endif %}</h1>
+{% if plus_sales %}<p class="lead">For someone with things they want to do: twelve months of Planner Plus, so their plans are on every device and in a calendar that keeps itself up to date, for £20. You print the card at home, so it is ready as soon as you have paid.</p>{% else %}<p class="lead">Gifts are not on sale at the moment.</p>{% endif %}</header>
 <div class="prose narrow pp">
-{% if not plus_paywall %}<p class="pp-note" role="note"><strong>Not on sale yet.</strong> This page describes the gift as it will be when Planner Plus opens.</p>{% endif %}
+{% if plus_paywall and not plus_sales %}<p>If you have already bought one, your code still works: print or copy it from <a href="/account/">your account</a>, and whoever has it can use it at <a href="/redeem/">dontdieretired.com/redeem</a>. An unused code can be refunded as the <a href="/planner-plus/terms/#gifts">terms</a> say.</p>
+<p>The planner itself is free for everyone. Start with <a href="/list/">Things to do</a>, or look at <a href="/gifts/">other gift ideas</a>.</p>
+{% else %}{% if not plus_paywall %}<p class="pp-note" role="note"><strong>Not on sale yet.</strong> This page describes the gift as it will be when Planner Plus opens.</p>{% endif %}
 
 <div class="pp-price">
   <p><strong>£20</strong>, including VAT, for twelve months of Planner Plus.</p>
@@ -47,5 +49,5 @@
   <dt>Can they choose a different email address from mine?</dt>
   <dd>Yes. The code is not tied to anyone until it is used, and nothing from your account is shown to them.</dd>
 </dl>
-</div>
+{% endif %}</div>
 {% endblock %}

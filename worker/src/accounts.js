@@ -245,7 +245,7 @@ export async function handle(req, env) {
     const m = await Plus.membership(env, s.id);
     const plus = { member: m.member, plan: m.plan || null, until: m.until || null, ending: !!m.ending, status: m.status || null, gift_until: m.gift_until || null, then: m.then || null, paid_plan: m.paid_plan || null, paid_until: m.paid_until || null, gifts: m.gifts || 0 };
     const feed = await Feed.state(env, s.id);
-    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env), gifts: Gifts.giftReady(env), feed, remind: await Remind.state(env, s, feed.ok), groups: await Groups.state(env, s) }, 200, extra);
+    return json(env, { signed_in: true, email: s.email, account: s.id, plus, payments: Plus.payReady(env) && Plus.salesOpen(env), gifts: Gifts.giftReady(env), feed, remind: await Remind.state(env, s, feed.ok), groups: await Groups.state(env, s) }, 200, extra);
   }
 
   // Day 17: a calendar app fetching the member's feed (no cookie, no origin: the secret address is the key)

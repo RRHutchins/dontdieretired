@@ -17,7 +17,8 @@
 <h2 class="h3" id="who">Who you are dealing with</h2>
 <p>{{ cfg.site.name }} and Planner Plus are run by {{ cfg.company.name }}, company number {{ cfg.company.number }}, registered in {{ cfg.company.registered_in }}, registered office {{ cfg.company.registered_office }}. To reach us, {% if cfg.site.contact_email_live %}email {{ contact() }}{% else %}use {{ contact() }}{% endif %}.</p>
 
-<h2 class="h3" id="what">What Planner Plus is</h2>
+{% if plus_paywall and not plus_sales %}<p class="pp-note" role="note"><strong>Not on sale at the moment.</strong> Planner Plus and gifts cannot be bought just now. These terms still apply to memberships and gifts already bought.</p>
+{% endif %}<h2 class="h3" id="what">What Planner Plus is</h2>
 <p>The planner on this site is free to use in your browser, without an account. Planner Plus is a membership that adds to it what needs an account, as described on the <a href="/planner-plus/">Planner Plus page</a>: your list and plans kept on your account, on every device where you sign in, and a calendar address that keeps your calendar app up to date. You need a free account (sign-in is by a link sent to your email address) and a browser with JavaScript switched on. We keep improving the planner and may change how it looks or works. If we ever take away something you rely on, you can cancel and ask us to refund the time you have paid for and not yet had.</p>
 <p>The plans are general information to help you get organized. They are not medical, training, travel or financial advice. Check with your GP (family doctor) before starting something much harder than you are used to, and check dates, prices and booking details with the organizer before you book. We do not sell or book events, travel, stays or tours: links take you to other sites, and anything you book there is between you and them.</p>
 

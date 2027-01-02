@@ -2,13 +2,14 @@
 {# The Planner Plus sales page (RUNBOOK §6t, day 19). Describes only what works today; anything later is labelled "coming".
    Not indexed and not in the sitemap until plus.paywall is true (launch). No member counts, reviews or "most popular". #}
 {% block title %}Planner Plus: your plans on every device — {{ cfg.site.name }}{% endblock %}
-{% block description %}The planner on Don't Die Retired is free in your browser. Planner Plus adds your plans on every device and a calendar address that keeps itself up to date. £2 a month or £20 a year.{% endblock %}
-{% block robots %}{% if not plus_paywall %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
+{% block description %}{% if plus_sales %}The planner on Don't Die Retired is free in your browser. Planner Plus adds your plans on every device and a calendar address that keeps itself up to date. £2 a month or £20 a year.{% else %}The planner on Don't Die Retired is free in your browser. Planner Plus is not taking new members at the moment.{% endif %}{% endblock %}
+{% block robots %}{% if not plus_sales %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
 {% block pagetype %}plus{% endblock %}
 {% from "_macros.html" import howto %}{% block content %}
 <header class="page-head"><p class="kicker"><a href="/list/">Things to do</a> · Planner Plus</p><h1>Planner Plus</h1>
 <p class="lead">The planner is free: choose the things you want to do, and it sets out how to get ready for each, with a date and a reason for every step, all together on one calendar. Planner Plus adds what needs an account: your plans on every device, and a calendar address that keeps your own calendar app up to date.</p></header>
 <div class="prose narrow pp">
+{% if plus_paywall and not plus_sales %}<p class="pp-note" role="note"><strong>Not taking new members at the moment.</strong> You cannot join Planner Plus or buy it as a gift just now. The free planner carries on for everyone. If you are already a member or have a gift code, <a href="/account/">your account</a> works as before.</p>{% endif %}
 {% if not plus_paywall %}<p class="pp-note" role="note"><strong>Not on sale yet.</strong> This page describes Planner Plus as it will be when it opens. The planner on each activity page works for everyone.</p>{% endif %}
 
 {# The description Robin asked for on 21 Nov 2026 ("what the planner is, why the customer would use it, what it would do"),
@@ -43,7 +44,7 @@
   <li><strong>A calendar that keeps itself up to date:</strong> add one address to Apple Calendar, Google Calendar or Outlook, and My year appears there and follows your changes, with no file to save again.</li>
 </ul>
 
-<h2 class="h3">The price</h2>
+{% if plus_sales %}<h2 class="h3">The price</h2>
 <div class="pp-price">
   <p><strong>£2 a month</strong> or <strong>£20 a year</strong>, including VAT. Both renew automatically until you turn renewing off.</p>
   <p>You pay on Stripe's secure page; we never see your card. Your account page has a <strong>Renew automatically</strong> switch: turn it off at any time and Plus runs to the end of the time you have paid for, and you are not charged again. You can turn it back on until then. If you change your mind within 14 days of paying, ask us and we refund that payment in full, and your membership ends. The details are in the <a href="/planner-plus/terms/">Planner Plus terms</a>.</p>
@@ -54,6 +55,8 @@
 <h2 class="h3">Give it as a present</h2>
 <p>A present is different from joining: twelve months of Planner Plus for £20, with a card you print at home. It is not a subscription, so it does not renew and nobody is charged again. You can add a ready-made year to it: what they enjoy and what each month should be like, for Build my year for me to start from. <a href="/planner-plus/gift/">About the gift</a>.</p>
 
+{% else %}<p class="pp-acts"><a class="btn" href="/list/">Start planning, free</a> <a class="btn btn-ghost" href="/account/">Already a member? Sign in</a></p>
+{% endif %}
 <h2 class="h3">Good to know</h2>
 <ul>
   <li>Plans are general information to help you get organized, not medical, training or travel advice. Check with your GP (family doctor) before starting something much harder than you are used to, and check dates and booking details on the organizer's own site.</li>

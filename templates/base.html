@@ -121,9 +121,9 @@
       <a href="/when-its-right/">When it's right</a>
       <a href="/long-view/">The long view</a>
       {% if plus_paywall %}<a href="/my-year/">Planner (my year)</a>
-      <a href="/account/">Your account and gifts</a>
-      <a href="/planner-plus/">Planner Plus</a>
-      <a href="/planner-plus/terms/">Planner Plus terms</a>{% endif %}
+      <a href="/account/">Your account{% if plus_sales %} and gifts{% endif %}</a>
+      {% if plus_sales %}<a href="/planner-plus/">Planner Plus</a>
+      {% endif %}      <a href="/planner-plus/terms/">Planner Plus terms</a>{% endif %}
       {{ contact('Contact') }}
       <button class="linklike" data-open-segments>Change my profile</button>
     </div>

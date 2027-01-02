@@ -70,6 +70,7 @@
     </div>
     <section class="acct-plus" data-acct-plus hidden aria-labelledby="acct-plus-h">
       <h3 id="acct-plus-h" class="h4">Planner Plus</h3>
+      {% if plus_paywall and not plus_sales %}<p>Planner Plus is not taking new members at the moment. Current members and gift codes carry on as before, and the planner is free in your browser.</p>{% endif %}
       <p data-acct-plus-state role="status"></p>
       <div data-acct-plus-buy hidden>
         <p data-acct-plus-giftnote hidden></p>
@@ -177,9 +178,10 @@
       </div>
     </section>
     <section class="acct-plus acct-gifts" data-acct-gifts hidden aria-labelledby="acct-gifts-h">
-      <h3 id="acct-gifts-h" class="h4">Give Planner Plus</h3>
-      <p>£20, including VAT, for twelve months of Planner Plus. It does not renew, so nobody is charged again. You pay on Stripe's secure page; the code then appears here, with a card you can print to give. An unused code can be refunded within 30 days. <a href="/planner-plus/gift/">About the gift</a> · <a href="/planner-plus/terms/#gifts">Terms</a>.</p>
-      <p><button type="button" class="btn" data-acct-gift-buy>Buy a gift for £20</button></p>
+      <h3 id="acct-gifts-h" class="h4">{% if plus_sales %}Give Planner Plus{% else %}Planner Plus gifts{% endif %}</h3>
+      {% if not plus_sales %}<p>Gifts are not on sale at the moment. Any you have already bought are listed here, and unused codes still work. <a href="/planner-plus/terms/#gifts">Terms</a>.</p>{% endif %}
+      <p{% if not plus_sales %} hidden{% endif %}>£20, including VAT, for twelve months of Planner Plus. It does not renew, so nobody is charged again. You pay on Stripe's secure page; the code then appears here, with a card you can print to give. An unused code can be refunded within 30 days. <a href="/planner-plus/gift/">About the gift</a> · <a href="/planner-plus/terms/#gifts">Terms</a>.</p>
+      <p{% if not plus_sales %} hidden{% endif %}><button type="button" class="btn" data-acct-gift-buy>Buy a gift for £20</button></p>
       <p data-acct-gift-state role="status"></p>
       <div data-acct-gift-mine hidden>
         <h4 class="h4">Your gifts</h4>

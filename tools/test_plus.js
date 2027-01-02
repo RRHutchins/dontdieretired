@@ -96,6 +96,16 @@ function sign(raw, secret = WHSEC, t = Math.floor(Date.now() / 1000)) {
   const completed = (sub, user, customer = 'cus_1') => evt('checkout.session.completed', { id: 'cs_test_1', object: 'checkout.session', mode: 'subscription', subscription: sub, customer, client_reference_id: user });
   const stripeCalls = () => calls.filter(c => c.url.startsWith('https://api.stripe.com/'));
 
+  await t('sales paused (PLUS_SALES = "0"): no checkout for Plus or a gift, Stripe never asked; members keep the portal', async () => {
+    const e = env({ PLUS_SALES: '0', PLUS_PAYWALL: '1', GIFT_KEY: 'a1'.repeat(32) }), a = await login(e);
+    calls.length = 0;
+    for (const plan of ['month', 'year']) { const r = await post(e, '/plus/checkout', { plan }, { cookie: a.cookie }); assert.strictEqual(r.status, 403); assert.strictEqual((await r.json()).error, 'sales paused'); }
+    assert.strictEqual((await post(e, '/gift/checkout', {}, { cookie: a.cookie })).status, 403);
+    assert.strictEqual(stripeCalls().length, 0);
+    assert.strictEqual((await me(e, a.cookie)).payments, false);
+    assert.notStrictEqual((await post(e, '/plus/portal', {}, { cookie: a.cookie })).status, 403, 'the portal is not part of the pause');
+    assert.strictEqual((await me(env({ PLUS_SALES: '1' , DB: e.DB }), a.cookie)).payments, true);
+  });
   await t('form encoding nests keys the way Stripe reads them', () => {
     assert.strictEqual(P.form({ a: 1, line_items: [{ price: 'p', quantity: 1 }], m: { k: 'a b&c' }, skip: undefined }),
       'a=1&line_items%5B0%5D%5Bprice%5D=p&line_items%5B0%5D%5Bquantity%5D=1&m%5Bk%5D=a%20b%26c');

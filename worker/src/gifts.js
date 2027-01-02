@@ -11,7 +11,7 @@
 // Secrets: GIFT_KEY (64 hex characters; made once by the deploy workflow and never changed, or unused codes could no
 // longer be shown, though they would still redeem). Gifts are on sale only with payments set up and GIFT_KEY present.
 
-import { stripe, payReady, keyMode, modeNow, priceId, customerFor, membership, syncSubscription } from './plus.js';
+import { stripe, payReady, keyMode, modeNow, priceId, customerFor, membership, syncSubscription, salesOpen } from './plus.js';
 
 export const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';   // no 0/O, 1/I/L: easy to read off a card and type
 export const CODE_LEN = 16;
@@ -84,6 +84,7 @@ const LIMIT_PLAN = 60;   // changes an hour per account
 // POST /gift/checkout: a signed-in account pays £20 on Stripe's own page for one gift.
 export async function checkout(env, s, h) {
   if (!giftReady(env)) return h.json(env, { error: 'gifts closed' }, 503);
+  if (!salesOpen(env)) return h.json(env, { error: 'sales paused' }, 403);
   if (await h.over(env, 'pay', s.id, 20)) return h.json(env, { error: 'slow down' }, 429);
   const price = await priceId(env, 'gift');
   if (!price) return h.json(env, { error: 'gifts closed' }, 503);

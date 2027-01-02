@@ -719,7 +719,13 @@ def build(make_social=True):
     # Planner Plus paywall (RUNBOOK §6t day 15): off until launch day; it needs accounts, as membership lives there
     _paywall = os.environ.get("DDR_PLUS_PAYWALL") == "1" or (cfg.get("plus") or {}).get("paywall") is True
     assert not _paywall or _acct, "plus.paywall needs accounts.api: membership is kept on the account"
-    env.globals.update(plus_paywall=_paywall)
+    # Sales pause (RUNBOOK §6t, 2 Jan 2027): the site and the Worker must agree, or a page could offer what cannot be bought.
+    # DDR_PLUS_PAYWALL=1 (a local test build of the whole Plus journey) keeps sales on.
+    _sales = os.environ.get("DDR_PLUS_PAYWALL") == "1" or (cfg.get("plus") or {}).get("sales", True) is True
+    _wsales = re.search(r'^PLUS_SALES = "([01])"$', (ROOT / "worker" / "wrangler.toml").read_text(), re.M)
+    assert _wsales and (_wsales.group(1) == "1") == ((cfg.get("plus") or {}).get("sales", True) is True), "site.yaml plus.sales and worker/wrangler.toml PLUS_SALES must agree"
+    _sales = _paywall and _sales
+    env.globals.update(plus_paywall=_paywall, plus_sales=_sales)
     # The app's Today card for the planner (RUNBOOK §6t row 18): the app's page is not a template, so its accounts and
     # paywall tags and the versioned planner scripts are put in here, and the service worker's cache name carries a stamp
     # of the app's and the site's scripts, so a changed script reaches an installed app the next time it opens.
@@ -1093,6 +1099,7 @@ def build(make_social=True):
         _ps = _ilu.spec_from_file_location("planner", ROOT / "tools" / "planner.py")
         _pl = _ilu.module_from_spec(_ps); _ps.loader.exec_module(_pl)
         _pdata, _pwarn = _pl.prepare(chs, ROOT)
+        if not env.globals["plus_sales"]: _pdata["plus"]["adds"] = ""   # sales paused: the planner scripts show no "what Planner Plus adds" line
         for w in _pwarn: print(f"LIST WARNING: planner: {w}")
         (DIST / "planner").mkdir(parents=True, exist_ok=True)
         (DIST / "planner" / "activities.json").write_text(json.dumps(_pdata, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1164,7 +1171,7 @@ def build(make_social=True):
         # the Planner Plus sales, gift and terms pages (RUNBOOK §6t day 19): noindex and out of the sitemap until launch (plus.paywall)
         for _pu, _pt in (("/planner-plus/", "plus.html"), ("/planner-plus/gift/", "plus-gift.html"), ("/planner-plus/terms/", "plus-terms.html")):
             _u = out(_pu, _pt)
-            if _paywall: urls.append(_u)
+            if _paywall and (_sales or _pu == "/planner-plus/terms/"): urls.append(_u)
         # the one worked sample plan non-members see (RUNBOOK §6t day 15): noindex, not in the sitemap until launch
         _sp = _pdata["sample"]; _sc = next((c for c in chs if c["id"] == _sp["activity"]), None)
         assert _sc is not None, f"planner plus.sample_plan: no activity {_sp['activity']}"
@@ -1757,7 +1764,7 @@ def build(make_social=True):
         _gs_until = dt.date.fromisoformat(str(GIFTS["season"]["until"]))
         gctx = {"G": GIFTS, "season": _season, "season_name": GIFTS["season"]["name"], "groups": GIFTS["groups"], "occasions": GIFTS["occasions"],
                 "books": [b for b in (cfg.get("books") or []) if str(b.get("until") or "9999") >= _today and str(b.get("amazon", "")).startswith("https://")],
-                "quiz": _quiz if _quiz and str(_quiz[0].get("until") or "9999") >= _today else [], "plus_gift": _paywall}
+                "quiz": _quiz if _quiz and str(_quiz[0].get("until") or "9999") >= _today else [], "plus_gift": _sales}
         # Stocking fillers (RUNBOOK §6v, stocking fillers; Robin 19 Nov 2026: "think stocking fillers, people buy all manner of
         # gifts"): content/stocking_fillers.yaml gives /gifts/stocking-fillers/, a page per interest and the printable promise card.
         SF = load_yaml(CONTENT / "stocking_fillers.yaml") if (CONTENT / "stocking_fillers.yaml").exists() else None

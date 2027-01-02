@@ -282,9 +282,13 @@ export async function customerFor(env, s) {
   return again && (again.stripe_mode || 'test') === mode ? again.stripe_customer : null;
 }
 
+// Sales paused (Robin, 2 Jan 2027): PLUS_SALES = "0" refuses every new checkout, for Plus and for gifts. Nothing else changes.
+export const salesOpen = env => env.PLUS_SALES !== '0';
+
 // POST /plus/checkout {plan: "month" | "year"}: a signed-in account starts paying on Stripe's own page (OFFERED).
 export async function checkout(env, s, body, h) {
   if (!payReady(env)) return h.json(env, { error: 'payments closed' }, 503);
+  if (!salesOpen(env)) return h.json(env, { error: 'sales paused' }, 403);
   const plan = body.plan;
   if (!OFFERED.includes(plan)) return h.json(env, { error: 'plan' }, 400);
   if (await h.over(env, 'pay', s.id, LIMIT_PAY_HOUR)) return h.json(env, { error: 'slow down' }, 429);
