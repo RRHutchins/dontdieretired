@@ -866,6 +866,254 @@ events:
   - {label: 'Shimano Husky Triathlon Festival: Classic', url: 'https://huskytri.com.au/classic/', checked: '2026-12-28'}
   - {label: 'Shimano Husky Triathlon Festival: Ultimate', url: 'https://huskytri.com.au/ultimate/', checked: '2026-12-28'}
   - {label: 'Race Roster: Shimano Husky Triathlon Festival 2027', url: 'https://raceroster.com/events/2027/140138/shimano-husky-triathlon-festival-2027', checked: '2026-12-28'}
+- id: vitruvian-triathlon
+  name: The Vitruvian Triathlon
+  series: independent
+  place: Whitwell, Rutland Water, Rutland, with the swim in the sheltered bay of Whitwell creek
+  country: England
+  continent: europe
+  km: [111.9]
+  distances: 'Middle distance: 1.9 km swim (1.2 miles) in 2 laps, 89 km bike (55.3 miles) in 3 laps on open roads described as a "fast course, largely flat", 21 km run (13 miles) in 2 laps on tarmac tracks, "largely flat"'
+  terrain: [lake]
+  format: single
+  month: [9]
+  entry: [open, license]
+  entry_note: 'Minimum age 18. A BTF affiliated event; anyone who is not a British Triathlon member pays for a day licence. Aquabike (swim and bike) and relay teams are also offered. Cut-off is 3:30 pm.'
+  note: 'The 2027 race is on Sunday 12 September 2027; the organizer calls it "a classic middle distance triathlon at Rutland Water each September", and the run turns at "Rutlands most recognisable landmark, Normanton church".'
+  link: {label: 'The Vitruvian Triathlon: Home', url: 'https://www.thevitruviantriathlon.com/', checked: '2027-01-02'}
+  more:
+  - {label: 'Pacesetter Events (Nifty Entries): The Vitruvian Triathlon 2026', url: 'https://pacesetterevents.niftyentries.com/The-Vitruvian-Triathlon-2026', checked: '2027-01-02'}
+- id: lough-cutra-castle-triathlon
+  name: Lough Cutra Castle Triathlon and Multisport Festival
+  series: independent
+  place: Lough Cutra Castle estate, South Galway, with swims in the estate's 1,000-acre lake
+  country: Ireland
+  continent: europe
+  km: [14.7, 24.4, 25.8, 48.8, 52, 112.9]
+  distances: 'Gauntlet (Sunday): 1.9 km swim (1.2 miles), 90 km bike (55.9 miles), 21 km run (13 miles). Olympic (Sunday): 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10.5 km run (6.5 miles). Sprint Plus (Saturday): 800 m swim (0.5 miles), 40 km bike (24.9 miles), 8 km run (5 miles). Sprint (Saturday): 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Super Sprint (Saturday): 400 m swim (0.2 miles), 20 km bike (12.4 miles), 4 km run (2.5 miles). Starter (Saturday): 200 m swim (0.1 miles), 12 km bike (7.5 miles), 2.5 km run (1.6 miles)'
+  terrain: [lake]
+  format: single
+  month: [5]
+  entry: [open, license]
+  entry_note: 'Triathlon and multisport competitors need a valid Triathlon Ireland membership licence or a TI One Day Membership. Entries go through the Castle Race Series site. Youth triathlons for ages 9-10 up to 16-17 run the same weekend, along with duathlons, aquabikes, aquathlons, open-water swims and 10K, half marathon and marathon runs.'
+  note: 'The festival runs 29-30 May 2027, including a Triathlon Ireland Standard Triathlon National Series race on 30 May; the organizer calls the estate lake "the largest privately owned lake in Europe".'
+  link: {label: 'Castle Race Series: Lough Cutra Castle', url: 'https://www.castleraceseries.com/events/lough-cutra-castle/', checked: '2027-01-02'}
+  more:
+  - {label: 'Castle Race Series: Enter Now', url: 'https://www.castleraceseries.com/enter-now/', checked: '2027-01-02'}
+- id: swissman-xtreme-triathlon
+  name: SWISSMAN Xtreme Triathlon
+  series: extreme
+  place: Start in Ticino on Lake Maggiore, finish at Kleine Scheidegg above Grindelwald
+  country: Switzerland
+  continent: europe
+  km: [225.8]
+  distances: 'Full distance: 3.8 km swim (2.4 miles) in Lake Maggiore, 180 km bike (111.8 miles) over the Tremola, Gotthard, Furka and Grimsel passes, 42 km run (26.1 miles) up to the Giessbach waterfalls, along Lake Brienz, up to Grindelwald and a final climb to Kleine Scheidegg'
+  climb: '5,575 m (18,291 ft) in total, per the organizer'
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [ballot]
+  entry_note: 'Most places are drawn by lottery (the registration page also describes direct qualification through X-Points); "Everyone can register for the SWISSMAN lottery. You don''t need a performance record." The 2027 lottery ran from 31 October to 15 November 2026. Athletes may have more than one supporter but only one support vehicle. Walking poles are not allowed on the run, neoprene gloves are not allowed in the swim, and slots cannot be deferred to another year.'
+  note: 'SWISSMAN 2027 is on Saturday 26 June 2027; the bike route includes the Tremola, which the organizer describes as "cobblestone paved".'
+  link: {label: 'SWISSMAN: SWISSMAN race course', url: 'https://suixtri.com/en/swissman-race-course/', checked: '2027-01-02'}
+  more:
+  - {label: 'SWISSMAN: SWISSMAN 2027 Registration', url: 'https://suixtri.com/en/swissman-2027-registration/', checked: '2027-01-02'}
+  - {label: 'SWISSMAN: FAQ', url: 'https://suixtri.com/en/swissman-xtreme-triathlon-faq/', checked: '2027-01-02'}
+- id: challenge-peguera-mallorca
+  name: Challenge Peguera-Mallorca
+  series: challenge
+  place: Peguera, Mallorca, with the swim start at Torà Beach
+  country: Spain
+  continent: europe
+  km: [100]
+  distances: 'T100 Challenger: 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [sea]
+  format: single
+  month: [10]
+  entry: [open]
+  entry_note: 'Registration for 2027 is linked from the organizer''s home page. The race is held under Spanish Triathlon Federation rules, which follow World Triathlon (ITU) rules; a wetsuit and swim cap are listed as compulsory gear and drafting is not allowed. A relay on the same distances, a women''s 4.3 km run and junior races run the same week.'
+  note: 'The 2027 race is on Saturday 16 October 2027, starting at 9:00 am from Torà Beach, in an event week that runs 14-17 October.'
+  link: {label: 'Challenge Mallorca: Challenge Mallorca Triathlon - Middle Distance Race in Mallorca', url: 'https://challenge-mallorca.com/', checked: '2027-01-02'}
+  more:
+  - {label: 'Challenge Mallorca: Event schedule', url: 'https://challenge-mallorca.com/event-schedule/', checked: '2027-01-02'}
+  - {label: 'Challenge Mallorca: Rules', url: 'https://challenge-mallorca.com/rules/', checked: '2027-01-02'}
+- id: allgaeu-triathlon
+  name: Allgäu Triathlon
+  series: independent
+  place: Bühl am Alpsee, Immenstadt, in the Allgäu, with the swim in the Alpsee
+  country: Germany
+  continent: europe
+  km: [34.5, 57.5, 113.9]
+  distances: 'Classic (middle distance): 1.9 km swim (1.2 miles), 92 km bike (57.2 miles), 20 km run (12.4 miles). Olympic: 1.5 km swim (0.9 miles), 46 km bike (28.6 miles), 10 km run (6.2 miles). Sprint: 500 m swim (0.3 miles), 29 km bike (18 miles), 5 km run (3.1 miles)'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open, ballot, license]
+  entry_note: 'Minimum age 18 for individual starters. Classic and Olympic starters need a licence from their national triathlon federation or a day licence. Half the places on each distance are given first come, first served and the other half are drawn by lottery.'
+  note: 'The 45th Allgäu Triathlon runs 20-22 August 2027, with racing on Sunday 22 August and the finish closing at 5:30 pm.'
+  link: {label: '808project: Allgäu Triathlon Ausschreibung', url: 'https://www.808project.de/allgaeutriathlon/ausschreibung-at', checked: '2027-01-02'}
+- id: challenge-kaiserwinkl-walchsee
+  name: Challenge Kaiserwinkl-Walchsee
+  series: challenge
+  place: Walchsee, Kaiserwinkl, Tyrol, with the swim in Lake Walchsee
+  country: Austria
+  continent: europe
+  km: [100]
+  distances: 'Middle distance (T100 distance): 2 km swim (1.2 miles), 80 km bike (49.7 miles), 18 km run (11.2 miles)'
+  terrain: [lake]
+  format: single
+  month: [6]
+  entry: [open, license]
+  entry_note: 'Individual and student entries for 2027 are marked sold out with a waitlist; relay and aquabike entries are listed without a sold-out label. Registration is through active.com. Individual and relay athletes need a valid national federation licence or a one-day membership. An aquabike, an aquathlon, a family run and junior races are also offered.'
+  note: 'The 2027 middle distance is on Sunday 27 June 2027; the organizer says "The water of the lake Walchsee is crystal clear and has drinking water quality".'
+  link: {label: 'Challenge Kaiserwinkl-Walchsee: Home', url: 'https://challenge-walchsee.com/', checked: '2027-01-02'}
+  more:
+  - {label: 'Challenge Kaiserwinkl-Walchsee: Entry Fees 2027', url: 'https://challenge-walchsee.com/race-information/entry-fees-2-2/', checked: '2027-01-02'}
+  - {label: 'Challenge Kaiserwinkl-Walchsee: Middle Distance', url: 'https://challenge-walchsee.com/races/middle-distance/', checked: '2027-01-02'}
+- id: aberfeldy-middle-distance-triathlon
+  name: Aberfeldy Middle Distance Triathlon
+  series: independent
+  place: Kenmore, Highland Perthshire, with the swim from Taymouth Marina in Loch Tay
+  country: Scotland
+  continent: europe
+  km: [112.9]
+  distances: 'Middle distance: 1.9 km swim (1.2 miles) in Loch Tay, 90 km bike (55.9 miles) on "quiet (and challenging!) roads of Highland Perthshire" over the shoulder of Schiehallion, 21 km run (13 miles) on road, out and back along the River Tay'
+  terrain: [lake]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'Athletes must be 18 or over on race day, including relay and aquabike entrants. Wetsuits are mandatory; the organizer gives the average August water temperature as about 14-16°C. Cut-offs: swim 1 hour 10 minutes from your start, and runners must reach the halfway turn at Strathtay by 2:45 pm. Sanctioned by Triathlon Scotland; only Core and Ultimate members are eligible for championship prizes.'
+  note: 'The 2027 race is on Sunday 22 August 2027 at 6:45 am; the organizer calls it "THE classic Scottish triathlon".'
+  link: {label: 'Aberfeldy Multi Sport Festival: Aberfeldy Middle Distance Triathlon', url: 'https://www.aberfeldytriathlon.com/aberfeldy-middle-distance-triathlon/', checked: '2027-01-02'}
+  more:
+  - {label: 'Aberfeldy Multi Sport Festival: FAQs', url: 'https://www.aberfeldytriathlon.com/faqs/', checked: '2027-01-02'}
+- id: santa-barbara-triathlon
+  name: Santa Barbara Triathlon & Beach Festival
+  series: independent
+  place: East Beach (Cabrillo Bathhouse), Santa Barbara, California, with the swim in the Pacific Ocean
+  country: United States
+  continent: north-america
+  km: [13.3, 41.4, 72.4]
+  distances: 'SB 10: 0.46 km swim (500 yards), 9.7 km bike (6 miles), 3.2 km run (2 miles). SB 25: 1.2 km swim (0.75 miles), 32.2 km bike (20 miles), 8 km run (5 miles). SB 45: 1.6 km swim (1 mile), 54.7 km bike (34 miles), 16.1 km run (10 miles)'
+  terrain: [sea]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'The swim has a rolling, time trial start for all age groups. The long course has a bike aid station (at mile 17 on the course page, about mile 15 on the events page), and the run courses have a water station at the Mile 1 turnaround. An SB 35 aquabike, SB 10 duathlon, SB 10 Parent/Child (children 14 and under), relays, a 5K beach run and a 1 mile ocean swim are also offered. The site says "REGISTRATION COMING IN 2027".'
+  note: 'All events are on Saturday 28 August 2027; the race was established in 1981 and the organizer invites you to "take in the view of the channel islands as you toe the water''s edge of the pacific ocean".'
+  link: {label: 'Santa Barbara Triathlon & Beach Festival: Events', url: 'https://www.santabarbaratriathlon.com/events/', checked: '2027-01-02'}
+  more:
+  - {label: 'Santa Barbara Triathlon & Beach Festival: Home', url: 'https://www.santabarbaratriathlon.com/', checked: '2027-01-02'}
+  - {label: 'Santa Barbara Triathlon & Beach Festival: Course', url: 'https://www.santabarbaratriathlon.com/course/', checked: '2027-01-02'}
+  - {label: 'RunSignup: Santa Barbara Triathlon', url: 'https://runsignup.com/Race/CA/SantaBarbara/SantaBarbaraTriathlon', checked: '2027-01-02'}
+- id: challenge-esprit-montreal
+  name: SAIL Challenge Esprit Montréal
+  series: challenge
+  place: Parc Jean-Drapeau, Montréal, Quebec, with the swim in the Olympic Basin and the bike on the Circuit Gilles-Villeneuve
+  country: Canada
+  continent: north-america
+  km: [25.8, 51.5, 113]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). Standard: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles). Middle (Demi-Esprit): 1.9 km swim (1.2 miles) in the Olympic Basin, 90 km bike (55.9 miles) on the multi-lap Circuit Gilles-Villeneuve, 21.1 km run (13.1 miles) on a course with "a flat profile"'
+  climb: 'Middle distance: bike 108 m, run 22 m'
+  terrain: [canal]
+  format: single
+  month: [9]
+  entry: [open, license]
+  entry_note: 'Triathlon Québec members save on each registration; non-members pay a one-day participant fee. Average water temperature is given as 23°C (73°F) on the organizer''s courses page but 18°C on the Challenge Family page. Relays and a junior Initiation distance (375 m, 10 km, 2.5 km) are also offered. Registration transfers are allowed once the event is sold out.'
+  note: 'The race weekend runs 9 to 12 September 2027 with race day on Sunday 12 September 2027; the organizer traces the race to 1984, says it hosted the 1999 World Triathlon Championship, and calls the Circuit Gilles-Villeneuve "the fastest bike course in Canada".'
+  link: {label: 'Challenge Family: SAIL Challenge Esprit Montréal', url: 'https://challengefamily.com/races/sail-challenge-esprit-montreal', checked: '2027-01-02'}
+  more:
+  - {label: 'Challenge Esprit Montréal: Courses', url: 'https://challenge-espritmontreal.com/en/courses/', checked: '2027-01-02'}
+  - {label: 'Challenge Esprit Montréal: Athletes', url: 'https://challenge-espritmontreal.com/en/athletes/', checked: '2027-01-02'}
+  - {label: 'Challenge Esprit Montréal: History', url: 'https://challenge-espritmontreal.com/en/edition/', checked: '2027-01-02'}
+  - {label: 'Race Roster: Challenge Esprit Montreal 2027', url: 'https://raceroster.com/events/2027/140884/challenge-esprit-montreal', checked: '2027-01-02'}
+- id: xterra-rotorua
+  name: XTERRA Rotorua Festival
+  series: xterra
+  place: Lake Tikitapu (Blue Lake) and Whakarewarewa Forest, Rotorua
+  country: New Zealand
+  continent: oceania
+  km: [15.1, 38]
+  distances: 'Short: 500 m swim (0.3 miles), 9.1 km mountain bike (5.7 miles) "on logging roads with single rider width trails", 5.5 km trail run (3.4 miles). Full: 1 km swim (0.6 miles), one lap off the main beach of Blue Lake, 26 km mountain bike (16.2 miles) with "climbing, descents, single track and logging roads", 11 km trail run (6.8 miles) with "flat, small rolling hills and stairs"'
+  terrain: [lake, off-road]
+  format: single
+  month: [4]
+  entry: [open]
+  entry_note: 'The fees section says individual and team entrants must be 14 or older on race day (the rules section says 13). Wetsuits are allowed and are mandatory at 14°C. The full distance offers 28 XTERRA World Championship slots, one per age group from 15-19 to 80+. A duathlon, mountain bike race and 5.5, 11 and 21 km trail runs are also offered.'
+  note: 'Saturday 10 April 2027, with the schedule marked "not yet confirmed, and subject to change"; the organizer calls the short race "a great opportunity for new competitors, or those who want a less-demanding XTERRA experience".'
+  link: {label: 'XTERRA: XTERRA Rotorua Festival', url: 'https://xterraplanet.com/event/xterra-rotorua-festival', checked: '2027-01-02'}
+  more:
+  - {label: 'XTERRA: Full Distance Triathlon - XTERRA Rotorua Festival', url: 'https://xterraplanet.com/race/xterra-rotorua-festival-full-distance-triathlon', checked: '2027-01-02'}
+  - {label: 'XTERRA: Short Distance Triathlon - XTERRA Rotorua Festival', url: 'https://xterraplanet.com/race/xterra-rotorua-festival-short-distance-triathlon', checked: '2027-01-02'}
+- id: challenge-al-mugheirah
+  name: Challenge Al Mugheirah
+  series: challenge
+  place: Al Mugheirah Bay on the Arabian Gulf, Abu Dhabi
+  country: United Arab Emirates
+  continent: asia
+  km: [51.5, 113, 226]
+  distances: 'Standard: 1.5 km swim (0.9 miles), 40 km bike (24.9 miles), 10 km run (6.2 miles). Middle: 1.9 km swim (1.2 miles), 90 km bike (55.9 miles), 21.1 km run (13.1 miles). Long: 3.8 km swim (2.4 miles) in the Arabian Gulf, 180 km bike (111.8 miles) on a flat closed road through Al Mirfa, 42.2 km run (26.2 miles) along the coastal promenade and a raised mangrove boardwalk'
+  climb: 'Long distance: bike 228 m, run 100 m'
+  terrain: [sea]
+  format: single
+  month: [1]
+  entry: [open]
+  entry_note: 'The page gives no age, licence or cut-off rules. Average water temperature is given as 18 to 22°C. Side events include 200 to 1,600 m swims and 2.5 to 10 km fun runs.'
+  note: 'Saturday 30 January 2027; the organizer says "your race begins where the desert meets the sea" and the run passes through the Bab Al Nojoum nature reserve.'
+  link: {label: 'Challenge Family: Challenge Al Mugheirah', url: 'https://challengefamily.com/races/challenge-al-mugheirah/', checked: '2027-01-02'}
+- id: murakami-sasagawa-nagare-triathlon
+  name: Murakami-Sasagawa Nagare International Triathlon
+  series: independent
+  place: Senami Onsen coast, Murakami, Niigata, with the bike along the Sasagawa Nagare coast and the finish in front of Murakami City Hall
+  country: Japan
+  continent: asia
+  km: [51.5]
+  distances: 'Standard: 1.5 km swim (0.9 miles) off the Senami Onsen coast, 40 km bike (24.9 miles) along Sasagawa Nagare, 10 km run (6.2 miles) through central Murakami'
+  terrain: [sea]
+  format: single
+  month: [9]
+  entry: [open]
+  entry_note: 'Age-group and relay divisions. The city press releases do not give eligibility, cut-off or cap rules. For 2026, applications closed on 25 August, with 637 entrants.'
+  note: 'The 2027 date is not yet published (the 34th edition was on Sunday 27 September 2026 and the 33rd on Sunday 28 September 2025); the race counted toward the Triathlon Age Group National Championship Series in 2025 and 2026 and doubles as the Niigata Prefectural Championship.'
+  link: {label: 'Murakami City: 2026 Murakami-Sasagawa Nagare International Triathlon press release', url: 'https://www.city.murakami.lg.jp/uploaded/attachment/77972.pdf', checked: '2027-01-02'}
+  more:
+  - {label: 'Murakami City: 2025 Murakami-Sasagawa Nagare International Triathlon press release', url: 'https://www.city.murakami.lg.jp/uploaded/attachment/72059.pdf', checked: '2027-01-02'}
+- id: challenge-fortaleza
+  name: Challenge Fortaleza
+  series: challenge
+  place: Fortaleza main beach, Fortaleza, Ceará
+  country: Brazil
+  continent: south-america
+  km: [25.8, 100]
+  distances: 'Sprint: 750 m swim (0.5 miles), 20 km bike (12.4 miles), 5 km run (3.1 miles). 100: 2 km swim (1.2 miles) in "calm ocean waters at Fortaleza main beach", 80 km bike (49.7 miles) on a coastal route, 18 km run (11.2 miles) along the beachfront'
+  terrain: [sea]
+  format: single
+  month: [8]
+  entry: [open]
+  entry_note: 'The current page gives no age, licence or cut-off rules. The 2025 rules (when the long race was a 1.9 km, 90 km, 21.1 km half) set a minimum age of 18 and banned wetsuits for age-groupers when the water is above 24.5°C. A Junior Challenge is also offered.'
+  note: 'The 2027 date is "to be confirmed" (the race was held on 31 August 2025 and 30 August 2026); the organizer says the run goes "along the beachfront lined with thousands of spectators!"'
+  link: {label: 'Challenge Family: Challenge Fortaleza', url: 'https://challengefamily.com/races/challenge-fortaleza/', checked: '2027-01-02'}
+  more:
+  - {label: 'Challenge Brazil: Home', url: 'https://challenge-brazil.com/home/', checked: '2027-01-02'}
+  - {label: 'Challenge Brazil: Regulamento Half Challenge Fortaleza 2025', url: 'https://www.challenge-brazil.com/fortaleza/wp-content/uploads/2025/02/REGULAMENTO-SEM-ELITE-HALF-CHALLENGE-FORTALEZA-2025.pdf', checked: '2027-01-02'}
+- id: xterra-south-africa
+  name: XTERRA South Africa
+  series: xterra
+  place: Eikenhof Dam, Elgin Grabouw Sports Club, Grabouw
+  country: South Africa
+  continent: africa
+  km: [41.5]
+  distances: 'Full: 1.5 km swim (0.9 miles), an out-and-back loop from the shores of Eikenhof Dam, mountain bike of about 30 km (18.6 miles; the page also says 29 km) with "tons of single track", 10 km trail run (6.2 miles) through fynbos and woods with a stream crossing'
+  climb: 'Full-distance run 190 m'
+  terrain: [lake, off-road]
+  format: single
+  month: [2]
+  entry: [open]
+  entry_note: 'Wetsuits are optional depending on water temperature. The full distance offers 26 XTERRA World Championship slots, one per age division from 20-24 to 80+ for men and women. A sprint triathlon is also offered, but the sprint page gives conflicting swim distances.'
+  note: 'The sprint page lists Saturday 27 February 2027 (check-in Friday 26 February) while the full-distance page still shows the 28 February 2026 edition and warns that details may come from a previous edition; the organizer says the sprint has "the same look and feel as the Full Distance, only shorter with fewer climbs".'
+  link: {label: 'XTERRA: Full Distance Triathlon - XTERRA South Africa', url: 'https://xterraplanet.com/race/xterra-south-africa-full-distance-triathlon', checked: '2027-01-02'}
+  more:
+  - {label: 'XTERRA: Sprint Triathlon - XTERRA South Africa', url: 'https://www.xterraplanet.com/race/xterra-south-africa-sprint-triathlon', checked: '2027-01-02'}
 guides:
 - slug: triathlon-distances-licenses-and-race-rules
   title: 'How a triathlon works: distances, licenses and the rules on race day'
@@ -1018,3 +1266,41 @@ guides:
   - {label: 'USA Triathlon: Run strong off the bike (23 March 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/run-strong-off-the-bike', checked: '2026-12-28'}
   - {label: 'USA Triathlon: Strength Training for Triathletes: Why It''s Non-Negotiable (Preston Witt, PT, DPT, Advocate Health, 10 November 2025)', url: 'https://www.usatriathlon.org/training-tips/strength-training-for-triathletes-why-it-s-non-negotiable', checked: '2026-12-28'}
   - {label: 'Injury and illness in short-course triathletes: A systematic review (Guevara and others, Journal of Sport and Health Science, 2023), PubMed Central', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10980869', checked: '2026-12-28'}
+- slug: fueling-and-heat-on-triathlon-race-day
+  title: 'Fueling a triathlon: eating and drinking on the bike and run, racing in the heat, and when to stop'
+  short: Fueling, drinking and heat
+  seo_title: 'Triathlon fueling and hydration: carbs per hour, drinking and heat'
+  description: 'How much carbohydrate and fluid articles on USA Triathlon''s site suggest per hour, why a plan is tested in training months ahead, the risk of drinking too much, how coaches cool down in hot races, and the signs of heat exhaustion and heatstroke from the NHS and the CDC.'
+  standfirst: 'The longer the race, the more eating and drinking you do on the move, and a middle or full distance is often raced in the heat. Here is what articles on USA Triathlon''s site, the NHS, the CDC and a 2017 review say, from pages we opened on 2 January 2027.'
+  detail:
+  - h: How much, and for how long
+    p: ['A 2021 article on USA Triathlon''s site by sports dietitian Bob Seebohar says "Current hourly carbohydrate intake recommendations range from 30-90 grams (120-360 calories)." For shorter efforts it suggests the low end: "Aim to consume 10 - 30 grams per hour for anything less than 3 hours in duration," and it says aerobic sessions under about 2 hours likely need no calories beyond a small snack or meal. That advice is written for training sessions, so treat it as a starting point for testing your own race plan.', 'It stresses that every triathlete is different, and that taking in more carbohydrate in short, hard races can raise the risk of stomach trouble. A 2022 article on the same site by coach Marilyn Chychota suggests aiming for 250 to 500 calories an hour in total, a figure she says is unique to each person, effort and intensity, and, when you will be out a long time at a lower intensity, eating some real food during the day.']
+    table:
+      head: [Session length, What Seebohar's article suggests]
+      rows:
+      - ['Aerobic, under about 2 hours', 'Likely no calories needed beyond a small snack or meal']
+      - ['Under about 3 hours', '10 to 30 g of carbohydrate an hour']
+      - ['Over about 3 hours', 'Start at the low end of 30 to 90 g an hour and add 5 to 10 g an hour if needed']
+  - h: Test the plan in training, months ahead
+    p: ['Seebohar calls working out your own needs "a bit of an experiment, which is why you want to start this months before your competitive season, if possible," starting with a low intake and noting your energy, performance and how your stomach copes. Chychota suggests trying your strategy in key race-specific sessions and in less important races first.', 'Chychota also advises that in hot races it is best to avoid anything that could spoil, such as protein.']
+  - h: Drinking, and the risk of too much
+    p: ['Seebohar says "The gut can safely process about 24 - 32 ounces of fluid per hour" (about 0.7 to 0.9 liters), and that you should not try to replace everything you sweat out. For sodium he suggests starting at "around 200 - 400 milligrams per hour" and adjusting, and notes that needs change as the weather warms. Arrive at the start already hydrated.', 'Drinking too much plain water can be dangerous. A 2017 review in Frontiers in Medicine (Tamara Hew-Butler and colleagues) says "Drinking beyond thirst continues to be the primary pathophysiological factor" in exercise-associated hyponatremia, a low blood sodium level, and recommends drinking according to thirst. It reports that Ironman triathletes, particularly in hot climates, were finishing races with mild hyponatremia, and that one study found it without symptoms in 11% of 1,089 Ironman triathletes tested after the race.']
+  - h: Racing in the heat
+    p: ['Several races in the finder are in hot places or high summer. A 2022 article on USA Triathlon''s site by coach Kelly Ryan suggests starting to prepare two to three weeks before a race in a hot climate, keeping heat training to easier sessions, and never at the cost of sleep ("sleep trumps heat"). She advises fueling well on the bike, because absorbing food and drink is harder on the run.', 'On race day her cooling ideas are ice from aid stations in your suit pockets, in your palms and on your head, and dropping sponges once they are squeezed out, because they trap heat (only inside the litter zone).', 'Our own advice, not the article''s: check with your GP (family doctor) or physician before any heat preparation if you have a heart condition or another health worry.']
+  - h: When to stop and get help
+    p: ['The NHS lists signs of heat exhaustion including tiredness, dizziness, headache, feeling or being sick, heavy sweating with pale, clammy skin, cramps, a fast heartbeat or breathing, a high temperature, being very thirsty and weakness. Its four steps are to move the person somewhere cool, take off unnecessary clothing, give a sports or rehydration drink or cool water, and cool their skin with cool water and a fan. "They should start to cool down and feel better within 30 minutes."', 'Call 999 in the UK (911 in the US) if they are still unwell after 30 minutes of resting, being cooled and drinking, or have signs of heatstroke: a very high temperature, hot skin that is not sweating, a fast heartbeat, fast or short breathing, confusion and lack of coordination, a seizure, or loss of consciousness. The CDC says heat stroke can be "Fatal if treatment delayed": call 911 and stay with the person until help arrives. At a race, tell the nearest marshal or medical team straight away.']
+  faq:
+  - {q: 'How many carbs an hour do I need in a triathlon?', a: 'A 2021 article on USA Triathlon''s site gives a range of 30 to 90 grams an hour for longer efforts, 10 to 30 grams an hour for sessions under about 3 hours, and says aerobic sessions under about 2 hours likely need no calories beyond a small snack or meal. Test your own plan in training months ahead.'}
+  - {q: 'Can you drink too much water in a triathlon?', a: 'Yes. A 2017 review in Frontiers in Medicine says drinking beyond thirst is the main cause of exercise-associated hyponatremia (low blood sodium) and recommends drinking according to thirst.'}
+  - {q: 'What are the signs of heatstroke in a race?', a: 'The NHS lists a very high temperature, hot skin that is not sweating, a fast heartbeat, fast or short breathing, confusion and lack of coordination, a seizure or loss of consciousness. Call 999 in the UK or 911 in the US and tell the race medical team.'}
+  kit:
+  - {name: Bike bottle cages and bottles, why: 'Check the cages fit your frame or saddle mount and that the bottles match the size of those handed out at the race''s aid stations.', url: 'https://www.amazon.co.uk/s?k=bike+bottle+cage+and+bottle'}
+  - {name: Triathlon top-tube bag, why: 'Check it fits your frame and opens with one hand, if you want food within reach on the bike.', url: 'https://www.amazon.co.uk/s?k=triathlon+top+tube+bag'}
+  - {name: Electrolyte drink tablets, why: 'Check the sodium per serving on the label against what you tested in training, and that the flavor is one you have tried.', url: 'https://www.amazon.co.uk/s?k=electrolyte+drink+tablets'}
+  sources:
+  - {label: 'USA Triathlon: What should I drink on race day? Fueling Tips for Triathletes (Bob Seebohar, MS, RD, CSSD, 22 June 2021)', url: 'https://www.usatriathlon.org/articles/training-tips/carbs-and-fluids-fueling-tips-for-triathletes', checked: '2027-01-02'}
+  - {label: 'USA Triathlon: Establishing Your Race Nutrition Plan (Marilyn Chychota, 4 April 2022)', url: 'https://www.usatriathlon.org/articles/training-tips/establishing-your-race-nutrition-plan', checked: '2027-01-02'}
+  - {label: 'USA Triathlon: Preparing for Performance in the Heat (Kelly Ryan, 19 July 2022)', url: 'https://www.usatriathlon.org/articles/training-tips/preparing-for-performance-in-the-heat', checked: '2027-01-02'}
+  - {label: 'Exercise-Associated Hyponatremia: 2017 Update (Hew-Butler and others, Frontiers in Medicine, 2017), PubMed Central', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5334560/', checked: '2027-01-02'}
+  - {label: 'NHS 111 Wales: Heat exhaustion and heatstroke', url: 'https://111.wales.nhs.uk/encyclopaedia/h/article/heatexhaustionandheatstroke', checked: '2027-01-02'}
+  - {label: 'CDC (NIOSH): Heat-related Illnesses (3 March 2026)', url: 'https://www.cdc.gov/niosh/heat-stress/about/illnesses.html', checked: '2027-01-02'}
